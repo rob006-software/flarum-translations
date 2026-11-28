@@ -3,55 +3,55 @@
         "admin": {
             "navigation": "",
             "tabs": {
-                "effects": "",
-                "customization": "",
-                "settings": "",
-                "integrations": ""
+                "effects": "Effekte",
+                "customization": "Anpassung",
+                "settings": "Einstellungen",
+                "integrations": "Integrationen"
             },
             "tab_descriptions": {
                 "effects": "",
                 "effects_info": "",
                 "customization": "",
-                "customization_info": "",
+                "customization_info": "Es wird gerade {effect} angepasst: {description}",
                 "settings": "",
                 "settings_info": "",
                 "integrations": "",
                 "integrations_info": ""
             },
             "integrations": {
-                "status_active": "",
-                "status_disabled": "",
-                "status_not_installed": "",
+                "status_active": "Aktiv",
+                "status_disabled": "Installiert (Deaktiviert)",
+                "status_not_installed": "Nicht installiert",
                 "simple_dark_mode": {
                     "title": "",
-                    "package": "",
+                    "package": "huseyinfiliz/simple-dark-mode",
                     "description": "",
                     "active_note": "",
                     "disabled_note": "",
                     "install_note": "",
-                    "open_settings": "",
-                    "open_extension": "",
-                    "github": "",
-                    "discuss": "",
-                    "copy_command": "",
-                    "copied_command": ""
+                    "open_settings": "Einstellungen öffnen",
+                    "open_extension": "Erweiterung öffnen",
+                    "github": "GitHub",
+                    "discuss": "Flarum Discuss",
+                    "copy_command": "Kopieren",
+                    "copied_command": "Kopiert"
                 }
             },
             "preview": {
                 "title": "",
                 "help": "",
-                "button": "",
-                "card_button": ""
+                "button": "Vorschau des Übergangs",
+                "card_button": "Vorschau für {effect}"
             },
             "categories": {
-                "radial": "",
-                "geometric": "",
-                "cinematic": ""
+                "radial": "Kreisförmiges Erscheinen",
+                "geometric": "Geometrisches & Maskiertes Wischen",
+                "cinematic": "Film & Bewegung"
             },
             "sections": {
-                "timing": "",
-                "effect_options": "",
-                "behavior": ""
+                "timing": "Timing & Auslaufphase",
+                "effect_options": "Effektanpassung",
+                "behavior": "Verhalten & Kompatibilität"
             },
             "validation": {
                 "valid_easing": "",
@@ -59,15 +59,15 @@
             },
             "effects": {
                 "circle": {
-                    "name": "",
+                    "name": "Kreis-Erscheinen (Telegram)",
                     "description": ""
                 },
                 "circle-shrink": {
-                    "name": "",
+                    "name": "Kreis-Verkleinerung",
                     "description": ""
                 },
                 "circle-blur": {
-                    "name": "",
+                    "name": "Kreis-Weichzeichner",
                     "description": ""
                 },
                 "wipe": {
