@@ -1,0 +1,36 @@
+{
+    "floxum-ad-units": {
+        "admin": {
+            "permissions": {
+                "bypass_ads_label": "Hide advertisements"
+            },
+            "settings": {
+                "admin_bypass_warning": "Members of groups with the \"Hide advertisements\" permission, including all admins, never see ads. To check your ads, visit the forum in a private window or as a regular member.",
+                "pub_id_label": "AdSense publisher ID",
+                "pub_id_help": "When set, the AdSense loader is added to every forum page. Paste only the {ins} tag of each AdSense ad unit into the HTML boxes below.",
+                "script_urls_label": "Custom script URLs",
+                "script_urls_help": "Loaded asynchronously on every forum page. To remove a script, clear its box and save.",
+                "add_script_button": "Add script",
+                "enabled_locations_label": "Enabled locations",
+                "between_posts_gap_label": "Between posts: show an ad after every N posts",
+                "after_placeholder_label": "Between posts: also show an ad after the reply placeholder",
+                "html_label": "HTML code",
+                "html_help": "The ad's markup. Do not include {script} tags; they are not executed.",
+                "js_label": "JavaScript code",
+                "js_help": "Runs each time this ad is shown. Do not wrap it in a {script} tag.",
+                "code_has_script_alert": "One or more HTML boxes contain script tags, which are not executed. Move that code to the JavaScript box and try again."
+            }
+        },
+        "lib": {
+            "locations": {
+                "header": "Header",
+                "sidebar": "Side navigation (tablet and desktop only)",
+                "between_posts": "Between posts",
+                "footer": "Footer",
+                "discussion_header": "Discussion page (above the first post)",
+                "after_first_post": "Discussion page (below the first post)",
+                "discussion_sidebar": "Discussion sidebar (tablet and desktop only)"
+            }
+        }
+    }
+}
