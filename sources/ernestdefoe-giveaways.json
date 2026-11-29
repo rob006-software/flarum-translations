@@ -33,6 +33,18 @@
                 "website_required": "A sponsor needs a website address starting with https:// or http://.",
                 "privacy_required": "A sponsor needs a privacy policy address starting with https:// or http://."
             },
+            "contests": {
+                "unavailable": "Contest prizes need the Rosette extension.",
+                "not_found": "That contest doesn't exist, or you can't see it.",
+                "not_yours": "You can make a giveaway a prize only of a contest you run, with the \"Attach prizes\" permission.",
+                "final": "That contest's results are already final.",
+                "locked": "A giveaway that has been drawn can't change its contest.",
+                "calendar": "An advent calendar's draw can't also be a contest prize.",
+                "mode": "Choose whether the giveaway pays places or is a raffle among entrants.",
+                "places": "Name the places it pays, like 1 or 1-3 (up to 50).",
+                "enter_in_contest": "This prize is won in its contest, not by entering here.",
+                "draw_by_contest": "This prize is paid when the contest's results are final."
+            },
             "advent": {
                 "closed": "This calendar isn't open.",
                 "not_yet": "This door isn't open yet.",
@@ -54,6 +66,22 @@
             }
         },
         "forum": {
+            "contests": {
+                "label": "Contest prize",
+                "none": "Not a contest prize",
+                "current": "The contest it's linked to now",
+                "mode_prize": "Pay the winners of these places",
+                "mode_raffle": "A raffle among everyone who entered",
+                "places_label": "Places",
+                "help": "Make this giveaway a prize of a contest you run. It's paid when the contest's results are final.",
+                "help_prize": "Places, like 1 or 1-3. Members tied for a place all win. Paid when the contest's results are final.",
+                "help_raffle": "Drawn among everyone on a live entry (team mates too) when the contest's results are final. Members don't enter here.",
+                "a_contest": "a contest",
+                "winners_by_places": "Set by the places it pays. Everyone placed in them wins, ties included.",
+                "page_prize": "The prize for {count, plural, one {place {places}} other {places {places}}} in {contest}.",
+                "page_raffle": "A raffle among everyone who entered {contest}.",
+                "page_when": "Paid when the contest's results are final."
+            },
             "sponsors": {
                 "presented_by": "Presented by",
                 "report_title": "{sponsor}: campaign report",

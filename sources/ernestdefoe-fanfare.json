@@ -2,8 +2,8 @@
     "ernestdefoe-fanfare": {
         "lib": {
             "gdpr": {
-                "export": "Your birthday, the courses you were celebrated for, and the wishes you sent and received.",
-                "delete": "Your birthday, your course celebrations and the wishes you sent and received are deleted."
+                "export": "Your birthday, the courses and contests you were celebrated for, and the wishes you sent and received.",
+                "delete": "Your birthday, your course and contest celebrations and the wishes you sent and received are deleted."
             }
         },
         "api": {
@@ -28,6 +28,11 @@
                 "wish_label": "Wish {name} a happy day",
                 "wish_sent": "{name} will get your wish.",
                 "courses": "Finished a course",
+                "contests": "Contest winners",
+                "place_1": "1st place",
+                "place_2": "2nd place",
+                "place_3": "3rd place",
+                "best": "Best {name}",
                 "congratulate": "Congratulate",
                 "congratulated": "Congratulated",
                 "congratulate_label": "Congratulate {name}",
@@ -42,6 +47,7 @@
                 "wish_birthday": "{username} wished you a happy birthday",
                 "wish_anniversary": "{username} wished you a happy anniversary",
                 "wish_course": "{username} congratulated you on finishing {course}",
+                "wish_contest": "{username} congratulated you on {contest}",
                 "day_birthday": "Happy birthday from everyone at {forum}!",
                 "day_anniversary": "{count, plural, one {# year} other {# years}} on {forum} today. Thank you for being here!"
             },
@@ -126,6 +132,14 @@
                 "course_sub": "You completed {course}",
                 "course_sample": "Introduction to Flarum",
                 "view_certificate": "View certificate",
+                "contest_title": "Well done, {name}!",
+                "contest_place_1": "1st place in {contest}",
+                "contest_place_2": "2nd place in {contest}",
+                "contest_place_3": "3rd place in {contest}",
+                "contest_award": "{award} in {contest}",
+                "contest_best": "Best {name}",
+                "contest_sample": "Winter Game Jam",
+                "view_results": "See the results",
                 "custom_title": "Happy {name}!",
                 "custom_title_unnamed": "Happy celebrations!",
                 "goal_title": "Goal reached!",
@@ -222,6 +236,7 @@
                     "eidfitr": "Eid",
                     "hanukkah": "Hanukkah",
                     "course": "Course completion",
+                    "contest": "Contest win",
                     "trophy": "Milestone"
                 }
             },
@@ -265,7 +280,11 @@
                 "courses": "Celebrate course completions",
                 "courses_public": "Show other members who finished a course",
                 "courses_public_help": "Listed in Today's birthdays with a Congratulate button. Members who keep their courses private in Syllabus are never listed, and members only see courses they could open themselves.",
-                "preview_course": "Preview a course completion"
+                "preview_course": "Preview a course completion",
+                "contests_heading": "Contest winners",
+                "contests_help": "When a Rosette contest's results are final, its 1st, 2nd and 3rd places and its award winners get a podium moment on their next visit, which then waits behind the header button for three days. Other members see them in Today's birthdays with a Congratulate button. Only contests guests can see are celebrated, and members only see contests they can open.",
+                "contests": "Celebrate contest winners",
+                "preview_contest": "Preview a contest win"
             },
             "occasions": {
                 "birthday": "Your birthday",
