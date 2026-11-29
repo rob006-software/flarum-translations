@@ -2,15 +2,15 @@
     "ernestdefoe-postcards": {
         "forum": {
             "card": {
-                "started": "",
-                "views": "",
-                "minutes": "",
-                "hours": "",
-                "days": ""
+                "started": "Vor {ago} begonnen",
+                "views": "{count, plural, one {# Aufruf} other {# Aufrufe}}",
+                "minutes": "{count} m",
+                "hours": "{count} h",
+                "days": "{count} d"
             },
             "toggle": {
-                "show_cards": "",
-                "show_list": ""
+                "show_cards": "Als Karten anzeigen",
+                "show_list": "Als Liste anzeigen"
             }
         },
         "admin": {
@@ -18,9 +18,9 @@
                 "layout": "",
                 "layout_help": "",
                 "layout_options": {
-                    "masonry": "",
-                    "grid": "",
-                    "wide": ""
+                    "masonry": "Masonry",
+                    "grid": "Raster",
+                    "wide": "Breit"
                 },
                 "masonry_order": "",
                 "masonry_order_help": "",
@@ -36,55 +36,55 @@
                     "16_by_9": "",
                     "3_by_2": "",
                     "1_by_1": "",
-                    "2_by_1": ""
+                    "2_by_1": "2:1"
                 },
-                "excerpt": "",
+                "excerpt": "Länge des Auszugs",
                 "excerpt_help": "",
-                "featured": "",
+                "featured": "Erste Karte",
                 "featured_help": "",
                 "featured_options": {
-                    "off": "",
+                    "off": "Keine",
                     "sticky": "",
-                    "first": ""
+                    "first": "Die erste Diskussion"
                 },
                 "avatar": "",
-                "show_index": "",
+                "show_index": "Karten in „Alle Diskussionen“",
                 "show_help": "",
-                "show_tags": "",
+                "show_tags": "Karten auf Tag-Seiten",
                 "show_following": "",
-                "show_search": "",
+                "show_search": "Karten auf Suchergebnissen",
                 "show_user": "",
                 "toggle": "",
                 "toggle_help": "",
-                "foot_replies": "",
-                "foot_views": "",
+                "foot_replies": "Anzahl der Antworten anzeigen",
+                "foot_views": "Anzahl der Aufrufe anzeigen",
                 "foot_views_help": "",
-                "foot_last": ""
+                "foot_last": "Anzeigen, wer zuletzt geantwortet hat"
             },
             "covers": {
-                "default_heading": "",
+                "default_heading": "Standard-Coverbild",
                 "default_help": "",
-                "tags_heading": "",
+                "tags_heading": "Tags",
                 "tags_help": "",
-                "tag": "",
-                "cards": "",
+                "tag": "Tag",
+                "cards": "Karten",
                 "layout": "",
-                "cover": "",
+                "cover": "Coverbild",
                 "use": "",
-                "inherit": "",
-                "cards_on": "",
-                "cards_off": "",
+                "inherit": "Standard",
+                "cards_on": "An",
+                "cards_off": "Aus (Liste)",
                 "layout_masonry": "",
-                "layout_grid": "",
+                "layout_grid": "Raster",
                 "layout_wide": "",
                 "use_empty": "",
                 "use_always": "",
-                "upload": "",
-                "replace": "",
-                "remove": ""
+                "upload": "Hochladen",
+                "replace": "Ersetzen",
+                "remove": "Entfernen"
             },
             "tools": {
-                "heading": "",
+                "heading": "Werkzeuge",
                 "rebuild_help": "",
                 "rebuild": "",
                 "rebuild_queued": "",
