@@ -428,7 +428,7 @@
                 "dismiss": "Verwerfen",
                 "reload_page": "Seite neu laden",
                 "reload_page_why": "",
-                "another_driver": "",
+                "another_driver": "Ein Hintergrundprozess führt gerade den nächsten Schritt aus, daher überwacht diese Seite lediglich.",
                 "nothing_moved": "",
                 "cannot_drive": "",
                 "cannot_reach_short": "",
@@ -778,16 +778,16 @@
                 "finished_phase": "{phase} abgeschlossen",
                 "lock_dir_failed": "",
                 "lock_failed": "",
-                "no_worker": "",
+                "no_worker": "In diesem Forum gibt es keinen Hintergrundprozess, lasse diese Seite daher bitte geöffnet, bis der Vorgang abgeschlossen ist. Solltest du die Seite dennoch schließen, wird der Vorgang an der Stelle fortgesetzt, an der er unterbrochen wurde.",
                 "nothing_to_undo": "",
                 "put_back": "",
-                "queue_worker": "",
+                "queue_worker": "Warteschlangenprozess",
                 "rolled_back": "Rückgängig gemacht: {undone}",
                 "starting": "",
                 "state_move_failed": "",
                 "state_write_failed": "",
-                "worker_available": "",
-                "worker_stopped": ""
+                "worker_available": "Ein Hintergrundprozess ist aktiv, sodass der Vorgang auch dann weiterläuft, wenn du diese Seite schließt.",
+                "worker_stopped": "Der Hintergrundprozess, der diese Aktualisierung ausführt, wurde angehalten: {error}"
             },
             "stale_cache": {
                 "set_aside": ""
@@ -796,7 +796,7 @@
                 "abandoned_for": "",
                 "abandoned_no_usable": "",
                 "in_progress": "Eine Aktualisierung wird bereits ausgeführt.",
-                "in_progress_stale": "",
+                "in_progress_stale": "Eine Aktualisierung ist bereits im Gange, auch wenn sich seit {minutes} Minuten nichts getan hat.",
                 "lock_unwritable": "",
                 "no_nightly": "",
                 "not_a_package": "",
