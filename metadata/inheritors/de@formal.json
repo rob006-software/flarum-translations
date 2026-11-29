@@ -12725,7 +12725,7 @@
                     "pulse": "87c1ca516ae0ba42e089be426680bcac 87c1ca516ae0ba42e089be426680bcac",
                     "remove": "5e23a8605fedb0cd8070a29108a95abf 5e23a8605fedb0cd8070a29108a95abf",
                     "ring": "d4db177c94738b72bf9ce61e988ab1f1 d4db177c94738b72bf9ce61e988ab1f1",
-                    "upload": "289ffa475461e4604a580d0d704238be 289ffa475461e4604a580d0d704238be",
+                    "upload": "0ff790e4bacdec2148da2289ff773294 0ff790e4bacdec2148da2289ff773294",
                     "upload_help": "0814992d5644fdba5e36679b3c2ad631 0814992d5644fdba5e36679b3c2ad631"
                 },
                 "loader_help": "4bbac78c5ad8a29b39902b8aee23c567 4bbac78c5ad8a29b39902b8aee23c567",
@@ -15644,6 +15644,7 @@
                 },
                 "required_php_functions": "854d828d72c472dd4c9dcf570bd0cdb3 854d828d72c472dd4c9dcf570bd0cdb3",
                 "run": {
+                    "another_driver": "093ff3160a19bb7d8e3b3abfc7b02fe3 093ff3160a19bb7d8e3b3abfc7b02fe3",
                     "details": "a7dca4b4d145eb5b50c44bd1a76bd225 a7dca4b4d145eb5b50c44bd1a76bd225",
                     "dismiss": "0db7fc417f792fc727eba9668b46c6f1 0db7fc417f792fc727eba9668b46c6f1",
                     "done": "8ffa8c0eeadfde21d37edb098da1446d 8ffa8c0eeadfde21d37edb098da1446d",
@@ -15919,10 +15920,15 @@
                 "run": {
                     "finished": "e5a557e11c5934e2ed68ef8e4501ba72 e5a557e11c5934e2ed68ef8e4501ba72",
                     "finished_phase": "e33594e408d29975700fafa25f0d2f5d e33594e408d29975700fafa25f0d2f5d",
-                    "rolled_back": "6f6ec54f3b9f94a061caad9bb9fc9dfe 6f6ec54f3b9f94a061caad9bb9fc9dfe"
+                    "no_worker": "a831bbe3279763a1a37101ff55f89ac0 a831bbe3279763a1a37101ff55f89ac0",
+                    "queue_worker": "8659b418c4b5b4975d3d999cafbd67f9 8659b418c4b5b4975d3d999cafbd67f9",
+                    "rolled_back": "6f6ec54f3b9f94a061caad9bb9fc9dfe 6f6ec54f3b9f94a061caad9bb9fc9dfe",
+                    "worker_available": "f227cba20281a5b9792c74c4e04c3bc7 f227cba20281a5b9792c74c4e04c3bc7",
+                    "worker_stopped": "5c0fe66367792e6a08f407d917209a37 5c0fe66367792e6a08f407d917209a37"
                 },
                 "start": {
-                    "in_progress": "e9b1525f895ef51d2983b90c26ca77e5 e9b1525f895ef51d2983b90c26ca77e5"
+                    "in_progress": "e9b1525f895ef51d2983b90c26ca77e5 e9b1525f895ef51d2983b90c26ca77e5",
+                    "in_progress_stale": "21e3918bf30facd63d9893a0a039707f 21e3918bf30facd63d9893a0a039707f"
                 },
                 "unknown_action": "d86749a043f7903784454d0d4d33f5e3 d86749a043f7903784454d0d4d33f5e3"
             }
