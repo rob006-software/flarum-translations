@@ -10454,6 +10454,56 @@
             }
         }
     },
+    "ernestdefoe-mayfly.json": {
+        "ernestdefoe-mayfly": {
+            "admin": {
+                "settings": {
+                    "enabled_label": "709bf42052f8ac7b25d81a21d3aba731 709bf42052f8ac7b25d81a21d3aba731"
+                }
+            },
+            "forum": {
+                "banner": {
+                    "change_button": "59b0fe8d3fee044fb03d40984e6300ed 59b0fe8d3fee044fb03d40984e6300ed",
+                    "read": "f233c2f77e2cea02c9a92d078e3532b0 f233c2f77e2cea02c9a92d078e3532b0",
+                    "sent": "90902e22ba7f36174d8c7aa31961e4ea 90902e22ba7f36174d8c7aa31961e4ea"
+                },
+                "chip": {
+                    "days": "25403dd1f37edf28805c63cb925c5c30 25403dd1f37edf28805c63cb925c5c30",
+                    "hours": "0979825ba209f3b6862c3d93de75d2c4 0979825ba209f3b6862c3d93de75d2c4",
+                    "label": "ce130f7058d8b79447c029d2c9a6bf6f ce130f7058d8b79447c029d2c9a6bf6f",
+                    "minutes": "e243491b337610e19503efe6ef133242 e243491b337610e19503efe6ef133242"
+                },
+                "controls": {
+                    "timer_button": "709bf42052f8ac7b25d81a21d3aba731 709bf42052f8ac7b25d81a21d3aba731"
+                },
+                "dialog_list": {
+                    "disappeared": "7e584f414850238af8cdc7967f1ea43f 7e584f414850238af8cdc7967f1ea43f",
+                    "no_messages": "95d7b4b77e9ffc31cf1b71501d6e42e6 95d7b4b77e9ffc31cf1b71501d6e42e6"
+                },
+                "event": {
+                    "someone": "7f4b53fb6fcd79f9b7a532405ac4528c 7f4b53fb6fcd79f9b7a532405ac4528c"
+                },
+                "timer_modal": {
+                    "duration_label": "bdb9140d1663852bdb454ac2432920eb bdb9140d1663852bdb454ac2432920eb",
+                    "mode_label": "1e2cd27deef0f65333f1a9c6864bf4b9 1e2cd27deef0f65333f1a9c6864bf4b9",
+                    "mode_read": "76d71aeea31a66bd4c0b013af27acac3 76d71aeea31a66bd4c0b013af27acac3",
+                    "mode_sent": "f4cc9c61cb6f77c6a21341f2f216466c f4cc9c61cb6f77c6a21341f2f216466c",
+                    "save_button": "b97d23bf800ff592f7afe97a29921271 b97d23bf800ff592f7afe97a29921271",
+                    "title": "709bf42052f8ac7b25d81a21d3aba731 709bf42052f8ac7b25d81a21d3aba731"
+                }
+            },
+            "lib": {
+                "duration": {
+                    "2419200": "a69cf85d2fcacca0f6df22e5e7571230 a69cf85d2fcacca0f6df22e5e7571230",
+                    "300": "c21997ee168864ffb0134981d05be83f c21997ee168864ffb0134981d05be83f",
+                    "3600": "e885a7b2d2495d18f1276927bbd3c39a e885a7b2d2495d18f1276927bbd3c39a",
+                    "604800": "1e8c0d52268d526c338c7df08647fc6a 1e8c0d52268d526c338c7df08647fc6a",
+                    "86400": "b4b4b4e0e36595d2e76b7866a423082e b4b4b4e0e36595d2e76b7866a423082e"
+                },
+                "off": "4f1908abfc1ec48256af5818ed6784ab 4f1908abfc1ec48256af5818ed6784ab"
+            }
+        }
+    },
     "ernestdefoe-member-desk.json": {
         "ernestdefoe-member-desk": {
             "admin": {
@@ -11715,6 +11765,64 @@
                     "anonymize_description": "54db78622b4b3b3d086d189c8c4208a9 54db78622b4b3b3d086d189c8c4208a9",
                     "delete_description": "54db78622b4b3b3d086d189c8c4208a9 54db78622b4b3b3d086d189c8c4208a9",
                     "export_description": "a63148f164c55c0cbe64744a034ce42b a63148f164c55c0cbe64744a034ce42b"
+                }
+            }
+        }
+    },
+    "ernestdefoe-postcards.json": {
+        "ernestdefoe-postcards": {
+            "admin": {
+                "covers": {
+                    "cards": "7b0d1492d42020a25d87c07bf9a44abb 7b0d1492d42020a25d87c07bf9a44abb",
+                    "cards_off": "cbb385454214abff96c11e678a977fe8 cbb385454214abff96c11e678a977fe8",
+                    "cards_on": "978b697963cfc5abfced8a4b611977c9 978b697963cfc5abfced8a4b611977c9",
+                    "cover": "be4009677c58bd3f6a3980e6c8140563 be4009677c58bd3f6a3980e6c8140563",
+                    "default_heading": "b56a52f1d8ab1f5ab2ff2385e573a2f6 b56a52f1d8ab1f5ab2ff2385e573a2f6",
+                    "inherit": "eb6d8ae6f20283755b339c0dc273988b eb6d8ae6f20283755b339c0dc273988b",
+                    "layout_grid": "7125f394de382b13a7e7a5a4b6d23364 7125f394de382b13a7e7a5a4b6d23364",
+                    "remove": "513d306cc83aa63d5a3801c0cac5f739 513d306cc83aa63d5a3801c0cac5f739",
+                    "replace": "3a6cf45713c7b3d22f7fc69fda97a89c 3a6cf45713c7b3d22f7fc69fda97a89c",
+                    "tag": "c101058e7ea21bbbf2a5ac893088e90b c101058e7ea21bbbf2a5ac893088e90b",
+                    "tags_heading": "189f63f277cd73395561651753563065 189f63f277cd73395561651753563065",
+                    "upload": "41497b2c72ee6c6a6924a5bd55ba6e19 41497b2c72ee6c6a6924a5bd55ba6e19"
+                },
+                "settings": {
+                    "excerpt": "5d6b0a40baaa9ce088971937c43e44ed 5d6b0a40baaa9ce088971937c43e44ed",
+                    "featured": "78357837ecd45471ac130b509a2e127f 78357837ecd45471ac130b509a2e127f",
+                    "featured_options": {
+                        "first": "909ce7c14f0f6c9392f8e9d7390fa3a5 909ce7c14f0f6c9392f8e9d7390fa3a5",
+                        "off": "1b26a8bba6e841f1c375b283db5c1c61 1b26a8bba6e841f1c375b283db5c1c61"
+                    },
+                    "foot_last": "be4e068eb306df06ae6dbb541b1ab530 be4e068eb306df06ae6dbb541b1ab530",
+                    "foot_replies": "bcfa79ac40142684386fec20b5f7d24f bcfa79ac40142684386fec20b5f7d24f",
+                    "foot_views": "84f0b11dd7db88b72fe633ee1281e0a0 84f0b11dd7db88b72fe633ee1281e0a0",
+                    "layout_options": {
+                        "grid": "7125f394de382b13a7e7a5a4b6d23364 7125f394de382b13a7e7a5a4b6d23364",
+                        "masonry": "aa47777dc638b9a23ba7265627910b14 aa47777dc638b9a23ba7265627910b14",
+                        "wide": "9d69e82138329678e8e6ca3a8a675b08 9d69e82138329678e8e6ca3a8a675b08"
+                    },
+                    "ratio_options": {
+                        "2_by_1": "6af2d30e671ebc9deaa134b9f0a1e248 6af2d30e671ebc9deaa134b9f0a1e248"
+                    },
+                    "show_index": "d0b5617a3ce2a2106f6f29345ce69d3a d0b5617a3ce2a2106f6f29345ce69d3a",
+                    "show_search": "80f47b7a47119fc8341640da0b85a2c8 80f47b7a47119fc8341640da0b85a2c8",
+                    "show_tags": "e1506f61447413d77ca9783dac05321a e1506f61447413d77ca9783dac05321a"
+                },
+                "tools": {
+                    "heading": "c5f2bc12710f668cec27d93015ebeaaf c5f2bc12710f668cec27d93015ebeaaf"
+                }
+            },
+            "forum": {
+                "card": {
+                    "days": "25403dd1f37edf28805c63cb925c5c30 25403dd1f37edf28805c63cb925c5c30",
+                    "hours": "0979825ba209f3b6862c3d93de75d2c4 0979825ba209f3b6862c3d93de75d2c4",
+                    "minutes": "e243491b337610e19503efe6ef133242 e243491b337610e19503efe6ef133242",
+                    "started": "4a1e09200274866387dbb25e21dfd989 4a1e09200274866387dbb25e21dfd989",
+                    "views": "9f40331f4dfccb1bebcc526198633114 9f40331f4dfccb1bebcc526198633114"
+                },
+                "toggle": {
+                    "show_cards": "82000d21797153c428a5c1bccec9c187 82000d21797153c428a5c1bccec9c187",
+                    "show_list": "1e216429c9aad2bc6712060bcf05f897 1e216429c9aad2bc6712060bcf05f897"
                 }
             }
         }
