@@ -337,7 +337,7 @@ return [
 		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/google-fonts/0.2.7/locale/en.yml',
 	],
 	'ernestdefoe-greeter' => [
-		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/greeter/1.0.2/locale/en.yml',
+		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/greeter/1.0.3/locale/en.yml',
 	],
 	'ernestdefoe-group-messages' => [
 		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/group-messages/2.1.3/locale/en.yml',
