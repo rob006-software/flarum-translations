@@ -40,9 +40,9 @@
                 "minutes": "{count} m"
             },
             "event": {
-                "on_sent": "",
-                "on_read": "",
-                "off": "",
+                "on_sent": "{name} hat Nachrichten zum Verschwinden {duration} nach dem Versand eingerichtet.",
+                "on_read": "{name} hat Nachrichten zum Verschwinden {duration} nach dem Lesen eingerichtet.",
+                "off": "{name} hat verschwindende Nachrichten deaktiviert.",
                 "someone": "Jemand"
             },
             "dialog_list": {
@@ -61,7 +61,7 @@
         },
         "admin": {
             "permissions": {
-                "set_timer_label": ""
+                "set_timer_label": "Verschwindende Nachrichten aktivieren"
             },
             "settings": {
                 "enabled_label": "Verschwindende Nachrichten",
@@ -76,8 +76,8 @@
                 "forced_label": "",
                 "forced_help": "",
                 "forced_mode_label": "",
-                "mode_sent": "",
-                "mode_read": "",
+                "mode_sent": "Versand",
+                "mode_read": "Lesen",
                 "limits_heading": "",
                 "limits_text": ""
             }

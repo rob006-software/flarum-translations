@@ -10457,8 +10457,13 @@
     "ernestdefoe-mayfly.json": {
         "ernestdefoe-mayfly": {
             "admin": {
+                "permissions": {
+                    "set_timer_label": "b1d327f222d5ea01b1e403d2e10f019c b1d327f222d5ea01b1e403d2e10f019c"
+                },
                 "settings": {
-                    "enabled_label": "709bf42052f8ac7b25d81a21d3aba731 709bf42052f8ac7b25d81a21d3aba731"
+                    "enabled_label": "709bf42052f8ac7b25d81a21d3aba731 709bf42052f8ac7b25d81a21d3aba731",
+                    "mode_read": "76d71aeea31a66bd4c0b013af27acac3 76d71aeea31a66bd4c0b013af27acac3",
+                    "mode_sent": "f4cc9c61cb6f77c6a21341f2f216466c f4cc9c61cb6f77c6a21341f2f216466c"
                 }
             },
             "forum": {
@@ -10481,6 +10486,9 @@
                     "no_messages": "95d7b4b77e9ffc31cf1b71501d6e42e6 95d7b4b77e9ffc31cf1b71501d6e42e6"
                 },
                 "event": {
+                    "off": "6030dd0a9344ac9fb20ad0f63ae60297 6030dd0a9344ac9fb20ad0f63ae60297",
+                    "on_read": "2a3f0e159e897defba8be0073618a869 2a3f0e159e897defba8be0073618a869",
+                    "on_sent": "0398346e8572e7209739b27b0597989b 0398346e8572e7209739b27b0597989b",
                     "someone": "7f4b53fb6fcd79f9b7a532405ac4528c 7f4b53fb6fcd79f9b7a532405ac4528c"
                 },
                 "timer_modal": {
