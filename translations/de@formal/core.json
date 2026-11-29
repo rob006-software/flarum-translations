@@ -685,15 +685,15 @@
             },
             "email_bounces": {
                 "title": "E-Mail-Rückläufer",
-                "about": "",
+                "about": "Von deinem E-Mail-Anbieter gemeldete Rückläufer und Spam-Beschwerden, gezählt pro Zeitraum. Umfasst auch Ereignisse bei Nutzern, die ihre Adresse inzwischen korrigiert haben.",
                 "refresh": "Aktualisieren",
-                "load_error": "",
+                "load_error": "Rückläufer-Statistiken konnten nicht geladen werden. Bitte versuche es später erneut.",
                 "period_hour": "Letzte Stunde",
                 "period_week": "Letzte Woche",
                 "period_month": "Letzter Monat",
                 "period_total": "Allzeit",
-                "affected": "",
-                "recovered": "",
+                "affected": "{count, plural, =0 {Derzeit sind keine Adressen betroffen} one {# derzeit betroffene Adresse} other {# derzeit betroffene Adressen}}",
+                "recovered": "{count, plural, =0 {keine wiederhergestellt} one {# wiederhergestellt} other {# wiederhergestellt}}",
                 "not_configured": "Die Bearbeitung von Rückläufern ist noch nicht vollständig eingerichtet, daher werden keine Rückläufer empfangen. <a>Überprüfe deine E-Mail-Einstellungen</a>.",
                 "view_affected": "Betroffene Benutzer anzeigen"
             }
@@ -718,9 +718,9 @@
                 "full_screen_tooltip": "Vollbild",
                 "minimize_tooltip": "Minimieren",
                 "preview_tooltip": "Vorschau",
-                "discard_button": "",
-                "keep_writing_button": "",
-                "restore_tooltip": ""
+                "discard_button": "Verwerfen",
+                "keep_writing_button": "Weiter schreiben",
+                "restore_tooltip": "Wiederherstellen"
             },
             "composer_discussion": {
                 "body_placeholder": "Verfassen Sie Ihren Beitrag…",
@@ -797,9 +797,9 @@
                 "start_discussion_button": "=> core.ref.start_a_discussion",
                 "skip_to_main_content": "Zum Hauptinhalt springen",
                 "toggle_sidenav_dropdown_accessible_label": "Dropdown-Menü für die Navigation umschalten",
-                "mark_all_as_read_button": "",
-                "mark_filtered_as_read_button": "",
-                "mark_filtered_as_read_confirmation": ""
+                "mark_all_as_read_button": "=> core.ref.mark_all_as_read",
+                "mark_filtered_as_read_button": "Als gelesen markieren",
+                "mark_filtered_as_read_confirmation": "Möchtest du die Diskussionen, die den aktuellen Filtern entsprechen, wirklich als gelesen markieren?"
             },
             "index_sort": {
                 "az_button": "=> core.ref.title_az",
@@ -832,16 +832,16 @@
                 "title": "=> core.ref.notifications",
                 "toggle_dropdown_accessible_label": "Benachrichtigungen anzeigen",
                 "tooltip": "=> core.ref.notifications",
-                "delete_all_button": ""
+                "delete_all_button": "Alle löschen"
             },
             "post": {
                 "edited_text": "Bearbeitet",
                 "edited_tooltip": "{ago} geändert von {username}",
                 "number_tooltip": "Beitrag Nr. {number}",
-                "source_api_label": "",
-                "source_api_tooltip": "",
-                "source_app_tooltip": "",
-                "source_text": ""
+                "source_api_label": "API",
+                "source_api_tooltip": "Über die API veröffentlicht",
+                "source_app_tooltip": "Über eine verbundene App veröffentlicht",
+                "source_text": "über {source}"
             },
             "post_controls": {
                 "delete_button": "=> core.ref.delete",
@@ -985,8 +985,8 @@
                 "hide": "Willkommensnachricht ausblenden"
             },
             "user_email_bounced": {
-                "alert_message": "",
-                "update_button": ""
+                "alert_message": "Die E-Mail an {email} wurde zurückgesendet oder als Spam gemeldet. Bitte überprüfe deine E-Mail-Adresse oder wende dich an einen Administrator.",
+                "update_button": "E-Mail aktualisieren"
             }
         },
         "lib": {
@@ -1021,7 +1021,7 @@
                 "username_heading": "=> core.ref.username",
                 "username_label": "=> core.ref.username",
                 "nothing_available": "Sie sind nicht berechtigt, diesen Benutzer zu bearbeiten.",
-                "clear_email_bounce_label": ""
+                "clear_email_bounce_label": "Markierung für E-Mail-Rücklauf oder Spam-Beschwerde löschen"
             },
             "error": {
                 "circular_dependencies_message": "Zirkuläre Abhängigkeiten erkannt: {extensions}. Prozess abgebrochen. Bitte deaktivieren Sie eine der Erweiterungen und versuchen Sie es erneut.",
@@ -1069,7 +1069,7 @@
                     },
                     "source": {
                         "key": "quelle",
-                        "hint": ""
+                        "hint": "API oder eine durch Kommas getrennte Liste von Quellen"
                     }
                 },
                 "users": {
@@ -1187,12 +1187,12 @@
                 "userListJoinDate": "LLL"
             },
             "confirm_modal": {
-                "cancel_button": "",
-                "confirm_button": ""
+                "cancel_button": "Abbrechen",
+                "confirm_button": "Bestätigen"
             },
             "icon_image_input": {
                 "remove_button": "Entfernen",
-                "replace_button": "",
+                "replace_button": "Bild ersetzen",
                 "upload_button": "Bild hochladen"
             },
             "icon_picker": {
@@ -1205,15 +1205,15 @@
                     "sharp_duotone": "Sharp Duotone"
                 },
                 "family_label": "Symbolfamilie",
-                "forced_style_text": "",
-                "label": "",
-                "more_text": "",
-                "no_results_text": "",
+                "forced_style_text": "Jedes Symbol in diesem Forum wird in dem auf der Seite „Erweitert“ festgelegten Stil angezeigt, sodass der hier gewählte Stil nicht angezeigt wird, solange diese Einstellung aktiviert ist.",
+                "label": "Wähle ein Symbol",
+                "more_text": "Es werden {shown} von {count} angezeigt. Verfeinere deine Suche.",
+                "no_results_text": "Keine passenden Symbole gefunden.",
                 "open_button": "Symbol auswählen",
                 "remove_button": "Symbol entfernen",
-                "search_placeholder": "",
-                "unreadable_text": "",
-                "use_button": "",
+                "search_placeholder": "Nach Symbolen suchen oder gib eine Klasse ein",
+                "unreadable_text": "Symbole können hier nicht aufgelistet werden, da die Stile dieses Forums von einer anderen Website bereitgestellt werden, die dies nicht zulässt. Gib stattdessen die Klasse eines Symbols ein, zum Beispiel {example}.",
+                "use_button": "{value} verwenden",
                 "weights": {
                     "light": "Dünn",
                     "regular": "Normal",
@@ -1265,14 +1265,14 @@
                 "not_found_return_link": "Zurück zu {forum}",
                 "permission_denied": "Sie haben keine Berechtigung, auf diese Seite zuzugreifen.",
                 "unknown": "Beim Laden dieser Seite ist ein Fehler aufgetreten.",
-                "not_found_actions_label": "",
-                "not_found_description": "",
-                "not_found_discussions_link": "",
-                "not_found_home_link": "",
-                "not_found_search_button": "",
-                "not_found_search_label": "",
-                "not_found_search_placeholder": "",
-                "not_found_title": ""
+                "not_found_actions_label": "Wohin als Nächstes",
+                "not_found_description": "Diese Seite konnte nicht gefunden werden. Möglicherweise wurde sie verschoben, oder du musst dich anmelden, um sie anzuzeigen. Hier findest du einige andere Möglichkeiten.",
+                "not_found_discussions_link": "Alle Diskussionen durchsuchen",
+                "not_found_home_link": "Zur Startseite gehen",
+                "not_found_search_button": "Suchen",
+                "not_found_search_label": "Im Forum suchen",
+                "not_found_search_placeholder": "Diskussionen durchsuchen",
+                "not_found_title": "Seite nicht gefunden"
             },
             "index": {
                 "all_discussions_heading": "=> core.ref.all_discussions",
@@ -1312,8 +1312,8 @@
                 "invalid_message": "Dieser Abmeldelink ist ungültig oder wurde bereits verwendet. Für Änderungen an Ihren E-Mail-Benachrichtigungen von {forumTitle} überprüfen Sie bitte Ihre Einstellungen ({settingsLink})."
             },
             "offline": {
-                "text": "",
-                "title": ""
+                "text": "{forum} ist derzeit nicht erreichbar. Bitte überprüfe deine Internetverbindung: Die Seite wird automatisch neu geladen, sobald die Verbindung wiederhergestellt ist.",
+                "title": "Keine Verbindung"
             }
         },
         "api": {
@@ -1323,9 +1323,9 @@
                 "must_not_be_array_message": "Der {filter} Filter darf kein Array sein.",
                 "must_not_be_multidimensional_array_message": "Der {filter} Filter darf kein mehrdimensionales Array sein."
             },
-            "app_icon_too_small_message": "",
-            "image_set_by_code_message": "",
-            "image_set_by_theme_message": ""
+            "app_icon_too_small_message": "Das App-Symbol muss mindestens {size} Pixel breit oder hoch sein, damit es auf dem Startbildschirm scharf dargestellt wird.",
+            "image_set_by_code_message": "Dieses Bild ist im Code des Forums fest vorgegeben, daher kann es hier nicht geändert werden.",
+            "image_set_by_theme_message": "Dieses Bild wird durch die Erweiterung {extension} festgelegt und kann daher hier nicht geändert werden."
         },
         "email": {
             "greeting": "Hallo {displayName},",
@@ -1440,9 +1440,9 @@
             "view": "Anzeigen",
             "write_a_reply": "Eine Antwort schreiben…",
             "you": "Sie",
-            "icon_image": "",
-            "icon_image_text": "",
-            "icon_image_animated_webp_text": ""
+            "icon_image": "Symbol-Bild",
+            "icon_image_text": "Ein Bild, das anstelle des Symbols angezeigt werden soll. Das Symbol wird weiterhin verwendet, wenn ein Bild nicht angezeigt werden kann. PNG, JPEG, GIF, WebP oder BMP; animierte Bilder behalten ihr erstes Bild bei.",
+            "icon_image_animated_webp_text": "Animierte WebP-Dateien benötigen den Imagick-Bildtreiber."
         },
         "group": {
             "admin": "Administrator",
