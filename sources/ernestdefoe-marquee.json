@@ -42,6 +42,8 @@
             },
             "backdrop_color_label": "Card color without a background image",
             "backdrop_color_help": "Used by any card that has no background image. Leave it empty to use the forum's banner color, as the welcome banner does.",
+            "image_backdrop_color_label": "Card color behind a background image",
+            "image_backdrop_color_help": "Shown below and beside a card's background image. Leave it empty for the usual near-black. Light colors are darkened so the card's text stays readable.",
             "backdrop_tag_color_label": "Use the discussion's tag color when no card color is set",
             "backdrop_tag_color_help": "As Flarum's own discussion header does. A discussion whose tags have no color uses the banner color.",
             "tags_label": "Which tags use which source",
