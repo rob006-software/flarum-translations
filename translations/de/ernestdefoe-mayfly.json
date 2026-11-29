@@ -1,53 +1,53 @@
 {
     "ernestdefoe-mayfly": {
         "lib": {
-            "off": "",
+            "off": "Aus",
             "duration": {
-                "300": "",
-                "3600": "",
-                "86400": "",
-                "604800": "",
-                "2419200": ""
+                "300": "5 Minuten",
+                "3600": "1 Stunde",
+                "86400": "1 Tag",
+                "604800": "1 Woche",
+                "2419200": "4 Wochen"
             }
         },
         "forum": {
             "banner": {
-                "sent": "",
-                "read": "",
+                "sent": "Nachrichten verschwinden {duration} nachdem sie gesendet wurden.",
+                "read": "Nachrichten verschwinden {duration} nachdem sie gelesen wurden.",
                 "forced": "",
-                "change_button": ""
+                "change_button": "Ändern"
             },
             "controls": {
-                "timer_button": ""
+                "timer_button": "Verschwindende Nachrichten"
             },
             "timer_modal": {
-                "title": "",
+                "title": "Verschwindende Nachrichten",
                 "intro": "",
-                "duration_label": "",
-                "mode_label": "",
-                "mode_sent": "",
+                "duration_label": "Nachrichten löschen",
+                "mode_label": "Herunterzählen ab",
+                "mode_sent": "Versand",
                 "mode_sent_help": "",
-                "mode_read": "",
+                "mode_read": "Lesen",
                 "mode_read_help": "",
                 "honesty": "",
-                "save_button": ""
+                "save_button": "Speichern"
             },
             "chip": {
                 "starts_when_read": "",
-                "label": "",
-                "days": "",
-                "hours": "",
-                "minutes": ""
+                "label": "Verschwindet in {time}",
+                "days": "{count} d",
+                "hours": "{count} h",
+                "minutes": "{count} m"
             },
             "event": {
                 "on_sent": "",
                 "on_read": "",
                 "off": "",
-                "someone": ""
+                "someone": "Jemand"
             },
             "dialog_list": {
-                "no_messages": "",
-                "disappeared": "",
+                "no_messages": "Keine Nachrichten",
+                "disappeared": "Nachricht verschwunden",
                 "timed_label": ""
             }
         },
@@ -64,7 +64,7 @@
                 "set_timer_label": ""
             },
             "settings": {
-                "enabled_label": "",
+                "enabled_label": "Verschwindende Nachrichten",
                 "enabled_help": "",
                 "default_label": "",
                 "default_help": "",
