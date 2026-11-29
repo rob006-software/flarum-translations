@@ -2,7 +2,7 @@
     "flarum-mcp": {
         "admin": {
             "page": {
-                "access_destructive": "",
+                "access_destructive": "Schreibzugriff, destruktiv",
                 "access_read": "Lesen",
                 "access_write": "Schreiben",
                 "capabilities_failed": "Die Liste konnte nicht geladen werden.",
@@ -14,31 +14,31 @@
                 "column_kind": "Art",
                 "column_name": "Name",
                 "column_source": "Hinzugefügt von",
-                "copied": "",
+                "copied": "In die Zwischenablage kopiert.",
                 "copy_button": "Kopieren",
-                "copy_failed": "",
+                "copy_failed": "Konnte nicht in die Zwischenablage kopieren.",
                 "kind_prompt": "Prompt",
-                "kind_resource": "",
-                "kind_template": "",
-                "kind_tool": "",
-                "metadata_url_label": "",
+                "kind_resource": "Ressource",
+                "kind_template": "Ressourcenvorlage",
+                "kind_tool": "Werkzeug",
+                "metadata_url_label": "Ressourcen-Metadaten-URL",
                 "server_url_label": "Server-URL",
                 "sub_path_apache": "",
                 "sub_path_nginx": "",
                 "sub_path_warning": "",
                 "token_steps": "",
-                "token_title": "",
+                "token_title": "Cursor und andere Clients",
                 "vscode_steps": "",
                 "vscode_title": "VS Code"
             },
             "permissions": {
                 "heading": "MCP",
-                "use_label": ""
+                "use_label": "KI-Assistenten verbinden (MCP)"
             },
             "sections": {
                 "capabilities": {
                     "description": "",
-                    "label": ""
+                    "label": "Worauf Assistenten zugreifen dürfen"
                 },
                 "connect": {
                     "description": "",
@@ -55,12 +55,12 @@
             }
         },
         "api": {
-            "fields_not_writable": "",
-            "forbidden": "",
+            "fields_not_writable": "{fields} von {type} dürfen nicht mittels MCP geändert werden.",
+            "forbidden": "Du hast keine Berechtigung dazu.",
             "forbidden_description": "",
-            "invalid": "",
+            "invalid": "Die Anfrage war ungültig.",
             "invalid_token": "",
-            "not_exposed": "",
+            "not_exposed": "{operation} auf {type} ist mittels MCP nicht verfügbar.",
             "not_found": "Nicht gefunden.",
             "requires_read_scope": "",
             "requires_sign_in": "",
