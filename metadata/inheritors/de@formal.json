@@ -16464,6 +16464,7 @@
         "flarum-mcp": {
             "admin": {
                 "page": {
+                    "access_destructive": "d93242013dc371a4fe0ce189258621a6 d93242013dc371a4fe0ce189258621a6",
                     "access_read": "76d71aeea31a66bd4c0b013af27acac3 76d71aeea31a66bd4c0b013af27acac3",
                     "access_write": "081059e6885642fddeda7acb1b66d04f 081059e6885642fddeda7acb1b66d04f",
                     "capabilities_failed": "c85741c7e77337076ac26c46a493b201 c85741c7e77337076ac26c46a493b201",
@@ -16473,15 +16474,26 @@
                     "column_kind": "978d7d6bde930f0fa9615627a15b2fc1 978d7d6bde930f0fa9615627a15b2fc1",
                     "column_name": "49ee3087348e8d44e1feda1917443987 49ee3087348e8d44e1feda1917443987",
                     "column_source": "f319d57c11c65437e8d9c1f37ec66304 f319d57c11c65437e8d9c1f37ec66304",
+                    "copied": "e5e26b7685dfad710718e1f10da97179 e5e26b7685dfad710718e1f10da97179",
                     "copy_button": "668b1e13ff6bf731158f233dfb31671a 668b1e13ff6bf731158f233dfb31671a",
+                    "copy_failed": "ec292edd759a0f20aa68b9b667a841c6 ec292edd759a0f20aa68b9b667a841c6",
                     "kind_prompt": "45d74bdb9de5d4f07a7b7eefac42610a 45d74bdb9de5d4f07a7b7eefac42610a",
+                    "kind_resource": "4b5f9d3e8637b7e616d48802c8cf57ad 4b5f9d3e8637b7e616d48802c8cf57ad",
+                    "kind_template": "b4b2ff6b1e62be42c0d6d76b5d8419b9 b4b2ff6b1e62be42c0d6d76b5d8419b9",
+                    "kind_tool": "40c5739f52c0979d08efafbca170a774 40c5739f52c0979d08efafbca170a774",
+                    "metadata_url_label": "1dfe54d5282a78a4577b2f43f20ebf1e 1dfe54d5282a78a4577b2f43f20ebf1e",
                     "server_url_label": "a8fc9c34df737bb9cfd59696f0e1b3ec a8fc9c34df737bb9cfd59696f0e1b3ec",
+                    "token_title": "f7bd8f5c352a9231ad02e87efd90b415 f7bd8f5c352a9231ad02e87efd90b415",
                     "vscode_title": "c24404d3a313fd7324cd5bb9c3f04049 c24404d3a313fd7324cd5bb9c3f04049"
                 },
                 "permissions": {
-                    "heading": "aaad5def9c9014028bbdba28e341feb7 aaad5def9c9014028bbdba28e341feb7"
+                    "heading": "aaad5def9c9014028bbdba28e341feb7 aaad5def9c9014028bbdba28e341feb7",
+                    "use_label": "ee09dad010caa5a1d68a81f628cca0c0 ee09dad010caa5a1d68a81f628cca0c0"
                 },
                 "sections": {
+                    "capabilities": {
+                        "label": "10150655ec972f3dd6404dfa2bfa5b35 10150655ec972f3dd6404dfa2bfa5b35"
+                    },
                     "server": {
                         "label": "9aa1b03934893d7134a660af4204f2a9 9aa1b03934893d7134a660af4204f2a9"
                     }
@@ -16492,6 +16504,10 @@
                 }
             },
             "api": {
+                "fields_not_writable": "85ca98b3de773f9de24d60b3c25c34dc 85ca98b3de773f9de24d60b3c25c34dc",
+                "forbidden": "e8b94bdb00ce37c375a0c98e0b694bf5 e8b94bdb00ce37c375a0c98e0b694bf5",
+                "invalid": "59d43557f8313d725c1897445bf766df 59d43557f8313d725c1897445bf766df",
+                "not_exposed": "b00ab73ede1b7f607fd1d1dac1c749d1 b00ab73ede1b7f607fd1d1dac1c749d1",
                 "not_found": "3649aa2a6c4fa171e59137897890fd1c 3649aa2a6c4fa171e59137897890fd1c"
             }
         }
