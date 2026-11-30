@@ -42,7 +42,7 @@
                     "monitor_window_held_only": "With all users monitored, the two limits below only decide which accounts the email domain hold applies to.",
                     "detectors_heading": "Detection Methods",
                     "detect_phones_label": "Detect phone numbers",
-                    "detect_phones_help": "Flag content containing phone numbers in international format.",
+                    "detect_phones_help": "Flag content containing phone numbers in international format, such as +62 815 9933 929, or written without the + shortly after a word such as WhatsApp or \"call me\".\n",
                     "detect_local_phones_label": "Also detect phone numbers in local format",
                     "detect_local_phones_help": "Also count numbers written without a country code, starting with 0, such as 0811-2506-6288 or 020 7946 0958. Turn this on if spam on your forum gives local numbers. They are harder to tell apart from dates and reference numbers than international ones, so expect the odd ordinary post to be flagged. Needs phone number detection on.\n",
                     "detect_emails_label": "Detect email addresses",
