@@ -17,9 +17,9 @@
             "no_questions": "Dieses Quiz hat noch keine Fragen.",
             "slow_down": "Das ist ziemlich viel in so kurzer Zeit. Warte ein paar Minuten und versuche es dann erneut.",
             "busy": "",
-            "course": "",
+            "course": "Du kannst ein Quiz nur auf Kurse beschränken, die du selbst lehrst.",
             "assessment_title": "",
-            "assessment_empty": "",
+            "assessment_empty": "Füge vor der Veröffentlichung mindestens ein Quiz hinzu.",
             "assessment_too_many": "",
             "assessment_quiz": ""
         },
@@ -45,7 +45,7 @@
                 "create": "Neues Quiz schreiben"
             },
             "facts": {
-                "course_only": "",
+                "course_only": "Nur für Kursteilnehmer",
                 "questions": "{count, plural, one {# Frage} other {# Fragen}}",
                 "pass_mark": "Mindestpunktzahl zum Bestehen: {mark} %",
                 "attempts": "{count, plural, one {# Versuch} other {# Versuche}}",
@@ -82,52 +82,52 @@
             },
             "assessment": {
                 "missing": "",
-                "count": "",
+                "count": "{count, plural, one {# Quiz} other {# Quiz}}",
                 "pass_mark": "",
                 "progress": "",
-                "standing": "",
-                "complete": "",
+                "standing": "{percent} · {done} von {total} abgeschlossen",
+                "complete": "Fertig!",
                 "in_progress": "",
-                "not_started": "",
-                "log_in": "",
+                "not_started": "Noch nicht begonnen",
+                "log_in": "Anmelden, um deinen Fortschritt zu sehen.",
                 "weighted_note": "",
                 "locked": "",
-                "optional": "",
+                "optional": "Optional",
                 "weight": "",
                 "not_taken": "",
-                "open": "",
+                "open": "Offen",
                 "edit": "",
-                "delete": "",
+                "delete": "Löschen",
                 "delete_confirm": ""
             },
             "assessment_editor": {
-                "new_title": "",
-                "edit_title": "",
-                "title": "",
-                "description": "",
-                "quizzes": "",
+                "new_title": "Neue Bewertung",
+                "edit_title": "Bewertung bearbeiten",
+                "title": "Titel",
+                "description": "Beschreibung",
+                "quizzes": "Quiz ({count})",
                 "quizzes_help": "",
-                "add": "",
+                "add": "Quiz hinzufügen…",
                 "all_added": "",
                 "no_quizzes": "",
-                "quiz_number": "",
-                "weight": "",
-                "required": "",
-                "up": "",
-                "down": "",
-                "remove": "",
-                "settings": "",
+                "quiz_number": "Quiz {id}",
+                "weight": "Gewichtung",
+                "required": "Erforderlich",
+                "up": "Nach oben",
+                "down": "Nach unten",
+                "remove": "Entfernen",
+                "settings": "Einstellungen",
                 "pass_mark": "",
                 "pass_mark_help": "",
-                "weighting": "",
+                "weighting": "Gesamtergebnis",
                 "weighting_equal": "",
                 "weighting_weighted": "",
-                "save_draft": "",
-                "unpublish": "",
-                "publish": "",
-                "save": "",
-                "saved": "",
-                "published": "",
+                "save_draft": "Entwurf speichern",
+                "unpublish": "Zurück zum Entwurf",
+                "publish": "Veröffentlichen",
+                "save": "Speichern",
+                "saved": "Gespeichert.",
+                "published": "Veröffentlicht.",
                 "save_failed": ""
             },
             "quiz": {
@@ -184,7 +184,7 @@
                 "wrong": "Falsch",
                 "you_typed": "Du hast eingegeben:",
                 "no_answer": "(Keine Antwort)",
-                "accepted": "",
+                "accepted": "Angenommen:",
                 "your_answer": "Deine Antwort",
                 "key_hidden": ""
             },
@@ -199,16 +199,16 @@
                 "empty": "",
                 "off": "Dieses Quiz hat keine Rangliste.",
                 "you_quiz": "Du: #{rank} mit {score}",
-                "you_overall": ""
+                "you_overall": "Du: #{rank}, {count, plural, one {# Quiz bestanden} other {# Quiz bestanden}}"
             },
             "results": {
                 "questions": "",
-                "asked": "",
+                "asked": "{count, plural, one {Einmal gefragt} other {# Mal gefragt}}",
                 "attempts": "Versuche",
                 "none": "Bisher hat noch niemand das Quiz abgeschlossen.",
                 "more": "Mehr laden",
                 "practice": "",
-                "expired": "",
+                "expired": "Zeit abgelaufen",
                 "deleted_user": "Ein gelöschtes Mitglied",
                 "reset": "",
                 "reset_confirm": ""
@@ -271,7 +271,7 @@
                 "leaderboard": "Rangliste",
                 "reveal": "",
                 "reveals": {
-                    "score": "",
+                    "score": "Nur die Punktwertung",
                     "mistakes": "",
                     "answers": "",
                     "answers_always": ""
@@ -306,26 +306,26 @@
                 "name": "",
                 "title": "",
                 "heading": "",
-                "show": "",
+                "show": "Anzeigen",
                 "show_leaderboard": "",
-                "show_latest": "",
-                "limit": "",
-                "all": ""
+                "show_latest": "Neueste Quiz",
+                "limit": "Wie viele",
+                "all": "Alle Quiz"
             }
         },
         "admin": {
             "widgets": {
-                "quizzes": ""
+                "quizzes": "Quiz"
             },
             "permissions": {
-                "view": "",
-                "take": "",
-                "create": "",
+                "view": "Quiz ansehen",
+                "take": "An Quiz teilnehmen",
+                "create": "Quiz erstellen",
                 "manage": "",
                 "reward": ""
             },
             "settings": {
-                "show_nav": "",
+                "show_nav": "„Quiz“ in der Seitenleiste anzeigen",
                 "show_nav_help": "",
                 "editors_count": "",
                 "editors_count_help": ""
@@ -343,7 +343,7 @@
                     "passed": {
                         "title": "",
                         "description": "",
-                        "button": ""
+                        "button": "Quiz finden"
                     }
                 }
             }
