@@ -985,7 +985,7 @@
                 "hide": "Willkommensnachricht ausblenden"
             },
             "user_email_bounced": {
-                "alert_message": "Die E-Mail an {email} wurde zurückgesendet oder als Spam gemeldet. Bitte überprüfe deine E-Mail-Adresse oder wende dich an einen Administrator.",
+                "alert_message": "Die E-Mail an {email} war ein Rückläufer oder wurde als Spam gemeldet. Bitte überprüfe deine E-Mail-Adresse oder wende dich an einen Administrator.",
                 "update_button": "E-Mail aktualisieren"
             }
         },
@@ -1082,7 +1082,7 @@
                         "hint": "Singular- oder Plural-Gruppennamen"
                     },
                     "bounced": {
-                        "key": ""
+                        "key": "rückläufer"
                     }
                 }
             },
@@ -1344,8 +1344,8 @@
                     "unsubscribe_text_plain": "Wenn du diese Art von Benachrichtigungen nicht mehr erhalten möchtest, kannst du dich hier abmelden: {unsubscribeLink}",
                     "settings_text": "Verwalten Sie Ihre Benachrichtigungseinstellungen [hier]({settingsLink}).",
                     "settings_text_plain": "Verwalten Sie Ihre Benachrichtigungseinstellungen hier: {settingsLink}",
-                    "main_text_generic": "",
-                    "main_text_generic_plain": ""
+                    "main_text_generic": "Diese E-Mail wurde an {email} gesendet, da für dein Konto auf [{forumTitle}]({forumUrl}) E-Mail-Benachrichtigungen aktiviert sind.",
+                    "main_text_generic_plain": "Diese E-Mail wurde an {email} gesendet, da für dein Konto auf {forumTitle} E-Mail-Benachrichtigungen aktiviert sind."
                 }
             },
             "activate_account": {
