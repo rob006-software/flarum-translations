@@ -68,7 +68,7 @@
                         "alpha": "Alpha",
                         "dev": "Entwickler"
                     },
-                    "stat": "",
+                    "stat": "niedrigste akzeptierte Version",
                     "recommended": "empfohlen",
                     "prefer_stable": "Stabile Version bevorzugen, sofern eine verfügbar ist",
                     "prefer_stable_help": "Wenn für eine Erweiterung sowohl eine Beta- als auch eine fertige Version verfügbar ist, die funktionieren würde, solltest du die fertige Version wählen.",
@@ -112,7 +112,7 @@
                     "type_help": {
                         "vcs": "GitHub, GitLab, Bitbucket oder einem beliebigen Git-Host",
                         "composer": "Private Packagist oder ein bezahlter Marktplatz",
-                        "path": ""
+                        "path": "Ein lokaler Checkout, zu Entwicklungszwecken"
                     },
                     "placeholders": {
                         "vcs": "https://github.com/du/deine-erweiterung",
@@ -156,7 +156,7 @@
                 "version_unknown": "unbekannte Version",
                 "library": "Composer-Paket",
                 "library_why": "Eine Bibliothek, die dieses Forum in seiner eigenen composer.json-Datei benötigt. Du verfügst über keine Einstellungsseite, und der Extension Manager bietet nie an, sie zu entfernen.",
-                "path_install": "",
+                "path_install": "lokaler Checkout",
                 "path_install_why": "Diese Erweiterung ist ein symbolischer Link zu einem Verzeichnis auf diesem Server, es handelt sich also wahrscheinlich um eine Erweiterung, an der du gerade arbeitest. Der Extension Manager wird sie nicht ersetzen – aktualisiere sie stattdessen mittels Git.",
                 "open_settings": "Einstellungen von {name} öffnen",
                 "learn_more": "Mehr erfahren"
@@ -281,7 +281,7 @@
                     "new_version": "{version} (neu)",
                     "removed_version": "{version} (entfernt)",
                     "nothing": "Nichts wurde geändert",
-                    "migrations": ""
+                    "migrations": "Datenbank geändert ({count, plural, one {# Änderung} other {# Änderungen}})."
                 },
                 "settings": {
                     "title": "Optionen und Warteschlange",
@@ -327,13 +327,13 @@
                     "title": "{count, plural, one {# Paket hat} other {# Pakete haben}} eine neuere Version",
                     "details": "",
                     "more": "und {count} weitere",
-                    "open": "",
+                    "open": "Näher ansehen",
                     "dismiss": "Nicht jetzt"
                 },
                 "core": {
                     "loading": "Flarum wird geprüft…",
                     "running": "Dieses Forum verwendet Flarum {version}.",
-                    "current": "",
+                    "current": "Keine neuere Flarum-Version seit der letzten Überprüfung veröffentlicht.",
                     "update_to": "Flarum auf {version} aktualisieren",
                     "confirm": "",
                     "preflight": "",
@@ -551,7 +551,7 @@
                 "health_no_address": "",
                 "health_not_checked": "",
                 "health_ok_after": "Die Website antwortet nach der Aktualisierung normal.",
-                "health_ok_before": "",
+                "health_ok_before": "Die Webseite antwortet vor dem Beginn.",
                 "health_still_down": "",
                 "limit_joiner": "und ",
                 "limit_memory": "",
@@ -665,8 +665,8 @@
                 "no_response": "keine Antwort"
             },
             "capability": {
-                "disk_free": "",
-                "disk_unknown": "",
+                "disk_free": "Speicherplatz: {gb} GB frei",
+                "disk_unknown": "Speicherplatz: unbekannt",
                 "disk_why": "",
                 "memory": "Speicher: {memory}",
                 "memory_full": "",
