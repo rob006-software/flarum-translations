@@ -1252,7 +1252,7 @@ return [
 		],
 	],
 	'sonsuzus-engagement-money' => [
-		'tag' => 'https://raw.githubusercontent.com/sonsuzus/flarum-ext-engagement-money/v2.0.1/locale/en.yml',
+		'tag' => 'https://raw.githubusercontent.com/sonsuzus/flarum-ext-engagement-money/v2.0.2/locale/en.yml',
 		'__builtInLanguages' => ['tr'],
 	],
 	'stezkoy-ai-openreply' => [
