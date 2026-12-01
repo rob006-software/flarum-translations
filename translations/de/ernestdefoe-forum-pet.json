@@ -105,12 +105,12 @@
             },
             "already": {
                 "feed": "Du hast {pet} heute bereits gefüttert. Schau morgen noch einmal vorbei!",
-                "play": ""
+                "play": "Du hast heute bereits mit {pet} gespielt. Schau morgen noch einmal vorbei!"
             },
             "evolved": {
-                "baby": "",
-                "adult": "",
-                "special": ""
+                "baby": "Knack! {pet} ist geschlüpft, und du warst dabei, {member}!",
+                "adult": "Schau dir das an! {pet} ist groß geworden – dank dir und allen anderen, {member}!",
+                "special": "Wow! {pet} hat seine Spezialform erreicht! Das hast du geschafft, {member}!"
             },
             "grow": {
                 "to_baby": "Bis es schlüpft",
@@ -133,9 +133,9 @@
                 "dismiss": "Verwerfen"
             },
             "error": {
-                "feed": "",
-                "play": "",
-                "not_allowed": "",
+                "feed": "{pet} konnte gerade nicht gefüttert werden. Versuche es in einem Moment erneut.",
+                "play": "{pet} konnte gerade nicht spielen. Versuche es in einem Moment erneut.",
+                "not_allowed": "Du kannst {pet} gerade weder füttern noch mit ihm spielen.",
                 "offline": "",
                 "dismiss": "Verwerfen"
             },
