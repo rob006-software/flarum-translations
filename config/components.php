@@ -454,7 +454,7 @@ return [
 		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/onramp/1.0.4/locale/en.yml',
 	],
 	'ernestdefoe-opensearch' => [
-		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/opensearch/v1.0.5/locale/en.yml',
+		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/opensearch/v1.0.6/locale/en.yml',
 	],
 	'ernestdefoe-panels' => [
 		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/panels/1.0.0/locale/en.yml',
