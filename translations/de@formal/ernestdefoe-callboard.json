@@ -1,110 +1,110 @@
 {
     "ernestdefoe-callboard": {
         "forum": {
-            "nav": "",
+            "nav": "Pinnwand",
             "board": {
-                "title": "",
-                "subtitle": "",
-                "new": "",
-                "mine": "",
-                "empty": "",
-                "empty_filtered": "",
-                "more": ""
+                "title": "Pinnwand",
+                "subtitle": "Finde Leute, mit denen du etwas aufbauen kannst, oder biete selber etwas an.",
+                "new": "Neuer Beitrag",
+                "mine": "Meine Beiträge",
+                "empty": "Noch wurde nichts angeheftet. Sei der Erste, der einen Aufruf startet.",
+                "empty_filtered": "Keine Beiträge entsprechen diesen Filtern.",
+                "more": "Mehr laden"
             },
             "type": {
-                "looking": "",
-                "offering": "",
-                "specialist": "",
-                "project": ""
+                "looking": "Suche Mitstreiter",
+                "offering": "Biete meine Hilfe an",
+                "specialist": "Suche einen Spezialisten",
+                "project": "Projektmöglichkeit"
             },
             "type_short": {
-                "looking": "",
-                "offering": "",
-                "specialist": "",
-                "project": ""
+                "looking": "Suche",
+                "offering": "Biete",
+                "specialist": "Spezialist",
+                "project": "Projekt"
             },
             "compensation": {
-                "paid": "",
-                "volunteer": ""
+                "paid": "Bezahlt",
+                "volunteer": "Freiwillig"
             },
             "state": {
-                "open": "",
+                "open": "Offen",
                 "discussing": "",
-                "filled": "",
-                "closed": "",
-                "expired": "",
-                "hidden": ""
+                "filled": "Besetzt",
+                "closed": "Geschlossen",
+                "expired": "Beendet",
+                "hidden": "Ausgeblendet"
             },
             "colors": {
-                "yellow": "",
-                "green": "",
-                "blue": "",
-                "pink": "",
-                "lavender": ""
+                "yellow": "Gelb",
+                "green": "Grün",
+                "blue": "Blau",
+                "pink": "Pink",
+                "lavender": "Flieder"
             },
             "note": {
-                "interested": "",
+                "interested": "{count, plural, one {# Interessent} other {# Interessierte}}",
                 "ends_in": "",
                 "garage": ""
             },
             "filters": {
-                "all": "",
-                "search": "",
-                "button": "",
-                "title": "",
-                "skills": "",
-                "skills_placeholder": "",
-                "pay": "",
-                "any_pay": "",
-                "any": "",
-                "state": "",
-                "sort": "",
-                "clear": "",
-                "done": "",
+                "all": "Alle",
+                "search": "Beiträge durchsuchen",
+                "button": "Filter",
+                "title": "Filter",
+                "skills": "Fähigkeiten",
+                "skills_placeholder": "Nach Fähigkeit filtern",
+                "pay": "Bezahlt oder freiwillig",
+                "any_pay": "Bezahlt oder freiwillig",
+                "any": "Beliebig",
+                "state": "Status",
+                "sort": "Sortieren",
+                "clear": "Löschen",
+                "done": "Fertig",
                 "states": {
                     "active": "",
-                    "open": "",
+                    "open": "Offen",
                     "discussing": "",
-                    "filled": "",
-                    "closed": "",
-                    "expired": "",
+                    "filled": "Besetzt",
+                    "closed": "Geschlossen",
+                    "expired": "Beendet",
                     "ended": ""
                 },
                 "sorts": {
-                    "newest": "",
-                    "ending": "",
+                    "newest": "Neueste",
+                    "ending": "Bald endend",
                     "interest": "",
-                    "activity": ""
+                    "activity": "Kürzlich aktualisiert"
                 }
             },
             "skills": {
-                "placeholder": "",
-                "remove": ""
+                "placeholder": "Fähigkeit hinzufügen",
+                "remove": "{name} entfernen"
             },
             "form": {
-                "new_title": "",
-                "edit_title": "",
-                "title": "",
-                "summary": "",
-                "type": "",
-                "pay": "",
-                "pay_none": "",
-                "skills": "",
-                "details": "",
+                "new_title": "Neuer Beitrag",
+                "edit_title": "Beitrag bearbeiten",
+                "title": "Titel",
+                "summary": "Kurzbeschreibung",
+                "type": "Art",
+                "pay": "Bezahlt oder freiwillig",
+                "pay_none": "Nicht angegeben",
+                "skills": "Fähigkeiten",
+                "details": "Details",
                 "details_placeholder": "",
-                "ends": "",
+                "ends": "Endet",
                 "ends_keep": "",
                 "ends_keep_none": "",
-                "ends_days": "",
-                "ends_never": "",
-                "color": "",
+                "ends_days": "{count, plural, one {In # Tag} other {In # Tagen}}",
+                "ends_never": "Kein Enddatum",
+                "color": "Zettelfarbe",
                 "discussion": "",
                 "discussion_always": "",
                 "submit": "",
-                "save": ""
+                "save": "Änderungen speichern"
             },
             "interest": {
-                "title": "",
+                "title": "Ich bin interessiert",
                 "intro": "",
                 "skill": "",
                 "skill_none": "",
