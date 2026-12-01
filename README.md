@@ -942,6 +942,7 @@ Missing extension? Read [this](https://github.com/rob006-software/flarum-transla
 | [`acpl-lscache`](https://weblate.rob006.net/projects/flarum2/acpl-lscache) | [`acpl/flarum-lscache`](https://github.com/android-com-pl/flarum-lscache) |
 | [`acpl-mobile-tab`](https://weblate.rob006.net/projects/flarum2/acpl-mobile-tab) | [`acpl/mobile-tab`](https://github.com/android-com-pl/mobile-tab) |
 | [`acpl-my-tags`](https://weblate.rob006.net/projects/flarum2/acpl-my-tags) | [`acpl/my-tags`](https://github.com/android-com-pl/my-tags) |
+| [`andrexdd-read-time`](https://weblate.rob006.net/projects/flarum2/andrexdd-read-time) | [`andrexdd/read-time`](https://github.com/andrexdd/flarum-read-time) |
 | [`anto0102-mailguard`](https://weblate.rob006.net/projects/flarum2/anto0102-mailguard) | [`anto0102/mailguard`](https://github.com/anto0102/MailGuard) |
 | [`antoinefr-money`](https://weblate.rob006.net/projects/flarum2/antoinefr-money) | [`antoinefr/flarum-ext-money`](https://github.com/AntoineFr/flarum-ext-money) |
 | [`asyntai-chatbot`](https://weblate.rob006.net/projects/flarum2/asyntai-chatbot) | [`asyntai/flarum-chatbot`](https://github.com/asyntai/flarum-chatbot) |
