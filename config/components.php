@@ -32,7 +32,7 @@ return [
 		'beta' => 'https://raw.githubusercontent.com/android-com-pl/my-tags/2.0.0-beta.3/locale/en.yml',
 	],
 	'andrexdd-read-time' => [
-		'tag' => 'https://raw.githubusercontent.com/andrexdd/flarum-read-time/v1.0.1/locale/en.yml',
+		'tag' => 'https://raw.githubusercontent.com/andrexdd/flarum-read-time/v1.0.2/locale/en.yml',
 	],
 	'anto0102-mailguard' => [
 		'tag' => 'https://raw.githubusercontent.com/anto0102/MailGuard/v2.0.7/locale/en.yml',
