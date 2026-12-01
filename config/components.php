@@ -578,7 +578,7 @@ return [
 		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/syllabus/1.6.3/locale/en.yml',
 	],
 	'ernestdefoe-testimonials' => [
-		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/testimonials/1.2.1/locale/en.yml',
+		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/testimonials/1.2.2/locale/en.yml',
 	],
 	'ernestdefoe-theme-toggle' => [
 		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/theme-toggle/3.0.13/locale/en.yml',
