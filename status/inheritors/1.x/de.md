@@ -2,8 +2,8 @@
 
 Translations for German (`de`) are inherited from Flarum 1.x, but they can be adjusted
 independently after inheritance. This page lists all strings which have the same source string on both
-sides, but do not match between them: **2** are translated differently and **7** are
-translated only in `de`. Altogether they cover **3** components.
+sides, but do not match between them: **4** are translated differently and **7** are
+translated only in `de`. Altogether they cover **4** components.
 
 <!-- {% raw %} -->
 
@@ -14,6 +14,7 @@ translated only in `de`. Altogether they cover **3** components.
 | --- | --- | --- |
 | `core` | [1](#core) | 0 |
 | `flarum-extension-manager` | [1](#flarum-extension-manager) | 0 |
+| `fof-upload` | [2](#fof-upload) | 0 |
 | `forumfortress-flarum` | 0 | [7](#forumfortress-flarum-missing) |
 
 
@@ -48,6 +49,31 @@ Wähle den Treiber, welcher die Foren-URLs mit einem <del>"Slug"</del><ins>„Sl
 ```
 
 <del>Installiere eine neue</del><ins>Neue</ins> Erweiterung<ins> installieren</ins>
+
+
+### `fof-upload`
+
+#### [`fof-upload.lib.file_list.hide_shared_file.btn_a11y_label_hide`](https://weblate.rob006.net/translate/flarum2/fof-upload/de/?q=context%3A%3D%22fof-upload.lib.file_list.hide_shared_file.btn_a11y_label_hide%22)
+
+> Make "{fileName}" private (no public URL)
+
+```diff
+-Mach „{fileName}“ privat (keine öffentliche URL)
++„{fileName}“ privat stellen (keine öffentliche URL)
+```
+
+<del>Mach </del>„{fileName}“ privat<ins> stellen</ins> (keine öffentliche URL)
+
+#### [`fof-upload.lib.file_list.hide_shared_file.btn_a11y_label_show`](https://weblate.rob006.net/translate/flarum2/fof-upload/de/?q=context%3A%3D%22fof-upload.lib.file_list.hide_shared_file.btn_a11y_label_show%22)
+
+> Make "{fileName}" public (with public URL)
+
+```diff
+-Mach „{fileName}“ öffentlich (mit öffentlicher URL)
++„{fileName}“ öffentlich stellen (mit öffentlicher URL)
+```
+
+<del>Mach </del>„{fileName}“ öffentlich<ins> stellen</ins> (mit öffentlicher URL)
 
 
 ## Missing translations
