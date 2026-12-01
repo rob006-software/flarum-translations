@@ -210,7 +210,7 @@ return [
 		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/aurora/3.0.5/resources/locale/en.yml',
 	],
 	'ernestdefoe-backdrop' => [
-		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/backdrop/1.0.1/locale/en.yml',
+		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/backdrop/1.0.2/locale/en.yml',
 	],
 	'ernestdefoe-bingo' => [
 		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/bingo/1.0.0/locale/en.yml',
