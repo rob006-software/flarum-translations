@@ -13,7 +13,7 @@
                 "delete_tag_button": "Kustuta silt",
                 "default_sort_label": "Vaikimisi sorteerimine",
                 "default_sort_none": "Kasuta foorumi vaikeväärtust",
-                "default_sort_text": "",
+                "default_sort_text": "Kuidas selle sildi vestlusi sorteeritakse, kui tuleb keegi, kes pole valinud mingit muud sorteerimise alust.",
                 "default_sort_unavailable": "{sort} (pole enam saadaval)",
                 "delete_tag_confirmation": "Oled kindel, et soovid seda silti kustutada? Selle sildiga vestlusi ei kustutata.",
                 "description_label": "Kirjeldus",
@@ -26,7 +26,7 @@
                 "submit_button": "=> core.ref.save_changes",
                 "title": "Loo uus silt",
                 "icon_image_label": "=> core.ref.icon_image",
-                "icon_image_animated_webp_text": "",
+                "icon_image_animated_webp_text": "=> core.ref.icon_image_animated_webp_text",
                 "icon_image_text": "=> core.ref.icon_image_text"
             },
             "nav": {
@@ -62,7 +62,7 @@
             "sections": {
                 "requirements": {
                     "label": "Sildi nõuded",
-                    "description": ""
+                    "description": "Kui palju silte iga uus vestlus vajab. Liikmed kellel on õigus neist nõuetest mööda minna, saavad postitada sõltumata siltide arvust."
                 }
             },
             "tabs": {
@@ -114,7 +114,7 @@
                 "discussions": {
                     "tag": {
                         "key": "silt",
-                        "hint": ""
+                        "hint": "sildi nimi või komadega eraldatud sildi nimed või \"ilma sildita\""
                     }
                 }
             },
@@ -134,14 +134,14 @@
             "tags": "Sildid"
         },
         "api": {
-            "cannot_change_is_primary_message": ""
+            "cannot_change_is_primary_message": "Silt tehakse peamiseks või teisejärguliseks muutes siltide järjekorda."
         }
     },
     "flarum-audit": {
         "lib": {
             "browser": {
                 "discussion": {
-                    "tagged": ""
+                    "tagged": "Vestluse {discussion} sildid on uuendatud. Vanad sildid: {old_tags}. Uued: {new_tags}"
                 },
                 "tag": {
                     "created": "Lisati silt {tag}",
