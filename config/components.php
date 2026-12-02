@@ -1280,7 +1280,7 @@ return [
 		'tag' => 'https://raw.githubusercontent.com/PeopleInside/flarum-ext-antiflood/2.0.5/locale/en.yml',
 	],
 	'peopleinside-festive-decorations' => [
-		'tag' => 'https://raw.githubusercontent.com/PeopleInside/festive-decorations/1.0.8/locale/en.yml',
+		'tag' => 'https://raw.githubusercontent.com/PeopleInside/festive-decorations/1.0.9/locale/en.yml',
 		'__builtInLanguages' => ['it'],
 	],
 	'peopleinside-fla-powcaptcha' => [
