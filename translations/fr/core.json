@@ -98,42 +98,42 @@
                     "no_other_drivers": "Aucun pilote de recherche n'est encore disponible. Installez une extension de pilote de recherche pour pouvoir le configurer.",
                     "cjk_mode_label": "Optimiser la recherche pour les langues CJK",
                     "cjk_mode_help": "Activez cette option si votre forum est principalement en chinois, en japonais ou en coréen. La recherche par mot de la base de données ne permet pas de trouver des extraits de texte CJK ; c'est pourquoi le système bascule vers une recherche par sous-chaîne qui rend cela possible. Elle est plus lente sur les forums très volumineux, où la configuration d'un analyseur de texte intégral prenant en charge les langues CJK au niveau de la base de données (tel que l'analyseur « ngram » de MySQL/MariaDB) constitue une alternative plus rapide.",
-                    "min_length_label": "",
+                    "min_length_label": "Longueur minimale de recherche",
                     "min_length_help": ""
                 },
                 "title": "Avancé",
                 "sessions": {
-                    "section_label": "",
-                    "lifetime_label": "",
-                    "lifetime_help": "",
-                    "cookie_expires_on_close_label": "",
-                    "cookie_expires_on_close_help": "",
-                    "duration_value_label": "",
-                    "duration_unit_label": "",
-                    "never_expires": "",
-                    "enabled": "",
-                    "disabled": "",
+                    "section_label": "Sessions",
+                    "lifetime_label": "Durée de la session (minutes)",
+                    "lifetime_help": "Durée pendant laquelle une session peut rester inactive avant d'être supprimée. La valeur par défaut est de 120 minutes.",
+                    "cookie_expires_on_close_label": "Mettre fin aux sessions lorsque le navigateur se ferme",
+                    "cookie_expires_on_close_help": "Déconnectez les utilisateurs lorsqu’ils ferment leur navigateur, plutôt que de les laisser connectés jusqu’à l’expiration de leur session. Utile sur les ordinateurs partagés.",
+                    "duration_value_label": "Longueur",
+                    "duration_unit_label": "Unité",
+                    "never_expires": "N’expire jamais",
+                    "enabled": "Activé",
+                    "disabled": "Désactivé",
                     "units": {
-                        "seconds": "",
-                        "minutes": "",
-                        "hours": "",
-                        "days": "",
-                        "weeks": "",
-                        "years": ""
+                        "seconds": "secondes",
+                        "minutes": "minutes",
+                        "hours": "heures",
+                        "days": "jours",
+                        "weeks": "semaines",
+                        "years": "années"
                     },
                     "token_types": {
                         "session": {
-                            "label": "",
-                            "help": ""
+                            "label": "Durée de connexion",
+                            "help": "Combien de temps une personne reste-t-elle connectée après s'être connectée sans avoir choisi l'option « Se souvenir de moi »."
                         },
                         "session_remember": {
-                            "label": "",
-                            "help": ""
+                            "label": "Durée de « Se souvenir de moi »",
+                            "help": "Combien de temps une personne reste-t-elle connectée lorsqu'elle choisit d'être mémorisée ? Cela inclut également la connexion via un autre service, qui est toujours mémorisé."
                         }
                     },
                     "config_override": {
-                        "label": "",
-                        "help": ""
+                        "label": "Configuré dans config.php",
+                        "help": "La durée des sessions est définie dans le fichier config.php et ne peut pas être modifiée ici."
                     }
                 }
             },
