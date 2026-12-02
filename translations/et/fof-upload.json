@@ -53,10 +53,10 @@
             },
             "tabs": {
                 "files": "Failid",
-                "storage": "",
+                "storage": "Säilituskoht",
                 "images": "Pildid",
                 "advanced": "Lisavalikud",
-                "unsaved_changes": "",
+                "unsaved_changes": "Sellel vahekaardil on salvestama muudatusi",
                 "unsaved_hint": "Mõned muudatused on salvestamata."
             },
             "labels": {
@@ -68,7 +68,7 @@
                     "bucket": "Korv",
                     "key": "Ligipääsuvõtme ID",
                     "region": "Regioon",
-                    "secret": "Salasõna",
+                    "secret": "Salajane ligipääsu võti",
                     "title": "S3 salvestusruum",
                     "provider": "Teenusepakkuja",
                     "advanced_title": "Lisavalikud",
@@ -121,13 +121,13 @@
                     "mime_column_permission_help": "",
                     "mime_move_up": "",
                     "mime_move_down": "",
-                    "mime_edit_pattern": "",
-                    "mime_use_simple": "",
+                    "mime_edit_pattern": "Muuda mustrit",
+                    "mime_use_simple": "Kasuta lihtsat redaktorit",
                     "mime_advanced_pattern": "",
-                    "mime_add_subtype": "",
-                    "mime_add_subtype_placeholder": "",
-                    "mime_remove_subtype": "",
-                    "mime_add_prompt": "",
+                    "mime_add_subtype": "Lisa failiforming",
+                    "mime_add_subtype_placeholder": "nt. webp",
+                    "mime_remove_subtype": "Eemalda {subtype}",
+                    "mime_add_prompt": "Lisa faililiigid…",
                     "mime_add_custom": "Kohandatud muster…",
                     "title": "Üldised eelistused",
                     "php_ini_values": "Sinu <code>php.ini</code> väärtused on <code>post_max_size={post}</code> ja <code>upload_max_filesize={upload}</code>. Veendu, et siin määratud suurused oleksid väiksemad, kui need suurused või siis kohanda neid seadeid vastavalt oma vajadustele. Kui kasutad <code>Nginx</code>-i, siis veendu, et seade <code>client_max_body_size</code> suurus oleks sinu maksimaalse suurusega kooskõlas ja sinu vajadustele vastav."
@@ -191,7 +191,7 @@
             "permissions": {
                 "download_label": "Laadi failid alla",
                 "upload_label": "",
-                "upload_mime_label": "",
+                "upload_mime_label": "Laadi üles {label}",
                 "view_user_uploads_label": "Kasutaja üleslaadimiste vaatamine",
                 "delete_uploads_of_others_label": "Peida ja kustuta kasutajate üleslaadimised",
                 "delete_own_uploads_label": "Omaenda üleslaadimiste kustutamine",
@@ -238,8 +238,8 @@
         "forum": {
             "media_manager": "Failihaldur",
             "display_name": {
-                "title": "",
-                "title_plural": "",
+                "title": "Anna sellele allalaadimisele nimi",
+                "title_plural": "Anna neile allalaadimistele nimed",
                 "help": "",
                 "insert": "Sisesta",
                 "use_file_name": "Kasuta failinimesid"
