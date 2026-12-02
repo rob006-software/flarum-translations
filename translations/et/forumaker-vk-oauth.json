@@ -7,19 +7,19 @@
         },
         "forum": {
             "providers": {
-                "vk": ""
+                "vk": "VK"
             },
             "log_in": {
-                "with_vk_button": ""
+                "with_vk_button": "Logi sisse VK-ga"
             }
         },
         "admin": {
             "settings": {
                 "providers": {
                     "vk": {
-                        "description": "",
-                        "client_id_label": "",
-                        "client_secret_label": ""
+                        "description": "Loo rakendus saidil https://id.vk.ru/about/business/",
+                        "client_id_label": "Kliendi ID",
+                        "client_secret_label": "Salajane võti"
                     }
                 }
             }
