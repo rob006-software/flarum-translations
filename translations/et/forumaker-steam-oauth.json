@@ -2,23 +2,23 @@
     "fof-oauth": {
         "lib": {
             "providers": {
-                "steam": ""
+                "steam": "Steam"
             }
         },
         "forum": {
             "providers": {
-                "steam": ""
+                "steam": "Steam"
             },
             "log_in": {
-                "with_steam_button": ""
+                "with_steam_button": "Logi sisse Steamiga"
             }
         },
         "admin": {
             "settings": {
                 "providers": {
                     "steam": {
-                        "description": "",
-                        "api_key_label": ""
+                        "description": "Hangi oma Web API võti saidilt https://steamcommunity.com/dev/apikey",
+                        "api_key_label": "Steam Web API võti"
                     }
                 }
             }
