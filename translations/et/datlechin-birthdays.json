@@ -3,17 +3,17 @@
         "admin": {
             "permissions": {
                 "edit_own_birthday_label": "Muuda oma sünnipäeva",
-                "view_birthday_label": "Vaata sünnipäeva"
+                "view_birthday_label": "Vaata sünnipäevasid"
             },
             "settings": {
-                "min_age_help": "Minimaalne vanud registreerimiseks",
+                "min_age_help": "Minimaalne vanus registreerimiseks",
                 "min_age_label": "Minimaalne vanus",
                 "sign_up_help": "",
                 "sign_up_label": "",
                 "sign_up_options": {
                     "off": "",
-                    "optional": "",
-                    "required": ""
+                    "optional": "Küsi, valikuline",
+                    "required": "Küsi, kohustuslik"
                 },
                 "set_on_registration_label": "Luba liitumisel sünnipäeva määramine",
                 "required_label": "Nõua sünnipäeva sisestamine",
@@ -23,38 +23,38 @@
                 "date_none_year_label": "Kuupäeva vorming ilma aastata"
             },
             "users": {
-                "birthday_column": "",
-                "no_birthday": ""
+                "birthday_column": "=> datlechin-birthdays.lib.birthday_label",
+                "no_birthday": "Määramata"
             }
         },
         "forum": {
             "badge": {
-                "birthday_tooltip": ""
+                "birthday_tooltip": "Täna on sünnipäev"
             },
             "change_birthday": {
                 "submit_button": "=> core.ref.save_changes",
-                "title": ""
+                "title": "=> datlechin-birthdays.forum.settings.change_birthday_button"
             },
             "nav": {
-                "birthdays_link": "",
+                "birthdays_link": "=> datlechin-birthdays.forum.page.title",
                 "nav_item": "Tänased sünnipäevad"
             },
             "notifications": {
                 "birthday_text": ""
             },
             "page": {
-                "empty_text": "",
+                "empty_text": "Järgmisel nädalal sünnipäevi pole.",
                 "load_more_button": "=> core.ref.load_more",
-                "title": "",
-                "today_heading": "",
-                "tomorrow_heading": "",
+                "title": "Sünnipäevad",
+                "today_heading": "Täna",
+                "tomorrow_heading": "Homme",
                 "turns_text": "",
                 "discussion_count": "{count, plural, one {Vestlus: #} other {Vestlusi: #}}",
                 "post_count": "{count, plural, one {Postitus: #} other {Postitusi: #}}"
             },
             "settings": {
-                "add_birthday_button": "",
-                "change_birthday_button": "",
+                "add_birthday_button": "Lisa sünnipäev",
+                "change_birthday_button": "Muuda sünnipäeva",
                 "notify_birthday_label": "",
                 "show_age_label": "",
                 "show_birthday_label": "",
@@ -65,9 +65,9 @@
                 "show_dob_year_help": "See võimaldab inimestel sinu vanust näha."
             },
             "user_card": {
-                "age_text": "",
+                "age_text": "Vanus {age}",
                 "birthday_and_age_text": "",
-                "birthday_text": ""
+                "birthday_text": "Sünnipäev {date}"
             },
             "user": {
                 "birthday_text": "Sünnipäev: {date}",
@@ -90,10 +90,10 @@
             "invalid_age_message": "Sinu vanus peab olema vähemalt {minAge} aastat."
         },
         "lib": {
-            "birthday_label": "",
+            "birthday_label": "Sünnipäev",
             "datetime_formats": {
                 "birthday": "",
-                "birthdayWithYear": "",
+                "birthdayWithYear": "LL",
                 "day": ""
             }
         },
