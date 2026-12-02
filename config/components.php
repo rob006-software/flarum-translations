@@ -406,7 +406,7 @@ return [
 		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/lobby/1.0.5/locale/en.yml',
 	],
 	'ernestdefoe-logo-manager' => [
-		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/logo-manager/1.2.0/locale/en.yml',
+		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/logo-manager/1.2.1/locale/en.yml',
 	],
 	'ernestdefoe-longshot' => [
 		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/longshot/1.0.1/locale/en.yml',
