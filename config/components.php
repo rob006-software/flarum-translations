@@ -391,7 +391,7 @@ return [
 		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/kudos/1.0.0/locale/en.yml',
 	],
 	'ernestdefoe-ladder' => [
-		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/ladder/1.6.2/locale/en.yml',
+		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/ladder/1.6.3/locale/en.yml',
 	],
 	'ernestdefoe-latest-replies' => [
 		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/latest-replies/1.0.3/locale/en.yml',
