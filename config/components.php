@@ -599,7 +599,7 @@ return [
 		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/tributary/v1.1.0/locale/en.yml',
 	],
 	'ernestdefoe-trust-levels' => [
-		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/trust-levels/1.0.4/locale/en.yml',
+		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/trust-levels/1.0.5/locale/en.yml',
 	],
 	'ernestdefoe-typesense' => [
 		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/typesense/v0.2.6/locale/en.yml',
