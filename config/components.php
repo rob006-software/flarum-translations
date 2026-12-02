@@ -346,7 +346,7 @@ return [
 		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/group-messages/2.1.4/locale/en.yml',
 	],
 	'ernestdefoe-hangout' => [
-		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/hangout/1.2.0/locale/en.yml',
+		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/hangout/1.2.1/locale/en.yml',
 	],
 	'ernestdefoe-hashtags' => [
 		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/hashtags/2.2.0/locale/en.yml',
