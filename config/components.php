@@ -255,7 +255,7 @@ return [
 		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/community-reviews/1.0.3/locale/en.yml',
 	],
 	'ernestdefoe-concourse' => [
-		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/concourse/1.1.3/locale/en.yml',
+		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/concourse/1.1.4/locale/en.yml',
 	],
 	'ernestdefoe-connect' => [
 		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/connect/v1.1.0/locale/en.yml',
