@@ -367,7 +367,7 @@ return [
 		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/hero-builder/v1.7.0/resources/locale/en.yml',
 	],
 	'ernestdefoe-homecoming' => [
-		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/homecoming/1.1.2/locale/en.yml',
+		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/homecoming/1.1.3/locale/en.yml',
 	],
 	'ernestdefoe-hype-market' => [
 		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/hype-market/1.0.1/locale/en.yml',
