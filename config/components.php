@@ -190,7 +190,7 @@ return [
 		'__builtInLanguages' => ['de'],
 	],
 	'el-choco-kobalt' => [
-		'beta' => 'https://raw.githubusercontent.com/el-choco/kobalt-theme/0.1.0-beta.1/locale/en.yml',
+		'beta' => 'https://raw.githubusercontent.com/el-choco/kobalt-theme/0.1.0-beta.2/locale/en.yml',
 		'__builtInLanguages' => ['de'],
 	],
 	'ernestdefoe-answers' => [
