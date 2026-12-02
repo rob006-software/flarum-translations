@@ -319,7 +319,7 @@ return [
 		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/forum-pet/1.0.3/locale/en.yml',
 	],
 	'ernestdefoe-garage' => [
-		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/garage/1.3.0/locale/en.yml',
+		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/garage/1.3.1/locale/en.yml',
 	],
 	'ernestdefoe-garrison' => [
 		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/garrison/v1.6.6/resources/locale/en.yml',
