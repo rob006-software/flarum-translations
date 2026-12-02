@@ -1547,7 +1547,7 @@ return [
 		'__builtInLanguages' => ['zh_Hans'],
 	],
 	'vlssu-cravatar' => [
-		'tag' => 'https://raw.githubusercontent.com/vlssu/flarum-cravatar/v0.3.0/resources/locale/en.yml',
+		'tag' => 'https://raw.githubusercontent.com/vlssu/flarum-cravatar/v2.0.0/resources/locale/en.yml',
 		'__builtInLanguages' => ['zh_Hans'],
 	],
 	'walsgit-custom-heroes' => [
