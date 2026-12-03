@@ -13,10 +13,10 @@
                 "select_categories_button": "Vali blogi kategooriad",
                 "categories_modal": {
                     "description": "",
-                    "visit_blog": "",
-                    "tag_name_column": "",
-                    "no_tags": "",
-                    "close": ""
+                    "visit_blog": "Külasta oma blogi.",
+                    "tag_name_column": "Sildi nimi",
+                    "no_tags": "Sul pole praegu ühtegi silti.",
+                    "close": "Sulge"
                 },
                 "blog_heading": "Blogi",
                 "featured_count_label": "Maks. esiletõstetud postitusi",
@@ -40,7 +40,7 @@
                     "both": "",
                     "discussions_only": "",
                     "tags_only": "",
-                    "none": ""
+                    "none": "Ümbersuunamisi pole"
                 },
                 "default_article_image_label": "Vaikimisi artikli pilt",
                 "default_article_image_text": "Kui pilti pole valitud, siis näita vaikimis artikli pilti.",
@@ -133,7 +133,7 @@
         "lib": {
             "gambits": {
                 "blog": {
-                    "key": ""
+                    "key": "blogi"
                 }
             }
         }
