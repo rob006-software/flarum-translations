@@ -23,7 +23,7 @@
                 "title": "Nulli vestluste vaatamiste arv",
                 "submit": "OK",
                 "label": "Määra vaatamiste arv",
-                "invalid": ""
+                "invalid": "Palun sisesta number, mis on suurem või võrdne kui 0"
             },
             "discussion_controls": {
                 "resetviews_button": "Määra vaatamiste arv"
@@ -35,8 +35,8 @@
             },
             "settings": {
                 "ignore_crawlers": "Ignoreeri roboteid",
-                "dedupe_ttl": "",
-                "dedupe_ttl_help": ""
+                "dedupe_ttl": "Sekundeid enne kui vaatajat uuesti arvestatakse",
+                "dedupe_ttl_help": "Kui kaua hoitakse külastajat meeles pärast vestluse vaatamist, et teda ei loetaks mitmeks vaatajaks. Sisesta 0 kui soovid loendada igat vaatamist."
             }
         },
         "lib": {
