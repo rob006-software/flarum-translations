@@ -86,8 +86,8 @@
             },
             "skills": {
                 "other": "Інше",
-                "verified": "",
-                "verified_by": ""
+                "verified": "Підтверджено",
+                "verified_by": "Підтверджено курсами: {courses}"
             },
             "languages": {
                 "native": "Рідна",
@@ -117,18 +117,18 @@
                 "finished": "Завершено {date}",
                 "pin": "Закріпити збірки",
                 "pinned": "Закріплено",
-                "team": "",
-                "role": ""
+                "team": "Команда",
+                "role": "{role} · Команда"
             },
             "certificates": {
                 "verify": "Перевірити",
                 "picture_of": "Зображення «{title}»",
-                "from_course": "",
-                "hidden": "",
-                "hide": "",
-                "show": "",
-                "hide_from": "",
-                "show_on": ""
+                "from_course": "Сертифікат курсу",
+                "hidden": "Приховано у вашому досьє",
+                "hide": "Приховати",
+                "show": "Показати",
+                "hide_from": "Приховати «{title}» у вашому досьє",
+                "show_on": "Показати «{title}» у вашому досьє"
             },
             "links": {
                 "kinds": {
@@ -228,8 +228,8 @@
                     "category": "Категорія",
                     "level": "Рівень",
                     "level_percent": "Рівень у відсотках",
-                    "earned": "",
-                    "verified_option": ""
+                    "earned": "Здобуто на ваших курсах",
+                    "verified_option": "{name} (підтверджено)"
                 }
             }
         },
