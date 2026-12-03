@@ -10,8 +10,8 @@
             },
             "sections": {
                 "liking": {
-                    "description": "",
-                    "label": ""
+                    "description": "Додаткові обмеження для користувачів із дозволом ставити вподобайки до дописів.",
+                    "label": "Вподобайки до дописів"
                 }
             }
         },
@@ -21,19 +21,19 @@
                 "post_liked_text": "Користувач {username} вподобав ваш допис"
             },
             "post": {
-                "like_link": "Вподобайка",
+                "like_link": "Вподобати",
                 "liked_by_self_text": "{users} вподобали це.",
                 "liked_by_text": "{count, plural, =1 {{users} вподобав це} one {{users} вподобали це} other {{users} вподобали це}}.",
                 "others_link": "=> core.ref.some_others",
-                "unlike_link": "Не подобається",
+                "unlike_link": "Скасувати вподобання",
                 "you_text": "=> core.ref.you"
             },
             "post_likes": {
-                "title": "Користувачі які вподобали це",
+                "title": "Користувачі, які вподобали цей допис",
                 "load_more_button": "=> core.ref.load_more"
             },
             "settings": {
-                "notify_post_liked_label": "Комусь подобається одне з моїх повідомлень"
+                "notify_post_liked_label": "Хтось уподобав мій допис"
             },
             "user": {
                 "likes_link": "Вподобайки"
