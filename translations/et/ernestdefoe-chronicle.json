@@ -1,49 +1,49 @@
 {
     "ernestdefoe-chronicle": {
         "forum": {
-            "nav": "",
+            "nav": "Tegevus",
             "filters": {
-                "label": "",
-                "all": "",
-                "discussion": "",
-                "reply": "",
-                "like": "",
-                "best_answer": "",
-                "badge": ""
+                "label": "Näita",
+                "all": "Kõik",
+                "discussion": "Vestlused",
+                "reply": "Vastuseid",
+                "like": "Meeldimisi",
+                "best_answer": "Parimad vastused",
+                "badge": "Märgid"
             },
             "item": {
-                "discussion": "",
-                "reply": "",
-                "like": "",
-                "like_no_author": "",
-                "best_answer": "",
-                "badge": "",
-                "joined": "",
-                "untitled": ""
+                "discussion": "Algas {title}",
+                "reply": "Vastas {title}",
+                "like": "Märkis kasutaja {author} postituse meeldivaks vestluses {title}",
+                "like_no_author": "Meeldis postitus vestluses {title}",
+                "best_answer": "Andis parima vastuse vestluses{title}",
+                "badge": "Teenis märgi {badge}",
+                "joined": "Liitus foorumiga",
+                "untitled": "vestlus"
             },
-            "today": "",
-            "yesterday": "",
-            "day_format": "",
-            "load_more": "",
-            "empty": "",
-            "empty_filtered": "",
-            "failed": "",
-            "retry": "",
+            "today": "Täna",
+            "yesterday": "Eile",
+            "day_format": "dddd, D. MMMM YYYY",
+            "load_more": "Laadi rohkem",
+            "empty": "Siin pole veel midagi.",
+            "empty_filtered": "Midagi sellist pole veel.",
+            "failed": "Toimingu laadimine ebaõnnestus.",
+            "retry": "Proovi uuesti",
             "settings": {
-                "show_likes": ""
+                "show_likes": "Näita minu tegevuses, mis mulle on meeldinud"
             }
         },
         "admin": {
-            "types_heading": "",
-            "types_help": "",
-            "show_discussion": "",
-            "show_reply": "",
-            "show_like": "",
-            "show_like_help": "",
-            "show_best_answer": "",
-            "show_badge": "",
-            "show_joined": "",
-            "permission_view": ""
+            "types_heading": "Mida näidatakse kasutaja tegevustes",
+            "types_help": "Meeldimised, parimad vastused ja märgid ilmuvad, kui Flarum Likes, FoF Best Answers ja FoF Badges on paigaldatud.",
+            "show_discussion": "Vestlused, mida nad alustasid",
+            "show_reply": "Nende vastused",
+            "show_like": "Postitused, mis neile meeldisid",
+            "show_like_help": "Liikmed saavad enda pandud meeldimisi lehelt Seaded → Privaatsus.",
+            "show_best_answer": "Nende parimad vastused",
+            "show_badge": "Märgid, mida nad teenisid",
+            "show_joined": "Millal nad liitusid",
+            "permission_view": "Vaata liikmete tegevusi"
         }
     }
 }
