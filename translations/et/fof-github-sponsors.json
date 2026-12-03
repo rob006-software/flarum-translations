@@ -26,7 +26,7 @@
                 "stale": "",
                 "test_button": "Testi ühendust",
                 "test_success": "",
-                "request_failed": "",
+                "request_failed": "Ühenduse testimine ebaõnnestus.",
                 "reasons": {
                     "unauthorized": "",
                     "forbidden": "",
@@ -59,7 +59,7 @@
             "data": {
                 "githubsponsor": {
                     "export_description": "",
-                    "anonymize_description": "",
+                    "anonymize_description": "=> flarum-gdpr.lib.data.githubsponsor.delete_description",
                     "delete_description": ""
                 }
             }
