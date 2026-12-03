@@ -2,19 +2,19 @@
     "datlechin-references": {
         "admin": {
             "sections": {
-                "behaviour_label": "",
+                "behaviour_label": "Salvestamine",
                 "behaviour_description": "",
-                "display_label": "",
-                "display_description": "",
-                "notifications_label": "",
+                "display_label": "Näita",
+                "display_description": "Vali, mida lugejad näevad.",
+                "notifications_label": "Teavitused",
                 "notifications_description": "",
                 "advanced_label": "",
                 "advanced_description": "",
-                "extensions_label": "",
+                "extensions_label": "Muud lisaprogrammid",
                 "extensions_description": ""
             },
             "settings": {
-                "enabled_label": "",
+                "enabled_label": "Salvesta lingid",
                 "enabled_help": "",
                 "extract_url_references_label": "",
                 "extract_url_references_help": "",
@@ -45,18 +45,18 @@
             },
             "permissions": {
                 "manage_references": "",
-                "view_broken_report": "",
-                "view_analytics": ""
+                "view_broken_report": "Vaat akatkisi viiteid",
+                "view_analytics": "Vaata viidete analüüsi"
             },
             "analytics": {
-                "title": "",
-                "total_label": "",
-                "broken_label": "",
-                "manual_label": "",
-                "by_origin_label": "",
-                "by_relation_label": "",
-                "export_button": "",
-                "empty": "",
+                "title": "Viited",
+                "total_label": "Viited",
+                "broken_label": "Katki",
+                "manual_label": "Käsitsi lisatud",
+                "by_origin_label": "Allika järgi",
+                "by_relation_label": "Liigi järgi",
+                "export_button": "Ekspordi CSV",
+                "empty": "Midagi pole veel salvestatud.",
                 "pending": "",
                 "unavailable": "",
                 "chart_label": ""
@@ -64,52 +64,52 @@
             "origin": {
                 "url": "",
                 "shortref": "",
-                "mention": "",
-                "manual": ""
+                "mention": "Postituse mainimine",
+                "manual": "Käsitsi lisatud"
             },
             "relation": {
-                "references": "",
-                "duplicate_of": "",
-                "see_also": "",
-                "supersedes": "",
-                "answers": ""
+                "references": "Lihne link",
+                "duplicate_of": "Duplikaat",
+                "see_also": "Vaata ka",
+                "supersedes": "Asendab",
+                "answers": "Vastused"
             },
             "broken": {
-                "title": "",
+                "title": "Katkised viited",
                 "description": "",
                 "empty": "",
                 "unavailable": "",
                 "truncated": "",
-                "target_column": "",
-                "source_column": "",
-                "broken_at_column": ""
+                "target_column": "Sihtkoht",
+                "source_column": "Allikas",
+                "broken_at_column": "Kustutatud"
             },
             "target": {
-                "discussions": "",
+                "discussions": "Vestlus #{id}",
                 "posts": ""
             }
         },
         "forum": {
             "reference": {
-                "deleted_text": ""
+                "deleted_text": "[kustutatud]"
             },
             "links": {
                 "incoming_heading": "",
                 "outgoing_heading": "",
-                "all_button": "",
+                "all_button": "Vaata kõiki linke",
                 "summary_button": "",
-                "modal_title": "",
+                "modal_title": "Linke",
                 "post_modal_title": "",
                 "incoming_tab": "",
                 "outgoing_tab": "",
-                "map_tab": "",
-                "add_button": "",
-                "manage_button": "",
-                "load_more_button": "",
-                "empty": "",
-                "by_text": "",
-                "edit_button": "",
-                "remove_button": "",
+                "map_tab": "Kaart",
+                "add_button": "Lisa link",
+                "manage_button": "Halda linke",
+                "load_more_button": "Laadi rohkem",
+                "empty": "Linke pole.",
+                "by_text": "kasutajalt {username}",
+                "edit_button": "Muuda",
+                "remove_button": "Eemalda",
                 "remove_confirmation": ""
             },
             "post": {
@@ -117,34 +117,34 @@
                 "more_button": ""
             },
             "related": {
-                "title": ""
+                "title": "Seotud vestlused"
             },
             "sort": {
-                "most_linked": ""
+                "most_linked": "Enim lingitud"
             },
             "map": {
-                "empty": "",
+                "empty": "Pole piisavalt linke, et kaardistada.",
                 "accessible_label": ""
             },
             "relation": {
                 "references": "",
                 "duplicate_of": "",
-                "see_also": "",
-                "supersedes": "",
-                "answers": ""
+                "see_also": "Vaata ka",
+                "supersedes": "Asendab",
+                "answers": "Vastused"
             },
             "form": {
-                "add_title": "",
-                "edit_title": "",
-                "target_label": "",
+                "add_title": "Lis alink",
+                "edit_title": "Muuda link",
+                "target_label": "Vestlus",
                 "target_placeholder": "",
                 "no_results": "",
-                "change_button": "",
-                "type_label": "",
-                "note_label": "",
-                "note_placeholder": "",
-                "add_button": "",
-                "save_button": ""
+                "change_button": "Muuda",
+                "type_label": "Liik",
+                "note_label": "Märkus",
+                "note_placeholder": "Valikuline",
+                "add_button": "Lisa link",
+                "save_button": "Salvesta"
             },
             "event_post": {
                 "linked": "",
@@ -165,8 +165,8 @@
             "manual": {
                 "not_found_message": "",
                 "same_discussion_message": "",
-                "duplicate_message": "",
-                "source_required_message": ""
+                "duplicate_message": "See viid eon juba olemas.",
+                "source_required_message": "Allikvestlus on nõutud."
             }
         },
         "email": {
@@ -184,23 +184,23 @@
             }
         },
         "gdpr": {
-            "export_description": "",
+            "export_description": "Lingid, mida lisasid käsitsi.",
             "anonymize_description": "",
             "delete_description": ""
         },
         "lib": {
             "gambits": {
                 "references": {
-                    "key": "",
-                    "hint": ""
+                    "key": "viited",
+                    "hint": "\"12\""
                 },
                 "referenced_by": {
                     "key": "",
-                    "hint": ""
+                    "hint": "\"12\""
                 },
                 "has_references": {
-                    "key": "",
-                    "hint": ""
+                    "key": "viited",
+                    "hint": "viidatud teistes vestlustes"
                 }
             }
         }
