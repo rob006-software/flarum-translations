@@ -3,12 +3,12 @@
         "api": {
             "error": {
                 "locked_timed": "",
-                "locked_manual": ""
+                "locked_manual": "Konto on lukustatud. Võta ühendust administraatoriga."
             }
         },
         "admin": {
             "settings": {
-                "max_attempts_label": "",
+                "max_attempts_label": "Maksimaalne ebaõnnestunud sisselogimiste arv",
                 "max_attempts_help": "",
                 "lockout_mode_label": "",
                 "lockout_mode_help": "",
@@ -19,21 +19,21 @@
                 "unlock_users_label": ""
             },
             "users": {
-                "lock_status_column": "",
+                "lock_status_column": "Lukustamist staatus",
                 "locked_tooltip": "",
-                "unlock_button": "",
+                "unlock_button": "Eemalda lukustus",
                 "unlock_confirmation": ""
             }
         },
         "forum": {
             "user_controls": {
-                "unlock_button": ""
+                "unlock_button": "Eemalda lukustus"
             },
             "user_badge": {
-                "locked_tooltip": ""
+                "locked_tooltip": "Konto on lukustatud"
             },
             "unlock_modal": {
-                "title": "",
+                "title": "Eemalda kasutaja {username} lukustus",
                 "locked_since": "",
                 "locked_until": "",
                 "manually_locked": "",
