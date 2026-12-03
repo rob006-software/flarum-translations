@@ -2,25 +2,25 @@
     "ernestdefoe-marginalia": {
         "admin": {
             "permissions": {
-                "highlight_label": "",
-                "moderate_label": ""
+                "highlight_label": "Tekstiosade esiletõstmine postitustes",
+                "moderate_label": "Teiste inimeste avalike esiletõstmiste eemaldamine"
             }
         },
         "forum": {
             "toolbar": {
-                "highlight": "",
-                "note": ""
+                "highlight": "Esiletõstmine",
+                "note": "Silt"
             },
             "popup": {
-                "marked_by": "",
-                "private_only": "",
-                "note_placeholder": "",
-                "save": "",
-                "make_private": "",
-                "make_public": "",
-                "remove": ""
+                "marked_by": "{count, plural, one {# lugeja} other {# lugejat}} on selle märkinud esiletõstetuks",
+                "private_only": "Ainult sina näed seda märgistust",
+                "note_placeholder": "Märkus sinu enda jaoks. Keegi teine ei saa seda lugeda.",
+                "save": "Salvesta",
+                "make_private": "Tee privaatseks",
+                "make_public": "Tee avalikuks",
+                "remove": "Eemalda"
             },
-            "error": ""
+            "error": "Sinu esiletõstmise muudatuse salvestamine ebaõnnestus. Palun proovi uuesti."
         }
     }
 }
