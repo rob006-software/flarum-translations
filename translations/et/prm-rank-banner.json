@@ -1,29 +1,29 @@
 {
     "prm-rank-banner": {
         "forum": {
-            "rank_banner_label": ""
+            "rank_banner_label": "{name} tiitel"
         },
         "admin": {
-            "title": "",
-            "help": "",
-            "show_label": "",
-            "style_label": "",
-            "style_default": "",
-            "style_image": "",
-            "name_label": "",
-            "color_label": "",
-            "icon_label": "",
-            "icon_help": "",
-            "label_label": "",
-            "label_help": "",
-            "image_label": "",
-            "image_help": "",
-            "upload_button": "",
-            "remove_image_button": "",
-            "save_button": "",
-            "saved": "",
-            "preview_label": "",
-            "guest_note": ""
+            "title": "Tiitlid",
+            "help": "Halda iga grupi tiitli bännerit. Vaikimisi stiil kasutab ikooni + värvi + nimi või üleslaetud kohandatud horisontaalset pilti nagu XenForo.",
+            "show_label": "Näita foorumis",
+            "style_label": "Bänneri stiil",
+            "style_default": "Vaikeväärtus (ikoon + tekst)",
+            "style_image": "Kohandatud pilt",
+            "name_label": "Tiitli nimi",
+            "color_label": "Värv",
+            "icon_label": "Ikoon",
+            "icon_help": "Font Awesome klass, nt. fas fa-star",
+            "label_label": "Bänneri tekst",
+            "label_help": "Jäta tühjaks, et kasutada tiitli nime.",
+            "image_label": "Horisontaalne bänneri pilt",
+            "image_help": "PNG, JPG, GIF või WEBP. Maks. 1 MB. Soovitatud on läbipaistev PNG.",
+            "upload_button": "Laadi pilt üles",
+            "remove_image_button": "Eemalda pilt",
+            "save_button": "Salvesta",
+            "saved": "Salvestatud",
+            "preview_label": "Eelvaade",
+            "guest_note": "Külaliste gruppi ei näidata kunagi bännerina."
         }
     }
 }
