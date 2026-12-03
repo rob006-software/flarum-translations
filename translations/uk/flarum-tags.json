@@ -25,9 +25,9 @@
                 "slug_label": "Шлях",
                 "submit_button": "=> core.ref.save_changes",
                 "title": "Створити тег",
-                "icon_image_label": "",
-                "icon_image_animated_webp_text": "",
-                "icon_image_text": ""
+                "icon_image_label": "=> core.ref.icon_image",
+                "icon_image_animated_webp_text": "=> core.ref.icon_image_animated_webp_text",
+                "icon_image_text": "=> core.ref.icon_image_text"
             },
             "nav": {
                 "tags_button": "=> flarum-tags.ref.tags",
@@ -61,13 +61,13 @@
             },
             "sections": {
                 "requirements": {
-                    "label": "",
-                    "description": ""
+                    "label": "Вимоги до тегів",
+                    "description": "Скільки тегів потрібно для кожного нового обговорення. Учасники з дозволом обходити вимоги до тегів можуть публікувати обговорення з будь-якою кількістю тегів."
                 }
             },
             "tabs": {
-                "settings": "",
-                "tags": ""
+                "settings": "=> flarum-tags.admin.tags.settings_heading",
+                "tags": "=> flarum-tags.ref.tags"
             }
         },
         "forum": {
@@ -134,7 +134,7 @@
             "tags": "Теги"
         },
         "api": {
-            "cannot_change_is_primary_message": ""
+            "cannot_change_is_primary_message": "Щоб зробити тег основним або другорядним, змініть порядок тегів."
         }
     },
     "flarum-audit": {
