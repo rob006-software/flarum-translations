@@ -2,8 +2,8 @@
 
 Translations for Estonian (`et`) are inherited from Flarum 1.x, but they can be adjusted
 independently after inheritance. This page lists all strings which have the same source string on both
-sides, but do not match between them: **3** are translated differently and **335** are
-translated only in `et`. Altogether they cover **28** components.
+sides, but do not match between them: **5** are translated differently and **373** are
+translated only in `et`. Altogether they cover **33** components.
 
 <!-- {% raw %} -->
 
@@ -16,14 +16,19 @@ translated only in `et`. Altogether they cover **28** components.
 | `ffans-threadmarks` | 0 | [19](#ffans-threadmarks-missing) |
 | `fof-badges` | 0 | [155](#fof-badges-missing) |
 | `fof-bookmarks` | 0 | [8](#fof-bookmarks-missing) |
+| `fof-categories` | 0 | [1](#fof-categories-missing) |
+| `fof-filter` | [1](#fof-filter) | 0 |
 | `fof-follow-tags` | 0 | [7](#fof-follow-tags-missing) |
+| `fof-horizon` | 0 | [5](#fof-horizon-missing) |
 | `fof-mailing` | 0 | [2](#fof-mailing-missing) |
 | `fof-move-posts` | 0 | [4](#fof-move-posts-missing) |
+| `fof-polls` | 0 | [30](#fof-polls-missing) |
 | `fof-rich-text` | 0 | [4](#fof-rich-text-missing) |
-| `fof-sentry` | 0 | [1](#fof-sentry-missing) |
+| `fof-sentry` | 0 | [3](#fof-sentry-missing) |
 | `fof-seo` | 0 | [44](#fof-seo-missing) |
 | `fof-signature` | 0 | [8](#fof-signature-missing) |
 | `fof-upgrade-advisor` | 0 | [37](#fof-upgrade-advisor-missing) |
+| `fof-user-bio` | [1](#fof-user-bio) | 0 |
 | `huoxin-money-with-history` | 0 | [1](#huoxin-money-with-history-missing) |
 | `huseyinfiliz-diff` | 0 | [12](#huseyinfiliz-diff-missing) |
 | `huseyinfiliz-sticky-title` | 0 | [1](#huseyinfiliz-sticky-title-missing) |
@@ -45,6 +50,48 @@ translated only in `et`. Altogether they cover **28** components.
 ## Different translations
 
 Each entry contains the English source string, followed by a diff between the translation from Flarum 1.x (`-` line) and the translation from `et` (`+` line). Changed words are additionally marked as <del>removed</del> and <ins>added</ins> below the diff.
+
+
+### `fof-filter`
+
+#### [`fof-filter.admin.email.default_text`](https://weblate.rob006.net/translate/flarum2/fof-filter/et/?q=context%3A%3D%22fof-filter.admin.email.default_text%22)
+
+> %USERNAME%,
+>
+> Thank you for posting! Unfortunately, your post was removed because it contained something we don't want to see on our forums.
+>
+> If you believe this was an error, you are in luck, each removed post is reviewed by our moderators. If they find that this was wrongfully removed, they will restore it.
+>
+> Thank you for your understanding.
+>
+
+```diff
+ %USERNAME%,
+
+ Aitäh, et postitasid foorumisse! Kahjuks sinu positus kustutati, kuna see sisaldas midagi, mida me oma foorumis näha ei soovi.
+
+ Kui arvad, et tegu on veaga, siis ära muretse. Iga eemaldatud positus vaadatakse moderaatori poolt üle. Kui nad jõuavad järeldusele, et posituse eemaldamine oli viga, siis sinu teema taastatakse foorumis.
+-                
+
+ Aitäh mõistmise eest.
+
+```
+
+%USERNAME%,<br /><br />Aitäh, et postitasid foorumisse! Kahjuks sinu positus kustutati, kuna see sisaldas midagi, mida me oma foorumis näha ei soovi.<br /><br />Kui arvad, et tegu on veaga, siis ära muretse. Iga eemaldatud positus vaadatakse moderaatori poolt üle. Kui nad jõuavad järeldusele, et posituse eemaldamine oli viga, siis sinu teema taastatakse foorumis.<del><br />                <br /><br /></del><ins><br /><br /></ins>Aitäh mõistmise eest.<br />
+
+
+### `fof-user-bio`
+
+#### [`fof-user-bio.admin.setting.allowFormatting_help`](https://weblate.rob006.net/translate/flarum2/fof-user-bio/et/?q=context%3A%3D%22fof-user-bio.admin.setting.allowFormatting_help%22)
+
+> By design, this formatting is separate from post formatting. If the BBCode and/or Markdown extensions are enabled, they will be available to format the bio. No images or embeds are allowed. Extensions that add to the Flarum formatter must \*explicitly\* add support for the bio formatter.
+
+```diff
+-See vormindamine ei sõltu postituse vormindamisest. Kui BB-koodi ja/või Markdown laiendused on sisse lülitatud, siis võib neid ka isikukirjelduse vormindamiseks kasutada. Piltide või multimeedia lisamine pole lubatud. Lisaprogrammid, mis laiendavad Flarumi vormindajat, peavad *otseselt* otseselt lubama isiku lühitutvustuses kasutamist.
++See vormindamine ei sõltu postituse vormindamisest. Kui BB-koodi ja/või Markdown laiendused on sisse lülitatud, siis võib neid ka isikukirjelduse vormindamiseks kasutada. Piltide või multimeedia lisamine pole lubatud. Lisaprogrammid, mis laiendavad Flarumi vormindajat, peavad otseselt lubama isiku lühitutvustuses kasutamist.
+```
+
+See vormindamine ei sõltu postituse vormindamisest. Kui BB-koodi ja/või Markdown laiendused on sisse lülitatud, siis võib neid ka isikukirjelduse vormindamiseks kasutada. Piltide või multimeedia lisamine pole lubatud. Lisaprogrammid, mis laiendavad Flarumi vormindajat, peavad <del>\*otseselt\* </del>otseselt lubama isiku lühitutvustuses kasutamist.
 
 
 ### `prm-hero-image`
@@ -1570,6 +1617,17 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 ```
 
 
+### `fof-categories` (missing)
+
+#### [`fof-categories.admin.help.small_forum_optimized`](https://weblate.rob006.net/translate/flarum2/fof-categories/et/?q=context%3A%3D%22fof-categories.admin.help.small_forum_optimized%22)
+
+> This will give more accurate discussion/post counts, but will slow medium and large forums dramatically.
+
+```diff
++See annab täpsema vestluste ja postituste arvu, aga see muudab keskmise suurusega ja suuri foorumeid oluliselt aeglasemaks.
+```
+
+
 ### `fof-follow-tags` (missing)
 
 #### [`fof-follow-tags.admin.settings.prompt_tag_ids_label`](https://weblate.rob006.net/translate/flarum2/fof-follow-tags/et/?q=context%3A%3D%22fof-follow-tags.admin.settings.prompt_tag_ids_label%22)
@@ -1629,6 +1687,49 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 ```
 
 
+### `fof-horizon` (missing)
+
+#### [`fof-horizon.admin.stats.error.title`](https://weblate.rob006.net/translate/flarum2/fof-horizon/et/?q=context%3A%3D%22fof-horizon.admin.stats.error.title%22)
+
+> Connection Error
+
+```diff
++Ühenduse viga
+```
+
+#### [`fof-horizon.admin.stats.health.critical`](https://weblate.rob006.net/translate/flarum2/fof-horizon/et/?q=context%3A%3D%22fof-horizon.admin.stats.health.critical%22)
+
+> Critical
+
+```diff
++Kriitiline
+```
+
+#### [`fof-horizon.admin.stats.health.excellent`](https://weblate.rob006.net/translate/flarum2/fof-horizon/et/?q=context%3A%3D%22fof-horizon.admin.stats.health.excellent%22)
+
+> Excellent
+
+```diff
++Suurepärane
+```
+
+#### [`fof-horizon.admin.stats.health.good`](https://weblate.rob006.net/translate/flarum2/fof-horizon/et/?q=context%3A%3D%22fof-horizon.admin.stats.health.good%22)
+
+> Good
+
+```diff
++Hea
+```
+
+#### [`fof-horizon.admin.stats.health.poor`](https://weblate.rob006.net/translate/flarum2/fof-horizon/et/?q=context%3A%3D%22fof-horizon.admin.stats.health.poor%22)
+
+> Poor
+
+```diff
++Vilets
+```
+
+
 ### `fof-mailing` (missing)
 
 #### [`fof-mailing.email.default_subject`](https://weblate.rob006.net/translate/flarum2/fof-mailing/et/?q=context%3A%3D%22fof-mailing.email.default_subject%22)
@@ -1683,6 +1784,249 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 ```
 
 
+### `fof-polls` (missing)
+
+#### [`fof-polls.forum.compose.draft_saved`](https://weblate.rob006.net/translate/flarum2/fof-polls/et/?q=context%3A%3D%22fof-polls.forum.compose.draft_saved%22)
+
+> Draft saved
+
+```diff
++Mustand on salvestatud
+```
+
+#### [`fof-polls.forum.compose.publish`](https://weblate.rob006.net/translate/flarum2/fof-polls/et/?q=context%3A%3D%22fof-polls.forum.compose.publish%22)
+
+> Publish
+
+```diff
++Avalda
+```
+
+#### [`fof-polls.forum.compose.save_as_draft`](https://weblate.rob006.net/translate/flarum2/fof-polls/et/?q=context%3A%3D%22fof-polls.forum.compose.save_as_draft%22)
+
+> Save as draft
+
+```diff
++Salvesta mustandina
+```
+
+#### [`fof-polls.forum.compose.schedule`](https://weblate.rob006.net/translate/flarum2/fof-polls/et/?q=context%3A%3D%22fof-polls.forum.compose.schedule%22)
+
+> Schedule
+
+```diff
++Ajasta
+```
+
+#### [`fof-polls.forum.compose.schedule_datetime_label`](https://weblate.rob006.net/translate/flarum2/fof-polls/et/?q=context%3A%3D%22fof-polls.forum.compose.schedule_datetime_label%22)
+
+> Publish at
+
+```diff
++Avaldatud
+```
+
+#### [`fof-polls.forum.compose.schedule_publication`](https://weblate.rob006.net/translate/flarum2/fof-polls/et/?q=context%3A%3D%22fof-polls.forum.compose.schedule_publication%22)
+
+> Schedule publication
+
+```diff
++Ajastatud avaldamine
+```
+
+#### [`fof-polls.forum.compose.schedule_publication_edit`](https://weblate.rob006.net/translate/flarum2/fof-polls/et/?q=context%3A%3D%22fof-polls.forum.compose.schedule_publication_edit%22)
+
+> Edit scheduled publication
+
+```diff
++Muuda ajastatud avaldamist
+```
+
+#### [`fof-polls.forum.compose.schedule_submit`](https://weblate.rob006.net/translate/flarum2/fof-polls/et/?q=context%3A%3D%22fof-polls.forum.compose.schedule_submit%22)
+
+> Schedule
+
+```diff
++Ajastata
+```
+
+#### [`fof-polls.forum.compose.submit`](https://weblate.rob006.net/translate/flarum2/fof-polls/et/?q=context%3A%3D%22fof-polls.forum.compose.submit%22)
+
+> Submit
+
+```diff
++OK
+```
+
+#### [`fof-polls.forum.compose.update_draft`](https://weblate.rob006.net/translate/flarum2/fof-polls/et/?q=context%3A%3D%22fof-polls.forum.compose.update_draft%22)
+
+> Update draft
+
+```diff
++Uuenda mustandit
+```
+
+#### [`fof-polls.forum.poll.draft_label`](https://weblate.rob006.net/translate/flarum2/fof-polls/et/?q=context%3A%3D%22fof-polls.forum.poll.draft_label%22)
+
+> Draft
+
+```diff
++Mustand
+```
+
+#### [`fof-polls.forum.poll.scheduled_label`](https://weblate.rob006.net/translate/flarum2/fof-polls/et/?q=context%3A%3D%22fof-polls.forum.poll.scheduled_label%22)
+
+> Scheduled for {date}
+
+```diff
++Ajastatud {date}
+```
+
+#### [`fof-polls.forum.poll_controls.cancel_schedule_label`](https://weblate.rob006.net/translate/flarum2/fof-polls/et/?q=context%3A%3D%22fof-polls.forum.poll_controls.cancel_schedule_label%22)
+
+> Cancel scheduled publication
+
+```diff
++Tühista ajastatud avaldamine
+```
+
+#### [`fof-polls.forum.poll_controls.cancel_schedule_success`](https://weblate.rob006.net/translate/flarum2/fof-polls/et/?q=context%3A%3D%22fof-polls.forum.poll_controls.cancel_schedule_success%22)
+
+> Scheduled publication cancelled.
+
+```diff
++Ajastatud avaldamine tühistati.
+```
+
+#### [`fof-polls.forum.poll_controls.edit_schedule_publish_label`](https://weblate.rob006.net/translate/flarum2/fof-polls/et/?q=context%3A%3D%22fof-polls.forum.poll_controls.edit_schedule_publish_label%22)
+
+> Edit scheduled publication
+
+```diff
++Muuda ajastatud avaldamist
+```
+
+#### [`fof-polls.forum.poll_controls.publish_label`](https://weblate.rob006.net/translate/flarum2/fof-polls/et/?q=context%3A%3D%22fof-polls.forum.poll_controls.publish_label%22)
+
+> Publish now
+
+```diff
++Avalda kohe
+```
+
+#### [`fof-polls.forum.poll_controls.publish_success`](https://weblate.rob006.net/translate/flarum2/fof-polls/et/?q=context%3A%3D%22fof-polls.forum.poll_controls.publish_success%22)
+
+> Poll published.
+
+```diff
++Küsitlus on avaldatud.
+```
+
+#### [`fof-polls.forum.poll_controls.schedule_publish_label`](https://weblate.rob006.net/translate/flarum2/fof-polls/et/?q=context%3A%3D%22fof-polls.forum.poll_controls.schedule_publish_label%22)
+
+> Schedule publication
+
+```diff
++Ajasta avaldamine
+```
+
+#### [`fof-polls.forum.poll_controls.unpublish_confirmation`](https://weblate.rob006.net/translate/flarum2/fof-polls/et/?q=context%3A%3D%22fof-polls.forum.poll_controls.unpublish_confirmation%22)
+
+> Move this poll back to draft? It will disappear from the showcase.
+
+```diff
++Kas teha see küsitlus tagasi mustandiks? See pole seejärel enam nähtav.
+```
+
+#### [`fof-polls.forum.poll_controls.unpublish_error_has_votes`](https://weblate.rob006.net/translate/flarum2/fof-polls/et/?q=context%3A%3D%22fof-polls.forum.poll_controls.unpublish_error_has_votes%22)
+
+> Cannot unpublish — the poll already has votes. Delete it instead.
+
+```diff
++Ei saa peita. Küsitlusele on juba vastatud. Alternatiivina võid selle hoopis kustutada.
+```
+
+#### [`fof-polls.forum.poll_controls.unpublish_label`](https://weblate.rob006.net/translate/flarum2/fof-polls/et/?q=context%3A%3D%22fof-polls.forum.poll_controls.unpublish_label%22)
+
+> Move back to draft
+
+```diff
++Mine tagasi mustandisse
+```
+
+#### [`fof-polls.forum.poll_controls.unpublish_success`](https://weblate.rob006.net/translate/flarum2/fof-polls/et/?q=context%3A%3D%22fof-polls.forum.poll_controls.unpublish_success%22)
+
+> Poll moved to draft.
+
+```diff
++Küsitlus tehti mustandiks.
+```
+
+#### [`fof-polls.forum.polls_list.sort_dropdown.least_voted`](https://weblate.rob006.net/translate/flarum2/fof-polls/et/?q=context%3A%3D%22fof-polls.forum.polls_list.sort_dropdown.least_voted%22)
+
+> Least Voted
+
+```diff
++Vähim hääletatud
+```
+
+#### [`fof-polls.forum.polls_list.sort_dropdown.most_voted`](https://weblate.rob006.net/translate/flarum2/fof-polls/et/?q=context%3A%3D%22fof-polls.forum.polls_list.sort_dropdown.most_voted%22)
+
+> Most Voted
+
+```diff
++Enim hääletatud
+```
+
+#### [`fof-polls.forum.polls_list.sort_dropdown.newest`](https://weblate.rob006.net/translate/flarum2/fof-polls/et/?q=context%3A%3D%22fof-polls.forum.polls_list.sort_dropdown.newest%22)
+
+> Newest
+
+```diff
++Uusimad
+```
+
+#### [`fof-polls.forum.polls_list.sort_dropdown.oldest`](https://weblate.rob006.net/translate/flarum2/fof-polls/et/?q=context%3A%3D%22fof-polls.forum.polls_list.sort_dropdown.oldest%22)
+
+> Oldest
+
+```diff
++Vanimad
+```
+
+#### [`fof-polls.forum.polls_list.sort_dropdown.sort_dropdown.default`](https://weblate.rob006.net/translate/flarum2/fof-polls/et/?q=context%3A%3D%22fof-polls.forum.polls_list.sort_dropdown.sort_dropdown.default%22)
+
+> =&gt; fof-polls.forum.polls\_list.sort\_dropdown.newest
+
+```diff
++=> fof-polls.forum.polls_list.sort_dropdown.newest
+```
+
+#### [`fof-polls.forum.polls_list.status_filter.all`](https://weblate.rob006.net/translate/flarum2/fof-polls/et/?q=context%3A%3D%22fof-polls.forum.polls_list.status_filter.all%22)
+
+> All
+
+```diff
++Kõik
+```
+
+#### [`fof-polls.forum.polls_list.status_filter.draft`](https://weblate.rob006.net/translate/flarum2/fof-polls/et/?q=context%3A%3D%22fof-polls.forum.polls_list.status_filter.draft%22)
+
+> Drafts
+
+```diff
++Mustandid
+```
+
+#### [`fof-polls.forum.polls_list.status_filter.published`](https://weblate.rob006.net/translate/flarum2/fof-polls/et/?q=context%3A%3D%22fof-polls.forum.polls_list.status_filter.published%22)
+
+> Published
+
+```diff
++Avaldatud
+```
+
+
 ### `fof-rich-text` (missing)
 
 #### [`fof-rich-text.forum.settings.composer_heading`](https://weblate.rob006.net/translate/flarum2/fof-rich-text/et/?q=context%3A%3D%22fof-rich-text.forum.settings.composer_heading%22)
@@ -1719,6 +2063,22 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 
 
 ### `fof-sentry` (missing)
+
+#### [`fof-sentry.admin.sections.general`](https://weblate.rob006.net/translate/flarum2/fof-sentry/et/?q=context%3A%3D%22fof-sentry.admin.sections.general%22)
+
+> General Settings
+
+```diff
++Üldised seaded
+```
+
+#### [`fof-sentry.admin.sections.user_context`](https://weblate.rob006.net/translate/flarum2/fof-sentry/et/?q=context%3A%3D%22fof-sentry.admin.sections.user_context%22)
+
+> User Context
+
+```diff
++Kasutaja kontekst
+```
 
 #### [`fof-sentry.admin.sentry_settings`](https://weblate.rob006.net/translate/flarum2/fof-sentry/et/?q=context%3A%3D%22fof-sentry.admin.sentry_settings%22)
 
