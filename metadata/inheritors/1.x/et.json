@@ -8462,6 +8462,35 @@
             }
         }
     },
+    "ralkage-account-lockout.json": {
+        "ralkage-account-lockout": {
+            "admin": {
+                "settings": {
+                    "max_attempts_label": "d41d8cd98f00b204e9800998ecf8427e aef8f6e7c7c6a09dd9d50c46cf1227fb"
+                },
+                "users": {
+                    "lock_status_column": "d41d8cd98f00b204e9800998ecf8427e 58af3470ce434fcdd6fa1c676f7c0501",
+                    "unlock_button": "d41d8cd98f00b204e9800998ecf8427e 798d3130df0d588eab8d758e24375cf3"
+                }
+            },
+            "api": {
+                "error": {
+                    "locked_manual": "d41d8cd98f00b204e9800998ecf8427e 9c447895ad31b9cbd3a8b93cfe23fc39"
+                }
+            },
+            "forum": {
+                "unlock_modal": {
+                    "title": "d41d8cd98f00b204e9800998ecf8427e e0a7b610cffd8497c68d97a910bb7044"
+                },
+                "user_badge": {
+                    "locked_tooltip": "d41d8cd98f00b204e9800998ecf8427e 4edde2166b12fe44861979d164a92033"
+                },
+                "user_controls": {
+                    "unlock_button": "d41d8cd98f00b204e9800998ecf8427e 798d3130df0d588eab8d758e24375cf3"
+                }
+            }
+        }
+    },
     "ralkage-ad-management.json": {
         "ralkage-ad-management": {
             "admin": {
