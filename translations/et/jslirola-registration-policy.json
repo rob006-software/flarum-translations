@@ -2,7 +2,7 @@
     "jslirola-registration-policy": {
         "admin": {
             "settings": {
-                "block_token_unconfirmed_label": "",
+                "block_token_unconfirmed_label": "Keeldu sisse logimisest, kui e-posti aadress on kinnitamata",
                 "block_token_unconfirmed_help": "",
                 "override_sso_activation_label": "",
                 "override_sso_activation_help": ""
@@ -10,8 +10,8 @@
         },
         "forum": {
             "pending_confirmation": {
-                "title": "",
-                "text": "",
+                "title": "Kontrolli oma e-posti",
+                "text": "Sinu konto on loodud, aga sa pole veel sisse loginud. Saatsime sulle kinnitamise lingi aadressile: {email}. Vajuta sellele lingile, et oma konto aktiveerida ja sisse logida.",
                 "spam_hint": "Kui see ei saabu mõne minuti jooksul, siis vaata oma räpsposti kausta.",
                 "close_button": "Selge",
                 "notice": "Sisse logimiseks kinnita oma e-posti aadress: saatsime lingi aadressile {email}."
