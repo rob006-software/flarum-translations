@@ -3,14 +3,14 @@
         "forum": {
             "sidebar": {
                 "heading": "",
-                "load_error": "",
-                "by_user": "",
-                "mentions": "",
-                "capped_notice": ""
+                "load_error": "Viidete laadimine ebaõnnestus.",
+                "by_user": "kasutajalt {username}",
+                "mentions": "{count, plural, one {# mainimine} other {# mainimist}}",
+                "capped_notice": "Viimase 50 näitamine."
             },
             "event_post": {
                 "text": "",
-                "post_specific": ""
+                "post_specific": " (spetsiifiline postitus)"
             },
             "notification": {
                 "text": ""
@@ -18,7 +18,7 @@
             "post_number": {
                 "tooltip": "",
                 "copied": "",
-                "copy_failed": ""
+                "copy_failed": "Kopeerimine ebaõnnestus. Viide on {ref}."
             }
         },
         "admin": {
@@ -30,9 +30,9 @@
             }
         },
         "api": {
-            "invalid_discussion_id": "",
-            "not_found": "",
-            "unexpected_error": ""
+            "invalid_discussion_id": "Vigane vestluse ID",
+            "not_found": "Ei leitud",
+            "unexpected_error": "Tekkis ootamatu tõrge."
         }
     }
 }
