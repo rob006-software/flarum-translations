@@ -2,8 +2,8 @@
 
 Translations for Estonian (`et`) are inherited from Flarum 1.x, but they can be adjusted
 independently after inheritance. This page lists all strings which have the same source string on both
-sides, but do not match between them: **5** are translated differently and **373** are
-translated only in `et`. Altogether they cover **33** components.
+sides, but do not match between them: **6** are translated differently and **485** are
+translated only in `et`. Altogether they cover **41** components.
 
 <!-- {% raw %} -->
 
@@ -13,6 +13,7 @@ translated only in `et`. Altogether they cover **33** components.
 | Component | Different translations | Missing translations |
 | --- | --- | --- |
 | `el-choco-admin-console` | 0 | [1](#el-choco-admin-console-missing) |
+| `ernestdefoe-aurora` | 0 | [20](#ernestdefoe-aurora-missing) |
 | `ffans-threadmarks` | 0 | [19](#ffans-threadmarks-missing) |
 | `fof-badges` | 0 | [155](#fof-badges-missing) |
 | `fof-bookmarks` | 0 | [8](#fof-bookmarks-missing) |
@@ -29,6 +30,8 @@ translated only in `et`. Altogether they cover **33** components.
 | `fof-signature` | 0 | [8](#fof-signature-missing) |
 | `fof-upgrade-advisor` | 0 | [37](#fof-upgrade-advisor-missing) |
 | `fof-user-bio` | [1](#fof-user-bio) | 0 |
+| `forumaker-magicread` | [1](#forumaker-magicread) | [13](#forumaker-magicread-missing) |
+| `forumaker-magicslider` | 0 | [26](#forumaker-magicslider-missing) |
 | `huoxin-money-with-history` | 0 | [1](#huoxin-money-with-history-missing) |
 | `huseyinfiliz-diff` | 0 | [12](#huseyinfiliz-diff-missing) |
 | `huseyinfiliz-sticky-title` | 0 | [1](#huseyinfiliz-sticky-title-missing) |
@@ -37,7 +40,11 @@ translated only in `et`. Altogether they cover **33** components.
 | `pianotell-flamoji` | 0 | [22](#pianotell-flamoji-missing) |
 | `prm-forum-activity` | 0 | [1](#prm-forum-activity-missing) |
 | `prm-hero-image` | [1](#prm-hero-image) | 0 |
+| `prm-messages` | 0 | [3](#prm-messages-missing) |
+| `prm-rank-banner` | 0 | [21](#prm-rank-banner-missing) |
+| `quasimo-carousel-grids` | 0 | [20](#quasimo-carousel-grids-missing) |
 | `quasimo-tag-sidebar` | 0 | [1](#quasimo-tag-sidebar-missing) |
+| `ralkage-account-lockout` | 0 | [7](#ralkage-account-lockout-missing) |
 | `ralkage-ad-management` | 0 | [1](#ralkage-ad-management-missing) |
 | `ralkage-cap-captcha` | 0 | [1](#ralkage-cap-captcha-missing) |
 | `ralkage-linked-accounts` | 0 | [1](#ralkage-linked-accounts-missing) |
@@ -45,6 +52,7 @@ translated only in `et`. Altogether they cover **33** components.
 | `resofire-menu-control` | [1](#resofire-menu-control) | 0 |
 | `tapao-auto-ai-moderation` | 0 | [1](#tapao-auto-ai-moderation-missing) |
 | `tapao-custom-landing-page` | [1](#tapao-custom-landing-page) | 0 |
+| `vlssu-cravatar` | 0 | [2](#vlssu-cravatar-missing) |
 
 
 ## Different translations
@@ -92,6 +100,18 @@ Each entry contains the English source string, followed by a diff between the tr
 ```
 
 See vormindamine ei sõltu postituse vormindamisest. Kui BB-koodi ja/või Markdown laiendused on sisse lülitatud, siis võib neid ka isikukirjelduse vormindamiseks kasutada. Piltide või multimeedia lisamine pole lubatud. Lisaprogrammid, mis laiendavad Flarumi vormindajat, peavad <del>\*otseselt\* </del>otseselt lubama isiku lühitutvustuses kasutamist.
+
+
+### `forumaker-magicread`
+
+#### [`forumaker-magicread.admin.settings.enable_pagination`](https://weblate.rob006.net/translate/flarum2/forumaker-magicread/et/?q=context%3A%3D%22forumaker-magicread.admin.settings.enable_pagination%22)
+
+> Add page navigation below the scroll bar
+
+```diff
+-Lehekülgedeks jagmine vestluse sees
++Lisa navigeerimine kerimisriba alla
+```
 
 
 ### `prm-hero-image`
@@ -149,6 +169,169 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 
 ```diff
 +Adminikonsool
+```
+
+
+### `ernestdefoe-aurora` (missing)
+
+#### [`ernestdefoe-aurora.admin.settings.accent_color`](https://weblate.rob006.net/translate/flarum2/ernestdefoe-aurora/et/?q=context%3A%3D%22ernestdefoe-aurora.admin.settings.accent_color%22)
+
+> Accent color
+
+```diff
++Aksendi värv
+```
+
+#### [`ernestdefoe-aurora.admin.settings.animate_background`](https://weblate.rob006.net/translate/flarum2/ernestdefoe-aurora/et/?q=context%3A%3D%22ernestdefoe-aurora.admin.settings.animate_background%22)
+
+> Animate aurora background
+
+```diff
++Animeeri virmalise tausta
+```
+
+#### [`ernestdefoe-aurora.admin.settings.glassmorphism`](https://weblate.rob006.net/translate/flarum2/ernestdefoe-aurora/et/?q=context%3A%3D%22ernestdefoe-aurora.admin.settings.glassmorphism%22)
+
+> Enable glassmorphism (frosted panels)
+
+```diff
++Lülita klaasi imitatsioon sisse (matt klaas)
+```
+
+#### [`ernestdefoe-aurora.admin.settings.glow`](https://weblate.rob006.net/translate/flarum2/ernestdefoe-aurora/et/?q=context%3A%3D%22ernestdefoe-aurora.admin.settings.glow%22)
+
+> Enable glow effects
+
+```diff
++Luba värvi kumamine
+```
+
+#### [`ernestdefoe-aurora.admin.settings.gradient_end`](https://weblate.rob006.net/translate/flarum2/ernestdefoe-aurora/et/?q=context%3A%3D%22ernestdefoe-aurora.admin.settings.gradient_end%22)
+
+> Primary gradient — end color
+
+```diff
++Peamine värviüleminek - lõpu värv
+```
+
+#### [`ernestdefoe-aurora.admin.settings.gradient_start`](https://weblate.rob006.net/translate/flarum2/ernestdefoe-aurora/et/?q=context%3A%3D%22ernestdefoe-aurora.admin.settings.gradient_start%22)
+
+> Primary gradient — start color
+
+```diff
++Peamine värviüleminek - alguse värv
+```
+
+#### [`ernestdefoe-aurora.forum.palette.apply`](https://weblate.rob006.net/translate/flarum2/ernestdefoe-aurora/et/?q=context%3A%3D%22ernestdefoe-aurora.forum.palette.apply%22)
+
+> Apply {palette} palette
+
+```diff
++Rakenda värviskeem {palette}
+```
+
+#### [`ernestdefoe-aurora.forum.palette.aurora`](https://weblate.rob006.net/translate/flarum2/ernestdefoe-aurora/et/?q=context%3A%3D%22ernestdefoe-aurora.forum.palette.aurora%22)
+
+> Aurora
+
+```diff
++Virmalised
+```
+
+#### [`ernestdefoe-aurora.forum.palette.button_label`](https://weblate.rob006.net/translate/flarum2/ernestdefoe-aurora/et/?q=context%3A%3D%22ernestdefoe-aurora.forum.palette.button_label%22)
+
+> Choose color palette
+
+```diff
++Vali värviskeem
+```
+
+#### [`ernestdefoe-aurora.forum.palette.ember`](https://weblate.rob006.net/translate/flarum2/ernestdefoe-aurora/et/?q=context%3A%3D%22ernestdefoe-aurora.forum.palette.ember%22)
+
+> Ember
+
+```diff
++Süsi
+```
+
+#### [`ernestdefoe-aurora.forum.palette.forest`](https://weblate.rob006.net/translate/flarum2/ernestdefoe-aurora/et/?q=context%3A%3D%22ernestdefoe-aurora.forum.palette.forest%22)
+
+> Forest
+
+```diff
++Mets
+```
+
+#### [`ernestdefoe-aurora.forum.palette.nebula`](https://weblate.rob006.net/translate/flarum2/ernestdefoe-aurora/et/?q=context%3A%3D%22ernestdefoe-aurora.forum.palette.nebula%22)
+
+> Nebula
+
+```diff
++Udukogu
+```
+
+#### [`ernestdefoe-aurora.forum.palette.ocean`](https://weblate.rob006.net/translate/flarum2/ernestdefoe-aurora/et/?q=context%3A%3D%22ernestdefoe-aurora.forum.palette.ocean%22)
+
+> Ocean
+
+```diff
++Ookean
+```
+
+#### [`ernestdefoe-aurora.forum.palette.palette`](https://weblate.rob006.net/translate/flarum2/ernestdefoe-aurora/et/?q=context%3A%3D%22ernestdefoe-aurora.forum.palette.palette%22)
+
+> Palette
+
+```diff
++Skeem
+```
+
+#### [`ernestdefoe-aurora.forum.palette.sunset`](https://weblate.rob006.net/translate/flarum2/ernestdefoe-aurora/et/?q=context%3A%3D%22ernestdefoe-aurora.forum.palette.sunset%22)
+
+> Sunset
+
+```diff
++Päikeseloojang
+```
+
+#### [`ernestdefoe-aurora.forum.palette.title`](https://weblate.rob006.net/translate/flarum2/ernestdefoe-aurora/et/?q=context%3A%3D%22ernestdefoe-aurora.forum.palette.title%22)
+
+> Color palette
+
+```diff
++Värviskeem
+```
+
+#### [`ernestdefoe-aurora.forum.widgets.discussions`](https://weblate.rob006.net/translate/flarum2/ernestdefoe-aurora/et/?q=context%3A%3D%22ernestdefoe-aurora.forum.widgets.discussions%22)
+
+> Discussions
+
+```diff
++Vestlused
+```
+
+#### [`ernestdefoe-aurora.forum.widgets.members`](https://weblate.rob006.net/translate/flarum2/ernestdefoe-aurora/et/?q=context%3A%3D%22ernestdefoe-aurora.forum.widgets.members%22)
+
+> Members
+
+```diff
++Liikmed
+```
+
+#### [`ernestdefoe-aurora.forum.widgets.online`](https://weblate.rob006.net/translate/flarum2/ernestdefoe-aurora/et/?q=context%3A%3D%22ernestdefoe-aurora.forum.widgets.online%22)
+
+> Online now
+
+```diff
++Praegu lehel
+```
+
+#### [`ernestdefoe-aurora.forum.widgets.posts`](https://weblate.rob006.net/translate/flarum2/ernestdefoe-aurora/et/?q=context%3A%3D%22ernestdefoe-aurora.forum.widgets.posts%22)
+
+> Posts
+
+```diff
++Postitused
 ```
 
 
@@ -2810,6 +2993,324 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 ```
 
 
+### `forumaker-magicread` (missing)
+
+#### [`forumaker-magicread.admin.settings.enable_counter_help`](https://weblate.rob006.net/translate/flarum2/forumaker-magicread/et/?q=context%3A%3D%22forumaker-magicread.admin.settings.enable_counter_help%22)
+
+> Adds a character counter to the top-right corner of the message input
+
+```diff
++Lisab vestluse tekstiakna üles paremale nurka märkide loenduri
+```
+
+#### [`forumaker-magicread.admin.settings.enable_discussion_pager`](https://weblate.rob006.net/translate/flarum2/forumaker-magicread/et/?q=context%3A%3D%22forumaker-magicread.admin.settings.enable_discussion_pager%22)
+
+> Show page navigation instead of scroll bar
+
+```diff
++Kerimisriba asemel näidatakse lehekülgedeks jagamist
+```
+
+#### [`forumaker-magicread.admin.settings.enable_discussion_pager_help`](https://weblate.rob006.net/translate/flarum2/forumaker-magicread/et/?q=context%3A%3D%22forumaker-magicread.admin.settings.enable_discussion_pager_help%22)
+
+> Removes the discussion scrubber, adds page navigation above and below the page and disables auto-scrolling
+
+```diff
++Eemaldab vestluse kerimisriba, lisab lehe algusesse ja lõppu lehekülgedeks jagamise valiku ning lülitab automaatse kerimise välja
+```
+
+#### [`forumaker-magicread.admin.settings.enable_pagination_help`](https://weblate.rob006.net/translate/flarum2/forumaker-magicread/et/?q=context%3A%3D%22forumaker-magicread.admin.settings.enable_pagination_help%22)
+
+> Keeps the discussion scrubber visible and adds a page picker below it
+
+```diff
++Vestluse kerimisriba on nähtav ja lisab selle alla lehekülje valiku
+```
+
+#### [`forumaker-magicread.admin.settings.enable_readmore_help`](https://weblate.rob006.net/translate/flarum2/forumaker-magicread/et/?q=context%3A%3D%22forumaker-magicread.admin.settings.enable_readmore_help%22)
+
+> Hides long posts on profile pages and adds a button to expand them
+
+```diff
++Peidab profiili lehelt pikad postitused ja lisab nupud nende laiendamiseks
+```
+
+#### [`forumaker-magicread.admin.settings.section_pagination`](https://weblate.rob006.net/translate/flarum2/forumaker-magicread/et/?q=context%3A%3D%22forumaker-magicread.admin.settings.section_pagination%22)
+
+> Pagination
+
+```diff
++Lehekülgedeks jagamine
+```
+
+#### [`forumaker-magicread.forum.pager.first`](https://weblate.rob006.net/translate/flarum2/forumaker-magicread/et/?q=context%3A%3D%22forumaker-magicread.forum.pager.first%22)
+
+> Return to the beginning
+
+```diff
++Tagasi algusesse
+```
+
+#### [`forumaker-magicread.forum.pager.go`](https://weblate.rob006.net/translate/flarum2/forumaker-magicread/et/?q=context%3A%3D%22forumaker-magicread.forum.pager.go%22)
+
+> Go
+
+```diff
++Mine
+```
+
+#### [`forumaker-magicread.forum.pager.input_label`](https://weblate.rob006.net/translate/flarum2/forumaker-magicread/et/?q=context%3A%3D%22forumaker-magicread.forum.pager.input_label%22)
+
+> Jump to page
+
+```diff
++Mine lehele
+```
+
+#### [`forumaker-magicread.forum.pager.last`](https://weblate.rob006.net/translate/flarum2/forumaker-magicread/et/?q=context%3A%3D%22forumaker-magicread.forum.pager.last%22)
+
+> Go to the last page
+
+```diff
++Mine viimasele lehele
+```
+
+#### [`forumaker-magicread.forum.pager.next`](https://weblate.rob006.net/translate/flarum2/forumaker-magicread/et/?q=context%3A%3D%22forumaker-magicread.forum.pager.next%22)
+
+> Next page
+
+```diff
++Järgmine leht
+```
+
+#### [`forumaker-magicread.forum.pager.page`](https://weblate.rob006.net/translate/flarum2/forumaker-magicread/et/?q=context%3A%3D%22forumaker-magicread.forum.pager.page%22)
+
+> Page
+
+```diff
++Leht
+```
+
+#### [`forumaker-magicread.forum.pager.prev`](https://weblate.rob006.net/translate/flarum2/forumaker-magicread/et/?q=context%3A%3D%22forumaker-magicread.forum.pager.prev%22)
+
+> Previous page
+
+```diff
++Eelmine leht
+```
+
+
+### `forumaker-magicslider` (missing)
+
+#### [`forumaker-magicslider.admin.settings.add_slide`](https://weblate.rob006.net/translate/flarum2/forumaker-magicslider/et/?q=context%3A%3D%22forumaker-magicslider.admin.settings.add_slide%22)
+
+> Add slide
+
+```diff
++Lisa slaid
+```
+
+#### [`forumaker-magicslider.admin.settings.autoplay`](https://weblate.rob006.net/translate/flarum2/forumaker-magicslider/et/?q=context%3A%3D%22forumaker-magicslider.admin.settings.autoplay%22)
+
+> Autoplay interval
+
+```diff
++Automaatse esitamise intervall
+```
+
+#### [`forumaker-magicslider.admin.settings.autoplay_help`](https://weblate.rob006.net/translate/flarum2/forumaker-magicslider/et/?q=context%3A%3D%22forumaker-magicslider.admin.settings.autoplay_help%22)
+
+> 0 disables auto slide. In seconds
+
+```diff
++0 lülitab automaatse slaidivahetuse välja. Väärtus on sekundites
+```
+
+#### [`forumaker-magicslider.admin.settings.delete`](https://weblate.rob006.net/translate/flarum2/forumaker-magicslider/et/?q=context%3A%3D%22forumaker-magicslider.admin.settings.delete%22)
+
+> Delete
+
+```diff
++Kustuta
+```
+
+#### [`forumaker-magicslider.admin.settings.disable_desktop`](https://weblate.rob006.net/translate/flarum2/forumaker-magicslider/et/?q=context%3A%3D%22forumaker-magicslider.admin.settings.disable_desktop%22)
+
+> Disable slider on desktop
+
+```diff
++Lülita slaidid töölaual välja
+```
+
+#### [`forumaker-magicslider.admin.settings.disable_desktop_help`](https://weblate.rob006.net/translate/flarum2/forumaker-magicslider/et/?q=context%3A%3D%22forumaker-magicslider.admin.settings.disable_desktop_help%22)
+
+> Hide on screens wider than 768px
+
+```diff
++Peida ekraanidel, mis on laiemad kui 768 pikslit
+```
+
+#### [`forumaker-magicslider.admin.settings.disable_mobile`](https://weblate.rob006.net/translate/flarum2/forumaker-magicslider/et/?q=context%3A%3D%22forumaker-magicslider.admin.settings.disable_mobile%22)
+
+> Disable slider on mobile
+
+```diff
++Lülita slaidid mobiilil välja
+```
+
+#### [`forumaker-magicslider.admin.settings.disable_mobile_help`](https://weblate.rob006.net/translate/flarum2/forumaker-magicslider/et/?q=context%3A%3D%22forumaker-magicslider.admin.settings.disable_mobile_help%22)
+
+> Hide on screens up to 768px
+
+```diff
++Peida ekraanidel, mis on kitsamad kui 768 pikslit
+```
+
+#### [`forumaker-magicslider.admin.settings.drag`](https://weblate.rob006.net/translate/flarum2/forumaker-magicslider/et/?q=context%3A%3D%22forumaker-magicslider.admin.settings.drag%22)
+
+> Drag to reorder
+
+```diff
++Järjekorra muutmiseks lohista
+```
+
+#### [`forumaker-magicslider.admin.settings.fit_to_layout`](https://weblate.rob006.net/translate/flarum2/forumaker-magicslider/et/?q=context%3A%3D%22forumaker-magicslider.admin.settings.fit_to_layout%22)
+
+> Align slider to main layout width
+
+```diff
++Lisa slaidid peamisele paigutuse laiusele
+```
+
+#### [`forumaker-magicslider.admin.settings.fit_to_layout_help`](https://weblate.rob006.net/translate/flarum2/forumaker-magicslider/et/?q=context%3A%3D%22forumaker-magicslider.admin.settings.fit_to_layout_help%22)
+
+> When enabled, the slider spans exactly the width of the main content container on tags or discussion list
+
+```diff
++Kui see on sisse lülitatud, siis slaidide laius on täpselt peamise siltide või vestluse konteineri laius
+```
+
+#### [`forumaker-magicslider.admin.settings.height`](https://weblate.rob006.net/translate/flarum2/forumaker-magicslider/et/?q=context%3A%3D%22forumaker-magicslider.admin.settings.height%22)
+
+> Height
+
+```diff
++Kõrgus
+```
+
+#### [`forumaker-magicslider.admin.settings.height_help`](https://weblate.rob006.net/translate/flarum2/forumaker-magicslider/et/?q=context%3A%3D%22forumaker-magicslider.admin.settings.height_help%22)
+
+> Fixed height for this screen type
+
+```diff
++Fikseeritud kõrgus selle ekraanitüübi jaoks
+```
+
+#### [`forumaker-magicslider.admin.settings.hide_on_tag_pages`](https://weblate.rob006.net/translate/flarum2/forumaker-magicslider/et/?q=context%3A%3D%22forumaker-magicslider.admin.settings.hide_on_tag_pages%22)
+
+> Hide slider on tag pages
+
+```diff
++Peida slaidid siltide leheküljel
+```
+
+#### [`forumaker-magicslider.admin.settings.hide_on_tag_pages_help`](https://weblate.rob006.net/translate/flarum2/forumaker-magicslider/et/?q=context%3A%3D%22forumaker-magicslider.admin.settings.hide_on_tag_pages_help%22)
+
+> Show Flarum's default tag hero on tag pages instead of the slider
+
+```diff
++Näita slaidide asemel Flarumi enda siltide teksti ja kirjeldust
+```
+
+#### [`forumaker-magicslider.admin.settings.image_placeholder`](https://weblate.rob006.net/translate/flarum2/forumaker-magicslider/et/?q=context%3A%3D%22forumaker-magicslider.admin.settings.image_placeholder%22)
+
+> Image URL
+
+```diff
++Pildi URL
+```
+
+#### [`forumaker-magicslider.admin.settings.link_placeholder`](https://weblate.rob006.net/translate/flarum2/forumaker-magicslider/et/?q=context%3A%3D%22forumaker-magicslider.admin.settings.link_placeholder%22)
+
+> Link URL
+
+```diff
++Lingi URL
+```
+
+#### [`forumaker-magicslider.admin.settings.new_tab`](https://weblate.rob006.net/translate/flarum2/forumaker-magicslider/et/?q=context%3A%3D%22forumaker-magicslider.admin.settings.new_tab%22)
+
+> Open in new tab
+
+```diff
++Ava uuel vahekaardil
+```
+
+#### [`forumaker-magicslider.admin.settings.padding`](https://weblate.rob006.net/translate/flarum2/forumaker-magicslider/et/?q=context%3A%3D%22forumaker-magicslider.admin.settings.padding%22)
+
+> Outer padding
+
+```diff
++Väline polster
+```
+
+#### [`forumaker-magicslider.admin.settings.padding_help`](https://weblate.rob006.net/translate/flarum2/forumaker-magicslider/et/?q=context%3A%3D%22forumaker-magicslider.admin.settings.padding_help%22)
+
+> Space around the slider block
+
+```diff
++Slaideri ploki ümber olev ruum
+```
+
+#### [`forumaker-magicslider.admin.settings.radius`](https://weblate.rob006.net/translate/flarum2/forumaker-magicslider/et/?q=context%3A%3D%22forumaker-magicslider.admin.settings.radius%22)
+
+> Border radius
+
+```diff
++Piirjoone raadius
+```
+
+#### [`forumaker-magicslider.admin.settings.radius_help`](https://weblate.rob006.net/translate/flarum2/forumaker-magicslider/et/?q=context%3A%3D%22forumaker-magicslider.admin.settings.radius_help%22)
+
+> Corner rounding
+
+```diff
++Nurga ümarus
+```
+
+#### [`forumaker-magicslider.admin.settings.section_behavior`](https://weblate.rob006.net/translate/flarum2/forumaker-magicslider/et/?q=context%3A%3D%22forumaker-magicslider.admin.settings.section_behavior%22)
+
+> Behavior
+
+```diff
++KÄitumine
+```
+
+#### [`forumaker-magicslider.admin.settings.section_mobile`](https://weblate.rob006.net/translate/flarum2/forumaker-magicslider/et/?q=context%3A%3D%22forumaker-magicslider.admin.settings.section_mobile%22)
+
+> Mobile
+
+```diff
++Mobiil
+```
+
+#### [`forumaker-magicslider.admin.settings.section_slides`](https://weblate.rob006.net/translate/flarum2/forumaker-magicslider/et/?q=context%3A%3D%22forumaker-magicslider.admin.settings.section_slides%22)
+
+> Slides
+
+```diff
++Slaidid
+```
+
+#### [`forumaker-magicslider.admin.settings.upload_error`](https://weblate.rob006.net/translate/flarum2/forumaker-magicslider/et/?q=context%3A%3D%22forumaker-magicslider.admin.settings.upload_error%22)
+
+> Could not upload image
+
+```diff
++Pildi üleslaadimine ebaõnnestus
+```
+
+
 ### `huoxin-money-with-history` (missing)
 
 #### [`huoxin-money-with-history.forum.modal.submit_button`](https://weblate.rob006.net/translate/flarum2/huoxin-money-with-history/et/?q=context%3A%3D%22huoxin-money-with-history.forum.modal.submit_button%22)
@@ -3143,6 +3644,367 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 ```
 
 
+### `prm-messages` (missing)
+
+#### [`prm-messages.admin.settings.public_chat_help`](https://weblate.rob006.net/translate/flarum2/prm-messages/et/?q=context%3A%3D%22prm-messages.admin.settings.public_chat_help%22)
+
+> When enabled, members can talk in a shared chat room. When off, the page and menu are hidden.
+
+```diff
++Kui see on sisse lülitatud, siis saavad kasutajad vestelda jadatud kiirvestluses. Kui see on välja lülitatud, siis lehekülg ja menüü on peidetud.
+```
+
+#### [`prm-messages.forum.chat.disabled`](https://weblate.rob006.net/translate/flarum2/prm-messages/et/?q=context%3A%3D%22prm-messages.forum.chat.disabled%22)
+
+> Public chat is turned off.
+
+```diff
++Avalik kiirvestlus on välja lülitatud.
+```
+
+#### [`prm-messages.forum.chat.login`](https://weblate.rob006.net/translate/flarum2/prm-messages/et/?q=context%3A%3D%22prm-messages.forum.chat.login%22)
+
+> Log in to write in chat.
+
+```diff
++Logi sisse, et kirjutada kiirvestlusesse.
+```
+
+
+### `prm-rank-banner` (missing)
+
+#### [`prm-rank-banner.admin.color_label`](https://weblate.rob006.net/translate/flarum2/prm-rank-banner/et/?q=context%3A%3D%22prm-rank-banner.admin.color_label%22)
+
+> Color
+
+```diff
++Värv
+```
+
+#### [`prm-rank-banner.admin.guest_note`](https://weblate.rob006.net/translate/flarum2/prm-rank-banner/et/?q=context%3A%3D%22prm-rank-banner.admin.guest_note%22)
+
+> The Guest group is never shown as a banner.
+
+```diff
++Külaliste gruppi ei näidata kunagi bännerina.
+```
+
+#### [`prm-rank-banner.admin.help`](https://weblate.rob006.net/translate/flarum2/prm-rank-banner/et/?q=context%3A%3D%22prm-rank-banner.admin.help%22)
+
+> Manage each group’s rank banner here. The default style uses icon + color + name, or upload a custom horizontal image like XenForo.
+
+```diff
++Halda iga grupi tiitli bännerit. Vaikimisi stiil kasutab ikooni + värvi + nimi või üleslaetud kohandatud horisontaalset pilti nagu XenForo.
+```
+
+#### [`prm-rank-banner.admin.icon_help`](https://weblate.rob006.net/translate/flarum2/prm-rank-banner/et/?q=context%3A%3D%22prm-rank-banner.admin.icon_help%22)
+
+> Font Awesome class, e.g. fas fa-star
+
+```diff
++Font Awesome klass, nt. fas fa-star
+```
+
+#### [`prm-rank-banner.admin.icon_label`](https://weblate.rob006.net/translate/flarum2/prm-rank-banner/et/?q=context%3A%3D%22prm-rank-banner.admin.icon_label%22)
+
+> Icon
+
+```diff
++Ikoon
+```
+
+#### [`prm-rank-banner.admin.image_help`](https://weblate.rob006.net/translate/flarum2/prm-rank-banner/et/?q=context%3A%3D%22prm-rank-banner.admin.image_help%22)
+
+> PNG, JPG, GIF or WEBP. Max 1 MB. Transparent PNG recommended.
+
+```diff
++PNG, JPG, GIF või WEBP. Maks. 1 MB. Soovitatud on läbipaistev PNG.
+```
+
+#### [`prm-rank-banner.admin.image_label`](https://weblate.rob006.net/translate/flarum2/prm-rank-banner/et/?q=context%3A%3D%22prm-rank-banner.admin.image_label%22)
+
+> Horizontal banner image
+
+```diff
++Horisontaalne bänneri pilt
+```
+
+#### [`prm-rank-banner.admin.label_help`](https://weblate.rob006.net/translate/flarum2/prm-rank-banner/et/?q=context%3A%3D%22prm-rank-banner.admin.label_help%22)
+
+> Leave empty to use the rank name.
+
+```diff
++Jäta tühjaks, et kasutada tiitli nime.
+```
+
+#### [`prm-rank-banner.admin.label_label`](https://weblate.rob006.net/translate/flarum2/prm-rank-banner/et/?q=context%3A%3D%22prm-rank-banner.admin.label_label%22)
+
+> Banner text
+
+```diff
++Bänneri tekst
+```
+
+#### [`prm-rank-banner.admin.name_label`](https://weblate.rob006.net/translate/flarum2/prm-rank-banner/et/?q=context%3A%3D%22prm-rank-banner.admin.name_label%22)
+
+> Rank name
+
+```diff
++Tiitli nimi
+```
+
+#### [`prm-rank-banner.admin.preview_label`](https://weblate.rob006.net/translate/flarum2/prm-rank-banner/et/?q=context%3A%3D%22prm-rank-banner.admin.preview_label%22)
+
+> Preview
+
+```diff
++Eelvaade
+```
+
+#### [`prm-rank-banner.admin.remove_image_button`](https://weblate.rob006.net/translate/flarum2/prm-rank-banner/et/?q=context%3A%3D%22prm-rank-banner.admin.remove_image_button%22)
+
+> Remove image
+
+```diff
++Eemalda pilt
+```
+
+#### [`prm-rank-banner.admin.save_button`](https://weblate.rob006.net/translate/flarum2/prm-rank-banner/et/?q=context%3A%3D%22prm-rank-banner.admin.save_button%22)
+
+> Save
+
+```diff
++Salvesta
+```
+
+#### [`prm-rank-banner.admin.saved`](https://weblate.rob006.net/translate/flarum2/prm-rank-banner/et/?q=context%3A%3D%22prm-rank-banner.admin.saved%22)
+
+> Saved
+
+```diff
++Salvestatud
+```
+
+#### [`prm-rank-banner.admin.show_label`](https://weblate.rob006.net/translate/flarum2/prm-rank-banner/et/?q=context%3A%3D%22prm-rank-banner.admin.show_label%22)
+
+> Show on forum
+
+```diff
++Näita foorumis
+```
+
+#### [`prm-rank-banner.admin.style_default`](https://weblate.rob006.net/translate/flarum2/prm-rank-banner/et/?q=context%3A%3D%22prm-rank-banner.admin.style_default%22)
+
+> Default (icon + text)
+
+```diff
++Vaikeväärtus (ikoon + tekst)
+```
+
+#### [`prm-rank-banner.admin.style_image`](https://weblate.rob006.net/translate/flarum2/prm-rank-banner/et/?q=context%3A%3D%22prm-rank-banner.admin.style_image%22)
+
+> Custom image
+
+```diff
++Kohandatud pilt
+```
+
+#### [`prm-rank-banner.admin.style_label`](https://weblate.rob006.net/translate/flarum2/prm-rank-banner/et/?q=context%3A%3D%22prm-rank-banner.admin.style_label%22)
+
+> Banner style
+
+```diff
++Bänneri stiil
+```
+
+#### [`prm-rank-banner.admin.title`](https://weblate.rob006.net/translate/flarum2/prm-rank-banner/et/?q=context%3A%3D%22prm-rank-banner.admin.title%22)
+
+> Ranks
+
+```diff
++Tiitlid
+```
+
+#### [`prm-rank-banner.admin.upload_button`](https://weblate.rob006.net/translate/flarum2/prm-rank-banner/et/?q=context%3A%3D%22prm-rank-banner.admin.upload_button%22)
+
+> Upload image
+
+```diff
++Laadi pilt üles
+```
+
+#### [`prm-rank-banner.forum.rank_banner_label`](https://weblate.rob006.net/translate/flarum2/prm-rank-banner/et/?q=context%3A%3D%22prm-rank-banner.forum.rank_banner_label%22)
+
+> {name} rank
+
+```diff
++{name} tiitel
+```
+
+
+### `quasimo-carousel-grids` (missing)
+
+#### [`carousel-grids.admin.add_item`](https://weblate.rob006.net/translate/flarum2/quasimo-carousel-grids/et/?q=context%3A%3D%22carousel-grids.admin.add_item%22)
+
+> Add Item
+
+```diff
++Lisa kirje
+```
+
+#### [`carousel-grids.admin.background_image`](https://weblate.rob006.net/translate/flarum2/quasimo-carousel-grids/et/?q=context%3A%3D%22carousel-grids.admin.background_image%22)
+
+> Background Image URL
+
+```diff
++Taustapildi URL
+```
+
+#### [`carousel-grids.admin.columns_label`](https://weblate.rob006.net/translate/flarum2/quasimo-carousel-grids/et/?q=context%3A%3D%22carousel-grids.admin.columns_label%22)
+
+> Columns per row (desktop)
+
+```diff
++Veerge rea kohta (töölaud)
+```
+
+#### [`carousel-grids.admin.description`](https://weblate.rob006.net/translate/flarum2/quasimo-carousel-grids/et/?q=context%3A%3D%22carousel-grids.admin.description%22)
+
+> Description
+
+```diff
++Kirjeldus
+```
+
+#### [`carousel-grids.admin.edit_item`](https://weblate.rob006.net/translate/flarum2/quasimo-carousel-grids/et/?q=context%3A%3D%22carousel-grids.admin.edit_item%22)
+
+> Edit Item
+
+```diff
++Muuda kirjet
+```
+
+#### [`carousel-grids.admin.image_position`](https://weblate.rob006.net/translate/flarum2/quasimo-carousel-grids/et/?q=context%3A%3D%22carousel-grids.admin.image_position%22)
+
+> Logo Position
+
+```diff
++Logo asukoht
+```
+
+#### [`carousel-grids.admin.items_label`](https://weblate.rob006.net/translate/flarum2/quasimo-carousel-grids/et/?q=context%3A%3D%22carousel-grids.admin.items_label%22)
+
+> Manage Grid Items
+
+```diff
++Halda kirjeid
+```
+
+#### [`carousel-grids.admin.link`](https://weblate.rob006.net/translate/flarum2/quasimo-carousel-grids/et/?q=context%3A%3D%22carousel-grids.admin.link%22)
+
+> Link URL (optional)
+
+```diff
++Lingi URL (valikuline)
+```
+
+#### [`carousel-grids.admin.logo`](https://weblate.rob006.net/translate/flarum2/quasimo-carousel-grids/et/?q=context%3A%3D%22carousel-grids.admin.logo%22)
+
+> Logo URL (optional)
+
+```diff
++Logo URL (valikuline)
+```
+
+#### [`carousel-grids.admin.manage_items`](https://weblate.rob006.net/translate/flarum2/quasimo-carousel-grids/et/?q=context%3A%3D%22carousel-grids.admin.manage_items%22)
+
+> Manage Items
+
+```diff
++Halda kirjeid
+```
+
+#### [`carousel-grids.admin.position_after_hero`](https://weblate.rob006.net/translate/flarum2/quasimo-carousel-grids/et/?q=context%3A%3D%22carousel-grids.admin.position_after_hero%22)
+
+> After Hero Section
+
+```diff
++Päise all
+```
+
+#### [`carousel-grids.admin.position_before_footer`](https://weblate.rob006.net/translate/flarum2/quasimo-carousel-grids/et/?q=context%3A%3D%22carousel-grids.admin.position_before_footer%22)
+
+> Before Footer
+
+```diff
++Jaluse kohal
+```
+
+#### [`carousel-grids.admin.position_label`](https://weblate.rob006.net/translate/flarum2/quasimo-carousel-grids/et/?q=context%3A%3D%22carousel-grids.admin.position_label%22)
+
+> Display Position
+
+```diff
++Näitamise asukoht
+```
+
+#### [`carousel-grids.admin.position_left`](https://weblate.rob006.net/translate/flarum2/quasimo-carousel-grids/et/?q=context%3A%3D%22carousel-grids.admin.position_left%22)
+
+> Left
+
+```diff
++Vasakul
+```
+
+#### [`carousel-grids.admin.position_top`](https://weblate.rob006.net/translate/flarum2/quasimo-carousel-grids/et/?q=context%3A%3D%22carousel-grids.admin.position_top%22)
+
+> Top
+
+```diff
++Üleval
+```
+
+#### [`carousel-grids.admin.save_settings`](https://weblate.rob006.net/translate/flarum2/quasimo-carousel-grids/et/?q=context%3A%3D%22carousel-grids.admin.save_settings%22)
+
+> Save Settings
+
+```diff
++Salvesta seaded
+```
+
+#### [`carousel-grids.admin.scope_all`](https://weblate.rob006.net/translate/flarum2/quasimo-carousel-grids/et/?q=context%3A%3D%22carousel-grids.admin.scope_all%22)
+
+> All Pages
+
+```diff
++Kõik lehel
+```
+
+#### [`carousel-grids.admin.scope_homepage`](https://weblate.rob006.net/translate/flarum2/quasimo-carousel-grids/et/?q=context%3A%3D%22carousel-grids.admin.scope_homepage%22)
+
+> Homepage Only
+
+```diff
++Ainult avalehel
+```
+
+#### [`carousel-grids.admin.scope_label`](https://weblate.rob006.net/translate/flarum2/quasimo-carousel-grids/et/?q=context%3A%3D%22carousel-grids.admin.scope_label%22)
+
+> Display Scope
+
+```diff
++Näita ulatust
+```
+
+#### [`carousel-grids.admin.title`](https://weblate.rob006.net/translate/flarum2/quasimo-carousel-grids/et/?q=context%3A%3D%22carousel-grids.admin.title%22)
+
+> Title
+
+```diff
++Pealkiri
+```
+
+
 ### `quasimo-tag-sidebar` (missing)
 
 #### [`quasimo-tag-sidebar.forum.edit_button`](https://weblate.rob006.net/translate/flarum2/quasimo-tag-sidebar/et/?q=context%3A%3D%22quasimo-tag-sidebar.forum.edit_button%22)
@@ -3151,6 +4013,65 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 
 ```diff
 +Muuda külgriba
+```
+
+
+### `ralkage-account-lockout` (missing)
+
+#### [`ralkage-account-lockout.admin.settings.max_attempts_label`](https://weblate.rob006.net/translate/flarum2/ralkage-account-lockout/et/?q=context%3A%3D%22ralkage-account-lockout.admin.settings.max_attempts_label%22)
+
+> Maximum Failed Login Attempts
+
+```diff
++Maksimaalne ebaõnnestunud sisselogimiste arv
+```
+
+#### [`ralkage-account-lockout.admin.users.lock_status_column`](https://weblate.rob006.net/translate/flarum2/ralkage-account-lockout/et/?q=context%3A%3D%22ralkage-account-lockout.admin.users.lock_status_column%22)
+
+> Lock Status
+
+```diff
++Lukustamist staatus
+```
+
+#### [`ralkage-account-lockout.admin.users.unlock_button`](https://weblate.rob006.net/translate/flarum2/ralkage-account-lockout/et/?q=context%3A%3D%22ralkage-account-lockout.admin.users.unlock_button%22)
+
+> Unlock
+
+```diff
++Eemalda lukustus
+```
+
+#### [`ralkage-account-lockout.api.error.locked_manual`](https://weblate.rob006.net/translate/flarum2/ralkage-account-lockout/et/?q=context%3A%3D%22ralkage-account-lockout.api.error.locked_manual%22)
+
+> Account is locked. Contact an administrator.
+
+```diff
++Konto on lukustatud. Võta ühendust administraatoriga.
+```
+
+#### [`ralkage-account-lockout.forum.unlock_modal.title`](https://weblate.rob006.net/translate/flarum2/ralkage-account-lockout/et/?q=context%3A%3D%22ralkage-account-lockout.forum.unlock_modal.title%22)
+
+> Unlock {username}
+
+```diff
++Eemalda kasutaja {username} lukustus
+```
+
+#### [`ralkage-account-lockout.forum.user_badge.locked_tooltip`](https://weblate.rob006.net/translate/flarum2/ralkage-account-lockout/et/?q=context%3A%3D%22ralkage-account-lockout.forum.user_badge.locked_tooltip%22)
+
+> Account Locked
+
+```diff
++Konto on lukustatud
+```
+
+#### [`ralkage-account-lockout.forum.user_controls.unlock_button`](https://weblate.rob006.net/translate/flarum2/ralkage-account-lockout/et/?q=context%3A%3D%22ralkage-account-lockout.forum.user_controls.unlock_button%22)
+
+> Unlock
+
+```diff
++Eemalda lukustus
 ```
 
 
@@ -3206,6 +4127,25 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 
 ```diff
 +ModerationAI seaded
+```
+
+
+### `vlssu-cravatar` (missing)
+
+#### [`vlssu-flarum-cravatar.forum.settings.use-cravatar`](https://weblate.rob006.net/translate/flarum2/vlssu-cravatar/et/?q=context%3A%3D%22vlssu-flarum-cravatar.forum.settings.use-cravatar%22)
+
+> Use Cravatar avatar
+
+```diff
++Kasuta Cravatari avatari
+```
+
+#### [`vlssu-flarum-cravatar.forum.settings.use-uploaded`](https://weblate.rob006.net/translate/flarum2/vlssu-cravatar/et/?q=context%3A%3D%22vlssu-flarum-cravatar.forum.settings.use-uploaded%22)
+
+> Use uploaded avatar
+
+```diff
++Kasuta üles laaditud avatari
 ```
 
 <!-- {% endraw %} -->
