@@ -45,13 +45,13 @@
                     "source_help": "בחרו כיצד נטענים סמלי FontAwesome. \"מקומי\" משתמש בגופנים המובנים, \"CDN\" טוען מ-CDN, ו-\"Kit\" משתמש ב-FontAwesome Kits עם סמלים מותאמים אישית.",
                     "source_local": "מקומי (מובנה)",
                     "source_cdn": "CDN",
-                    "source_kit": "FontAwesome Kit",
+                    "source_kit": "ערכת FontAwesome",
                     "cdn_url_label": "כתובת URL של CDN",
                     "cdn_url_help": "כתובת URL מלאה לקובץ ה-CSS של FontAwesome ב-CDN",
                     "kit_url_label": "כתובת URL של Kit",
                     "kit_url_help": "כתובת ה-URL של סקריפט ה-FontAwesome Kit שלך (מתוך kit.fontawesome.com)",
                     "forced_style_label": "אילוץ סגנון סמלים",
-                    "forced_style_help": "כפה על כל סמל להשתמש בסגנון FontAwesome מסוים, לדוגמה \"fa-duotone fa-light\" או \"fa-regular\". מחליף את הסגנון שהוגדר על ידי הליבה וההרחבות (סמלי מותגים לעולם אינם משתנים). מקור הסמלים שלך חייב לתמוך בסגנון זה: הסמלים המובנים הם FontAwesome Free, המכסה רק כמה מאות סמלים מחוץ לסגנון solid, כך שאילוץ סגנון אחר ישאיר את רוב הסמלים ריקים. כל הסגנונות זמינים באמצעות FontAwesome Pro דרך CDN או Kit. השאר ריק כדי להשבית.",
+                    "forced_style_help": "כפייה על כל סמל להשתמש בסגנון FontAwesome מסוים, לדוגמה \"fa-duotone fa-light\" או \"fa-regular\". מחליף את הסגנון שהוגדר על ידי הליבה וההרחבות (סמלי מותגים לעולם אינם משתנים). מקור הסמלים שלך חייב לתמוך בסגנון זה: הסמלים המובנים הם FontAwesome Free, המכסה רק כמה מאות סמלים מחוץ לסגנון solid, כך שאילוץ סגנון אחר ישאיר את רוב הסמלים ריקים. כל הסגנונות זמינים באמצעות FontAwesome Pro דרך CDN או Kit. השאר ריק כדי להשבית.",
                     "config_override": {
                         "label": "עקיפת תצורה",
                         "help": "הגדרות FontAwesome מוגדרות כעת בקובץ config.php שלך ולא ניתן לשנותן כאן."
