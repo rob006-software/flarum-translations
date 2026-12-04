@@ -1275,6 +1275,10 @@ return [
 	'mrcaspan-flarum2-events-calendar' => [
 		'tag' => 'https://raw.githubusercontent.com/MrCaspan/flarum2-events-calendar/v1.3.1/resources/locale/en.yml',
 	],
+	'nwnuyhs-for-you' => [
+		'tag' => 'https://raw.githubusercontent.com/nwnuyhs/flarum-for-you/v1.0.1/locale/en.yml',
+		'__builtInLanguages' => ['zh_Hans'],
+	],
 	'nwnuyhs-user-manager' => [
 		'tag' => 'https://raw.githubusercontent.com/nwnuyhs/flarum-user-manager/v1.1.0/locale/en.yml',
 		'__builtInLanguages' => ['zh_Hans'],
