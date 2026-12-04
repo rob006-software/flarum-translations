@@ -2,11 +2,12 @@
     "fof-profile-image-crop": {
         "forum": {
             "modal": {
+                "animation_flattened": "This animation can't be kept, so your avatar will be a still image.",
                 "crop_too_small": "The selected area is too small — select at least {size}×{size} pixels for a sharp avatar.",
                 "error": {
-                    "failed_to_load_cropper": "Failed to load the image cropper.",
                     "generic_resize": "Something went wrong while cropping & resizing the image.",
-                    "get_image_data": "Failed to crop. Make sure your browser's fingerprinting protection is disabled."
+                    "get_image_data": "Failed to crop. Make sure your browser's fingerprinting protection is disabled.",
+                    "unreadable_image": "This file couldn't be opened as an image. Try a JPEG, PNG or WebP image."
                 },
                 "help_text": "The image upload may fail if your browser's privacy settings are very strict. If you're having trouble, try disabling fingerprinting protection. Otherwise, you can <disableCrop>disable cropping altogether</disableCrop>.\n",
                 "submit_button": "Upload",

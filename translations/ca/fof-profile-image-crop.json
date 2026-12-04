@@ -2,11 +2,13 @@
     "fof-profile-image-crop": {
         "forum": {
             "modal": {
+                "animation_flattened": "",
                 "crop_too_small": "",
                 "error": {
-                    "failed_to_load_cropper": "No s'ha pogut carregar el retallador d'imatges.",
                     "generic_resize": "S'ha produït algun error al retallar i redimensionar la imatge.",
-                    "get_image_data": "No s'ha pogut retallar. Comprova que la protecció d'empremtes digitals del teu navegador estigui desactivada."
+                    "get_image_data": "No s'ha pogut retallar. Comprova que la protecció d'empremtes digitals del teu navegador estigui desactivada.",
+                    "unreadable_image": "",
+                    "failed_to_load_cropper": "No s'ha pogut carregar el retallador d'imatges."
                 },
                 "help_text": "",
                 "submit_button": "Pujar",

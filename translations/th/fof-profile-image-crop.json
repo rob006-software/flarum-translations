@@ -2,11 +2,13 @@
     "fof-profile-image-crop": {
         "forum": {
             "modal": {
+                "animation_flattened": "",
                 "crop_too_small": "",
                 "error": {
-                    "failed_to_load_cropper": "ไม่สามารถเรียกใช้ระบบตัดครอบรูปภาพ (Image Cropper) ได้",
                     "generic_resize": "เกิดข้อผิดพลาดในการจัดขนาดและตัดครอบรูปภาพ",
-                    "get_image_data": "การตัดครอบรูปภาพล้มเหลว โปรดตรวจสอบและทดลองปิดการทำงานของระบบป้องกันการตามรอยลายนิ้วมือเบราว์เซอร์ (Fingerprinting Protection) ของคุณแล้วทดลองใหม่อีกครั้ง"
+                    "get_image_data": "การตัดครอบรูปภาพล้มเหลว โปรดตรวจสอบและทดลองปิดการทำงานของระบบป้องกันการตามรอยลายนิ้วมือเบราว์เซอร์ (Fingerprinting Protection) ของคุณแล้วทดลองใหม่อีกครั้ง",
+                    "unreadable_image": "",
+                    "failed_to_load_cropper": "ไม่สามารถเรียกใช้ระบบตัดครอบรูปภาพ (Image Cropper) ได้"
                 },
                 "help_text": "",
                 "submit_button": "อัปโหลดตรง",
