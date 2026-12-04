@@ -1,178 +1,178 @@
 {
     "huseyinfiliz-theme-transitions": {
         "admin": {
-            "navigation": "",
+            "navigation": "Розділи Theme Transitions",
             "tabs": {
-                "effects": "",
-                "customization": "",
-                "settings": "",
-                "integrations": ""
+                "effects": "Ефекти",
+                "customization": "Налаштування ефектів",
+                "settings": "Налаштування",
+                "integrations": "Інтеграції"
             },
             "tab_descriptions": {
-                "effects": "",
-                "effects_info": "",
-                "customization": "",
-                "customization_info": "",
-                "settings": "",
-                "settings_info": "",
-                "integrations": "",
-                "integrations_info": ""
+                "effects": "Виберіть анімацію, яку відвідувачі бачитимуть під час перемикання між світлою й темною темами.",
+                "effects_info": "Для відвідувачів за потреби завантажується лише модуль JavaScript активного ефекту. Натисніть картку, щоб вибрати ефект, або кнопку відтворення, щоб переглянути його.",
+                "customization": "Налаштуйте тривалість анімації, криву швидкості й параметри руху окремих ефектів.",
+                "customization_info": "Поточний ефект: {effect}. {description}",
+                "settings": "Визначте, де відтворювати переходи та як враховувати налаштування доступності й мобільні пристрої.",
+                "settings_info": "Theme Transitions підключається до app.setColorScheme() у Flarum 2, коли користувач перемикає колірну схему. Під час завантаження сторінки або зміни системного prefers-color-scheme тема перемикається миттєво. У браузерах без підтримки анімація не відтворюється.",
+                "integrations": "Працює зі штатним перемикачем тем Flarum 2, налаштуваннями вигляду й сумісними розширеннями тем.",
+                "integrations_info": "Розширення, які перемикають теми через app.setColorScheme() у Flarum 2, автоматично використовують вибраний ефект переходу й координати елемента, що його запускає."
             },
             "integrations": {
-                "status_active": "",
-                "status_disabled": "",
-                "status_not_installed": "",
+                "status_active": "Активне",
+                "status_disabled": "Установлено (вимкнено)",
+                "status_not_installed": "Не встановлено",
                 "simple_dark_mode": {
-                    "title": "",
-                    "package": "",
-                    "description": "",
-                    "active_note": "",
-                    "disabled_note": "",
-                    "install_note": "",
-                    "open_settings": "",
-                    "open_extension": "",
-                    "github": "",
-                    "discuss": "",
-                    "copy_command": "",
-                    "copied_command": ""
+                    "title": "Simple Dark Mode",
+                    "package": "huseyinfiliz/simple-dark-mode",
+                    "description": "Додає до шапки форуму кнопку, якою гості й учасники можуть перемикати світлу й темну теми одним натисканням. Після натискання вибрана анімація Theme Transitions починається від кнопки.",
+                    "active_note": "Розширення виявлено й увімкнено на цьому форумі. Натискання перемикача в шапці запускає вибраний ефект.",
+                    "disabled_note": "Розширення встановлено, але зараз вимкнено. Увімкніть його, щоб додати в шапку перемикач тем з анімацією Theme Transitions.",
+                    "install_note": "Розширення ще не встановлено. Установіть його через Composer, щоб додати для гостей і учасників швидкий перемикач тем з анімацією Theme Transitions.",
+                    "open_settings": "Відкрити налаштування",
+                    "open_extension": "Відкрити розширення",
+                    "github": "GitHub",
+                    "discuss": "Flarum Discuss",
+                    "copy_command": "Копіювати",
+                    "copied_command": "Скопійовано"
                 }
             },
             "preview": {
-                "title": "",
-                "help": "",
-                "button": "",
-                "card_button": ""
+                "title": "Попередній перегляд переходу",
+                "help": "Перевіряє поточні незбережені налаштування прямо на цій сторінці. Збережена тема користувача не змінюється.",
+                "button": "Переглянути перехід",
+                "card_button": "Переглянути ефект «{effect}»"
             },
             "categories": {
-                "radial": "",
-                "geometric": "",
-                "cinematic": ""
+                "radial": "Радіальні переходи",
+                "geometric": "Геометричні переходи й маски",
+                "cinematic": "Кінематографічні ефекти й рух"
             },
             "sections": {
-                "timing": "",
-                "effect_options": "",
-                "behavior": ""
+                "timing": "Тривалість і крива швидкості",
+                "effect_options": "Налаштування ефекту",
+                "behavior": "Поведінка й сумісність"
             },
             "validation": {
-                "valid_easing": "",
-                "invalid_easing": ""
+                "valid_easing": "Коректна крива швидкості",
+                "invalid_easing": "Некоректна крива (буде використано криву Telegram)"
             },
             "effects": {
                 "circle": {
-                    "name": "",
-                    "description": ""
+                    "name": "Розкриття колом (Telegram)",
+                    "description": "Нова тема розкривається чітким колом від натиснутого перемикача."
                 },
                 "circle-shrink": {
-                    "name": "",
-                    "description": ""
+                    "name": "Стискання кола",
+                    "description": "Попередня тема стискається до точки, з якої почався перехід."
                 },
                 "circle-blur": {
-                    "name": "",
-                    "description": ""
+                    "name": "Розмите коло",
+                    "description": "Нова тема з’являється в колі з м’якими краями та легким розмиттям."
                 },
                 "wipe": {
-                    "name": "",
-                    "description": ""
+                    "name": "Заміщення з краю",
+                    "description": "Нова тема послідовно заповнює видиму область від вибраного краю."
                 },
                 "diagonal": {
-                    "name": "",
-                    "description": ""
+                    "name": "Діагональний перехід",
+                    "description": "Тема змінюється по діагоналі з кута в кут під кутом 45°."
                 },
                 "split": {
-                    "name": "",
-                    "description": ""
+                    "name": "Подвійна завіса",
+                    "description": "Тема розкривається від центру в обидва боки, як завіса."
                 },
                 "diamond": {
-                    "name": "",
-                    "description": ""
+                    "name": "Розкриття ромбом",
+                    "description": "Нова тема розкривається ромбом із чіткими краями від початкової точки."
                 },
                 "iris": {
-                    "name": "",
-                    "description": ""
+                    "name": "Діафрагма камери",
+                    "description": "Восьмикутний затвор відкривається з легким обертанням діафрагми."
                 },
                 "blinds": {
-                    "name": "",
-                    "description": ""
+                    "name": "Жалюзі",
+                    "description": "Нова тема одночасно з’являється в кількох смугах."
                 },
                 "fade": {
-                    "name": "",
-                    "description": ""
+                    "name": "Плавна зміна прозорості",
+                    "description": "Тема плавно змінюється лише за рахунок прозорості, без переміщення елементів."
                 },
                 "blur": {
-                    "name": "",
-                    "description": ""
+                    "name": "Плавне розмиття",
+                    "description": "Теми плавно змінюються з легким гаусовим розмиттям."
                 },
                 "zoom": {
-                    "name": "",
-                    "description": ""
+                    "name": "Масштабування від точки",
+                    "description": "Легка зміна масштабу й прозорості від початкової точки."
                 },
                 "slide": {
-                    "name": "",
-                    "description": ""
+                    "name": "Зсув із паралаксом",
+                    "description": "Нова тема плавно зсуває попередню вбік."
                 },
                 "flip": {
-                    "name": "",
-                    "description": ""
+                    "name": "Обертання картки в 3D",
+                    "description": "Видима область обертається в тривимірній перспективі під час зміни теми."
                 }
             },
             "options": {
                 "easing": {
-                    "telegram": "",
-                    "smooth": "",
-                    "ease-out": "",
-                    "ease-in-out": "",
-                    "spring": "",
-                    "linear": "",
-                    "custom": ""
+                    "telegram": "Крива Telegram (типова)",
+                    "smooth": "Плавна крива Material",
+                    "ease-out": "Експоненційне сповільнення",
+                    "ease-in-out": "Симетричне прискорення й сповільнення",
+                    "spring": "М’яке пружне відхилення",
+                    "linear": "Лінійна",
+                    "custom": "Власна крива cubic-bezier()"
                 },
                 "origin": {
-                    "trigger": "",
-                    "center": "",
-                    "top-left": "",
-                    "top-right": "",
-                    "bottom-left": "",
-                    "bottom-right": ""
+                    "trigger": "Натиснутий перемикач або інший елемент запуску (типово)",
+                    "center": "Центр видимої області",
+                    "top-left": "Верхній лівий кут",
+                    "top-right": "Верхній правий кут",
+                    "bottom-left": "Нижній лівий кут",
+                    "bottom-right": "Нижній правий кут"
                 },
                 "direction": {
-                    "left-to-right": "",
-                    "right-to-left": "",
-                    "top-to-bottom": "",
-                    "bottom-to-top": ""
+                    "left-to-right": "Зліва направо",
+                    "right-to-left": "Справа наліво",
+                    "top-to-bottom": "Згори вниз",
+                    "bottom-to-top": "Знизу вгору"
                 },
                 "reverse_mode": {
-                    "none": "",
-                    "on-light": "",
-                    "on-dark": "",
-                    "alternate": ""
+                    "none": "Не змінювати напрямок",
+                    "on-light": "Змінювати напрямок для переходу на світлу тему",
+                    "on-dark": "Змінювати напрямок для переходу на темну тему",
+                    "alternate": "Чергувати напрямок під час кожного перемикання"
                 }
             },
             "settings": {
-                "enabled_label": "",
-                "enabled_help": "",
-                "effect_label": "",
-                "effect_help": "",
-                "duration_label": "",
-                "duration_help": "",
-                "easing_label": "",
-                "easing_help": "",
-                "custom_easing_label": "",
-                "custom_easing_help": "",
-                "origin_label": "",
-                "origin_help": "",
-                "direction_label": "",
-                "direction_help": "",
-                "reverse_mode_label": "",
-                "reverse_mode_help": "",
-                "blinds_count_label": "",
-                "blinds_count_help": "",
-                "blur_amount_label": "",
-                "blur_amount_help": "",
-                "enable_admin_label": "",
-                "enable_admin_help": "",
-                "disable_on_mobile_label": "",
-                "disable_on_mobile_help": "",
-                "respect_reduced_motion_label": "",
-                "respect_reduced_motion_help": ""
+                "enabled_label": "Увімкнути анімацію переходів між темами",
+                "enabled_help": "Анімує перемикання колірної схеми на форумі, ініційоване користувачем, через View Transitions API.",
+                "effect_label": "Ефект переходу",
+                "effect_help": "Для відвідувачів за потреби завантажується лише модуль JavaScript активного ефекту.",
+                "duration_label": "Тривалість (мс)",
+                "duration_help": "Загальна тривалість анімації переходу між темами, від 100 до 2000 мс.",
+                "easing_label": "Крива швидкості",
+                "easing_help": "Визначає, як змінюється швидкість переходу.",
+                "custom_easing_label": "Власна функція швидкості CSS",
+                "custom_easing_help": "Введіть ключове слово функції швидкості CSS або cubic-bezier(x1, y1, x2, y2), де x1 і x2 мають бути в межах від 0 до 1.",
+                "origin_label": "Початкова точка ефекту",
+                "origin_help": "Звідки починаються радіальні переходи, ромб, діафрагма й масштабування.",
+                "direction_label": "Напрямок руху",
+                "direction_help": "Визначає вісь і напрямок для спрямованих ефектів.",
+                "reverse_mode_label": "Зміна напрямку переходу",
+                "reverse_mode_help": "Дає змогу змінювати напрямок переходу залежно від того, яка тема вмикається: темна чи світла.",
+                "blinds_count_label": "Кількість смуг жалюзі",
+                "blinds_count_help": "Кількість синхронних смуг в ефекті «Жалюзі» (3–24).",
+                "blur_amount_label": "Інтенсивність розмиття (px)",
+                "blur_amount_help": "Максимальний радіус розмиття для відповідних ефектів (2–32 px).",
+                "enable_admin_label": "Увімкнути переходи в панелі адміністрування",
+                "enable_admin_help": "Анімує перемикання колірної схеми й у панелі адміністрування Flarum.",
+                "disable_on_mobile_label": "Вимкнути анімацію на мобільних і сенсорних пристроях",
+                "disable_on_mobile_help": "Пропускає View Transitions на пристроях із неточним вказівником або малим екраном, щоб тема перемикалася миттєво.",
+                "respect_reduced_motion_label": "Враховувати prefers-reduced-motion",
+                "respect_reduced_motion_help": "Автоматично вимикає анімацію для відвідувачів, які обмежили рух у налаштуваннях системи або браузера."
             }
         }
     }
