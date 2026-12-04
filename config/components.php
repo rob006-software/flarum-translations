@@ -717,7 +717,7 @@ return [
 		'beta' => 'https://raw.githubusercontent.com/flarum/nicknames/v2.1.0-beta.3/locale/en.yml',
 	],
 	'flarum-oauth-provider' => [
-		'beta' => 'https://raw.githubusercontent.com/flarum/oauth-provider/v2.1.0-beta.2/resources/locale/en.yml',
+		'beta' => 'https://raw.githubusercontent.com/flarum/oauth-provider/v2.1.0-beta.3/resources/locale/en.yml',
 	],
 	'flarum-pusher' => [
 		'tag' => 'https://raw.githubusercontent.com/flarum/pusher/v2.0.0/locale/en.yml',
