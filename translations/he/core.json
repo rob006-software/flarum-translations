@@ -26,23 +26,23 @@
                     },
                     "config_override": {
                         "label": "הקובץ <code>config.php</code> שלך עוקף הגדרות אלו.",
-                        "help": "עדיין תוכל לשנות הגדרות אלו כאן, אך הן לא ייכנסו לתוקף עד שתגדיר את <code>offline</code> ל-<code>0</code> בקובץ <code>config.php</code> שלך."
+                        "help": "עדיין אפשר לשנות הגדרות אלו כאן, אך הן לא ייכנסו לתוקף עד שתוגדר <code>offline</code> ל-<code>0</code> בקובץ <code>config.php</code> שלך."
                     },
-                    "help": "העבר את הפורום שלך למצב תחזוקה כדי למנוע ממשתמשים לגשת אליו.",
+                    "help": "העברת הפורום למצב תחזוקה כדי למנוע ממשתמשים לגשת אליו.",
                     "options": {
-                        "none": "",
-                        "high": "",
-                        "low": "",
-                        "safe": ""
+                        "none": "ללא תחזוקה.",
+                        "high": "מצב תחזוקה גבוה. אף אחד לא יכול לגשת לפורום (ניתן להפעיל רק דרך config.php)",
+                        "low": "מצב תחזוקה נמוך. מנהלים יכולים לגשת לפורום.",
+                        "safe": "מצב בטוח. אף הרחבה אינה נטענת ורק מנהלים יכולים לגשת לפורום."
                     },
-                    "safe_mode_extensions": "",
-                    "safe_mode_extensions_override_help": "",
-                    "section_label": ""
+                    "safe_mode_extensions": "הרחבות המורשות להיטען במצב בטוח",
+                    "safe_mode_extensions_override_help": "הגדרה זו נעקפת על ידי המפתח <code>safe_mode_extensions</code> בקובץ <code>config.php</code> שלך. (<b>{extensions}</b>)",
+                    "section_label": "תחזוקה"
                 },
                 "fontawesome": {
-                    "section_label": "",
-                    "source_label": "",
-                    "source_help": "",
+                    "section_label": "סמלי FontAwesome",
+                    "source_label": "מקור הסמלים",
+                    "source_help": "בחר כיצד נטענים סמלי FontAwesome. \"מקומי\" משתמש בגופנים המובנים, \"CDN\" טוען מ-CDN, ו-\"Kit\" משתמש ב-FontAwesome Kits עם סמלים מותאמים אישית.",
                     "source_local": "",
                     "source_cdn": "",
                     "source_kit": "",
