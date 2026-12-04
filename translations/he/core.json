@@ -57,30 +57,30 @@
                         "help": "הגדרות FontAwesome מוגדרות כעת בקובץ config.php שלך ולא ניתן לשנותן כאן."
                     },
                     "preview": {
-                        "button": "",
-                        "label": "",
-                        "help": "",
-                        "fa5_fa6_label": "",
-                        "fa7_label": "",
-                        "pro_label": ""
+                        "button": "תצוגה מקדימה של סמלים",
+                        "label": "תצוגה מקדימה של סמלים",
+                        "help": "אמת את הגדרות FontAwesome שלך. סמל המוצג כראוי מעיד שרמה זו זמינה; תיבה שבורה מעידה שהיא אינה נטענת.",
+                        "fa5_fa6_label": "כינויי FA5/FA6",
+                        "fa7_label": "מחלקות FA7",
+                        "pro_label": "Pro בלבד"
                     }
                 },
                 "pgsql": {
-                    "search_configuration": ""
+                    "search_configuration": "תצורת החיפוש לשימוש"
                 },
                 "queue": {
-                    "pause_label": "",
-                    "pause_all_label": "",
-                    "pause_queue_label": "",
-                    "pause_help": "",
-                    "section_label": "",
-                    "sync_info": "",
-                    "sync_help": "",
-                    "custom_driver": "",
-                    "retries_label": "",
-                    "retries_help": "",
-                    "memory_label": "",
-                    "memory_help": "",
+                    "pause_label": "השהיית עיבוד התור",
+                    "pause_all_label": "השהיית כל התורים",
+                    "pause_queue_label": "השהיית התור {queue}",
+                    "pause_help": "בזמן ההשהיה, תהליכי העיבוד מפסיקים למשוך משימות חדשות מהתורים המושפעים — המשימות מצטברות עד לחידוש העיבוד. משימות שכבר פועלות אינן מושפעות.",
+                    "section_label": "תור משימות",
+                    "sync_info": "הפורום שלך משתמש במנהל התור הסינכרוני. המשימות מעובדות באופן מיידי בתהליך הראשי.",
+                    "sync_help": "לביצועים טובים יותר ולחוויית משתמש משופרת, שקול להשתמש במנהל התור של מסד הנתונים. למד עוד בתיעוד.",
+                    "custom_driver": "הפורום שלך משתמש במנהל התור {driver}, המסופק על ידי הרחבה.",
+                    "retries_label": "ניסיונות חוזרים למשימה",
+                    "retries_help": "המספר המרבי של ניסיונות להרצת משימה לפני סימונה כנכשלת. ברירת המחדל היא 1.",
+                    "memory_label": "מגבלת זיכרון (MB)",
+                    "memory_help": "הזיכרון המרבי שתהליך העיבוד של התור יכול להשתמש בו לפני הפעלה מחדש. ברירת המחדל היא 128 MB.",
                     "timeout_label": "",
                     "timeout_help": "",
                     "rest_label": "",
