@@ -1456,6 +1456,10 @@ return [
 		'tag' => 'https://raw.githubusercontent.com/shebaoting/flarum-rss/2.0.3/locale/en.yml',
 		'__builtInLanguages' => ['zh_Hans'],
 	],
+	'sonsuzus-engagement-money' => [
+		'tag' => 'https://raw.githubusercontent.com/sonsuzus/flarum-ext-engagement-money/v2.0.2/locale/en.yml',
+		'__builtInLanguages' => ['tr'],
+	],
 	'stezkoy-ai-openreply' => [
 		'tag' => 'https://raw.githubusercontent.com/Stezkoy/flarum-ai-openreply/3.0.1/locale/en.yml',
 		'__builtInLanguages' => ['ru'],
