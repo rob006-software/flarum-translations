@@ -1,88 +1,88 @@
 {
     "ernestdefoe-gatehouse": {
         "forum": {
-            "notice_pending": "",
-            "notice_declined": "",
-            "notification": "",
-            "optional": "",
-            "notify_applicant_label": "",
+            "notice_pending": "Tak, fordi du har oprettet en konto! Den skal godkendes, før du kan skrive. Vi sender dig en e-mail, så snart det er sket.",
+            "notice_declined": "Din konto blev ikke godkendt, så den kan ikke bruges på forummet.",
+            "notification": "{name} har oprettet en konto og venter på din godkendelse",
+            "optional": "valgfrit",
+            "notify_applicant_label": "Nogen opretter en konto og venter på min godkendelse",
             "applicants": {
-                "title": "",
-                "link": "",
-                "not_allowed": ""
+                "title": "Ansøgere",
+                "link": "Ansøgere",
+                "not_allowed": "Du har ikke tilladelse til at godkende ansøgere."
             }
         },
         "admin": {
-            "queue_heading": "",
-            "permission_decide": "",
-            "rules_heading": "",
-            "enabled": "",
-            "enabled_help": "",
-            "allow": "",
-            "allow_help": "",
-            "deny": "",
-            "deny_help": "",
-            "usernames_heading": "",
-            "reserved_usernames": "",
-            "reserved_usernames_help": "",
+            "queue_heading": "Venter på godkendelse",
+            "permission_decide": "Godkend og afvis ansøgere",
+            "rules_heading": "Regler",
+            "enabled": "Hold nye konti tilbage til godkendelse",
+            "enabled_help": "Eksisterende medlemmer berøres aldrig. Medlemmer, som en administrator opretter i hånden, holdes aldrig tilbage.",
+            "allow": "Lad disse komme ind automatisk",
+            "allow_help": "Én pr. linje. Et domæne (uni-freiburg.de, inklusive underdomæner), et præcist domæne (@staff.example.org), en endelse (.edu), et jokertegn (*@example.com) eller et regulært udtryk mellem skråstreger. Alle andre venter. Lad feltet stå tomt for at godkende alle nye medlemmer i hånden.",
+            "deny": "Afvis disse helt",
+            "deny_help": "Samme mønstre. Disse adresser kan slet ikke oprette en konto, og formularen siger det.",
+            "usernames_heading": "Brugernavne",
+            "reserved_usernames": "Reserverede brugernavne",
+            "reserved_usernames_help": "Ét pr. linje. Kun en administrator kan oprette en konto med disse navne eller senere omdøbe sig til et af dem. Store og små bogstaver er ligegyldige. Brug * som jokertegn (admin*, *moderator*) eller et regulært udtryk mellem skråstreger. Virker, uanset om nye konti holdes tilbage til godkendelse.",
             "reserved_usernames_placeholder": "",
-            "question_heading": "",
-            "question": "",
-            "question_help": "",
-            "question_placeholder": "",
-            "question_required": "",
-            "question_required_help": "",
-            "messages_heading": "",
-            "held_message": "",
-            "held_message_help": "",
-            "declined_message": "",
-            "declined_message_help": ""
+            "question_heading": "Spørgsmål ved oprettelse",
+            "question": "Stil ansøgerne et spørgsmål",
+            "question_help": "Vises i formularen til oprettelse af konto, og du læser svaret i køen ovenfor, i din påmindelse og i din e-mail. Spørg om det, der hjælper dig med at beslutte: hvorfor de vil være med, deres studienummer eller hvem der har inviteret dem. Lad feltet stå tomt for ikke at spørge om noget.",
+            "question_placeholder": "Hvorfor vil du være med?",
+            "question_required": "Ansøgerne skal svare",
+            "question_required_help": "Kun adresser, der venter på godkendelse, skal svare. Betroede adresser kommer direkte ind og kan lade feltet stå tomt.",
+            "messages_heading": "E-mails",
+            "held_message": "Ekstra tekst til ansøgere, der venter",
+            "held_message_help": "Føjes til e-mailen om, at vi har modtaget ansøgningen. Skriv, hvad du har brug for fra dem, fx: svar med dit studienummer.",
+            "declined_message": "Ekstra tekst til afviste ansøgere",
+            "declined_message_help": "Føjes til e-mailen, der sendes, når du afviser nogen. Lad feltet stå tomt for standardteksten."
         },
         "lib": {
             "queue": {
-                "tab_pending": "",
-                "tab_declined": "",
-                "tab_approved": "",
-                "empty_pending": "",
-                "empty_declined": "",
-                "empty_approved": "",
-                "signed_up": "",
-                "approved_by": "",
-                "declined_by": "",
-                "answer": "",
-                "approve": "",
-                "decline": "",
-                "load_more": ""
+                "tab_pending": "Venter",
+                "tab_declined": "Afvist",
+                "tab_approved": "Godkendt",
+                "empty_pending": "Der er ingen, der venter.",
+                "empty_declined": "Ingen er blevet afvist.",
+                "empty_approved": "Ingen er blevet godkendt via Gatehouse endnu.",
+                "signed_up": "Oprettede konto",
+                "approved_by": "Godkendt af {name}",
+                "declined_by": "Afvist af {name}",
+                "answer": "Svar",
+                "approve": "Godkend",
+                "decline": "Afvis",
+                "load_more": "Hent flere"
             },
-            "refused": "",
-            "username_reserved": "",
-            "signin_pending": "",
-            "reason_required": "",
-            "signin_declined": ""
+            "refused": "Konti med denne e-mailadresse accepteres ikke på forummet.",
+            "username_reserved": "Brugernavnet er ikke ledigt. Vælg et andet.",
+            "signin_pending": "Din konto venter på godkendelse. Vi sender dig en e-mail, når den er klar.",
+            "reason_required": "Svar på spørgsmålet, så din konto kan blive godkendt.",
+            "signin_declined": "Kontoen blev ikke godkendt, så den kan ikke bruges på forummet."
         },
         "email": {
             "held": {
-                "subject": "",
-                "body": ""
+                "subject": "Din konto på {forum} venter på godkendelse",
+                "body": "Tak, fordi du har oprettet en konto på {forum}. Nye konti bliver godkendt i hånden, så nogen kigger på din inden længe. Du får en ny e-mail, så snart det er sket.\n\n{message}\n"
             },
             "approved_activate": {
-                "subject": "",
-                "body": ""
+                "subject": "Velkommen til {forum}: din konto er godkendt",
+                "body": "Din konto på {forum} er godkendt. Bekræft din e-mailadresse med linket herunder, så er du med:\n\n{url}\n"
             },
             "approved": {
-                "subject": "",
-                "body": ""
+                "subject": "Velkommen til {forum}: din konto er godkendt",
+                "body": "Din konto på {forum} er godkendt. Du kan logge ind nu:\n\n{url}\n"
             },
             "declined": {
-                "subject": "",
-                "body": ""
+                "subject": "Din konto på {forum}",
+                "body": "Tak for din interesse for {forum}. Din konto blev ikke godkendt, så den kan ikke bruges til at logge ind.\n\n{message}\n"
             },
             "admin_new": {
-                "subject": "",
-                "body": "",
-                "answer_to": "",
-                "answer": "",
-                "button": ""
+                "subject": "{applicant} venter på at blive medlem af {forum}",
+                "body": "{applicant} ({email}) har oprettet en konto og venter på godkendelse.",
+                "answer_to": "Ansøgerens svar på “{question}”:",
+                "answer": "Ansøgeren skrev:",
+                "button": "Godkend eller afvis"
             }
         }
     }
