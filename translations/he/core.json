@@ -107,32 +107,32 @@
                     "lifetime_label": "משך הפעלה (דקות)",
                     "lifetime_help": "כמה זמן הפעלה יכולה להישאר לא פעילה לפני שהיא מבוטלת. ברירת המחדל היא 120 דקות.",
                     "cookie_expires_on_close_label": "סיום הפעלות בעת סגירת הדפדפן",
-                    "cookie_expires_on_close_help": "",
-                    "duration_value_label": "",
-                    "duration_unit_label": "",
-                    "never_expires": "",
-                    "enabled": "",
-                    "disabled": "",
+                    "cookie_expires_on_close_help": "נתק משתמשים כאשר הם סוגרים את הדפדפן, במקום להשאיר אותם מחוברים עד לפקיעת ההפעלה שלהם. שימושי במחשבים משותפים.",
+                    "duration_value_label": "משך",
+                    "duration_unit_label": "יחידה",
+                    "never_expires": "ללא תפוגה",
+                    "enabled": "מופעל",
+                    "disabled": "מושבת",
                     "units": {
-                        "seconds": "",
-                        "minutes": "",
-                        "hours": "",
-                        "days": "",
-                        "weeks": "",
-                        "years": ""
+                        "seconds": "שניות",
+                        "minutes": "דקות",
+                        "hours": "שעות",
+                        "days": "ימים",
+                        "weeks": "שבועות",
+                        "years": "שנים"
                     },
                     "token_types": {
                         "session": {
-                            "label": "",
-                            "help": ""
+                            "label": "משך התחברות",
+                            "help": "כמה זמן משתמש נשאר מחובר לאחר התחברות מבלי לבחור באפשרות \"זכור אותי\"."
                         },
                         "session_remember": {
-                            "label": "",
-                            "help": ""
+                            "label": "משך \"זכור אותי\"",
+                            "help": "כמה זמן משתמש נשאר מחובר כשהוא בוחר באפשרות \"זכור אותי\". הגדרה זו חלה גם על התחברות דרך שירות אחר, שנשמרת תמיד."
                         }
                     },
                     "config_override": {
-                        "label": "",
+                        "label": "מוגדר בקובץ config.php",
                         "help": ""
                     }
                 }
