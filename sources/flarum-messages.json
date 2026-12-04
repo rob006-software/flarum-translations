@@ -9,7 +9,8 @@
                 "view_ips_label": "View IP addresses of messages",
                 "delete_messages_forever_label": "Delete messages forever",
                 "edit_own_messages_label": "Edit own messages",
-                "message_groups_label": "Start conversations with groups"
+                "message_groups_label": "Start conversations with groups",
+                "remove_members_label": "Remove people from group conversations"
             },
             "sections": {
                 "groups": {
@@ -49,6 +50,7 @@
                 "cannot_reply_text": "This user cannot reply",
                 "controls": {
                     "details_button": "Details",
+                    "add_members_button": "Add people",
                     "leave_button": "Leave conversation",
                     "rename_button": "Rename conversation"
                 },
@@ -56,7 +58,10 @@
                 "details_modal": {
                     "created_at": "Creation date",
                     "recipients": "Participants",
-                    "title": "Conversation details"
+                    "title": "Conversation details",
+                    "add_members_button": "Add people or groups",
+                    "remove_button": "Remove {name}",
+                    "remove_confirmation": "Remove {name} from this conversation? They won't see it, or be told about new messages in it, unless someone adds them again. What they wrote stays."
                 },
                 "leave_confirmation": "Leave this conversation? You won't see it, or be told about new messages in it, again. What you wrote stays for the others.",
                 "members_button": "{count, plural, one {# member} other {# members}}"
@@ -97,7 +102,11 @@
                     "time_lapsed_text": "=> core.forum.post_stream.time_lapsed_text",
                     "name_removed_text": "{username} removed the conversation's name",
                     "renamed_text": "{username} named the conversation “{name}”",
-                    "user_left_text": "{username} left the conversation"
+                    "user_left_text": "{username} left the conversation",
+                    "users_added_text": "{username} added {users}",
+                    "users_removed_text": "{username} removed {users}",
+                    "groups_added_text": "{username} added {groups}",
+                    "groups_removed_text": "{username} removed {groups}"
                 },
                 "title": "Messages"
             },
@@ -105,7 +114,8 @@
                 "cannot_reply_text": "Can't reply to messages",
                 "title": "Select the recipients of this message",
                 "groups_heading": "Groups",
-                "groups_help": "Current and future members of these groups can read the whole conversation. Up to 10 groups."
+                "groups_help": "Current and future members of these groups can read the whole conversation. Up to 10 groups.",
+                "refuses_new_messages_text": "Doesn't accept new messages"
             },
             "search_source": {
                 "conversation_with": "Conversation with {username}",
@@ -114,20 +124,31 @@
             "settings": {
                 "notify_message_received_label": "Someone sends me a message",
                 "notify_message_liked_label": "Someone likes one of my messages",
-                "privacy_disclose_read_receipts_label": "Show others when I've read their messages (and see when they've read mine)"
+                "privacy_disclose_read_receipts_label": "Show others when I've read their messages (and see when they've read mine)",
+                "privacy_refuse_new_messages_help": "Forum staff can still message you, and conversations you're already in carry on.",
+                "privacy_refuse_new_messages_label": "Don't let others start private conversations with me"
             },
             "user_controls": {
                 "send_message_button": "Send a message",
-                "cannot_reply_text": "This user cannot reply"
+                "cannot_reply_text": "This user cannot reply",
+                "refuses_new_messages_text": "This user doesn't accept new messages"
             },
             "notifications": {
                 "message_received_text": "Message Received notification from {user}",
                 "message_liked_text": "{username} liked your message"
             },
+            "compose_link": {
+                "cannot_send_message_text": "You don't have permission to send messages.",
+                "more_recipients_text": "{count, plural, one {# other} other {# others}}",
+                "recipients_skipped_text": "{count, plural, one {This recipient couldn't be added} other {These recipients couldn't be added}}: {recipients}"
+            },
             "composer_edit": {
                 "discard_confirmation": "=> core.forum.composer_edit.discard_confirmation",
                 "submit_button": "=> core.ref.save_changes",
                 "title": "Edit message"
+            },
+            "add_members_modal": {
+                "title": "Add people to this conversation"
             },
             "message": {
                 "deleted_text": "This message was deleted.",
@@ -173,6 +194,11 @@
             "recipient_unavailable_message": "{username} can't receive messages.",
             "too_many_groups_message": "A message can go to at most {count} groups.",
             "groups_unavailable_message": "These groups cannot receive messages.",
+            "not_members_message": "Only those in the conversation can be taken out of it.",
+            "cannot_bring_back_message": "Only whoever started the conversation, or a moderator, can bring back someone who left it or was taken out.",
+            "recipient_refuses_message": "{username} doesn't accept new messages.",
+            "remove_yourself_message": "Leave the conversation to take yourself out of it.",
+            "add_yourself_message": "You can't add yourself to a conversation.",
             "too_many_recipients_message": "{count, plural, one {A message can only go to one member.} other {A message can go to at most # members.}}"
         }
     },
@@ -198,7 +224,11 @@
                     "message_edited": "Edited a private message by {username}",
                     "message_hidden": "Deleted a private message by {username}",
                     "message_restored": "Restored a private message by {username}",
-                    "message_deleted": "Permanently deleted a private message by {username}"
+                    "message_deleted": "Permanently deleted a private message by {username}",
+                    "member_added": "Added {username} to a private conversation",
+                    "member_removed": "Removed {username} from a private conversation",
+                    "group_added": "Added group {group_id} to a private conversation",
+                    "group_removed": "Removed group {group_id} from a private conversation"
                 }
             }
         }

@@ -9,7 +9,8 @@
                 "view_ips_label": "Przeglądanie adresów IP wiadomości",
                 "delete_messages_forever_label": "Nieodwracalne usuwanie wiadomości",
                 "edit_own_messages_label": "Edytowanie własnych wiadomości",
-                "message_groups_label": "Rozpoczynanie konwersacji z grupami"
+                "message_groups_label": "Rozpoczynanie konwersacji z grupami",
+                "remove_members_label": ""
             },
             "sections": {
                 "groups": {
@@ -49,6 +50,7 @@
                 "cannot_reply_text": "Ten użytkownik nie może odpowiedzieć",
                 "controls": {
                     "details_button": "Szczegóły",
+                    "add_members_button": "",
                     "leave_button": "Opuść konwersację",
                     "rename_button": "Zmień nazwę konwersacji"
                 },
@@ -56,7 +58,10 @@
                 "details_modal": {
                     "created_at": "Utworzono",
                     "recipients": "Uczestnicy",
-                    "title": "Szczegóły konwersacji"
+                    "title": "Szczegóły konwersacji",
+                    "add_members_button": "",
+                    "remove_button": "",
+                    "remove_confirmation": ""
                 },
                 "leave_confirmation": "Czy na pewno chcesz opuścić tę konwersację? Nie będziesz jej już widzieć ani otrzymywać powiadomień o nowych wiadomościach. Twoje wiadomości pozostaną widoczne dla pozostałych uczestników.",
                 "members_button": "{count, plural, one {# osoba} few {# osoby} many {# osób} other {# osoby}}"
@@ -97,7 +102,11 @@
                     "time_lapsed_text": "=> core.forum.post_stream.time_lapsed_text",
                     "name_removed_text": "{username} usunął nazwę konwersacji",
                     "renamed_text": "{username} nadał konwersacji nazwę „{name}”",
-                    "user_left_text": "{username} opuścił konwersację"
+                    "user_left_text": "{username} opuścił konwersację",
+                    "users_added_text": "",
+                    "users_removed_text": "",
+                    "groups_added_text": "",
+                    "groups_removed_text": ""
                 },
                 "title": "Wiadomości"
             },
@@ -105,7 +114,8 @@
                 "cannot_reply_text": "Nie może odpowiadać na wiadomości",
                 "title": "Wybierz odbiorców wiadomości",
                 "groups_heading": "Grupy",
-                "groups_help": "Obecni i przyszli członkowie tych grup mogą czytać całą konwersację. Maksymalnie 10 grup."
+                "groups_help": "Obecni i przyszli członkowie tych grup mogą czytać całą konwersację. Maksymalnie 10 grup.",
+                "refuses_new_messages_text": ""
             },
             "search_source": {
                 "conversation_with": "Konwersacja z użytkownikiem {username}",
@@ -114,20 +124,31 @@
             "settings": {
                 "notify_message_received_label": "Ktoś wyśle mi wiadomość",
                 "notify_message_liked_label": "Ktoś polubi moją wiadomość",
-                "privacy_disclose_read_receipts_label": "Pokazuj innym, kiedy odczytałem ich wiadomości (i pokazuj mi, kiedy oni odczytali moje)"
+                "privacy_disclose_read_receipts_label": "Pokazuj innym, kiedy odczytałem ich wiadomości (i pokazuj mi, kiedy oni odczytali moje)",
+                "privacy_refuse_new_messages_help": "",
+                "privacy_refuse_new_messages_label": ""
             },
             "user_controls": {
                 "send_message_button": "Wyślij wiadomość",
-                "cannot_reply_text": "Ten użytkownik nie może odpowiedzieć"
+                "cannot_reply_text": "Ten użytkownik nie może odpowiedzieć",
+                "refuses_new_messages_text": ""
             },
             "notifications": {
                 "message_received_text": "Nowa wiadomość od {user}",
                 "message_liked_text": "{username} polubił Twoją wiadomość"
             },
+            "compose_link": {
+                "cannot_send_message_text": "",
+                "more_recipients_text": "",
+                "recipients_skipped_text": ""
+            },
             "composer_edit": {
                 "discard_confirmation": "=> core.forum.composer_edit.discard_confirmation",
                 "submit_button": "=> core.ref.save_changes",
                 "title": "Edytuj wiadomość"
+            },
+            "add_members_modal": {
+                "title": ""
             },
             "message": {
                 "deleted_text": "Ta wiadomość została usunięta.",
@@ -173,6 +194,11 @@
             "recipient_unavailable_message": "{username} nie może otrzymywać wiadomości.",
             "too_many_groups_message": "Wiadomość może trafić maksymalnie do {count} grup.",
             "groups_unavailable_message": "Te grupy nie mogą otrzymywać wiadomości.",
+            "not_members_message": "",
+            "cannot_bring_back_message": "",
+            "recipient_refuses_message": "",
+            "remove_yourself_message": "",
+            "add_yourself_message": "",
             "too_many_recipients_message": "{count, plural, one {Wiadomość może trafić tylko do jednego użytkownika.} other {Wiadomość może trafić maksymalnie do # użytkowników.}}"
         }
     },
@@ -198,7 +224,11 @@
                     "message_edited": "Edytowano prywatną wiadomość użytkownika {username}",
                     "message_hidden": "Usunięto prywatną wiadomość użytkownika {username}",
                     "message_restored": "Przywrócono prywatną wiadomość użytkownika {username}",
-                    "message_deleted": "Nieodwracalnie usunięto prywatną wiadomość użytkownika {username}"
+                    "message_deleted": "Nieodwracalnie usunięto prywatną wiadomość użytkownika {username}",
+                    "member_added": "",
+                    "member_removed": "",
+                    "group_added": "",
+                    "group_removed": ""
                 }
             }
         }

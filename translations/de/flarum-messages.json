@@ -9,7 +9,8 @@
                 "view_ips_label": "IP-Adressen von Nachrichten anzeigen",
                 "delete_messages_forever_label": "Nachrichten dauerhaft löschen",
                 "edit_own_messages_label": "Eigene Nachrichten bearbeiten",
-                "message_groups_label": "Konversationen in Gruppen starten"
+                "message_groups_label": "Konversationen in Gruppen starten",
+                "remove_members_label": ""
             },
             "sections": {
                 "groups": {
@@ -49,6 +50,7 @@
                 "cannot_reply_text": "Dieser Benutzer kann nicht antworten",
                 "controls": {
                     "details_button": "Details",
+                    "add_members_button": "",
                     "leave_button": "Unterhaltung verlassen",
                     "rename_button": "Unterhaltung umbenennen"
                 },
@@ -56,7 +58,10 @@
                 "details_modal": {
                     "created_at": "Erstellungsdatum",
                     "recipients": "Teilnehmer",
-                    "title": "Konversationsdetails"
+                    "title": "Konversationsdetails",
+                    "add_members_button": "",
+                    "remove_button": "",
+                    "remove_confirmation": ""
                 },
                 "leave_confirmation": "Diese Unterhaltung verlassen? Dann wirst du sie nicht mehr sehen und auch nicht mehr über neue Nachrichten darin benachrichtigt. Was du geschrieben hast, bleibt für die anderen sichtbar.",
                 "members_button": "{count, plural, one {# Mitglied} other {# Mitglieder}}"
@@ -97,7 +102,11 @@
                     "time_lapsed_text": "=> core.forum.post_stream.time_lapsed_text",
                     "name_removed_text": "{username} hat den Namen der Unterhaltung entfernt",
                     "renamed_text": "{username} hat die Unterhaltung „{name}“ benannt",
-                    "user_left_text": "{username} hat die Unterhaltung verlassen"
+                    "user_left_text": "{username} hat die Unterhaltung verlassen",
+                    "users_added_text": "",
+                    "users_removed_text": "",
+                    "groups_added_text": "",
+                    "groups_removed_text": ""
                 },
                 "title": "Nachrichten"
             },
@@ -105,7 +114,8 @@
                 "cannot_reply_text": "Kann nicht auf Nachrichten antworten",
                 "title": "Wähle die Empfänger für diese Nachricht",
                 "groups_heading": "Gruppen",
-                "groups_help": "Aktuelle und zukünftige Mitglieder dieser Gruppen können die gesamte Unterhaltung lesen. Bis zu 10 Gruppen."
+                "groups_help": "Aktuelle und zukünftige Mitglieder dieser Gruppen können die gesamte Unterhaltung lesen. Bis zu 10 Gruppen.",
+                "refuses_new_messages_text": ""
             },
             "search_source": {
                 "conversation_with": "Unterhaltung mit {username}",
@@ -114,20 +124,31 @@
             "settings": {
                 "notify_message_received_label": "Jemand schickt mir eine Nachricht",
                 "notify_message_liked_label": "Jemand liked eine meiner Nachrichten",
-                "privacy_disclose_read_receipts_label": "Anderen anzeigen, wenn ich ihre Nachrichten gelesen habe (und sehen, wann sie meine gelesen haben)"
+                "privacy_disclose_read_receipts_label": "Anderen anzeigen, wenn ich ihre Nachrichten gelesen habe (und sehen, wann sie meine gelesen haben)",
+                "privacy_refuse_new_messages_help": "",
+                "privacy_refuse_new_messages_label": ""
             },
             "user_controls": {
                 "send_message_button": "Nachricht senden",
-                "cannot_reply_text": "Dieser Benutzer kann nicht antworten"
+                "cannot_reply_text": "Dieser Benutzer kann nicht antworten",
+                "refuses_new_messages_text": ""
             },
             "notifications": {
                 "message_received_text": "Benachrichtigung über dein Erhalt einer Nachricht von {user}",
                 "message_liked_text": "{username} hat deine Nachricht geliked"
             },
+            "compose_link": {
+                "cannot_send_message_text": "",
+                "more_recipients_text": "",
+                "recipients_skipped_text": ""
+            },
             "composer_edit": {
                 "discard_confirmation": "=> core.forum.composer_edit.discard_confirmation",
                 "submit_button": "=> core.ref.save_changes",
                 "title": "Nachricht bearbeiten"
+            },
+            "add_members_modal": {
+                "title": ""
             },
             "message": {
                 "deleted_text": "Diese Nachricht wurde gelöscht.",
@@ -173,6 +194,11 @@
             "recipient_unavailable_message": "{username} kann keine Nachrichten empfangen.",
             "too_many_groups_message": "Eine Nachricht darf an maximal {count} Gruppen gehen.",
             "groups_unavailable_message": "Diese Gruppen können keine Nachrichten empfangen.",
+            "not_members_message": "",
+            "cannot_bring_back_message": "",
+            "recipient_refuses_message": "",
+            "remove_yourself_message": "",
+            "add_yourself_message": "",
             "too_many_recipients_message": "{count, plural, one {Eine Nachricht kann nur an ein Mitglied gesendet werden.} other {Eine Nachricht kann an höchstens # Mitglieder gesendet werden.}}"
         }
     },
@@ -198,7 +224,11 @@
                     "message_edited": "Hat eine private Nachricht von {username} bearbeitet",
                     "message_hidden": "Hat eine private Nachricht von {username} gelöscht",
                     "message_restored": "Hat eine private Nachricht von {username} wiederhergestellt",
-                    "message_deleted": "Hat eine private Nachricht von {username} endgültig gelöscht"
+                    "message_deleted": "Hat eine private Nachricht von {username} endgültig gelöscht",
+                    "member_added": "",
+                    "member_removed": "",
+                    "group_added": "",
+                    "group_removed": ""
                 }
             }
         }
