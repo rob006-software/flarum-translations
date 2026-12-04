@@ -2,9 +2,14 @@
     "fof-bookmarks": {
         "admin": {
             "settings": {
+                "discussion_bookmarks": "",
+                "discussion_bookmarks_help": "",
+                "post_bookmarks": "",
+                "post_bookmarks_help": "",
                 "independent_button": "Prikaži kontrolu za oznaku rasprave u bočnoj traci",
                 "independent_button_help": "Kada je isključeno, kontrola se prikazuje u padajućem izborniku rasprave.",
                 "post_button_position": "Položaj gumba za oznaku objave",
+                "post_button_position_help": "",
                 "post_button_position_header": "Iznad objave (zaglavlje)",
                 "post_button_position_actions": "Ispod objave (brze radnje)",
                 "post_button_position_menu": "U izborniku objave (tri točkice)",
@@ -36,7 +41,9 @@
                 "title": "Spremljeno",
                 "hero": {
                     "title": "",
-                    "subtitle": ""
+                    "subtitle": "",
+                    "subtitle_discussions": "",
+                    "subtitle_posts": ""
                 },
                 "tab": {
                     "discussions": "Rasprave",

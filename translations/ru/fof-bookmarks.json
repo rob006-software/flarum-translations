@@ -2,9 +2,14 @@
     "fof-bookmarks": {
         "admin": {
             "settings": {
+                "discussion_bookmarks": "",
+                "discussion_bookmarks_help": "",
+                "post_bookmarks": "",
+                "post_bookmarks_help": "",
                 "independent_button": "Показывать кнопку закладки в боковой панели",
                 "independent_button_help": "Если выключено, кнопка отображается в выпадающем меню темы.",
                 "post_button_position": "Расположение кнопки закладки сообщения",
+                "post_button_position_help": "",
                 "post_button_position_header": "Над сообщением — в шапке",
                 "post_button_position_actions": "Под сообщением — в быстрых действиях",
                 "post_button_position_menu": "В меню сообщения — три точки",
@@ -36,7 +41,9 @@
                 "title": "Закладки",
                 "hero": {
                     "title": "",
-                    "subtitle": ""
+                    "subtitle": "",
+                    "subtitle_discussions": "",
+                    "subtitle_posts": ""
                 },
                 "tab": {
                     "discussions": "Темы",

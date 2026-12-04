@@ -2,9 +2,14 @@
     "fof-bookmarks": {
         "admin": {
             "settings": {
+                "discussion_bookmarks": "",
+                "discussion_bookmarks_help": "",
+                "post_bookmarks": "",
+                "post_bookmarks_help": "",
                 "independent_button": "Hiển thị nút đánh dấu cuộc thảo luận ở thanh bên",
                 "independent_button_help": "Khi tắt, nút này sẽ xuất hiện trong menu thả xuống của cuộc thảo luận.",
                 "post_button_position": "Vị trí nút đánh dấu bài viết",
+                "post_button_position_help": "",
                 "post_button_position_header": "Phía trên bài viết (phần đầu)",
                 "post_button_position_actions": "Phía dưới bài viết (thao tác nhanh)",
                 "post_button_position_menu": "Trong menu bài viết (dấu ba chấm)",
@@ -36,7 +41,9 @@
                 "title": "Dấu trang",
                 "hero": {
                     "title": "",
-                    "subtitle": ""
+                    "subtitle": "",
+                    "subtitle_discussions": "",
+                    "subtitle_posts": ""
                 },
                 "tab": {
                     "discussions": "Thảo luận",

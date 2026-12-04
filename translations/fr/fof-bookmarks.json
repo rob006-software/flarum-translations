@@ -2,9 +2,14 @@
     "fof-bookmarks": {
         "admin": {
             "settings": {
+                "discussion_bookmarks": "",
+                "discussion_bookmarks_help": "",
+                "post_bookmarks": "",
+                "post_bookmarks_help": "",
                 "independent_button": "Affiche le contrôle des favoris dans la barre latérale de discussion",
                 "independent_button_help": "Lorsque cette option est désactivée, le contrôle apparaît dans le menu déroulant de la discussion.",
                 "post_button_position": "Position du bouton « Favori » dans les messages",
+                "post_button_position_help": "",
                 "post_button_position_header": "Au-dessus du message (en-tête)",
                 "post_button_position_actions": "Sous le message (actions rapides)",
                 "post_button_position_menu": "Dans le menu du message (3 points)",
@@ -36,7 +41,9 @@
                 "title": "Favoris",
                 "hero": {
                     "title": "Favoris",
-                    "subtitle": "Les discussions et les messages que vous avez enregistrés pour y revenir plus tard."
+                    "subtitle": "Les discussions et les messages que vous avez enregistrés pour y revenir plus tard.",
+                    "subtitle_discussions": "",
+                    "subtitle_posts": ""
                 },
                 "tab": {
                     "discussions": "Discussions",

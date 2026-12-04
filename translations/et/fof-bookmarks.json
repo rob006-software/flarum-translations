@@ -2,9 +2,14 @@
     "fof-bookmarks": {
         "admin": {
             "settings": {
+                "discussion_bookmarks": "",
+                "discussion_bookmarks_help": "",
+                "post_bookmarks": "",
+                "post_bookmarks_help": "",
                 "independent_button": "Näita järjehoidja nuppu külgribal",
                 "independent_button_help": "Kui see on välja lülitatud, siis on järjehoidja lisamise valik rippmenüüs.",
                 "post_button_position": "Postituse järjehoidjatesse lisamise nupu asukoht",
+                "post_button_position_help": "",
                 "post_button_position_header": "Postituse kohal (päis)",
                 "post_button_position_actions": "Postituse all (kiirtegevused)",
                 "post_button_position_menu": "Postituse menüüs (kolm täppi)",
@@ -36,7 +41,9 @@
                 "title": "Järjehoidjad",
                 "hero": {
                     "title": "Järjehoidjad",
-                    "subtitle": "Vestlused ja postitused, mida sa oled enda jaoks salvestanud."
+                    "subtitle": "Vestlused ja postitused, mida sa oled enda jaoks salvestanud.",
+                    "subtitle_discussions": "",
+                    "subtitle_posts": ""
                 },
                 "tab": {
                     "discussions": "Vestlused",

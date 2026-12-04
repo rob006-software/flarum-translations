@@ -2,9 +2,14 @@
     "fof-bookmarks": {
         "admin": {
             "settings": {
+                "discussion_bookmarks": "",
+                "discussion_bookmarks_help": "",
+                "post_bookmarks": "",
+                "post_bookmarks_help": "",
                 "independent_button": "在讨论侧边栏显示收藏按钮",
                 "independent_button_help": "关闭后，收藏操作会移至侧边栏更多菜单。",
                 "post_button_position": "帖子收藏按钮位置",
+                "post_button_position_help": "",
                 "post_button_position_header": "帖子顶部",
                 "post_button_position_actions": "帖子底部（快捷操作）",
                 "post_button_position_menu": "帖子更多菜单",
@@ -36,7 +41,9 @@
                 "title": "我的收藏",
                 "hero": {
                     "title": "",
-                    "subtitle": ""
+                    "subtitle": "",
+                    "subtitle_discussions": "",
+                    "subtitle_posts": ""
                 },
                 "tab": {
                     "discussions": "讨论",

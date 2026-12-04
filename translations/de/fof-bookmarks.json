@@ -2,9 +2,14 @@
     "fof-bookmarks": {
         "admin": {
             "settings": {
+                "discussion_bookmarks": "",
+                "discussion_bookmarks_help": "",
+                "post_bookmarks": "",
+                "post_bookmarks_help": "",
                 "independent_button": "Lesezeichen-Steuerelement für Diskussionen in der Seitenleiste anzeigen",
                 "independent_button_help": "Wenn deaktiviert, wird das Steuerelement stattdessen im Dropdown-Menü „Diskussion“ angezeigt.",
                 "post_button_position": "Position der Schaltfläche „Lesezeichen setzen“",
+                "post_button_position_help": "",
                 "post_button_position_header": "Über dem Beitrag (Kopfzeile)",
                 "post_button_position_actions": "Unter dem Beitrag (Schnellaktionen)",
                 "post_button_position_menu": "Im Beitragsmenü (Drei-Punkte-Menü)",
@@ -36,7 +41,9 @@
                 "title": "Lesezeichen",
                 "hero": {
                     "title": "Lesezeichen",
-                    "subtitle": "Die Diskussionen und Beiträge, die du für später gespeichert hast."
+                    "subtitle": "Die Diskussionen und Beiträge, die du für später gespeichert hast.",
+                    "subtitle_discussions": "",
+                    "subtitle_posts": ""
                 },
                 "tab": {
                     "discussions": "Diskussionen",
