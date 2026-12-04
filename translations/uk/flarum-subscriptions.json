@@ -35,9 +35,9 @@
                 "not_following_text": "Повідомляти лише коли @згадують.",
                 "notify_alert_tooltip": "Отримувати сповіщення форуму при появі нових повідомлень",
                 "notify_email_tooltip": "Отримувати листи на електронну пошту при появі нових повідомлень",
-                "following_option": "",
-                "ignoring_option": "",
-                "not_following_option": ""
+                "following_option": "=> flarum-subscriptions.ref.following",
+                "ignoring_option": "=> flarum-subscriptions.ref.ignoring",
+                "not_following_option": "=> flarum-subscriptions.forum.sub_controls.not_following_button"
             }
         },
         "email": {
@@ -71,7 +71,7 @@
         "email": {
             "notification": {
                 "types": {
-                    "newPost": ""
+                    "newPost": "Нові дописи в обговореннях, за якими ви стежите"
                 }
             }
         }

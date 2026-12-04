@@ -10,8 +10,8 @@
             },
             "sections": {
                 "format": {
-                    "description": "",
-                    "label": ""
+                    "description": "Який синтаксис учасники можуть використовувати для згадування інших учасників.",
+                    "label": "Формат згадок"
                 }
             }
         },
@@ -38,7 +38,7 @@
                 "quote_button": "Цитата",
                 "reply_link": "=> core.ref.reply",
                 "you_text": "=> core.ref.you",
-                "mentioned_by_self_only_text": ""
+                "mentioned_by_self_only_text": "На цей допис відповіли {users}."
             },
             "settings": {
                 "notify_post_mentioned_label": "Хтось відповідає на одне з моїх повідомлень",
@@ -99,9 +99,9 @@
         "email": {
             "notification": {
                 "types": {
-                    "groupMentioned": "",
-                    "postMentioned": "",
-                    "userMentioned": ""
+                    "groupMentioned": "Згадки ваших груп",
+                    "postMentioned": "Відповіді на ваші дописи",
+                    "userMentioned": "Згадки про вас"
                 }
             }
         }

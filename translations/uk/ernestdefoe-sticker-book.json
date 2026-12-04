@@ -35,9 +35,9 @@
                 "no_sets": "Наліпок для збирання ще немає.",
                 "complete": "Завершено",
                 "progress_label": "Зібрано {have} із {total}",
-                "window_upcoming": "",
-                "window_open": "",
-                "window_ended": "",
+                "window_upcoming": "У пакунках із {date}",
+                "window_open": "Обмежений набір · у пакунках до {date}",
+                "window_ended": "У пакунках недоступний із {date}, але наліпками можна обмінюватися",
                 "filter": {
                     "all": "Усі",
                     "missing": "Бракує",
@@ -71,8 +71,8 @@
                 "message_placeholder": "Додати примітку (необов’язково)",
                 "send": "Надіслати пропозицію",
                 "send_gift": "Надіслати як подарунок",
-                "needed": "",
-                "needed_hint": "",
+                "needed": "Бракує",
+                "needed_hint": "Першими позначено наліпки, яких у вас ще немає.",
                 "sent": "Пропозицію надіслано {name}."
             },
             "trades": {
@@ -174,11 +174,11 @@
                 "badge_option": "Видати відзнаку: {name}",
                 "badges_help": "У FoF Badges можна видати відзнаку учасникам, які завершать набір.",
                 "visible": "Показувати цей набір учасникам",
-                "available_from": "",
-                "available_until": "",
-                "window_help": "",
-                "window_from_tag": "",
-                "window_until_tag": "",
+                "available_from": "Доступний із",
+                "available_until": "Доступний до",
+                "window_help": "Під час події наліпки з цього набору можуть випадати з пакунків, відкритих між указаними датами. Залиште обидва поля порожніми, щоб набір був доступний постійно. Після завершення періоду учасники зберігають наліпки й можуть показувати їх та обмінюватися ними.",
+                "window_from_tag": "З {date}",
+                "window_until_tag": "До {date}",
                 "art": "Зображення наліпки",
                 "replace_art": "Замінити зображення (необов’язково)",
                 "save": "Зберегти",
@@ -225,9 +225,9 @@
         "lib": {
             "errors": {
                 "sticker_book_empty": "Наліпок для збирання ще немає.",
-                "sticker_none_in_packs": "",
+                "sticker_none_in_packs": "У пакунках зараз немає доступних наборів наліпок. Ваш пакунок залишиться доступним, доки не з’явиться наступний набір.",
                 "sticker_no_pack": "Зараз у вас немає пакунків для відкриття.",
-                "sticker_window_invalid": "",
+                "sticker_window_invalid": "Для періоду доступності набору вкажіть дійсну дату початку й пізнішу дату завершення.",
                 "sticker_slow_down": "Ви дієте надто швидко. Спробуйте ще раз за хвилину.",
                 "sticker_trade_self": "Ви не можете обмінюватися із собою.",
                 "sticker_trade_unavailable": "Цей учасник не може обмінюватися наліпками.",
@@ -251,115 +251,115 @@
             },
             "starter": {
                 "forest-friends": {
-                    "name": "",
-                    "description": "",
+                    "name": "Лісові друзі",
+                    "description": "Лісові друзі, які не пропускають жодного пікніка.",
                     "fox": {
-                        "name": ""
+                        "name": "Лисиця"
                     },
                     "owl": {
-                        "name": ""
+                        "name": "Сова"
                     },
                     "hedgehog": {
-                        "name": ""
+                        "name": "Їжак"
                     },
                     "raccoon": {
-                        "name": ""
+                        "name": "Єнот"
                     },
                     "bear-cub": {
-                        "name": ""
+                        "name": "Ведмежа"
                     },
                     "bunny": {
-                        "name": ""
+                        "name": "Зайченя"
                     },
                     "frog": {
-                        "name": ""
+                        "name": "Жаба"
                     },
                     "golden-stag": {
-                        "name": ""
+                        "name": "Золотий олень"
                     }
                 },
                 "space-cadets": {
-                    "name": "",
-                    "description": "",
+                    "name": "Космічні кадети",
+                    "description": "Злітайте в космос і зберіть усю галактику.",
                     "rocket": {
-                        "name": ""
+                        "name": "Ракета"
                     },
                     "astronaut-helmet": {
-                        "name": ""
+                        "name": "Шолом астронавта"
                     },
                     "ringed-planet": {
-                        "name": ""
+                        "name": "Планета з кільцями"
                     },
                     "ufo": {
-                        "name": ""
+                        "name": "НЛО"
                     },
                     "moon-face": {
-                        "name": ""
+                        "name": "Сонний Місяць"
                     },
                     "comet": {
-                        "name": ""
+                        "name": "Комета"
                     },
                     "alien-buddy": {
-                        "name": ""
+                        "name": "Друг-прибулець"
                     },
                     "supernova": {
-                        "name": ""
+                        "name": "Наднова"
                     }
                 },
                 "snack-attack": {
-                    "name": "",
-                    "description": "",
+                    "name": "Час перекусити",
+                    "description": "Найсмачніші наліпки на форумі. Нуль калорій.",
                     "taco": {
-                        "name": ""
+                        "name": "Тако"
                     },
                     "donut": {
-                        "name": ""
+                        "name": "Пончик"
                     },
                     "sushi-roll": {
-                        "name": ""
+                        "name": "Суші-рол"
                     },
                     "pizza-slice": {
-                        "name": ""
+                        "name": "Шматок піци"
                     },
                     "coffee-cup": {
-                        "name": ""
+                        "name": "Чашка кави"
                     },
                     "avocado": {
-                        "name": ""
+                        "name": "Авокадо"
                     },
                     "ice-cream-cone": {
-                        "name": ""
+                        "name": "Ріжок морозива"
                     },
                     "golden-pancake-stack": {
-                        "name": ""
+                        "name": "Стос золотавих млинців"
                     }
                 },
                 "forum-life": {
-                    "name": "",
-                    "description": "",
+                    "name": "Життя форуму",
+                    "description": "Усі внутрішні жарти вашого форуму.",
                     "first": {
-                        "name": ""
+                        "name": "Перший!"
                     },
                     "plus-one": {
-                        "name": ""
+                        "name": "+1"
                     },
                     "bump": {
-                        "name": ""
+                        "name": "Піднімаю тему"
                     },
                     "tldr": {
-                        "name": ""
+                        "name": "Довго, не читав"
                     },
                     "lurker": {
-                        "name": ""
+                        "name": "Мовчазний читач"
                     },
                     "404": {
-                        "name": ""
+                        "name": "404"
                     },
                     "mod-hammer": {
-                        "name": ""
+                        "name": "Молоток модератора"
                     },
                     "thread-legend": {
-                        "name": ""
+                        "name": "Легенда обговорення"
                     }
                 }
             },

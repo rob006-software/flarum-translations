@@ -2,143 +2,143 @@
     "core": {
         "admin": {
             "advanced": {
-                "description": "",
+                "description": "קביעת הגדרות מתקדמות עבור הפורום שלך.",
                 "maintenance": {
                     "bisect": {
-                        "begin_button_text": "",
-                        "continue_button_text": "",
-                        "label": "",
-                        "help": ""
+                        "begin_button_text": "התחלת בידוד",
+                        "continue_button_text": "המשך בידוד",
+                        "label": "בידוד הרחבות (Bisect)",
+                        "help": "מסייע לזהות איזו הרחבה גורמת לתקלה שבה נתקלת. פעולה זו מעבירה את הפורום אוטומטית למצב תחזוקה (נמוך) עד לסיום התהליך."
                     },
                     "bisect_modal": {
-                        "description": "",
-                        "end_button": "",
-                        "issue_question": "",
-                        "issue_question_help": "",
-                        "no_button": "",
-                        "result_description": "",
-                        "start_button": "",
-                        "stop_button": "",
-                        "steps_left": "",
-                        "total_steps": "",
-                        "title": "",
-                        "yes_button": ""
+                        "description": "פעולה זו מעבירה את הפורום למצב תחזוקה (נמוך) עד לסיום התהליך. בכל שלב חלק מההרחבות יושבתו עד שתימצא ההרחבה שגורמת לתקלה, ולכן אל תופתע אם תראה תכונות חסרות או עיצוב שונה. השאר דף זה פתוח, ונסה לשחזר את התקלה לאחר כל שלב בדף נפרד. תמיד תוכל לחזור לדף זה אם תסגור אותו בטעות.\n",
+                        "end_button": "סגירה ומעבר לדף ההרחבה",
+                        "issue_question": "האם התקלה עדיין מתרחשת?",
+                        "issue_question_help": "נסה לשחזר את התקלה בדף נפרד וענה בהתאם לתוצאה.",
+                        "no_button": "לא",
+                        "result_description": "הפורום אינו נמצא עוד במצב תחזוקה. תהליך בידוד ההרחבות הסתיים. בהתבסס על תשובותיך בכל שלב, הגורם לתקלה הוא ההרחבה הבאה:\n",
+                        "start_button": "התחלת בידוד",
+                        "stop_button": "עצירת בידוד",
+                        "steps_left": "שלבים שנותרו: {steps}",
+                        "total_steps": "תהליך זה יארך כ-{steps} שלבים.",
+                        "title": "בידוד הרחבות (Bisect)",
+                        "yes_button": "כן"
                     },
                     "config_override": {
-                        "label": "",
-                        "help": ""
+                        "label": "הקובץ <code>config.php</code> שלך עוקף הגדרות אלו.",
+                        "help": "עדיין אפשר לשנות הגדרות אלו כאן, אך הן לא ייכנסו לתוקף עד שתוגדר <code>offline</code> ל-<code>0</code> בקובץ <code>config.php</code> שלך."
                     },
-                    "help": "",
+                    "help": "העברת הפורום למצב תחזוקה כדי למנוע ממשתמשים לגשת אליו.",
                     "options": {
-                        "none": "",
-                        "high": "",
-                        "low": "",
-                        "safe": ""
+                        "none": "ללא תחזוקה.",
+                        "high": "מצב תחזוקה גבוה. אף אחד לא יכול לגשת לפורום (ניתן להפעיל רק דרך config.php)",
+                        "low": "מצב תחזוקה נמוך. מנהלים יכולים לגשת לפורום.",
+                        "safe": "מצב בטוח. אף הרחבה אינה נטענת ורק מנהלים יכולים לגשת לפורום."
                     },
-                    "safe_mode_extensions": "",
-                    "safe_mode_extensions_override_help": "",
-                    "section_label": ""
+                    "safe_mode_extensions": "הרחבות המורשות להיטען במצב בטוח",
+                    "safe_mode_extensions_override_help": "הגדרה זו נעקפת על ידי המפתח <code>safe_mode_extensions</code> בקובץ <code>config.php</code> שלך. (<b>{extensions}</b>)",
+                    "section_label": "תחזוקה"
                 },
                 "fontawesome": {
-                    "section_label": "",
-                    "source_label": "",
-                    "source_help": "",
-                    "source_local": "",
-                    "source_cdn": "",
-                    "source_kit": "",
-                    "cdn_url_label": "",
-                    "cdn_url_help": "",
-                    "kit_url_label": "",
-                    "kit_url_help": "",
-                    "forced_style_label": "",
-                    "forced_style_help": "",
+                    "section_label": "סמלי FontAwesome",
+                    "source_label": "מקור הסמלים",
+                    "source_help": "בחרו כיצד נטענים סמלי FontAwesome. \"מקומי\" משתמש בגופנים המובנים, \"CDN\" טוען מ-CDN, ו-\"Kit\" משתמש ב-FontAwesome Kits עם סמלים מותאמים אישית.",
+                    "source_local": "מקומי (מובנה)",
+                    "source_cdn": "CDN",
+                    "source_kit": "ערכת FontAwesome",
+                    "cdn_url_label": "כתובת URL של CDN",
+                    "cdn_url_help": "כתובת URL מלאה לקובץ ה-CSS של FontAwesome ב-CDN",
+                    "kit_url_label": "כתובת URL של Kit",
+                    "kit_url_help": "כתובת ה-URL של סקריפט ה-FontAwesome Kit שלך (מתוך kit.fontawesome.com)",
+                    "forced_style_label": "אילוץ סגנון סמלים",
+                    "forced_style_help": "כפייה על כל סמל להשתמש בסגנון FontAwesome מסוים, לדוגמה \"fa-duotone fa-light\" או \"fa-regular\". מחליף את הסגנון שהוגדר על ידי הליבה וההרחבות (סמלי מותגים לעולם אינם משתנים). מקור הסמלים שלך חייב לתמוך בסגנון זה: הסמלים המובנים הם FontAwesome Free, המכסה רק כמה מאות סמלים מחוץ לסגנון solid, כך שאילוץ סגנון אחר ישאיר את רוב הסמלים ריקים. כל הסגנונות זמינים באמצעות FontAwesome Pro דרך CDN או Kit. השאר ריק כדי להשבית.",
                     "config_override": {
-                        "label": "",
-                        "help": ""
+                        "label": "עקיפת תצורה",
+                        "help": "הגדרות FontAwesome מוגדרות כעת בקובץ config.php שלך ולא ניתן לשנותן כאן."
                     },
                     "preview": {
-                        "button": "",
-                        "label": "",
-                        "help": "",
-                        "fa5_fa6_label": "",
-                        "fa7_label": "",
-                        "pro_label": ""
+                        "button": "תצוגה מקדימה של סמלים",
+                        "label": "תצוגה מקדימה של סמלים",
+                        "help": "אימות הגדרות FontAwesome שלך. סמל המוצג כראוי מעיד שרמה זו זמינה; תיבה שבורה מעידה שהיא אינה נטענת.",
+                        "fa5_fa6_label": "כינויי FA5/FA6",
+                        "fa7_label": "מחלקות FA7",
+                        "pro_label": "Pro בלבד"
                     }
                 },
                 "pgsql": {
-                    "search_configuration": ""
+                    "search_configuration": "תצורת החיפוש לשימוש"
                 },
                 "queue": {
-                    "pause_label": "",
-                    "pause_all_label": "",
-                    "pause_queue_label": "",
-                    "pause_help": "",
-                    "section_label": "",
-                    "sync_info": "",
-                    "sync_help": "",
-                    "custom_driver": "",
-                    "retries_label": "",
-                    "retries_help": "",
-                    "memory_label": "",
-                    "memory_help": "",
-                    "timeout_label": "",
-                    "timeout_help": "",
-                    "rest_label": "",
-                    "rest_help": "",
-                    "backoff_label": "",
-                    "backoff_help": ""
+                    "pause_label": "השהיית עיבוד התור",
+                    "pause_all_label": "השהיית כל התורים",
+                    "pause_queue_label": "השהיית התור {queue}",
+                    "pause_help": "בזמן ההשהיה, תהליכי העיבוד מפסיקים למשוך משימות חדשות מהתורים המושפעים — המשימות מצטברות עד לחידוש העיבוד. משימות שכבר פועלות אינן מושפעות.",
+                    "section_label": "תור משימות",
+                    "sync_info": "הפורום שלך משתמש במנהל התור הסינכרוני. המשימות מעובדות באופן מיידי בתהליך הראשי.",
+                    "sync_help": "לביצועים טובים יותר ולחוויית משתמש משופרת, שקול להשתמש במנהל התור של מסד הנתונים. למד עוד בתיעוד.",
+                    "custom_driver": "הפורום שלך משתמש במנהל התור {driver}, המסופק על ידי הרחבה.",
+                    "retries_label": "ניסיונות חוזרים למשימה",
+                    "retries_help": "המספר המרבי של ניסיונות להרצת משימה לפני סימונה כנכשלת. ברירת המחדל היא 1.",
+                    "memory_label": "מגבלת זיכרון (MB)",
+                    "memory_help": "הזיכרון המרבי שתהליך העיבוד של התור יכול להשתמש בו לפני הפעלה מחדש. ברירת המחדל היא 128 MB.",
+                    "timeout_label": "זמן קצוב למשימה (שניות)",
+                    "timeout_help": "הזמן המרבי שמשימה בודדת יכולה לרוץ לפני שיפוג הזמן הקצוב לה. ברירת המחדל היא 60 שניות.",
+                    "rest_label": "זמן מנוחה (שניות)",
+                    "rest_help": "זמן ההמתנה בין עיבוד משימות. ברירת המחדל היא 0 שניות.",
+                    "backoff_label": "השהיה לפני ניסיון חוזר (שניות)",
+                    "backoff_help": "זמן ההמתנה לפני ניסיון חוזר להרצת משימה שנכשלה. ברירת המחדל היא 0 שניות."
                 },
                 "search": {
-                    "section_label": "",
-                    "driver_heading": "",
-                    "driver_text": "",
+                    "section_label": "מנהלי חיפוש",
+                    "driver_heading": "מנהל חיפוש: {model}",
+                    "driver_text": "בחר מנהל חיפוש שישמש לחיפוש במודל זה.",
                     "driver_options": {
-                        "default": ""
+                        "default": "חיפוש ברירת מחדל במסד הנתונים"
                     },
-                    "no_other_drivers": "",
-                    "cjk_mode_label": "",
-                    "cjk_mode_help": "",
-                    "min_length_label": "",
-                    "min_length_help": ""
+                    "no_other_drivers": "אין מנהלי חיפוש זמינים עדיין. התקן הרחבת מנהל חיפוש כדי שתוכל להגדיר אותה.",
+                    "cjk_mode_label": "מיטוב החיפוש עבור שפות CJK",
+                    "cjk_mode_help": "הפעל אם הפורום שלך כתוב בעיקר בסינית, יפנית או קוריאנית. החיפוש מבוסס המילים של מסד הנתונים אינו מסוגל להתאים חלקים מטקסט בשפות CJK, ולכן אפשרות זו עוברת להתאמת תת-מחרוזות המסוגלת לכך. שיטה זו איטית יותר בפורומים גדולים מאוד, שבהם הגדרת מפענח טקסט מלא התומך ב-CJK ברמת מסד הנתונים (כגון מפענח ngram של MySQL/MariaDB) היא חלופה מהירה יותר.",
+                    "min_length_label": "אורך חיפוש מזערי",
+                    "min_length_help": "מספר התווים הנדרש לחיפוש לפני טעינת תוצאות. ברירת המחדל היא 3. ערכים נמוכים יותר מתאימים לשפות עם מילים קצרות, כגון סינית, יפנית או קוריאנית, אך מספקים התאמות רחבות יותר. בחיפוש מבוסס המילים כברירת מחדל ב-MySQL/MariaDB, חיפושי דיונים ופוסטים אינם מוצאים מילים קצרות מאורך המילה המזערי של מסד הנתונים (3 כברירת מחדל), אלא אם חיפוש CJK מופעל."
                 },
-                "title": "",
+                "title": "מתקדם",
                 "sessions": {
-                    "section_label": "",
-                    "lifetime_label": "",
-                    "lifetime_help": "",
-                    "cookie_expires_on_close_label": "",
-                    "cookie_expires_on_close_help": "",
-                    "duration_value_label": "",
-                    "duration_unit_label": "",
-                    "never_expires": "",
-                    "enabled": "",
-                    "disabled": "",
+                    "section_label": "הפעלות",
+                    "lifetime_label": "משך הפעלה (דקות)",
+                    "lifetime_help": "כמה זמן הפעלה יכולה להישאר לא פעילה לפני שהיא מבוטלת. ברירת המחדל היא 120 דקות.",
+                    "cookie_expires_on_close_label": "סיום הפעלות בעת סגירת הדפדפן",
+                    "cookie_expires_on_close_help": "נתק משתמשים כאשר הם סוגרים את הדפדפן, במקום להשאיר אותם מחוברים עד לפקיעת ההפעלה שלהם. שימושי במחשבים משותפים.",
+                    "duration_value_label": "משך",
+                    "duration_unit_label": "יחידה",
+                    "never_expires": "ללא תפוגה",
+                    "enabled": "מופעל",
+                    "disabled": "מושבת",
                     "units": {
-                        "seconds": "",
-                        "minutes": "",
-                        "hours": "",
-                        "days": "",
-                        "weeks": "",
-                        "years": ""
+                        "seconds": "שניות",
+                        "minutes": "דקות",
+                        "hours": "שעות",
+                        "days": "ימים",
+                        "weeks": "שבועות",
+                        "years": "שנים"
                     },
                     "token_types": {
                         "session": {
-                            "label": "",
-                            "help": ""
+                            "label": "משך התחברות",
+                            "help": "כמה זמן משתמש נשאר מחובר לאחר התחברות מבלי לבחור באפשרות \"זכור אותי\"."
                         },
                         "session_remember": {
-                            "label": "",
-                            "help": ""
+                            "label": "משך \"זכור אותי\"",
+                            "help": "כמה זמן משתמש נשאר מחובר כשהוא בוחר באפשרות \"זכור אותי\". הגדרה זו חלה גם על התחברות דרך שירות אחר, שנשמרת תמיד."
                         }
                     },
                     "config_override": {
-                        "label": "",
-                        "help": ""
+                        "label": "מוגדר בקובץ config.php",
+                        "help": "משכי ההפעלה מוגדרים בקובץ config.php ולא ניתן לשנותם כאן."
                     }
                 }
             },
             "appearance": {
-                "allow_user_color_scheme_label": "",
+                "allow_user_color_scheme_label": "אפשר למשתמשים לבחור ערכת צבעים משלהם",
                 "colored_header_label": "חלק עליון צבעוני",
                 "colors_heading": "צבעים",
                 "colors_primary_label": "צבע ראשי",
@@ -155,7 +155,7 @@
                 "edit_css_button": "עריכת CSS",
                 "edit_footer_button": "=> core.ref.custom_footer_title",
                 "edit_header_button": "=> core.ref.custom_header_title",
-                "email_logo_heading": "",
+                "email_logo_heading": "לוגו לדואר אלקטרוני",
                 "email_logo_text": "",
                 "enter_hex_message": "הכנס בבקשה צבע הקסדצימלי.",
                 "favicon_heading": "Favicon",

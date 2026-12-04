@@ -2,71 +2,71 @@
     "flarum-mcp": {
         "admin": {
             "page": {
-                "access_destructive": "",
-                "access_read": "",
-                "access_write": "",
-                "capabilities_failed": "",
-                "chatgpt_steps": "",
-                "chatgpt_title": "",
-                "claude_steps": "",
-                "claude_title": "",
-                "column_access": "",
-                "column_kind": "",
-                "column_name": "",
-                "column_source": "",
-                "copied": "",
-                "copy_button": "",
-                "copy_failed": "",
-                "kind_prompt": "",
-                "kind_resource": "",
-                "kind_template": "",
-                "kind_tool": "",
-                "metadata_url_label": "",
-                "server_url_label": "",
-                "sub_path_apache": "",
-                "sub_path_nginx": "",
-                "sub_path_warning": "",
-                "token_steps": "",
-                "token_title": "",
-                "vscode_steps": "",
-                "vscode_title": ""
+                "access_destructive": "Запис із можливістю видалення",
+                "access_read": "Читання",
+                "access_write": "Запис",
+                "capabilities_failed": "Не вдалося завантажити список.",
+                "chatgpt_steps": "У налаштуваннях ChatGPT відкрийте Connectors (має бути ввімкнено режим розробника), створіть конектор, вставте URL-адресу сервера та виберіть OAuth. ChatGPT запропонує увійти на форум.",
+                "chatgpt_title": "ChatGPT",
+                "claude_steps": "У Claude відкрийте Settings > Customize > Connectors (або Plugins в облікових записах із новішою сторінкою Plugins), виберіть Add > Add custom connector і вставте URL-адресу сервера. Claude запропонує увійти на форум.",
+                "claude_title": "Claude",
+                "column_access": "Доступ",
+                "column_kind": "Вид",
+                "column_name": "Назва",
+                "column_source": "Джерело",
+                "copied": "Скопійовано до буфера обміну.",
+                "copy_button": "Копіювати",
+                "copy_failed": "Не вдалося скопіювати до буфера обміну.",
+                "kind_prompt": "Запит",
+                "kind_resource": "Ресурс",
+                "kind_template": "Шаблон ресурсу",
+                "kind_tool": "Інструмент",
+                "metadata_url_label": "URL-адреса метаданих ресурсу",
+                "server_url_label": "URL-адреса сервера",
+                "sub_path_apache": "Для Apache додайте правила у файл .htaccess у корені сайту:",
+                "sub_path_nginx": "Для nginx додайте правила в блок server:",
+                "sub_path_warning": "Форум установлено за шляхом {path}, тому він не може відповідати в корені {origin}, де асистенти шукають документи з відомостями для входу. Спрямуйте запити за цими двома адресами до форуму:",
+                "token_steps": "Інші клієнти, зокрема Cursor або ваші скрипти, можуть використовувати токен розробника для доступу. Створіть його на <a>сторінці безпеки</a> й передавайте в заголовку {header}.",
+                "token_title": "Cursor та інші клієнти",
+                "vscode_steps": "Додайте сервер до файлу {file} у проєкті або до налаштувань користувача. Під час першого підключення VS Code запропонує увійти на форум.",
+                "vscode_title": "VS Code"
             },
             "permissions": {
-                "heading": "",
-                "use_label": ""
+                "heading": "MCP",
+                "use_label": "Підключати ШІ-асистентів (MCP)"
             },
             "sections": {
                 "capabilities": {
-                    "description": "",
-                    "label": ""
+                    "description": "Усі можливості сервера, доступні для перегляду адміністратору. Кожен учасник бачить лише доступні йому можливості, а дії виконуються з дозволами цього учасника.",
+                    "label": "Можливості для асистентів"
                 },
                 "connect": {
-                    "description": "",
-                    "label": ""
+                    "description": "Учасники підключають власних асистентів. Кожен асистент входить через обліковий запис учасника на форумі та діє з його дозволами.",
+                    "label": "Підключення асистента"
                 },
                 "server": {
-                    "description": "",
-                    "label": ""
+                    "description": "Асистенти з підтримкою Model Context Protocol (MCP) підключаються за цією URL-адресою. Доступ визначає дозвіл «Підключати ШІ-асистентів» на вкладці «Дозволи». Щоб дозволити підключення без входу, надайте цей дозвіл гостям.",
+                    "label": "Сервер"
                 }
             },
             "tabs": {
-                "capabilities": "",
-                "connect": ""
+                "capabilities": "Можливості",
+                "connect": "Підключення"
             }
         },
         "api": {
-            "fields_not_writable": "",
-            "forbidden": "",
-            "forbidden_description": "",
-            "invalid": "",
-            "invalid_token": "",
-            "not_exposed": "",
-            "not_found": "",
-            "requires_read_scope": "",
-            "requires_sign_in": "",
-            "requires_write_scope": "",
-            "throttled": "",
-            "unknown_filters": ""
+            "fields_not_writable": "MCP не дає змоги змінювати поля {fields} для типу {type}.",
+            "forbidden": "У вас немає дозволу на цю дію.",
+            "forbidden_description": "Ваш обліковий запис не має доступу до сервера MCP цього форуму.",
+            "invalid": "Некоректний запит.",
+            "invalid_token": "Токен доступу відсутній, недійсний, прострочений або виданий для іншого сервера.",
+            "not_exposed": "Операція {operation} для типу {type} недоступна через MCP.",
+            "not_found": "Не знайдено.",
+            "requires_read_scope": "Цей токен не надає доступу до сервера MCP. Підключіться знову й надайте дозвіл на читання.",
+            "requires_sign_in": "Для цієї дії потрібен вхід. Підключіться через свій обліковий запис форуму й спробуйте ще раз.",
+            "requires_write_scope": "Ця дія потребує доступу на запис. Підключіться знову й надайте дозвіл на внесення змін.",
+            "throttled": "Ви виконуєте цю дію надто часто. Зачекайте й спробуйте ще раз.",
+            "unknown_filters": "Для типу {type} не можна застосувати фільтри {filters}. Допустимі фільтри наведено в describe_api."
         }
     }
 }
