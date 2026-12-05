@@ -3274,7 +3274,9 @@
                     "classic": "64811355f3ba09e223270fb05d3549ae 64811355f3ba09e223270fb05d3549ae",
                     "discourse": "fb569bc707b3533b63403169d7c6509b fb569bc707b3533b63403169d7c6509b",
                     "excerpts_help": "ff26286a68096af3644e9a1d0d674a8f ff26286a68096af3644e9a1d0d674a8f",
+                    "excerpts_hide": "dc52ced9d4cb3e54bc844d244eabf16e dc52ced9d4cb3e54bc844d244eabf16e",
                     "excerpts_label": "e0b9e724f3eb65826498f23d609f771b e0b9e724f3eb65826498f23d609f771b",
+                    "excerpts_show": "f796c7350205976f3426bed98479b96a f796c7350205976f3426bed98479b96a",
                     "header_help": "166d39307943a237305764913da06f0b 166d39307943a237305764913da06f0b",
                     "header_label": "9de5f929c9ec545cb2f3413a275917b8 9de5f929c9ec545cb2f3413a275917b8",
                     "header_logo": "18ab61393a33a21e83d3d3fdfc4df9d0 18ab61393a33a21e83d3d3fdfc4df9d0",
@@ -3297,6 +3299,7 @@
                     "frequency_label": "727cbf82ceaaa8870c0eb855332df1cc 727cbf82ceaaa8870c0eb855332df1cc",
                     "heading": "46179701d2e7a3468f0d939c1d105bf7 46179701d2e7a3468f0d939c1d105bf7",
                     "help": "019e52c24ab53d7b03b4f84a1c1b7302 019e52c24ab53d7b03b4f84a1c1b7302",
+                    "preview_button": "d8932c895636c82db58b8a15bbafd6bb d8932c895636c82db58b8a15bbafd6bb",
                     "send_button": "46179701d2e7a3468f0d939c1d105bf7 46179701d2e7a3468f0d939c1d105bf7",
                     "sending_button": "d24c7fd249544e5fa5df9e7cc1d8a44c d24c7fd249544e5fa5df9e7cc1d8a44c",
                     "success": "6a294d6cb1c8276327e17a90d51b388b 6a294d6cb1c8276327e17a90d51b388b",
@@ -3359,6 +3362,31 @@
                 "button": {
                     "visit": "54a2043ab0ebd19355baecd0bf372049 54a2043ab0ebd19355baecd0bf372049"
                 },
+                "discourse": {
+                    "best_replies": "bd14360e095510bef2ec7e101590a4c5 bd14360e095510bef2ec7e101590a4c5",
+                    "footer_notice": "c67e342375b89b5471106385b56e11de c67e342375b89b5471106385b56e11de",
+                    "greeting": "2ffccc322dcb2d0393ec6f96e74f5301 2ffccc322dcb2d0393ec6f96e74f5301",
+                    "likes_one": "392325fd8cfd988849132cb86885913b 392325fd8cfd988849132cb86885913b",
+                    "likes_other": "392325fd8cfd988849132cb86885913b 392325fd8cfd988849132cb86885913b",
+                    "more_new": "18d6b7e4ffa3e9b7693ed09ce7327c12 18d6b7e4ffa3e9b7693ed09ce7327c12",
+                    "people_one": "ea40f6e3e16d611e28670dee36885ed4 ea40f6e3e16d611e28670dee36885ed4",
+                    "people_other": "6c97f386c0e54b1636e0aaba81f166fe 6c97f386c0e54b1636e0aaba81f166fe",
+                    "popular": "a63150661b91cbcc1709699a20e88c98 a63150661b91cbcc1709699a20e88c98",
+                    "preheader": "58bd61e54c604ef30a8531555538a75a 58bd61e54c604ef30a8531555538a75a",
+                    "read_reply": "c35b9fea92bd29f59e603e8caeef23ef c35b9fea92bd29f59e603e8caeef23ef",
+                    "replies_one": "08246c55715e7d1216210e7108b91a56 08246c55715e7d1216210e7108b91a56",
+                    "replies_other": "eea81a8d723eb687fea6cf01c32e413d eea81a8d723eb687fea6cf01c32e413d",
+                    "say_hello_one": "a3397d4157d3e0bb3c221651c54f425d a3397d4157d3e0bb3c221651c54f425d",
+                    "say_hello_other": "16136172e30e880b871745307089a0ac 16136172e30e880b871745307089a0ac",
+                    "started": "76cbdfa164855ae31eed92d4691e9bd5 76cbdfa164855ae31eed92d4691e9bd5",
+                    "stat_discussions_one": "5a2e4700ab8546872cdf82c24f2f788f 5a2e4700ab8546872cdf82c24f2f788f",
+                    "stat_discussions_other": "d0ff1125d6440346d798c8b68cbf42a1 d0ff1125d6440346d798c8b68cbf42a1",
+                    "stat_members_one": "f8c74fc5fde69162da0637b122c44e86 f8c74fc5fde69162da0637b122c44e86",
+                    "stat_members_other": "0661d7bc2cc8d46f6a52b3d6278add4b 0661d7bc2cc8d46f6a52b3d6278add4b",
+                    "stat_replies_one": "29e2c839350a514859d039c310a4b5b6 29e2c839350a514859d039c310a4b5b6",
+                    "stat_replies_other": "5a3ba576a90255e64243685777a44805 5a3ba576a90255e64243685777a44805",
+                    "stat_unread": "df21e2ae0657cbf890e45a25574a81f9 df21e2ae0657cbf890e45a25574a81f9"
+                },
                 "document_title": "f4a6ae7e67b47ea1b9d4a6c3b98efc6f f4a6ae7e67b47ea1b9d4a6c3b98efc6f",
                 "favorites": {
                     "unknown_author": "2cb6d4f38f852e677f45fd21a2d7fb3e 2cb6d4f38f852e677f45fd21a2d7fb3e"
@@ -3417,11 +3445,11 @@
                     "joined": "b9ee9979beace8b3e852db14f7be796f b9ee9979beace8b3e852db14f7be796f"
                 },
                 "meta": {
-                    "by": "6fb138b5b2a48ba54472ce3afe9b0408 6fb138b5b2a48ba54472ce3afe9b0408",
+                    "by": "3c39a8f76e95dc54a46745c6afacaa85 3c39a8f76e95dc54a46745c6afacaa85",
                     "last_activity": "6e652e543f0414ecb1786478914bd1cf 6e652e543f0414ecb1786478914bd1cf",
-                    "last_reply_by": "956d52413986817fc6177a6bc6f5c004 956d52413986817fc6177a6bc6f5c004",
+                    "last_reply_by": "f853bf1d9fbef18d242d0a4463ba801d f853bf1d9fbef18d242d0a4463ba801d",
                     "started": "1d251a4c9ffb94aff0a4b970efccf4c2 1d251a4c9ffb94aff0a4b970efccf4c2",
-                    "started_by": "1330ee7d2af49f6b7d34872a32885ad4 1330ee7d2af49f6b7d34872a32885ad4"
+                    "started_by": "c79895d739f5c348af9589815c81e779 c79895d739f5c348af9589815c81e779"
                 },
                 "period": {
                     "daily": "9ae6e063e269320735c1f470d68c4179 9ae6e063e269320735c1f470d68c4179",
