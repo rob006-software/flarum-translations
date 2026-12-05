@@ -3,42 +3,42 @@
         "lib": {
             "title": "Viimased vastused",
             "widget_title": "",
-            "widget_count": "",
+            "widget_count": "Kui palju",
             "widget_wide": ""
         },
         "forum": {
             "replied_to": "",
-            "started": "",
-            "empty": "",
-            "deleted_user": "",
-            "hide": "",
-            "show": "",
-            "hide_label": "",
-            "show_label": ""
+            "started": "{name} alustas",
+            "empty": "Vastuseid pole veel.",
+            "deleted_user": "Kustutatud kasutaja",
+            "hide": "Peida",
+            "show": "Näita",
+            "hide_label": "Peida viimased vastused",
+            "show_label": "Näita viimaseid vastuseid"
         },
         "admin": {
             "settings": {
-                "placement": "",
+                "placement": "Kus seda näidatakse",
                 "placement_help": "",
-                "placement_sidebar": "",
-                "placement_top": "",
+                "placement_sidebar": "Külgriba",
+                "placement_top": "Vestluste nimekirja kohal",
                 "placement_none": "",
                 "discussion_page": "",
-                "count": "",
-                "count_help": "",
-                "mode": "",
+                "count": "Kui palju ridasid",
+                "count_help": "3 ja 20 vahel.",
+                "mode": "Iga rida on",
                 "mode_help": "",
                 "mode_discussion": "",
-                "mode_post": "",
+                "mode_post": "Üks postituse kohta",
                 "first_posts": "",
                 "excerpt": "",
                 "excerpt_help": "",
                 "excerpt_length": "",
-                "tags": "",
+                "tags": "Sildid",
                 "tags_help": "",
-                "tag_any": "",
-                "tag_only": "",
-                "tag_never": ""
+                "tag_any": "Ükskõik milline",
+                "tag_only": "Ainult need",
+                "tag_never": "Mitte kunagi"
             }
         }
     }

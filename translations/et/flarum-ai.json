@@ -61,7 +61,7 @@
                 "aws_sdk_text": "",
                 "driver_label": "Teenusepakkuja",
                 "edit_title": "Muuda {name}",
-                "guardrail_help": "",
+                "guardrail_help": "Bedrocki kaitsepiire, mida kontrollitakse iga selle ühenduse kaudu agendi kirjutatud vastuse puhul (ei kehti manustuste ega piltide puhul). Jäta tühjaks, kui ei soovi kasutada. Versioon on number või jäta tühjaks, et kasutada mustandit.",
                 "guardrail_id_placeholder": "",
                 "guardrail_label": "",
                 "guardrail_version_label": "",
@@ -135,7 +135,7 @@
                 "guest_daily_label": "",
                 "guests_unlimited_text": "",
                 "heading": "Piirangud",
-                "help": "",
+                "help": "Iga ühenduse piirangud määratakse ühenduse enda juures ja iga funktsiooni piirangud vahekaardil „Funktsioonid“. Päevi ja kuid arvestatakse UTC-aja järgi. Päringud, mis on piirangu täitumise hetkel juba käimas, viiakse siiski lõpuni, mistõttu võib piirang veidi ületatud saada.",
                 "member_daily_help": "",
                 "member_daily_label": ""
             },
@@ -146,13 +146,13 @@
                 "queue_sync_text": "",
                 "queue_text": "",
                 "scheduler_label": "",
-                "scheduler_never_text": "",
+                "scheduler_never_text": "Tööde ajastaja pole veel kordagi käivitunud, mistõttu ei kontrollita kasutatavaid mudeleid iga päev ega kustutata vanu kasutuskirjeid. Lisa cron-töö, mis käivitab iga minuti järel käsu php flarum schedule:run.",
                 "scheduler_stopped_text": "",
                 "scheduler_text": ""
             },
             "streaming": {
                 "again_button": "Kontrolli uuesti",
-                "buffered_text": "",
+                "buffered_text": "See server hoiab voogedastatavaid vastuseid kinni ja saadab need välja alles pärast valmimist, mistõttu näidatakse vastuseid alles lõpus. Lülita selle saidi puhul puhverdamine välja kõikjal, kus see on lubatud: PHP output_buffering või zlib.output_compression, Apache mod_deflate (või flushpackets=on, kui kasutad PHP-FPM-i mod_proxy_fcgi taga), nginxi fastcgi_buffering või proxy_buffering ning saidi ees olev puhverserver või CDN.",
                 "checking_text": "",
                 "failed_text": "",
                 "label": "",

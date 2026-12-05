@@ -10,7 +10,7 @@
             },
             "limitedSettings": {
                 "configure": "Seadista",
-                "title": "",
+                "title": "Piiratud ligipääsuseaded",
                 "introduction": "",
                 "requiresExtension": ""
             },
@@ -18,7 +18,7 @@
                 "limitedIpAddress": "Vaata IP aadressi"
             },
             "tabs": {
-                "log": ""
+                "log": "Logi"
             }
         },
         "forum": {
@@ -29,22 +29,22 @@
                 "actor-audit": ""
             },
             "modal": {
-                "all-title": "",
+                "all-title": "Auditi logi",
                 "discussion-title": "",
-                "user-title": "",
+                "user-title": "Kasutaja auditi logi",
                 "actor-title": ""
             }
         },
         "lib": {
             "browser": {
-                "filterPlaceholder": "",
+                "filterPlaceholder": "Filtreeri logi",
                 "filterApply": "Rakenda",
                 "filterClear": "Tühjenda filter",
                 "refresh": "Värskenda",
                 "filtersHint": "Filtrid:",
                 "filters": {
                     "actor": "",
-                    "user": "",
+                    "user": "Kasutaja, keda toiming mõjutas, kasutajanime järgi.",
                     "action": "",
                     "client": "Kuidas päring tehti.",
                     "ip": "",
@@ -55,13 +55,13 @@
                     "multiple": "",
                     "negate": ""
                 },
-                "empty": "",
+                "empty": "Tulemusi pole",
                 "loadMore": "Laadi rohkem",
                 "withoutActor": "=> core.group.guest",
                 "deletedResource": {
-                    "discussion": "",
-                    "group": "",
-                    "post": "",
+                    "discussion": "Vestlus {id}",
+                    "group": "Grupp {id}",
+                    "post": "Postitus {id}",
                     "tag": "Silt #{id}",
                     "user": "Kasutaja #{id}"
                 },
@@ -75,22 +75,22 @@
                 },
                 "noValue": "(väärtust pole)",
                 "noReason": "(põhjust pole)",
-                "core": "",
+                "core": "tuum",
                 "client": {
                     "session": "Veebisessioon",
                     "api_key": "API võti",
-                    "access_token": "",
+                    "access_token": "Ligipääsu kontrollkood",
                     "cli": "Käsurida",
                     "unknown": "Tundmatu klient",
-                    "mcp": ""
+                    "mcp": "MCP"
                 },
                 "controls": {
-                    "title": "",
-                    "hideRaw": "",
-                    "showRaw": "",
+                    "title": "Juhtnupud",
+                    "hideRaw": "Peida toorlogi",
+                    "showRaw": "Näita toorlogi",
                     "filterActor": "",
-                    "filterIp": "",
-                    "filterClient": "",
+                    "filterIp": "Näita selle IP logisid",
+                    "filterClient": "Näita selle kliendi liigi logisid",
                     "filterAction": "",
                     "filterUser": "",
                     "filterDiscussion": ""
@@ -100,14 +100,14 @@
                 "developer_token_created": "",
                 "discussion": {
                     "created": "",
-                    "deleted": "",
-                    "hidden": "",
+                    "deleted": "Kustutatud vestlused {discussion}",
+                    "hidden": "Peida vestlus {discussion}",
                     "renamed": "",
-                    "restored": ""
+                    "restored": "Vestlus {discussion} taastati"
                 },
                 "extension": {
-                    "disabled": "",
-                    "enabled": "",
+                    "disabled": "Lisaprogrammi {package} lülitati välja",
+                    "enabled": "Lisaprogramm {package} lülitati sisse",
                     "uninstalled": ""
                 },
                 "queue": {
@@ -115,8 +115,8 @@
                     "resumed": ""
                 },
                 "group": {
-                    "created": "",
-                    "deleted": "",
+                    "created": "Loodi grupp {name}",
+                    "deleted": "Grupp {name} kustutati",
                     "renamed": ""
                 },
                 "permission_changed": "",
@@ -127,23 +127,23 @@
                     "restored": "",
                     "revised": ""
                 },
-                "setting_changed": "",
+                "setting_changed": "Muudeti sätet {key}",
                 "setting_changed_with_values": "",
                 "settings_reset": "",
                 "user": {
                     "activated": "",
                     "activated_with_email": "",
                     "avatar_changed": "",
-                    "avatar_removed": "",
-                    "created": "",
-                    "deleted": "",
+                    "avatar_removed": "Kasutaja {username} avatar eemaldati",
+                    "created": "Loodi kasutaja {username} konto",
+                    "deleted": "Kustutati {username}",
                     "email_changed": "",
                     "email_change_requested": "",
                     "groups_changed": "",
                     "logged_in": "",
                     "logged_in_with_provider": "",
                     "logged_out": "",
-                    "password_changed": "",
+                    "password_changed": "Muutis kasutaja {username} parooli",
                     "password_change_requested": "",
                     "password_reset_attempted": "",
                     "password_reset_attempted_unmatched": "",
