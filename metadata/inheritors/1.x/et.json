@@ -1703,7 +1703,8 @@
                     "title": "eda63b570db82e05c2fd7b5f0c3bb20f eda63b570db82e05c2fd7b5f0c3bb20f"
                 },
                 "limitedSettings": {
-                    "configure": "dbec0a3a1d2d2e498db493719a0e1d7e dbec0a3a1d2d2e498db493719a0e1d7e"
+                    "configure": "dbec0a3a1d2d2e498db493719a0e1d7e dbec0a3a1d2d2e498db493719a0e1d7e",
+                    "title": "d41d8cd98f00b204e9800998ecf8427e f13785f8fe6e882811f2c95ac2e8d351"
                 },
                 "permissions": {
                     "view": "6296ed613d49643c4136b73608e51f85 6296ed613d49643c4136b73608e51f85"
@@ -1717,24 +1718,50 @@
                     "all-audit": "48d46099916210323020a7422fb1cddd 48d46099916210323020a7422fb1cddd",
                     "discussion-audit": "48d46099916210323020a7422fb1cddd 48d46099916210323020a7422fb1cddd",
                     "user-audit": "9d58d36404c5d8ccbbc6e7264c034c76 9d58d36404c5d8ccbbc6e7264c034c76"
+                },
+                "modal": {
+                    "all-title": "d41d8cd98f00b204e9800998ecf8427e 48d46099916210323020a7422fb1cddd",
+                    "user-title": "d41d8cd98f00b204e9800998ecf8427e 480e770886cbf456039459517359e6dc"
                 }
             },
             "lib": {
                 "browser": {
                     "client": {
+                        "access_token": "d41d8cd98f00b204e9800998ecf8427e 136bb8c3637097c91193b0545fe75c23",
                         "api_key": "98b3989b616afc35ffc706724277a505 98b3989b616afc35ffc706724277a505",
                         "cli": "2b33dbf1e5edd47782eda6fb18ddee54 2b33dbf1e5edd47782eda6fb18ddee54",
                         "session": "b4739683d52c1d53c6f8575b2560fda1 b4739683d52c1d53c6f8575b2560fda1",
                         "unknown": "b480732432b05d4c127a786728d58b91 b480732432b05d4c127a786728d58b91"
                     },
+                    "controls": {
+                        "filterClient": "d41d8cd98f00b204e9800998ecf8427e b9a012c7c687459660893fa11c21c4aa",
+                        "filterIp": "d41d8cd98f00b204e9800998ecf8427e bb33535ed4bae1c2a854e99acda03f83",
+                        "hideRaw": "d41d8cd98f00b204e9800998ecf8427e a0003d1eb5e3b8e164057b4a6540cec5",
+                        "showRaw": "d41d8cd98f00b204e9800998ecf8427e 0e3009860473bbba0eb82ecb7aa825e4"
+                    },
                     "deletedResource": {
+                        "discussion": "d41d8cd98f00b204e9800998ecf8427e 2fe0af04160259f13e159afdff28f4f9",
+                        "group": "d41d8cd98f00b204e9800998ecf8427e e69e542ae61efd8e103f2b00430f2cad",
+                        "post": "d41d8cd98f00b204e9800998ecf8427e c964ee459b319b67a09bf5b2bdfe165a",
                         "tag": "1fe98c7d37d9041a87a3f98f963b7b12 1fe98c7d37d9041a87a3f98f963b7b12",
                         "user": "3046c19733ae0b00463e29536838673c 3046c19733ae0b00463e29536838673c"
                     },
+                    "discussion": {
+                        "deleted": "d41d8cd98f00b204e9800998ecf8427e 3d0a205e773ff3aba715e09e3f3b8ad1",
+                        "hidden": "d41d8cd98f00b204e9800998ecf8427e fb675feadb9e23f85782c289e71ff0fe",
+                        "restored": "d41d8cd98f00b204e9800998ecf8427e cb2fb81b1d247d6577ddf84ea74ddb84"
+                    },
+                    "empty": "d41d8cd98f00b204e9800998ecf8427e 2d316c6b1bb82ef96e2036086fb93f1b",
+                    "extension": {
+                        "disabled": "d41d8cd98f00b204e9800998ecf8427e 1cab14ae8cee51dc25dae9fa83132dfe",
+                        "enabled": "d41d8cd98f00b204e9800998ecf8427e 2f241526eab51b4f994963c4890066f5"
+                    },
                     "filterApply": "7b0f5c26d90616af0a14b7cebaaa803b 7b0f5c26d90616af0a14b7cebaaa803b",
                     "filterClear": "88eff9543909d41e0e6f4f2be43df23e 88eff9543909d41e0e6f4f2be43df23e",
+                    "filterPlaceholder": "d41d8cd98f00b204e9800998ecf8427e 898b5ab0344d308b5627498501871c8f",
                     "filters": {
-                        "client": "5aad38e1cffb49b538834c170257a0f8 5aad38e1cffb49b538834c170257a0f8"
+                        "client": "5aad38e1cffb49b538834c170257a0f8 5aad38e1cffb49b538834c170257a0f8",
+                        "user": "d41d8cd98f00b204e9800998ecf8427e 3b1968c72e1461a097cbe56bdb619ed1"
                     },
                     "filtersHint": "8ffa9d4d357d3fc2e10cd7ca9090aea3 8ffa9d4d357d3fc2e10cd7ca9090aea3",
                     "genericResource": {
@@ -1749,6 +1776,13 @@
                         "members": "b411d8eccb7e838d6c2290a5eee01208 b411d8eccb7e838d6c2290a5eee01208"
                     },
                     "refresh": "1d6b573e7120097311696dc230ece96f 1d6b573e7120097311696dc230ece96f",
+                    "setting_changed": "d41d8cd98f00b204e9800998ecf8427e 785a1fda8ed8dc28e3e90d8b850f464f",
+                    "user": {
+                        "avatar_removed": "d41d8cd98f00b204e9800998ecf8427e 90ef818e73241012e108060b1120d1c2",
+                        "created": "d41d8cd98f00b204e9800998ecf8427e 50b4eb7e48e3920a485ea1e594057db4",
+                        "deleted": "d41d8cd98f00b204e9800998ecf8427e f0de88892c66de058db1af0e66c2cedb",
+                        "password_changed": "d41d8cd98f00b204e9800998ecf8427e e732740d84ab3ef7071f0a9dd526e2e7"
+                    },
                     "withoutActor": "5e69538747a83484c05287770cfefc61 5e69538747a83484c05287770cfefc61"
                 }
             }
@@ -3151,16 +3185,29 @@
         }
     },
     "fof-best-answer.json": {
+        "flarum-audit": {
+            "lib": {
+                "browser": {
+                    "discussion": {
+                        "best_answer_set": "d41d8cd98f00b204e9800998ecf8427e 4d61154ee694a89ece75da79c3090f5c",
+                        "best_answer_unset": "d41d8cd98f00b204e9800998ecf8427e 74b46575544745673b30950c9cf7a1f1"
+                    }
+                }
+            }
+        },
         "fof-best-answer": {
             "admin": {
                 "edit_tag": {
                     "qna_label": "0b64d34fdff5b47f960050e1c0cd4efb 0b64d34fdff5b47f960050e1c0cd4efb"
                 },
                 "permissions": {
+                    "allow_select_own_post": "d41d8cd98f00b204e9800998ecf8427e 3559ec24decd2968690edbd52b7546e2",
                     "best_answer": "1b7f32979c09c0d442cb9f5e0b26dc77 1b7f32979c09c0d442cb9f5e0b26dc77",
                     "best_answer_not_own_discussion": "ff9d88ad5808ff1c4bd92f391a714f13 ff9d88ad5808ff1c4bd92f391a714f13"
                 },
                 "settings": {
+                    "discussion_sidebar_jump_button": "d41d8cd98f00b204e9800998ecf8427e b8e096c1595060afbda5b92fb75ba04f",
+                    "discussion_sidebar_jump_button_help": "d41d8cd98f00b204e9800998ecf8427e 5a215ff566b4bd6de505eb9086ed9089",
                     "documentation": "8eb0f11ec3a5ad47439e0905e1c4f022 8eb0f11ec3a5ad47439e0905e1c4f022",
                     "enabled_tags_help": "8bf69da6ab63179fee4b98d07a6085ac 8bf69da6ab63179fee4b98d07a6085ac",
                     "enabled_tags_label": "f59e31a09f4c2e62439bbf97e7547cea f59e31a09f4c2e62439bbf97e7547cea",
@@ -3173,14 +3220,20 @@
                     },
                     "remind_tags_help": "17bbf45c7c63f56e7cbbe50c5884dece 17bbf45c7c63f56e7cbbe50c5884dece",
                     "remind_tags_label": "c3a208168cfcff0b7a75076119f9329e c3a208168cfcff0b7a75076119f9329e",
+                    "schedule_log_output": "d41d8cd98f00b204e9800998ecf8427e aee846a5e6b55e5e10cd1c9811ec8c95",
                     "schedule_on_one_server": "4335958736ca10be8d9e75f37c9a3ba9 4335958736ca10be8d9e75f37c9a3ba9",
                     "schedule_on_one_server_help": "183c4b4e951c1d3fc02c9f1ce1bec97c 183c4b4e951c1d3fc02c9f1ce1bec97c",
                     "schedule_stop_overnight": "f2b90cd51325e44e80cccdc780cb6bd1 f2b90cd51325e44e80cccdc780cb6bd1",
                     "schedule_stop_overnight_help": "74da6b3bce107ffd639d5bfdd19ea462 74da6b3bce107ffd639d5bfdd19ea462",
                     "select_best_answer_reminder_days": "9d11a2817d073f08a696af2f50245352 9d11a2817d073f08a696af2f50245352",
+                    "select_best_answer_reminder_days_help": "d41d8cd98f00b204e9800998ecf8427e 5a99146cf6a41d26e6cd5965ccdeb8ca",
+                    "select_best_answer_tags_help": "d41d8cd98f00b204e9800998ecf8427e 2840ef1fbfed6597857ac23b75b40efe",
                     "select_best_answer_tags_label": "a7920715098970143e4cddc379a76143 a7920715098970143e4cddc379a76143",
+                    "show_filter_help": "d41d8cd98f00b204e9800998ecf8427e 4eda21551532c3e0c0e5707b23a4bfb2",
                     "show_filter_label": "d5633197310df8dd0e990ee03f812243 d5633197310df8dd0e990ee03f812243",
+                    "show_max_lines_help": "d41d8cd98f00b204e9800998ecf8427e ccce97e5a019cb0a75efc647aa55789e",
                     "show_max_lines_label": "4f9aa6ffb9e3f96b2a9aeed3ca167c24 4f9aa6ffb9e3f96b2a9aeed3ca167c24",
+                    "tags_info": "d41d8cd98f00b204e9800998ecf8427e e373d793fae89b13805f4629c8fad12a",
                     "use_alt_ui": "c3fd2e2a5201e248ec680d4b9da91e52 c3fd2e2a5201e248ec680d4b9da91e52",
                     "use_alt_ui_help": "dcff98d77c893ece7daffaf3d9231826 dcff98d77c893ece7daffaf3d9231826"
                 }
