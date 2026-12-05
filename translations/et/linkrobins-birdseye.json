@@ -69,22 +69,22 @@
                 "col_label": "Silt",
                 "col_visitors": "Külastajaid",
                 "col_views": "Vaatamisi",
-                "col_searches": "",
-                "col_value": "",
-                "col_members": ""
+                "col_searches": "Otsinguid",
+                "col_value": "Väärtus",
+                "col_members": "Uusi liikmeid"
             }
         },
         "forum": {
             "session_menu": {
-                "analytics_button": ""
+                "analytics_button": "Analüüs"
             }
         },
         "admin": {
             "permissions": {
-                "view_stats_label": ""
+                "view_stats_label": "Vaata foorumi statistikat"
             },
             "settings": {
-                "collect_label": "",
+                "collect_label": "Kogu statistikat",
                 "collect_help": "",
                 "geo_ip_prefix_label": "",
                 "geo_ip_prefix_help": "",
@@ -100,22 +100,22 @@
         },
         "email": {
             "digest": {
-                "subject": "",
-                "heading": "",
-                "visitors_line": "",
-                "pageviews_line": "",
-                "posts_line": "",
+                "subject": "{forum} eelmine nädal: {visitors} visitors",
+                "heading": "{forum} — nädal {start}–{end}",
+                "visitors_line": "Külastajaid: {count} ({change})",
+                "pageviews_line": "Leheküljevaatamisi: {count} ({change})",
+                "posts_line": "Postitusi: {count} ({change})",
                 "registrations_line": "",
                 "top_discussion_line": "",
                 "top_search_line": "",
-                "visitors_label": "",
-                "pageviews_label": "",
-                "posts_label": "",
-                "registrations_label": "",
+                "visitors_label": "Külastajad",
+                "pageviews_label": "Leheküljevaatamised",
+                "posts_label": "Postitused",
+                "registrations_label": "Liitumised",
                 "top_discussion_label": "",
                 "top_search_label": "",
-                "views_suffix": "",
-                "searches_suffix": "",
+                "views_suffix": "{views} vaatamist",
+                "searches_suffix": "{count} otsingut",
                 "footer": ""
             }
         }
