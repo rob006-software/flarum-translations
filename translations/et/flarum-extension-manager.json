@@ -74,7 +74,7 @@
                     "prefer_stable_help": "",
                     "short": {
                         "stable": "ainult lõpetatud",
-                        "rc": "",
+                        "rc": "Väljalaske kandidaadid",
                         "alpha": "",
                         "dev": ""
                     },
@@ -183,17 +183,17 @@
                     "empty_results": "",
                     "extension": {
                         "badges": {
-                            "abandoned": "",
+                            "abandoned": "Hüljatud",
                             "fof": "",
                             "flarum": "Flarum"
                         },
                         "downloads": "",
                         "abandoned_why": "",
                         "abandoned_for": "",
-                        "replaced": "",
+                        "replaced": "asendatud",
                         "replaced_by": "",
                         "replaced_why": "",
-                        "install_replacement": "",
+                        "install_replacement": "Paigalda {replacement}",
                         "installed_as": "",
                         "replacement_installed": ""
                     },
@@ -313,7 +313,7 @@
                 },
                 "banner": {
                     "title": "",
-                    "details": "",
+                    "details": "See ei tähenda alati, et saad selle kohe paigaldada — mis veel muutuma peab ja kas miski seda takistab, selgitatakse välja alles paigaldamise käivitamisel.{checked, select, yes { Viimati kontrollitud {when}.} other {}}{uncheckable, plural, =0 {} one { # paketti ei olnud võimalik üldse kontrollida.} other { # paketti ei olnud võimalik üldse kontrollida.}}",
                     "more": "",
                     "open": "Vaata",
                     "dismiss": "Mitte nüüd"
@@ -323,14 +323,14 @@
                     "running": "",
                     "current": "",
                     "update_to": "",
-                    "confirm": "",
+                    "confirm": "Kas uuendada Flarum versioonilt {from} versioonile {to}?{count, plural, =0 {} one { Sellega koos uuendatakse ka # allpool loetletud laiendus, kuna selle praegune versioon ei toeta uut Flarumit.} other { Sellega koos uuendatakse ka # allpool loetletud laiendust, kuna nende praegused versioonid ei toeta uut Flarumit.}} Kui sait pärast seda ei tööta, taastatakse eelmine seis.",
                     "preflight": "",
                     "failed": "",
                     "blocked": "",
                     "clear": "",
                     "updating_too": "",
                     "checking": "",
-                    "overrides": "",
+                    "overrides": "{count, plural, one {See lisaprogramm asendab osa Flarumist endast, seega ei piisa üksnes märkest, et see toetab Flarumi versiooni {version}: selle koopia on külmutatud selle Flarumi versiooni järgi, mille jaoks see loodi.} other {Need lisaprogrammid asendavad osasid Flarumist endast, seega ei piisa üksnes märkest, et need toetavad Flarumi versiooni {version}: nende koopiad on külmutatud selle Flarumi versiooni järgi, mille jaoks need loodi.}} Kui uuendus rikub saidi, taastatakse eelmine seis. Uuri esmalt {count, plural, one {autorilt} other {autoritelt}} või eemalda {count, plural, one {see} other {need}} uuendamise ajaks; üksnes keelamisest ei piisa, sest Composer laadib koopia ikkagi.",
                     "row_overrides": "",
                     "row_blocked": "",
                     "row_updating": "",
@@ -348,15 +348,15 @@
                 "title": "Mis see ei uuenda"
             },
             "actions": {
-                "add": "",
-                "cancel": "",
-                "remove": "",
-                "save": ""
+                "add": "Lisa",
+                "cancel": "Loobu",
+                "remove": "Eemalda",
+                "save": "Salvesta"
             },
             "page": {
                 "load_failed": "",
                 "load_timeout": "",
-                "try_again": ""
+                "try_again": "Proovi uuesti"
             },
             "release_notes": {
                 "title": "",
@@ -373,35 +373,35 @@
                     "no_replacement": "",
                     "replaced": ""
                 },
-                "working": "",
-                "done": "",
+                "working": "Uuendamine",
+                "done": "Uuendamine on lõpetatud",
                 "failed": "",
                 "rolled_back": "",
                 "target": {
                     "update": "",
-                    "install": "",
-                    "remove": "",
+                    "install": "{packages} paigaldamine",
+                    "remove": "Paketi {packages} eemaldamine",
                     "more": ""
                 },
                 "details": "",
                 "start_failed": "",
-                "phases_label": "",
+                "phases_label": "Edenemine",
                 "phases": {
                     "plan": "",
-                    "fetch": "",
+                    "fetch": "Allalaadimine",
                     "apply": "",
-                    "finalise": ""
+                    "finalise": "Lõpetamine"
                 },
                 "working_out": "",
                 "working_on": "",
                 "steps": {
                     "check_the_site": "",
                     "work_out_what_changes": "",
-                    "check_file_permissions": "",
+                    "check_file_permissions": "Faili õiguste kontrollimine",
                     "register": "",
                     "migrations": "",
                     "assets": "",
-                    "caches": "",
+                    "caches": "Vahemälude tühjendamine",
                     "code_cache": "",
                     "check_the_site_again": "",
                     "tidy_the_trash": ""
@@ -413,7 +413,7 @@
                 "roll_back_confirm": "",
                 "roll_back_confirm_db": "",
                 "rollback_failed": "",
-                "dismiss": "",
+                "dismiss": "Eira",
                 "reload_page": "",
                 "reload_page_why": "",
                 "another_driver": "",
@@ -432,14 +432,14 @@
                 "freeable_none": "",
                 "last": "",
                 "last_value": "",
-                "last_never": "",
+                "last_never": "Mitte veel",
                 "keep_days": "",
-                "days": "",
+                "days": "päeva",
                 "keep_runs": "",
-                "runs": "",
+                "runs": "uuendused",
                 "prune": "",
-                "pruning": "",
-                "saved": "",
+                "pruning": "Puhastamine…",
+                "saved": "Salvestatud.",
                 "rule": "",
                 "confirm": "",
                 "done": "",
@@ -448,15 +448,15 @@
             "host": {
                 "title": "",
                 "status": {
-                    "ok": "",
-                    "warn": "",
-                    "fail": ""
+                    "ok": "OK",
+                    "warn": "Hoiatus",
+                    "fail": "Probleem"
                 },
                 "spawn_ok": "",
                 "spawn_ok_why": "",
                 "in_process": "",
                 "in_process_why": "",
-                "in_process_limits": "",
+                "in_process_limits": "Piirangud: Composer jagab päringu mälu- ja ajapiirangut, mistõttu võtab esimene uuendus kauem aega, kuni Composeri vahemälu on alles tühi (mõõdetud foorumis, kus on 346 paketti ja 22 privaatset GitHubi hoidlat: esimesel korral umbes {cold} sekundit, soojendatud vahemäluga umbes {warm} sekundit), ning privaatsed Giti hoidlad vajavad GitHubi luba või Composeri hoidlat, kuna git ei saa siin töötada.",
                 "in_process_fix_ini": "",
                 "in_process_fix": "",
                 "in_process_no_php": "",
@@ -493,14 +493,14 @@
                 "summary_in_process_git": "",
                 "php_setting_label": "",
                 "php_setting_help": "",
-                "php_setting_save": "",
-                "php_setting_clear": "",
+                "php_setting_save": "Salvesta",
+                "php_setting_clear": "Tühjenda",
                 "php_setting_saved": "",
                 "php_setting_cleared": ""
             }
         },
         "api": {
-            "unknown_action": "",
+            "unknown_action": "Tundmatu toiming.",
             "apply": {
                 "local_path": "",
                 "move_aside_failed": "",
@@ -532,7 +532,7 @@
                 "core_db_unchanged": "",
                 "core_moved": "",
                 "core_same_version": "",
-                "downloaded": "",
+                "downloaded": "{package} laaditi alla",
                 "flarum_command_failed": "",
                 "health_503_waiting": "",
                 "health_down_before": "",
@@ -541,14 +541,14 @@
                 "health_ok_after": "",
                 "health_ok_before": "",
                 "health_still_down": "",
-                "limit_joiner": "",
+                "limit_joiner": "ja ",
                 "limit_memory": "",
                 "limit_note": "",
                 "limit_time": "",
                 "migrations_none": "",
                 "migrations_run": "",
                 "missing": "",
-                "needs_git": "",
+                "needs_git": "Composer pidi käivitama programmi git (Giti või kataloogitee hoidla jaoks), kuid see majutusteenus ei luba PHP-l teisi programme käivitada. GitHubi või GitLabi hoidla puhul lisa juurdepääsuluba jaotises Laienduste haldur → Allikad, et Composer kasutaks giti asemel nende API-t; muul juhul paigalda pakett Composeri hoidlast (Packagist, Private Packagist või Satis).",
                 "no_archive": "",
                 "not_in_plan": "",
                 "nothing_changed_install": "",
@@ -650,13 +650,13 @@
                 "asked_directly": "",
                 "never_reached": "",
                 "no_answer": "",
-                "no_response": ""
+                "no_response": "vastust pole"
             },
             "capability": {
                 "disk_free": "",
                 "disk_unknown": "",
                 "disk_why": "",
-                "memory": "",
+                "memory": "Mälu: {memory}",
                 "memory_full": "",
                 "memory_none": "",
                 "memory_targeted": "",
@@ -674,7 +674,7 @@
                 "time_limit_why": "",
                 "time_none": "",
                 "time_none_why": "",
-                "unlimited": ""
+                "unlimited": "piiramatu"
             },
             "installed": {
                 "rewrite_failed": ""
@@ -720,8 +720,8 @@
             },
             "process": {
                 "start_failed": "",
-                "the_command": "",
-                "the_command_start": "",
+                "the_command": "käsk",
+                "the_command_start": "Käsk",
                 "timeout": ""
             },
             "prune": {
@@ -762,7 +762,7 @@
                 "failed_during": "",
                 "failed_internal": "",
                 "failed_network": "",
-                "finished": "",
+                "finished": "Lõpetatud",
                 "finished_phase": "",
                 "lock_dir_failed": "",
                 "lock_failed": "",
@@ -771,7 +771,7 @@
                 "put_back": "",
                 "queue_worker": "",
                 "rolled_back": "",
-                "starting": "",
+                "starting": "Alustamine",
                 "state_move_failed": "",
                 "state_write_failed": "",
                 "worker_available": "",
