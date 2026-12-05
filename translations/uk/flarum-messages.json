@@ -9,7 +9,8 @@
                 "view_ips_label": "Переглядати IP-адреси повідомлень",
                 "delete_messages_forever_label": "Остаточно видаляти повідомлення",
                 "edit_own_messages_label": "Редагувати власні повідомлення",
-                "message_groups_label": "Починати розмови з групами"
+                "message_groups_label": "Починати розмови з групами",
+                "remove_members_label": ""
             },
             "sections": {
                 "groups": {
@@ -49,6 +50,7 @@
                 "cannot_reply_text": "Цей користувач не може відповідати",
                 "controls": {
                     "details_button": "Деталі",
+                    "add_members_button": "",
                     "leave_button": "Вийти з розмови",
                     "rename_button": "Перейменувати розмову"
                 },
@@ -56,7 +58,10 @@
                 "details_modal": {
                     "created_at": "Дата створення",
                     "recipients": "Учасники",
-                    "title": "Відомості про розмову"
+                    "title": "Відомості про розмову",
+                    "add_members_button": "",
+                    "remove_button": "",
+                    "remove_confirmation": ""
                 },
                 "leave_confirmation": "Вийти з цієї розмови? Ви більше не бачитимете її й не отримуватимете сповіщень про нові повідомлення. Решта учасників і далі бачитимуть ваші повідомлення.",
                 "members_button": "{count, plural, one {# учасник} few {# учасники} many {# учасників} other {# учасника}}"
@@ -97,7 +102,11 @@
                     "time_lapsed_text": "=> core.forum.post_stream.time_lapsed_text",
                     "name_removed_text": "Користувач {username} видалив назву розмови",
                     "renamed_text": "Користувач {username} назвав розмову «{name}»",
-                    "user_left_text": "Користувач {username} вийшов із розмови"
+                    "user_left_text": "Користувач {username} вийшов із розмови",
+                    "users_added_text": "",
+                    "users_removed_text": "",
+                    "groups_added_text": "",
+                    "groups_removed_text": ""
                 },
                 "title": "Повідомлення"
             },
@@ -105,7 +114,8 @@
                 "cannot_reply_text": "Неможливо відповідати на повідомлення",
                 "title": "Виберіть одержувачів цього повідомлення",
                 "groups_heading": "Групи",
-                "groups_help": "Нинішні й майбутні учасники цих груп зможуть прочитати всю розмову. Можна вибрати до 10 груп."
+                "groups_help": "Нинішні й майбутні учасники цих груп зможуть прочитати всю розмову. Можна вибрати до 10 груп.",
+                "refuses_new_messages_text": ""
             },
             "search_source": {
                 "conversation_with": "Розмова з користувачем {username}",
@@ -114,20 +124,31 @@
             "settings": {
                 "notify_message_received_label": "Хтось надсилає мені повідомлення",
                 "notify_message_liked_label": "Хтось уподобав моє повідомлення",
-                "privacy_disclose_read_receipts_label": "Показувати іншим, коли я прочитаю їхні повідомлення, і бачити, коли вони прочитають мої"
+                "privacy_disclose_read_receipts_label": "Показувати іншим, коли я прочитаю їхні повідомлення, і бачити, коли вони прочитають мої",
+                "privacy_refuse_new_messages_help": "",
+                "privacy_refuse_new_messages_label": ""
             },
             "user_controls": {
                 "send_message_button": "Надіслати повідомлення",
-                "cannot_reply_text": "Цей користувач не може відповідати"
+                "cannot_reply_text": "Цей користувач не може відповідати",
+                "refuses_new_messages_text": ""
             },
             "notifications": {
                 "message_received_text": "Сповіщення про отримане повідомлення від {user}",
                 "message_liked_text": "Користувач {username} уподобав ваше повідомлення"
             },
+            "compose_link": {
+                "cannot_send_message_text": "",
+                "more_recipients_text": "",
+                "recipients_skipped_text": ""
+            },
             "composer_edit": {
                 "discard_confirmation": "=> core.forum.composer_edit.discard_confirmation",
                 "submit_button": "=> core.ref.save_changes",
                 "title": "Редагування повідомлення"
+            },
+            "add_members_modal": {
+                "title": ""
             },
             "message": {
                 "deleted_text": "Це повідомлення видалено.",
@@ -173,6 +194,11 @@
             "recipient_unavailable_message": "Користувач {username} не може отримувати повідомлення.",
             "too_many_groups_message": "Повідомлення можна надіслати щонайбільше {count} групам.",
             "groups_unavailable_message": "Ці групи не можуть отримувати повідомлення.",
+            "not_members_message": "",
+            "cannot_bring_back_message": "",
+            "recipient_refuses_message": "",
+            "remove_yourself_message": "",
+            "add_yourself_message": "",
             "too_many_recipients_message": "{count, plural, one {Повідомлення можна надіслати лише одному учаснику.} other {Максимальна кількість одержувачів повідомлення — #.}}"
         }
     },
@@ -198,7 +224,11 @@
                     "message_edited": "Відредаговано приватне повідомлення користувача {username}",
                     "message_hidden": "Видалено приватне повідомлення користувача {username}",
                     "message_restored": "Відновлено приватне повідомлення користувача {username}",
-                    "message_deleted": "Остаточно видалено приватне повідомлення користувача {username}"
+                    "message_deleted": "Остаточно видалено приватне повідомлення користувача {username}",
+                    "member_added": "",
+                    "member_removed": "",
+                    "group_added": "",
+                    "group_removed": ""
                 }
             }
         }

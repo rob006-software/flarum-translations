@@ -314,7 +314,8 @@
                     "spacer": "Відступ",
                     "social": "Посилання на соцмережі",
                     "discussions": "Останні обговорення",
-                    "signoff": "Підпис"
+                    "signoff": "Підпис",
+                    "html": ""
                 },
                 "describe": {
                     "hero": "Великий заголовок, кілька слів і кнопка.",
@@ -327,7 +328,8 @@
                     "spacer": "Порожній простір.",
                     "social": "Посилання на інші ваші майданчики.",
                     "discussions": "Найновіші, найактивніші або популярні обговорення форуму, які додаються під час надсилання.",
-                    "signoff": "Відомості про відправника."
+                    "signoff": "Відомості про відправника.",
+                    "html": ""
                 },
                 "fields": {
                     "title": "Заголовок",
@@ -352,9 +354,11 @@
                     "tags": "З тегів",
                     "children": "Включати дочірні теги",
                     "skipEarlier": "Не повторювати обговорення з попередніх блоків",
-                    "name": "Назва"
+                    "name": "Назва",
+                    "html": ""
                 },
                 "help": {
+                    "html_html": "",
                     "image": "Укажіть адресу з протоколом https:// або завантажте зображення (JPEG, PNG, GIF або WebP).",
                     "hero_alt": "Озвучуватиметься для тих, хто не бачить зображення, і відображатиметься, якщо зображення вимкнено.",
                     "image_alt": "Озвучуватиметься для тих, хто не бачить зображення, і відображатиметься, якщо зображення вимкнено.",
@@ -413,6 +417,156 @@
                     "github": "GitHub",
                     "twitch": "Twitch",
                     "reddit": "Reddit"
+                }
+            },
+            "emails": {
+                "nav": "",
+                "branding_nav": "",
+                "title": "",
+                "intro": "",
+                "search": "",
+                "all_languages": "",
+                "all_statuses": "",
+                "layout_switch": "",
+                "layout_help": "",
+                "empty": "",
+                "admins_only": "",
+                "columns": {
+                    "email": "",
+                    "from": "",
+                    "status": "",
+                    "languages": "",
+                    "last_sent": ""
+                },
+                "never": "",
+                "core": "",
+                "parts": {
+                    "subject": "",
+                    "body": "",
+                    "plain_body": ""
+                },
+                "categories": {
+                    "accounts": "",
+                    "notifications": "",
+                    "messages": "",
+                    "moderation": "",
+                    "newsletters": "",
+                    "admin": "",
+                    "shared": "",
+                    "other": "",
+                    "missing": ""
+                },
+                "kinds": {
+                    "notification": "",
+                    "text": "",
+                    "view": "",
+                    "shared": "",
+                    "missing": ""
+                },
+                "status": {
+                    "default": "",
+                    "customized": "",
+                    "updated": "",
+                    "off": ""
+                },
+                "edit": {
+                    "back": "",
+                    "language": "",
+                    "save": "",
+                    "saved": "",
+                    "reset": "",
+                    "reset_confirm": "",
+                    "reset_done": "",
+                    "test": "",
+                    "test_sent": "",
+                    "history": "",
+                    "history_empty": "",
+                    "history_item": "",
+                    "history_design": "",
+                    "history_texts": "",
+                    "restore": "",
+                    "restored": "",
+                    "enabled": "",
+                    "enabled_help": "",
+                    "updated_notice": "",
+                    "tab_wording": "",
+                    "tab_design": "",
+                    "tab_plain": "",
+                    "wording_help": "",
+                    "original": "",
+                    "use_original": "",
+                    "tags": "",
+                    "required": "",
+                    "design_help": "",
+                    "design_start": "",
+                    "design_remove": "",
+                    "design_none": "",
+                    "plain_help": "",
+                    "preview": "",
+                    "desktop": "",
+                    "phone": "",
+                    "light": "",
+                    "dark": "",
+                    "sample": "",
+                    "subject": "",
+                    "unsaved": "",
+                    "read_button": ""
+                },
+                "tags": {
+                    "member_name": "",
+                    "suite_name": "",
+                    "suite_url": "",
+                    "settings_url": "",
+                    "unsubscribe_url": "",
+                    "actor_name": "",
+                    "actor_url": "",
+                    "discussion_title": "",
+                    "discussion_url": "",
+                    "post_url": "",
+                    "post_excerpt": ""
+                },
+                "branding": {
+                    "title": "",
+                    "intro": "",
+                    "logo": "",
+                    "logo_core": "",
+                    "logo_locale": "",
+                    "colors": "",
+                    "color": {
+                        "header": "",
+                        "headerText": "",
+                        "button": "",
+                        "buttonText": "",
+                        "link": "",
+                        "text": "",
+                        "background": "",
+                        "page": ""
+                    },
+                    "font": "",
+                    "fonts": {
+                        "system": "",
+                        "serif": "",
+                        "rounded": "",
+                        "vazirmatn": ""
+                    },
+                    "width": "",
+                    "header_footer": "",
+                    "tagline": "",
+                    "footer": "",
+                    "footer_help": "",
+                    "social": "",
+                    "save": "",
+                    "saved": "",
+                    "preview": ""
+                },
+                "errors": {
+                    "unknown_email": "",
+                    "already_customized": "",
+                    "no_design": "",
+                    "texts_invalid": "",
+                    "text_broken": "",
+                    "text_unknown": "",
+                    "text_missing": ""
                 }
             },
             "settings": {

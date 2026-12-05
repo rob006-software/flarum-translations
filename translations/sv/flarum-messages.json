@@ -9,7 +9,8 @@
                 "view_ips_label": "",
                 "delete_messages_forever_label": "",
                 "edit_own_messages_label": "",
-                "message_groups_label": ""
+                "message_groups_label": "",
+                "remove_members_label": ""
             },
             "sections": {
                 "groups": {
@@ -49,6 +50,7 @@
                 "cannot_reply_text": "Den här användaren kan inte svara",
                 "controls": {
                     "details_button": "Detaljer",
+                    "add_members_button": "",
                     "leave_button": "",
                     "rename_button": ""
                 },
@@ -56,7 +58,10 @@
                 "details_modal": {
                     "created_at": "Skapat datum",
                     "recipients": "Deltagare",
-                    "title": "Konversationsdetaljer"
+                    "title": "Konversationsdetaljer",
+                    "add_members_button": "",
+                    "remove_button": "",
+                    "remove_confirmation": ""
                 },
                 "leave_confirmation": "",
                 "members_button": ""
@@ -97,7 +102,11 @@
                     "time_lapsed_text": "=> core.forum.post_stream.time_lapsed_text",
                     "name_removed_text": "",
                     "renamed_text": "",
-                    "user_left_text": ""
+                    "user_left_text": "",
+                    "users_added_text": "",
+                    "users_removed_text": "",
+                    "groups_added_text": "",
+                    "groups_removed_text": ""
                 },
                 "title": "Meddelanden"
             },
@@ -105,7 +114,8 @@
                 "cannot_reply_text": "",
                 "title": "Välj mottagare av detta meddelande",
                 "groups_heading": "",
-                "groups_help": ""
+                "groups_help": "",
+                "refuses_new_messages_text": ""
             },
             "search_source": {
                 "conversation_with": "",
@@ -114,19 +124,30 @@
             "settings": {
                 "notify_message_received_label": "Någon skickar ett meddelande till mig",
                 "notify_message_liked_label": "",
-                "privacy_disclose_read_receipts_label": ""
+                "privacy_disclose_read_receipts_label": "",
+                "privacy_refuse_new_messages_help": "",
+                "privacy_refuse_new_messages_label": ""
             },
             "user_controls": {
                 "send_message_button": "Skicka ett meddelande",
-                "cannot_reply_text": "Den här användaren kan inte svara"
+                "cannot_reply_text": "Den här användaren kan inte svara",
+                "refuses_new_messages_text": ""
             },
             "notifications": {
                 "message_received_text": "Avisering om privat meddelande från {user}",
                 "message_liked_text": ""
             },
+            "compose_link": {
+                "cannot_send_message_text": "",
+                "more_recipients_text": "",
+                "recipients_skipped_text": ""
+            },
             "composer_edit": {
                 "discard_confirmation": "",
                 "submit_button": "",
+                "title": ""
+            },
+            "add_members_modal": {
                 "title": ""
             },
             "message": {
@@ -173,6 +194,11 @@
             "recipient_unavailable_message": "",
             "too_many_groups_message": "",
             "groups_unavailable_message": "",
+            "not_members_message": "",
+            "cannot_bring_back_message": "",
+            "recipient_refuses_message": "",
+            "remove_yourself_message": "",
+            "add_yourself_message": "",
             "too_many_recipients_message": ""
         }
     },
@@ -198,7 +224,11 @@
                     "message_edited": "",
                     "message_hidden": "",
                     "message_restored": "",
-                    "message_deleted": ""
+                    "message_deleted": "",
+                    "member_added": "",
+                    "member_removed": "",
+                    "group_added": "",
+                    "group_removed": ""
                 }
             }
         }

@@ -2,7 +2,7 @@
 
 Translations for Estonian (`et`) are inherited from Flarum 1.x, but they can be adjusted
 independently after inheritance. This page lists all strings which have the same source string on both
-sides, but do not match between them: **6** are translated differently and **485** are
+sides, but do not match between them: **6** are translated differently and **483** are
 translated only in `et`. Altogether they cover **41** components.
 
 <!-- {% raw %} -->
@@ -16,7 +16,7 @@ translated only in `et`. Altogether they cover **41** components.
 | `ernestdefoe-aurora` | 0 | [20](#ernestdefoe-aurora-missing) |
 | `ffans-threadmarks` | 0 | [19](#ffans-threadmarks-missing) |
 | `fof-badges` | 0 | [155](#fof-badges-missing) |
-| `fof-bookmarks` | 0 | [8](#fof-bookmarks-missing) |
+| `fof-bookmarks` | 0 | [6](#fof-bookmarks-missing) |
 | `fof-categories` | 0 | [1](#fof-categories-missing) |
 | `fof-filter` | [1](#fof-filter) | 0 |
 | `fof-follow-tags` | 0 | [7](#fof-follow-tags-missing) |
@@ -1743,14 +1743,6 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 +Näita järjehoidja nuppu külgribal
 ```
 
-#### [`fof-bookmarks.admin.settings.independent_button_help`](https://weblate.rob006.net/translate/flarum2/fof-bookmarks/et/?q=context%3A%3D%22fof-bookmarks.admin.settings.independent_button_help%22)
-
-> When off, the control appears in the discussion dropdown menu instead.
-
-```diff
-+Kui see on välja lülitatud, siis on järjehoidja lisamise valik rippmenüüs.
-```
-
 #### [`fof-bookmarks.admin.settings.post_button_position`](https://weblate.rob006.net/translate/flarum2/fof-bookmarks/et/?q=context%3A%3D%22fof-bookmarks.admin.settings.post_button_position%22)
 
 > Post bookmark button position
@@ -1781,14 +1773,6 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 
 ```diff
 +Märgista järjehoidjatesse lisatud postitused
-```
-
-#### [`fof-bookmarks.admin.settings.post_header_badge_help`](https://weblate.rob006.net/translate/flarum2/fof-bookmarks/et/?q=context%3A%3D%22fof-bookmarks.admin.settings.post_header_badge_help%22)
-
-> Shows a label above a bookmarked post. Only applies when the button is not in the header.
-
-```diff
-+Näitab silti järjehoidjatesse lisatud postituse kohal. Rakendatakse ainult siis, kui nupp pole päises.
 ```
 
 #### [`fof-bookmarks.forum.postButton.remove`](https://weblate.rob006.net/translate/flarum2/fof-bookmarks/et/?q=context%3A%3D%22fof-bookmarks.forum.postButton.remove%22)

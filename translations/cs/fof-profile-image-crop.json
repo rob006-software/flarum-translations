@@ -2,11 +2,13 @@
     "fof-profile-image-crop": {
         "forum": {
             "modal": {
+                "animation_flattened": "",
                 "crop_too_small": "",
                 "error": {
-                    "failed_to_load_cropper": "Nepodařilo se načíst nástroj pro oříznutí obrázku.",
                     "generic_resize": "",
-                    "get_image_data": "Oříznutí se nezdařilo. Ujistěte se, že je v prohlížeči vypnutá ochrana otisku prstu."
+                    "get_image_data": "Oříznutí se nezdařilo. Ujistěte se, že je v prohlížeči vypnutá ochrana otisku prstu.",
+                    "unreadable_image": "",
+                    "failed_to_load_cropper": "Nepodařilo se načíst nástroj pro oříznutí obrázku."
                 },
                 "help_text": "",
                 "submit_button": "Nahrát",

@@ -2,8 +2,8 @@
 
 Translations for Ukrainian (`uk`) are inherited from Flarum 1.x, but they can be adjusted
 independently after inheritance. This page lists all strings which have the same source string on both
-sides, but do not match between them: **36** are translated differently and **7** are
-translated only in `uk`. Altogether they cover **4** components.
+sides, but do not match between them: **42** are translated differently and **14** are
+translated only in `uk`. Altogether they cover **7** components.
 
 <!-- {% raw %} -->
 
@@ -15,6 +15,9 @@ translated only in `uk`. Altogether they cover **4** components.
 | `clarkwinkelmann-popular-discussion-badge` | [11](#clarkwinkelmann-popular-discussion-badge) | 0 |
 | `clarkwinkelmann-who-read` | [23](#clarkwinkelmann-who-read) | 0 |
 | `core` | [2](#core) | 0 |
+| `flarum-extension-manager` | [2](#flarum-extension-manager) | 0 |
+| `flarum-likes` | [4](#flarum-likes) | 0 |
+| `forumfortress-flarum` | 0 | [7](#forumfortress-flarum-missing) |
 | `huoxin-filter-rule-manager` | 0 | [7](#huoxin-filter-rule-manager-missing) |
 
 
@@ -412,9 +415,130 @@ Each entry contains the English source string, followed by a diff between the tr
 ```
 
 
+### `flarum-extension-manager`
+
+#### [`flarum-extension-manager.admin.auth_config.types.gitlab-token`](https://weblate.rob006.net/translate/flarum2/flarum-extension-manager/uk/?q=context%3A%3D%22flarum-extension-manager.admin.auth_config.types.gitlab-token%22)
+
+> GitLab Token
+
+```diff
+-GitLab Token
++Токен GitLab
+```
+
+#### [`flarum-extension-manager.admin.updater.flarum`](https://weblate.rob006.net/translate/flarum2/flarum-extension-manager/uk/?q=context%3A%3D%22flarum-extension-manager.admin.updater.flarum%22)
+
+> Flarum Core
+
+```diff
+-Flarum Core
++Ядро Flarum
+```
+
+
+### `flarum-likes`
+
+#### [`flarum-likes.forum.post.like_link`](https://weblate.rob006.net/translate/flarum2/flarum-likes/uk/?q=context%3A%3D%22flarum-likes.forum.post.like_link%22)
+
+> Like
+
+```diff
+-Вподобайка
++Вподобати
+```
+
+#### [`flarum-likes.forum.post.unlike_link`](https://weblate.rob006.net/translate/flarum2/flarum-likes/uk/?q=context%3A%3D%22flarum-likes.forum.post.unlike_link%22)
+
+> Unlike
+
+```diff
+-Не подобається
++Скасувати вподобання
+```
+
+#### [`flarum-likes.forum.post_likes.title`](https://weblate.rob006.net/translate/flarum2/flarum-likes/uk/?q=context%3A%3D%22flarum-likes.forum.post_likes.title%22)
+
+> Users Who Like This
+
+```diff
+-Користувачі які вподобали це
++Користувачі, які вподобали цей допис
+```
+
+<del>Користувачі</del><ins>Користувачі,</ins> які вподобали <del>це</del><ins>цей допис</ins>
+
+#### [`flarum-likes.forum.settings.notify_post_liked_label`](https://weblate.rob006.net/translate/flarum2/flarum-likes/uk/?q=context%3A%3D%22flarum-likes.forum.settings.notify_post_liked_label%22)
+
+> Someone likes one of my posts
+
+```diff
+-Комусь подобається одне з моїх повідомлень
++Хтось уподобав мій допис
+```
+
+
 ## Missing translations
 
 These strings are translated only in `uk`, so there is nothing to inherit from Flarum 1.x - they could be used to fill the gaps there. Each entry contains the English source string, followed by the translation available only in `uk`.
+
+
+### `forumfortress-flarum` (missing)
+
+#### [`forumfortress-flarum.admin.settings.add_detected_proxy`](https://weblate.rob006.net/translate/flarum2/forumfortress-flarum/uk/?q=context%3A%3D%22forumfortress-flarum.admin.settings.add_detected_proxy%22)
+
+> Add detected proxy
+
+```diff
++Додати виявлений проксі
+```
+
+#### [`forumfortress-flarum.admin.settings.advanced_proxy_settings`](https://weblate.rob006.net/translate/flarum2/forumfortress-flarum/uk/?q=context%3A%3D%22forumfortress-flarum.admin.settings.advanced_proxy_settings%22)
+
+> Advanced reverse proxy settings
+
+```diff
++Розширені налаштування зворотного проксі
+```
+
+#### [`forumfortress-flarum.admin.settings.forwarded_ip_header_help`](https://weblate.rob006.net/translate/flarum2/forumfortress-flarum/uk/?q=context%3A%3D%22forumfortress-flarum.admin.settings.forwarded_ip_header_help%22)
+
+> With trusted proxies configured, select the header your proxy sets. Automatic detection tries X-Forwarded-For, Forwarded, X-Real-IP, CF-Connecting-IP and True-Client-IP in that order. Configure the proxy to replace incoming values or append the verified peer for list headers.
+
+```diff
++Якщо довірені проксі налаштовано, виберіть заголовок, який установлює ваш проксі. Автовизначення перевіряє X-Forwarded-For, Forwarded, X-Real-IP, CF-Connecting-IP і True-Client-IP саме в такому порядку. Налаштуйте проксі так, щоб він замінював вхідні значення або додавав перевірену адресу вузла до заголовків зі списком адрес.
+```
+
+#### [`forumfortress-flarum.admin.settings.forwarded_ip_header_label`](https://weblate.rob006.net/translate/flarum2/forumfortress-flarum/uk/?q=context%3A%3D%22forumfortress-flarum.admin.settings.forwarded_ip_header_label%22)
+
+> Forwarded client IP header
+
+```diff
++Заголовок із переданою IP-адресою клієнта
+```
+
+#### [`forumfortress-flarum.admin.settings.proxy_hint`](https://weblate.rob006.net/translate/flarum2/forumfortress-flarum/uk/?q=context%3A%3D%22forumfortress-flarum.admin.settings.proxy_hint%22)
+
+> This connection came from {address} with {header}. Add this address if it belongs to a proxy you control.
+
+```diff
++Це з’єднання надійшло з {address} із заголовком {header}. Додайте цю адресу, якщо вона належить проксі, яким ви керуєте.
+```
+
+#### [`forumfortress-flarum.admin.settings.trusted_proxies_help`](https://weblate.rob006.net/translate/flarum2/forumfortress-flarum/uk/?q=context%3A%3D%22forumfortress-flarum.admin.settings.trusted_proxies_help%22)
+
+> Enter the IP addresses or CIDR ranges of your trusted proxies, separated by commas. With the default header selection and this field blank, Forum Fortress checks supported headers when the connection comes from a local or reserved address.
+
+```diff
++Укажіть IP-адреси або діапазони CIDR довірених проксі через кому. Якщо вибрано типовий заголовок і поле порожнє, Forum Fortress перевіряє підтримувані заголовки для з’єднань із локальних або зарезервованих адрес.
+```
+
+#### [`forumfortress-flarum.admin.settings.trusted_proxies_label`](https://weblate.rob006.net/translate/flarum2/forumfortress-flarum/uk/?q=context%3A%3D%22forumfortress-flarum.admin.settings.trusted_proxies_label%22)
+
+> Trusted reverse proxies
+
+```diff
++Довірені зворотні проксі
+```
 
 
 ### `huoxin-filter-rule-manager` (missing)

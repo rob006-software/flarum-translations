@@ -37,16 +37,16 @@
         "forum": {
             "consent": {
                 "cookies": {
-                    "ga": "",
-                    "gat": "",
-                    "gid": "",
-                    "utm": "",
-                    "pk_id": "",
-                    "pk_ses": "",
-                    "pk_ref": "",
-                    "pk_cvar": "",
-                    "pk_hsr": "",
-                    "matomo_sessid": ""
+                    "ga": "Distingue las visitas entre sí para que las visitas repetidas no se cuenten como personas nuevas.",
+                    "gat": "Limita la frecuencia con la que se envían los datos a Google.",
+                    "gid": "Distingue las visitas entre sí; se conserva durante 24 horas.",
+                    "utm": "Cookies antiguas de Google Analytics que registran cómo llegó al sitio.",
+                    "pk_id": "Distingue las visitas entre sí para que las visitas repetidas no se cuenten como personas nuevas.",
+                    "pk_ses": "Realiza el seguimiento de la visita actual; se conserva durante 30 minutos.",
+                    "pk_ref": "Registra cómo llegó al sitio.",
+                    "pk_cvar": "Almacena detalles personalizados sobre la visita actual.",
+                    "pk_hsr": "Registra la visita actual para mapas de calor y grabación de sesiones.",
+                    "matomo_sessid": "Mantiene su sesión de Matomo mientras se está grabando."
                 }
             }
         }

@@ -9,7 +9,8 @@
                 "view_ips_label": "Przeglądanie adresów IP wiadomości",
                 "delete_messages_forever_label": "Nieodwracalne usuwanie wiadomości",
                 "edit_own_messages_label": "Edytowanie własnych wiadomości",
-                "message_groups_label": "Rozpoczynanie konwersacji z grupami"
+                "message_groups_label": "Rozpoczynanie konwersacji z grupami",
+                "remove_members_label": "Usuwanie osób z konwersacji grupowych"
             },
             "sections": {
                 "groups": {
@@ -49,6 +50,7 @@
                 "cannot_reply_text": "Ten użytkownik nie może odpowiedzieć",
                 "controls": {
                     "details_button": "Szczegóły",
+                    "add_members_button": "Dodaj osoby",
                     "leave_button": "Opuść konwersację",
                     "rename_button": "Zmień nazwę konwersacji"
                 },
@@ -56,7 +58,10 @@
                 "details_modal": {
                     "created_at": "Utworzono",
                     "recipients": "Uczestnicy",
-                    "title": "Szczegóły konwersacji"
+                    "title": "Szczegóły konwersacji",
+                    "add_members_button": "Dodaj osoby lub grupy",
+                    "remove_button": "Usuń {name}",
+                    "remove_confirmation": "Czy na pewno chcesz usunąć {name} z tej konwersacji? Nie będzie jej już widzieć ani otrzymywać powiadomień o nowych wiadomościach, dopóki ktoś ponownie nie doda go do konwersacji. Napisane wcześniej wiadomości pozostaną."
                 },
                 "leave_confirmation": "Czy na pewno chcesz opuścić tę konwersację? Nie będziesz jej już widzieć ani otrzymywać powiadomień o nowych wiadomościach. Twoje wiadomości pozostaną widoczne dla pozostałych uczestników.",
                 "members_button": "{count, plural, one {# osoba} few {# osoby} many {# osób} other {# osoby}}"
@@ -97,7 +102,11 @@
                     "time_lapsed_text": "=> core.forum.post_stream.time_lapsed_text",
                     "name_removed_text": "{username} usunął nazwę konwersacji",
                     "renamed_text": "{username} nadał konwersacji nazwę „{name}”",
-                    "user_left_text": "{username} opuścił konwersację"
+                    "user_left_text": "{username} opuścił konwersację",
+                    "users_added_text": "{username} dodał do konwersacji: {users}",
+                    "users_removed_text": "{username} usunął z konwersacji: {users}",
+                    "groups_added_text": "{username} dodał do konwersacji: {groups}",
+                    "groups_removed_text": "{username} usunął z konwersacji: {groups}"
                 },
                 "title": "Wiadomości"
             },
@@ -105,7 +114,8 @@
                 "cannot_reply_text": "Nie może odpowiadać na wiadomości",
                 "title": "Wybierz odbiorców wiadomości",
                 "groups_heading": "Grupy",
-                "groups_help": "Obecni i przyszli członkowie tych grup mogą czytać całą konwersację. Maksymalnie 10 grup."
+                "groups_help": "Obecni i przyszli członkowie tych grup mogą czytać całą konwersację. Maksymalnie 10 grup.",
+                "refuses_new_messages_text": "Nie przyjmuje nowych wiadomości"
             },
             "search_source": {
                 "conversation_with": "Konwersacja z użytkownikiem {username}",
@@ -114,20 +124,31 @@
             "settings": {
                 "notify_message_received_label": "Ktoś wyśle mi wiadomość",
                 "notify_message_liked_label": "Ktoś polubi moją wiadomość",
-                "privacy_disclose_read_receipts_label": "Pokazuj innym, kiedy odczytałem ich wiadomości (i pokazuj mi, kiedy oni odczytali moje)"
+                "privacy_disclose_read_receipts_label": "Pokazuj innym, kiedy odczytałem ich wiadomości (i pokazuj mi, kiedy oni odczytali moje)",
+                "privacy_refuse_new_messages_help": "Zespół forum nadal może wysyłać Ci wiadomości, a konwersacje, w których już uczestniczysz, toczą się dalej.",
+                "privacy_refuse_new_messages_label": "Nie pozwalaj innym rozpoczynać ze mną prywatnych konwersacji"
             },
             "user_controls": {
                 "send_message_button": "Wyślij wiadomość",
-                "cannot_reply_text": "Ten użytkownik nie może odpowiedzieć"
+                "cannot_reply_text": "Ten użytkownik nie może odpowiedzieć",
+                "refuses_new_messages_text": "Ten użytkownik nie przyjmuje nowych wiadomości"
             },
             "notifications": {
                 "message_received_text": "Nowa wiadomość od {user}",
                 "message_liked_text": "{username} polubił Twoją wiadomość"
             },
+            "compose_link": {
+                "cannot_send_message_text": "Nie masz uprawnień do wysyłania wiadomości.",
+                "more_recipients_text": "{count, plural, one {# inna osoba} few {# inne osoby} many {# innych osób} other {# innej osoby}}",
+                "recipients_skipped_text": "{count, plural, one {Nie można dodać tego odbiorcy} other {Nie można dodać tych odbiorców}}: {recipients}"
+            },
             "composer_edit": {
                 "discard_confirmation": "=> core.forum.composer_edit.discard_confirmation",
                 "submit_button": "=> core.ref.save_changes",
                 "title": "Edytuj wiadomość"
+            },
+            "add_members_modal": {
+                "title": "Dodaj osoby do tej konwersacji"
             },
             "message": {
                 "deleted_text": "Ta wiadomość została usunięta.",
@@ -173,6 +194,11 @@
             "recipient_unavailable_message": "{username} nie może otrzymywać wiadomości.",
             "too_many_groups_message": "Wiadomość może trafić maksymalnie do {count} grup.",
             "groups_unavailable_message": "Te grupy nie mogą otrzymywać wiadomości.",
+            "not_members_message": "Z konwersacji można usunąć tylko jej uczestników.",
+            "cannot_bring_back_message": "Tylko osoba, która rozpoczęła konwersację, lub moderator może ponownie dodać kogoś, kto ją opuścił lub został z niej usunięty.",
+            "recipient_refuses_message": "{username} nie przyjmuje nowych wiadomości.",
+            "remove_yourself_message": "Aby usunąć siebie z konwersacji, opuść ją.",
+            "add_yourself_message": "Nie możesz dodać siebie do konwersacji.",
             "too_many_recipients_message": "{count, plural, one {Wiadomość może trafić tylko do jednego użytkownika.} other {Wiadomość może trafić maksymalnie do # użytkowników.}}"
         }
     },
@@ -198,7 +224,11 @@
                     "message_edited": "Edytowano prywatną wiadomość użytkownika {username}",
                     "message_hidden": "Usunięto prywatną wiadomość użytkownika {username}",
                     "message_restored": "Przywrócono prywatną wiadomość użytkownika {username}",
-                    "message_deleted": "Nieodwracalnie usunięto prywatną wiadomość użytkownika {username}"
+                    "message_deleted": "Nieodwracalnie usunięto prywatną wiadomość użytkownika {username}",
+                    "member_added": "Dodano użytkownika {username} do prywatnej konwersacji",
+                    "member_removed": "Usunięto użytkownika {username} z prywatnej konwersacji",
+                    "group_added": "Dodano grupę {group_id} do prywatnej konwersacji",
+                    "group_removed": "Usunięto grupę {group_id} z prywatnej konwersacji"
                 }
             }
         }

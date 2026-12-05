@@ -15,11 +15,11 @@ return [
 	// do not remove this component - it is used as a main component in the Weblate project
 	'core' => [
 		'https://raw.githubusercontent.com/flarum/flarum-core/v2.0.2/locale/core.yml',
-		'https://raw.githubusercontent.com/flarum/flarum-core/v2.1.0-beta.2/locale/core.yml',
+		'https://raw.githubusercontent.com/flarum/flarum-core/v2.1.0-beta.3/locale/core.yml',
 	],
 	'validation' => [
 		'https://raw.githubusercontent.com/flarum/flarum-core/v2.0.2/locale/validation.yml',
-		'https://raw.githubusercontent.com/flarum/flarum-core/v2.1.0-beta.2/locale/validation.yml',
+		'https://raw.githubusercontent.com/flarum/flarum-core/v2.1.0-beta.3/locale/validation.yml',
 	],
 	/* extensions list begin */
 	'acpl-lscache' => [
@@ -171,7 +171,7 @@ return [
 		'__builtInLanguages' => ['zh_Hans'],
 	],
 	'ekumanov-cls-fix' => [
-		'tag' => 'https://raw.githubusercontent.com/ekumanov/flarum-ext-cls-fix/v1.1.1/locale/en.yml',
+		'tag' => 'https://raw.githubusercontent.com/ekumanov/flarum-ext-cls-fix/v1.2.0/locale/en.yml',
 	],
 	'ekumanov-forum-widgets' => [
 		'tag' => 'https://raw.githubusercontent.com/ekumanov/flarum-ext-forum-stats-widget/v1.6.13/locale/en.yml',
@@ -361,7 +361,7 @@ return [
 		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/helpdesk/1.1.1/locale/en.yml',
 	],
 	'ernestdefoe-herald' => [
-		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/herald/2.0.1/locale/en.yml',
+		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/herald/2.1.0/locale/en.yml',
 	],
 	'ernestdefoe-hero-builder' => [
 		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/hero-builder/v1.7.0/resources/locale/en.yml',
@@ -472,7 +472,7 @@ return [
 		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/pigeonhole/v1.1.5/locale/en.yml',
 	],
 	'ernestdefoe-postcards' => [
-		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/postcards/1.0.3/locale/en.yml',
+		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/postcards/1.1.0/locale/en.yml',
 	],
 	'ernestdefoe-predictions' => [
 		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/predictions/1.1.0/locale/en.yml',
@@ -651,101 +651,101 @@ return [
 		'__builtInLanguages' => ['zh_Hans'],
 	],
 	'flarum-ai' => [
-		'beta' => 'https://raw.githubusercontent.com/flarum/ai/v2.1.0-beta.2/locale/en.yml',
+		'beta' => 'https://raw.githubusercontent.com/flarum/ai/v2.1.0-beta.3/locale/en.yml',
 	],
 	'flarum-akismet' => [
 		'tag' => 'https://raw.githubusercontent.com/flarum/akismet/v2.0.1/locale/en.yml',
-		'beta' => 'https://raw.githubusercontent.com/flarum/akismet/v2.1.0-beta.2/locale/en.yml',
+		'beta' => 'https://raw.githubusercontent.com/flarum/akismet/v2.1.0-beta.3/locale/en.yml',
 	],
 	'flarum-approval' => [
 		'tag' => 'https://raw.githubusercontent.com/flarum/approval/v2.0.1/locale/en.yml',
-		'beta' => 'https://raw.githubusercontent.com/flarum/approval/v2.1.0-beta.2/locale/en.yml',
+		'beta' => 'https://raw.githubusercontent.com/flarum/approval/v2.1.0-beta.3/locale/en.yml',
 	],
 	'flarum-audit' => [
 		'tag' => 'https://raw.githubusercontent.com/flarum/audit/v2.0.2/locale/en.yml',
-		'beta' => 'https://raw.githubusercontent.com/flarum/audit/v2.1.0-beta.2/locale/en.yml',
+		'beta' => 'https://raw.githubusercontent.com/flarum/audit/v2.1.0-beta.3/locale/en.yml',
 	],
 	'flarum-bbcode' => [
 		'tag' => 'https://raw.githubusercontent.com/flarum/bbcode/v2.0.1/locale/en.yml',
-		'beta' => 'https://raw.githubusercontent.com/flarum/bbcode/v2.1.0-beta.2/locale/en.yml',
+		'beta' => 'https://raw.githubusercontent.com/flarum/bbcode/v2.1.0-beta.3/locale/en.yml',
 	],
 	'flarum-deck' => [
 		'tag' => 'https://raw.githubusercontent.com/flarum/deck/v2.0.2/locale/en.yml',
-		'beta' => 'https://raw.githubusercontent.com/flarum/deck/v2.1.0-beta.2/locale/en.yml',
+		'beta' => 'https://raw.githubusercontent.com/flarum/deck/v2.1.0-beta.3/locale/en.yml',
 	],
 	'flarum-emoji' => [
 		'tag' => 'https://raw.githubusercontent.com/flarum/emoji/v2.0.1/locale/en.yml',
-		'beta' => 'https://raw.githubusercontent.com/flarum/emoji/v2.1.0-beta.2/locale/en.yml',
+		'beta' => 'https://raw.githubusercontent.com/flarum/emoji/v2.1.0-beta.3/locale/en.yml',
 	],
 	'flarum-extension-manager' => [
 		'tag' => 'https://raw.githubusercontent.com/flarum/extension-manager/v2.0.1/locale/en.yml',
-		'beta' => 'https://raw.githubusercontent.com/flarum/extension-manager/v2.1.0-beta.2/locale/en.yml',
+		'beta' => 'https://raw.githubusercontent.com/flarum/extension-manager/v2.1.0-beta.3/locale/en.yml',
 	],
 	'flarum-flags' => [
 		'tag' => 'https://raw.githubusercontent.com/flarum/flags/v2.0.1/locale/en.yml',
-		'beta' => 'https://raw.githubusercontent.com/flarum/flags/v2.1.0-beta.2/locale/en.yml',
+		'beta' => 'https://raw.githubusercontent.com/flarum/flags/v2.1.0-beta.3/locale/en.yml',
 	],
 	'flarum-gdpr' => [
 		'tag' => 'https://raw.githubusercontent.com/flarum/gdpr/v2.0.1/resources/locale/en.yml',
-		'beta' => 'https://raw.githubusercontent.com/flarum/gdpr/v2.1.0-beta.2/resources/locale/en.yml',
+		'beta' => 'https://raw.githubusercontent.com/flarum/gdpr/v2.1.0-beta.3/resources/locale/en.yml',
 	],
 	'flarum-likes' => [
 		'tag' => 'https://raw.githubusercontent.com/flarum/likes/v2.0.2/locale/en.yml',
-		'beta' => 'https://raw.githubusercontent.com/flarum/likes/v2.1.0-beta.2/locale/en.yml',
+		'beta' => 'https://raw.githubusercontent.com/flarum/likes/v2.1.0-beta.3/locale/en.yml',
 	],
 	'flarum-lock' => [
 		'tag' => 'https://raw.githubusercontent.com/flarum/lock/v2.0.1/locale/en.yml',
-		'beta' => 'https://raw.githubusercontent.com/flarum/lock/v2.1.0-beta.2/locale/en.yml',
+		'beta' => 'https://raw.githubusercontent.com/flarum/lock/v2.1.0-beta.3/locale/en.yml',
 	],
 	'flarum-markdown' => [
 		'tag' => 'https://raw.githubusercontent.com/flarum/markdown/v2.0.1/locale/en.yml',
-		'beta' => 'https://raw.githubusercontent.com/flarum/markdown/v2.1.0-beta.2/locale/en.yml',
+		'beta' => 'https://raw.githubusercontent.com/flarum/markdown/v2.1.0-beta.3/locale/en.yml',
 	],
 	'flarum-mcp' => [
-		'beta' => 'https://raw.githubusercontent.com/flarum/mcp/v2.1.0-beta.2/locale/en.yml',
+		'beta' => 'https://raw.githubusercontent.com/flarum/mcp/v2.1.0-beta.3/locale/en.yml',
 	],
 	'flarum-mentions' => [
 		'tag' => 'https://raw.githubusercontent.com/flarum/mentions/v2.0.3/locale/en.yml',
-		'beta' => 'https://raw.githubusercontent.com/flarum/mentions/v2.1.0-beta.2/locale/en.yml',
+		'beta' => 'https://raw.githubusercontent.com/flarum/mentions/v2.1.0-beta.3/locale/en.yml',
 	],
 	'flarum-messages' => [
 		'tag' => 'https://raw.githubusercontent.com/flarum/messages/v2.0.2/locale/en.yml',
-		'beta' => 'https://raw.githubusercontent.com/flarum/messages/v2.1.0-beta.2/locale/en.yml',
+		'beta' => 'https://raw.githubusercontent.com/flarum/messages/v2.1.0-beta.3/locale/en.yml',
 	],
 	'flarum-nicknames' => [
 		'tag' => 'https://raw.githubusercontent.com/flarum/nicknames/v2.0.1/locale/en.yml',
-		'beta' => 'https://raw.githubusercontent.com/flarum/nicknames/v2.1.0-beta.2/locale/en.yml',
+		'beta' => 'https://raw.githubusercontent.com/flarum/nicknames/v2.1.0-beta.3/locale/en.yml',
 	],
 	'flarum-oauth-provider' => [
-		'beta' => 'https://raw.githubusercontent.com/flarum/oauth-provider/v2.1.0-beta.2/resources/locale/en.yml',
+		'beta' => 'https://raw.githubusercontent.com/flarum/oauth-provider/v2.1.0-beta.3/resources/locale/en.yml',
 	],
 	'flarum-pusher' => [
 		'tag' => 'https://raw.githubusercontent.com/flarum/pusher/v2.0.0/locale/en.yml',
-		'beta' => 'https://raw.githubusercontent.com/flarum/pusher/v2.1.0-beta.2/locale/en.yml',
+		'beta' => 'https://raw.githubusercontent.com/flarum/pusher/v2.1.0-beta.3/locale/en.yml',
 	],
 	'flarum-realtime' => [
 		'tag' => 'https://raw.githubusercontent.com/flarum/realtime/v2.0.3/resources/locale/en.yml',
-		'beta' => 'https://raw.githubusercontent.com/flarum/realtime/v2.1.0-beta.2.1/resources/locale/en.yml',
+		'beta' => 'https://raw.githubusercontent.com/flarum/realtime/v2.1.0-beta.3/resources/locale/en.yml',
 	],
 	'flarum-statistics' => [
 		'tag' => 'https://raw.githubusercontent.com/flarum/statistics/v2.0.1/locale/en.yml',
-		'beta' => 'https://raw.githubusercontent.com/flarum/statistics/v2.1.0-beta.2/locale/en.yml',
+		'beta' => 'https://raw.githubusercontent.com/flarum/statistics/v2.1.0-beta.3/locale/en.yml',
 	],
 	'flarum-sticky' => [
 		'tag' => 'https://raw.githubusercontent.com/flarum/sticky/v2.0.2/locale/en.yml',
-		'beta' => 'https://raw.githubusercontent.com/flarum/sticky/v2.1.0-beta.2/locale/en.yml',
+		'beta' => 'https://raw.githubusercontent.com/flarum/sticky/v2.1.0-beta.3/locale/en.yml',
 	],
 	'flarum-subscriptions' => [
 		'tag' => 'https://raw.githubusercontent.com/flarum/subscriptions/v2.0.1/locale/en.yml',
-		'beta' => 'https://raw.githubusercontent.com/flarum/subscriptions/v2.1.0-beta.2/locale/en.yml',
+		'beta' => 'https://raw.githubusercontent.com/flarum/subscriptions/v2.1.0-beta.3/locale/en.yml',
 	],
 	'flarum-suspend' => [
 		'tag' => 'https://raw.githubusercontent.com/flarum/suspend/v2.0.2/locale/en.yml',
-		'beta' => 'https://raw.githubusercontent.com/flarum/suspend/v2.1.0-beta.2/locale/en.yml',
+		'beta' => 'https://raw.githubusercontent.com/flarum/suspend/v2.1.0-beta.3/locale/en.yml',
 	],
 	'flarum-tags' => [
 		'tag' => 'https://raw.githubusercontent.com/flarum/tags/v2.0.2/locale/en.yml',
-		'beta' => 'https://raw.githubusercontent.com/flarum/tags/v2.1.0-beta.2/locale/en.yml',
+		'beta' => 'https://raw.githubusercontent.com/flarum/tags/v2.1.0-beta.3/locale/en.yml',
 	],
 	'flectar-turnstile' => [
 		'tag' => 'https://raw.githubusercontent.com/flectar/flarum-ext-turnstile/2.0.1/locale/en.yml',
@@ -799,7 +799,7 @@ return [
 		'tag' => 'https://raw.githubusercontent.com/FriendsOfFlarum/clockwork/2.0.0/resources/locale/en.yml',
 	],
 	'fof-cookie-consent' => [
-		'beta' => 'https://raw.githubusercontent.com/FriendsOfFlarum/cookie-consent/2.0.0-beta.1/resources/locale/en.yml',
+		'tag' => 'https://raw.githubusercontent.com/FriendsOfFlarum/cookie-consent/2.0.0/resources/locale/en.yml',
 	],
 	'fof-default-group' => [
 		'beta' => 'https://raw.githubusercontent.com/FriendsOfFlarum/default-group/2.0.0-beta.1/resources/locale/en.yml',
@@ -934,11 +934,11 @@ return [
 		'tag' => 'https://raw.githubusercontent.com/FriendsOfFlarum/prevent-necrobumping/2.0.0/resources/locale/en.yml',
 	],
 	'fof-profile-image-crop' => [
-		'tag' => 'https://raw.githubusercontent.com/FriendsOfFlarum/profile-image-crop/2.0.0/resources/locale/en.yml',
+		'tag' => 'https://raw.githubusercontent.com/FriendsOfFlarum/profile-image-crop/2.0.1/resources/locale/en.yml',
 	],
 	'fof-pwa' => [
 		'tag' => 'https://raw.githubusercontent.com/FriendsOfFlarum/pwa/2.0.1/resources/locale/en.yml',
-		'beta' => 'https://raw.githubusercontent.com/FriendsOfFlarum/pwa/2.1.0-beta.1/resources/locale/en.yml',
+		'beta' => 'https://raw.githubusercontent.com/FriendsOfFlarum/pwa/2.1.0-beta.2/resources/locale/en.yml',
 	],
 	'fof-pwned-passwords' => [
 		'tag' => 'https://raw.githubusercontent.com/FriendsOfFlarum/pwned-passwords/2.0.0/locale/en.yml',
@@ -1261,7 +1261,7 @@ return [
 		'tag' => 'https://raw.githubusercontent.com/MichaelBelgium/flarum-ai-autoreply/v2.0.2/locale/en.yml',
 	],
 	'michaelbelgium-discussion-views' => [
-		'tag' => 'https://raw.githubusercontent.com/MichaelBelgium/flarum-discussion-views/v8.1.0/locale/en.yml',
+		'tag' => 'https://raw.githubusercontent.com/MichaelBelgium/flarum-discussion-views/v8.2.0/locale/en.yml',
 	],
 	'michaelbelgium-mybb-to-flarum' => [
 		'tag' => 'https://raw.githubusercontent.com/MichaelBelgium/mybb_to_flarum/v9.1.1/locale/en.yml',
@@ -1274,6 +1274,10 @@ return [
 	],
 	'mrcaspan-flarum2-events-calendar' => [
 		'tag' => 'https://raw.githubusercontent.com/MrCaspan/flarum2-events-calendar/v1.3.1/resources/locale/en.yml',
+	],
+	'nwnuyhs-for-you' => [
+		'tag' => 'https://raw.githubusercontent.com/nwnuyhs/flarum-for-you/v1.0.2/locale/en.yml',
+		'__builtInLanguages' => ['zh_Hans'],
 	],
 	'nwnuyhs-history' => [
 		'tag' => 'https://raw.githubusercontent.com/nwnuyhs/flarum-history/v1.0.0/locale/en.yml',

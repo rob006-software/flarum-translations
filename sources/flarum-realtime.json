@@ -25,6 +25,10 @@
                         "label": "Display who is typing"
                     }
                 }
+            },
+            "session-ended": {
+                "log-in": "=> core.ref.log_in",
+                "message": "Your session has ended, so this page is no longer updating. Log in again to continue."
             }
         },
         "admin": {

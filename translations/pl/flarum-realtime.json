@@ -25,6 +25,10 @@
                         "label": "Pokazuj, kto pisze"
                     }
                 }
+            },
+            "session-ended": {
+                "log-in": "=> core.ref.log_in",
+                "message": "Twoja sesja zakończyła się, więc ta strona nie jest już aktualizowana. Zaloguj się ponownie, aby kontynuować."
             }
         },
         "admin": {
