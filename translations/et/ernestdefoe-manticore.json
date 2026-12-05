@@ -1,20 +1,20 @@
 {
     "ernestdefoe-manticore": {
         "forum": {
-            "powered_by": ""
+            "powered_by": "Kasutab Manticore otsingut"
         },
         "admin": {
             "host_label": "Host",
-            "host_help": "",
+            "host_help": "Manticore serveri hostinimi või IP, mis on sinu foorumi serveri poolt ligipääsetav. Enne selle lahtri täitmist ei saadeta mitte kuhugile mitte mingit infot.\n",
             "port_label": "HTTP port",
             "scheme_label": "Protokoll",
             "table_prefix_label": "Tabeli eesliide",
-            "table_prefix_help": "Optional. Keeps tables apart when several forums share one Manticore server. Leave blank to use your forum's host name.\n",
+            "table_prefix_help": "Valikuline. Hoiab tabelid eraldi, kui mitu foorumit kasutavad sama Manticore serverit. Jäta tühjaks, kui soovid kasutada foorumi hostinime.\n",
             "username_label": "Kasutajanimi",
             "auth_help": "Valikuline. Ainult siis, kui sinu Manticore on vaheserveri taga, mis küsib HTTP autentimist. Parool salvestatakse serverisse ja seda ei saadeta kunagi külastajale.\n",
             "password_label": "Parool",
             "drivers_label": "Kasuta Manticore…",
-            "drivers_help": "",
+            "drivers_help": "Tekstiotingud lähevad Manticore-i; filtreerimine ja sirvimine kasutab andmebaasi. Flarum on see, mis otsustab, mida keegi kasutajatest näeb. Kui ühendust Manticore-iga ei õnnestu saada, siis lülitub otsing vaikselt tagasi andmebaasi peale.\n",
             "use_for_discussions": "Vestluse otsing",
             "use_for_users": "Kasutaja otsing",
             "use_for_posts": "Postituse otsing",
@@ -23,11 +23,11 @@
             "test_ok": "Ühendatud Manticore versiooniga {version}",
             "test_fail": "Ühenduse loomine Manticore-ga ebaõnnestus",
             "not_configured": "Sisesta host ja salvesta.",
-            "rebuild_label": "",
-            "rebuild_help": "",
-            "rebuild_button": "",
-            "rebuild_queued": "",
-            "rebuild_failed": ""
+            "rebuild_label": "Otsingu indeks",
+            "rebuild_help": "Koostab olemasoleva sisu põhjal arutelude, postituste ja kasutajate tabelid. Käivita see üks kord pärast ühendamist ning alati, kui arvad, et indeks on tegelikust sisust maha jäänud. Suure foorumi puhul käivita järjekorratööline, et see toimuks taustal.\n",
+            "rebuild_button": "Ehita indeks uuesti",
+            "rebuild_queued": "Uuesti ehitamine on alanud.",
+            "rebuild_failed": "Uuesti ehitamise käivitamine ebaõnnestus. Kontrolli ühenduse seadeid."
         }
     }
 }

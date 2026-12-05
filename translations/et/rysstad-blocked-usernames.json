@@ -2,13 +2,13 @@
     "rysstad-blocked-usernames": {
         "admin": {
             "blocked_usernames_label": "Blokeeritud kasutajanimed",
-            "blocked_usernames_help": "",
+            "blocked_usernames_help": "Üks kasutajanimi rea kohta. See pole tõstutundlik. Kasuta otsingu lahendamiseks tärni, näiteks \"admin*\" keelab \"admin\", \"admin1\" ja \"administrator\". Adnimistraatoreid see nimekiri ei mõjuta.",
             "message_label": "Veateade",
-            "message_help": "",
-            "message_placeholder": ""
+            "message_help": "Näidatakse kasutajale, kes proovivad registreerida keelatud kasutajanime. Jäta tühjaks, kui soovid kasutada vaikimisi sõnumit.",
+            "message_placeholder": "See kasutajanimi pole saadaval. Palun vali mõni teine."
         },
         "api": {
-            "default_message": ""
+            "default_message": "See kasutajanimi pole saadaval. Palun vali mõni teine."
         }
     }
 }

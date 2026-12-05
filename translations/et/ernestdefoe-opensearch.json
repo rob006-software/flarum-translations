@@ -1,32 +1,32 @@
 {
     "ernestdefoe-opensearch": {
         "forum": {
-            "powered_by": ""
+            "powered_by": "Kasutab OpenSearchi"
         },
         "admin": {
-            "url_label": "",
+            "url_label": "Klasteri URL",
             "url_help": "",
-            "username_label": "",
-            "username_help": "",
-            "password_label": "",
-            "verify_tls_label": "",
+            "username_label": "Kasutajanimi",
+            "username_help": "Valikuline. Vajalik ainult siis kui klaster nõuab autentimist.\n",
+            "password_label": "Parool",
+            "verify_tls_label": "Kinnita TSL sertifikaat",
             "verify_tls_help": "",
-            "index_prefix_label": "",
-            "index_prefix_help": "",
-            "drivers_label": "",
-            "drivers_help": "",
-            "use_for_discussions": "",
-            "use_for_users": "",
-            "use_for_posts": "",
-            "connection_label": "",
-            "test_button": "",
-            "test_ok": "",
-            "test_fail": "",
-            "rebuild_label": "",
-            "rebuild_help": "",
-            "rebuild_button": "",
-            "rebuild_queued": "",
-            "rebuild_failed": ""
+            "index_prefix_label": "Indeksi eesliide",
+            "index_prefix_help": "Valikuline. Hoiab indeksid eraldi, kui mitu foorumit kasutavad sama klastrit. Jäta tühjaks, kui soovid selle foorumi URL-ist automaatselt laadida.\n",
+            "drivers_label": "Kasuta OpenSearchi…",
+            "drivers_help": "Vali millistele otsingutele OpenSearch vastab. Iga puhul lähevad tekstiotsingud klasterisse samal ajal kui filtreerimine ja sirvimine ilma otsisõnata kasutab andmebaasi. Õiguseid kontrollib alati Flarum — OpenSearch ainult järjestab tulemused, mida liikmed näha saavad.\n",
+            "use_for_discussions": "Vestluse otsing",
+            "use_for_users": "Kasutaja otsing",
+            "use_for_posts": "Postituse otsing",
+            "connection_label": "Ühendus",
+            "test_button": "Kontrolli ühendust",
+            "test_ok": "Ühendatud",
+            "test_fail": "Klasteriga ühenduse loomine ebaõnnestus",
+            "rebuild_label": "Otsinguindeks",
+            "rebuild_help": "Loo või värskenda indeksit (vestlused, kasutajad, postitused) sinu olemasoleva sisuga. Käivita seda ainult üks kord pärast ühenduse andmete sisestamist ning iga kord, kui ka kahtlustad, et indeks on aegunud. Suurtel foorumitel seadista ajastatud töö, mis käib taustal, mitte veebipäringuna.\n",
+            "rebuild_button": "Loo indeks uuesti",
+            "rebuild_queued": "Indeksi uuesti loomine on järjekorras. Seda tehakse taustal.",
+            "rebuild_failed": "Uuesti ehitamise käivitamine ebaõnnestus. Palun kontrolli ühendust ja proovi uuesti."
         }
     }
 }
