@@ -3,20 +3,20 @@
         "admin": {
             "settings": {
                 "title": {
-                    "modal": "",
-                    "tags": "",
-                    "tags-mediaembed": ""
+                    "modal": "Ajustes de afiliación de Amazon",
+                    "tags": "Etiquetas de afiliado",
+                    "tags-mediaembed": "Establezca a continuación una etiqueta de afiliado por cada tienda. Los enlaces de productos hacia una tienda configurada se etiquetan con su valor correspondiente; deje una tienda en blanco para omitirla."
                 },
                 "field": {
-                    "rich-card": "",
-                    "rich-card-help": "",
-                    "keep-existing-tag": "",
-                    "keep-existing-tag-help": "",
-                    "help-mediaembed": "",
-                    "remove-tag-if-unhandled": "",
-                    "remove-tag-if-unhandled-help": "",
-                    "tag": "",
-                    "tag-placeholder": ""
+                    "rich-card": "Mostrar los enlaces de productos de Amazon como una tarjeta enriquecida de producto",
+                    "rich-card-help": "Al activarse, las URL de productos de Amazon (/dp/ y /gp/product/) se muestran como una tarjeta compacta que enlaza a la página del producto etiquetada. Al desactivarse, permanecen como enlaces simples y se etiquetan como cualquier otro enlace de Amazon.",
+                    "keep-existing-tag": "Conservar las etiquetas de afiliado de Amazon de los enlaces originales en lugar de reemplazarlas",
+                    "keep-existing-tag-help": "De forma predeterminada, cualquier etiqueta existente en la URL original se reemplaza por la etiqueta que defina a continuación.",
+                    "help-mediaembed": "Las tarjetas de producto siempre utilizan su etiqueta configurada, por lo que el ajuste «Conservar las etiquetas de afiliado de Amazon de los enlaces originales en lugar de reemplazarlas» solo se aplica a los enlaces simples.",
+                    "remove-tag-if-unhandled": "Eliminar las etiquetas de afiliado de Amazon en los enlaces de Amazon que no estén cubiertos",
+                    "remove-tag-if-unhandled-help": "De forma predeterminada, los enlaces que no estén cubiertos se dejan tal como están, incluida su etiqueta, si tienen alguna.",
+                    "tag": "{name} (amazon.{domain})",
+                    "tag-placeholder": "Déjelo en blanco para no cubrir esos enlaces"
                 }
             }
         }
