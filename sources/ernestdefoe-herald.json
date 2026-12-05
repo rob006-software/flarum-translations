@@ -314,7 +314,8 @@
                     "spacer": "Spacer",
                     "social": "Social links",
                     "discussions": "Latest discussions",
-                    "signoff": "Sign-off"
+                    "signoff": "Sign-off",
+                    "html": "HTML"
                 },
                 "describe": {
                     "hero": "A big heading, a few words and a button.",
@@ -327,7 +328,8 @@
                     "spacer": "Empty space.",
                     "social": "Links to your other places.",
                     "discussions": "Your forum's newest, most active or trending discussions, filled in when it sends.",
-                    "signoff": "Who it's from."
+                    "signoff": "Who it's from.",
+                    "html": "Email HTML you write yourself. Scripts, forms and frames are removed when you save."
                 },
                 "fields": {
                     "title": "Heading",
@@ -352,9 +354,11 @@
                     "tags": "From tags",
                     "children": "Include child tags",
                     "skipEarlier": "Leave out discussions an earlier block lists",
-                    "name": "Name"
+                    "name": "Name",
+                    "html": "HTML"
                 },
                 "help": {
+                    "html_html": "Tables and inline styles work best in inboxes. Links: https, mailto, or a link tag from the list. Images: https only.",
                     "image": "An https:// address, or upload one (JPEG, PNG, GIF or WebP).",
                     "hero_alt": "Read aloud to people who can't see it, and shown when images are off.",
                     "image_alt": "Read aloud to people who can't see it, and shown when images are off.",
@@ -413,6 +417,156 @@
                     "github": "GitHub",
                     "twitch": "Twitch",
                     "reddit": "Reddit"
+                }
+            },
+            "emails": {
+                "nav": "Forum emails",
+                "branding_nav": "Branding",
+                "title": "Forum emails",
+                "intro": "Every email your forum sends, found automatically. An extension's emails appear here as soon as you enable it.",
+                "search": "Search emails or extensions",
+                "all_languages": "All languages",
+                "all_statuses": "All statuses",
+                "layout_switch": "Use Herald's branding for every email",
+                "layout_help": "Your logo, colors and footer around every email the forum sends. Turn it off and nothing is lost.",
+                "empty": "No emails match.",
+                "admins_only": "Only admins can change the forum's emails.",
+                "columns": {
+                    "email": "Email",
+                    "from": "From",
+                    "status": "Status",
+                    "languages": "Languages",
+                    "last_sent": "Last sent"
+                },
+                "never": "Not yet",
+                "core": "Flarum",
+                "parts": {
+                    "subject": "Subject",
+                    "body": "Body",
+                    "plain_body": "Plain-text body"
+                },
+                "categories": {
+                    "accounts": "Accounts",
+                    "notifications": "Notifications",
+                    "messages": "Messages",
+                    "moderation": "Moderation",
+                    "newsletters": "Newsletters and digests",
+                    "admin": "For admins",
+                    "shared": "Shared parts of every email",
+                    "other": "Other extensions",
+                    "missing": "Extension not installed"
+                },
+                "kinds": {
+                    "notification": "Notification",
+                    "text": "Wording",
+                    "view": "Extension email",
+                    "shared": "Shared wording",
+                    "missing": "Kept until the extension is back"
+                },
+                "status": {
+                    "default": "Default",
+                    "customized": "Customized",
+                    "updated": "Updated by its extension",
+                    "off": "Turned off"
+                },
+                "edit": {
+                    "back": "Forum emails",
+                    "language": "Language",
+                    "save": "Save",
+                    "saved": "Saved.",
+                    "reset": "Reset to default",
+                    "reset_confirm": "Reset this email to the way its extension sends it? Your version stays in the history.",
+                    "reset_done": "Back to the default.",
+                    "test": "Send a test to me",
+                    "test_sent": "Test sent to {email}.",
+                    "history": "History",
+                    "history_empty": "No earlier versions yet.",
+                    "history_item": "{date}: {what}",
+                    "history_design": "design",
+                    "history_texts": "{count, plural, one {# text} other {# texts}}",
+                    "restore": "Restore",
+                    "restored": "Restored.",
+                    "enabled": "Use my version",
+                    "enabled_help": "Turn off to send the default again without losing your changes.",
+                    "updated_notice": "Its extension changed this email since you saved. Check the original below and your version still works.",
+                    "tab_wording": "Wording",
+                    "tab_design": "Design",
+                    "tab_plain": "Plain text",
+                    "wording_help": "Change the words, keep the email's own layout. Empty means the original. Click a tag to insert it.",
+                    "original": "Original: {text}",
+                    "use_original": "Use original",
+                    "tags": "Tags",
+                    "required": "Must keep: {tags}",
+                    "design_help": "Replace this email's layout with your own. The unsubscribe footer is added for you.",
+                    "design_start": "Design this email",
+                    "design_remove": "Use the email's own layout",
+                    "design_none": "This email has no layout of its own to replace; change its wording instead.",
+                    "plain_help": "The plain-text version is written from the same content, for mail apps that don't show HTML.",
+                    "preview": "Preview",
+                    "desktop": "Desktop",
+                    "phone": "Phone",
+                    "light": "Light",
+                    "dark": "Dark",
+                    "sample": "Preview with the newest post you can see. Unsaved changes are shown.",
+                    "subject": "Subject: {subject}",
+                    "unsaved": "You have unsaved changes. Leave without saving?",
+                    "read_button": "Read it"
+                },
+                "tags": {
+                    "member_name": "The recipient's display name",
+                    "suite_name": "Your forum's name",
+                    "suite_url": "Your forum's address",
+                    "settings_url": "The recipient's settings page",
+                    "unsubscribe_url": "Unsubscribe from this kind of email",
+                    "actor_name": "Who did it (replied, mentioned…)",
+                    "actor_url": "Their profile",
+                    "discussion_title": "The discussion's title",
+                    "discussion_url": "The discussion",
+                    "post_url": "The post itself",
+                    "post_excerpt": "The start of the post, as plain text"
+                },
+                "branding": {
+                    "title": "Branding",
+                    "intro": "Change these once and every email follows: forum emails, newsletters and digests. Each email keeps its own content.",
+                    "logo": "Logo",
+                    "logo_core": "Using your forum's email logo (Appearance, or Logo Manager when it's installed).",
+                    "logo_locale": "A different logo for one language",
+                    "colors": "Colors",
+                    "color": {
+                        "header": "Header",
+                        "headerText": "Header text",
+                        "button": "Buttons and accents",
+                        "buttonText": "Button text",
+                        "link": "Links",
+                        "text": "Text",
+                        "background": "Email background",
+                        "page": "Page around it"
+                    },
+                    "font": "Font",
+                    "fonts": {
+                        "system": "System (the safest in inboxes)",
+                        "serif": "Serif",
+                        "rounded": "Rounded",
+                        "vazirmatn": "Vazirmatn (Persian and Arabic)"
+                    },
+                    "width": "Width",
+                    "header_footer": "Header and footer",
+                    "tagline": "Tagline under the logo",
+                    "footer": "Footer line",
+                    "footer_help": "Shown at the bottom of every email. **Bold**, *italic* and [links](https://…) work.",
+                    "social": "Social links",
+                    "save": "Save branding",
+                    "saved": "Branding saved.",
+                    "preview": "Preview"
+                },
+                "errors": {
+                    "unknown_email": "That email isn't on this forum.",
+                    "already_customized": "This email already has a version for that language.",
+                    "no_design": "This email has no layout to replace.",
+                    "texts_invalid": "Those texts don't belong to this email.",
+                    "text_broken": "A text has unbalanced braces or a broken plural ({key}).",
+                    "text_unknown": "{tags} isn't filled in by this email ({key}).",
+                    "text_missing": "{tags} has to stay: the email needs it to work ({key})."
                 }
             },
             "settings": {

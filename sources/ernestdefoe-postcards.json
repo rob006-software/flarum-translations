@@ -40,6 +40,12 @@
                 },
                 "excerpt": "Excerpt length",
                 "excerpt_help": "The most characters of the first post to show on a card. 0 shows no excerpt.",
+                "excerpt_on": "Show the excerpt on",
+                "excerpt_on_help": "\"Unread sticky discussions\" works like Flarum's Sticky setting: only a sticky discussion the member hasn't read yet shows its excerpt.",
+                "excerpt_on_options": {
+                    "all": "All discussions",
+                    "sticky": "Unread sticky discussions only"
+                },
                 "featured": "Lead card",
                 "featured_help": "One card that spans the full width at the top of the list.",
                 "featured_options": {
@@ -48,6 +54,9 @@
                     "first": "The first discussion"
                 },
                 "avatar": "Put the author's avatar over the picture",
+                "avatar_link": "The author's avatar opens the discussion",
+                "avatar_link_help": "Off: the avatar opens the author's profile. On: every part of the card opens the discussion.",
+                "show_started": "Show when the discussion was started",
                 "show_index": "Cards on All Discussions",
                 "show_help": "Each tag can also be set on its own in the Tags table below.",
                 "show_tags": "Cards on tag pages",
@@ -56,6 +65,12 @@
                 "show_user": "Cards on a member's Discussions tab",
                 "toggle": "Let members switch between cards and the list",
                 "toggle_help": "Adds a button to the toolbar above the list. Each member's choice is remembered.",
+                "toggle_default": "View for members who haven't chosen",
+                "toggle_default_help": "Pick \"List\" to keep Flarum's list as the default and offer cards with the button. Only used when members can switch.",
+                "toggle_default_options": {
+                    "cards": "Cards",
+                    "list": "List"
+                },
                 "foot_replies": "Show the reply count",
                 "foot_views": "Show the view count",
                 "foot_views_help": "Postcards counts views itself. If FoF Discussion Views or michaelbelgium's Discussion Views is enabled, cards show its count instead, and Postcards' counter stops.",
