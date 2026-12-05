@@ -8180,14 +8180,28 @@
             "admin": {
                 "custom_emojis_section": {
                     "edit_emoji": {
+                        "category_label": "d41d8cd98f00b204e9800998ecf8427e 659f25600870e7531c2ee44f6660f259",
+                        "category_placeholder": "d41d8cd98f00b204e9800998ecf8427e 74e152b933d5774b0c35453c088ef173",
+                        "delete_emoji_button": "d41d8cd98f00b204e9800998ecf8427e 2fd7155accfeb45f69ba8eda594b7ebe",
+                        "emoji_title_label": "d41d8cd98f00b204e9800998ecf8427e aa3d45caf574b3b3ab0edf078c38d95d",
+                        "modal_title": "d41d8cd98f00b204e9800998ecf8427e a2d73e6649e67bee209a057a483e7fff",
                         "saved_message": "d41d8cd98f00b204e9800998ecf8427e d0e0cc3a09e2861054b88bb47842e15a",
-                        "submit_button": "d41d8cd98f00b204e9800998ecf8427e 1e382d5477484d2b130acaf315f1fc5d"
+                        "submit_button": "d41d8cd98f00b204e9800998ecf8427e 1e382d5477484d2b130acaf315f1fc5d",
+                        "text_to_replace_label": "d41d8cd98f00b204e9800998ecf8427e 4688527387a13c73d57b7b75e574ab03"
                     },
                     "emoji_list": {
-                        "load_more_button": "d41d8cd98f00b204e9800998ecf8427e 06dfbfd2a034badc35702d30d3e74402"
-                    }
+                        "load_more_button": "d41d8cd98f00b204e9800998ecf8427e 06dfbfd2a034badc35702d30d3e74402",
+                        "rename_cancel_button": "d41d8cd98f00b204e9800998ecf8427e 5576f17c742be192e9455f44d3b129e1",
+                        "rename_save_button": "d41d8cd98f00b204e9800998ecf8427e 768e105a67dde6deaafd88cef5af7d6f",
+                        "uncategorized": "d41d8cd98f00b204e9800998ecf8427e 97c6131aaad3e4cc2c56436fcc2e9fa9"
+                    },
+                    "export_json_button": "d41d8cd98f00b204e9800998ecf8427e 23f8bf194f24d147afcbdb4bedb2b3d1",
+                    "heading_title": "d41d8cd98f00b204e9800998ecf8427e ac5e7a9b1c69d895ee516969c3e0aec2",
+                    "import_json_button": "d41d8cd98f00b204e9800998ecf8427e 256e0cd6d9e7ee029052da5738561f02",
+                    "upload_json_button": "d41d8cd98f00b204e9800998ecf8427e 4ea7ede8da57f57279720c005cb89ab0"
                 },
                 "settings": {
+                    "category_settings_heading": "d41d8cd98f00b204e9800998ecf8427e e36eae8685983971dcad6ba56e19fc9b",
                     "emoji_categories": {
                         "activity": "d41d8cd98f00b204e9800998ecf8427e 61d19b36454995ba27358f1b2e5b8155",
                         "flags": "d41d8cd98f00b204e9800998ecf8427e 698ff4f1241e8bf6ac93a7ad5e2cb184",
@@ -8198,11 +8212,22 @@
                         "places": "d41d8cd98f00b204e9800998ecf8427e 22bd8b907563c39f597d84e4f4696bd0",
                         "symbols": "d41d8cd98f00b204e9800998ecf8427e 634b20a11d3abc1bc6b028338ee93512"
                     },
-                    "emoji_settings_heading": "d41d8cd98f00b204e9800998ecf8427e 4704c964f711d23d9d54a268190772d2"
+                    "emoji_settings_heading": "d41d8cd98f00b204e9800998ecf8427e 4704c964f711d23d9d54a268190772d2",
+                    "general_ui_settings_heading": "d41d8cd98f00b204e9800998ecf8427e cb9b9eb4f33de88294c2e18d01b817d0",
+                    "picker_set_auto": "d41d8cd98f00b204e9800998ecf8427e 204b1bcb2edf265dcecb91e3997df28b",
+                    "picker_set_twemoji": "d41d8cd98f00b204e9800998ecf8427e 148114231bf673466b1d766cf2e089b0",
+                    "show_preview_label": "d41d8cd98f00b204e9800998ecf8427e 5aacf3bfe1d916aaba287eae218538f8",
+                    "specify_categories_label": "d41d8cd98f00b204e9800998ecf8427e 9c6cbe88bf3f8ebb68be212079786a48"
                 }
             },
             "forum": {
+                "composer": {
+                    "emoji_tooltip": "d41d8cd98f00b204e9800998ecf8427e 803b5659ca30b00af6a9291f88c278a8",
+                    "picker_load_retry": "d41d8cd98f00b204e9800998ecf8427e 0eb880a13d41c4eab6c3a9d5010aa9db",
+                    "picker_loading": "d41d8cd98f00b204e9800998ecf8427e d0229dffbeaba436e4d1cfbcc7a3a934"
+                },
                 "emoji-mart": {
+                    "add_custom": "d41d8cd98f00b204e9800998ecf8427e c4511ac81609ab96d3b1979ac4c46704",
                     "categories": {
                         "activity": "d41d8cd98f00b204e9800998ecf8427e 61d19b36454995ba27358f1b2e5b8155",
                         "custom": "d41d8cd98f00b204e9800998ecf8427e 40f490b5eb64d2befdc21caed4b69fb5",
@@ -8214,7 +8239,28 @@
                         "people": "d41d8cd98f00b204e9800998ecf8427e 4b42a05440745ac8309f17ef099eeb76",
                         "places": "d41d8cd98f00b204e9800998ecf8427e 22bd8b907563c39f597d84e4f4696bd0",
                         "symbols": "d41d8cd98f00b204e9800998ecf8427e 634b20a11d3abc1bc6b028338ee93512"
-                    }
+                    },
+                    "category_search": "d41d8cd98f00b204e9800998ecf8427e 5ae62c6d0d227105da6ed7c8107707d2",
+                    "no_emojis_found_title": "d41d8cd98f00b204e9800998ecf8427e 37852ffa7eaf17cfce458ea630b14b76",
+                    "pick": "d41d8cd98f00b204e9800998ecf8427e 81d5dc8f9a2758b5562496f13c38ec3d",
+                    "search_placeholder": "d41d8cd98f00b204e9800998ecf8427e 49ccbe7dfc6855038d5e58657f4e4028",
+                    "skin_tone_dark": "d41d8cd98f00b204e9800998ecf8427e b96fdad8ef63eef8d7ae7fed4ead860d",
+                    "skin_tone_default": "d41d8cd98f00b204e9800998ecf8427e a87ee757c8737d8cffe4f93c995e1e2a",
+                    "skin_tone_light": "d41d8cd98f00b204e9800998ecf8427e d9287c93b219f2b1cbfbd08973b46246"
+                }
+            },
+            "ref": {
+                "emoji_categories": {
+                    "activity": "d41d8cd98f00b204e9800998ecf8427e 37b2ffabdc71345ffc09eebbfc7111dc",
+                    "custom": "d41d8cd98f00b204e9800998ecf8427e 216be79ab5d838d679c67447075492af",
+                    "flags": "d41d8cd98f00b204e9800998ecf8427e 751f01795bd6022f5ad4ce9ad8f0288e",
+                    "foods": "d41d8cd98f00b204e9800998ecf8427e 3d03a1b3bf5cdc1d5dc51a6a858ff43b",
+                    "frequent": "d41d8cd98f00b204e9800998ecf8427e 755724024381d0e8b1824b55fc8841f9",
+                    "nature": "d41d8cd98f00b204e9800998ecf8427e ac39637f23cb29271f082210acd3d53e",
+                    "objects": "d41d8cd98f00b204e9800998ecf8427e fb4e9ae7dc789c5fcf86bd17623e06c8",
+                    "people": "d41d8cd98f00b204e9800998ecf8427e 4cb99a0112354a41a0d9e0dc3750292a",
+                    "places": "d41d8cd98f00b204e9800998ecf8427e 39b7724f9813f594447472a61b9e6d1d",
+                    "symbols": "d41d8cd98f00b204e9800998ecf8427e abe101ce9928d749bfe4eb47e40afe86"
                 }
             }
         }
