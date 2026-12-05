@@ -1,36 +1,36 @@
 {
     "linkrobins-countdown-widget": {
         "forum": {
-            "not_configured": "",
+            "not_configured": "Määra kuupäev adminipaneelis.",
             "unit": {
-                "days": "",
-                "hours": "",
-                "minutes": "",
-                "seconds": ""
+                "days": "p",
+                "hours": "h",
+                "minutes": "k",
+                "seconds": "s"
             }
         },
         "admin": {
             "settings": {
-                "title_label": "",
-                "title_placeholder": "",
-                "title_help": "",
-                "description_label": "",
-                "description_placeholder": "",
-                "description_help": "",
-                "icon_label": "",
-                "icon_help": "",
-                "icon_placeholder": "",
-                "target_label": "",
-                "target_help": "",
-                "timezone_label": "",
-                "timezone_help": "",
-                "use_my_timezone": "",
-                "done_message_label": "",
-                "done_message_placeholder": "",
-                "done_message_help": "",
-                "link_url_label": "",
-                "link_url_help": "",
-                "link_url_placeholder": ""
+                "title_label": "Pealkiri",
+                "title_placeholder": "Käivitatakse...",
+                "title_help": "Valikuline. Näidatakse loenduri kohal. Jäta tühjaks, kui sa ei soovi päist kasutada.",
+                "description_label": "Kirjeldus",
+                "description_placeholder": "Uksed avatakse kell 9.00",
+                "description_help": "Valikuline. Väike tekst pealkirja all. Kasuta seda kuupäeva vahemiku, asukoha või muu lisainfo jaoks.",
+                "icon_label": "Ikooni klass",
+                "icon_help": "FontAwesome klass ikooni jaoks, mida näidatakse pealkirja kõrval (nt. fas fa-rocket, fas fa-bullhorn, fas fa-calendar). Kui sa ei soovi ikooni kasutada, siis jäta tühjaks.",
+                "icon_placeholder": "fas fa-rocket",
+                "target_label": "Siht kuupäev ja kellaaeg",
+                "target_help": "Vali ajamoment, mille suunas loendur aega maha arvestab. Veebibrauseri kuupäeva valija näitab kuud, päeva, tundi ja minutit. Allolev ajavööndi säte määrab, mis ajavööndis vidina arvestatav aeg on.",
+                "timezone_label": "Ajavöönd",
+                "timezone_help": "IANA ajavööndi nimi (nt. UTC, Ameerika/New_York, Euroopa/London, Aasia/Tokyo). Iga külastaja veebibrauser loendab sama aja suunas sõltumata nende endi asukohast.",
+                "use_my_timezone": "Kasuta minu ajavööndit",
+                "done_message_label": "Valmis sõnumeid",
+                "done_message_placeholder": "🎉 Hakkab pihta!",
+                "done_message_help": "Mida näidata, kui loendur jõuab nulli. Kui jätad selle tühjaks, siis vaikimisi näidatakse peo emotikoni.",
+                "link_url_label": "Lingi URL",
+                "link_url_help": "Valikuline. Kui see on määratud, siis loenduri kastid (ja lõpu sõnum) muutuvad klikitavaks lingiks, mis viivad sellele aadressile.",
+                "link_url_placeholder": "https://minusait.ee/pidu"
             }
         }
     }
