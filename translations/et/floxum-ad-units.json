@@ -2,32 +2,32 @@
     "floxum-ad-units": {
         "admin": {
             "permissions": {
-                "bypass_ads_label": ""
+                "bypass_ads_label": "Peida reklaamid"
             },
             "settings": {
                 "admin_bypass_warning": "",
-                "pub_id_label": "",
+                "pub_id_label": "AdSense avaldaja ID",
                 "pub_id_help": "",
-                "script_urls_label": "",
+                "script_urls_label": "Kohandatud skriptide URL-id",
                 "script_urls_help": "",
-                "add_script_button": "",
-                "enabled_locations_label": "",
+                "add_script_button": "Lisa skript",
+                "enabled_locations_label": "Sisse lülitatud asukohad",
                 "between_posts_gap_label": "",
                 "after_placeholder_label": "",
-                "html_label": "",
+                "html_label": "HTML kood",
                 "html_help": "",
-                "js_label": "",
+                "js_label": "JavaSkripti kood",
                 "js_help": "",
                 "code_has_script_alert": ""
             }
         },
         "lib": {
             "locations": {
-                "header": "",
-                "sidebar": "",
-                "between_posts": "",
-                "footer": "",
-                "discussion_header": "",
+                "header": "Oäis",
+                "sidebar": "Külgmenüü (ainult tahvlil ja töölaual)",
+                "between_posts": "Postituste vahel",
+                "footer": "Jalus",
+                "discussion_header": "Vestluse lehekülg (esimese postituse kohal)",
                 "after_first_post": "",
                 "discussion_sidebar": ""
             }
