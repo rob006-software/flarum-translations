@@ -35,7 +35,7 @@
             },
             "nav": {
                 "gdpr_button": "GDPR-i integreerimised",
-                "gdpr_title": ""
+                "gdpr_title": "=> flarum-gdpr.admin.gdpr_page.description"
             },
             "permissions": {
                 "process_erasure": "Protsessi kustutamise nõuded",
@@ -64,8 +64,8 @@
                 "columns": {
                     "user_actions": {
                         "data_export": {
-                            "button": "",
-                            "tooltip": ""
+                            "button": "Ekspordi",
+                            "tooltip": "Ekspordi kasutaja {username} andmed"
                         }
                     }
                 }
@@ -73,7 +73,7 @@
             "sections": {
                 "anonymization": {
                     "description": "",
-                    "label": ""
+                    "label": "Anonümiseerimine"
                 },
                 "erasure": {
                     "description": "",
