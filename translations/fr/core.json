@@ -251,28 +251,28 @@
                         "label": "Extensions"
                     },
                     "forum": {
-                        "description": "",
-                        "label": ""
+                        "description": "Comment votre forum est nommé et décrit aux visiteurs et aux moteurs de recherche.",
+                        "label": "Forum"
                     },
                     "home": {
-                        "description": "",
-                        "label": ""
+                        "description": "Ce que les visiteurs voient lorsqu'ils arrivent pour la première fois.",
+                        "label": "Page d'accueil"
                     },
                     "language": {
-                        "description": "",
-                        "label": ""
+                        "description": "La langue dans laquelle s'affiche votre forum.",
+                        "label": "Langue"
                     },
                     "members": {
-                        "description": "",
-                        "label": ""
+                        "description": "Comment les membres sont nommés et représentés sur le forum.",
+                        "label": "Membres"
                     },
                     "urls": {
-                        "description": "",
-                        "label": ""
+                        "description": "Comment sont rédigés les liens vers les discussions et les profils.",
+                        "label": "Liens"
                     }
                 },
-                "show_post_source_label": "",
-                "show_post_source_text": ""
+                "show_post_source_label": "Afficher la source des messages",
+                "show_post_source_text": "Ajoute une petite mention « via… » à côté de l'auteur des messages publiés via l'API ou une application connectée, et active le filtre par source dans la recherche de messages."
             },
             "create_user": {
                 "email_placeholder": "=> core.ref.email",
@@ -347,7 +347,7 @@
                         "scheduler-status": "Planificateur",
                         "queue-driver": "Pilote de file d'attente",
                         "session-driver": "Pilote de session",
-                        "image-driver": ""
+                        "image-driver": "Pilote d'image"
                     },
                     "scheduler": {
                         "active": "Actif",
@@ -409,9 +409,9 @@
                 "singular_placeholder": "Singulier (p. ex. « Modérateur »)",
                 "submit_button": "=> core.ref.save_changes",
                 "title": "Créer le groupe",
-                "icon_image_label": "",
-                "icon_image_animated_webp_text": "",
-                "icon_image_text": ""
+                "icon_image_label": "=> core.ref.icon_image",
+                "icon_image_animated_webp_text": "=> core.ref.icon_image_animated_webp_text",
+                "icon_image_text": "=> core.ref.icon_image_text"
             },
             "edit_header": {
                 "customize_text": "=> core.ref.custom_header_text",
@@ -457,10 +457,10 @@
                 "smtp_heading": "Paramètres SMTP",
                 "smtp_description": "Configurez les paramètres de connexion SMTP. Configurations courantes : port 587 avec TLS ou port 465 avec SSL.",
                 "title": "=> core.ref.email",
-                "bounce_handling_heading": "",
-                "bounce_handling_text": "",
-                "mail_mailgun_webhook_signing_key_label": "",
-                "mail_mailgun_webhook_signing_key_help": "",
+                "bounce_handling_heading": "Gestion des rebonds",
+                "bounce_handling_text": "Lorsque votre fournisseur de messagerie signale qu'une adresse a fait l’objet d’un rejet définitif ou a été marquée comme indésirable, Flarum peut signaler l'utilisateur concerné et, si vous le souhaitez, cesser de lui envoyer des courriels, afin de protéger votre réputation d'expéditeur.",
+                "mail_mailgun_webhook_signing_key_label": "Clé de signature du Webhook",
+                "mail_mailgun_webhook_signing_key_help": "Clé de signature du webhook HTTP de Mailgun, utilisée pour vérifier les webhooks entrants relatifs aux rebonds et aux plaintes. Elle se trouve dans votre tableau de bord Mailgun, sous Paramètres → Webhooks. Elle est indispensable pour la gestion des rebonds.",
                 "mailgun_description": "",
                 "sections": {
                     "sending": {
