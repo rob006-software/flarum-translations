@@ -78,7 +78,7 @@
                     "sync_help": "לביצועים טובים יותר ולחוויית משתמש משופרת, אפשר להשתמש במנהל התור של מסד הנתונים. למדו עוד בתיעוד.",
                     "custom_driver": "הפורום שלך משתמש במנהל התור {driver}, המסופק על ידי הרחבה.",
                     "retries_label": "ניסיונות חוזרים למשימה",
-                    "retries_help": "המספר המרבי של ניסיונות להרצת משימה לפני סימונה כנכשלת. ברירת המחדל היא 1.",
+                    "retries_help": "המספר המרבי של ניסיונות להרצת משימה לפני כישלון. ברירת המחדל היא 1.",
                     "memory_label": "מגבלת זיכרון (MB)",
                     "memory_help": "הזיכרון המרבי שתהליך העיבוד של התור יכול להשתמש בו לפני הפעלה מחדש. ברירת המחדל היא 128 MB.",
                     "timeout_label": "זמן קצוב למשימה (שניות)",
@@ -98,7 +98,7 @@
                     "no_other_drivers": "אין מנהלי חיפוש זמינים עדיין. התקן הרחבת מנהל חיפוש כדי שתוכל להגדיר אותה.",
                     "cjk_mode_label": "מיטוב החיפוש עבור שפות CJK",
                     "cjk_mode_help": "הפעל אם הפורום שלך כתוב בעיקר בסינית, יפנית או קוריאנית. החיפוש מבוסס המילים של מסד הנתונים אינו מסוגל להתאים חלקים מטקסט בשפות CJK, ולכן אפשרות זו עוברת להתאמת תת-מחרוזות המסוגלת לכך. שיטה זו איטית יותר בפורומים גדולים מאוד, שבהם הגדרת מפענח טקסט מלא התומך ב-CJK ברמת מסד הנתונים (כגון מפענח ngram של MySQL/MariaDB) היא חלופה מהירה יותר.",
-                    "min_length_label": "אורך חיפוש מזערי",
+                    "min_length_label": "אורך חיפוש מינימלי",
                     "min_length_help": "מספר התווים הנדרש לחיפוש לפני טעינת תוצאות. ברירת המחדל היא 3. ערכים נמוכים יותר מתאימים לשפות עם מילים קצרות, כגון סינית, יפנית או קוריאנית, אך מספקים התאמות רחבות יותר. בחיפוש מבוסס המילים כברירת מחדל ב-MySQL/MariaDB, חיפושי דיונים ופוסטים אינם מוצאים מילים קצרות מאורך המילה המזערי של מסד הנתונים (3 כברירת מחדל), אלא אם חיפוש CJK מופעל."
                 },
                 "title": "מתקדם",
@@ -107,7 +107,7 @@
                     "lifetime_label": "משך הפעלה (דקות)",
                     "lifetime_help": "כמה זמן הפעלה יכולה להישאר לא פעילה לפני שהיא מבוטלת. ברירת המחדל היא 120 דקות.",
                     "cookie_expires_on_close_label": "סיום הפעלות בעת סגירת הדפדפן",
-                    "cookie_expires_on_close_help": "נתק משתמשים כאשר הם סוגרים את הדפדפן, במקום להשאיר אותם מחוברים עד לפקיעת ההפעלה שלהם. שימושי במחשבים משותפים.",
+                    "cookie_expires_on_close_help": "ניתוק משתמשים כאשר הם סוגרים את הדפדפן, במקום להשאיר אותם מחוברים עד לפקיעת ההפעלה שלהם. שימושי במחשבים משותפים.",
                     "duration_value_label": "משך",
                     "duration_unit_label": "יחידה",
                     "never_expires": "ללא תפוגה",
@@ -156,80 +156,80 @@
                 "edit_footer_button": "=> core.ref.custom_footer_title",
                 "edit_header_button": "=> core.ref.custom_header_title",
                 "email_logo_heading": "לוגו לדואר אלקטרוני",
-                "email_logo_text": "",
-                "enter_hex_message": "הכנס בבקשה צבע הקסדצימלי.",
+                "email_logo_text": "העלה תמונה שתוצג בראש הודעות דואר אלקטרוני. היא נשמרת בפורמט שכל תוכנת דואר אלקטרוני יכולה להציג. אם לא תעלה תמונה, הודעות הדואר האלקטרוני ישתמשו בעותק של הלוגו שלך. אם הודעות הדואר האלקטרוני שלך מציגות את כותרת הפורום במקום הלוגו שלך, העלה את הלוגו שלך שוב.",
+                "enter_hex_message": "הכניסו בבקשה צבע הקסדצימלי.",
                 "favicon_heading": "Favicon",
                 "favicon_text": "העלה תמונה שתשמש כלוגו קיצור הדרך של הפורום.",
                 "logo_heading": "לוגו",
                 "logo_text": "העלה תמונה שתחליף את כותרת הפורום.",
-                "logo_dark_mode_heading": "",
-                "logo_dark_mode_text": "",
-                "show_theme_selector_help": "",
-                "show_theme_selector_label": "",
+                "logo_dark_mode_heading": "לוגו למצב כהה",
+                "logo_dark_mode_text": "העלה לוגו חלופי שיוצג כאשר מצב כהה מופעל.",
+                "show_theme_selector_help": "אפשר למשתמשים לעבור בין ערכות הצבעים הזמינות באמצעות פקד בכותרת העליונה.",
+                "show_theme_selector_label": "הצג בורר ערכת נושא",
                 "title": "תצורה",
-                "color_scheme_label": "",
+                "color_scheme_label": "ערכת צבעים (ברירת מחדל)",
                 "color_schemes": {
-                    "auto_mode_label": "",
-                    "dark_hc_mode_label": "",
-                    "dark_mode_label": "",
-                    "light_hc_mode_label": "",
-                    "light_mode_label": ""
+                    "auto_mode_label": "העדפת מערכת או הגדרה של המשתמש",
+                    "dark_hc_mode_label": "=> core.ref.dark_hc_mode_label",
+                    "dark_mode_label": "=> core.ref.dark_mode_label",
+                    "light_hc_mode_label": "=> core.ref.light_hc_mode_label",
+                    "light_mode_label": "=> core.ref.light_mode_label"
                 },
-                "app_icon_background_help": "",
-                "app_icon_background_label": "",
-                "app_icon_heading": "",
-                "app_icon_preview_android_label": "",
-                "app_icon_preview_apple_label": "",
-                "app_icon_text": "",
-                "app_start_page_help": "",
-                "app_start_page_label": "",
+                "app_icon_background_help": "ממלא את החלקים השקופים של סמל האפליקציה במכשירי אייפון ואייפד, את המרווח סביבו באנדרואיד ואת מסך הפתיחה.",
+                "app_icon_background_label": "רקע סמל האפליקציה",
+                "app_icon_heading": "סמל האפליקציה",
+                "app_icon_preview_android_label": "אנדרואיד",
+                "app_icon_preview_apple_label": "אייפון ואייפד",
+                "app_icon_text": "העלה תמונה מרובעת, ברוחב של לפחות 512 פיקסלים, שתוצג בטלפונים כאשר מישהו מוסיף את הפורום למסך הבית שלו. אם לא תעלה Favicon, היא תשמש גם כ-Favicon.",
+                "app_start_page_help": "הדף שאליו האפליקציה נפתחת ממסך הבית. אנדרואיד קולט שינוי בפעם הבאה שהדפדפן מעדכן את האפליקציה. מכשירי אייפון ואייפד אינם בודקים שוב לאחר שהאפליקציה כבר נוספה למסך הבית, ולכן בהם השינוי חל רק על אפליקציות שנוספו לאחריו.",
+                "app_start_page_label": "דף הפתיחה של האפליקציה",
                 "app_start_page_options": {
-                    "home_page": ""
+                    "home_page": "זהה לדף הבית"
                 },
-                "open_as_app_help": "",
-                "open_as_app_label": "",
+                "open_as_app_help": "טלפונים פותחים את הפורום ממסך הבית בחלון משלו, ללא סרגל הכלים של הדפדפן, ומציגים מסך פתיחה בזמן הטעינה: סמל האפליקציה על גבי רקע מסך הפתיחה, באופן זהה במכשירי אייפון, אייפד ואנדרואיד. נדרש סמל אפליקציה.",
+                "open_as_app_label": "פתיחה כאפליקציה ממסך הבית",
                 "sections": {
                     "custom_code": {
-                        "description": "",
-                        "label": ""
+                        "description": "הוסף קוד HTML ו-CSS משלך לכל דף בפורום.",
+                        "label": "קוד מותאם אישית"
                     },
                     "logos": {
-                        "description": "",
-                        "label": ""
+                        "description": "התמונות המזהות את הפורום שלך בכותרת העליונה, בכרטיסיות הדפדפן, בהודעות דואר אלקטרוני ובמסכי הבית.",
+                        "label": "לוגואים וסמלים"
                     }
                 },
-                "splash_screen_background_help": "",
-                "splash_screen_background_label": ""
+                "splash_screen_background_help": "ממלא את המסך סביב סמל האפליקציה, באופן זהה במכשירי אייפון, אייפד ואנדרואיד. השאר ריק כדי להשתמש בצבע שמאחורי סמל האפליקציה.",
+                "splash_screen_background_label": "רקע מסך פתיחה"
             },
             "basics": {
                 "all_discussions_label": "=> core.ref.all_discussions",
                 "default_language_heading": "שפת ברירת מחדל",
                 "description": "קביעת כותרת לפורום, שפות ושאר ההגדרות הבסיסיות.",
                 "display_name_driver_options": {
-                    "username": ""
+                    "username": "שם משתמש"
                 },
                 "display_name_heading": "שם תצוגה של משתמש",
                 "display_name_text": "בחירת driver שישומש להצגת שמות להצגה. ברירת המחדל, יוצג שם משתמש.",
                 "avatar_driver_options": {
-                    "default": ""
+                    "default": "ברירת מחדל"
                 },
-                "avatar_driver_heading": "",
-                "avatar_driver_text": "",
+                "avatar_driver_heading": "תמונת פרופיל של משתמש",
+                "avatar_driver_text": "בחר מנגנון שישמש לתמונות הפרופיל של המשתמשים כאשר לא זמינה תמונת פרופיל שהמשתמש העלה. כברירת מחדל, לא תוצג תמונת פרופיל כאשר המשתמש לא העלה אחת.",
                 "forum_description_heading": "תיאור הפורום",
-                "forum_description_text": "הכנס משפט או שניים שמתארים את הקהילה. זה יופיע בתג הMeta ובמנועי חיפוש.",
+                "forum_description_text": "הכנס משפט קצר או שניים המתארים את הפורום שלך. זה יופיע בתג ה-meta ויוצג במנועי חיפוש.",
                 "forum_title_heading": "כותרת פורום",
                 "home_page_heading": "דף בית",
                 "home_page_text": "בחר את העמוד אותו משתמשים יראו ראשונים כשהם נכנסים לפורום שלך. אם מוכנס ערך מותאם אישית, השתמש בנתיב יחסי לשורש הפרוום.",
                 "show_language_selector_label": "הצג את כפתור החלפת השפה",
                 "slug_driver_options": {
                     "discussions": {
-                        "default": "",
-                        "utf8": ""
+                        "default": "מזהה עם slug",
+                        "utf8": "מזהה עם slug ב-UTF-8"
                     },
                     "users": {
-                        "default": "",
-                        "id": "",
-                        "id_with_display_name": ""
+                        "default": "שם משתמש",
+                        "id": "מזהה",
+                        "id_with_display_name": "מזהה עם שם תצוגה"
                     }
                 },
                 "slug_driver_heading": "מיקום(slug) של Driver: {model}",
@@ -237,8 +237,8 @@
                 "title": "בסיס",
                 "welcome_banner_heading": "קבלת הפנים",
                 "welcome_banner_text": "ערוך את הטקסט שמופיע בחלון קבלת הפנים בדף כל הדיונים. השתמש בו כדי לקבל את פניהם של האורחים לפורום שלך.",
-                "abandoned_extensions_heading": "",
-                "abandoned_extensions_text": "",
+                "abandoned_extensions_heading": "הרחבות נטושות",
+                "abandoned_extensions_text": "Flarum מתחזקת <a>רשימה קהילתית של הרחבות נטושות</a>. כאשר הרחבה מותקנת מופיעה ברשימה, היא תסומן בלוח הניהול.",
                 "abandoned_extensions_sync_button": "",
                 "abandoned_extensions_sync_success": "",
                 "abandoned_extensions_sync_error": "",
