@@ -50,7 +50,7 @@
                 "cannot_reply_text": "Dieser Benutzer kann nicht antworten",
                 "controls": {
                     "details_button": "Details",
-                    "add_members_button": "",
+                    "add_members_button": "Mitglieder hinzufügen",
                     "leave_button": "Unterhaltung verlassen",
                     "rename_button": "Unterhaltung umbenennen"
                 },
@@ -59,8 +59,8 @@
                     "created_at": "Erstellungsdatum",
                     "recipients": "Teilnehmer",
                     "title": "Konversationsdetails",
-                    "add_members_button": "",
-                    "remove_button": "",
+                    "add_members_button": "Mitglieder oder Gruppen hinzufügen",
+                    "remove_button": "{name} entfernen",
                     "remove_confirmation": ""
                 },
                 "leave_confirmation": "Diese Unterhaltung verlassen? Dann wirst du sie nicht mehr sehen und auch nicht mehr über neue Nachrichten darin benachrichtigt. Was du geschrieben hast, bleibt für die anderen sichtbar.",
@@ -103,10 +103,10 @@
                     "name_removed_text": "{username} hat den Namen der Unterhaltung entfernt",
                     "renamed_text": "{username} hat die Unterhaltung „{name}“ benannt",
                     "user_left_text": "{username} hat die Unterhaltung verlassen",
-                    "users_added_text": "",
-                    "users_removed_text": "",
-                    "groups_added_text": "",
-                    "groups_removed_text": ""
+                    "users_added_text": "{username} hat {users} hinzugefügt",
+                    "users_removed_text": "{username} hat {users} entfernt",
+                    "groups_added_text": "{username} hat {groups} hinzugefügt",
+                    "groups_removed_text": "{username} hat {groups} entfernt"
                 },
                 "title": "Nachrichten"
             },
