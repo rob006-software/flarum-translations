@@ -35,7 +35,7 @@
             },
             "nav": {
                 "gdpr_button": "GDPR-i integreerimised",
-                "gdpr_title": ""
+                "gdpr_title": "=> flarum-gdpr.admin.gdpr_page.description"
             },
             "permissions": {
                 "process_erasure": "Protsessi kustutamise nõuded",
@@ -64,16 +64,16 @@
                 "columns": {
                     "user_actions": {
                         "data_export": {
-                            "button": "",
-                            "tooltip": ""
+                            "button": "Ekspordi",
+                            "tooltip": "Ekspordi kasutaja {username} andmed"
                         }
                     }
                 }
             },
             "sections": {
                 "anonymization": {
-                    "description": "",
-                    "label": ""
+                    "description": "Kuidas anonümiseeritud kasutajaid nimetatakse pärast nende andmete kustutamist.",
+                    "label": "Anonümiseerimine"
                 },
                 "erasure": {
                     "description": "",
@@ -81,7 +81,7 @@
                 },
                 "overview": {
                     "description": "",
-                    "label": ""
+                    "label": "Andmete ülevaade"
                 }
             }
         },
@@ -206,9 +206,9 @@
         },
         "views": {
             "confirm_erasure": {
-                "title": "",
+                "title": "Kinnita konto kustutamine",
                 "text": "",
-                "submit_button": ""
+                "submit_button": "Kinnita kustutamine"
             }
         }
     },
@@ -220,8 +220,8 @@
                     "gdpr_erasure_confirmed": "",
                     "gdpr_erasure_cancelled": "",
                     "gdpr_anonymized": "",
-                    "gdpr_deleted": "",
-                    "gdpr_exported": ""
+                    "gdpr_deleted": "Kustutati {username} andmed",
+                    "gdpr_exported": "Eksporditi {username} andmed"
                 }
             }
         }
