@@ -9,12 +9,12 @@ are fully in sync and are not listed here.
 | --- | --- | --- | --- |
 | [Chinese (Traditional)](zh_Hant.md) (`zh_Hant`) | 3 | 0 | 1 |
 | [Czech](cs.md) (`cs`) | 37 | 128 | 15 |
-| [Estonian](et.md) (`et`) | 6 | 483 | 41 |
+| [Estonian](et.md) (`et`) | 5 | 605 | 43 |
 | [German](de.md) (`de`) | 4 | 7 | 4 |
 | [German (formal)](de@formal.md) (`de@formal`) | 3 | 7 | 3 |
 | [Japanese](ja.md) (`ja`) | 20 | 0 | 1 |
 | [Persian](fa.md) (`fa`) | 0 | 4 | 1 |
 | [Polish](pl.md) (`pl`) | 1 | 0 | 1 |
-| [Spanish](es.md) (`es`) | 3 | 0 | 1 |
-| [Spanish (formal)](es@formal.md) (`es@formal`) | 3 | 0 | 1 |
+| [Spanish](es.md) (`es`) | 3 | 8 | 2 |
+| [Spanish (formal)](es@formal.md) (`es@formal`) | 3 | 8 | 2 |
 | [Ukrainian](uk.md) (`uk`) | 42 | 14 | 7 |

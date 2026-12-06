@@ -2,8 +2,8 @@
 
 Translations for Estonian (`et`) are inherited from Flarum 1.x, but they can be adjusted
 independently after inheritance. This page lists all strings which have the same source string on both
-sides, but do not match between them: **6** are translated differently and **483** are
-translated only in `et`. Altogether they cover **41** components.
+sides, but do not match between them: **5** are translated differently and **605** are
+translated only in `et`. Altogether they cover **43** components.
 
 <!-- {% raw %} -->
 
@@ -15,10 +15,11 @@ translated only in `et`. Altogether they cover **41** components.
 | `el-choco-admin-console` | 0 | [1](#el-choco-admin-console-missing) |
 | `ernestdefoe-aurora` | 0 | [20](#ernestdefoe-aurora-missing) |
 | `ffans-threadmarks` | 0 | [19](#ffans-threadmarks-missing) |
+| `flarum-audit` | 0 | [24](#flarum-audit-missing) |
 | `fof-badges` | 0 | [155](#fof-badges-missing) |
+| `fof-best-answer` | 0 | [9](#fof-best-answer-missing) |
 | `fof-bookmarks` | 0 | [6](#fof-bookmarks-missing) |
 | `fof-categories` | 0 | [1](#fof-categories-missing) |
-| `fof-filter` | [1](#fof-filter) | 0 |
 | `fof-follow-tags` | 0 | [7](#fof-follow-tags-missing) |
 | `fof-horizon` | 0 | [5](#fof-horizon-missing) |
 | `fof-mailing` | 0 | [2](#fof-mailing-missing) |
@@ -35,9 +36,10 @@ translated only in `et`. Altogether they cover **41** components.
 | `huoxin-money-with-history` | 0 | [1](#huoxin-money-with-history-missing) |
 | `huseyinfiliz-diff` | 0 | [12](#huseyinfiliz-diff-missing) |
 | `huseyinfiliz-sticky-title` | 0 | [1](#huseyinfiliz-sticky-title-missing) |
+| `linkrobins-birdseye` | 0 | [49](#linkrobins-birdseye-missing) |
 | `michaelbelgium-ai-autoreply` | 0 | [1](#michaelbelgium-ai-autoreply-missing) |
 | `peopleinside-fla-powcaptcha` | 0 | [1](#peopleinside-fla-powcaptcha-missing) |
-| `pianotell-flamoji` | 0 | [22](#pianotell-flamoji-missing) |
+| `pianotell-flamoji` | 0 | [62](#pianotell-flamoji-missing) |
 | `prm-forum-activity` | 0 | [1](#prm-forum-activity-missing) |
 | `prm-hero-image` | [1](#prm-hero-image) | 0 |
 | `prm-messages` | 0 | [3](#prm-messages-missing) |
@@ -58,34 +60,6 @@ translated only in `et`. Altogether they cover **41** components.
 ## Different translations
 
 Each entry contains the English source string, followed by a diff between the translation from Flarum 1.x (`-` line) and the translation from `et` (`+` line). Changed words are additionally marked as <del>removed</del> and <ins>added</ins> below the diff.
-
-
-### `fof-filter`
-
-#### [`fof-filter.admin.email.default_text`](https://weblate.rob006.net/translate/flarum2/fof-filter/et/?q=context%3A%3D%22fof-filter.admin.email.default_text%22)
-
-> %USERNAME%,
->
-> Thank you for posting! Unfortunately, your post was removed because it contained something we don't want to see on our forums.
->
-> If you believe this was an error, you are in luck, each removed post is reviewed by our moderators. If they find that this was wrongfully removed, they will restore it.
->
-> Thank you for your understanding.
->
-
-```diff
- %USERNAME%,
-
- Aitäh, et postitasid foorumisse! Kahjuks sinu positus kustutati, kuna see sisaldas midagi, mida me oma foorumis näha ei soovi.
-
- Kui arvad, et tegu on veaga, siis ära muretse. Iga eemaldatud positus vaadatakse moderaatori poolt üle. Kui nad jõuavad järeldusele, et posituse eemaldamine oli viga, siis sinu teema taastatakse foorumis.
--                
-
- Aitäh mõistmise eest.
-
-```
-
-%USERNAME%,<br /><br />Aitäh, et postitasid foorumisse! Kahjuks sinu positus kustutati, kuna see sisaldas midagi, mida me oma foorumis näha ei soovi.<br /><br />Kui arvad, et tegu on veaga, siis ära muretse. Iga eemaldatud positus vaadatakse moderaatori poolt üle. Kui nad jõuavad järeldusele, et posituse eemaldamine oli viga, siis sinu teema taastatakse foorumis.<del><br />                <br /><br /></del><ins><br /><br /></ins>Aitäh mõistmise eest.<br />
 
 
 ### `fof-user-bio`
@@ -487,6 +461,201 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 
 ```diff
 +=> ffans-threadmarks.ref.key
+```
+
+
+### `flarum-audit` (missing)
+
+#### [`flarum-audit.admin.limitedSettings.title`](https://weblate.rob006.net/translate/flarum2/flarum-audit/et/?q=context%3A%3D%22flarum-audit.admin.limitedSettings.title%22)
+
+> Limited access settings
+
+```diff
++Piiratud ligipääsuseaded
+```
+
+#### [`flarum-audit.forum.modal.all-title`](https://weblate.rob006.net/translate/flarum2/flarum-audit/et/?q=context%3A%3D%22flarum-audit.forum.modal.all-title%22)
+
+> Audit Log
+
+```diff
++Auditi logi
+```
+
+#### [`flarum-audit.forum.modal.user-title`](https://weblate.rob006.net/translate/flarum2/flarum-audit/et/?q=context%3A%3D%22flarum-audit.forum.modal.user-title%22)
+
+> User Audit Log
+
+```diff
++Kasutaja auditi logi
+```
+
+#### [`flarum-audit.lib.browser.client.access_token`](https://weblate.rob006.net/translate/flarum2/flarum-audit/et/?q=context%3A%3D%22flarum-audit.lib.browser.client.access_token%22)
+
+> Access token
+
+```diff
++Ligipääsu kontrollkood
+```
+
+#### [`flarum-audit.lib.browser.controls.filterClient`](https://weblate.rob006.net/translate/flarum2/flarum-audit/et/?q=context%3A%3D%22flarum-audit.lib.browser.controls.filterClient%22)
+
+> Show logs by this client type
+
+```diff
++Näita selle kliendi liigi logisid
+```
+
+#### [`flarum-audit.lib.browser.controls.filterIp`](https://weblate.rob006.net/translate/flarum2/flarum-audit/et/?q=context%3A%3D%22flarum-audit.lib.browser.controls.filterIp%22)
+
+> Show logs by this IP
+
+```diff
++Näita selle IP logisid
+```
+
+#### [`flarum-audit.lib.browser.controls.hideRaw`](https://weblate.rob006.net/translate/flarum2/flarum-audit/et/?q=context%3A%3D%22flarum-audit.lib.browser.controls.hideRaw%22)
+
+> Hide raw log
+
+```diff
++Peida toorlogi
+```
+
+#### [`flarum-audit.lib.browser.controls.showRaw`](https://weblate.rob006.net/translate/flarum2/flarum-audit/et/?q=context%3A%3D%22flarum-audit.lib.browser.controls.showRaw%22)
+
+> Show raw log
+
+```diff
++Näita toorlogi
+```
+
+#### [`flarum-audit.lib.browser.deletedResource.discussion`](https://weblate.rob006.net/translate/flarum2/flarum-audit/et/?q=context%3A%3D%22flarum-audit.lib.browser.deletedResource.discussion%22)
+
+> Discussion #{id}
+
+```diff
++Vestlus {id}
+```
+
+#### [`flarum-audit.lib.browser.deletedResource.group`](https://weblate.rob006.net/translate/flarum2/flarum-audit/et/?q=context%3A%3D%22flarum-audit.lib.browser.deletedResource.group%22)
+
+> Group #{id}
+
+```diff
++Grupp {id}
+```
+
+#### [`flarum-audit.lib.browser.deletedResource.post`](https://weblate.rob006.net/translate/flarum2/flarum-audit/et/?q=context%3A%3D%22flarum-audit.lib.browser.deletedResource.post%22)
+
+> Post #{id}
+
+```diff
++Postitus {id}
+```
+
+#### [`flarum-audit.lib.browser.discussion.deleted`](https://weblate.rob006.net/translate/flarum2/flarum-audit/et/?q=context%3A%3D%22flarum-audit.lib.browser.discussion.deleted%22)
+
+> Deleted discussion {discussion}
+
+```diff
++Kustutatud vestlused {discussion}
+```
+
+#### [`flarum-audit.lib.browser.discussion.hidden`](https://weblate.rob006.net/translate/flarum2/flarum-audit/et/?q=context%3A%3D%22flarum-audit.lib.browser.discussion.hidden%22)
+
+> Hid discussion {discussion}
+
+```diff
++Peida vestlus {discussion}
+```
+
+#### [`flarum-audit.lib.browser.discussion.restored`](https://weblate.rob006.net/translate/flarum2/flarum-audit/et/?q=context%3A%3D%22flarum-audit.lib.browser.discussion.restored%22)
+
+> Restored discussion {discussion}
+
+```diff
++Vestlus {discussion} taastati
+```
+
+#### [`flarum-audit.lib.browser.empty`](https://weblate.rob006.net/translate/flarum2/flarum-audit/et/?q=context%3A%3D%22flarum-audit.lib.browser.empty%22)
+
+> No results
+
+```diff
++Tulemusi pole
+```
+
+#### [`flarum-audit.lib.browser.extension.disabled`](https://weblate.rob006.net/translate/flarum2/flarum-audit/et/?q=context%3A%3D%22flarum-audit.lib.browser.extension.disabled%22)
+
+> Disabled extension {package}
+
+```diff
++Lisaprogrammi {package} lülitati välja
+```
+
+#### [`flarum-audit.lib.browser.extension.enabled`](https://weblate.rob006.net/translate/flarum2/flarum-audit/et/?q=context%3A%3D%22flarum-audit.lib.browser.extension.enabled%22)
+
+> Enabled extension {package}
+
+```diff
++Lisaprogramm {package} lülitati sisse
+```
+
+#### [`flarum-audit.lib.browser.filterPlaceholder`](https://weblate.rob006.net/translate/flarum2/flarum-audit/et/?q=context%3A%3D%22flarum-audit.lib.browser.filterPlaceholder%22)
+
+> Filter logs
+
+```diff
++Filtreeri logi
+```
+
+#### [`flarum-audit.lib.browser.filters.user`](https://weblate.rob006.net/translate/flarum2/flarum-audit/et/?q=context%3A%3D%22flarum-audit.lib.browser.filters.user%22)
+
+> The user the action affected, by username.
+
+```diff
++Kasutaja, keda toiming mõjutas, kasutajanime järgi.
+```
+
+#### [`flarum-audit.lib.browser.setting_changed`](https://weblate.rob006.net/translate/flarum2/flarum-audit/et/?q=context%3A%3D%22flarum-audit.lib.browser.setting_changed%22)
+
+> Edited setting {key}
+
+```diff
++Muudeti sätet {key}
+```
+
+#### [`flarum-audit.lib.browser.user.avatar_removed`](https://weblate.rob006.net/translate/flarum2/flarum-audit/et/?q=context%3A%3D%22flarum-audit.lib.browser.user.avatar_removed%22)
+
+> Removed {username}'s avatar
+
+```diff
++Kasutaja {username} avatar eemaldati
+```
+
+#### [`flarum-audit.lib.browser.user.created`](https://weblate.rob006.net/translate/flarum2/flarum-audit/et/?q=context%3A%3D%22flarum-audit.lib.browser.user.created%22)
+
+> Created {username}'s account
+
+```diff
++Loodi kasutaja {username} konto
+```
+
+#### [`flarum-audit.lib.browser.user.deleted`](https://weblate.rob006.net/translate/flarum2/flarum-audit/et/?q=context%3A%3D%22flarum-audit.lib.browser.user.deleted%22)
+
+> Deleted {username}
+
+```diff
++Kustutati {username}
+```
+
+#### [`flarum-audit.lib.browser.user.password_changed`](https://weblate.rob006.net/translate/flarum2/flarum-audit/et/?q=context%3A%3D%22flarum-audit.lib.browser.user.password_changed%22)
+
+> Changed {username}'s password
+
+```diff
++Muutis kasutaja {username} parooli
 ```
 
 
@@ -1730,6 +1899,83 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 
 ```diff
 +Ebatavaline
+```
+
+
+### `fof-best-answer` (missing)
+
+#### [`flarum-audit.lib.browser.discussion.best_answer_set`](https://weblate.rob006.net/translate/flarum2/fof-best-answer/et/?q=context%3A%3D%22flarum-audit.lib.browser.discussion.best_answer_set%22)
+
+> Set {post} as best answer in {discussion}
+
+```diff
++Määra postitus {post} parimaks vestuseks vestluses {discussion}
+```
+
+#### [`flarum-audit.lib.browser.discussion.best_answer_unset`](https://weblate.rob006.net/translate/flarum2/fof-best-answer/et/?q=context%3A%3D%22flarum-audit.lib.browser.discussion.best_answer_unset%22)
+
+> Unset best answer for {post} in {discussion}
+
+```diff
++Võta ära parima vastuse märge postituselt {post} vestluses {discussion}
+```
+
+#### [`fof-best-answer.admin.permissions.allow_select_own_post`](https://weblate.rob006.net/translate/flarum2/fof-best-answer/et/?q=context%3A%3D%22fof-best-answer.admin.permissions.allow_select_own_post%22)
+
+> Select own post as Best Answer
+
+```diff
++Oma postituse valimine parimaks vastuseks
+```
+
+#### [`fof-best-answer.admin.settings.discussion_sidebar_jump_button`](https://weblate.rob006.net/translate/flarum2/fof-best-answer/et/?q=context%3A%3D%22fof-best-answer.admin.settings.discussion_sidebar_jump_button%22)
+
+> Display jump to Best Answer button in discussion sidebar
+
+```diff
++Näita hüpet parima vastuse nupule vestluse külgribal
+```
+
+#### [`fof-best-answer.admin.settings.discussion_sidebar_jump_button_help`](https://weblate.rob006.net/translate/flarum2/fof-best-answer/et/?q=context%3A%3D%22fof-best-answer.admin.settings.discussion_sidebar_jump_button_help%22)
+
+> Adds a button to the discussion sidebar which jumps to the Best Answer in the stream of posts.
+
+```diff
++Lisab arutelu külgribale nupu, mis hüppab postituste voos otse parima vastuse juurde.
+```
+
+#### [`fof-best-answer.admin.settings.select_best_answer_tags_help`](https://weblate.rob006.net/translate/flarum2/fof-best-answer/et/?q=context%3A%3D%22fof-best-answer.admin.settings.select_best_answer_tags_help%22)
+
+> Select which tags, if any, to add to discussions when a Best Answer is set. Only secondary tags are allowed. These tags will be removed if the Best Answer is removed.
+
+```diff
++Valib, millised sildid (kui üldse) lisatakse vestlusele, kui parim vastus on määratud. Lubatud on ainult teisejärgulised sildid. Need sildid eemaldatakse, kui parim vastus eemaldatakse.
+```
+
+#### [`fof-best-answer.admin.settings.show_filter_help`](https://weblate.rob006.net/translate/flarum2/fof-best-answer/et/?q=context%3A%3D%22fof-best-answer.admin.settings.show_filter_help%22)
+
+> For tags which have Best Answers enabled, choose to display solved/unsolved filter option in the discussion list
+
+```diff
++Siltidel, millel on parima vastuse määramine sisse lülitatud saad valida, kas vestluste nimekirjas näidatakse lahendatud/lahendamata filtri valikut
+```
+
+#### [`fof-best-answer.admin.settings.show_max_lines_help`](https://weblate.rob006.net/translate/flarum2/fof-best-answer/et/?q=context%3A%3D%22fof-best-answer.admin.settings.show_max_lines_help%22)
+
+> Set to 0 to disable. If a post is longer than the configured amount of lines, it will be truncated in the post preview with a fade out effect.
+
+```diff
++Sisesta 0 et välja lülitada. Kui postitus on pikem, kui määratud ridade arv, siis see lõigatakse postituse eelvaates sujuva üleminekuefektiga ära.
+```
+
+#### [`fof-best-answer.admin.settings.tags_info`](https://weblate.rob006.net/translate/flarum2/fof-best-answer/et/?q=context%3A%3D%22fof-best-answer.admin.settings.tags_info%22)
+
+> When a tag is Best Answer enabled, assign permissions to each user group that may set answers (own discussion, any discussion). Permissions may be assigned globally (for any Best Answer anabled tag), or on a per tag basis.
+>
+
+```diff
++Kui sildil on parima vastuse funktsioon lubatud, määra õigused igale kasutajarühmale, kes võib vastuseid määrata (oma vestluses, mis tahes vestluses). Õigusi saab määrata üldiselt (kõigile parima vastuse funktsiooniga siltidele) või iga sildi jaoks eraldi.
++
 ```
 
 
@@ -3416,6 +3662,401 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 ```
 
 
+### `linkrobins-birdseye` (missing)
+
+#### [`linkrobins-birdseye.admin.permissions.view_stats_label`](https://weblate.rob006.net/translate/flarum2/linkrobins-birdseye/et/?q=context%3A%3D%22linkrobins-birdseye.admin.permissions.view_stats_label%22)
+
+> View forum analytics
+
+```diff
++Vaata foorumi statistikat
+```
+
+#### [`linkrobins-birdseye.admin.settings.collect_label`](https://weblate.rob006.net/translate/flarum2/linkrobins-birdseye/et/?q=context%3A%3D%22linkrobins-birdseye.admin.settings.collect_label%22)
+
+> Collect analytics
+
+```diff
++Kogu statistikat
+```
+
+#### [`linkrobins-birdseye.email.digest.heading`](https://weblate.rob006.net/translate/flarum2/linkrobins-birdseye/et/?q=context%3A%3D%22linkrobins-birdseye.email.digest.heading%22)
+
+> {forum} — week of {start}–{end}
+
+```diff
++{forum} — nädal {start}–{end}
+```
+
+#### [`linkrobins-birdseye.email.digest.pageviews_line`](https://weblate.rob006.net/translate/flarum2/linkrobins-birdseye/et/?q=context%3A%3D%22linkrobins-birdseye.email.digest.pageviews_line%22)
+
+> Pageviews: {count} ({change})
+
+```diff
++Leheküljevaatamisi: {count} ({change})
+```
+
+#### [`linkrobins-birdseye.email.digest.posts_line`](https://weblate.rob006.net/translate/flarum2/linkrobins-birdseye/et/?q=context%3A%3D%22linkrobins-birdseye.email.digest.posts_line%22)
+
+> Posts: {count} ({change})
+
+```diff
++Postitusi: {count} ({change})
+```
+
+#### [`linkrobins-birdseye.email.digest.subject`](https://weblate.rob006.net/translate/flarum2/linkrobins-birdseye/et/?q=context%3A%3D%22linkrobins-birdseye.email.digest.subject%22)
+
+> {forum} last week: {visitors} visitors
+
+```diff
++{forum} eelmine nädal: {visitors} visitors
+```
+
+#### [`linkrobins-birdseye.email.digest.visitors_line`](https://weblate.rob006.net/translate/flarum2/linkrobins-birdseye/et/?q=context%3A%3D%22linkrobins-birdseye.email.digest.visitors_line%22)
+
+> Visitors: {count} ({change})
+
+```diff
++Külastajaid: {count} ({change})
+```
+
+#### [`linkrobins-birdseye.forum.session_menu.analytics_button`](https://weblate.rob006.net/translate/flarum2/linkrobins-birdseye/et/?q=context%3A%3D%22linkrobins-birdseye.forum.session_menu.analytics_button%22)
+
+> Analytics
+
+```diff
++Analüüs
+```
+
+#### [`linkrobins-birdseye.lib.dashboard.avg_visit`](https://weblate.rob006.net/translate/flarum2/linkrobins-birdseye/et/?q=context%3A%3D%22linkrobins-birdseye.lib.dashboard.avg_visit%22)
+
+> Avg. visit
+
+```diff
++Keskm. külastusi
+```
+
+#### [`linkrobins-birdseye.lib.dashboard.col_label`](https://weblate.rob006.net/translate/flarum2/linkrobins-birdseye/et/?q=context%3A%3D%22linkrobins-birdseye.lib.dashboard.col_label%22)
+
+> Label
+
+```diff
++Silt
+```
+
+#### [`linkrobins-birdseye.lib.dashboard.col_members`](https://weblate.rob006.net/translate/flarum2/linkrobins-birdseye/et/?q=context%3A%3D%22linkrobins-birdseye.lib.dashboard.col_members%22)
+
+> New members
+
+```diff
++Uusi liikmeid
+```
+
+#### [`linkrobins-birdseye.lib.dashboard.col_searches`](https://weblate.rob006.net/translate/flarum2/linkrobins-birdseye/et/?q=context%3A%3D%22linkrobins-birdseye.lib.dashboard.col_searches%22)
+
+> Searches
+
+```diff
++Otsinguid
+```
+
+#### [`linkrobins-birdseye.lib.dashboard.col_section`](https://weblate.rob006.net/translate/flarum2/linkrobins-birdseye/et/?q=context%3A%3D%22linkrobins-birdseye.lib.dashboard.col_section%22)
+
+> Section
+
+```diff
++Sektsioon
+```
+
+#### [`linkrobins-birdseye.lib.dashboard.col_value`](https://weblate.rob006.net/translate/flarum2/linkrobins-birdseye/et/?q=context%3A%3D%22linkrobins-birdseye.lib.dashboard.col_value%22)
+
+> Value
+
+```diff
++Väärtus
+```
+
+#### [`linkrobins-birdseye.lib.dashboard.col_views`](https://weblate.rob006.net/translate/flarum2/linkrobins-birdseye/et/?q=context%3A%3D%22linkrobins-birdseye.lib.dashboard.col_views%22)
+
+> Views
+
+```diff
++Vaatamisi
+```
+
+#### [`linkrobins-birdseye.lib.dashboard.col_visitors`](https://weblate.rob006.net/translate/flarum2/linkrobins-birdseye/et/?q=context%3A%3D%22linkrobins-birdseye.lib.dashboard.col_visitors%22)
+
+> Visitors
+
+```diff
++Külastajaid
+```
+
+#### [`linkrobins-birdseye.lib.dashboard.countries`](https://weblate.rob006.net/translate/flarum2/linkrobins-birdseye/et/?q=context%3A%3D%22linkrobins-birdseye.lib.dashboard.countries%22)
+
+> Countries
+
+```diff
++Riigid
+```
+
+#### [`linkrobins-birdseye.lib.dashboard.devices`](https://weblate.rob006.net/translate/flarum2/linkrobins-birdseye/et/?q=context%3A%3D%22linkrobins-birdseye.lib.dashboard.devices%22)
+
+> Devices
+
+```diff
++Seadmed
+```
+
+#### [`linkrobins-birdseye.lib.dashboard.direct`](https://weblate.rob006.net/translate/flarum2/linkrobins-birdseye/et/?q=context%3A%3D%22linkrobins-birdseye.lib.dashboard.direct%22)
+
+> Direct / unknown
+
+```diff
++Otsene/ teadmata
+```
+
+#### [`linkrobins-birdseye.lib.dashboard.export`](https://weblate.rob006.net/translate/flarum2/linkrobins-birdseye/et/?q=context%3A%3D%22linkrobins-birdseye.lib.dashboard.export%22)
+
+> Export as CSV
+
+```diff
++Ekspordi CSV-na
+```
+
+#### [`linkrobins-birdseye.lib.dashboard.export_all`](https://weblate.rob006.net/translate/flarum2/linkrobins-birdseye/et/?q=context%3A%3D%22linkrobins-birdseye.lib.dashboard.export_all%22)
+
+> Export CSV
+
+```diff
++Ekspordi CSV
+```
+
+#### [`linkrobins-birdseye.lib.dashboard.map_collapse`](https://weblate.rob006.net/translate/flarum2/linkrobins-birdseye/et/?q=context%3A%3D%22linkrobins-birdseye.lib.dashboard.map_collapse%22)
+
+> Exit full screen
+
+```diff
++Välju täisekraanilt
+```
+
+#### [`linkrobins-birdseye.lib.dashboard.map_expand`](https://weblate.rob006.net/translate/flarum2/linkrobins-birdseye/et/?q=context%3A%3D%22linkrobins-birdseye.lib.dashboard.map_expand%22)
+
+> Full screen
+
+```diff
++Täisekraan
+```
+
+#### [`linkrobins-birdseye.lib.dashboard.members_word`](https://weblate.rob006.net/translate/flarum2/linkrobins-birdseye/et/?q=context%3A%3D%22linkrobins-birdseye.lib.dashboard.members_word%22)
+
+> members
+
+```diff
++liiget
+```
+
+#### [`linkrobins-birdseye.lib.dashboard.new_members`](https://weblate.rob006.net/translate/flarum2/linkrobins-birdseye/et/?q=context%3A%3D%22linkrobins-birdseye.lib.dashboard.new_members%22)
+
+> New members
+
+```diff
++Uusi liikmeid
+```
+
+#### [`linkrobins-birdseye.lib.dashboard.no_data`](https://weblate.rob006.net/translate/flarum2/linkrobins-birdseye/et/?q=context%3A%3D%22linkrobins-birdseye.lib.dashboard.no_data%22)
+
+> No data yet.
+
+```diff
++Andmeid pole veel.
+```
+
+#### [`linkrobins-birdseye.lib.dashboard.no_visitors`](https://weblate.rob006.net/translate/flarum2/linkrobins-birdseye/et/?q=context%3A%3D%22linkrobins-birdseye.lib.dashboard.no_visitors%22)
+
+> No visitors
+
+```diff
++Külastajaid pole
+```
+
+#### [`linkrobins-birdseye.lib.dashboard.other`](https://weblate.rob006.net/translate/flarum2/linkrobins-birdseye/et/?q=context%3A%3D%22linkrobins-birdseye.lib.dashboard.other%22)
+
+> Other
+
+```diff
++Muu
+```
+
+#### [`linkrobins-birdseye.lib.dashboard.pageviews`](https://weblate.rob006.net/translate/flarum2/linkrobins-birdseye/et/?q=context%3A%3D%22linkrobins-birdseye.lib.dashboard.pageviews%22)
+
+> Pageviews
+
+```diff
++Lehevaatamisi
+```
+
+#### [`linkrobins-birdseye.lib.dashboard.posts`](https://weblate.rob006.net/translate/flarum2/linkrobins-birdseye/et/?q=context%3A%3D%22linkrobins-birdseye.lib.dashboard.posts%22)
+
+> Posts
+
+```diff
++Postitusi
+```
+
+#### [`linkrobins-birdseye.lib.dashboard.range_30d`](https://weblate.rob006.net/translate/flarum2/linkrobins-birdseye/et/?q=context%3A%3D%22linkrobins-birdseye.lib.dashboard.range_30d%22)
+
+> 30 days
+
+```diff
++30 päeva
+```
+
+#### [`linkrobins-birdseye.lib.dashboard.range_7d`](https://weblate.rob006.net/translate/flarum2/linkrobins-birdseye/et/?q=context%3A%3D%22linkrobins-birdseye.lib.dashboard.range_7d%22)
+
+> 7 days
+
+```diff
++7 päeva
+```
+
+#### [`linkrobins-birdseye.lib.dashboard.searches`](https://weblate.rob006.net/translate/flarum2/linkrobins-birdseye/et/?q=context%3A%3D%22linkrobins-birdseye.lib.dashboard.searches%22)
+
+> Searches
+
+```diff
++Otsingud
+```
+
+#### [`linkrobins-birdseye.lib.dashboard.searches_word`](https://weblate.rob006.net/translate/flarum2/linkrobins-birdseye/et/?q=context%3A%3D%22linkrobins-birdseye.lib.dashboard.searches_word%22)
+
+> searches
+
+```diff
++otsingut
+```
+
+#### [`linkrobins-birdseye.lib.dashboard.signups`](https://weblate.rob006.net/translate/flarum2/linkrobins-birdseye/et/?q=context%3A%3D%22linkrobins-birdseye.lib.dashboard.signups%22)
+
+> Signups
+
+```diff
++Liitumisi
+```
+
+#### [`linkrobins-birdseye.lib.dashboard.sources`](https://weblate.rob006.net/translate/flarum2/linkrobins-birdseye/et/?q=context%3A%3D%22linkrobins-birdseye.lib.dashboard.sources%22)
+
+> Sources
+
+```diff
++Allikad
+```
+
+#### [`linkrobins-birdseye.lib.dashboard.title`](https://weblate.rob006.net/translate/flarum2/linkrobins-birdseye/et/?q=context%3A%3D%22linkrobins-birdseye.lib.dashboard.title%22)
+
+> Analytics
+
+```diff
++Analüüs
+```
+
+#### [`linkrobins-birdseye.lib.dashboard.today`](https://weblate.rob006.net/translate/flarum2/linkrobins-birdseye/et/?q=context%3A%3D%22linkrobins-birdseye.lib.dashboard.today%22)
+
+> Today so far
+
+```diff
++Täna siiani
+```
+
+#### [`linkrobins-birdseye.lib.dashboard.totals`](https://weblate.rob006.net/translate/flarum2/linkrobins-birdseye/et/?q=context%3A%3D%22linkrobins-birdseye.lib.dashboard.totals%22)
+
+> Totals
+
+```diff
++Kokku
+```
+
+#### [`linkrobins-birdseye.lib.dashboard.unknown`](https://weblate.rob006.net/translate/flarum2/linkrobins-birdseye/et/?q=context%3A%3D%22linkrobins-birdseye.lib.dashboard.unknown%22)
+
+> Unknown
+
+```diff
++Teadmata
+```
+
+#### [`linkrobins-birdseye.lib.dashboard.view_bars`](https://weblate.rob006.net/translate/flarum2/linkrobins-birdseye/et/?q=context%3A%3D%22linkrobins-birdseye.lib.dashboard.view_bars%22)
+
+> Bars
+
+```diff
++Ribad
+```
+
+#### [`linkrobins-birdseye.lib.dashboard.view_pie`](https://weblate.rob006.net/translate/flarum2/linkrobins-birdseye/et/?q=context%3A%3D%22linkrobins-birdseye.lib.dashboard.view_pie%22)
+
+> Pie
+
+```diff
++Sektordiagramm
+```
+
+#### [`linkrobins-birdseye.lib.dashboard.views_word`](https://weblate.rob006.net/translate/flarum2/linkrobins-birdseye/et/?q=context%3A%3D%22linkrobins-birdseye.lib.dashboard.views_word%22)
+
+> views
+
+```diff
++vaatamist
+```
+
+#### [`linkrobins-birdseye.lib.dashboard.visitors`](https://weblate.rob006.net/translate/flarum2/linkrobins-birdseye/et/?q=context%3A%3D%22linkrobins-birdseye.lib.dashboard.visitors%22)
+
+> Visitors
+
+```diff
++Külastajaid
+```
+
+#### [`linkrobins-birdseye.lib.dashboard.visitors_per_day`](https://weblate.rob006.net/translate/flarum2/linkrobins-birdseye/et/?q=context%3A%3D%22linkrobins-birdseye.lib.dashboard.visitors_per_day%22)
+
+> Visitors per day
+
+```diff
++Külastajaid päevas
+```
+
+#### [`linkrobins-birdseye.lib.dashboard.visitors_word`](https://weblate.rob006.net/translate/flarum2/linkrobins-birdseye/et/?q=context%3A%3D%22linkrobins-birdseye.lib.dashboard.visitors_word%22)
+
+> visitors
+
+```diff
++külastajat
+```
+
+#### [`linkrobins-birdseye.lib.dashboard.world`](https://weblate.rob006.net/translate/flarum2/linkrobins-birdseye/et/?q=context%3A%3D%22linkrobins-birdseye.lib.dashboard.world%22)
+
+> World
+
+```diff
++Maailm
+```
+
+#### [`linkrobins-birdseye.lib.dashboard.zoom_in`](https://weblate.rob006.net/translate/flarum2/linkrobins-birdseye/et/?q=context%3A%3D%22linkrobins-birdseye.lib.dashboard.zoom_in%22)
+
+> Zoom in
+
+```diff
++Suumi sisse
+```
+
+#### [`linkrobins-birdseye.lib.dashboard.zoom_out`](https://weblate.rob006.net/translate/flarum2/linkrobins-birdseye/et/?q=context%3A%3D%22linkrobins-birdseye.lib.dashboard.zoom_out%22)
+
+> Zoom out
+
+```diff
++Suumi välja
+```
+
+
 ### `michaelbelgium-ai-autoreply` (missing)
 
 #### [`michaelbelgium-ai-autoreply.admin.settings.platform_label`](https://weblate.rob006.net/translate/flarum2/michaelbelgium-ai-autoreply/et/?q=context%3A%3D%22michaelbelgium-ai-autoreply.admin.settings.platform_label%22)
@@ -3440,6 +4081,46 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 
 ### `pianotell-flamoji` (missing)
 
+#### [`pianotell-flamoji.admin.custom_emojis_section.edit_emoji.category_label`](https://weblate.rob006.net/translate/flarum2/pianotell-flamoji/et/?q=context%3A%3D%22pianotell-flamoji.admin.custom_emojis_section.edit_emoji.category_label%22)
+
+> Category
+
+```diff
++Kategooria
+```
+
+#### [`pianotell-flamoji.admin.custom_emojis_section.edit_emoji.category_placeholder`](https://weblate.rob006.net/translate/flarum2/pianotell-flamoji/et/?q=context%3A%3D%22pianotell-flamoji.admin.custom_emojis_section.edit_emoji.category_placeholder%22)
+
+> e.g. Memes
+
+```diff
++nt. Meemid
+```
+
+#### [`pianotell-flamoji.admin.custom_emojis_section.edit_emoji.delete_emoji_button`](https://weblate.rob006.net/translate/flarum2/pianotell-flamoji/et/?q=context%3A%3D%22pianotell-flamoji.admin.custom_emojis_section.edit_emoji.delete_emoji_button%22)
+
+> Delete emoji
+
+```diff
++Kustuta emoji
+```
+
+#### [`pianotell-flamoji.admin.custom_emojis_section.edit_emoji.emoji_title_label`](https://weblate.rob006.net/translate/flarum2/pianotell-flamoji/et/?q=context%3A%3D%22pianotell-flamoji.admin.custom_emojis_section.edit_emoji.emoji_title_label%22)
+
+> Emoji Title
+
+```diff
++Emoji nimi
+```
+
+#### [`pianotell-flamoji.admin.custom_emojis_section.edit_emoji.modal_title`](https://weblate.rob006.net/translate/flarum2/pianotell-flamoji/et/?q=context%3A%3D%22pianotell-flamoji.admin.custom_emojis_section.edit_emoji.modal_title%22)
+
+> Add Emoji
+
+```diff
++Lisa Emoji
+```
+
 #### [`pianotell-flamoji.admin.custom_emojis_section.edit_emoji.saved_message`](https://weblate.rob006.net/translate/flarum2/pianotell-flamoji/et/?q=context%3A%3D%22pianotell-flamoji.admin.custom_emojis_section.edit_emoji.saved_message%22)
 
 > =&gt; core.admin.settings.saved\_message
@@ -3456,12 +4137,84 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 +=> core.ref.save_changes
 ```
 
+#### [`pianotell-flamoji.admin.custom_emojis_section.edit_emoji.text_to_replace_label`](https://weblate.rob006.net/translate/flarum2/pianotell-flamoji/et/?q=context%3A%3D%22pianotell-flamoji.admin.custom_emojis_section.edit_emoji.text_to_replace_label%22)
+
+> Shortcode
+
+```diff
++Lühikood
+```
+
 #### [`pianotell-flamoji.admin.custom_emojis_section.emoji_list.load_more_button`](https://weblate.rob006.net/translate/flarum2/pianotell-flamoji/et/?q=context%3A%3D%22pianotell-flamoji.admin.custom_emojis_section.emoji_list.load_more_button%22)
 
 > =&gt; core.forum.post\_stream.load\_more\_button
 
 ```diff
 +=> core.forum.post_stream.load_more_button
+```
+
+#### [`pianotell-flamoji.admin.custom_emojis_section.emoji_list.rename_cancel_button`](https://weblate.rob006.net/translate/flarum2/pianotell-flamoji/et/?q=context%3A%3D%22pianotell-flamoji.admin.custom_emojis_section.emoji_list.rename_cancel_button%22)
+
+> Cancel
+
+```diff
++Loobu
+```
+
+#### [`pianotell-flamoji.admin.custom_emojis_section.emoji_list.rename_save_button`](https://weblate.rob006.net/translate/flarum2/pianotell-flamoji/et/?q=context%3A%3D%22pianotell-flamoji.admin.custom_emojis_section.emoji_list.rename_save_button%22)
+
+> Save
+
+```diff
++Salvesta
+```
+
+#### [`pianotell-flamoji.admin.custom_emojis_section.emoji_list.uncategorized`](https://weblate.rob006.net/translate/flarum2/pianotell-flamoji/et/?q=context%3A%3D%22pianotell-flamoji.admin.custom_emojis_section.emoji_list.uncategorized%22)
+
+> Uncategorized
+
+```diff
++Liigitamata
+```
+
+#### [`pianotell-flamoji.admin.custom_emojis_section.export_json_button`](https://weblate.rob006.net/translate/flarum2/pianotell-flamoji/et/?q=context%3A%3D%22pianotell-flamoji.admin.custom_emojis_section.export_json_button%22)
+
+> Export JSON
+
+```diff
++Ekspordi JSON
+```
+
+#### [`pianotell-flamoji.admin.custom_emojis_section.heading_title`](https://weblate.rob006.net/translate/flarum2/pianotell-flamoji/et/?q=context%3A%3D%22pianotell-flamoji.admin.custom_emojis_section.heading_title%22)
+
+> Custom Emojis
+
+```diff
++Kohandatud emotikonid
+```
+
+#### [`pianotell-flamoji.admin.custom_emojis_section.import_json_button`](https://weblate.rob006.net/translate/flarum2/pianotell-flamoji/et/?q=context%3A%3D%22pianotell-flamoji.admin.custom_emojis_section.import_json_button%22)
+
+> Import JSON
+
+```diff
++Impordi JSON
+```
+
+#### [`pianotell-flamoji.admin.custom_emojis_section.upload_json_button`](https://weblate.rob006.net/translate/flarum2/pianotell-flamoji/et/?q=context%3A%3D%22pianotell-flamoji.admin.custom_emojis_section.upload_json_button%22)
+
+> Upload JSON
+
+```diff
++Laadi üles JSON
+```
+
+#### [`pianotell-flamoji.admin.settings.category_settings_heading`](https://weblate.rob006.net/translate/flarum2/pianotell-flamoji/et/?q=context%3A%3D%22pianotell-flamoji.admin.settings.category_settings_heading%22)
+
+> Category Settings
+
+```diff
++Kategooria seaded
 ```
 
 #### [`pianotell-flamoji.admin.settings.emoji_categories.activity`](https://weblate.rob006.net/translate/flarum2/pianotell-flamoji/et/?q=context%3A%3D%22pianotell-flamoji.admin.settings.emoji_categories.activity%22)
@@ -3534,6 +4287,78 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 
 ```diff
 +Emoji seaded
+```
+
+#### [`pianotell-flamoji.admin.settings.general_ui_settings_heading`](https://weblate.rob006.net/translate/flarum2/pianotell-flamoji/et/?q=context%3A%3D%22pianotell-flamoji.admin.settings.general_ui_settings_heading%22)
+
+> General UI Settings
+
+```diff
++Üldised kasutajaliidese seaded
+```
+
+#### [`pianotell-flamoji.admin.settings.picker_set_auto`](https://weblate.rob006.net/translate/flarum2/pianotell-flamoji/et/?q=context%3A%3D%22pianotell-flamoji.admin.settings.picker_set_auto%22)
+
+> Auto
+
+```diff
++Automaatne
+```
+
+#### [`pianotell-flamoji.admin.settings.picker_set_twemoji`](https://weblate.rob006.net/translate/flarum2/pianotell-flamoji/et/?q=context%3A%3D%22pianotell-flamoji.admin.settings.picker_set_twemoji%22)
+
+> Twemoji
+
+```diff
++Twemoji
+```
+
+#### [`pianotell-flamoji.admin.settings.show_preview_label`](https://weblate.rob006.net/translate/flarum2/pianotell-flamoji/et/?q=context%3A%3D%22pianotell-flamoji.admin.settings.show_preview_label%22)
+
+> Show preview section
+
+```diff
++Näita eelvaate osa
+```
+
+#### [`pianotell-flamoji.admin.settings.specify_categories_label`](https://weblate.rob006.net/translate/flarum2/pianotell-flamoji/et/?q=context%3A%3D%22pianotell-flamoji.admin.settings.specify_categories_label%22)
+
+> Specify categories
+
+```diff
++Määra kategooriad
+```
+
+#### [`pianotell-flamoji.forum.composer.emoji_tooltip`](https://weblate.rob006.net/translate/flarum2/pianotell-flamoji/et/?q=context%3A%3D%22pianotell-flamoji.forum.composer.emoji_tooltip%22)
+
+> Insert emoji
+
+```diff
++Sisesta emoji
+```
+
+#### [`pianotell-flamoji.forum.composer.picker_load_retry`](https://weblate.rob006.net/translate/flarum2/pianotell-flamoji/et/?q=context%3A%3D%22pianotell-flamoji.forum.composer.picker_load_retry%22)
+
+> Retry
+
+```diff
++Proovi uuesti
+```
+
+#### [`pianotell-flamoji.forum.composer.picker_loading`](https://weblate.rob006.net/translate/flarum2/pianotell-flamoji/et/?q=context%3A%3D%22pianotell-flamoji.forum.composer.picker_loading%22)
+
+> Loading emojis…
+
+```diff
++Emojide laadimine…
+```
+
+#### [`pianotell-flamoji.forum.emoji-mart.add_custom`](https://weblate.rob006.net/translate/flarum2/pianotell-flamoji/et/?q=context%3A%3D%22pianotell-flamoji.forum.emoji-mart.add_custom%22)
+
+> Add custom emoji
+
+```diff
++Lisa kohandatud emoji
 ```
 
 #### [`pianotell-flamoji.forum.emoji-mart.categories.activity`](https://weblate.rob006.net/translate/flarum2/pianotell-flamoji/et/?q=context%3A%3D%22pianotell-flamoji.forum.emoji-mart.categories.activity%22)
@@ -3614,6 +4439,142 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 
 ```diff
 +=> pianotell-flamoji.ref.emoji_categories.symbols
+```
+
+#### [`pianotell-flamoji.forum.emoji-mart.category_search`](https://weblate.rob006.net/translate/flarum2/pianotell-flamoji/et/?q=context%3A%3D%22pianotell-flamoji.forum.emoji-mart.category_search%22)
+
+> Search Results
+
+```diff
++Otsingutulemused
+```
+
+#### [`pianotell-flamoji.forum.emoji-mart.no_emojis_found_title`](https://weblate.rob006.net/translate/flarum2/pianotell-flamoji/et/?q=context%3A%3D%22pianotell-flamoji.forum.emoji-mart.no_emojis_found_title%22)
+
+> Oh no!
+
+```diff
++Ei ei!
+```
+
+#### [`pianotell-flamoji.forum.emoji-mart.pick`](https://weblate.rob006.net/translate/flarum2/pianotell-flamoji/et/?q=context%3A%3D%22pianotell-flamoji.forum.emoji-mart.pick%22)
+
+> Pick an emoji
+
+```diff
++Vali emoji
+```
+
+#### [`pianotell-flamoji.forum.emoji-mart.search_placeholder`](https://weblate.rob006.net/translate/flarum2/pianotell-flamoji/et/?q=context%3A%3D%22pianotell-flamoji.forum.emoji-mart.search_placeholder%22)
+
+> Search
+
+```diff
++Otsi
+```
+
+#### [`pianotell-flamoji.forum.emoji-mart.skin_tone_dark`](https://weblate.rob006.net/translate/flarum2/pianotell-flamoji/et/?q=context%3A%3D%22pianotell-flamoji.forum.emoji-mart.skin_tone_dark%22)
+
+> Dark
+
+```diff
++Tume
+```
+
+#### [`pianotell-flamoji.forum.emoji-mart.skin_tone_default`](https://weblate.rob006.net/translate/flarum2/pianotell-flamoji/et/?q=context%3A%3D%22pianotell-flamoji.forum.emoji-mart.skin_tone_default%22)
+
+> Default
+
+```diff
++Vaikimisi
+```
+
+#### [`pianotell-flamoji.forum.emoji-mart.skin_tone_light`](https://weblate.rob006.net/translate/flarum2/pianotell-flamoji/et/?q=context%3A%3D%22pianotell-flamoji.forum.emoji-mart.skin_tone_light%22)
+
+> Light
+
+```diff
++Hele
+```
+
+#### [`pianotell-flamoji.ref.emoji_categories.activity`](https://weblate.rob006.net/translate/flarum2/pianotell-flamoji/et/?q=context%3A%3D%22pianotell-flamoji.ref.emoji_categories.activity%22)
+
+> Activities
+
+```diff
++Tegevused
+```
+
+#### [`pianotell-flamoji.ref.emoji_categories.custom`](https://weblate.rob006.net/translate/flarum2/pianotell-flamoji/et/?q=context%3A%3D%22pianotell-flamoji.ref.emoji_categories.custom%22)
+
+> Custom
+
+```diff
++Kohandatud
+```
+
+#### [`pianotell-flamoji.ref.emoji_categories.flags`](https://weblate.rob006.net/translate/flarum2/pianotell-flamoji/et/?q=context%3A%3D%22pianotell-flamoji.ref.emoji_categories.flags%22)
+
+> Flags
+
+```diff
++Lipud
+```
+
+#### [`pianotell-flamoji.ref.emoji_categories.foods`](https://weblate.rob006.net/translate/flarum2/pianotell-flamoji/et/?q=context%3A%3D%22pianotell-flamoji.ref.emoji_categories.foods%22)
+
+> Food &amp; Drink
+
+```diff
++Toit ja jook
+```
+
+#### [`pianotell-flamoji.ref.emoji_categories.frequent`](https://weblate.rob006.net/translate/flarum2/pianotell-flamoji/et/?q=context%3A%3D%22pianotell-flamoji.ref.emoji_categories.frequent%22)
+
+> Frequently Used
+
+```diff
++Sageli kasutatud
+```
+
+#### [`pianotell-flamoji.ref.emoji_categories.nature`](https://weblate.rob006.net/translate/flarum2/pianotell-flamoji/et/?q=context%3A%3D%22pianotell-flamoji.ref.emoji_categories.nature%22)
+
+> Animals &amp; Nature
+
+```diff
++Loomad ja loodus
+```
+
+#### [`pianotell-flamoji.ref.emoji_categories.objects`](https://weblate.rob006.net/translate/flarum2/pianotell-flamoji/et/?q=context%3A%3D%22pianotell-flamoji.ref.emoji_categories.objects%22)
+
+> Objects
+
+```diff
++Objektid
+```
+
+#### [`pianotell-flamoji.ref.emoji_categories.people`](https://weblate.rob006.net/translate/flarum2/pianotell-flamoji/et/?q=context%3A%3D%22pianotell-flamoji.ref.emoji_categories.people%22)
+
+> Smileys &amp; People
+
+```diff
++Emotsioonid ja inimesed
+```
+
+#### [`pianotell-flamoji.ref.emoji_categories.places`](https://weblate.rob006.net/translate/flarum2/pianotell-flamoji/et/?q=context%3A%3D%22pianotell-flamoji.ref.emoji_categories.places%22)
+
+> Travel &amp; Places
+
+```diff
++Reisimine ja kohad
+```
+
+#### [`pianotell-flamoji.ref.emoji_categories.symbols`](https://weblate.rob006.net/translate/flarum2/pianotell-flamoji/et/?q=context%3A%3D%22pianotell-flamoji.ref.emoji_categories.symbols%22)
+
+> Symbols
+
+```diff
++Sümbolid
 ```
 
 
