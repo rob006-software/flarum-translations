@@ -3,9 +3,9 @@
         "forum": {
             "card": {
                 "started": "",
-                "views": "",
-                "minutes": "",
-                "hours": "",
+                "views": "{count, plural, one {# vaatamine} other {# vaatamist}}",
+                "minutes": "{count}m",
+                "hours": "{count}h",
                 "days": ""
             },
             "toggle": {
