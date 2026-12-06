@@ -461,20 +461,20 @@
                 "bounce_handling_text": "Lorsque votre fournisseur de messagerie signale qu'une adresse a fait l’objet d’un rejet définitif ou a été marquée comme indésirable, Flarum peut signaler l'utilisateur concerné et, si vous le souhaitez, cesser de lui envoyer des courriels, afin de protéger votre réputation d'expéditeur.",
                 "mail_mailgun_webhook_signing_key_label": "Clé de signature du Webhook",
                 "mail_mailgun_webhook_signing_key_help": "Clé de signature du webhook HTTP de Mailgun, utilisée pour vérifier les webhooks entrants relatifs aux rebonds et aux plaintes. Elle se trouve dans votre tableau de bord Mailgun, sous Paramètres → Webhooks. Elle est indispensable pour la gestion des rebonds.",
-                "mailgun_description": "",
+                "mailgun_description": "Envoyez des courriels via l'API HTTP de Mailgun. Saisissez le nom de domaine et la clé secrète de votre compte Mailgun, puis sélectionnez la région correspondant à votre nom de domaine.",
                 "sections": {
                     "sending": {
-                        "description": "",
-                        "label": ""
+                        "description": "D'où proviennent les courriels de votre forum et comment sont-ils envoyés.",
+                        "label": "Envoi"
                     }
                 },
-                "register_webhook_button": "",
-                "register_webhook_success": "",
-                "unregister_webhook_button": "",
-                "unregister_webhook_success": "",
-                "suppress_bounced_label": "",
-                "suppress_bounced_help": "",
-                "webhook_password_label": "",
+                "register_webhook_button": "Enregistrer un webhook auprès du fournisseur",
+                "register_webhook_success": "Webhook enregistré auprès de votre fournisseur de messagerie.",
+                "unregister_webhook_button": "Retirer le webhook auprès du fournisseur",
+                "unregister_webhook_success": "Webhook supprimé de votre fournisseur de messagerie.",
+                "suppress_bounced_label": "Ne plus envoyer de courriels aux adresses en rebond",
+                "suppress_bounced_help": "Lorsque cette option est activée, les utilisateurs dont l'adresse a renvoyé un message d'erreur ou qui ont déposé une plainte pour spam ne recevront pas les courriels de notification tant qu'ils n'auront pas mis à jour et confirmé leur adresse.",
+                "webhook_password_label": "Mot de passe du Webhook",
                 "webhook_url_label": "",
                 "webhook_url_help": "",
                 "webhook_url_provision_help": "",
