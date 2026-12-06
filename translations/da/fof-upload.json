@@ -186,14 +186,14 @@
                 "max_file_size_exceeds_php": ""
             },
             "permissions": {
-                "download_label": "",
-                "upload_label": "",
-                "upload_mime_label": "",
-                "view_user_uploads_label": "",
-                "delete_uploads_of_others_label": "",
-                "delete_own_uploads_label": "",
-                "upload_shared_label": "",
-                "access_shared_label": ""
+                "download_label": "Hent filer",
+                "upload_label": "Upload filer (grundtilladelse, kræves for alle uploads)",
+                "upload_mime_label": "Upload {label}",
+                "view_user_uploads_label": "Se brugernes filer",
+                "delete_uploads_of_others_label": "Skjul og slet andre brugeres filer",
+                "delete_own_uploads_label": "Slet egne filer",
+                "upload_shared_label": "Upload, skjul og slet delte filer",
+                "access_shared_label": "Brug delte filer i mediebiblioteket"
             },
             "templates": {
                 "file": "",
@@ -233,97 +233,97 @@
             }
         },
         "forum": {
-            "media_manager": "",
+            "media_manager": "Mediebibliotek",
             "display_name": {
-                "title": "",
-                "title_plural": "",
-                "help": "",
-                "insert": "",
-                "use_file_name": ""
+                "title": "Navngiv filen",
+                "title_plural": "Navngiv filerne",
+                "help": "Vises på filen i stedet for filnavnet. Lad det stå, hvis filnavnet skal bruges.",
+                "insert": "Indsæt",
+                "use_file_name": "Brug filnavnene"
             },
             "buttons": {
-                "attach": "",
-                "upload": "",
-                "upload_shared": "",
-                "user_uploads": "",
-                "cancel": "",
-                "media": "",
-                "shared_media": ""
+                "attach": "Vedhæft",
+                "upload": "Upload",
+                "upload_shared": "Delte",
+                "user_uploads": "Brugernes filer",
+                "cancel": "Annullér",
+                "media": "Mine filer",
+                "shared_media": "Delte filer"
             },
             "states": {
-                "error": "",
-                "loading": "",
-                "unauthorized": "",
-                "permission_required": ""
+                "error": "Fejl",
+                "loading": "Uploader",
+                "unauthorized": "Du har ikke tilladelse til at hente filen",
+                "permission_required": "Kræver tilladelse"
             },
             "validation": {
-                "max_size": ""
+                "max_size": "Filer over {max} kB kan ikke uploades."
             },
             "text_preview": {
-                "expand": "",
-                "collapse": "",
-                "download": "",
-                "error": "",
-                "no_snippet_preview": "",
-                "no_snippet": ""
+                "expand": "Vis hele filen",
+                "collapse": "Vis mindre",
+                "download": "Hent filen",
+                "error": "Filen kan ikke vises. Den kan være slettet, eller henvisningen til den er ugyldig.\n",
+                "no_snippet_preview": "(forhåndsvisningen vises her, når indlægget er sendt)",
+                "no_snippet": "(ingen forhåndsvisning)"
             }
         },
         "api": {
             "upload_errors": {
-                "forbidden_type": "",
-                "mime_permission_denied": "",
-                "unsupported_type": "",
-                "could_not_detect_mime": "",
-                "max_upload_file_size_ini": "",
-                "max_upload_file_size_form": "",
-                "partial_upload": "",
-                "no_file_uploaded": "",
-                "no_upload_tmp_folder": "",
-                "cannot_write_to_disk": "",
-                "upload_blocked_by_php_extension": "",
-                "no_files_made_it_to_upload": ""
+                "forbidden_type": "Filer af denne type må ikke uploades.",
+                "mime_permission_denied": "Du har ikke tilladelse til at uploade denne filtype.",
+                "unsupported_type": "Filtypen {mime} understøttes ikke af lageret.",
+                "could_not_detect_mime": "Filtypen kunne ikke genkendes. Prøv igen.",
+                "max_upload_file_size_ini": "Filen er større end serverens grænse.",
+                "max_upload_file_size_form": "Filen er større end formularens grænse.",
+                "partial_upload": "Filen blev kun delvist uploadet.",
+                "no_file_uploaded": "Der blev ikke uploadet nogen fil.",
+                "no_upload_tmp_folder": "Serveren mangler en midlertidig mappe til uploads.",
+                "cannot_write_to_disk": "Filen kunne ikke gemmes på serveren.",
+                "upload_blocked_by_php_extension": "En PHP-udvidelse blokerede uploadet.",
+                "no_files_made_it_to_upload": "Upload filer på højst {max} kB."
             }
         },
         "lib": {
             "upload-shared-file-modal": {
-                "title": "",
-                "dropzone": "",
-                "hide-from-media-gallery": "",
-                "upload": ""
+                "title": "Ny delt fil",
+                "dropzone": "Træk filer hertil, eller klik for at vælge",
+                "hide-from-media-gallery": "Skjul i brugernes mediebibliotek",
+                "upload": "Upload"
             },
             "file_list": {
-                "loading": "",
-                "empty": "",
-                "load_error": "",
-                "release_to_upload": "",
-                "modal_empty_desktop": "",
-                "modal_empty_phone": "",
-                "select_file_a11y_label": "",
-                "confirm_selection_btn": "",
-                "load_more_files_btn": "",
-                "delete_file_a11y_label": "",
-                "delete_confirmation": "",
+                "loading": "Henter filer ...",
+                "empty": "Der er ingen filer at vise.",
+                "load_error": "Filerne kunne ikke hentes. Prøv igen.",
+                "release_to_upload": "Slip for at uploade",
+                "modal_empty_desktop": "Du har ingen filer endnu. Klik på knappen, eller træk en fil hertil for at uploade.",
+                "modal_empty_phone": "Du har ingen filer endnu. Tryk på knappen ovenfor for at uploade en fil.",
+                "select_file_a11y_label": "Vælg filen \"{fileName}\"",
+                "confirm_selection_btn": "{fileCount, plural, =0 {Ingen valgt} one {Vælg fil} other {Vælg filer}}",
+                "load_more_files_btn": "Hent flere filer",
+                "delete_file_a11y_label": "Slet filen \"{fileName}\"",
+                "delete_confirmation": "Er du sikker på, at du vil slette \"{fileName}\"?",
                 "hide_file": {
-                    "btn_a11y_label_hide": "",
-                    "btn_a11y_label_show": "",
-                    "hide_confirmation": "",
-                    "hide_success": "",
-                    "show_confirmation": "",
-                    "show_success": "",
-                    "hide_fail": "",
-                    "show_fail": "",
-                    "loading": ""
+                    "btn_a11y_label_hide": "Skjul \"{fileName}\" i mediebiblioteket",
+                    "btn_a11y_label_show": "Vis \"{fileName}\" i mediebiblioteket",
+                    "hide_confirmation": "Er du sikker på, at du vil skjule \"{fileName}\"? Filen forsvinder kun fra dit mediebibliotek, ikke fra indlæg, der bruger den.",
+                    "hide_success": "Filen er skjult",
+                    "show_confirmation": "Er du sikker på, at du vil vise \"{fileName}\"? Filen bliver synlig i dit mediebibliotek.",
+                    "show_success": "Filen vises",
+                    "hide_fail": "Filen \"{fileName}\" kunne ikke skjules",
+                    "show_fail": "Filen \"{fileName}\" kunne ikke vises",
+                    "loading": "Skjuler filen ..."
                 },
                 "hide_shared_file": {
-                    "btn_a11y_label_hide": "",
-                    "btn_a11y_label_show": "",
-                    "hide_confirmation": "",
-                    "hide_success": "",
-                    "show_confirmation": "",
-                    "show_success": "",
-                    "hide_fail": "",
-                    "show_fail": "",
-                    "loading": ""
+                    "btn_a11y_label_hide": "Gør \"{fileName}\" privat (uden offentlig adresse)",
+                    "btn_a11y_label_show": "Gør \"{fileName}\" offentlig (med offentlig adresse)",
+                    "hide_confirmation": "Er du sikker på, at du vil gøre \"{fileName}\" privat? Filen mister sin offentlige adresse, men indlæg, der bruger den, berøres ikke. Brugere uden adgang kan heller ikke længere se den i mediebiblioteket.",
+                    "hide_success": "Filen er gjort privat",
+                    "show_confirmation": "Er du sikker på, at du vil gøre \"{fileName}\" offentlig? Alle med adressen kan så se den, og alle kan dele den via mediebiblioteket.",
+                    "show_success": "Filen er gjort offentlig",
+                    "hide_fail": "Filen \"{fileName}\" kunne ikke gøres privat",
+                    "show_fail": "Filen \"{fileName}\" kunne ikke gøres offentlig",
+                    "loading": "Gør filen privat ..."
                 }
             }
         }
