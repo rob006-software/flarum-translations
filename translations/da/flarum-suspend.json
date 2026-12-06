@@ -26,7 +26,7 @@
                 "placeholder_optional": "Valgfri",
                 "reason": "Årsag til suspendering",
                 "status_heading": "Suspenderingsstatus",
-                "submit_button": "",
+                "submit_button": "=> core.ref.save_changes",
                 "title": "Suspendér {username}"
             },
             "user_badge": {
@@ -41,19 +41,19 @@
             "suspended": {
                 "subject": "Din konto er suspenderet",
                 "plain": {
-                    "body": ""
+                    "body": "Du er blevet suspenderet med denne begrundelse:\n\n---\n{suspension_message}\n---\n"
                 },
                 "html": {
-                    "body": ""
+                    "body": "Du er blevet suspenderet fra {forumTitle} med denne begrundelse:"
                 }
             },
             "unsuspended": {
-                "subject": "Din konto er blevet suspenderet",
+                "subject": "Din suspendering er ophævet",
                 "plain": {
-                    "body": ""
+                    "body": "Din suspendering er ophævet. Du kan komme tilbage til forummet via linket herunder:\n\n{forum_url}\n"
                 },
                 "html": {
-                    "body": ""
+                    "body": "Din suspendering er ophævet. Du er velkommen tilbage på [{forumTitle}]({forum_url}), når du er klar."
                 }
             }
         },

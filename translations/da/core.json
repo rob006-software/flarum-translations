@@ -580,7 +580,7 @@
                 "delete_posts_label": "Slet indlæg",
                 "description": "Indstil hvem der kan se og gøre hvad.",
                 "edit_own_avatar_label": "",
-                "edit_posts_label": "Slet indlæg",
+                "edit_posts_label": "Redigér indlæg",
                 "edit_users_label": "Slet brugerattributter",
                 "edit_users_credentials_label": "Slet brugerens adgangsoplysninger",
                 "edit_users_groups_label": "Slet brugergrupper",
@@ -782,10 +782,10 @@
                 "profile_button": "Profil",
                 "search_placeholder": "Søg i forum",
                 "search_role_label": "Søg i forum",
-                "session_dropdown_accessible_label": "",
+                "session_dropdown_accessible_label": "Vis eller skjul brugermenuen",
                 "settings_button": "Indstillinger",
                 "sign_up_link": "Opret konto",
-                "theme_switcher_accessible_label": ""
+                "theme_switcher_accessible_label": "Skift farvetema"
             },
             "index": {
                 "all_discussions_link": "Alle diskussioner",
@@ -793,37 +793,37 @@
                 "mark_all_as_read_confirmation": "Er du sikker på du ønsker at markere alle diskussioner som læst?",
                 "mark_all_as_read_tooltip": "Markér alle som læst",
                 "meta_title_text": "Alle diskussioner",
-                "refresh_tooltip": "",
+                "refresh_tooltip": "=> core.ref.refresh",
                 "start_discussion_button": "Start en diskussion",
-                "skip_to_main_content": "",
+                "skip_to_main_content": "Gå til hovedindholdet",
                 "toggle_sidenav_dropdown_accessible_label": "Skift visning af navigationsrullemenu",
                 "mark_all_as_read_button": "",
                 "mark_filtered_as_read_button": "",
                 "mark_filtered_as_read_confirmation": ""
             },
             "index_sort": {
-                "az_button": "",
+                "az_button": "=> core.ref.title_az",
                 "latest_button": "Seneste",
-                "newest_button": "",
-                "oldest_button": "",
-                "relevance_button": "",
+                "newest_button": "=> core.ref.newest",
+                "oldest_button": "=> core.ref.oldest",
+                "relevance_button": "=> core.ref.relevance",
                 "toggle_dropdown_accessible_label": "Ændre sortering af diskussionsliste",
                 "top_button": "Top",
-                "za_button": ""
+                "za_button": "=> core.ref.title_za"
             },
             "log_in": {
                 "forgot_password_link": "Glemt adgangskode?",
-                "invalid_login_message": "",
+                "invalid_login_message": "=> core.ref.invalid_login_message",
                 "password_placeholder": "Adgangskode",
-                "remember_me_label": "",
+                "remember_me_label": "=> core.ref.remember_me_label",
                 "sign_up_text": "Har du endnu ikke en brugerkonto? <a>Tilmeld dig nu</a>",
                 "submit_button": "Log ind",
                 "title": "Log ind",
-                "too_many_attempts_message": "",
-                "username_or_email_placeholder": ""
+                "too_many_attempts_message": "=> core.ref.too_many_login_attempts_message",
+                "username_or_email_placeholder": "=> core.ref.username_or_email_placeholder"
             },
             "notifications": {
-                "delete_all_confirm": "",
+                "delete_all_confirm": "Er du sikker på, at du vil slette alle påmindelser? Det kan ikke fortrydes.",
                 "delete_all_tooltip": "Slet alle påmindelser",
                 "discussion_renamed_text": "{username} rettede overskriften",
                 "empty_text": "Ingen påmindelser",
@@ -853,9 +853,9 @@
                 "toggle_dropdown_accessible_label": "Vis/skjul indlægshandlinger dropdown menu"
             },
             "post_list": {
-                "empty_text": "",
+                "empty_text": "Det ser ud til, at der ikke er nogen indlæg her.",
                 "in_discussion_text": "",
-                "load_more_button": ""
+                "load_more_button": "=> core.ref.load_more"
             },
             "post_scrubber": {
                 "now_link": "Nu",
@@ -871,50 +871,50 @@
                 "time_lapsed_text": "{period} senere"
             },
             "posts_sort": {
-                "newest_button": "",
-                "oldest_button": "",
-                "relevance_button": ""
+                "newest_button": "=> core.ref.newest",
+                "oldest_button": "=> core.ref.oldest",
+                "relevance_button": "=> core.ref.relevance"
             },
             "posts": {
-                "meta_title_text": "",
-                "refresh_tooltip": ""
+                "meta_title_text": "Søgeresultater for indlæg",
+                "refresh_tooltip": "=> core.ref.refresh"
             },
             "rename_discussion": {
                 "submit_button": "Omdøb",
                 "title": "Omdøb diskussion"
             },
             "security": {
-                "browser_on_operating_system": "",
-                "cannot_terminate_current_session": "",
-                "created": "",
-                "current_active_session": "",
-                "developer_tokens_heading": "",
-                "empty_text": "",
+                "browser_on_operating_system": "{browser} på {os}",
+                "cannot_terminate_current_session": "Den aktive session kan ikke afsluttes her. Log ud i stedet.",
+                "created": "Oprettet",
+                "current_active_session": "Denne session",
+                "developer_tokens_heading": "Udviklernøgler",
+                "empty_text": "Det ser ud til, at der ikke er noget at se her.",
                 "global_logout": {
-                    "heading": "",
-                    "help_text": "",
-                    "log_out_button": ""
+                    "heading": "Log ud overalt",
+                    "help_text": "Rydder den nuværende session, afslutter alle sessioner, tilbagekalder udviklernøgler og gør alle links i e-mails om bekræftelse og ny adgangskode ugyldige.",
+                    "log_out_button": "=> core.ref.log_out"
                 },
-                "hide_access_token": "",
-                "last_activity": "",
-                "never": "",
-                "new_access_token_button": "",
+                "hide_access_token": "Skjul nøgle",
+                "last_activity": "Seneste aktivitet",
+                "never": "=> core.ref.never",
+                "new_access_token_button": "=> core.ref.new_token",
                 "new_access_token_modal": {
-                    "submit_button": "",
-                    "title": "",
-                    "title_placeholder": ""
+                    "submit_button": "Opret nøgle",
+                    "title": "=> core.ref.new_token",
+                    "title_placeholder": "Titel"
                 },
-                "revoke_access_token": "",
-                "revoke_access_token_confirmation": "",
-                "sessions_heading": "",
-                "session_terminated": "",
-                "session_termination_failed": "",
-                "show_access_token": "",
-                "terminate_all_other_sessions": "",
-                "terminate_all_other_sessions_confirmation": "",
-                "terminate_session": "",
-                "title": "",
-                "token_revoked": "",
+                "revoke_access_token": "Tilbagekald",
+                "revoke_access_token_confirmation": "=> core.ref.generic_confirmation_message",
+                "sessions_heading": "Aktive sessioner",
+                "session_terminated": "{count, plural, one {Sessionen er afsluttet} other {# sessioner er afsluttet}}.",
+                "session_termination_failed": "Der opstod en fejl, da dine sessioner skulle afsluttes.",
+                "show_access_token": "Vis nøgle",
+                "terminate_all_other_sessions": "Afslut alle andre sessioner",
+                "terminate_all_other_sessions_confirmation": "=> core.ref.generic_confirmation_message",
+                "terminate_session": "Afslut",
+                "title": "=> core.ref.security",
+                "token_revoked": "Nøglen er tilbagekaldt.",
                 "token_item_title": "",
                 "token_title_placeholder": ""
             },
@@ -922,23 +922,23 @@
                 "account_heading": "Konto",
                 "change_email_button": "Ændre e-mail",
                 "change_password_button": "Ændre adgangskode",
-                "color_scheme_heading": "",
+                "color_scheme_heading": "Farvetema",
                 "color_schemes": {
-                    "auto_mode_label": "",
-                    "dark_hc_mode_label": "",
-                    "dark_mode_label": "",
-                    "light_hc_mode_label": "",
-                    "light_mode_label": ""
+                    "auto_mode_label": "Følg systemet",
+                    "dark_hc_mode_label": "=> core.ref.dark_hc_mode_label",
+                    "dark_mode_label": "=> core.ref.dark_mode_label",
+                    "light_hc_mode_label": "=> core.ref.light_hc_mode_label",
+                    "light_mode_label": "=> core.ref.light_mode_label"
                 },
                 "notification_checkbox_a11y_label_template": "Modtag \"{description}\" påmindelser via {method}",
                 "notifications_heading": "Påmindelser",
                 "notify_by_email_heading": "E-mail",
                 "notify_by_web_heading": "Hjemmeside",
                 "notify_discussion_renamed_label": "Nogen omdøber en diskussion jeg har startet",
-                "reset_notifications_button": "",
-                "device_heading": "",
-                "haptic_feedback_help": "",
-                "haptic_feedback_label": "",
+                "reset_notifications_button": "Nulstil til standard",
+                "device_heading": "Enhed",
+                "haptic_feedback_help": "Kun på mobile enheder, der understøtter det",
+                "haptic_feedback_label": "Slå vibrationer til",
                 "privacy_disclose_online_label": "Tillad andre at se når jeg er online",
                 "privacy_heading": "Privatliv",
                 "title": "Indstillinger"
@@ -964,7 +964,7 @@
                 "posts_empty_text": "Det ser ud til at der ikke er nogen indlæg her.",
                 "posts_link": "Indlæg",
                 "posts_load_more_button": "Indlæs flere",
-                "security_link": "",
+                "security_link": "=> core.ref.security",
                 "settings_link": "Indstillinger"
             },
             "user_controls": {
@@ -974,7 +974,7 @@
                 "delete_error_message": "Brugeren <i>{username} ({email})</i> kunne ikke slettes",
                 "delete_success_message": "Brugeren <i>{username} ({email})</i> blev slettet",
                 "edit_button": "Redigér",
-                "toggle_dropdown_accessible_label": ""
+                "toggle_dropdown_accessible_label": "Vis eller skjul menuen for brugeren"
             },
             "user_email_confirmation": {
                 "alert_message": "Bekræftelsesmail sendt",
@@ -990,20 +990,20 @@
             }
         },
         "lib": {
-            "connection_restored_message": "",
-            "debug_button": "",
+            "connection_restored_message": "Forbindelsen er genoprettet.",
+            "debug_button": "Fejlsøg",
             "alert": {
                 "dismiss_a11y_label": "Skjul besked"
             },
             "assets_updated": {
-                "message": "",
-                "reload_button": ""
+                "message": "Der er en nyere version af siden.",
+                "reload_button": "Genindlæs"
             },
             "badge": {
                 "hidden_tooltip": "Skjult"
             },
             "dropdown": {
-                "toggle_dropdown_accessible_label": ""
+                "toggle_dropdown_accessible_label": "Vis eller skjul menuen"
             },
             "data_segment": {
                 "label": ""
@@ -1024,17 +1024,17 @@
                 "clear_email_bounce_label": ""
             },
             "error": {
-                "circular_dependencies_message": "",
-                "db_error_message": "",
+                "circular_dependencies_message": "Udvidelserne afhænger af hinanden i ring: {extensions}. Afbryder. Slå en af udvidelserne fra, og prøv igen.",
+                "db_error_message": "Databaseforespørgslen mislykkedes. Det kan skyldes, at en udvidelse ikke passer til databasen.",
                 "dependent_extensions_message": "Kan ikke slå {extension} fra før følgende afhængige udvidelser er slået fra: {extensions}",
                 "extension_initialiation_failed_message": "{extension} kunne ikke indlæses. Tjek browserkonsollen for yderligere information.",
-                "extension_runtime_failed_message": "",
+                "extension_runtime_failed_message": "{extension} fejlede under kørsel. Se browserens konsol for detaljer.",
                 "generic_message": "Ups! Noget gik galt. Genindlæs siden og prøv igen.",
-                "generic_cross_origin_message": "",
-                "missing_dependencies_message": "",
-                "network_message": "",
+                "generic_cross_origin_message": "Ups! Noget gik galt i en forespørgsel til et andet domæne. Genindlæs siden, og prøv igen.",
+                "missing_dependencies_message": "{extension} kan ikke slås til, før disse udvidelser er slået til: {extensions}",
+                "network_message": "Der ser ud til at være problemer med forbindelsen. Tjek dit netværk, og prøv igen.",
                 "not_found_message": "Den forespurgte resurse blev ikke fundet.",
-                "offline_message": "",
+                "offline_message": "Du ser ud til at være offline. Tjek din forbindelse, og prøv igen.",
                 "payload_too_large_message": "Forespørgslen var for stor.",
                 "permission_denied_message": "Du har ikke tilladelse til at gøre dette.",
                 "rate_limit_exceeded_message": "Du er lidt for hurtig. Prøv venligst igen om få sekunder.",
@@ -1087,10 +1087,10 @@
                 }
             },
             "group_selector": {
-                "placeholder": ""
+                "placeholder": "Vælg en gruppe"
             },
             "input": {
-                "clear_button": ""
+                "clear_button": "Ryd feltet"
             },
             "loading_indicator": {
                 "accessible_label": "Henter ..."
@@ -1103,53 +1103,53 @@
                 "close": "Luk"
             },
             "multi_select": {
-                "placeholder": ""
+                "placeholder": "Vælg en eller flere"
             },
             "nav": {
                 "drawer_button": "Åben navigationsskuffe",
                 "pin_pane_button": ""
             },
             "notices": {
-                "bisecting": "",
-                "bisecting_continue": "",
-                "maintenance_mode_low": "",
-                "maintenance_mode_safe": ""
+                "bisecting": "Udvidelserne bliver gennemgået én ad gangen for at finde den, der giver problemer.",
+                "bisecting_continue": "Fortsæt gennemgangen",
+                "maintenance_mode_low": "Lukket for vedligeholdelse. Kun administratorer har adgang til forummet.",
+                "maintenance_mode_safe": "Lukket for vedligeholdelse i sikker tilstand. Kun administratorer har adgang, og ingen udvidelser er indlæst."
             },
             "index_sort": {
-                "az_button": "",
-                "latest_button": "",
-                "newest_button": "",
-                "oldest_button": "",
-                "relevance_button": "",
-                "top_button": "",
-                "za_button": ""
+                "az_button": "=> core.ref.title_az",
+                "latest_button": "=> core.ref.latest",
+                "newest_button": "=> core.ref.newest",
+                "oldest_button": "=> core.ref.oldest",
+                "relevance_button": "=> core.ref.relevance",
+                "top_button": "=> core.ref.top",
+                "za_button": "=> core.ref.title_za"
             },
             "number_suffix": {
                 "kilo_text": "",
                 "mega_text": ""
             },
             "overflowing_list": {
-                "toggle_accessible_label": ""
+                "toggle_accessible_label": "Flere"
             },
             "pagination": {
-                "back_button": "",
-                "first_button": "",
-                "go_to_page_textbox_a11y_label": "",
-                "last_button": "",
-                "next_button": "",
-                "page_counter": ""
+                "back_button": "Forrige side",
+                "first_button": "Gå til første side",
+                "go_to_page_textbox_a11y_label": "Gå direkte til side",
+                "last_button": "Gå til sidste side",
+                "next_button": "Næste side",
+                "page_counter": "Side {current} af {total}"
             },
             "search": {
-                "gambit_plus_button_a11y_label": "",
-                "gambit_minus_button_a11y_label": "",
-                "title": "",
-                "no_results_text": "",
-                "no_search_text": "",
-                "options_heading": "",
-                "placeholder": "",
-                "preview_heading": "",
-                "search_active_button_accessible_label": "",
-                "search_clear_button_accessible_label": ""
+                "gambit_plus_button_a11y_label": "Tilføj et filter, der skal passe",
+                "gambit_minus_button_a11y_label": "Tilføj et filter, der ikke må passe",
+                "title": "Søg",
+                "no_results_text": "Det ser ud til, at der ikke er nogen resultater.",
+                "no_search_text": "Du har ikke søgt efter noget endnu.",
+                "options_heading": "Søgemuligheder",
+                "placeholder": "Søg ...",
+                "preview_heading": "Forhåndsvisning af søgningen",
+                "search_active_button_accessible_label": "Ændr søgningen: {query}",
+                "search_clear_button_accessible_label": "Ryd søgningen"
             },
             "search_source": {
                 "discussions": {
@@ -1157,11 +1157,11 @@
                     "heading": ""
                 },
                 "posts": {
-                    "all_button": "",
-                    "heading": ""
+                    "all_button": "Søg i alle indlæg efter \"{query}\"",
+                    "heading": "=> core.ref.posts"
                 },
                 "users": {
-                    "heading": ""
+                    "heading": "=> core.ref.users"
                 }
             },
             "series": {
@@ -1170,18 +1170,18 @@
                 "two_text": "{first} og {second}"
             },
             "user_selection_modal": {
-                "empty_results": "",
-                "max_items_to_select": "",
-                "search_placeholder": "",
-                "submit_button": "",
-                "title": ""
+                "empty_results": "Ingen brugere passer til søgningen.",
+                "max_items_to_select": "{count, plural, one {Vælg op til # bruger} other {Vælg op til # brugere}}",
+                "search_placeholder": "=> core.ref.search_users",
+                "submit_button": "=> core.ref.okay",
+                "title": "Vælg brugere"
             },
             "username": {
                 "deleted_text": "[slettet]"
             },
             "datetime_formats": {
                 "fullTime": "",
-                "humanTimeShort": "",
+                "humanTimeShort": "D. MMM",
                 "humanTimeLong": "",
                 "scrubber": "",
                 "userListJoinDate": ""
@@ -1239,7 +1239,7 @@
                 "title": "Administration"
             },
             "confirm_email": {
-                "submit_button": "",
+                "submit_button": "=> core.ref.confirm_email",
                 "text": "Klik på knappen nedenfor for at bekræfte din kontos e-mail.",
                 "title": "Bekræft e-mail"
             },
@@ -1256,10 +1256,10 @@
                 "csrf_token_mismatch": "Du har været inaktiv for længe.",
                 "csrf_token_mismatch_return_link": "Gå tilbage for at prøve igen",
                 "invalid_confirmation_token": "Dette bekræftelseslink er allerede blevet brugt eller er ugyldigt.",
-                "maintenance_mode_link": "",
-                "maintenance_mode_message": "",
-                "maintenance_mode_title": "",
-                "method_not_allowed": "",
+                "maintenance_mode_link": "Log ind som administrator",
+                "maintenance_mode_message": "Forummet er lukket for vedligeholdelse. Kig forbi igen senere.",
+                "maintenance_mode_title": "Vedligeholdelse",
+                "method_not_allowed": "Siden understøtter ikke den slags forespørgsel.",
                 "not_authenticated": "Du har ikke tilladelse til at tilgå denne side. Prøv igen efter at have logget ind.",
                 "not_found": "Siden du leder efter blev ikke fundet.",
                 "not_found_return_link": "Gå tilbage til {forum}",
@@ -1280,7 +1280,7 @@
                 "previous_page_button": "Forrige side"
             },
             "layout": {
-                "skip_to_content": ""
+                "skip_to_content": "Gå til indholdet"
             },
             "log_out": {
                 "log_out_button": "Log ud",
@@ -1288,13 +1288,13 @@
                 "title": "Log ud"
             },
             "log_in": {
-                "invalid_login_message": "",
-                "username_or_email_placeholder": "",
-                "password_placeholder": "",
-                "remember_me_label": "",
-                "submit_button": "",
-                "title": "",
-                "too_many_attempts_message": ""
+                "invalid_login_message": "=> core.ref.invalid_login_message",
+                "username_or_email_placeholder": "=> core.ref.username_or_email_placeholder",
+                "password_placeholder": "=> core.ref.password",
+                "remember_me_label": "=> core.ref.remember_me_label",
+                "submit_button": "=> core.ref.log_in",
+                "title": "=> core.ref.log_in",
+                "too_many_attempts_message": "=> core.ref.too_many_login_attempts_message"
             },
             "reset_password": {
                 "confirm_password_label": "Bekræft ny adgangskode",
@@ -1303,13 +1303,13 @@
                 "title": "Nulstil din adgangskode"
             },
             "unsubscribe_email": {
-                "title": "",
-                "return_to_forum": "",
-                "confirm_button": "",
-                "immediate_helptext": "",
-                "confirm_message": "",
-                "success_message": "",
-                "invalid_message": ""
+                "title": "Bekræft afmelding",
+                "return_to_forum": "Tilbage til {forumTitle}",
+                "confirm_button": "Bekræft",
+                "immediate_helptext": "Du bliver afmeldt, så snart du bekræfter.",
+                "confirm_message": "Du har bedt om at blive afmeldt e-mails om \"{type}\" fra {forumTitle}.",
+                "success_message": "Du er nu afmeldt påmindelser om \"{type}\" fra {forumTitle}. Vil du have dem igen, kan du [ændre dine indstillinger]({settingsLink}).",
+                "invalid_message": "Linket til afmelding er ugyldigt eller allerede brugt. Du kan ændre dine e-mails fra {forumTitle} [under dine indstillinger]({settingsLink})."
             },
             "offline": {
                 "text": "",
@@ -1317,59 +1317,59 @@
             }
         },
         "api": {
-            "invalid_username_message": "",
+            "invalid_username_message": "Brugernavnet må kun indeholde bogstaver, tal og bindestreger og skal indeholde mindst ét bogstav.",
             "invalid_filter_type": {
-                "must_be_numeric_message": "",
-                "must_not_be_array_message": "",
-                "must_not_be_multidimensional_array_message": ""
+                "must_be_numeric_message": "Filteret {filter} skal være et tal.",
+                "must_not_be_array_message": "Filteret {filter} må ikke være en liste.",
+                "must_not_be_multidimensional_array_message": "Filteret {filter} må ikke være en liste af lister."
             },
             "app_icon_too_small_message": "",
             "image_set_by_code_message": "",
             "image_set_by_theme_message": ""
         },
         "email": {
-            "greeting": "",
-            "signoff": "",
+            "greeting": "Hej {displayName},",
+            "signoff": "Hilsen {forumTitle}",
             "informational": {
-                "default_title": "",
-                "footer": "",
-                "footer_plain": ""
+                "default_title": "Information",
+                "footer": "Denne e-mail er sendt til {userEmail} som information om din konto på [{forumTitle}]({forumUrl}).",
+                "footer_plain": "Denne e-mail er sendt til {userEmail} som information om din konto på {forumTitle}."
             },
             "notification": {
-                "default_title": "",
+                "default_title": "Påmindelse",
                 "footer": {
-                    "main_text": "",
-                    "main_text_plain": "",
-                    "unsubscribe_text": "",
-                    "unsubscribe_text_plain": "",
-                    "settings_text": "",
-                    "settings_text_plain": "",
+                    "main_text": "Denne e-mail er sendt til {email}, fordi du får påmindelser om \"{type}\" via e-mail på [{forumTitle}]({forumUrl}).",
+                    "main_text_plain": "Denne e-mail er sendt til {email}, fordi du får påmindelser om \"{type}\" via e-mail på {forumTitle}.",
+                    "unsubscribe_text": "Vil du ikke have flere af den slags påmindelser, kan du [afmelde dem her]({unsubscribeLink}).",
+                    "unsubscribe_text_plain": "Vil du ikke have flere af den slags påmindelser, kan du afmelde dem her: {unsubscribeLink}",
+                    "settings_text": "Du kan ændre alle dine påmindelser [under indstillinger]({settingsLink}).",
+                    "settings_text_plain": "Du kan ændre alle dine påmindelser under indstillinger: {settingsLink}",
                     "main_text_generic": "",
                     "main_text_generic_plain": ""
                 }
             },
             "activate_account": {
                 "subject": "Aktivér din nye konto",
-                "body": ""
+                "body": "Nogen (forhåbentlig dig!) har oprettet en konto på {forum} med denne e-mailadresse.\n\nHvis det var dig, så klik på linket herunder for at aktivere din konto:\n{url}\n\nHvis det ikke var dig, kan du bare ignorere denne e-mail.\n"
             },
             "confirm_email": {
                 "subject": "Bekræft din nye e-mailadresse",
-                "body": ""
+                "body": "Nogen (forhåbentlig dig!) har skiftet sin e-mailadresse på {forum} til denne.\n\nHvis det var dig, så klik på linket herunder for at bekræfte den nye adresse:\n{url}\n\nHvis det ikke var dig, kan du bare ignorere denne e-mail.\n"
             },
             "reset_password": {
                 "subject": "Nulstil din adgangskode",
-                "body": ""
+                "body": "Nogen (forhåbentlig dig!) har bedt om en ny adgangskode til din konto på {forum}.\n\nHvis det var dig, så klik på linket herunder for at vælge en ny adgangskode:\n{url}\n\nHvis du ikke vil skifte adgangskode, kan du bare ignorere denne e-mail. Så sker der ingenting.\n"
             },
             "send_test": {
                 "subject": "Flarum Email Test",
-                "body": ""
+                "body": "Dette er en test-e-mail, der bekræfter, at forummets e-mailopsætning virker.\n\nHvis det var dig, betyder e-mailen, at opsætningen virker!\n\nHvis det ikke var dig, kan du bare ignorere denne e-mail.\n"
             },
             "abandoned_extensions": {
-                "subject": "",
-                "body_intro": "",
-                "body_outro": "",
-                "line_with_replacement": "",
-                "line_no_replacement": ""
+                "subject": "Handling påkrævet: forladte udvidelser fundet",
+                "body_intro": "Disse installerede udvidelser er markeret som forladte:",
+                "body_outro": "Gennemgå udvidelserne, og overvej at skifte til alternativer, hvor der findes nogen.",
+                "line_with_replacement": "{package} (foreslået erstatning: {replacement})",
+                "line_no_replacement": "{package} (ingen erstatning)"
             }
         },
         "ref": {
@@ -1380,12 +1380,12 @@
             "confirm_password": "Bekræft adgangskode",
             "confirm_email": "Bekræft e-mail",
             "confirmation_email_sent": "Vi har sendt en bekræftelses-e-mail til {email}. Hvis den ikke kommer snart, så tjek din spam-mappe.",
-            "custom_footer_text": "",
-            "custom_footer_title": "",
-            "custom_header_text": "",
-            "custom_header_title": "",
-            "dark_hc_mode_label": "",
-            "dark_mode_label": "",
+            "custom_footer_text": "Tilføj HTML, der vises allernederst på siden.",
+            "custom_footer_title": "Redigér sidefod",
+            "custom_header_text": "Tilføj HTML, der vises allerøverst på siden, over Flarums egen topbjælke.",
+            "custom_header_title": "Redigér sidehoved",
+            "dark_hc_mode_label": "Mørk, høj kontrast",
+            "dark_mode_label": "Mørk",
             "delete": "Slet",
             "delete_forever": "Slet for altid",
             "discussions": "Diskussioner",
@@ -1393,49 +1393,49 @@
             "edit_user": "Redigér bruger",
             "email": "E-mail",
             "extensions": "Udvidelser",
-            "generic_confirmation_message": "",
+            "generic_confirmation_message": "Er du sikker på, at du vil fortsætte? Det kan ikke fortrydes.",
             "icon": "Ikon",
-            "icon_text": "",
-            "invalid_login_message": "",
-            "light_hc_mode_label": "",
-            "light_mode_label": "",
+            "icon_text": "Skriv navnet på en <a>FontAwesome</a>-ikonklasse <em>med</em> præfiks (fx <code>fas fa-flag</code> eller <code>fa-solid fa-flag</code>).",
+            "invalid_login_message": "Brugernavnet eller adgangskoden er forkert.",
+            "light_hc_mode_label": "Lys, høj kontrast",
+            "light_mode_label": "Lys",
             "load_more": "Hent flere",
-            "latest": "",
+            "latest": "Seneste",
             "loading": "Henter ...",
             "log_in": "Log ind",
             "log_out": "Log ud",
             "mark_all_as_read": "Markér alle som læst",
-            "never": "",
-            "new_token": "",
-            "newest": "",
+            "never": "Aldrig",
+            "new_token": "Ny nøgle",
+            "newest": "Nyeste",
             "next_page": "Næste side",
             "notifications": "Påmindelser",
             "okay": "OK",
-            "oldest": "",
+            "oldest": "Ældste",
             "password": "Adgangskode",
             "posts": "Indlæg",
             "previous_page": "Forrige side",
-            "relevance": "",
-            "remember_me_label": "",
+            "relevance": "Relevans",
+            "remember_me_label": "Husk mig",
             "remove": "Fjern",
             "rename": "Omdøb",
             "reply": "Svar",
-            "refresh": "",
+            "refresh": "Opdatér",
             "reset_your_password": "Nulstil din adgangskode",
             "restore": "Gendan",
             "save_changes": "Gem ændringer",
-            "search_users": "",
-            "security": "",
+            "search_users": "Søg efter brugere",
+            "security": "Sikkerhed",
             "settings": "Indstillinger",
             "sign_up": "Opret konto",
             "some_others": "{count, plural, one {# andre} other {# andre}}",
             "start_a_discussion": "Start en diskussion",
-            "title_az": "",
-            "title_za": "",
-            "too_many_login_attempts_message": "",
-            "top": "",
+            "title_az": "Titel (A–Å)",
+            "title_za": "Titel (Å–A)",
+            "too_many_login_attempts_message": "For mange mislykkede forsøg på at logge ind. Vent et par minutter, og prøv igen.",
+            "top": "Top",
             "username": "Brugernavn",
-            "username_or_email_placeholder": "",
+            "username_or_email_placeholder": "Brugernavn eller e-mail",
             "users": "Brugere",
             "view": "Vis",
             "write_a_reply": "Skriv et svar ...",

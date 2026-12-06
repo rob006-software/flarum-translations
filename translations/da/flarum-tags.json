@@ -83,9 +83,9 @@
                 "choose_tags_link": "Vælg mærkater"
             },
             "deck": {
-                "column_label": "",
-                "tag_label": "",
-                "tag_placeholder": ""
+                "column_label": "Mærkat",
+                "tag_label": "Mærkat",
+                "tag_placeholder": "Søg efter et mærkat"
             },
             "discussion_controls": {
                 "edit_tags_button": "Ret mærkater"
@@ -119,17 +119,17 @@
                 }
             },
             "tag_selection_modal": {
-                "bypass_requirements": "",
-                "choose_primary_placeholder": "",
-                "choose_secondary_placeholder": "",
-                "choose_tags_placeholder": "",
-                "submit_button": "",
-                "title": ""
+                "bypass_requirements": "Se bort fra kravene til mærkater",
+                "choose_primary_placeholder": "{count, plural, one {Vælg et primært mærkat} other {Vælg # primære mærkater}}",
+                "choose_secondary_placeholder": "=> flarum-tags.ref.choose_tags_placeholder",
+                "choose_tags_placeholder": "=> flarum-tags.ref.choose_tags_placeholder",
+                "submit_button": "=> core.ref.okay",
+                "title": "=> flarum-tags.ref.choose_tags"
             }
         },
         "ref": {
-            "choose_tags": "",
-            "choose_tags_placeholder": "",
+            "choose_tags": "Vælg mærkater",
+            "choose_tags_placeholder": "{count, plural, one {Vælg 1 mærkat mere} other {Vælg # mærkater mere}}",
             "name": "Navn",
             "tags": "Mærkater"
         },
