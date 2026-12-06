@@ -188,6 +188,9 @@ return [
 	'ekumanov-post-search' => [
 		'tag' => 'https://raw.githubusercontent.com/ekumanov/flarum-ext-post-search/v1.1.0/locale/en.yml',
 	],
+	'ekumanov-side-threads' => [
+		'tag' => 'https://raw.githubusercontent.com/ekumanov/flarum-ext-side-threads/v1.0.0/resources/locale/en.yml',
+	],
 	'el-choco-admin-console' => [
 		'tag' => 'https://raw.githubusercontent.com/el-choco/flarum-admin-console/v0.2.0/locale/en.yml',
 		'__builtInLanguages' => ['de', 'es'],
