@@ -820,7 +820,7 @@ return [
 		'__builtInLanguages' => ['zh_Hans'],
 	],
 	'huoxin-auto-image-dimensions' => [
-		'tag' => 'https://raw.githubusercontent.com/huoxin233/flarum-ext-auto-image-dimensions/2.0.0/locale/en.yml',
+		'tag' => 'https://raw.githubusercontent.com/huoxin233/flarum-ext-auto-image-dimensions/2.0.1/locale/en.yml',
 		'__builtInLanguages' => ['zh_Hans'],
 	],
 	'huoxin-filter-rule-manager' => [
