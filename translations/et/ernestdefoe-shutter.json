@@ -9,8 +9,8 @@
                 "max_edge_help": ""
             },
             "permissions": {
-                "enter": "",
-                "vote": "",
+                "enter": "Sisesta foto võistluseid",
+                "vote": "Hääleta fotovõistlusel",
                 "manage": ""
             },
             "badges": {
@@ -33,7 +33,7 @@
             "block": {
                 "closed": "",
                 "guest": "",
-                "permission": "",
+                "permission": "Sul pole selle tegemiseks õiguseid.",
                 "groups": "",
                 "judge": "",
                 "judges_only": "",
@@ -49,7 +49,7 @@
                 "duplicate": ""
             },
             "vote": {
-                "not_running": "",
+                "not_running": "See foto pole võistlusel.",
                 "own": "",
                 "limit": ""
             },
@@ -57,8 +57,8 @@
                 "range": ""
             },
             "contest": {
-                "required": "",
-                "invalid": "",
+                "required": "See on nõutud.",
+                "invalid": "See väärtus pole korrektne.",
                 "after_opens": "",
                 "after_submissions": "",
                 "too_long": "",
@@ -71,10 +71,10 @@
         },
         "lib": {
             "place": {
-                "1": "",
-                "2": "",
-                "3": "",
-                "4": ""
+                "1": "1.",
+                "2": "2.",
+                "3": "3.",
+                "4": "{n}."
             }
         },
         "email": {
@@ -85,23 +85,23 @@
             }
         },
         "forum": {
-            "nav": "",
+            "nav": "Fotovõistlused",
             "phase": {
-                "upcoming": "",
+                "upcoming": "Avatakse varsti",
                 "submissions": "",
-                "voting": "",
-                "closed": ""
+                "voting": "Hääletamine",
+                "closed": "Otsustatud"
             },
             "controls": {
                 "start": "",
-                "edit": ""
+                "edit": "Muuda fotovõistlust"
             },
             "composer": {
-                "add": "",
+                "add": "Fotovõistlus",
                 "edit": ""
             },
             "notifications": {
-                "placed": "",
+                "placed": "Sinu foto sai {place} koha!",
                 "results": "",
                 "voting_open": ""
             },
@@ -111,37 +111,37 @@
                 "notify_results": ""
             },
             "panel": {
-                "label": "",
-                "rules": "",
+                "label": "Fotovõistlus",
+                "rules": "Reeglid",
                 "judged_by": "",
-                "opens": "",
+                "opens": "Avatakse {when}",
                 "submissions_close": "",
                 "voting_closes": "",
                 "closed": "",
                 "photos": "",
-                "submit": "",
-                "edit": "",
+                "submit": "Sisesta foto",
+                "edit": "Muuda võistlust",
                 "review_votes": "",
-                "winners": "",
+                "winners": "Võitjad",
                 "by": "",
                 "votes": "",
                 "score": "",
-                "slideshow": "",
-                "in_gallery": "",
-                "more": "",
-                "empty": "",
-                "empty_mine": "",
+                "slideshow": "Slaidiseanss",
+                "in_gallery": "Vaata seda galeriis",
+                "more": "Laadi rohkem",
+                "empty": "Fotosid pole veel.",
+                "empty_mine": "Sa pole fotot sisestanud.",
                 "empty_pending": "",
                 "view": {
-                    "all": "",
+                    "all": "Galerii",
                     "mine": "",
                     "pending": ""
                 },
                 "sort": {
-                    "label": "",
+                    "label": "Järjekord",
                     "top": "",
                     "shuffle": "",
-                    "newest": ""
+                    "newest": "Uusimad"
                 },
                 "you": {
                     "entries_left": "",
