@@ -9,10 +9,10 @@
             },
             "settings": {
                 "no_categories_selected": "Kategooriaid pole valitud",
-                "selected_category_count": "",
+                "selected_category_count": "{count, plural, one {# kategooria on valitud} other {# kategooriat on valitud}}",
                 "select_categories_button": "Vali blogi kategooriad",
                 "categories_modal": {
-                    "description": "",
+                    "description": "Palun vali üks või rohkem silti, mida vaadatakse kui blogi silte.",
                     "visit_blog": "Külasta oma blogi.",
                     "tag_name_column": "Sildi nimi",
                     "no_tags": "Sul pole praegu ühtegi silti.",
@@ -20,9 +20,9 @@
                 },
                 "blog_heading": "Blogi",
                 "featured_count_label": "Maks. esiletõstetud postitusi",
-                "featured_count_text": "",
+                "featured_count_text": "Kui palju postitusi peaks näitama suures ruudustikus blogi lehe kohal?",
                 "allow_comments_label": "Luba kommentaarid",
-                "allow_comments_text": "",
+                "allow_comments_text": "Vaikimisi on blogi postituste kommenteerimine lubatud. Kui see on välja lülitatud, siis seda saab iga blogi postituse puhul ükshaaval sisse lülitada. <b>Märkus:</b> Selle seade muutmine ei mõjuta olemasolevaid blogipostitusi.",
                 "require_review_label": "Blogi postitused nõuavad ülevaatamist",
                 "require_review_text": "Artikli postitamisel pole see kohe nähtav ning moderaator peab selle enne üle vaatama.",
                 "hide_on_discussion_list_label": "Ära näita vestluste nimekirjas",
@@ -31,15 +31,15 @@
                 "add_sidebar_nav_text": "Lisa link blogile külgriba menüüsse.",
                 "categories_heading": "Kategooriad",
                 "hide_tags_in_taglist_label": "Peida sildid siltide nimekirja",
-                "hide_tags_in_taglist_text": "",
+                "hide_tags_in_taglist_text": "Kui see on sisse lülitatud, siis see lisaprogramm peidab blogi sildid sinu avalehelt.",
                 "show_tag_hierarchy_label": "Näita siltide hierarhiat",
-                "show_tag_hierarchy_text": "",
+                "show_tag_hierarchy_text": "Lisa alamkategooriatele vahed ja anna kategooriate nimekirjale hierarhia.",
                 "redirects_heading": "Ümbersuunamised",
-                "redirects_text": "",
+                "redirects_text": "Suuna algsed vestlused ja sildi URL-id vastavatele blogi postitustele.",
                 "redirects_options": {
-                    "both": "",
-                    "discussions_only": "",
-                    "tags_only": "",
+                    "both": "Ümbersuunatud artiklid ja sisu",
+                    "discussions_only": "Ainult ümbersuunatud artiklid",
+                    "tags_only": "Suuna ainult sildid ümber",
                     "none": "Ümbersuunamisi pole"
                 },
                 "default_article_image_label": "Vaikimisi artikli pilt",
@@ -142,11 +142,11 @@
         "lib": {
             "browser": {
                 "article": {
-                    "created": "",
-                    "approved": "",
-                    "updated": "",
-                    "featured": "",
-                    "unfeatured": ""
+                    "created": "Loodi blogi artikkel {discussion}",
+                    "approved": "Kiitis heaks blogi artikli {discussion}",
+                    "updated": "Uuendas blogi artikli {discussion} metaandmeid",
+                    "featured": "Tõstis esile blogi artikli {discussion}",
+                    "unfeatured": "Eemaldas artikli {discussion} esiletõstmise"
                 }
             }
         }
