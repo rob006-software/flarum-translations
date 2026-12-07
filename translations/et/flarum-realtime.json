@@ -27,8 +27,8 @@
                 }
             },
             "session-ended": {
-                "log-in": "",
-                "message": ""
+                "log-in": "=> core.ref.log_in",
+                "message": "Sinu sessioon on lõppenud ning seega seda lehte enam ei uuendata. Jätkamiseks logi uuesti sisse."
             }
         },
         "admin": {
@@ -40,23 +40,23 @@
                 "release-discussion-updates": "Vestluste nimekirja uuendused",
                 "release-discussion-updates-help": "",
                 "release-discussion-updates-interval": "",
-                "release-discussion-updates-interval-help": "",
-                "notification-toast-dismiss-after": "",
-                "notification-toast-dismiss-after-help": "",
-                "typing-indicator": "",
+                "release-discussion-updates-interval-help": "Sekundites. 0 tähendab, et automaatset uuendamist ei toimu.",
+                "notification-toast-dismiss-after": "Teavituse näitamise pikkus",
+                "notification-toast-dismiss-after-help": "Kui kauaks (sekundites) jääb reaalaja teavitus ekraanile enne, kui see automaatselt suletakse. Sisesta 0, et teavitused välja lülitada.",
+                "typing-indicator": "Trükkimise indikaator",
                 "typing-indicator-help": "",
-                "index-typing-indicator": "",
+                "index-typing-indicator": "Vestluste nimekiri trükkimise täpid",
                 "index-typing-indicator-help": "",
                 "index-typing-indicator-restricted": "",
                 "index-typing-indicator-restricted-help": ""
             },
             "sections": {
                 "discussion-list": {
-                    "description": "",
-                    "label": ""
+                    "description": "Kuidas uued tegevused vestluste nimekirja jõuavad, kui see on avatud.",
+                    "label": "Vestluste nimekiri"
                 },
                 "notifications": {
-                    "description": "",
+                    "description": "Kuidas reaalajas teavitusi näidatakse.",
                     "label": "Teavitused"
                 },
                 "typing": {
