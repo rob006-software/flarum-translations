@@ -33,7 +33,7 @@
                 "nav_item": "Privaatsed vestlused"
             },
             "input": {
-                "search_recipients": "Osaleja valimiseks hakka kasutajanime trükkima..."
+                "search_recipients": "Osaleja valimiseks trüki esimesed {count, plural, one {märk} other {# märki}}..."
             },
             "search": {
                 "headings": {
@@ -131,15 +131,15 @@
         "lib": {
             "gambits": {
                 "byobu": {
-                    "key": "",
-                    "hint": ""
+                    "key": "byobu",
+                    "hint": "saaja kasutajanimi"
                 },
                 "private": {
-                    "key": ""
+                    "key": "privaatne"
                 },
                 "allows-pd": {
                     "key": "",
-                    "hint": ""
+                    "hint": "jah"
                 }
             }
         }
@@ -148,10 +148,10 @@
         "email": {
             "notification": {
                 "types": {
-                    "byobuMadePublic": "",
-                    "byobuPrivateDiscussionAdded": "",
-                    "byobuPrivateDiscussionCreated": "",
-                    "byobuPrivateDiscussionReplied": "",
+                    "byobuMadePublic": "Privaatsed vestlused, milles sa oled tehakse avalikuks",
+                    "byobuPrivateDiscussionAdded": "Lisatakse privaatsesse vestlusesse",
+                    "byobuPrivateDiscussionCreated": "Uued privaatsed vestlused, millesse sa kuulud",
+                    "byobuPrivateDiscussionReplied": "Uued postitused privaatses vestluses, milles sa oled",
                     "byobuRecipientRemoved": ""
                 }
             }
