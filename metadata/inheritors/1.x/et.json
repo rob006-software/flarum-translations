@@ -1319,6 +1319,44 @@
             }
         }
     },
+    "datlechin-passkey.json": {
+        "datlechin-passkey": {
+            "admin": {
+                "settings": {
+                    "user_verification_label": "d41d8cd98f00b204e9800998ecf8427e 1cb9c4be5937bd6f9461280fa46ccf3b"
+                }
+            },
+            "forum": {
+                "required": {
+                    "set_up": "d41d8cd98f00b204e9800998ecf8427e 32d83822642bc33be2404c8403dda9e4"
+                },
+                "settings": {
+                    "add_modal": {
+                        "cancel_button": "d41d8cd98f00b204e9800998ecf8427e 5576f17c742be192e9455f44d3b129e1",
+                        "register_button": "d41d8cd98f00b204e9800998ecf8427e aeaee26cb80f3907dc806d635f12e46f"
+                    },
+                    "list": {
+                        "added_label": "d41d8cd98f00b204e9800998ecf8427e d4c5da1e40965ca8008b316a451a249e",
+                        "device_only": "d41d8cd98f00b204e9800998ecf8427e db8437d2ff5066aa7785a808b477a966",
+                        "last_used_label": "d41d8cd98f00b204e9800998ecf8427e 48a3704f330a67d0c88408f0d553edd3",
+                        "never_used": "d41d8cd98f00b204e9800998ecf8427e 6e5a6fd8561b0ccb8588cfef1c877506",
+                        "rename_button": "d41d8cd98f00b204e9800998ecf8427e dc3c144089b3b207067c65d09fd97276",
+                        "synced": "d41d8cd98f00b204e9800998ecf8427e ef5242d9c05892e4422ee5efb49a1bf9"
+                    },
+                    "rename_modal": {
+                        "cancel_button": "d41d8cd98f00b204e9800998ecf8427e 5576f17c742be192e9455f44d3b129e1",
+                        "save_button": "d41d8cd98f00b204e9800998ecf8427e 768e105a67dde6deaafd88cef5af7d6f"
+                    },
+                    "revoke_modal": {
+                        "cancel_button": "d41d8cd98f00b204e9800998ecf8427e 5576f17c742be192e9455f44d3b129e1"
+                    }
+                },
+                "suggest": {
+                    "not_now": "d41d8cd98f00b204e9800998ecf8427e 1a27ddb28d347426e70f6cc7d4854da8"
+                }
+            }
+        }
+    },
     "datlechin-posted-on.json": {
         "datlechin-posted-on": {
             "forum": {
