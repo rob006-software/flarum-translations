@@ -88,6 +88,7 @@
                 "kept": "edits kept (changed here)",
                 "likes": "likes",
                 "likes_skipped": "likes skipped",
+                "best_answers": "best answers",
                 "polls": "polls",
                 "poll_votes": "poll votes",
                 "polls_skipped": "polls skipped",
@@ -205,6 +206,7 @@
                 "discourse": "This doesn't look like a Discourse database (missing “{table}”). Discourse uses PostgreSQL.",
                 "nodebb": "This doesn't look like a NodeBB Redis store (no “global” or “categories:cid” key). Check the host, port and database number.",
                 "webwiz": "This doesn't look like a Web Wiz Forums database (missing “{table}”). Check the table prefix — Web Wiz ships tables as tblAuthor, tblForum, tblTopic, tblThread.",
+                "woltlab": "This doesn't look like a WoltLab Suite forum (missing “{table}”). Burning Board must be installed; the table prefix is wcf1_ for install number 1.",
                 "webwiz_columns": "Found the Web Wiz tables, but could not identify these columns: {columns}. This is likely a Web Wiz version with a different schema — send the output of a column listing for tblAuthor/tblForum/tblTopic/tblThread so the mapping can be extended."
             },
             "nodebb": {

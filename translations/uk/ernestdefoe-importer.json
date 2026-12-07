@@ -88,6 +88,7 @@
                 "kept": "збережені правки (змінено тут)",
                 "likes": "уподобання",
                 "likes_skipped": "пропущені вподобання",
+                "best_answers": "",
                 "polls": "опитування",
                 "poll_votes": "голоси в опитуваннях",
                 "polls_skipped": "пропущені опитування",
@@ -205,6 +206,7 @@
                 "discourse": "Це не схоже на базу даних Discourse (бракує «{table}»). Discourse використовує PostgreSQL.",
                 "nodebb": "Це не схоже на сховище Redis NodeBB (немає ключа «global» або «categories:cid»). Перевірте вузол, порт і номер бази даних.",
                 "webwiz": "Це не схоже на базу даних Web Wiz Forums (бракує «{table}»). Перевірте префікс таблиць. Web Wiz використовує tblAuthor, tblForum, tblTopic і tblThread.",
+                "woltlab": "",
                 "webwiz_columns": "Таблиці Web Wiz знайдено, але не вдалося визначити такі стовпці: {columns}. Імовірно, ця версія Web Wiz використовує іншу схему. Надішліть перелік стовпців tblAuthor/tblForum/tblTopic/tblThread, щоб можна було розширити підтримку."
             },
             "nodebb": {
