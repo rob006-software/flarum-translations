@@ -9,7 +9,7 @@
                     "off": ""
                 },
                 "self_registered": {
-                    "heading": "",
+                    "heading": "Iseregistreeritud rakendused",
                     "help": "",
                     "empty": "Ükski rakendus pole end veel registreerinud.",
                     "off": ""
@@ -56,15 +56,15 @@
                 "allow_admin_clients_label": "",
                 "allow_admin_clients_help": "",
                 "source_metadata_document": "",
-                "source_dynamic": ""
+                "source_dynamic": "Ise registreeritud"
             },
             "tabs": {
                 "applications": "Rakendused",
-                "self_registered": "",
+                "self_registered": "Ise registreeritud",
                 "settings": "Seaded"
             },
             "permissions": {
-                "connect_label": ""
+                "connect_label": "Ühenda rakendused nende kontodega"
             },
             "secret_modal": {
                 "title": "Klient on loodud",
@@ -104,16 +104,16 @@
                 "details_changed_to": ""
             },
             "authorize_error": {
-                "title": "",
-                "intro": "",
-                "intro_unknown": "",
+                "title": "Autoriseerimine ebaõnnestus",
+                "intro": "Kliendi {client} autoriseerimine ebaõnnestus.",
+                "intro_unknown": "Rakenduse autoriseerimine ebaõnnestus.",
                 "not_redirected": "",
-                "error_code": ""
+                "error_code": "Viga:"
             },
             "connected_apps": {
                 "heading": "Ühendatud rakendused",
                 "help_text": "",
-                "empty": "",
+                "empty": "Sa pole ühendanud ühtegi rakendust.",
                 "from_host": "",
                 "connected": "Ühendatud",
                 "last_used": "Viimati kasutatud",
@@ -132,7 +132,7 @@
             "data": {
                 "connectedapplications": {
                     "export_description": "",
-                    "anonymize_description": "",
+                    "anonymize_description": "=> flarum-gdpr.lib.data.connectedapplications.delete_description",
                     "delete_description": ""
                 }
             }
