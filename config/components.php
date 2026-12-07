@@ -200,6 +200,10 @@ return [
 		'tag' => 'https://raw.githubusercontent.com/el-choco/error-analyzer/v1.0.0/locale/en.yml',
 		'__builtInLanguages' => ['de'],
 	],
+	'el-choco-feed-relay' => [
+		'beta' => 'https://raw.githubusercontent.com/el-choco/feed-relay/v0.1.0-beta.3/locale/en.yml',
+		'__builtInLanguages' => ['de'],
+	],
 	'ernestdefoe-answers' => [
 		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/answers/1.2.0/locale/en.yml',
 	],
