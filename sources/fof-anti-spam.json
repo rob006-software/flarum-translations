@@ -1,6 +1,10 @@
 {
     "fof-anti-spam": {
         "admin": {
+            "ai": {
+                "feature_label": "Spam checks",
+                "feature_description": "Asks the model whether posts, discussion titles and profile fields from accounts the FoF Anti Spam content filter monitors are spam.\n"
+            },
             "permissions": {
                 "spamblock_users_label": "Mark user as spammer"
             },
@@ -55,6 +59,13 @@
                     "burst_post_count_label": "Posts allowed in a short time",
                     "burst_post_count_help": "Once a new account has made this many posts in other discussions within the minutes below, every further post scores as spam until it slows down. This applies to new accounts only, even when all users are monitored. Posts in the discussion being posted in don't count, so a conversation in one thread isn't caught. Posts waiting for approval count too, and edits don't. With 0, there is no limit.\n",
                     "burst_minutes_label": "Within how many minutes",
+                    "ai_heading": "AI Check",
+                    "ai_introduction": "An AI model can judge what monitored accounts write in posts, discussion titles and profile fields, adding to the spam score when it calls something spam. It never lowers a score, and is only asked when its score could change what happens. Private discussions, usernames and anything written while signing up are never sent. A post is judged once it is saved: with a queue worker, in the background; otherwise at the end of the request, which then waits for the model. If a call fails or a limit is used up, the other checks decide alone. Turn it on, and choose its model, on the <a>AI page</a>. Set a daily token limit for it there too: one account can cause at most 20 calls an hour, but many new accounts can cause many.\n",
+                    "ai_score_label": "Score when the AI calls it spam (0-100)",
+                    "ai_score_help": "With the default thresholds, 30 lets the AI alone flag a post for a moderator but not hide it. At the spam threshold or above, the AI alone can hold a post for approval or refuse a profile field. Below that, a profile field is only refused when other checks add enough to reach the spam threshold. With 0, nothing is sent.\n",
+                    "ai_hold_label": "Hold posts the AI could hide until it has judged them",
+                    "ai_hold_help": "A new post whose score the AI's could carry to the spam threshold waits, hidden and marked for moderators as being checked, until the AI has judged it: published if it isn't spam, held for approval if it is. Without this, such a post is published at once and hidden afterwards if the AI calls it spam, after its notifications have gone out. A post the AI hasn't judged within 10 minutes is published, which needs the scheduler running.\n",
+                    "ai_summary": "Last 30 days: the AI judged {judged, plural, one {# post} other {# posts}} and caught {caught} that the other checks let through. Moderators confirmed {confirmed} and overturned {overturned} of those. Members reported {missed, plural, one {# post} other {# posts}} as spam that the AI had judged clean.\n",
                     "thresholds_heading": "Spam Score Thresholds",
                     "flag_threshold_label": "Flag threshold (0-100)",
                     "flag_threshold_help": "Content with a spam score at or above this value will be flagged for moderation (requires flarum/flags extension).",
@@ -143,7 +154,13 @@
                 "vs_last_week": "Compared with the previous seven days",
                 "top_reason": "Most often: {reason} ({count, plural, one {# block} other {# blocks}})",
                 "view_all": "View blocked registrations",
-                "failed": "Could not load spam statistics."
+                "failed": "Could not load spam statistics.",
+                "posts_caught": "Posts caught this week",
+                "caught_by_rules": "By the content filter's rules: {count}",
+                "caught_by_ai": "By the AI: {count}",
+                "caught_by_members": "Reported as spam by members: {count}",
+                "overturned": "({count} overturned by moderators)",
+                "ai_judged_clean": "({count} the AI had judged clean)"
             },
             "blocked_registrations": {
                 "button": "Blocked Registrations",
@@ -225,7 +242,8 @@
             },
             "post": {
                 "flagged_as_spam_text": "Automatic Spam Detection - score {score}",
-                "held_email_domain_text": "Held for approval: new account with an email address on {domain}"
+                "held_email_domain_text": "Held for approval: new account with an email address on {domain}",
+                "ai_check_text": "Being checked by AI: it will be published on its own unless it's judged spam"
             },
             "message": {
                 "profile": {

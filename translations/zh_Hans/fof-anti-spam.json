@@ -1,6 +1,10 @@
 {
     "fof-anti-spam": {
         "admin": {
+            "ai": {
+                "feature_label": "",
+                "feature_description": ""
+            },
             "permissions": {
                 "spamblock_users_label": "标记垃圾用户"
             },
@@ -55,6 +59,13 @@
                     "burst_post_count_label": "",
                     "burst_post_count_help": "",
                     "burst_minutes_label": "",
+                    "ai_heading": "",
+                    "ai_introduction": "",
+                    "ai_score_label": "",
+                    "ai_score_help": "",
+                    "ai_hold_label": "",
+                    "ai_hold_help": "",
+                    "ai_summary": "",
                     "thresholds_heading": "评分阈值",
                     "flag_threshold_label": "举报阈值（0-100）",
                     "flag_threshold_help": "垃圾内容评分达到此值时，将自动举报并交由社区管理人员处理（需要 flarum/flags 扩展）。",
@@ -148,7 +159,13 @@
                 "vs_last_week": "与前七天相比",
                 "top_reason": "最常见：{reason}（{count, plural, one {拦截 # 次} other {拦截 # 次}}）",
                 "view_all": "查看所有被拦截注册",
-                "failed": "恶意行为统计数据加载失败。"
+                "failed": "恶意行为统计数据加载失败。",
+                "posts_caught": "",
+                "caught_by_rules": "",
+                "caught_by_ai": "",
+                "caught_by_members": "",
+                "overturned": "",
+                "ai_judged_clean": ""
             },
             "blocked_registrations": {
                 "button": "已拦截注册",
@@ -230,7 +247,8 @@
             },
             "post": {
                 "flagged_as_spam_text": "识别到垃圾内容 · 评分 {score}",
-                "held_email_domain_text": ""
+                "held_email_domain_text": "",
+                "ai_check_text": ""
             },
             "message": {
                 "profile": {

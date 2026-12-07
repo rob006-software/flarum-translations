@@ -1,6 +1,10 @@
 {
     "fof-anti-spam": {
         "admin": {
+            "ai": {
+                "feature_label": "",
+                "feature_description": ""
+            },
             "permissions": {
                 "spamblock_users_label": "Oznacz użytkownika jako spamera"
             },
@@ -56,6 +60,13 @@
                     "burst_post_count_label": "Liczba postów dozwolona w krótkim czasie",
                     "burst_post_count_help": "Gdy nowe konto opublikuje tyle postów w innych dyskusjach w ciągu podanej poniżej liczby minut, każdy kolejny post będzie oceniany jako spam, dopóki tempo publikowania nie spadnie. Dotyczy tylko nowych kont, nawet jeśli monitorowani są wszyscy użytkownicy. Posty w tej samej dyskusji nie są liczone, więc rozmowa w jednym wątku nie zostanie uznana za spam. Posty oczekujące na zatwierdzenie są liczone, a edycje nie. Przy wartości 0 nie ma limitu.\n",
                     "burst_minutes_label": "W ciągu ilu minut",
+                    "ai_heading": "",
+                    "ai_introduction": "",
+                    "ai_score_label": "",
+                    "ai_score_help": "",
+                    "ai_hold_label": "",
+                    "ai_hold_help": "",
+                    "ai_summary": "",
                     "thresholds_heading": "Progi punktacji spamu",
                     "flag_threshold_label": "Próg zgłoszenia (0–100)",
                     "flag_threshold_help": "Treści z wynikiem spamu równym tej wartości lub wyższym zostaną zgłoszone do moderacji (wymaga rozszerzenia flarum/flags).",
@@ -149,7 +160,13 @@
                 "vs_last_week": "W porównaniu z poprzednimi siedmioma dniami",
                 "top_reason": "Najczęściej: {reason} ({count, plural, one {# blokada} few {# blokady} many {# blokad} other {# blokady}})",
                 "view_all": "Zobacz zablokowane rejestracje",
-                "failed": "Nie udało się wczytać statystyk spamu."
+                "failed": "Nie udało się wczytać statystyk spamu.",
+                "posts_caught": "",
+                "caught_by_rules": "",
+                "caught_by_ai": "",
+                "caught_by_members": "",
+                "overturned": "",
+                "ai_judged_clean": ""
             },
             "blocked_registrations": {
                 "button": "Zablokowane rejestracje",
@@ -232,7 +249,8 @@
             },
             "post": {
                 "flagged_as_spam_text": "Automatyczne wykrywanie spamu – wynik: {score}",
-                "held_email_domain_text": "Wstrzymano do zatwierdzenia: nowe konto z adresem e-mail w domenie {domain}"
+                "held_email_domain_text": "Wstrzymano do zatwierdzenia: nowe konto z adresem e-mail w domenie {domain}",
+                "ai_check_text": ""
             },
             "message": {
                 "profile": {

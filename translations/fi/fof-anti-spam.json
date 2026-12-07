@@ -1,6 +1,10 @@
 {
     "fof-anti-spam": {
         "admin": {
+            "ai": {
+                "feature_label": "",
+                "feature_description": ""
+            },
             "permissions": {
                 "spamblock_users_label": "Merkitse käyttäjä roskapostittajaksi"
             },
@@ -55,6 +59,13 @@
                     "burst_post_count_label": "",
                     "burst_post_count_help": "",
                     "burst_minutes_label": "",
+                    "ai_heading": "",
+                    "ai_introduction": "",
+                    "ai_score_label": "",
+                    "ai_score_help": "",
+                    "ai_hold_label": "",
+                    "ai_hold_help": "",
+                    "ai_summary": "",
                     "thresholds_heading": "Roskapostipistemääräkynnykset",
                     "flag_threshold_label": "Merkintäkynnys (0–100)",
                     "flag_threshold_help": "Sisältö, jonka roskapostipistemäärä on tämän arvon suuruinen tai sen ylittää, merkitään moderointia varten (vaatii flarum/flags-lisäosan).",
@@ -146,7 +157,13 @@
                 "vs_last_week": "",
                 "top_reason": "",
                 "view_all": "",
-                "failed": ""
+                "failed": "",
+                "posts_caught": "",
+                "caught_by_rules": "",
+                "caught_by_ai": "",
+                "caught_by_members": "",
+                "overturned": "",
+                "ai_judged_clean": ""
             },
             "blocked_registrations": {
                 "button": "Estetyt rekisteröinnit",
@@ -228,7 +245,8 @@
             },
             "post": {
                 "flagged_as_spam_text": "Automaattinen roskapostin tunnistus — pistemäärä {score}",
-                "held_email_domain_text": ""
+                "held_email_domain_text": "",
+                "ai_check_text": ""
             },
             "message": {
                 "profile": {

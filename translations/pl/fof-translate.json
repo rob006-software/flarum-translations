@@ -1,6 +1,10 @@
 {
     "fof-translate": {
         "admin": {
+            "ai": {
+                "feature_description": "",
+                "feature_label": ""
+            },
             "detection": {
                 "cancel_button": "Anuluj",
                 "counts_failed_text": "Nie udało się wczytać stanu wykrywania.",
@@ -24,6 +28,28 @@
                 "translate_any_language_label": "Tłumaczenie na dowolny język forum",
                 "translate_label": "Tłumaczenie treści"
             },
+            "sections": {
+                "detection": {
+                    "description": "",
+                    "label": ""
+                },
+                "provider": {
+                    "description": "",
+                    "label": ""
+                },
+                "reading": {
+                    "description": "",
+                    "label": ""
+                },
+                "requests": {
+                    "description": "",
+                    "label": ""
+                }
+            },
+            "tabs": {
+                "detection": "",
+                "translation": ""
+            },
             "settings": {
                 "ai": {
                     "de_variant_help": "Odmiana języka niemieckiego używana przez sterowniki AI przy tłumaczeniu na niemiecki.",
@@ -32,23 +58,14 @@
                         "casual": "Niemiecki nieformalny (du)",
                         "swiss": "Szwajcarski standardowy niemiecki"
                     },
+                    "enable_extension_help": "",
                     "en_variant_help": "Pisownia używana przez sterowniki AI przy tłumaczeniu na angielski.",
-                    "en_variant_label": "Odmiana języka angielskiego"
+                    "en_variant_label": "Odmiana języka angielskiego",
+                    "extension_disabled_notice": "",
+                    "intro": "",
+                    "not_configured": ""
                 },
                 "api_key_help": "Można go też ustawić za pomocą zmiennej środowiskowej {env}, która ma pierwszeństwo przed tym polem.",
-                "claude": {
-                    "api_key_label": "Klucz API Anthropic",
-                    "effort_help": "Jak długo model myśli przed udzieleniem odpowiedzi. Tłumaczenie to proste zadanie, więc zwykle wystarcza niski poziom, który jest najtańszy.",
-                    "effort_label": "Poziom wysiłku",
-                    "effort_options": {
-                        "high": "Wysoki",
-                        "low": "Niski",
-                        "medium": "Średni"
-                    },
-                    "intro": "Korzysta z modeli Claude firmy Anthropic. Utwórz klucz API w <a>Claude Console</a>.",
-                    "model_help": "Opus zapewnia najlepsze tłumaczenia, a Haiku jest najtańszy. Sonnet plasuje się pomiędzy nimi.",
-                    "model_label": "Model"
-                },
                 "deepl": {
                     "api_key_label": "Klucz API DeepL",
                     "en_choice_help": "DeepL wymaga wybrania odmiany regionalnej przy tłumaczeniu na angielski.",
@@ -84,7 +101,6 @@
                 "driver_not_configured": "Temu sterownikowi brakuje wymaganych ustawień. Uzupełnij je i zapisz, aby zacząć tłumaczyć.",
                 "driver_recommended_option": "{driver} (zalecany)",
                 "driver_section_heading": "Ustawienia: {driver}",
-                "driver_self_hosted_option": "{driver} (na własnym serwerze)",
                 "driver_unofficial_option": "{driver} (darmowy, nieoficjalny)",
                 "disabled_notice": "Tłumaczenie jest wyłączone, dopóki nie wybierzesz i nie skonfigurujesz poniżej sterownika tłumaczeń.",
                 "english_options": {
@@ -108,6 +124,36 @@
                 "google": {
                     "intro": "Korzysta z darmowego internetowego punktu końcowego Google Translate, więc nie wymaga konta ani klucza API. Jest to rozwiązanie nieoficjalne, działające w miarę możliwości: Google może ograniczać lub blokować mocno obciążone serwery, a jakość jest niższa niż w przypadku sterowników AI. Formatowanie jest sprawdzane po każdym tłumaczeniu, a tłumaczenie, którego nie można zweryfikować, nie jest zapisywane. Zalecane do wypróbowania rozszerzenia lub dla małych forów."
                 },
+                "post_translation_display_help": "Miejsce, w którym pojawia się tłumaczenie po kliknięciu przez czytelnika przycisku „Przetłumacz”.",
+                "post_translation_display_label": "Wyświetlanie tłumaczenia posta",
+                "post_translation_display_options": {
+                    "below": "Pod oryginałem",
+                    "replace": "Zamiast oryginału"
+                },
+                "short_content_length_help": "Treści krótsze niż ta liczba znaków są zbyt krótkie, aby wiarygodnie wykryć ich język. Przyjmuje się, że są w języku, w którym autor korzysta z forum, czyli w wybranym przez niego języku lub w domyślnym języku forum.",
+                "short_content_length_label": "Minimalna długość do wykrywania języka",
+                "throttle_per_minute_help": "Liczba tłumaczeń, o które każdy użytkownik (lub adres IP gościa) może poprosić w ciągu minuty.",
+                "throttle_per_minute_label": "Tłumaczenia na minutę",
+                "timeout_help": "Jak długo czekać na odpowiedź usługi (w sekundach).",
+                "timeout_label": "Limit czasu",
+                "translate_all_enabled_help": "Pozwól każdemu, kto może tłumaczyć, wybrać dowolny język forum, a nie tylko własny.",
+                "translate_all_enabled_label": "Zezwalaj na tłumaczenie na dowolny język",
+                "use_native_locale_names_help": "Pokazuj nazwy języków w ich własnym języku (Deutsch, 日本語) zamiast w języku czytelnika.",
+                "use_native_locale_names_label": "Używaj lokalnych nazw języków",
+                "claude": {
+                    "api_key_label": "Klucz API Anthropic",
+                    "effort_help": "Jak długo model myśli przed udzieleniem odpowiedzi. Tłumaczenie to proste zadanie, więc zwykle wystarcza niski poziom, który jest najtańszy.",
+                    "effort_label": "Poziom wysiłku",
+                    "effort_options": {
+                        "high": "Wysoki",
+                        "low": "Niski",
+                        "medium": "Średni"
+                    },
+                    "intro": "Korzysta z modeli Claude firmy Anthropic. Utwórz klucz API w <a>Claude Console</a>.",
+                    "model_help": "Opus zapewnia najlepsze tłumaczenia, a Haiku jest najtańszy. Sonnet plasuje się pomiędzy nimi.",
+                    "model_label": "Model"
+                },
+                "driver_self_hosted_option": "{driver} (na własnym serwerze)",
                 "ollama": {
                     "api_key_help": "Opcjonalny token bearer dla serwera Ollama działającego za reverse proxy z uwierzytelnianiem. Można go też ustawić za pomocą zmiennej środowiskowej {env}.",
                     "api_key_label": "Token API",
@@ -135,23 +181,7 @@
                     "max_tokens_label": "Maksymalna liczba tokenów",
                     "model_help": "Identyfikator modelu czatu lub alias modelu bramy używany do tłumaczenia.",
                     "model_label": "Model"
-                },
-                "post_translation_display_help": "Miejsce, w którym pojawia się tłumaczenie po kliknięciu przez czytelnika przycisku „Przetłumacz”.",
-                "post_translation_display_label": "Wyświetlanie tłumaczenia posta",
-                "post_translation_display_options": {
-                    "below": "Pod oryginałem",
-                    "replace": "Zamiast oryginału"
-                },
-                "short_content_length_help": "Treści krótsze niż ta liczba znaków są zbyt krótkie, aby wiarygodnie wykryć ich język. Przyjmuje się, że są w języku, w którym autor korzysta z forum, czyli w wybranym przez niego języku lub w domyślnym języku forum.",
-                "short_content_length_label": "Minimalna długość do wykrywania języka",
-                "throttle_per_minute_help": "Liczba tłumaczeń, o które każdy użytkownik (lub adres IP gościa) może poprosić w ciągu minuty.",
-                "throttle_per_minute_label": "Tłumaczenia na minutę",
-                "timeout_help": "Jak długo czekać na odpowiedź usługi (w sekundach).",
-                "timeout_label": "Limit czasu",
-                "translate_all_enabled_help": "Pozwól każdemu, kto może tłumaczyć, wybrać dowolny język forum, a nie tylko własny.",
-                "translate_all_enabled_label": "Zezwalaj na tłumaczenie na dowolny język",
-                "use_native_locale_names_help": "Pokazuj nazwy języków w ich własnym języku (Deutsch, 日本語) zamiast w języku czytelnika.",
-                "use_native_locale_names_label": "Używaj lokalnych nazw języków"
+                }
             },
             "test": {
                 "button": "Testuj tłumaczenie",
@@ -190,7 +220,6 @@
             }
         },
         "api": {
-            "invalid_openai_base_url": "Podaj bazowy URL API z protokołem HTTP lub HTTPS, bez danych logowania, parametrów zapytania i fragmentu.",
             "already_in_language": "Ta treść jest już w wybranym języku.",
             "glossaries_failed": "Nie udało się wczytać glosariuszy DeepL. Sprawdź klucz API.",
             "invalid_detection_cursor": "Nieprawidłowa pozycja wykrywania.",
@@ -199,10 +228,12 @@
             "not_translatable": "Tego posta nie można przetłumaczyć.",
             "too_long": "Ta treść jest zbyt długa, aby ją przetłumaczyć.",
             "translation_failed": "Tłumaczenie nie powiodło się. Spróbuj ponownie później.",
-            "unsupported_locale": "Ten język nie jest dostępny do tłumaczenia."
+            "unsupported_locale": "Ten język nie jest dostępny do tłumaczenia.",
+            "invalid_openai_base_url": "Podaj bazowy URL API z protokołem HTTP lub HTTPS, bez danych logowania, parametrów zapytania i fragmentu."
         },
         "lib": {
             "drivers": {
+                "ai": "",
                 "claude": "Claude",
                 "deepl": "DeepL",
                 "google": "Google Translate",

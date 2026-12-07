@@ -1,6 +1,10 @@
 {
     "fof-anti-spam": {
         "admin": {
+            "ai": {
+                "feature_label": "",
+                "feature_description": ""
+            },
             "permissions": {
                 "spamblock_users_label": "Отмечать пользователя как спамера"
             },
@@ -56,6 +60,13 @@
                     "burst_post_count_label": "",
                     "burst_post_count_help": "",
                     "burst_minutes_label": "",
+                    "ai_heading": "",
+                    "ai_introduction": "",
+                    "ai_score_label": "",
+                    "ai_score_help": "",
+                    "ai_hold_label": "",
+                    "ai_hold_help": "",
+                    "ai_summary": "",
                     "thresholds_heading": "Пороги оценки спама",
                     "flag_threshold_label": "Порог определения спама (0–100)",
                     "flag_threshold_help": "Контент с оценкой спама, равной или превышающей это значение, будет помечен для модерации. Требуется расширение flarum/flags.",
@@ -149,7 +160,13 @@
                 "vs_last_week": "По сравнению с предыдущими семью днями",
                 "top_reason": "Чаще всего: {reason} ({count, plural, one {# блокировка} few {# блокировки} many {# блокировок} other {# блокировки}})",
                 "view_all": "Посмотреть все заблокированные регистрации",
-                "failed": "Не удалось загрузить статистику спама."
+                "failed": "Не удалось загрузить статистику спама.",
+                "posts_caught": "",
+                "caught_by_rules": "",
+                "caught_by_ai": "",
+                "caught_by_members": "",
+                "overturned": "",
+                "ai_judged_clean": ""
             },
             "blocked_registrations": {
                 "button": "Заблокированные регистрации",
@@ -232,7 +249,8 @@
             },
             "post": {
                 "flagged_as_spam_text": "Автоматическое обнаружение спама — оценка {score}",
-                "held_email_domain_text": ""
+                "held_email_domain_text": "",
+                "ai_check_text": ""
             },
             "message": {
                 "profile": {

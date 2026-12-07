@@ -1,6 +1,10 @@
 {
     "fof-anti-spam": {
         "admin": {
+            "ai": {
+                "feature_label": "",
+                "feature_description": ""
+            },
             "permissions": {
                 "spamblock_users_label": "ทำเครื่องหมายผู้ใช้เป็นผู้ส่งสแปม (Spammer)"
             },
@@ -55,6 +59,13 @@
                     "burst_post_count_label": "",
                     "burst_post_count_help": "",
                     "burst_minutes_label": "",
+                    "ai_heading": "",
+                    "ai_introduction": "",
+                    "ai_score_label": "",
+                    "ai_score_help": "",
+                    "ai_hold_label": "",
+                    "ai_hold_help": "",
+                    "ai_summary": "",
                     "thresholds_heading": "",
                     "flag_threshold_label": "",
                     "flag_threshold_help": "",
@@ -144,7 +155,13 @@
                 "vs_last_week": "",
                 "top_reason": "",
                 "view_all": "",
-                "failed": ""
+                "failed": "",
+                "posts_caught": "",
+                "caught_by_rules": "",
+                "caught_by_ai": "",
+                "caught_by_members": "",
+                "overturned": "",
+                "ai_judged_clean": ""
             },
             "blocked_registrations": {
                 "button": "การลงทะเบียนที่ถูกบล็อก",
@@ -226,7 +243,8 @@
             },
             "post": {
                 "flagged_as_spam_text": "",
-                "held_email_domain_text": ""
+                "held_email_domain_text": "",
+                "ai_check_text": ""
             },
             "message": {
                 "profile": {

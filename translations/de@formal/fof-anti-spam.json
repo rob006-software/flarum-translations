@@ -1,6 +1,10 @@
 {
     "fof-anti-spam": {
         "admin": {
+            "ai": {
+                "feature_label": "",
+                "feature_description": ""
+            },
             "permissions": {
                 "spamblock_users_label": "Benutzer als Spammer markieren"
             },
@@ -56,6 +60,13 @@
                     "burst_post_count_label": "In kurzer Zeit erlaubte Beiträge",
                     "burst_post_count_help": "Sobald ein neues Konto innerhalb der unten angegebenen Minuten so viele Beiträge in anderen Diskussionen verfasst hat, wird jeder weitere Beitrag als Spam gewertet, bis sich die Frequenz verringert. Dies gilt nur für neue Konten, auch wenn alle Nutzer überwacht werden. Beiträge in der Diskussion, in der gerade gepostet wird, zählen nicht, sodass eine Unterhaltung in einem Thread nicht erfasst wird. Beiträge, die auf Freigabe warten, zählen ebenfalls, Bearbeitungen hingegen nicht. Bei 0 gibt es keine Begrenzung.\n",
                     "burst_minutes_label": "Innerhalb wie vieler Minuten",
+                    "ai_heading": "",
+                    "ai_introduction": "",
+                    "ai_score_label": "",
+                    "ai_score_help": "",
+                    "ai_hold_label": "",
+                    "ai_hold_help": "",
+                    "ai_summary": "",
                     "thresholds_heading": "Schwellenwerte für die Spam-Bewertung",
                     "flag_threshold_label": "Meldungs-Schwellwert (0-100)",
                     "flag_threshold_help": "Inhalte mit einer Spam-Bewertung, die diesem Wert entspricht oder darüber liegt, werden zur Moderation markiert (erfordert die Erweiterung „flarum/flags“).",
@@ -149,7 +160,13 @@
                 "vs_last_week": "Verglichen mit den vorherigen sieben Tagen",
                 "top_reason": "Am häufigsten: {reason} ({count, plural, one {# Block} other {# Blöcke}})",
                 "view_all": "Blockierte Registrierungen anzeigen",
-                "failed": "Spam-Statistiken konnten nicht geladen werden."
+                "failed": "Spam-Statistiken konnten nicht geladen werden.",
+                "posts_caught": "",
+                "caught_by_rules": "",
+                "caught_by_ai": "",
+                "caught_by_members": "",
+                "overturned": "",
+                "ai_judged_clean": ""
             },
             "blocked_registrations": {
                 "button": "Blockierte Registrierungen",
@@ -232,7 +249,8 @@
             },
             "post": {
                 "flagged_as_spam_text": "Automatische Spam-Erkennung – Bewertung {score}",
-                "held_email_domain_text": "Bis zur Freigabe zurückgehalten: Neues Konto mit einer E-Mail-Adresse unter {domain}"
+                "held_email_domain_text": "Bis zur Freigabe zurückgehalten: Neues Konto mit einer E-Mail-Adresse unter {domain}",
+                "ai_check_text": ""
             },
             "message": {
                 "profile": {

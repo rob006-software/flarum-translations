@@ -1,6 +1,10 @@
 {
     "fof-anti-spam": {
         "admin": {
+            "ai": {
+                "feature_label": "",
+                "feature_description": ""
+            },
             "permissions": {
                 "spamblock_users_label": "Marquer l'utilisateur comme polluposteur"
             },
@@ -56,6 +60,13 @@
                     "burst_post_count_label": "Nombre de messages autorisés sur une courte période",
                     "burst_post_count_help": "Dès qu'un nouveau compte a publié ce nombre de messages dans d'autres discussions au cours des minutes indiquées ci-dessous, chaque message supplémentaire est considéré comme du spam jusqu'à ce que le rythme de publication ralentisse. Cette règle s'applique uniquement aux nouveaux comptes, même lorsque tous les utilisateurs sont surveillés. Les messages publiés dans la discussion en cours ne sont pas pris en compte ; ainsi, une conversation au sein d'un fil de discussion n'est pas détectée. Les messages en attente de validation sont pris en compte, contrairement aux modifications. Si la valeur est 0, il n'y a pas de limite.\n",
                     "burst_minutes_label": "En combien de minutes",
+                    "ai_heading": "",
+                    "ai_introduction": "",
+                    "ai_score_label": "",
+                    "ai_score_help": "",
+                    "ai_hold_label": "",
+                    "ai_hold_help": "",
+                    "ai_summary": "",
                     "thresholds_heading": "Seuils de score de spam",
                     "flag_threshold_label": "Seuil de l'indicateur (0-100)",
                     "flag_threshold_help": "Le contenu dont le score de spam est égal ou supérieur à cette valeur sera signalé pour modération (nécessite l'extension flarum/flags).",
@@ -149,7 +160,13 @@
                 "vs_last_week": "Par rapport aux sept jours précédents",
                 "top_reason": "Le plus fréquent : {reason} ({count, plural, one {# bloc} other {# blocs}})",
                 "view_all": "Afficher les inscriptions bloquées",
-                "failed": "Impossible de charger les statistiques relatives au spam."
+                "failed": "Impossible de charger les statistiques relatives au spam.",
+                "posts_caught": "",
+                "caught_by_rules": "",
+                "caught_by_ai": "",
+                "caught_by_members": "",
+                "overturned": "",
+                "ai_judged_clean": ""
             },
             "blocked_registrations": {
                 "button": "Inscriptions bloquées",
@@ -232,7 +249,8 @@
             },
             "post": {
                 "flagged_as_spam_text": "Détection automatique des spams - score {score}",
-                "held_email_domain_text": "En attente de validation : nouveau compte avec une adresse courriel sur {domain}"
+                "held_email_domain_text": "En attente de validation : nouveau compte avec une adresse courriel sur {domain}",
+                "ai_check_text": ""
             },
             "message": {
                 "profile": {
