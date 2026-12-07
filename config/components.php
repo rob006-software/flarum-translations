@@ -376,7 +376,7 @@ return [
 		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/importer/v0.10.0/resources/locale/en.yml',
 	],
 	'ernestdefoe-insert-coin' => [
-		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/insert-coin/1.0.3/locale/en.yml',
+		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/insert-coin/1.0.5/locale/en.yml',
 	],
 	'ernestdefoe-janitor' => [
 		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/janitor/v1.4.1/resources/locale/en.yml',
