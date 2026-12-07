@@ -2,23 +2,23 @@
     "flarum-sticky": {
         "admin": {
             "settings": {
-                "enable_display_excerpt": "",
-                "only_sticky_unread_discussions_label": "",
-                "only_sticky_unread_discussions_help": "",
+                "enable_display_excerpt": "Kui kinnitatud vestlus on lugemata, siis näidatakse esimesest postitusest väljavõtet",
+                "only_sticky_unread_discussions_label": "Kinnita ainult lugemata vestluseid",
+                "only_sticky_unread_discussions_help": "Kõikide vestluste lehel näidatakse lugemata kinnitatud vestlusi kõige üleval ja loetud kinnitatud vestlused on allpool nagu kõik teised vestlused.",
                 "pin_sticky_on_all_discussions_label": "Kinnita vestlus kõigi vestluste lehel",
-                "pin_sticky_on_all_discussions_help": ""
+                "pin_sticky_on_all_discussions_help": "Kui see on sisselülitatud (vaikimisi on sees), siis kinnitatud sõnumeid näidatakse kõikide vestluste lehel kõige üleval. Kui see on välja lülitatud, siis näidatakse neid tavapärases kohas. Siltide lehel on kinnitatud lehed alati nimekirja alguses sõltumata sellest valikust siin."
             },
             "permissions": {
                 "sticky_discussions_label": "Vestluste nööpnõelastamine"
             },
             "sections": {
                 "excerpts": {
-                    "description": "",
+                    "description": "Vestluste nimekirjas näidatakse lugemata kinnitatud postituse kohta vestluste nimekirjas lisainfot.",
                     "label": "Väljavõtted"
                 },
                 "pinning": {
-                    "description": "",
-                    "label": ""
+                    "description": "Kus kinnitatud vestlus näidatakse kõigi vestluse lehel.",
+                    "label": "Kinnitamine"
                 }
             }
         },
@@ -39,7 +39,7 @@
             "gambits": {
                 "discussions": {
                     "sticky": {
-                        "key": ""
+                        "key": "kinnitatud"
                     }
                 }
             }
@@ -52,8 +52,8 @@
         "lib": {
             "browser": {
                 "discussion": {
-                    "stickied": "",
-                    "unstickied": ""
+                    "stickied": "Kinnitatud vestlus {discussion}",
+                    "unstickied": "Vestluse {discussion} kinnitus eemaldati"
                 }
             }
         }
