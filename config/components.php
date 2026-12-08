@@ -580,6 +580,9 @@ return [
 	'ernestdefoe-syllabus' => [
 		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/syllabus/1.6.3/locale/en.yml',
 	],
+	'ernestdefoe-teaser' => [
+		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/teaser/1.0.2/locale/en.yml',
+	],
 	'ernestdefoe-testimonials' => [
 		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/testimonials/1.2.2/locale/en.yml',
 	],
