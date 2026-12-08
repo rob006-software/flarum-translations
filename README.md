@@ -1119,6 +1119,7 @@ Missing extension? Read [this](https://github.com/rob006-software/flarum-transla
 | [`ernestdefoe-studio`](https://weblate.rob006.net/projects/flarum2/ernestdefoe-studio) | [`ernestdefoe/studio`](https://github.com/ernestdefoe/studio) |
 | [`ernestdefoe-surveyor`](https://weblate.rob006.net/projects/flarum2/ernestdefoe-surveyor) | [`ernestdefoe/surveyor`](https://github.com/ernestdefoe/surveyor) |
 | [`ernestdefoe-syllabus`](https://weblate.rob006.net/projects/flarum2/ernestdefoe-syllabus) | [`ernestdefoe/syllabus`](https://github.com/ernestdefoe/syllabus) |
+| [`ernestdefoe-teaser`](https://weblate.rob006.net/projects/flarum2/ernestdefoe-teaser) | [`ernestdefoe/teaser`](https://github.com/ernestdefoe/teaser) |
 | [`ernestdefoe-testimonials`](https://weblate.rob006.net/projects/flarum2/ernestdefoe-testimonials) | [`ernestdefoe/testimonials`](https://github.com/ernestdefoe/testimonials) |
 | [`ernestdefoe-theme-toggle`](https://weblate.rob006.net/projects/flarum2/ernestdefoe-theme-toggle) | [`ernestdefoe/theme-toggle`](https://github.com/ernestdefoe/theme-toggle) |
 | [`ernestdefoe-tier-lists`](https://weblate.rob006.net/projects/flarum2/ernestdefoe-tier-lists) | [`ernestdefoe/tier-lists`](https://github.com/ernestdefoe/tier-lists) |
