@@ -10,7 +10,7 @@ are fully in sync and are not listed here.
 | [Chinese (Traditional)](zh_Hant.md) (`zh_Hant`) | 3 | 0 | 1 |
 | [Czech](cs.md) (`cs`) | 37 | 128 | 15 |
 | [Danish](da.md) (`da`) | 2 | 347 | 10 |
-| [Estonian](et.md) (`et`) | 5 | 653 | 57 |
+| [Estonian](et.md) (`et`) | 5 | 718 | 64 |
 | [German](de.md) (`de`) | 4 | 7 | 4 |
 | [German (formal)](de@formal.md) (`de@formal`) | 3 | 7 | 3 |
 | [Hebrew](he.md) (`he`) | 1 | 2 | 1 |

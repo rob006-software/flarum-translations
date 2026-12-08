@@ -2,8 +2,8 @@
 
 Translations for Estonian (`et`) are inherited from Flarum 1.x, but they can be adjusted
 independently after inheritance. This page lists all strings which have the same source string on both
-sides, but do not match between them: **5** are translated differently and **653** are
-translated only in `et`. Altogether they cover **57** components.
+sides, but do not match between them: **5** are translated differently and **718** are
+translated only in `et`. Altogether they cover **64** components.
 
 <!-- {% raw %} -->
 
@@ -12,62 +12,69 @@ translated only in `et`. Altogether they cover **57** components.
 
 | Component | Different translations | Missing translations |
 | --- | --- | --- |
-| `el-choco-admin-console` | 0 | [1](#el-choco-admin-console-missing) |
+| `datlechin-passkey` | 0 | [14](#datlechin-passkey-missing) |
+| `el-choco-admin-console` | 0 | [2](#el-choco-admin-console-missing) |
 | `ernestdefoe-aurora` | 0 | [20](#ernestdefoe-aurora-missing) |
-| `ffans-threadmarks` | 0 | [20](#ffans-threadmarks-missing) |
+| `ffans-creator-declarations` | 0 | [7](#ffans-creator-declarations-missing) |
+| `ffans-threadmarks` | 0 | [21](#ffans-threadmarks-missing) |
 | `flarum-audit` | 0 | [24](#flarum-audit-missing) |
-| `floxum-payments` | 0 | [1](#floxum-payments-missing) |
+| `floxum-payments` | 0 | [3](#floxum-payments-missing) |
 | `fof-badges` | 0 | [155](#fof-badges-missing) |
 | `fof-best-answer` | 0 | [9](#fof-best-answer-missing) |
+| `fof-blog` | 0 | [5](#fof-blog-missing) |
 | `fof-bookmarks` | 0 | [6](#fof-bookmarks-missing) |
 | `fof-categories` | 0 | [1](#fof-categories-missing) |
 | `fof-follow-tags` | 0 | [7](#fof-follow-tags-missing) |
 | `fof-horizon` | 0 | [5](#fof-horizon-missing) |
-| `fof-mailing` | 0 | [4](#fof-mailing-missing) |
+| `fof-mailing` | 0 | [5](#fof-mailing-missing) |
 | `fof-move-posts` | 0 | [5](#fof-move-posts-missing) |
 | `fof-polls` | 0 | [30](#fof-polls-missing) |
 | `fof-rich-text` | 0 | [4](#fof-rich-text-missing) |
 | `fof-sentry` | 0 | [3](#fof-sentry-missing) |
 | `fof-seo` | 0 | [44](#fof-seo-missing) |
 | `fof-signature` | 0 | [8](#fof-signature-missing) |
-| `fof-upgrade-advisor` | 0 | [37](#fof-upgrade-advisor-missing) |
+| `fof-upgrade-advisor` | 0 | [38](#fof-upgrade-advisor-missing) |
 | `fof-user-bio` | [1](#fof-user-bio) | 0 |
-| `forumaker-magicbb` | 0 | [3](#forumaker-magicbb-missing) |
+| `forumaker-magicbb` | 0 | [5](#forumaker-magicbb-missing) |
 | `forumaker-magicread` | [1](#forumaker-magicread) | [13](#forumaker-magicread-missing) |
 | `forumaker-magicslider` | 0 | [26](#forumaker-magicslider-missing) |
-| `huoxin-filter-rule-manager` | 0 | [3](#huoxin-filter-rule-manager-missing) |
-| `huoxin-money-with-history` | 0 | [1](#huoxin-money-with-history-missing) |
-| `huseyinfiliz-awards` | 0 | [3](#huseyinfiliz-awards-missing) |
-| `huseyinfiliz-custom-profile-page` | 0 | [1](#huseyinfiliz-custom-profile-page-missing) |
+| `forumfortress-flarum` | 0 | [1](#forumfortress-flarum-missing) |
+| `huoxin-filter-rule-manager` | 0 | [5](#huoxin-filter-rule-manager-missing) |
+| `huoxin-money-with-history` | 0 | [2](#huoxin-money-with-history-missing) |
+| `huseyinfiliz-awards` | 0 | [6](#huseyinfiliz-awards-missing) |
+| `huseyinfiliz-bump` | 0 | [1](#huseyinfiliz-bump-missing) |
+| `huseyinfiliz-custom-profile-page` | 0 | [4](#huseyinfiliz-custom-profile-page-missing) |
 | `huseyinfiliz-diff` | 0 | [13](#huseyinfiliz-diff-missing) |
-| `huseyinfiliz-language-detection` | 0 | [3](#huseyinfiliz-language-detection-missing) |
-| `huseyinfiliz-leaderboard` | 0 | [2](#huseyinfiliz-leaderboard-missing) |
+| `huseyinfiliz-language-detection` | 0 | [6](#huseyinfiliz-language-detection-missing) |
+| `huseyinfiliz-leaderboard` | 0 | [5](#huseyinfiliz-leaderboard-missing) |
 | `huseyinfiliz-notificationhub` | 0 | [1](#huseyinfiliz-notificationhub-missing) |
-| `huseyinfiliz-pickem` | 0 | [2](#huseyinfiliz-pickem-missing) |
+| `huseyinfiliz-pickem` | 0 | [3](#huseyinfiliz-pickem-missing) |
 | `huseyinfiliz-sticky-title` | 0 | [1](#huseyinfiliz-sticky-title-missing) |
 | `linkrobins-birdseye` | 0 | [49](#linkrobins-birdseye-missing) |
-| `linkrobins-discussion-banners` | 0 | [3](#linkrobins-discussion-banners-missing) |
+| `linkrobins-discussion-banners` | 0 | [4](#linkrobins-discussion-banners-missing) |
 | `michaelbelgium-ai-autoreply` | 0 | [3](#michaelbelgium-ai-autoreply-missing) |
-| `peopleinside-fla-powcaptcha` | 0 | [1](#peopleinside-fla-powcaptcha-missing) |
-| `pianotell-flamoji` | 0 | [62](#pianotell-flamoji-missing) |
-| `prm-forum-activity` | 0 | [2](#prm-forum-activity-missing) |
+| `peopleinside-fla-powcaptcha` | 0 | [2](#peopleinside-fla-powcaptcha-missing) |
+| `pianotell-flamoji` | 0 | [63](#pianotell-flamoji-missing) |
+| `prm-forum-activity` | 0 | [3](#prm-forum-activity-missing) |
 | `prm-hero-image` | [1](#prm-hero-image) | 0 |
 | `prm-messages` | 0 | [3](#prm-messages-missing) |
 | `prm-moderation` | 0 | [1](#prm-moderation-missing) |
 | `prm-rank-banner` | 0 | [21](#prm-rank-banner-missing) |
+| `prm-trade-feedback` | 0 | [1](#prm-trade-feedback-missing) |
 | `quasimo-carousel-grids` | 0 | [20](#quasimo-carousel-grids-missing) |
-| `quasimo-tag-sidebar` | 0 | [3](#quasimo-tag-sidebar-missing) |
+| `quasimo-tag-sidebar` | 0 | [5](#quasimo-tag-sidebar-missing) |
 | `ralkage-account-lockout` | 0 | [7](#ralkage-account-lockout-missing) |
 | `ralkage-ad-management` | 0 | [3](#ralkage-ad-management-missing) |
 | `ralkage-cap-captcha` | 0 | [1](#ralkage-cap-captcha-missing) |
-| `ralkage-linked-accounts` | 0 | [2](#ralkage-linked-accounts-missing) |
-| `ralkage-profile-messages` | 0 | [3](#ralkage-profile-messages-missing) |
-| `resofire-blog-cards` | 0 | [4](#resofire-blog-cards-missing) |
-| `resofire-digest-mail` | 0 | [1](#resofire-digest-mail-missing) |
+| `ralkage-civility-filter` | 0 | [1](#ralkage-civility-filter-missing) |
+| `ralkage-linked-accounts` | 0 | [3](#ralkage-linked-accounts-missing) |
+| `ralkage-profile-messages` | 0 | [4](#ralkage-profile-messages-missing) |
+| `resofire-blog-cards` | 0 | [5](#resofire-blog-cards-missing) |
+| `resofire-digest-mail` | 0 | [2](#resofire-digest-mail-missing) |
 | `resofire-menu-control` | [1](#resofire-menu-control) | 0 |
 | `tapao-auto-ai-moderation` | 0 | [3](#tapao-auto-ai-moderation-missing) |
 | `tapao-custom-landing-page` | [1](#tapao-custom-landing-page) | 0 |
-| `tapao-line-notification` | 0 | [3](#tapao-line-notification-missing) |
+| `tapao-line-notification` | 0 | [4](#tapao-line-notification-missing) |
 | `vlssu-cravatar` | 0 | [2](#vlssu-cravatar-missing) |
 
 
@@ -149,7 +156,130 @@ Lülita <ins>sisse </ins>kohandatud avaleht<del> sisse</del>
 These strings are translated only in `et`, so there is nothing to inherit from Flarum 1.x - they could be used to fill the gaps there. Each entry contains the English source string, followed by the translation available only in `et`.
 
 
+### `datlechin-passkey` (missing)
+
+#### [`datlechin-passkey.admin.settings.user_verification_label`](https://weblate.rob006.net/translate/flarum2/datlechin-passkey/et/?q=context%3A%3D%22datlechin-passkey.admin.settings.user_verification_label%22)
+
+> User verification
+
+```diff
++Kasutaja kinnitamine
+```
+
+#### [`datlechin-passkey.forum.required.set_up`](https://weblate.rob006.net/translate/flarum2/datlechin-passkey/et/?q=context%3A%3D%22datlechin-passkey.forum.required.set_up%22)
+
+> Set up now
+
+```diff
++Seadista kohe
+```
+
+#### [`datlechin-passkey.forum.settings.add_modal.cancel_button`](https://weblate.rob006.net/translate/flarum2/datlechin-passkey/et/?q=context%3A%3D%22datlechin-passkey.forum.settings.add_modal.cancel_button%22)
+
+> Cancel
+
+```diff
++Loobu
+```
+
+#### [`datlechin-passkey.forum.settings.add_modal.register_button`](https://weblate.rob006.net/translate/flarum2/datlechin-passkey/et/?q=context%3A%3D%22datlechin-passkey.forum.settings.add_modal.register_button%22)
+
+> Register
+
+```diff
++Registreeri
+```
+
+#### [`datlechin-passkey.forum.settings.list.added_label`](https://weblate.rob006.net/translate/flarum2/datlechin-passkey/et/?q=context%3A%3D%22datlechin-passkey.forum.settings.list.added_label%22)
+
+> Added
+
+```diff
++Lisatud
+```
+
+#### [`datlechin-passkey.forum.settings.list.device_only`](https://weblate.rob006.net/translate/flarum2/datlechin-passkey/et/?q=context%3A%3D%22datlechin-passkey.forum.settings.list.device_only%22)
+
+> This device only
+
+```diff
++Ainult see seade
+```
+
+#### [`datlechin-passkey.forum.settings.list.last_used_label`](https://weblate.rob006.net/translate/flarum2/datlechin-passkey/et/?q=context%3A%3D%22datlechin-passkey.forum.settings.list.last_used_label%22)
+
+> Last used
+
+```diff
++Viimati kasutatud
+```
+
+#### [`datlechin-passkey.forum.settings.list.never_used`](https://weblate.rob006.net/translate/flarum2/datlechin-passkey/et/?q=context%3A%3D%22datlechin-passkey.forum.settings.list.never_used%22)
+
+> Never used
+
+```diff
++Mitte kunagi kasutatud
+```
+
+#### [`datlechin-passkey.forum.settings.list.rename_button`](https://weblate.rob006.net/translate/flarum2/datlechin-passkey/et/?q=context%3A%3D%22datlechin-passkey.forum.settings.list.rename_button%22)
+
+> Rename
+
+```diff
++Nimeta ümber
+```
+
+#### [`datlechin-passkey.forum.settings.list.synced`](https://weblate.rob006.net/translate/flarum2/datlechin-passkey/et/?q=context%3A%3D%22datlechin-passkey.forum.settings.list.synced%22)
+
+> Synced
+
+```diff
++Sünkroonitud
+```
+
+#### [`datlechin-passkey.forum.settings.rename_modal.cancel_button`](https://weblate.rob006.net/translate/flarum2/datlechin-passkey/et/?q=context%3A%3D%22datlechin-passkey.forum.settings.rename_modal.cancel_button%22)
+
+> Cancel
+
+```diff
++Loobu
+```
+
+#### [`datlechin-passkey.forum.settings.rename_modal.save_button`](https://weblate.rob006.net/translate/flarum2/datlechin-passkey/et/?q=context%3A%3D%22datlechin-passkey.forum.settings.rename_modal.save_button%22)
+
+> Save
+
+```diff
++Salvesta
+```
+
+#### [`datlechin-passkey.forum.settings.revoke_modal.cancel_button`](https://weblate.rob006.net/translate/flarum2/datlechin-passkey/et/?q=context%3A%3D%22datlechin-passkey.forum.settings.revoke_modal.cancel_button%22)
+
+> Cancel
+
+```diff
++Loobu
+```
+
+#### [`datlechin-passkey.forum.suggest.not_now`](https://weblate.rob006.net/translate/flarum2/datlechin-passkey/et/?q=context%3A%3D%22datlechin-passkey.forum.suggest.not_now%22)
+
+> Not now
+
+```diff
++Mitte kohe
+```
+
+
 ### `el-choco-admin-console` (missing)
+
+#### [`el-choco-admin-console.admin.saving`](https://weblate.rob006.net/translate/flarum2/el-choco-admin-console/et/?q=context%3A%3D%22el-choco-admin-console.admin.saving%22)
+
+> Saving job …
+
+```diff
++Töö salvestamine …
+```
 
 #### [`el-choco-admin-console.admin.title`](https://weblate.rob006.net/translate/flarum2/el-choco-admin-console/et/?q=context%3A%3D%22el-choco-admin-console.admin.title%22)
 
@@ -323,6 +453,65 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 ```
 
 
+### `ffans-creator-declarations` (missing)
+
+#### [`ffans-creator-declarations.forum.info_modal.reference`](https://weblate.rob006.net/translate/flarum2/ffans-creator-declarations/et/?q=context%3A%3D%22ffans-creator-declarations.forum.info_modal.reference%22)
+
+> Reference: 
+
+```diff
++Viide: 
+```
+
+#### [`ffans-creator-declarations.forum.info_modal.source`](https://weblate.rob006.net/translate/flarum2/ffans-creator-declarations/et/?q=context%3A%3D%22ffans-creator-declarations.forum.info_modal.source%22)
+
+> Source: 
+
+```diff
++Allikas: 
+```
+
+#### [`ffans-creator-declarations.forum.modal.link_title_placeholder`](https://weblate.rob006.net/translate/flarum2/ffans-creator-declarations/et/?q=context%3A%3D%22ffans-creator-declarations.forum.modal.link_title_placeholder%22)
+
+> Link name (optional)
+
+```diff
++Lingi nimi (valikuline)
+```
+
+#### [`ffans-creator-declarations.lib.categories.authenticity`](https://weblate.rob006.net/translate/flarum2/ffans-creator-declarations/et/?q=context%3A%3D%22ffans-creator-declarations.lib.categories.authenticity%22)
+
+> Authenticity
+
+```diff
++Autentsus
+```
+
+#### [`ffans-creator-declarations.lib.categories.source`](https://weblate.rob006.net/translate/flarum2/ffans-creator-declarations/et/?q=context%3A%3D%22ffans-creator-declarations.lib.categories.source%22)
+
+> Content source
+
+```diff
++Sisu allikas
+```
+
+#### [`ffans-creator-declarations.lib.declarations.ai_generated.label`](https://weblate.rob006.net/translate/flarum2/ffans-creator-declarations/et/?q=context%3A%3D%22ffans-creator-declarations.lib.declarations.ai_generated.label%22)
+
+> AI-generated content
+
+```diff
++AI-ga loodud sisu
+```
+
+#### [`ffans-creator-declarations.lib.declarations.original.label`](https://weblate.rob006.net/translate/flarum2/ffans-creator-declarations/et/?q=context%3A%3D%22ffans-creator-declarations.lib.declarations.original.label%22)
+
+> Original content
+
+```diff
++Originaalsisu
+```
+
+
 ### `ffans-threadmarks` (missing)
 
 #### [`ffans-threadmarks.admin.edit_type_modal.delete_button`](https://weblate.rob006.net/translate/flarum2/ffans-threadmarks/et/?q=context%3A%3D%22ffans-threadmarks.admin.edit_type_modal.delete_button%22)
@@ -355,6 +544,14 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 
 ```diff
 +=> ffans-threadmarks.ref.key
+```
+
+#### [`ffans-threadmarks.admin.types.source_heading`](https://weblate.rob006.net/translate/flarum2/ffans-threadmarks/et/?q=context%3A%3D%22ffans-threadmarks.admin.types.source_heading%22)
+
+> Source
+
+```diff
++Allikas
 ```
 
 #### [`ffans-threadmarks.admin.types.type_heading`](https://weblate.rob006.net/translate/flarum2/ffans-threadmarks/et/?q=context%3A%3D%22ffans-threadmarks.admin.types.type_heading%22)
@@ -689,6 +886,22 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 
 ```diff
 +Jätka maksmist
+```
+
+#### [`floxum-payments.forum.subscription-card.pta`](https://weblate.rob006.net/translate/flarum2/floxum-payments/et/?q=context%3A%3D%22floxum-payments.forum.subscription-card.pta%22)
+
+> Paid to access
+
+```diff
++Ligipääsemiseks maksa
+```
+
+#### [`floxum-payments.forum.subscription-card.ptv`](https://weblate.rob006.net/translate/flarum2/floxum-payments/et/?q=context%3A%3D%22floxum-payments.forum.subscription-card.ptv%22)
+
+> Paid to view
+
+```diff
++Vaatamiseks maksa
 ```
 
 
@@ -2012,6 +2225,49 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 ```
 
 
+### `fof-blog` (missing)
+
+#### [`fof-blog.admin.settings.allow_comments_text`](https://weblate.rob006.net/translate/flarum2/fof-blog/et/?q=context%3A%3D%22fof-blog.admin.settings.allow_comments_text%22)
+
+> By default, allow comments on blog posts. When disabled, it can be enabled individually per blog post. &lt;b&gt;Note:&lt;/b&gt; Changing this setting will not affect pre-existing blog posts.
+
+```diff
++Vaikimisi on blogi postituste kommenteerimine lubatud. Kui see on välja lülitatud, siis seda saab iga blogi postituse puhul ükshaaval sisse lülitada. <b>Märkus:</b> Selle seade muutmine ei mõjuta olemasolevaid blogipostitusi.
+```
+
+#### [`fof-blog.admin.settings.featured_count_text`](https://weblate.rob006.net/translate/flarum2/fof-blog/et/?q=context%3A%3D%22fof-blog.admin.settings.featured_count_text%22)
+
+> How many posts should be displayed in a big grid at the top of a blog page?
+
+```diff
++Kui palju postitusi peaks näitama suures ruudustikus blogi lehe kohal?
+```
+
+#### [`fof-blog.admin.settings.hide_tags_in_taglist_text`](https://weblate.rob006.net/translate/flarum2/fof-blog/et/?q=context%3A%3D%22fof-blog.admin.settings.hide_tags_in_taglist_text%22)
+
+> When enabled, this extension will hide the blog tags from your homepage.
+
+```diff
++Kui see on sisse lülitatud, siis see lisaprogramm peidab blogi sildid sinu avalehelt.
+```
+
+#### [`fof-blog.admin.settings.selected_category_count`](https://weblate.rob006.net/translate/flarum2/fof-blog/et/?q=context%3A%3D%22fof-blog.admin.settings.selected_category_count%22)
+
+> {count, plural, one {You have # category selected} other {You have # categories selected}}
+
+```diff
++{count, plural, one {# kategooria on valitud} other {# kategooriat on valitud}}
+```
+
+#### [`fof-blog.admin.settings.show_tag_hierarchy_text`](https://weblate.rob006.net/translate/flarum2/fof-blog/et/?q=context%3A%3D%22fof-blog.admin.settings.show_tag_hierarchy_text%22)
+
+> Add spacing to child-categories and give the category-list a hierarchy.
+
+```diff
++Lisa alamkategooriatele vahed ja anna kategooriate nimekirjale hierarhia.
+```
+
+
 ### `fof-bookmarks` (missing)
 
 #### [`fof-bookmarks.admin.settings.independent_button`](https://weblate.rob006.net/translate/flarum2/fof-bookmarks/et/?q=context%3A%3D%22fof-bookmarks.admin.settings.independent_button%22)
@@ -2208,6 +2464,14 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 
 ```diff
 +=> fof-mailing.ref.default_subject
+```
+
+#### [`fof-mailing.forum.modal_mail.subject_label`](https://weblate.rob006.net/translate/flarum2/fof-mailing/et/?q=context%3A%3D%22fof-mailing.forum.modal_mail.subject_label%22)
+
+> Subject
+
+```diff
++Teema
 ```
 
 
@@ -3159,6 +3423,14 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 +Kontrollimine ebaõnnestus
 ```
 
+#### [`fof-upgrade-advisor.admin.overall.reasons.check`](https://weblate.rob006.net/translate/flarum2/fof-upgrade-advisor/et/?q=context%3A%3D%22fof-upgrade-advisor.admin.overall.reasons.check%22)
+
+> {title} needs fixing
+
+```diff
++{title} vajab parandamist
+```
+
 #### [`fof-upgrade-advisor.admin.repositories.add_composer`](https://weblate.rob006.net/translate/flarum2/fof-upgrade-advisor/et/?q=context%3A%3D%22fof-upgrade-advisor.admin.repositories.add_composer%22)
 
 > Add repository
@@ -3282,12 +3554,28 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 
 ### `forumaker-magicbb` (missing)
 
+#### [`forumaker-magicbb.admin.settings.bb_audio`](https://weblate.rob006.net/translate/flarum2/forumaker-magicbb/et/?q=context%3A%3D%22forumaker-magicbb.admin.settings.bb_audio%22)
+
+> Audio
+
+```diff
++Heli
+```
+
 #### [`forumaker-magicbb.admin.settings.bb_color`](https://weblate.rob006.net/translate/flarum2/forumaker-magicbb/et/?q=context%3A%3D%22forumaker-magicbb.admin.settings.bb_color%22)
 
 > Color
 
 ```diff
 +Värv
+```
+
+#### [`forumaker-magicbb.admin.settings.bb_image`](https://weblate.rob006.net/translate/flarum2/forumaker-magicbb/et/?q=context%3A%3D%22forumaker-magicbb.admin.settings.bb_image%22)
+
+> Image alignment
+
+```diff
++Pildi joondus
 ```
 
 #### [`forumaker-magicbb.admin.settings.bb_justify`](https://weblate.rob006.net/translate/flarum2/forumaker-magicbb/et/?q=context%3A%3D%22forumaker-magicbb.admin.settings.bb_justify%22)
@@ -3625,7 +3913,34 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 ```
 
 
+### `forumfortress-flarum` (missing)
+
+#### [`forumfortress-flarum.admin.settings.add_detected_proxy`](https://weblate.rob006.net/translate/flarum2/forumfortress-flarum/et/?q=context%3A%3D%22forumfortress-flarum.admin.settings.add_detected_proxy%22)
+
+> Add detected proxy
+
+```diff
++Lisa kaitstud proksi
+```
+
+
 ### `huoxin-filter-rule-manager` (missing)
+
+#### [`huoxin-filter-rule-manager.admin.add_ruleset`](https://weblate.rob006.net/translate/flarum2/huoxin-filter-rule-manager/et/?q=context%3A%3D%22huoxin-filter-rule-manager.admin.add_ruleset%22)
+
+> Add ruleset
+
+```diff
++Lisa reeglite komplekt
+```
+
+#### [`huoxin-filter-rule-manager.admin.registry_headers.global_tokens`](https://weblate.rob006.net/translate/flarum2/huoxin-filter-rule-manager/et/?q=context%3A%3D%22huoxin-filter-rule-manager.admin.registry_headers.global_tokens%22)
+
+> Global
+
+```diff
++Üldine
+```
 
 #### [`huoxin-filter-rule-manager.admin.registry_tabs.providers`](https://weblate.rob006.net/translate/flarum2/huoxin-filter-rule-manager/et/?q=context%3A%3D%22huoxin-filter-rule-manager.admin.registry_tabs.providers%22)
 
@@ -3654,6 +3969,14 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 
 ### `huoxin-money-with-history` (missing)
 
+#### [`huoxin-money-with-history.admin.settings.remove_money_trigger`](https://weblate.rob006.net/translate/flarum2/huoxin-money-with-history/et/?q=context%3A%3D%22huoxin-money-with-history.admin.settings.remove_money_trigger%22)
+
+> Automatically update money
+
+```diff
++Uuenda raha automaatselt
+```
+
 #### [`huoxin-money-with-history.forum.modal.submit_button`](https://weblate.rob006.net/translate/flarum2/huoxin-money-with-history/et/?q=context%3A%3D%22huoxin-money-with-history.forum.modal.submit_button%22)
 
 > =&gt; core.ref.save\_changes
@@ -3664,6 +3987,14 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 
 
 ### `huseyinfiliz-awards` (missing)
+
+#### [`huseyinfiliz-awards.admin.awards.title`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-awards/et/?q=context%3A%3D%22huseyinfiliz-awards.admin.awards.title%22)
+
+> Manage Awards
+
+```diff
++Halda auhindasid
+```
 
 #### [`huseyinfiliz-awards.admin.nav.title`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-awards/et/?q=context%3A%3D%22huseyinfiliz-awards.admin.nav.title%22)
 
@@ -3681,6 +4012,22 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 +Auhinnad
 ```
 
+#### [`huseyinfiliz-awards.admin.tabs.settings`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-awards/et/?q=context%3A%3D%22huseyinfiliz-awards.admin.tabs.settings%22)
+
+> Settings
+
+```diff
++Seaded
+```
+
+#### [`huseyinfiliz-awards.admin.tabs.suggestions`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-awards/et/?q=context%3A%3D%22huseyinfiliz-awards.admin.tabs.suggestions%22)
+
+> Suggestions
+
+```diff
++Soovitused
+```
+
 #### [`huseyinfiliz-awards.admin.title`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-awards/et/?q=context%3A%3D%22huseyinfiliz-awards.admin.title%22)
 
 > Awards Management
@@ -3690,7 +4037,42 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 ```
 
 
+### `huseyinfiliz-bump` (missing)
+
+#### [`huseyinfiliz-bump.admin.stats.week_bumps`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-bump/et/?q=context%3A%3D%22huseyinfiliz-bump.admin.stats.week_bumps%22)
+
+> This Week
+
+```diff
++See nädal
+```
+
+
 ### `huseyinfiliz-custom-profile-page` (missing)
+
+#### [`huseyinfiliz-custom-profile-page.admin.settings.format_html`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-custom-profile-page/et/?q=context%3A%3D%22huseyinfiliz-custom-profile-page.admin.settings.format_html%22)
+
+> HTML
+
+```diff
++HTML
+```
+
+#### [`huseyinfiliz-custom-profile-page.admin.settings.format_markdown`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-custom-profile-page/et/?q=context%3A%3D%22huseyinfiliz-custom-profile-page.admin.settings.format_markdown%22)
+
+> Markdown
+
+```diff
++Markdown
+```
+
+#### [`huseyinfiliz-custom-profile-page.admin.settings.format_text`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-custom-profile-page/et/?q=context%3A%3D%22huseyinfiliz-custom-profile-page.admin.settings.format_text%22)
+
+> Plain Text
+
+```diff
++Lihttekst
+```
 
 #### [`huseyinfiliz-custom-profile-page.admin.settings.tab_title`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-custom-profile-page/et/?q=context%3A%3D%22huseyinfiliz-custom-profile-page.admin.settings.tab_title%22)
 
@@ -3810,6 +4192,14 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 
 ### `huseyinfiliz-language-detection` (missing)
 
+#### [`huseyinfiliz-language-detection.admin.dashboard.load_failed`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-language-detection/et/?q=context%3A%3D%22huseyinfiliz-language-detection.admin.dashboard.load_failed%22)
+
+> The statistics could not be loaded.
+
+```diff
++Statistika laadimine ebaõnnestus.
+```
+
 #### [`huseyinfiliz-language-detection.admin.dashboard.tab_countries`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-language-detection/et/?q=context%3A%3D%22huseyinfiliz-language-detection.admin.dashboard.tab_countries%22)
 
 > Countries
@@ -3834,8 +4224,48 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 +Puudub
 ```
 
+#### [`huseyinfiliz-language-detection.admin.dashboard.window_30`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-language-detection/et/?q=context%3A%3D%22huseyinfiliz-language-detection.admin.dashboard.window_30%22)
+
+> 30 days
+
+```diff
++30 päeva
+```
+
+#### [`huseyinfiliz-language-detection.admin.dashboard.window_90`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-language-detection/et/?q=context%3A%3D%22huseyinfiliz-language-detection.admin.dashboard.window_90%22)
+
+> 90 days
+
+```diff
++90 päeva
+```
+
 
 ### `huseyinfiliz-leaderboard` (missing)
+
+#### [`huseyinfiliz-leaderboard.admin.modals.cancel`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-leaderboard/et/?q=context%3A%3D%22huseyinfiliz-leaderboard.admin.modals.cancel%22)
+
+> Cancel
+
+```diff
++Loobu
+```
+
+#### [`huseyinfiliz-leaderboard.admin.modals.close`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-leaderboard/et/?q=context%3A%3D%22huseyinfiliz-leaderboard.admin.modals.close%22)
+
+> Close
+
+```diff
++Sulge
+```
+
+#### [`huseyinfiliz-leaderboard.admin.modals.select_groups`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-leaderboard/et/?q=context%3A%3D%22huseyinfiliz-leaderboard.admin.modals.select_groups%22)
+
+> Select Groups
+
+```diff
++Vali grupid
+```
 
 #### [`huseyinfiliz-leaderboard.admin.tabs.maintenance`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-leaderboard/et/?q=context%3A%3D%22huseyinfiliz-leaderboard.admin.tabs.maintenance%22)
 
@@ -3866,6 +4296,14 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 
 
 ### `huseyinfiliz-pickem` (missing)
+
+#### [`huseyinfiliz-pickem.lib.common.away`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-pickem/et/?q=context%3A%3D%22huseyinfiliz-pickem.lib.common.away%22)
+
+> Away
+
+```diff
++Eemal
+```
 
 #### [`huseyinfiliz-pickem.lib.common.team`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-pickem/et/?q=context%3A%3D%22huseyinfiliz-pickem.lib.common.team%22)
 
@@ -4316,6 +4754,14 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 +Bännerid
 ```
 
+#### [`linkrobins-discussion-banners.admin.settings.bottom_heading`](https://weblate.rob006.net/translate/flarum2/linkrobins-discussion-banners/et/?q=context%3A%3D%22linkrobins-discussion-banners.admin.settings.bottom_heading%22)
+
+> Below the discussion
+
+```diff
++Vestluse all
+```
+
 
 ### `michaelbelgium-ai-autoreply` (missing)
 
@@ -4345,6 +4791,14 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 
 
 ### `peopleinside-fla-powcaptcha` (missing)
+
+#### [`peopleinside-powcaptcha.admin.settings.level_label`](https://weblate.rob006.net/translate/flarum2/peopleinside-fla-powcaptcha/et/?q=context%3A%3D%22peopleinside-powcaptcha.admin.settings.level_label%22)
+
+> Difficulty level
+
+```diff
++Raskustase
+```
 
 #### [`peopleinside-powcaptcha.admin.settings.log_ip_help`](https://weblate.rob006.net/translate/flarum2/peopleinside-fla-powcaptcha/et/?q=context%3A%3D%22peopleinside-powcaptcha.admin.settings.log_ip_help%22)
 
@@ -4483,6 +4937,14 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 
 ```diff
 +Laadi üles JSON
+```
+
+#### [`pianotell-flamoji.admin.settings.auto_hide_label`](https://weblate.rob006.net/translate/flarum2/pianotell-flamoji/et/?q=context%3A%3D%22pianotell-flamoji.admin.settings.auto_hide_label%22)
+
+> Auto hide
+
+```diff
++Peida automaatselt
 ```
 
 #### [`pianotell-flamoji.admin.settings.category_settings_heading`](https://weblate.rob006.net/translate/flarum2/pianotell-flamoji/et/?q=context%3A%3D%22pianotell-flamoji.admin.settings.category_settings_heading%22)
@@ -4872,6 +5334,14 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 +Vaikimisi tegevuste kaart
 ```
 
+#### [`prm-forum-activity.admin.settings.default_tab_newest`](https://weblate.rob006.net/translate/flarum2/prm-forum-activity/et/?q=context%3A%3D%22prm-forum-activity.admin.settings.default_tab_newest%22)
+
+> New topics
+
+```diff
++Uued teemad
+```
+
 
 ### `prm-messages` (missing)
 
@@ -5082,6 +5552,17 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 ```
 
 
+### `prm-trade-feedback` (missing)
+
+#### [`prm-trade-feedback.forum.leave_button`](https://weblate.rob006.net/translate/flarum2/prm-trade-feedback/et/?q=context%3A%3D%22prm-trade-feedback.forum.leave_button%22)
+
+> Leave feedback
+
+```diff
++Jäta tagasiside
+```
+
+
 ### `quasimo-carousel-grids` (missing)
 
 #### [`carousel-grids.admin.add_item`](https://weblate.rob006.net/translate/flarum2/quasimo-carousel-grids/et/?q=context%3A%3D%22carousel-grids.admin.add_item%22)
@@ -5247,6 +5728,14 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 
 ### `quasimo-tag-sidebar` (missing)
 
+#### [`quasimo-tag-sidebar.forum.cancel_button`](https://weblate.rob006.net/translate/flarum2/quasimo-tag-sidebar/et/?q=context%3A%3D%22quasimo-tag-sidebar.forum.cancel_button%22)
+
+> Cancel
+
+```diff
++Loobu
+```
+
 #### [`quasimo-tag-sidebar.forum.edit_button`](https://weblate.rob006.net/translate/flarum2/quasimo-tag-sidebar/et/?q=context%3A%3D%22quasimo-tag-sidebar.forum.edit_button%22)
 
 > Edit Sidebar
@@ -5261,6 +5750,14 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 
 ```diff
 +Muuda külgriba: {tag}
+```
+
+#### [`quasimo-tag-sidebar.forum.save_button`](https://weblate.rob006.net/translate/flarum2/quasimo-tag-sidebar/et/?q=context%3A%3D%22quasimo-tag-sidebar.forum.save_button%22)
+
+> Save
+
+```diff
++Salvesta
 ```
 
 #### [`quasimo-tag-sidebar.forum.sidebar_label_html`](https://weblate.rob006.net/translate/flarum2/quasimo-tag-sidebar/et/?q=context%3A%3D%22quasimo-tag-sidebar.forum.sidebar_label_html%22)
@@ -5369,7 +5866,26 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 ```
 
 
+### `ralkage-civility-filter` (missing)
+
+#### [`ralkage-civility-filter.admin.settings.openai_api_key_label`](https://weblate.rob006.net/translate/flarum2/ralkage-civility-filter/et/?q=context%3A%3D%22ralkage-civility-filter.admin.settings.openai_api_key_label%22)
+
+> OpenAI API Key
+
+```diff
++OpenAI API võti
+```
+
+
 ### `ralkage-linked-accounts` (missing)
+
+#### [`ralkage-linked-accounts.admin.permissions.use`](https://weblate.rob006.net/translate/flarum2/ralkage-linked-accounts/et/?q=context%3A%3D%22ralkage-linked-accounts.admin.permissions.use%22)
+
+> Use linked accounts
+
+```diff
++Kasuta seotud kontosid
+```
 
 #### [`ralkage-linked-accounts.admin.tabs.logs`](https://weblate.rob006.net/translate/flarum2/ralkage-linked-accounts/et/?q=context%3A%3D%22ralkage-linked-accounts.admin.tabs.logs%22)
 
@@ -5414,8 +5930,24 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 +Profiilisõnumid
 ```
 
+#### [`ralkage-profile-messages.forum.user.messages_load_more_button`](https://weblate.rob006.net/translate/flarum2/ralkage-profile-messages/et/?q=context%3A%3D%22ralkage-profile-messages.forum.user.messages_load_more_button%22)
+
+> Load More
+
+```diff
++Laadi lisa
+```
+
 
 ### `resofire-blog-cards` (missing)
+
+#### [`resofire_blog_cards.admin.settings.onIndexPage_label`](https://weblate.rob006.net/translate/flarum2/resofire-blog-cards/et/?q=context%3A%3D%22resofire_blog_cards.admin.settings.onIndexPage_label%22)
+
+> Use on Discussion List
+
+```diff
++Kasuta vestluste nimekirjas
+```
 
 #### [`resofire_blog_cards.forum.more_participants`](https://weblate.rob006.net/translate/flarum2/resofire-blog-cards/et/?q=context%3A%3D%22resofire_blog_cards.forum.more_participants%22)
 
@@ -5460,6 +5992,14 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 +Igapäevane
 ```
 
+#### [`resofire-digest-mail.forum.settings.saved`](https://weblate.rob006.net/translate/flarum2/resofire-digest-mail/et/?q=context%3A%3D%22resofire-digest-mail.forum.settings.saved%22)
+
+> Saved
+
+```diff
++Salvestatud
+```
+
 
 ### `tapao-auto-ai-moderation` (missing)
 
@@ -5489,6 +6029,14 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 
 
 ### `tapao-line-notification` (missing)
+
+#### [`tapao-line-notification.admin.settings.line_heading`](https://weblate.rob006.net/translate/flarum2/tapao-line-notification/et/?q=context%3A%3D%22tapao-line-notification.admin.settings.line_heading%22)
+
+> LINE Notification
+
+```diff
++LINE teavitused
+```
 
 #### [`tapao-line-notification.forum.settings.line_connect_button`](https://weblate.rob006.net/translate/flarum2/tapao-line-notification/et/?q=context%3A%3D%22tapao-line-notification.forum.settings.line_connect_button%22)
 
