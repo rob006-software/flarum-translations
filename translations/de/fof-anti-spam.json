@@ -2,7 +2,7 @@
     "fof-anti-spam": {
         "admin": {
             "ai": {
-                "feature_label": "",
+                "feature_label": "Spamprüfungen",
                 "feature_description": ""
             },
             "permissions": {
@@ -67,7 +67,7 @@
                     "burst_post_count_label": "In kurzer Zeit erlaubte Beiträge",
                     "burst_post_count_help": "Sobald ein neues Konto innerhalb der unten angegebenen Minuten so viele Beiträge in anderen Diskussionen verfasst hat, wird jeder weitere Beitrag als Spam gewertet, bis sich die Frequenz verringert. Dies gilt nur für neue Konten, auch wenn alle Nutzer überwacht werden. Beiträge in der Diskussion, in der gerade gepostet wird, zählen nicht, sodass eine Unterhaltung in einem Thread nicht erfasst wird. Beiträge, die auf Freigabe warten, zählen ebenfalls, Bearbeitungen hingegen nicht. Bei 0 gibt es keine Begrenzung.\n",
                     "burst_minutes_label": "Innerhalb wie vieler Minuten",
-                    "ai_heading": "",
+                    "ai_heading": "KI-Prüfung",
                     "ai_introduction": "",
                     "ai_score_label": "",
                     "ai_score_help": "",
@@ -168,9 +168,9 @@
                 "top_reason": "Am häufigsten: {reason} ({count, plural, one {# Block} other {# Blöcke}})",
                 "view_all": "Blockierte Registrierungen anzeigen",
                 "failed": "Spam-Statistiken konnten nicht geladen werden.",
-                "posts_caught": "",
+                "posts_caught": "Erwischte Beiträge diese Woche",
                 "caught_by_rules": "",
-                "caught_by_ai": "",
+                "caught_by_ai": "Durch KI: {count}",
                 "caught_by_members": "",
                 "overturned": "",
                 "ai_judged_clean": ""
