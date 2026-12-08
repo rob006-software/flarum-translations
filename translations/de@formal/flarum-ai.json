@@ -106,13 +106,13 @@
                 "model_placeholder": "",
                 "system_help": "",
                 "temperature_invalid_message": "",
-                "temperature_label": "",
+                "temperature_label": "Temperatur",
                 "temperature_ignored_text": ""
             },
             "models": {
                 "check_button": "Jetzt prüfen",
                 "dashboard_broken_text": "",
-                "dashboard_button": "",
+                "dashboard_button": "Andere Modelle wählen",
                 "dashboard_deprecated_text": "",
                 "deprecated_text": "{model} ist veraltet.",
                 "heading": "Modelle",
@@ -160,57 +160,57 @@
                 "unknown_text": ""
             },
             "test": {
-                "again_button": "",
-                "default_model_text": "",
+                "again_button": "Erneut testen",
+                "default_model_text": "Das Standardmodell",
                 "error": {
                     "auth_text": "",
-                    "credits_text": "",
-                    "failed_text": "",
+                    "credits_text": "Laut dem Anbieter ist das Guthaben auf dem Konto aufgebraucht.",
+                    "failed_text": "Der Testaufruf ist fehlgeschlagen.",
                     "limit_text": "",
-                    "lost_text": "",
+                    "lost_text": "Die Verbindung zum Forum ging verloren bevor der Test abgeschlossen wurde.",
                     "model_text": "",
                     "not_configured_text": "",
                     "overloaded_text": "",
                     "rate_limited_text": "",
                     "unreachable_text": ""
                 },
-                "ms_text": "",
+                "ms_text": "{ms} ms",
                 "no_usage_text": "",
                 "passed_empty_text": "",
                 "passed_text": "",
-                "provider_status_text": "",
-                "provider_text": "",
-                "reply_label": "",
-                "seconds_text": "",
+                "provider_status_text": "Der Anbieter hat geantwortet {status}: {message}",
+                "provider_text": "Der Anbieter hat mitgeteilt: {message}",
+                "reply_label": "Die Antwort bisher",
+                "seconds_text": "{seconds} s",
                 "streams_text": "",
-                "title": "",
+                "title": "{name} wird getestet",
                 "too_quick_text": "",
-                "usage_text": "",
+                "usage_text": "Tokens verwendet: {tokens}.",
                 "waiting_text": ""
             },
             "permissions": {
-                "use_feature_label": ""
+                "use_feature_label": "KI verwenden: {feature}"
             },
             "tabs": {
-                "connections": "",
-                "features": "",
-                "usage": ""
+                "connections": "Verbindungen",
+                "features": "Funktionen",
+                "usage": "Nutzung"
             },
             "usage": {
-                "by_connection_heading": "",
-                "by_feature_heading": "",
+                "by_connection_heading": "Nach Verbindung",
+                "by_feature_heading": "Nach Funktion",
                 "by_member_heading": "",
-                "calls_column": "",
+                "calls_column": "Aufrufe",
                 "chart_label": "",
-                "days_heading": "",
+                "days_heading": "Letzte 30 Tage",
                 "empty_text": "",
-                "heading": "",
+                "heading": "Nutzung im {month}",
                 "help": "",
                 "load_error_text": "",
-                "name_column": "",
+                "name_column": "Name",
                 "no_feature_text": "",
-                "retry_button": "",
-                "tokens_column": ""
+                "retry_button": "Erneut versuchen",
+                "tokens_column": "Token"
             }
         }
     }
