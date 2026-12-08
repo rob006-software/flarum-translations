@@ -23594,6 +23594,9 @@
         },
         "fof-translate": {
             "admin": {
+                "ai": {
+                    "feature_label": "c59cefbcfba7b00b96d89f1efaec9aed c59cefbcfba7b00b96d89f1efaec9aed"
+                },
                 "detection": {
                     "cancel_button": "4b97278b444c0203fc17d7b93a39f5c7 4b97278b444c0203fc17d7b93a39f5c7",
                     "counts_failed_text": "0fd039feb298dc40bb871fabeb91e332 0fd039feb298dc40bb871fabeb91e332",
@@ -23617,15 +23620,30 @@
                     "translate_any_language_label": "1ae7c63a422d18a45cc0487e51ca3bd2 1ae7c63a422d18a45cc0487e51ca3bd2",
                     "translate_label": "913229e6baf09d8b9670bebda2729b1e 913229e6baf09d8b9670bebda2729b1e"
                 },
+                "sections": {
+                    "detection": {
+                        "label": "1d07dfff9ba1bd9430a9f46d42e0289c 1d07dfff9ba1bd9430a9f46d42e0289c"
+                    },
+                    "provider": {
+                        "description": "b1a378ed19a0c953074c001a73f4b1c1 b1a378ed19a0c953074c001a73f4b1c1",
+                        "label": "4c67426bfb2072a32d13c3080642a6ad 4c67426bfb2072a32d13c3080642a6ad"
+                    },
+                    "reading": {
+                        "label": "76d71aeea31a66bd4c0b013af27acac3 76d71aeea31a66bd4c0b013af27acac3"
+                    },
+                    "requests": {
+                        "label": "9ab9795e5eac7ba0e8dd651ca41f88f5 9ab9795e5eac7ba0e8dd651ca41f88f5"
+                    }
+                },
                 "settings": {
                     "ai": {
-                        "de_variant_help": "741bda702964c898135f68c7b652e0d3 741bda702964c898135f68c7b652e0d3",
+                        "de_variant_help": "d65cbe6f6c9e145b15b4a2fac8de18f2 d65cbe6f6c9e145b15b4a2fac8de18f2",
                         "de_variant_label": "1779296a69ac899e78c335d58c3372e9 1779296a69ac899e78c335d58c3372e9",
                         "de_variant_options": {
                             "casual": "aa847678c6d25b3409bf288af09bd280 aa847678c6d25b3409bf288af09bd280",
                             "swiss": "849c9d50ee2ea64377dd937306aa68ff 849c9d50ee2ea64377dd937306aa68ff"
                         },
-                        "en_variant_help": "a1c8a5aa2acff0f4e08dba66ca5b5005 a1c8a5aa2acff0f4e08dba66ca5b5005",
+                        "en_variant_help": "e80a2417ba64820a9de5d10c22506913 e80a2417ba64820a9de5d10c22506913",
                         "en_variant_label": "ab8b23a2bd59588cd85f7c854652e89e ab8b23a2bd59588cd85f7c854652e89e"
                     },
                     "api_key_help": "9dea4250cba263a67b73d070b64e8e6d 9dea4250cba263a67b73d070b64e8e6d",
@@ -23746,6 +23764,10 @@
                     "use_native_locale_names_help": "922d31d4ebb84001a63bb9e48bd2e62f 922d31d4ebb84001a63bb9e48bd2e62f",
                     "use_native_locale_names_label": "bd2aaec3b69b6b1c3bf467e033e39d2c bd2aaec3b69b6b1c3bf467e033e39d2c"
                 },
+                "tabs": {
+                    "detection": "1d07dfff9ba1bd9430a9f46d42e0289c 1d07dfff9ba1bd9430a9f46d42e0289c",
+                    "translation": "f54f3c009e2e066d7007a52d6d32ec34 f54f3c009e2e066d7007a52d6d32ec34"
+                },
                 "test": {
                     "button": "10771c3666e062108056535fc406b850 10771c3666e062108056535fc406b850",
                     "detected_text": "31b517ab7c379a6af56a8e24cc599590 31b517ab7c379a6af56a8e24cc599590",
@@ -23796,6 +23818,7 @@
             },
             "lib": {
                 "drivers": {
+                    "ai": "609caf44b732b054dda5860569e7e92e 609caf44b732b054dda5860569e7e92e",
                     "claude": "892ea6abc9dfd41e8af50ff55705e9f4 892ea6abc9dfd41e8af50ff55705e9f4",
                     "deepl": "086b5407f3734e9b5c12a636fc131ba8 086b5407f3734e9b5c12a636fc131ba8",
                     "google": "52083338e44cecb061cd4f5be9c4c82a 52083338e44cecb061cd4f5be9c4c82a",
