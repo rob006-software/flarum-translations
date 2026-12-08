@@ -1288,7 +1288,7 @@ return [
 		'__builtInLanguages' => ['zh_Hans'],
 	],
 	'peopleinside-antiflood' => [
-		'tag' => 'https://raw.githubusercontent.com/PeopleInside/flarum-ext-antiflood/2.0.5/locale/en.yml',
+		'tag' => 'https://raw.githubusercontent.com/PeopleInside/flarum-ext-antiflood/2.0.7/locale/en.yml',
 	],
 	'peopleinside-fla-powcaptcha' => [
 		'tag' => 'https://raw.githubusercontent.com/PeopleInside/fla-powcaptcha/4.0.0/locale/en.yml',
