@@ -1451,6 +1451,9 @@ return [
 	'peopleinside-antiflood' => [
 		'tag' => 'https://raw.githubusercontent.com/PeopleInside/flarum-ext-antiflood/2.0.7/locale/en.yml',
 	],
+	'peopleinside-first-post-approval' => [
+		'tag' => 'https://raw.githubusercontent.com/PeopleInside/flarum-ext-first-post-approval/2.2.7/resources/locale/en.yml',
+	],
 	'peopleinside-fla-powcaptcha' => [
 		'tag' => 'https://raw.githubusercontent.com/PeopleInside/fla-powcaptcha/3.10.4/locale/en.yml',
 		'__builtInLanguages' => ['it'],
