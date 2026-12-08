@@ -3,7 +3,7 @@
         "admin": {
             "ai": {
                 "feature_description": "",
-                "feature_label": ""
+                "feature_label": "Übersetzen"
             },
             "detection": {
                 "cancel_button": "Abbrechen",
@@ -31,35 +31,35 @@
             "sections": {
                 "detection": {
                     "description": "",
-                    "label": ""
+                    "label": "Spracherkennung"
                 },
                 "provider": {
-                    "description": "",
-                    "label": ""
+                    "description": "Der Dienst zur Übersetzung von Beiträgen, Diskussionstiteln und Umfragen.",
+                    "label": "Übersetzungsanbieter"
                 },
                 "reading": {
                     "description": "",
-                    "label": ""
+                    "label": "Lesen"
                 },
                 "requests": {
                     "description": "",
-                    "label": ""
+                    "label": "Anfragen"
                 }
             },
             "tabs": {
-                "detection": "",
-                "translation": ""
+                "detection": "Spracherkennung",
+                "translation": "Übersetzung"
             },
             "settings": {
                 "ai": {
-                    "de_variant_help": "Welche Art von Deutsch die KI-Autoren verwenden, wenn sie ins Deutsche übersetzen.",
+                    "de_variant_help": "Welche Art von Deutsch die KI verwendet, wenn sie ins Deutsche übersetzt.",
                     "de_variant_label": "Deutsche Sprachvarietät",
                     "de_variant_options": {
                         "casual": "Umgangsdeutsch (du)",
                         "swiss": "Schweizer Standarddeutsch"
                     },
                     "enable_extension_help": "",
-                    "en_variant_help": "Welche Schreibweise die KI-Autoren bei der Übersetzung ins Englische verwenden.",
+                    "en_variant_help": "Welche Schreibweise die KI bei der Übersetzung ins Englische verwendet.",
                     "en_variant_label": "Englische Sprachvarietät",
                     "extension_disabled_notice": "",
                     "intro": "",
@@ -233,7 +233,7 @@
         },
         "lib": {
             "drivers": {
-                "ai": "",
+                "ai": "KI",
                 "claude": "Claude",
                 "deepl": "DeepL",
                 "google": "Google Translate",
