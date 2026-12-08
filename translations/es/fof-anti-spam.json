@@ -27,6 +27,9 @@
                     "throttle_heading": "Límite de frecuencia",
                     "registration_throttle_label": "Segundos entre registros desde una misma dirección IP",
                     "registration_throttle_help": "Flarum limita la frecuencia de publicación, pero no la creación de cuentas. Configure 0 para desactivar. Tenga en cuenta que oficinas, centros educativos o redes móviles comparten una misma IP entre múltiples usuarios.",
+                    "retention_heading": "",
+                    "retention_label": "",
+                    "retention_help": "",
                     "heading": "Verificaciones de registro"
                 },
                 "content-filter": {
@@ -41,6 +44,10 @@
                     "monitor_post_count_help": "Una cuenta se supervisa hasta que haya realizado más de esta cantidad de publicaciones públicas y también haya superado el límite de antigüedad indicado a continuación. Las publicaciones pendientes de aprobación no cuentan hasta que sean aprobadas.\n",
                     "monitor_hours_old_label": "Supervisar a los usuarios hasta esta cantidad de horas después de su primera publicación",
                     "monitor_hours_old_help": "Solo analiza el contenido de cuentas con un tiempo de creación inferior a estas horas. Ajuste a 0 para desactivar la comprobación por antigüedad.",
+                    "monitor_dormant_days_label": "",
+                    "monitor_dormant_days_help": "",
+                    "monitor_after_password_change_label": "",
+                    "monitor_after_password_change_help": "",
                     "held_email_domains_heading": "",
                     "held_email_domains_label": "",
                     "held_email_domains_help": "",

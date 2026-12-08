@@ -26,7 +26,10 @@
                     "honeypot_strict_help": "",
                     "throttle_heading": "",
                     "registration_throttle_label": "",
-                    "registration_throttle_help": ""
+                    "registration_throttle_help": "",
+                    "retention_heading": "",
+                    "retention_label": "",
+                    "retention_help": ""
                 },
                 "content-filter": {
                     "heading": "Filtro de Conteúdo",
@@ -40,6 +43,10 @@
                     "monitor_post_count_help": "Analisa apenas o conteúdo de usuários com menos posts que este número. Defina 0 para desativar a verificação por número de posts.",
                     "monitor_hours_old_label": "Monitorar usuários até esta idade (horas)",
                     "monitor_hours_old_help": "Analisa apenas o conteúdo de usuários cujas contas são mais novas que este número de horas. Defina 0 para desativar a verificação por idade.",
+                    "monitor_dormant_days_label": "",
+                    "monitor_dormant_days_help": "",
+                    "monitor_after_password_change_label": "",
+                    "monitor_after_password_change_help": "",
                     "held_email_domains_heading": "",
                     "held_email_domains_label": "",
                     "held_email_domains_help": "",

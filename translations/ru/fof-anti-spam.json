@@ -27,6 +27,9 @@
                     "throttle_heading": "Ограничение скорости",
                     "registration_throttle_label": "Секунды между регистрациями с одного адреса",
                     "registration_throttle_help": "Flarum ограничивает частоту публикаций, но не количество создаваемых аккаунтов. 0 отключает эту функцию. Имейте в виду, что офисы, школы и мобильные сети используют один адрес для множества пользователей.",
+                    "retention_heading": "",
+                    "retention_label": "",
+                    "retention_help": "",
                     "heading": "Проверки регистрации"
                 },
                 "content-filter": {
@@ -41,6 +44,10 @@
                     "monitor_post_count_help": "Анализировать контент только от пользователей, у которых меньше указанного количества сообщений. Установите 0, чтобы отключить проверку.",
                     "monitor_hours_old_label": "Отслеживать пользователей не старше указанного количества часов",
                     "monitor_hours_old_help": "Анализировать контент только от пользователей, чьи аккаунты моложе указанного количества часов. Установите 0, чтобы отключить проверку.",
+                    "monitor_dormant_days_label": "",
+                    "monitor_dormant_days_help": "",
+                    "monitor_after_password_change_label": "",
+                    "monitor_after_password_change_help": "",
                     "held_email_domains_heading": "",
                     "held_email_domains_label": "",
                     "held_email_domains_help": "",

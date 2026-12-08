@@ -26,7 +26,10 @@
                     "honeypot_strict_help": "",
                     "throttle_heading": "",
                     "registration_throttle_label": "",
-                    "registration_throttle_help": ""
+                    "registration_throttle_help": "",
+                    "retention_heading": "",
+                    "retention_label": "",
+                    "retention_help": ""
                 },
                 "content-filter": {
                     "heading": "Bộ lọc nội dung",
@@ -40,6 +43,10 @@
                     "monitor_post_count_help": "Chỉ phân tích nội dung của những người dùng có ít hơn số bài viết này. Đặt 0 để tắt việc kiểm tra theo số bài viết.",
                     "monitor_hours_old_label": "Theo dõi tài khoản mới hơn bấy nhiêu giờ",
                     "monitor_hours_old_help": "Chỉ phân tích nội dung của những người dùng có tài khoản mới hơn số giờ này. Đặt 0 để tắt việc kiểm tra theo tuổi tài khoản.",
+                    "monitor_dormant_days_label": "",
+                    "monitor_dormant_days_help": "",
+                    "monitor_after_password_change_label": "",
+                    "monitor_after_password_change_help": "",
                     "held_email_domains_heading": "",
                     "held_email_domains_label": "",
                     "held_email_domains_help": "",

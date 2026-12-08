@@ -26,7 +26,10 @@
                     "honeypot_strict_help": "",
                     "throttle_heading": "",
                     "registration_throttle_label": "",
-                    "registration_throttle_help": ""
+                    "registration_throttle_help": "",
+                    "retention_heading": "",
+                    "retention_label": "",
+                    "retention_help": ""
                 },
                 "content-filter": {
                     "heading": "İçerik Filtresi",
@@ -40,6 +43,10 @@
                     "monitor_post_count_help": "Yalnızca bu sayıdan daha az gönderi paylaşmış kullanıcıların içeriklerini analiz et. Gönderi sayısı kontrolünü devre dışı bırakmak için değeri 0 olarak ayarla.",
                     "monitor_hours_old_label": "En fazla birkaç saat önce kayıt olan kullanıcıları izleyin",
                     "monitor_hours_old_help": "Yalnızca hesapları bu saat sayısından daha yeni olan kullanıcıların içeriklerini analiz et. Yaş kontrolünü devre dışı bırakmak için 0 olarak ayarla.",
+                    "monitor_dormant_days_label": "",
+                    "monitor_dormant_days_help": "",
+                    "monitor_after_password_change_label": "",
+                    "monitor_after_password_change_help": "",
                     "held_email_domains_heading": "",
                     "held_email_domains_label": "",
                     "held_email_domains_help": "",

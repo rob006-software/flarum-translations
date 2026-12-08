@@ -27,6 +27,9 @@
                     "throttle_heading": "Ratenbegrenzung",
                     "registration_throttle_label": "Sekunden zwischen Registrierungen von einer Adresse",
                     "registration_throttle_help": "Flarum schränkt ein, wie oft jemand Beiträge verfassen darf, nicht jedoch, wie oft er Konten erstellen darf. Mit dem Wert 0 wird diese Einschränkung deaktiviert. Beachte, dass in Büros, Schulen und Mobilfunknetzen oft viele Personen dieselbe IP-Adresse gemeinsam nutzen.",
+                    "retention_heading": "",
+                    "retention_label": "",
+                    "retention_help": "",
                     "heading": "Registrierungschecks"
                 },
                 "content-filter": {
@@ -41,6 +44,10 @@
                     "monitor_post_count_help": "Ein Konto wird so lange überwacht, bis es mehr als diese Anzahl öffentlicher Beiträge verfasst hat und zudem die unten angegebene Altersgrenze überschritten hat. Beiträge, die noch auf Freigabe warten, werden erst gezählt, nachdem sie freigegeben wurden.\n",
                     "monitor_hours_old_label": "Benutzer bis zu dieser Anzahl Stunden nach ihrem ersten Beitrag überwachen",
                     "monitor_hours_old_help": "Ein Konto wird so lange überwacht, bis diese Anzahl an Stunden seit der Veröffentlichung seines ersten öffentlichen Beitrags verstrichen ist und es zudem die oben angegebene Beitragsanzahl überschritten hat. Die Stunden werden ab diesem Beitrag gezählt, nicht ab der Registrierung; ein Konto hat also keinen Vorteil davon, ungenutzt zu bleiben, bevor es mit dem Posten beginnt. Bei 0 entscheidet ausschließlich die Beitragsanzahl.\n",
+                    "monitor_dormant_days_label": "",
+                    "monitor_dormant_days_help": "",
+                    "monitor_after_password_change_label": "",
+                    "monitor_after_password_change_help": "",
                     "held_email_domains_heading": "Neue Konten nach E-Mail-Domain zurückhalten",
                     "held_email_domains_label": "Zurückzuhaltende E-Mail-Domains",
                     "held_email_domains_help": "Jeder Beitrag eines neuen Kontos, dessen E-Mail-Adresse zu einer dieser Domains gehört, wird zur Freigabe zurückgehalten, unabhängig vom Inhalt. Gib eine Domain pro Zeile ein; Subdomains sind darin enthalten. Ein Konto gilt als neu, solange es die oben genannten Kriterien hinsichtlich der Anzahl der Beiträge oder des Alters erfüllt, selbst wenn alle Benutzer überwacht werden, und zurückgehaltene Beiträge zählen erst nach ihrer Freigabe zur Beitragsanzahl. Es werden nur neue Beiträge zurückgehalten: Bearbeitungen werden dem Inhaltsfilter überlassen. Dies gilt auch dann, wenn der Inhaltsfilter deaktiviert ist. Administratoren und alle, deren Gruppe Diskussionen ausblenden kann, werden niemals zurückgehalten. Moderatoren, die Markierungen sehen können, wird die übereinstimmende Domain angezeigt.\n",
