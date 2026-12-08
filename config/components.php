@@ -240,7 +240,7 @@ return [
 		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/callboard/1.0.1/locale/en.yml',
 	],
 	'ernestdefoe-cascade' => [
-		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/cascade/v0.3.9/locale/en.yml',
+		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/cascade/v0.3.10/locale/en.yml',
 	],
 	'ernestdefoe-chronicle' => [
 		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/chronicle/1.1.1/locale/en.yml',
