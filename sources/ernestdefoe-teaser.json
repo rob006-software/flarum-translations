@@ -1,0 +1,47 @@
+{
+    "ernestdefoe-teaser": {
+        "admin": {
+            "settings": {
+                "access_section": "Who sees premium discussions",
+                "intro": "Discussions in a premium tag stay in every list, title included. Everyone outside the premium group (guests and search engines too) sees only the opening lines of the first post, then the box below: no rest of the post, no replies, and no reply button. Nothing is charged here: add members to the group by hand.",
+                "premium_tags_label": "Premium tags",
+                "premium_tags_help": "A discussion in any of these tags is premium.",
+                "premium_group_label": "Premium group",
+                "premium_group_help": "Members of this group read and reply in premium discussions. Admins always can, and so can moderators (the \"Read and reply in premium discussions\" permission).",
+                "choose_group": "No group yet",
+                "lines_label": "Opening lines shown",
+                "lines_help": "How many lines of the first post everyone else sees before it fades into the box, on a computer and on a phone alike. Only about 120 characters a line ever leave the server, cut at a word, as plain text.",
+                "lines_2": "2 lines",
+                "lines_3": "3 lines",
+                "lines_4": "4 lines",
+                "lines_5": "5 lines",
+                "content_section": "The box under the opening lines",
+                "heading_label": "Heading",
+                "message_label": "Message",
+                "bullets_label": "Bullet points",
+                "bullets_help": "One per line. Leave empty to show no list.",
+                "guest_section": "Guests (not logged in)",
+                "guest_help": "Leave the heading or message empty to use the ones above. With no link on the main button, it opens the log-in window, and a sign-up link shows beside it.",
+                "member_section": "Logged-in members who aren't premium",
+                "member_help": "Leave the heading or message empty to use the ones above. A button shows only when it has both text and a link.",
+                "section_heading_label": "Heading for them",
+                "section_message_label": "Message for them",
+                "button_text_label": "Main button text",
+                "button_url_label": "Main button link",
+                "button2_text_label": "Second button text",
+                "button2_text_help": "Optional, shown beside the main one in a quieter style: for example \"Browse all benefits\" next to \"Purchase now\".",
+                "button2_url_label": "Second button link",
+                "button_url_help": "A full https:// address, or a path on this forum such as /p/2-membership.",
+                "no_tags": "Enable the Tags extension and create a tag for premium discussions first."
+            },
+            "permissions": {
+                "bypass_label": "Read and reply in premium discussions"
+            }
+        },
+        "forum": {
+            "teaser": {
+                "sign_up": "Sign up"
+            }
+        }
+    }
+}
