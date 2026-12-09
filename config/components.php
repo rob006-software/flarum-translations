@@ -662,7 +662,7 @@ return [
 	],
 	'flarum-approval' => [
 		'tag' => 'https://raw.githubusercontent.com/flarum/approval/v2.0.1/locale/en.yml',
-		'beta' => 'https://raw.githubusercontent.com/flarum/approval/v2.1.0-beta.3/locale/en.yml',
+		'beta' => 'https://raw.githubusercontent.com/flarum/approval/v2.1.0-beta.4/locale/en.yml',
 	],
 	'flarum-audit' => [
 		'tag' => 'https://raw.githubusercontent.com/flarum/audit/v2.0.2/locale/en.yml',
