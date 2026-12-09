@@ -2,7 +2,7 @@
     "fof-translate": {
         "admin": {
             "ai": {
-                "feature_description": "",
+                "feature_description": "Übersetzt Beiträge, Diskussionstitel und Umfragen, wenn ein Leser darum bittet.",
                 "feature_label": "Übersetzen"
             },
             "detection": {
@@ -10,7 +10,7 @@
                 "counts_failed_text": "Der Erkennungsstatus konnte nicht geladen werden.",
                 "detect_missing_button": "Fehlende Sprachen erkennen",
                 "discussions_status_text": "{total, plural, one {# Diskussion} other {# Diskussionen}}: {detected} erkannt, {undetermined} unbestimmt, {pending} konnten nicht geprüft werden.",
-                "heading": "Sprachenerkennung",
+                "heading": "Inhalt, der vor der Installation erstellt wurde",
                 "help": "Die Schaltfläche „Übersetzen“ wird bei Inhalten ausgeblendet, die bereits in der Sprache des Lesers vorliegen; hierfür muss die Sprache des Inhalts bekannt sein. Neue Beiträge und Diskussionen werden beim Speichern automatisch erkannt, Umfragen werden in Echtzeit erkannt. Verwende diese Funktion, um Inhalte zu erkennen, die vor der Installation der Erweiterung verfasst wurden. Die Erkennung erfolgt lokal auf deinem Server: Es werden keine Anfragen an den Übersetzungsanbieter gestellt, und es entstehen keine Kosten. Dasselbe lässt sich über die Befehlszeile mit {command} ausführen.",
                 "posts_status_text": "{total, plural, one {# Beitrag} other {# Beiträge}}: {detected} erkannt, {undetermined} unbestimmt, {pending} konnten nicht geprüft werden.",
                 "progress_discussions_text": "Diskussionen werden erkannt… {processed} von {expected}",
@@ -30,7 +30,7 @@
             },
             "sections": {
                 "detection": {
-                    "description": "",
+                    "description": "Wenn man die Sprache eines Beitrags oder einer Diskussion kennt, wird die Schaltfläche „Übersetzen“ ausgeblendet, sofern der Text bereits in der Sprache des Lesers vorliegt.",
                     "label": "Spracherkennung"
                 },
                 "provider": {
@@ -38,7 +38,7 @@
                     "label": "Übersetzungsanbieter"
                 },
                 "reading": {
-                    "description": "",
+                    "description": "In welche Sprachen die Leser übersetzen können und wie Übersetzungen angezeigt werden.",
                     "label": "Lesen"
                 },
                 "requests": {
