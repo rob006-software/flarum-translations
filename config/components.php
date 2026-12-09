@@ -953,7 +953,7 @@ return [
 		'tag' => 'https://raw.githubusercontent.com/FriendsOfFlarum/recaptcha/2.1.0/resources/locale/en.yml',
 	],
 	'fof-rich-text' => [
-		'tag' => 'https://raw.githubusercontent.com/FriendsOfFlarum/rich-text/2.1.1/resources/locale/en.yml',
+		'tag' => 'https://raw.githubusercontent.com/FriendsOfFlarum/rich-text/2.2.0/resources/locale/en.yml',
 	],
 	'fof-sentry' => [
 		'beta' => 'https://raw.githubusercontent.com/FriendsOfFlarum/sentry/2.0.0-beta.4/resources/locale/en.yml',
