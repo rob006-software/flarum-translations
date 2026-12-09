@@ -31,7 +31,7 @@
             "sections": {
                 "detection": {
                     "description": "Wenn man die Sprache eines Beitrags oder einer Diskussion kennt, wird die Schaltfläche „Übersetzen“ ausgeblendet, sofern der Text bereits in der Sprache des Lesers vorliegt.",
-                    "label": "Spracherkennung"
+                    "label": "Sprachenerkennung"
                 },
                 "provider": {
                     "description": "Der Dienst zur Übersetzung von Beiträgen, Diskussionstiteln und Umfragen.",
@@ -42,12 +42,12 @@
                     "label": "Lesen"
                 },
                 "requests": {
-                    "description": "",
+                    "description": "Was aus Übersetzungen weggelassen wird und wie oft Leser eine Übersetzung anfordern dürfen.",
                     "label": "Anfragen"
                 }
             },
             "tabs": {
-                "detection": "Spracherkennung",
+                "detection": "Sprachenerkennung",
                 "translation": "Übersetzung"
             },
             "settings": {
@@ -58,12 +58,12 @@
                         "casual": "Umgangsdeutsch (du)",
                         "swiss": "Schweizer Standarddeutsch"
                     },
-                    "enable_extension_help": "",
+                    "enable_extension_help": "Um mit einem KI-Anbieter wie Anthropic, OpenAI, Gemini oder einem selbst betriebenen Modell zu übersetzen, aktiviere die KI-Erweiterung.",
                     "en_variant_help": "Welche Schreibweise die KI bei der Übersetzung ins Englische verwendet.",
                     "en_variant_label": "Englische Sprachvarietät",
-                    "extension_disabled_notice": "",
-                    "intro": "",
-                    "not_configured": ""
+                    "extension_disabled_notice": "Die Übersetzung wurde unterbrochen, da sie die KI-Erweiterung nutzt, die deaktiviert ist. Aktiviere die KI-Erweiterung oder wähle unten einen anderen Übersetzungs-Treiber aus.",
+                    "intro": "Die Übersetzung erfolgt über die KI-Erweiterung. Wähle auf der Registerkarte <features>Funktionen</features> die Verbindung, das Modell und das tägliche Token-Limit für die Übersetzungsfunktion aus. Leser benötigen außerdem die Berechtigung „KI verwenden: Übersetzen“ auf der Registerkarte <permissions>Berechtigungen</permissions> sowie die Übersetzungs-Berechtigung hier.",
+                    "not_configured": "Die Übersetzungsfunktion ist deaktiviert oder verfügt über keine Verbindung. Aktiviere sie und wähle die entsprechende Verbindung auf der Registerkarte <a>Funktionen</a> der KI-Erweiterung aus."
                 },
                 "api_key_help": "Kann auch über die Umgebungsvariable {env} festgelegt werden, die Vorrang vor diesem Feld hat.",
                 "deepl": {
@@ -223,7 +223,7 @@
             "already_in_language": "Dieser Inhalt ist bereits in der ausgewählten Sprache verfügbar.",
             "glossaries_failed": "Die DeepL-Glossare konnten nicht geladen werden. Bitte überprüfe den API-Schlüssel.",
             "invalid_detection_cursor": "Ungültige Erkennungsposition.",
-            "invalid_detection_type": "Unbekannter Inhaltstyp für die Spracherkennung.",
+            "invalid_detection_type": "Unbekannter Inhaltstyp für die Sprachenerkennung.",
             "no_driver": "In diesem Forum ist die Übersetzungsfunktion nicht konfiguriert.",
             "not_translatable": "Dieser Beitrag kann nicht übersetzt werden.",
             "too_long": "Dieser Text ist zu lang, um ihn zu übersetzen.",
