@@ -153,7 +153,9 @@
                     "email_bounced_unmatched": "Mail to {email} bounced (no matching account): {reason}",
                     "email_complained": "{username} marked mail from the forum as spam",
                     "email_complained_unmatched": "Mail to {email} was marked as spam (no matching account)",
-                    "logged_out_everywhere": "Logged out {username} account everywhere"
+                    "logged_out_everywhere": "Logged out {username} account everywhere",
+                    "login_failed": "Failed to log in to {username}'s account",
+                    "login_failed_unmatched": "Failed to log in with an unknown username or email"
                 }
             }
         }

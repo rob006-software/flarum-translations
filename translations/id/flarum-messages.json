@@ -9,8 +9,10 @@
                 "view_ips_label": "",
                 "delete_messages_forever_label": "",
                 "edit_own_messages_label": "",
+                "flag_messages_label": "",
                 "message_groups_label": "",
-                "remove_members_label": ""
+                "remove_members_label": "",
+                "view_message_flags_label": ""
             },
             "sections": {
                 "groups": {
@@ -83,6 +85,7 @@
                 "delete_forever_button": "",
                 "delete_forever_confirmation": "",
                 "edit_button": "",
+                "report_button": "",
                 "restore_button": ""
             },
             "messages_page": {
@@ -108,7 +111,8 @@
                     "groups_added_text": "",
                     "groups_removed_text": ""
                 },
-                "title": "Pesan"
+                "title": "Pesan",
+                "no_dialog_text": ""
             },
             "recipient_selection_modal": {
                 "cannot_reply_text": "",
@@ -161,7 +165,36 @@
                     "sent_tooltip": ""
                 }
             },
+            "message_flags": {
+                "empty_text": "",
+                "item_text": "",
+                "load_more_button": "",
+                "title": ""
+            },
+            "message_flag_modal": {
+                "dismiss_button": "",
+                "edited_text": "",
+                "privacy_text": "",
+                "reported_by_text": "",
+                "reported_by_with_reason_text": "",
+                "reported_label": "",
+                "show_copy_button": "",
+                "title": ""
+            },
             "read_by_modal": {
+                "title": ""
+            },
+            "report_message": {
+                "confirmation_message": "",
+                "dismiss_button": "",
+                "include_context_help": "",
+                "include_context_label": "",
+                "message_only_help": "",
+                "reason_inappropriate_text": "",
+                "reason_inappropriate_text_no_guidelines": "",
+                "reason_other_placeholder": "",
+                "reason_spam_text": "",
+                "submit_button": "",
                 "title": ""
             },
             "rename_dialog_modal": {
@@ -195,6 +228,8 @@
             "too_many_groups_message": "",
             "groups_unavailable_message": "",
             "not_members_message": "",
+            "cannot_remove_administrator_message": "",
+            "cannot_remove_member_message": "",
             "cannot_bring_back_message": "",
             "recipient_refuses_message": "",
             "remove_yourself_message": "",
@@ -228,7 +263,9 @@
                     "member_added": "",
                     "member_removed": "",
                     "group_added": "",
-                    "group_removed": ""
+                    "group_removed": "",
+                    "message_flagged": "",
+                    "message_flags_dismissed": ""
                 }
             }
         }

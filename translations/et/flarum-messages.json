@@ -9,8 +9,10 @@
                 "view_ips_label": "Vaata sõnumite IP aadresse",
                 "delete_messages_forever_label": "Kustuta sõnumid jäädavaks",
                 "edit_own_messages_label": "Omaenda sõnumite muutmine",
+                "flag_messages_label": "",
                 "message_groups_label": "Alusta vestlust gruppidega",
-                "remove_members_label": "Eemalda grupivestlustest"
+                "remove_members_label": "Eemalda grupivestlustest",
+                "view_message_flags_label": ""
             },
             "sections": {
                 "groups": {
@@ -83,6 +85,7 @@
                 "delete_forever_button": "=> core.ref.delete_forever",
                 "delete_forever_confirmation": "Oled sa kindel, et soovid selle sõnumi jäädavalt kustutada? Seda tegevust ei saa tagasi võtta.",
                 "edit_button": "=> core.ref.edit",
+                "report_button": "",
                 "restore_button": "=> core.ref.restore"
             },
             "messages_page": {
@@ -108,7 +111,8 @@
                     "groups_added_text": "{username} lisas {groups}",
                     "groups_removed_text": "{username} eemaldas {groups}"
                 },
-                "title": "Sõnumid"
+                "title": "Sõnumid",
+                "no_dialog_text": ""
             },
             "recipient_selection_modal": {
                 "cannot_reply_text": "Ei saa sõnumitele vastata",
@@ -161,8 +165,37 @@
                     "sent_tooltip": "Saadetud"
                 }
             },
+            "message_flags": {
+                "empty_text": "",
+                "item_text": "",
+                "load_more_button": "",
+                "title": ""
+            },
+            "message_flag_modal": {
+                "dismiss_button": "",
+                "edited_text": "",
+                "privacy_text": "",
+                "reported_by_text": "",
+                "reported_by_with_reason_text": "",
+                "reported_label": "",
+                "show_copy_button": "",
+                "title": ""
+            },
             "read_by_modal": {
                 "title": "Loetud:"
+            },
+            "report_message": {
+                "confirmation_message": "",
+                "dismiss_button": "",
+                "include_context_help": "",
+                "include_context_label": "",
+                "message_only_help": "",
+                "reason_inappropriate_text": "",
+                "reason_inappropriate_text_no_guidelines": "",
+                "reason_other_placeholder": "",
+                "reason_spam_text": "",
+                "submit_button": "",
+                "title": ""
             },
             "rename_dialog_modal": {
                 "help_text": "",
@@ -195,6 +228,8 @@
             "too_many_groups_message": "Sõnum saab minna maksimaalselt {count} grupile.",
             "groups_unavailable_message": "Need grupid ei saa sõnumeid vastu võtta.",
             "not_members_message": "Vestlusest saab eemaldada ainult neid, kes juba on vestluses.",
+            "cannot_remove_administrator_message": "",
+            "cannot_remove_member_message": "",
             "cannot_bring_back_message": "Ainult vestluse alustaja või moderaator saab tagasi tuua kasutaja, kes lahkus või eemaldati.",
             "recipient_refuses_message": "{username} ei võta uusi sõnumeid vastu.",
             "remove_yourself_message": "Enda vestlusest eemaldamiseks lihtsalt lahku.",
@@ -228,7 +263,9 @@
                     "member_added": "Lisas kasutaja {username} privaatsesse vestlusse",
                     "member_removed": "Eemaldas kasutaja {username} privaatsest vestlusest",
                     "group_added": "Lisas grupi {group_id} privaatsesse vestlusesse",
-                    "group_removed": "Eemaldas grupi {group_id} privaatsest vestlusest"
+                    "group_removed": "Eemaldas grupi {group_id} privaatsest vestlusest",
+                    "message_flagged": "",
+                    "message_flags_dismissed": ""
                 }
             }
         }

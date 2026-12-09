@@ -9,8 +9,10 @@
                 "view_ips_label": "IP-Adressen von Nachrichten anzeigen",
                 "delete_messages_forever_label": "Nachrichten dauerhaft löschen",
                 "edit_own_messages_label": "Eigene Nachrichten bearbeiten",
+                "flag_messages_label": "",
                 "message_groups_label": "Konversationen in Gruppen starten",
-                "remove_members_label": ""
+                "remove_members_label": "",
+                "view_message_flags_label": ""
             },
             "sections": {
                 "groups": {
@@ -83,6 +85,7 @@
                 "delete_forever_button": "=> core.ref.delete_forever",
                 "delete_forever_confirmation": "Möchtest du diese Nachricht wirklich endgültig löschen? Diese Aktion kann nicht rückgängig gemacht werden.",
                 "edit_button": "=> core.ref.edit",
+                "report_button": "",
                 "restore_button": "=> core.ref.restore"
             },
             "messages_page": {
@@ -108,7 +111,8 @@
                     "groups_added_text": "{username} hat {groups} hinzugefügt",
                     "groups_removed_text": "{username} hat {groups} entfernt"
                 },
-                "title": "Nachrichten"
+                "title": "Nachrichten",
+                "no_dialog_text": ""
             },
             "recipient_selection_modal": {
                 "cannot_reply_text": "Kann nicht auf Nachrichten antworten",
@@ -161,8 +165,37 @@
                     "sent_tooltip": "Gesendet"
                 }
             },
+            "message_flags": {
+                "empty_text": "",
+                "item_text": "",
+                "load_more_button": "",
+                "title": ""
+            },
+            "message_flag_modal": {
+                "dismiss_button": "",
+                "edited_text": "",
+                "privacy_text": "",
+                "reported_by_text": "",
+                "reported_by_with_reason_text": "",
+                "reported_label": "",
+                "show_copy_button": "",
+                "title": ""
+            },
             "read_by_modal": {
                 "title": "Gelesen von"
+            },
+            "report_message": {
+                "confirmation_message": "",
+                "dismiss_button": "",
+                "include_context_help": "",
+                "include_context_label": "",
+                "message_only_help": "",
+                "reason_inappropriate_text": "",
+                "reason_inappropriate_text_no_guidelines": "",
+                "reason_other_placeholder": "",
+                "reason_spam_text": "",
+                "submit_button": "",
+                "title": ""
             },
             "rename_dialog_modal": {
                 "help_text": "Jeder in der Unterhaltung sieht diesen Namen. Lasse das Feld leer, um stattdessen anzuzeigen, wer daran teilnimmt.",
@@ -195,6 +228,8 @@
             "too_many_groups_message": "Eine Nachricht darf an maximal {count} Gruppen gehen.",
             "groups_unavailable_message": "Diese Gruppen können keine Nachrichten empfangen.",
             "not_members_message": "",
+            "cannot_remove_administrator_message": "",
+            "cannot_remove_member_message": "",
             "cannot_bring_back_message": "",
             "recipient_refuses_message": "",
             "remove_yourself_message": "",
@@ -228,7 +263,9 @@
                     "member_added": "",
                     "member_removed": "",
                     "group_added": "",
-                    "group_removed": ""
+                    "group_removed": "",
+                    "message_flagged": "",
+                    "message_flags_dismissed": ""
                 }
             }
         }

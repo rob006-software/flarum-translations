@@ -9,8 +9,10 @@
                 "view_ips_label": "Przeglądanie adresów IP wiadomości",
                 "delete_messages_forever_label": "Nieodwracalne usuwanie wiadomości",
                 "edit_own_messages_label": "Edytowanie własnych wiadomości",
+                "flag_messages_label": "",
                 "message_groups_label": "Rozpoczynanie konwersacji z grupami",
-                "remove_members_label": "Usuwanie osób z konwersacji grupowych"
+                "remove_members_label": "Usuwanie osób z konwersacji grupowych",
+                "view_message_flags_label": ""
             },
             "sections": {
                 "groups": {
@@ -83,6 +85,7 @@
                 "delete_forever_button": "=> core.ref.delete_forever",
                 "delete_forever_confirmation": "Czy na pewno chcesz nieodwracalnie usunąć tę wiadomość? Tej operacji nie można cofnąć.",
                 "edit_button": "=> core.ref.edit",
+                "report_button": "",
                 "restore_button": "=> core.ref.restore"
             },
             "messages_page": {
@@ -108,7 +111,8 @@
                     "groups_added_text": "{username} dodał do konwersacji: {groups}",
                     "groups_removed_text": "{username} usunął z konwersacji: {groups}"
                 },
-                "title": "Wiadomości"
+                "title": "Wiadomości",
+                "no_dialog_text": ""
             },
             "recipient_selection_modal": {
                 "cannot_reply_text": "Nie może odpowiadać na wiadomości",
@@ -161,8 +165,37 @@
                     "sent_tooltip": "Wysłana"
                 }
             },
+            "message_flags": {
+                "empty_text": "",
+                "item_text": "",
+                "load_more_button": "",
+                "title": ""
+            },
+            "message_flag_modal": {
+                "dismiss_button": "",
+                "edited_text": "",
+                "privacy_text": "",
+                "reported_by_text": "",
+                "reported_by_with_reason_text": "",
+                "reported_label": "",
+                "show_copy_button": "",
+                "title": ""
+            },
             "read_by_modal": {
                 "title": "Odczytana przez"
+            },
+            "report_message": {
+                "confirmation_message": "",
+                "dismiss_button": "",
+                "include_context_help": "",
+                "include_context_label": "",
+                "message_only_help": "",
+                "reason_inappropriate_text": "",
+                "reason_inappropriate_text_no_guidelines": "",
+                "reason_other_placeholder": "",
+                "reason_spam_text": "",
+                "submit_button": "",
+                "title": ""
             },
             "rename_dialog_modal": {
                 "help_text": "Tę nazwę widzą wszyscy uczestnicy konwersacji. Pozostaw puste, aby zamiast niej wyświetlać listę uczestników.",
@@ -195,6 +228,8 @@
             "too_many_groups_message": "Wiadomość może trafić maksymalnie do {count} grup.",
             "groups_unavailable_message": "Te grupy nie mogą otrzymywać wiadomości.",
             "not_members_message": "Z konwersacji można usunąć tylko jej uczestników.",
+            "cannot_remove_administrator_message": "",
+            "cannot_remove_member_message": "",
             "cannot_bring_back_message": "Tylko osoba, która rozpoczęła konwersację, lub moderator może ponownie dodać kogoś, kto ją opuścił lub został z niej usunięty.",
             "recipient_refuses_message": "{username} nie przyjmuje nowych wiadomości.",
             "remove_yourself_message": "Aby usunąć siebie z konwersacji, opuść ją.",
@@ -228,7 +263,9 @@
                     "member_added": "Dodano użytkownika {username} do prywatnej konwersacji",
                     "member_removed": "Usunięto użytkownika {username} z prywatnej konwersacji",
                     "group_added": "Dodano grupę {group_id} do prywatnej konwersacji",
-                    "group_removed": "Usunięto grupę {group_id} z prywatnej konwersacji"
+                    "group_removed": "Usunięto grupę {group_id} z prywatnej konwersacji",
+                    "message_flagged": "",
+                    "message_flags_dismissed": ""
                 }
             }
         }

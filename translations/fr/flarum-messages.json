@@ -9,8 +9,10 @@
                 "view_ips_label": "Afficher les adresses IP des messages",
                 "delete_messages_forever_label": "Supprimer définitivement les messages",
                 "edit_own_messages_label": "Modifier ses propres messages",
+                "flag_messages_label": "",
                 "message_groups_label": "Démarrer des conversations avec des groupes",
-                "remove_members_label": "Retirer des personnes des conversations de groupe"
+                "remove_members_label": "Retirer des personnes des conversations de groupe",
+                "view_message_flags_label": ""
             },
             "sections": {
                 "groups": {
@@ -83,6 +85,7 @@
                 "delete_forever_button": "=> core.ref.delete_forever",
                 "delete_forever_confirmation": "Êtes-vous sûr de vouloir supprimer définitivement ce message ? Cette action est irréversible.",
                 "edit_button": "=> core.ref.edit",
+                "report_button": "",
                 "restore_button": "=> core.ref.restore"
             },
             "messages_page": {
@@ -108,7 +111,8 @@
                     "groups_added_text": "{username} a ajouté {groups}",
                     "groups_removed_text": "{username} a retiré {groups}"
                 },
-                "title": "Messages"
+                "title": "Messages",
+                "no_dialog_text": ""
             },
             "recipient_selection_modal": {
                 "cannot_reply_text": "Impossible de répondre aux messages",
@@ -161,8 +165,37 @@
                     "sent_tooltip": "Envoyé"
                 }
             },
+            "message_flags": {
+                "empty_text": "",
+                "item_text": "",
+                "load_more_button": "",
+                "title": ""
+            },
+            "message_flag_modal": {
+                "dismiss_button": "",
+                "edited_text": "",
+                "privacy_text": "",
+                "reported_by_text": "",
+                "reported_by_with_reason_text": "",
+                "reported_label": "",
+                "show_copy_button": "",
+                "title": ""
+            },
             "read_by_modal": {
                 "title": "Lu par"
+            },
+            "report_message": {
+                "confirmation_message": "",
+                "dismiss_button": "",
+                "include_context_help": "",
+                "include_context_label": "",
+                "message_only_help": "",
+                "reason_inappropriate_text": "",
+                "reason_inappropriate_text_no_guidelines": "",
+                "reason_other_placeholder": "",
+                "reason_spam_text": "",
+                "submit_button": "",
+                "title": ""
             },
             "rename_dialog_modal": {
                 "help_text": "Tout le monde dans la conversation voit ce nom. Laisse ce champ vide pour afficher à la place la liste des participants.",
@@ -195,6 +228,8 @@
             "too_many_groups_message": "Un message peut être envoyé à {count} groupes au maximum.",
             "groups_unavailable_message": "Ces groupes ne peuvent pas recevoir de messages.",
             "not_members_message": "Seules les personnes participant à la conversation peuvent en être exclues.",
+            "cannot_remove_administrator_message": "",
+            "cannot_remove_member_message": "",
             "cannot_bring_back_message": "Seule la personne qui a démarré la conversation, ou un modérateur, peut réintégrer une personne qui l'a quittée ou qui en a été exclue.",
             "recipient_refuses_message": "{username} n'accepte pas de nouveaux messages.",
             "remove_yourself_message": "Quittez la conversation pour vous en retirer.",
@@ -228,7 +263,9 @@
                     "member_added": "A ajouté {username} à une conversation privée",
                     "member_removed": "A retiré {username} d'une conversation privée",
                     "group_added": "A ajouté le groupe {group_id} à une conversation privée",
-                    "group_removed": "A supprimé le groupe {group_id} d'une conversation privée"
+                    "group_removed": "A supprimé le groupe {group_id} d'une conversation privée",
+                    "message_flagged": "",
+                    "message_flags_dismissed": ""
                 }
             }
         }
