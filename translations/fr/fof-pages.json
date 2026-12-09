@@ -21,14 +21,14 @@
                 "url_placeholder": "=> fof-pages.ref.url"
             },
             "page_selection_modal": {
-                "empty_text": "",
-                "load_more_button": "",
-                "results_text": "",
-                "retry_button": "",
-                "search_error": "",
-                "search_label": "",
-                "search_placeholder": "",
-                "title": ""
+                "empty_text": "Aucune page trouvée.",
+                "load_more_button": "=> core.ref.load_more",
+                "results_text": "{count, plural, one {# page chargée} other {# pages chargées}}",
+                "retry_button": "=> fof-pages.ref.retry",
+                "search_error": "Impossible de charger les pages.",
+                "search_label": "Rechercher des pages par titre",
+                "search_placeholder": "Rechercher par titre",
+                "title": "Sélectionner une page"
             },
             "pages": {
                 "create_button": "=> fof-pages.ref.create_page"
@@ -41,12 +41,12 @@
                 "restricted": "Afficher les pages à accès restreint"
             },
             "select_page_setting": {
-                "choose_button": "",
-                "clear_button": "",
-                "deleted_label": "",
-                "load_error": "",
-                "retry_button": "",
-                "unloaded_label": ""
+                "choose_button": "Sélectionner une page",
+                "clear_button": "Effacer",
+                "deleted_label": "(page supprimée)",
+                "load_error": "Impossible de charger la page.",
+                "retry_button": "=> fof-pages.ref.retry",
+                "unloaded_label": "Page {id}"
             },
             "badges": {
                 "hidden": "Brouillon",
@@ -57,7 +57,7 @@
             "content": "Contenu",
             "create_page": "Créer une page",
             "pages": "Pages",
-            "retry": "",
+            "retry": "Réessayer",
             "slug": "Identifiant texte unique",
             "title": "Titre",
             "url": "URL"
