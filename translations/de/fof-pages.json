@@ -21,14 +21,14 @@
                 "url_placeholder": "=> fof-pages.ref.url"
             },
             "page_selection_modal": {
-                "empty_text": "",
-                "load_more_button": "",
-                "results_text": "",
-                "retry_button": "",
-                "search_error": "",
-                "search_label": "",
-                "search_placeholder": "",
-                "title": ""
+                "empty_text": "Keine Seiten gefunden.",
+                "load_more_button": "=> core.ref.load_more",
+                "results_text": "{count, plural, one {# Seite geladen} other {# Seiten geladen}}",
+                "retry_button": "=> fof-pages.ref.retry",
+                "search_error": "Seiten konnten nicht geladen werden.",
+                "search_label": "Seiten nach Titel suchen",
+                "search_placeholder": "Nach Titel suchen",
+                "title": "Eine Seite auswählen"
             },
             "pages": {
                 "create_button": "=> fof-pages.ref.create_page"
@@ -41,12 +41,12 @@
                 "restricted": "Eingeschränkte Seiten betrachten"
             },
             "select_page_setting": {
-                "choose_button": "",
-                "clear_button": "",
-                "deleted_label": "",
-                "load_error": "",
-                "retry_button": "",
-                "unloaded_label": ""
+                "choose_button": "Seite auswählen",
+                "clear_button": "Löschen",
+                "deleted_label": "(gelöschte Seite)",
+                "load_error": "Seite konnte nicht geladen werden.",
+                "retry_button": "=> fof-pages.ref.retry",
+                "unloaded_label": "Seite {id}"
             },
             "badges": {
                 "hidden": "Entwurf",
@@ -57,7 +57,7 @@
             "content": "Inhalt",
             "create_page": "Neue Seite erstellen",
             "pages": "Seiten",
-            "retry": "",
+            "retry": "Erneut versuchen",
             "slug": "Slug",
             "title": "Titel",
             "url": "URL"
