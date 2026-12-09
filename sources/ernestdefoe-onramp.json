@@ -6,7 +6,12 @@
                 "count": "Use a number from 1 to 1000.",
                 "path": "Use a forum path starting with / or a full http(s) address.",
                 "too_long": "That is too long.",
-                "points": "Use a number of points from 0 to 100000."
+                "points": "Use a number of points from 0 to 100000.",
+                "xp": "Use an amount of XP from 0 to 100000."
+            },
+            "renown": {
+                "step": "Onramp steps",
+                "journey": "Finishing Onramp"
             },
             "types": {
                 "avatar": {
@@ -115,6 +120,16 @@
                     "title": "{count, plural, one {Visit on a streak} other {Keep a #-day streak}}",
                     "description": "Come back on consecutive days and keep your flame alight.",
                     "button": "See streaks"
+                },
+                "dossier": {
+                    "title": "{count, plural, one {Start your dossier} other {Fill in # sections of your dossier}}",
+                    "description": "Add your experience, skills and links, so people know what you do.",
+                    "button": "Open my dossier"
+                },
+                "backdrop": {
+                    "title": "Choose a profile cover",
+                    "description": "Pick a cover for the top of your profile, or upload your own.",
+                    "button": "Choose a cover"
                 }
             }
         },
@@ -145,11 +160,13 @@
                 "skipped": "Skipped",
                 "undo_skip": "Undo skip",
                 "progress": "{done} of {total}",
-                "points": "{count, plural, one {# point} other {# points}}"
+                "points": "{count, plural, one {# point} other {# points}}",
+                "xp": "{count} XP"
             },
             "toast": {
                 "step": "Step done: {title}",
                 "points": "{count, plural, one {+# point} other {+# points}}",
+                "xp": "+{count} XP",
                 "graduated": "You finished your journey. Welcome aboard!"
             },
             "notifications": {
@@ -179,7 +196,7 @@
                 "close": "Put it away",
                 "reopen": "Bring it back",
                 "reset": "Start over",
-                "reset_confirm": "Start this member's journey over? Rewards already paid are not paid again."
+                "reset_confirm": "Start this member's journey over? Rewards already paid are not paid again, and they are not taken back."
             }
         },
         "admin": {
@@ -219,6 +236,8 @@
                 "type": "What the member does",
                 "from_extension": "Counted by {extension}.",
                 "count": "How many times",
+                "count_sections": "How many sections",
+                "count_sections_help": "Sections the member fills in themselves: about, timeline, skills, languages, certificates, links and open to ({max} in all).",
                 "tag": "Only in this tag",
                 "any_tag": "Any tag",
                 "path": "Page",
@@ -231,6 +250,9 @@
                 "icon": "Icon",
                 "points": "Points",
                 "points_short": "{count} pts",
+                "xp": "Renown XP",
+                "xp_short": "{count} XP",
+                "rewards_help": "Every reward is optional, and any combination works. Each is paid once per member, even if their journey is started over.",
                 "badge": "Badge",
                 "no_badge": "No badge",
                 "has_badge": "Badge",
@@ -263,7 +285,9 @@
                 "upload": "Upload files (FoF Upload)",
                 "message": "Send private messages (Messages)",
                 "private_discussion": "Start private discussions (FoF Byobu)",
-                "streak": "Keep a streak (Cadence)"
+                "streak": "Keep a streak (Cadence)",
+                "dossier": "Fill in their profile (Dossier)",
+                "backdrop": "Choose a profile cover (Backdrop)"
             },
             "settings": {
                 "enabled": "Onramp is on",
@@ -271,10 +295,9 @@
                 "launcher": "Show the launcher in the header",
                 "launcher_help": "A ring with the member's progress beside the notifications, with the next step one tap away. Press J to open it.",
                 "reward_heading": "Finishing the journey",
-                "reward_help_points": "The points are paid once, when a member finishes every step (skipped optional steps count as finished).",
-                "reward_help_badge": "The badge is awarded once, when a member finishes every step (skipped optional steps count as finished).",
-                "reward_help_both": "The points and the badge are paid once, when a member finishes every step (skipped optional steps count as finished).",
+                "reward_help": "Paid once, when a member finishes every step (skipped optional steps count as finished). Every reward is optional, and any combination works.",
                 "reward_points": "Points",
+                "reward_xp": "Renown XP",
                 "reward_badge": "Badge",
                 "reward_badge_help": "A FoF Badges badge to award on finishing.",
                 "reward_group": "Add to group",

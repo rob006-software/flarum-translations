@@ -6,7 +6,12 @@
                 "count": "",
                 "path": "",
                 "too_long": "See on liiga pikk.",
-                "points": ""
+                "points": "",
+                "xp": ""
+            },
+            "renown": {
+                "step": "",
+                "journey": ""
             },
             "types": {
                 "avatar": {
@@ -115,6 +120,16 @@
                     "title": "",
                     "description": "",
                     "button": ""
+                },
+                "dossier": {
+                    "title": "",
+                    "description": "",
+                    "button": ""
+                },
+                "backdrop": {
+                    "title": "",
+                    "description": "",
+                    "button": ""
                 }
             }
         },
@@ -145,11 +160,13 @@
                 "skipped": "",
                 "undo_skip": "",
                 "progress": "",
-                "points": ""
+                "points": "",
+                "xp": ""
             },
             "toast": {
                 "step": "",
                 "points": "",
+                "xp": "",
                 "graduated": ""
             },
             "notifications": {
@@ -219,6 +236,8 @@
                 "type": "",
                 "from_extension": "",
                 "count": "",
+                "count_sections": "",
+                "count_sections_help": "",
                 "tag": "",
                 "any_tag": "",
                 "path": "",
@@ -231,6 +250,9 @@
                 "icon": "",
                 "points": "",
                 "points_short": "",
+                "xp": "",
+                "xp_short": "",
+                "rewards_help": "",
                 "badge": "",
                 "no_badge": "",
                 "has_badge": "",
@@ -263,7 +285,9 @@
                 "upload": "",
                 "message": "",
                 "private_discussion": "",
-                "streak": ""
+                "streak": "",
+                "dossier": "",
+                "backdrop": ""
             },
             "settings": {
                 "enabled": "",
@@ -271,10 +295,9 @@
                 "launcher": "",
                 "launcher_help": "",
                 "reward_heading": "",
-                "reward_help_points": "",
-                "reward_help_badge": "",
-                "reward_help_both": "",
+                "reward_help": "",
                 "reward_points": "",
+                "reward_xp": "",
                 "reward_badge": "",
                 "reward_badge_help": "",
                 "reward_group": "",

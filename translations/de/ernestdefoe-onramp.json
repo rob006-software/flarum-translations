@@ -6,7 +6,12 @@
                 "count": "Verwende eine Zahl zwischen 1 und 1000.",
                 "path": "",
                 "too_long": "Das ist zu lang.",
-                "points": "Verwende eine Anzahl an Punkten zwischen 0 und 100000."
+                "points": "Verwende eine Anzahl an Punkten zwischen 0 und 100000.",
+                "xp": ""
+            },
+            "renown": {
+                "step": "",
+                "journey": ""
             },
             "types": {
                 "avatar": {
@@ -115,6 +120,16 @@
                     "title": "",
                     "description": "",
                     "button": "Serien ansehen"
+                },
+                "dossier": {
+                    "title": "",
+                    "description": "",
+                    "button": ""
+                },
+                "backdrop": {
+                    "title": "",
+                    "description": "",
+                    "button": ""
                 }
             }
         },
@@ -145,11 +160,13 @@
                 "skipped": "Übersprungen",
                 "undo_skip": "",
                 "progress": "{done} von {total}",
-                "points": "{count, plural, one {# Punkt} other {# Punkte}}"
+                "points": "{count, plural, one {# Punkt} other {# Punkte}}",
+                "xp": ""
             },
             "toast": {
                 "step": "Schritt abgeschlossen: {title}",
                 "points": "{count, plural, one {+# Punkt} other {+# Punkte}}",
+                "xp": "",
                 "graduated": ""
             },
             "notifications": {
@@ -219,6 +236,8 @@
                 "type": "",
                 "from_extension": "Gezählt durch {extension}.",
                 "count": "Wie oft",
+                "count_sections": "",
+                "count_sections_help": "",
                 "tag": "",
                 "any_tag": "Jeder Tag",
                 "path": "Seite",
@@ -231,6 +250,9 @@
                 "icon": "Symbol",
                 "points": "Punkte",
                 "points_short": "{count} Pkt.",
+                "xp": "",
+                "xp_short": "",
+                "rewards_help": "",
                 "badge": "Abzeichen",
                 "no_badge": "Kein Abzeichen",
                 "has_badge": "Abzeichen",
@@ -263,7 +285,9 @@
                 "upload": "",
                 "message": "",
                 "private_discussion": "",
-                "streak": ""
+                "streak": "",
+                "dossier": "",
+                "backdrop": ""
             },
             "settings": {
                 "enabled": "Onramp ist angeschaltet",
@@ -271,10 +295,9 @@
                 "launcher": "",
                 "launcher_help": "Ein Ring, der neben den Benachrichtigungen den Fortschritt des Mitglieds anzeigt, wobei der nächste Schritt nur einen Fingertipp entfernt ist. Drücke J, um ihn zu öffnen.",
                 "reward_heading": "",
-                "reward_help_points": "",
-                "reward_help_badge": "",
-                "reward_help_both": "",
+                "reward_help": "",
                 "reward_points": "Punkte",
+                "reward_xp": "",
                 "reward_badge": "Abzeichen",
                 "reward_badge_help": "",
                 "reward_group": "Zu Gruppe hinzufügen",
