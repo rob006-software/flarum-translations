@@ -2,36 +2,36 @@
     "fof-share-social": {
         "admin": {
             "settings": {
-                "canonical-urls": "",
-                "plain-copy": "",
-                "default-option": "",
-                "default-option-help": ""
+                "canonical-urls": "Usar Endereços URL canônicas ao partilhar",
+                "plain-copy": "Apresentar opção de copiar o endereço URL simples",
+                "default-option": "Opção de partilha predefinição",
+                "default-option-help": "Escolher uma opção predefinida transforma o modal num botão com menu suspenso.\nSe \"Partilha nativa\" for selecionado, ele só será apresentado se o browser for compatível; caso contrário, o comportamento volta ao modal original.\n"
             }
         },
         "forum": {
             "discussion": {
-                "share_button": "",
-                "share_dropdown_accessible_label": ""
+                "share_button": "Partilhar",
+                "share_dropdown_accessible_label": "Alternar menu suspenso de partilha da discussão"
             },
             "modal": {
-                "title": "",
-                "copy_button": ""
+                "title": "Partilhar",
+                "copy_button": "Copiar"
             }
         },
         "lib": {
             "networks": {
-                "facebook": "",
-                "twitter": "",
-                "linkedin": "",
-                "reddit": "",
-                "whatsapp": "",
-                "telegram": "",
-                "vkontakte": "",
-                "odnoklassniki": "",
-                "my_mail": "",
-                "qq": "",
-                "qzone": "",
-                "native": ""
+                "facebook": "Facebook",
+                "twitter": "X (antigo Twitter)",
+                "linkedin": "LinkedIn",
+                "reddit": "Reddit",
+                "whatsapp": "WhatsApp",
+                "telegram": "Telegram",
+                "vkontakte": "VKontakte",
+                "odnoklassniki": "Odnoklassniki",
+                "my_mail": "My World",
+                "qq": "QQ",
+                "qzone": "QZone",
+                "native": "Partilha nativa"
             }
         }
     }
