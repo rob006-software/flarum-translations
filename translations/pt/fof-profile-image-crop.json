@@ -2,16 +2,16 @@
     "fof-profile-image-crop": {
         "forum": {
             "modal": {
-                "animation_flattened": "",
-                "crop_too_small": "",
+                "animation_flattened": "Não é possível manter a animação, pelo que o seu avatar será uma imagem estática.",
+                "crop_too_small": "A área selecionada é pequena demais — selecione pelo menos {size}×{size} pixels para um avatar nítido.",
                 "error": {
                     "generic_resize": "Algo ocorreu de errado a tentar cortar e redimensionar a imagem.",
-                    "get_image_data": "",
-                    "unreadable_image": ""
+                    "get_image_data": "Falha ao recortar. Verifique se a proteção contra fingerprinting do browser está desativada.",
+                    "unreadable_image": "Não foi possível abrir este ficheiro como imagem. Tente uma imagem JPEG, PNG ou WebP."
                 },
-                "help_text": "",
-                "submit_button": "",
-                "submit_crop_button": ""
+                "help_text": "O carregamento da imagem pode falhar se as definições de privacidade do seu browser forem muito rígidas. Se tiver problemas, tente desativar a proteção contra fingerprinting. Ou então, Pode <disableCrop>desativar o recorte completamente</disableCrop>.\n",
+                "submit_button": "Enviar",
+                "submit_crop_button": "Recortar e Enviar"
             }
         }
     }

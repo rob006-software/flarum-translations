@@ -2,20 +2,20 @@
     "fof-default-user-preferences": {
         "admin": {
             "settings": {
-                "discloseOnline": "",
-                "discloseOnline-help": "",
-                "indexProfile": "",
-                "indexProfile-help": "",
-                "followAfterReply": "",
-                "followAfterReply-help": "",
-                "followAfterCreate": "",
-                "followAfterCreate-help": "",
-                "postMentioned": "",
-                "postMentioned-help": "",
-                "userMentioned": "",
-                "userMentioned-help": "",
-                "groupMentioned": "",
-                "groupMentioned-help": ""
+                "discloseOnline": "Revelar Status Online",
+                "discloseOnline-help": "Quando ativado, os novos utilizadores permitirão que outros vejam quando estão online. Administradores e outros utilizadores com permissão ainda poderão ver o status online, independentemente desta definição.",
+                "indexProfile": "Indexar Perfil",
+                "indexProfile-help": "Por omissão, os novos utilizadores permitem que os motores de pesquisa indexem a sua página de perfil, desde que outras definições do fórum ou das extensões o permitam.",
+                "followAfterReply": "Seguir após responder",
+                "followAfterReply-help": "Quando ativado, os novos utilizadores seguirão automaticamente as discussões em que responderem ou comentarem.",
+                "followAfterCreate": "Seguir discussões que iniciar",
+                "followAfterCreate-help": "Quando está ativa, esta opção faz com que os novos utilizadores sigam automaticamente as discussões que iniciam.",
+                "postMentioned": "E-mail de publicação mencionado",
+                "postMentioned-help": "Quando ativado, os novos utilizadores optarão automaticamente por receber uma notificação por e-mail quando um de seus publicações for mencionado.",
+                "userMentioned": "E-mail de utilizador mencionado",
+                "userMentioned-help": "Quando ativado, os novos utilizadores optarão automaticamente por receber uma notificação por e-mail quando forem @mencionados.",
+                "groupMentioned": "E-mail de grupo mencionado",
+                "groupMentioned-help": "Quando ativado, os novos utilizadores optarão automaticamente por receber uma notificação por e-mail quando um grupo do qual fazem parte for mencionado."
             }
         }
     }

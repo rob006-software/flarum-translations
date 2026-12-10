@@ -8,23 +8,23 @@
         "forum": {
             "notifications": {
                 "user_suspended_text": "Você foi suspenso por {timeReadable}",
-                "user_suspended_indefinite_text": "",
+                "user_suspended_indefinite_text": "Foi suspenso indefinidamente",
                 "user_unsuspended_text": "Você deixou de estar suspenso"
             },
             "suspension_info": {
-                "dismiss_button": "",
-                "indefinite": "",
-                "limited": "",
-                "title": ""
+                "dismiss_button": "Dispensar",
+                "indefinite": "Esta é uma suspensão indefinida",
+                "limited": "Esta suspensão estará em vigor até {date}",
+                "title": "Esta conta está suspensa"
             },
             "suspend_user": {
-                "display_message": "",
+                "display_message": "Mensagem apresentada ao utilizador",
                 "indefinitely_label": "Suspenso indefinidamente",
                 "limited_time_days_text": " dias",
                 "limited_time_label": "Suspenso por tempo limitado...",
                 "not_suspended_label": "Não suspenso",
-                "placeholder_optional": "",
-                "reason": "",
+                "placeholder_optional": "Opcional",
+                "reason": "Motivo da suspensão",
                 "status_heading": "Situação da Suspensão",
                 "submit_button": "=> core.ref.save_changes",
                 "title": "Suspender {username}"
@@ -37,23 +37,23 @@
             }
         },
         "email": {
-            "no_reason_given": "",
+            "no_reason_given": "Nenhum motivo foi dado para esta suspensão.",
             "suspended": {
-                "subject": "",
+                "subject": "A sua conta foi suspensa",
                 "plain": {
-                    "body": ""
+                    "body": "Foi suspenso pelo seguinte motivo:\n\n---\n{suspension_message}\n---\n"
                 },
                 "html": {
-                    "body": ""
+                    "body": "Foi suspenso de {forumTitle} pelo seguinte motivo:"
                 }
             },
             "unsuspended": {
-                "subject": "",
+                "subject": "A sua suspensão foi removida",
                 "plain": {
-                    "body": ""
+                    "body": "A sua suspensão foi levantada. Pode voltar ao fórum através da seguinte ligação:\n\n{forum_url}\n"
                 },
                 "html": {
-                    "body": ""
+                    "body": "A sua suspensão foi removida. Pode voltar a [{forumTitle}]({forum_url}) quando quiser."
                 }
             }
         },
@@ -61,7 +61,7 @@
             "gambits": {
                 "users": {
                     "suspended": {
-                        "key": ""
+                        "key": "suspenso"
                     }
                 }
             }
@@ -71,8 +71,8 @@
         "lib": {
             "browser": {
                 "user": {
-                    "suspended": "",
-                    "unsuspended": ""
+                    "suspended": "Suspendeu {username} até {until}",
+                    "unsuspended": "Removeu a suspensão de {username}"
                 }
             }
         }

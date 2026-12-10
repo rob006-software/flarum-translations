@@ -4,17 +4,17 @@
             "basics": {
                 "tags_label": "=> flarum-tags.ref.tags",
                 "slug_driver_options": {
-                    "default": "",
-                    "id_with_slug": ""
+                    "default": "Padrão",
+                    "id_with_slug": "ID com slug"
                 }
             },
             "edit_tag": {
                 "color_label": "=> core.ref.color",
                 "delete_tag_button": "Apagar Tag",
-                "default_sort_label": "",
-                "default_sort_none": "",
-                "default_sort_text": "",
-                "default_sort_unavailable": "",
+                "default_sort_label": "Ordenação Predefinição",
+                "default_sort_none": "Usar o predefinição do fórum",
+                "default_sort_text": "Como as discussões desta etiqueta são ordenadas quando alguém chega sem escolher uma ordenação.",
+                "default_sort_unavailable": "{sort} (não está mais disponível)",
                 "delete_tag_confirmation": "Tem certeza que deseja apagar esta tag? As discussões da tag NÃO serão apagadas.",
                 "description_label": "Descrição",
                 "hide_label": "Esconder de Todas as Discussões",
@@ -83,9 +83,9 @@
                 "choose_tags_link": "=> flarum-tags.ref.choose_tags"
             },
             "deck": {
-                "column_label": "",
-                "tag_label": "",
-                "tag_placeholder": ""
+                "column_label": "Etiqueta",
+                "tag_label": "Etiqueta",
+                "tag_placeholder": "Pesquisar uma etiqueta"
             },
             "discussion_controls": {
                 "edit_tags_button": "Editar Tags"
@@ -113,8 +113,8 @@
             "gambits": {
                 "discussions": {
                     "tag": {
-                        "key": "",
-                        "hint": ""
+                        "key": "etiqueta",
+                        "hint": "nome de uma etiqueta, lista de nomes separada por vírgulas, ou \"untagged\""
                     }
                 }
             },
@@ -141,12 +141,12 @@
         "lib": {
             "browser": {
                 "discussion": {
-                    "tagged": ""
+                    "tagged": "Atualizou as etiquetas de {discussion} de {old_tags} para {new_tags}"
                 },
                 "tag": {
-                    "created": "",
-                    "updated": "",
-                    "deleted": ""
+                    "created": "Criou a etiqueta {tag}",
+                    "updated": "Atualizou a etiqueta {tag}",
+                    "deleted": "Eliminou a etiqueta {tag}"
                 }
             }
         }

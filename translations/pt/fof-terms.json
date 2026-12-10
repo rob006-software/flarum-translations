@@ -2,79 +2,79 @@
     "fof-terms": {
         "admin": {
             "settings": {
-                "title": "",
+                "title": "Definições dos Termos",
                 "field": {
                     "signup-legal-text": "Texto adicional no formulário de registo",
-                    "hide-updated-at": "",
-                    "date-format": "",
-                    "date-format-help": ""
+                    "hide-updated-at": "Não mostrar a data de atualização dos termos quando uma atualização estiver disponível",
+                    "date-format": "Formato da data",
+                    "date-format-help": "Pode usar qualquer formato <a>Day.js</a> válido. Deixe o campo em branco para usar o predefinição."
                 }
             },
             "titles": {
-                "policies": ""
+                "policies": "Políticas"
             },
             "buttons": {
-                "new-policy": "",
-                "edit-policy": "",
-                "add-policy": "",
-                "save-policy": "",
-                "delete-policy": "",
-                "set-to-now": ""
+                "new-policy": "Nova Política",
+                "edit-policy": "Editar Política",
+                "add-policy": "Adicionar Política",
+                "save-policy": "Guardar Política",
+                "delete-policy": "Eliminar Política",
+                "set-to-now": "Definir para agora"
             },
             "messages": {
-                "delete-policy-confirmation": ""
+                "delete-policy-confirmation": "Isso eliminará permanentemente a política {name} e as datas de aceitação associadas da base de dados. Certifique-se de fazer um backup dessas datas se precisar delas por motivos legais. Tem a certeza de que pretende eliminar esta política?\n"
             },
             "policies": {
-                "name": "",
-                "name-help": "",
-                "url": "",
-                "url-help": "",
-                "update-message": "",
-                "update-message-help": "",
-                "terms-updated-at": "",
-                "terms-updated-at-placeholder": "",
-                "terms-updated-at-help": "",
-                "export-url": "",
-                "export-url-help": "",
-                "optional": "",
-                "optional-help": ""
+                "name": "Nome",
+                "name-help": "Este nome será mostrado ao lado da caixa de seleção e como o título do modal de atualização.",
+                "url": "URL",
+                "url-help": "O endereço URL da página onde é possível ler os termos. Abrirá numa nova separador ao ser clicada.",
+                "update-message": "Mensagem de Atualização",
+                "update-message-help": "Uma mensagem para mostrar aos utilizadores existentes que ainda não aceitaram os termos mais recentes.",
+                "terms-updated-at": "Em dia em",
+                "terms-updated-at-placeholder": "AAAA-MM-DD (hh:mm:ss)",
+                "terms-updated-at-help": "Data da última atualização dos termos. Se definir esta data, os utilizadores que aceitaram os termos antes dela terão de voltar a aceitá-los. A data tem de ser anterior à presente. Caso contrário, os utilizadores não conseguirão aceitar os termos atualizados e fechar esta janela.\n",
+                "export-url": "Endereço URL de Exportação",
+                "export-url-help": "Qualquer utilizador com a permissão \"Exportar todos os dados de utilizadores e políticas\" pode aceder a essas Endereços URL para descarregar a lista de utilizadores que aceitaram esta política. Você encontra mais detalhes sobre as opções disponíveis na <a>wiki da extensão</a>.\n",
+                "optional": "Política Opcional",
+                "optional-help": "Quando ativado, os utilizadores podem usar e interagir com o fórum sem aceitar esta política."
             },
             "permissions": {
-                "see-user-policies-state": "",
-                "postpone-policies-accept": "",
-                "export-policies": ""
+                "see-user-policies-state": "Ver o estado das políticas do utilizador",
+                "postpone-policies-accept": "Pode adiar a aceitação dos novos termos",
+                "export-policies": "Exportar todos os dados de utilizadores e políticas"
             }
         },
         "forum": {
             "signup": {
-                "i-accept": "",
-                "must-accept": ""
+                "i-accept": "Aceite <a>{policy}</a>",
+                "must-accept": "É obrigatório aceitar {policy}."
             },
             "accept-modal": {
-                "title": "",
-                "updated-at": "",
-                "updated-recently": "",
-                "i-accept": "",
-                "accept": "",
-                "close": ""
+                "title": "Atualização de Termos",
+                "updated-at": "Os termos foram atualizados em {date}",
+                "updated-recently": "Os termos foram atualizados desde sua última visita",
+                "i-accept": "Aceite a nova versão de <a>{policy}</a>",
+                "accept": "Confirmar",
+                "close": "Obrigado por aceitar, agora Pode voltar ao fórum"
             },
             "state-modal": {
-                "title": "",
-                "accepted-at": "",
-                "not-accepted": ""
+                "title": "Estado de aceite dos termos do utilizador {username}",
+                "accepted-at": "Aceite {date}",
+                "not-accepted": "Não aceite"
             },
             "update-alert": {
-                "must-accept-message": "",
-                "can-accept-message": "",
-                "can-accept-optional-message": "",
-                "review": "",
-                "close": ""
+                "must-accept-message": "O acesso à sua conta foi temporariamente restringido enquanto revê os novos termos.",
+                "can-accept-message": "Recentemente, atualizamos os termos. Tem de aceitá-los para continuar a usar este sítio.",
+                "can-accept-optional-message": "Recentemente, atualizamos os termos. Pode revê-los quando quiser.",
+                "review": "Clique aqui para analisar e aceitar os novos termos",
+                "close": "Fechar"
             },
             "user_settings": {
-                "optional_policies_label": ""
+                "optional_policies_label": "Políticas"
             },
             "user_controls": {
-                "state_button": ""
+                "state_button": "Estado de aceite dos termos"
             }
         }
     },
@@ -82,8 +82,8 @@
         "lib": {
             "data": {
                 "userpolicydata": {
-                    "export_description": "",
-                    "delete_description": ""
+                    "export_description": "Detalhes sobre a aceitação dos termos pelo utilizador",
+                    "delete_description": "Remove a aceitação dos termos pelo utilizador"
                 }
             }
         }

@@ -1,71 +1,71 @@
 {
     "acpl-mobile-tab": {
         "admin": {
-            "available_items": "",
-            "available_items_help": "",
-            "create_new_item_button": "",
+            "available_items": "Itens disponíveis",
+            "available_items_help": "Arraste itens desta lista para uma variante para os adicionar à barra de navegação móvel.",
+            "create_new_item_button": "Criar item",
             "edit_item": {
-                "modal_title": "",
-                "help": "",
-                "label": "",
-                "label_placeholder": "",
-                "path": "",
-                "url": "",
+                "modal_title": "Editar item",
+                "help": "Precisa de mais do que uma ligação? Consulte a <a>documentação para programadores</a> sobre itens e comportamentos personalizados.",
+                "label": "Etiqueta",
+                "label_placeholder": "O meu item personalizado",
+                "path": "Caminho",
+                "url": "URL",
                 "url_help": {
-                    "internal": "",
-                    "external": ""
+                    "internal": "A parte do endereço a seguir a {baseUrl}, começando com uma barra.",
+                    "external": "O endereço completo, incluindo <code>https://</code>."
                 },
-                "icon": "",
-                "icon_help": "",
+                "icon": "Ícone",
+                "icon_help": "Introduza o nome de uma classe de ícone <a>FontAwesome</a>, incluindo o prefixo <code>fas fa-</code>.",
                 "type": {
-                    "heading": "",
+                    "heading": "O que faz esta ligação",
                     "internal": {
-                        "label": "",
-                        "help": ""
+                        "label": "Leva a uma página deste fórum",
+                        "help": "Abre sem recarregar a página."
                     },
                     "external": {
-                        "label": "",
-                        "help": ""
+                        "label": "Leva a outro sítio",
+                        "help": "Abre um endereço externo ao fórum."
                     }
                 },
-                "open_new_tab_checkbox": "",
-                "submit_button": "",
-                "delete_button": "",
-                "delete_item_confirmation": ""
+                "open_new_tab_checkbox": "Abrir a ligação num novo separador",
+                "submit_button": "Guardar",
+                "delete_button": "Eliminar",
+                "delete_item_confirmation": "Tem a certeza de que pretende eliminar este item?"
             },
             "variants": {
-                "heading": "",
-                "empty_help": "",
-                "help": "",
-                "number": "",
-                "enabled": "",
-                "visible_to": "",
-                "reorder": "",
-                "delete": "",
-                "delete_confirmation": "",
-                "create": ""
+                "heading": "Variantes da barra de navegação móvel",
+                "empty_help": "Arraste itens para aqui para os adicionar a esta variante.",
+                "help": "As variantes são verificadas de cima para baixo. Cada utilizador vê a primeira variante ativa a que tem acesso. Coloque os grupos mais específicos primeiro, por exemplo: #1 administradores, #2 moderadores, #3 membros, #4 todos. Deixe uma variante vazia para ocultar a barra dos grupos selecionados.",
+                "number": "#{number}",
+                "enabled": "Ativado",
+                "visible_to": "Visível para",
+                "reorder": "Reordenar variante",
+                "delete": "Eliminar variante",
+                "delete_confirmation": "Tem a certeza de que pretende eliminar esta variante? Esta ação não pode ser desfeita.",
+                "create": "Criar variante"
             },
             "scroll_settings": {
-                "toggle_label": "",
-                "threshold_label": "",
-                "threshold_help": ""
+                "toggle_label": "Alternar a visibilidade ao deslocar a página",
+                "threshold_label": "Limiar de deslocamento (px)",
+                "threshold_help": "Distância a percorrer a partir da posição atual para alternar a visibilidade."
             }
         },
         "lib": {
             "item": {
-                "home": "",
-                "all_discussions": "",
-                "new_discussion": "",
-                "notifications": "",
-                "session": "",
-                "search": "",
-                "log_in": "",
-                "profile": "",
-                "tags": "",
-                "messages": "",
-                "flags": "",
-                "fof-byobu": "",
-                "ramon-chat": ""
+                "home": "Início",
+                "all_discussions": "Discussões",
+                "new_discussion": "Nova discussão",
+                "notifications": "Notificações",
+                "session": "Sessão",
+                "search": "Pesquisar",
+                "log_in": "Entrar",
+                "profile": "Perfil",
+                "tags": "Etiquetas",
+                "messages": "Mensagens",
+                "flags": "Sinalizações",
+                "fof-byobu": "Privadas",
+                "ramon-chat": "Conversas"
             }
         }
     }

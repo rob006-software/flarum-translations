@@ -2,90 +2,90 @@
     "fof-links": {
         "admin": {
             "edit_link": {
-                "title": "",
-                "title_child": "",
-                "title_label": "",
-                "title_placeholder": "",
-                "icon_label": "",
-                "icon_text": "",
-                "icon_additional_text": "",
+                "title": "=> fof-links.ref.create_link",
+                "title_child": "Nova ligação abaixo de {parent}",
+                "title_label": "=> fof-links.ref.title",
+                "title_placeholder": "=> fof-links.ref.title",
+                "icon_label": "=> core.ref.icon",
+                "icon_text": "=> core.ref.icon_text",
+                "icon_additional_text": "Se quiser usar um ícone de marca, o prefixo é <code>fab fa-</code>.",
                 "type": {
-                    "heading": "",
+                    "heading": "O que este ligação faz",
                     "internal": {
-                        "label": "",
-                        "help": ""
+                        "label": "Leva a uma página deste fórum",
+                        "help": "Abre sem recarregar a página."
                     },
                     "external": {
-                        "label": "",
-                        "help": ""
+                        "label": "Leva a outro sítio",
+                        "help": "Abre um endereço fora deste fórum."
                     },
                     "label": {
-                        "label": "",
-                        "help": ""
+                        "label": "Não leva a lugar nenhum",
+                        "help": "Apresentado como um etiqueta. Use para dar nome a um grupo de ligações."
                     }
                 },
-                "url_label": "",
+                "url_label": "=> fof-links.ref.url",
                 "url_help": {
-                    "internal": "",
-                    "external": ""
+                    "internal": "A parte do endereço depois de {baseUrl}, começando com uma barra.",
+                    "external": "O endereço completo, incluindo <code>https://</code>."
                 },
                 "url_placeholder": {
-                    "internal": "",
-                    "external": ""
+                    "internal": "/etiquetas",
+                    "external": "https://example.com"
                 },
-                "options_label": "",
-                "open_newtab": "",
-                "use_rel_me": "",
-                "use_rel_me_help": "",
+                "options_label": "Opções",
+                "open_newtab": "Abrir numa nova separador",
+                "use_rel_me": "Adicionar um atributo <code>rel=\"me\"</code>",
+                "use_rel_me_help": "Permite que o sítio de destino da ligação verifique que este fórum é seu.",
                 "visibility": {
-                    "label": "",
-                    "help": "",
-                    "help-disabled": "",
+                    "label": "Quem pode ver",
+                    "help": "Uma nova ligação só é visível para {admin}. Altere a permissão para a tornar visível a outros utilizadores.",
+                    "help-disabled": "Guarde a ligação antes de escolher quem a pode ver.",
                     "guest-only": {
-                        "label": "",
-                        "help": ""
+                        "label": "Mostrar apenas para {guest}",
+                        "help": "Utilizadores autenticados não verão este ligação. A permissão acima deve estar definida como {everyone}."
                     }
                 },
-                "submit_button": "",
-                "delete_link_button": "",
-                "delete_link_confirmation": ""
+                "submit_button": "=> core.ref.save_changes",
+                "delete_link_button": "Eliminar ligação",
+                "delete_link_confirmation": "Tem a certeza de que pretende eliminar “{title}”?"
             },
             "links": {
-                "links": "",
-                "description": "",
-                "create_button": "",
-                "preconfigured": "",
-                "no_url": "",
-                "reorder_help": "",
-                "reorder_loading": "",
-                "reorder_accessible_label": "",
-                "edit_accessible_label": "",
-                "add_child_accessible_label": "",
-                "audience_everyone": "",
+                "links": "=> fof-links.ref.links",
+                "description": "Eles aparecem na navegação do fórum, na ordem em que estão listados aqui.",
+                "create_button": "=> fof-links.ref.create_link",
+                "preconfigured": "Os ligações deste fórum foram pré-configurados no código e não podem ser editados aqui.",
+                "no_url": "Sem ligação, apresentado como etiqueta",
+                "reorder_help": "Arraste uma ligação pela alça para reordená-lo, ou solte-o sobre outro para aninhá-lo abaixo. Com uma alça em foco, as setas do teclado fazem o mesmo.",
+                "reorder_loading": "Preparando a lista para reordenação…",
+                "reorder_accessible_label": "Reordenar {title}. Utilize as setas para mover a ligação para cima, para baixo, para dentro da ligação acima ou para fora.",
+                "edit_accessible_label": "Editar {title}",
+                "add_child_accessible_label": "Adicionar uma ligação abaixo de {title}",
+                "audience_everyone": "Visível para todos",
                 "flag": {
-                    "new_tab": "",
-                    "rel_me": "",
-                    "guest_only": ""
+                    "new_tab": "Nova separador",
+                    "rel_me": "rel=\"me\"",
+                    "guest_only": "Apenas convidados"
                 },
-                "moved": "",
-                "moved_under": ""
+                "moved": "{title} movido para a posição {position} de {total}.",
+                "moved_under": "{title} movido para abaixo de {parent}, posição {position} de {total}."
             },
             "settings": {
-                "heading": "",
-                "show_icons_only_on_tablet": "",
-                "show_icons_only_on_tablet_help": ""
+                "heading": "Definições",
+                "show_icons_only_on_tablet": "Mostrar apenas ícones em ecrãs de tablet",
+                "show_icons_only_on_tablet_help": "Oculta os títulos dos ligações entre 768px e 991px de largura, onde a navegação tem menos espaço. Os títulos continuam sendo anunciados por leitores de ecrã."
             }
         },
         "forum": {
             "header": {
-                "toggle_dropdown_accessible_label": ""
+                "toggle_dropdown_accessible_label": "Mostrar os ligações abaixo de {title}"
             }
         },
         "ref": {
-            "create_link": "",
-            "links": "",
-            "title": "",
-            "url": ""
+            "create_link": "Criar Ligação",
+            "links": "Ligações",
+            "title": "Título",
+            "url": "URL"
         }
     }
 }

@@ -1,46 +1,46 @@
 {
     "huseyinfiliz-stickiest": {
         "validation": {
-            "invalid_tag_ids": "",
-            "unrelated_tags": ""
+            "invalid_tag_ids": "Os IDs das etiquetas de afixação têm de ser uma lista de números inteiros positivos sem repetições.",
+            "unrelated_tags": "As etiquetas de afixação têm de pertencer a esta discussão."
         },
         "admin": {
             "settings": {
-                "show_tag_sticky_label": "",
-                "show_tag_sticky_help": "",
-                "show_sticky_highlight_label": "",
-                "show_sticky_highlight_help": "",
-                "stickiest_icon_label": "",
-                "stickiest_icon_help": ""
+                "show_tag_sticky_label": "Mostrar discussões afixadas por etiqueta em Todas as discussões",
+                "show_tag_sticky_help": "Quando esta opção está desativada, as discussões afixadas por etiqueta só aparecem na página da respetiva etiqueta.",
+                "show_sticky_highlight_label": "Destacar discussões afixadas",
+                "show_sticky_highlight_help": "Quando esta opção está ativa, as discussões afixadas aparecem com um rebordo à esquerda e um fundo colorido na lista de discussões.",
+                "stickiest_icon_label": "Ícone do emblema de afixação prioritária",
+                "stickiest_icon_help": "Classe do ícone Font Awesome (por exemplo, fas fa-star)"
             },
             "permissions": {
-                "stickiest_label": "",
-                "tag_sticky_label": ""
+                "stickiest_label": "Discussões com afixação prioritária",
+                "tag_sticky_label": "Discussões afixadas por etiqueta"
             }
         },
         "forum": {
             "badge": {
-                "sticky_tooltip": "",
-                "stickiest_tooltip": "",
-                "tag_sticky_tooltip": ""
+                "sticky_tooltip": "Fixada",
+                "stickiest_tooltip": "Afixação prioritária",
+                "tag_sticky_tooltip": "Afixação por etiqueta"
             },
             "discussion_controls": {
-                "sticky_button": ""
+                "sticky_button": "Fixada"
             },
             "sticky_modal": {
-                "title": "",
-                "sticky_label": "",
-                "sticky_help": "",
-                "stickiest_label": "",
-                "stickiest_help": "",
-                "tag_sticky_label": "",
-                "tag_sticky_help": "",
-                "select_tags": "",
-                "submit_button": ""
+                "title": "Afixada: {title}",
+                "sticky_label": "Fixada",
+                "sticky_help": "Afixa no topo de Todas as discussões enquanto estiver por ler e mantém a afixação na página da etiqueta.",
+                "stickiest_label": "Afixação prioritária",
+                "stickiest_help": "Mantém a discussão no topo de todas as listas.",
+                "tag_sticky_label": "Afixação por etiqueta",
+                "tag_sticky_help": "Afixa apenas nas páginas das etiquetas selecionadas.",
+                "select_tags": "Configurar etiquetas",
+                "submit_button": "Guardar alterações"
             },
             "post_stream": {
-                "discussion_stickiest_text": "",
-                "discussion_unstickiest_text": ""
+                "discussion_stickiest_text": "{username} atribuiu afixação prioritária à discussão.",
+                "discussion_unstickiest_text": "{username} retirou a afixação prioritária da discussão."
             }
         }
     },
@@ -48,11 +48,11 @@
         "lib": {
             "browser": {
                 "discussion": {
-                    "super_stickied": "",
-                    "super_unstickied": "",
-                    "tag_stickied": "",
-                    "tag_unstickied": "",
-                    "tag_sticky_tags_changed": ""
+                    "super_stickied": "Atribuiu afixação prioritária à discussão {discussion}",
+                    "super_unstickied": "Retirou a afixação prioritária da discussão {discussion}",
+                    "tag_stickied": "Ativou a afixação por etiqueta na discussão {discussion}",
+                    "tag_unstickied": "Desativou a afixação por etiqueta na discussão {discussion}",
+                    "tag_sticky_tags_changed": "Alterou as etiquetas de afixação da discussão {discussion}"
                 }
             }
         }

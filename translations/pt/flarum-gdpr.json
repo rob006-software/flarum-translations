@@ -25,17 +25,17 @@
                     "type": "Tipo",
                     "nullable": "Anulável",
                     "pii": "Pii",
-                    "redacted_on_export": "",
-                    "extension": "",
-                    "yes": "",
-                    "no": "",
-                    "pii_tooltip": "",
-                    "redacted_on_export_tooltip": ""
+                    "redacted_on_export": "Omitido na exportação",
+                    "extension": "Extensão",
+                    "yes": "Sim",
+                    "no": "Não",
+                    "pii_tooltip": "Esta coluna é considerada informação pessoal identificável e será omitida em contextos anonimizados (ex.: payloads de eventos anonimizados).",
+                    "redacted_on_export_tooltip": "O valor desta coluna é esvaziado (definido como nulo) ao gerar uma exportação dos dados do utilizador. A coluna ainda aparece na exportação com valor nulo."
                 }
             },
             "nav": {
                 "gdpr_button": "Integrações do RGPD",
-                "gdpr_title": ""
+                "gdpr_title": "=> flarum-gdpr.admin.gdpr_page.description"
             },
             "permissions": {
                 "process_erasure": "Processar pedidos de remoção",
@@ -44,28 +44,28 @@
             },
             "settings": {
                 "allow_anonymization": "Permitir anonimização para pedidos de remoção",
-                "allow_anonymization_help": "",
-                "allow_deletion": "",
-                "allow_deletion_help": "",
-                "default_anonymous_username": "",
-                "default_anonymous_username_help": "",
-                "default_erasure": "",
-                "default_erasure_help": "",
+                "allow_anonymization_help": "A opção predefinida, recomendada para a maioria das comunidades. Neste modo, publicações/comentários serão preservados o máximo possível conforme permitido pelo RGPD, mas qualquer informação identificável do utilizador será removida.",
+                "allow_deletion": "Permitir eliminação para pedidos de eliminação",
+                "allow_deletion_help": "Uma opção mais rigorosa. Neste modo, todas as publicações e comentários são eliminados e o utilizador é removido da base de dados. Utilize com cautela.",
+                "default_anonymous_username": "Nome de utilizador predefinido para contas anonimizadas",
+                "default_anonymous_username_help": "Quando um utilizador é anonimizado, seu nome de utilizador será substituído por este valor mais o ID da pedido de anonimização, por exemplo <code>Anonymous123</code>.",
+                "default_erasure": "Ação predefinição para pedidos de eliminação",
+                "default_erasure_help": "Qual deve ser a ação predefinição para pedidos de eliminação?",
                 "default_erasure_options": {
-                    "anonymization": "",
-                    "deletion": ""
+                    "anonymization": "Anonimização",
+                    "deletion": "Eliminação"
                 },
                 "gdpr_page": {
-                    "title": "",
-                    "help_text": ""
+                    "title": "Integração e ações de dados",
+                    "help_text": "Antes de decidir quais ações usar em seu fórum, é vital entender quais dados estão integrados e como são tratados tanto para anonimização quanto para eliminação. Visite a visão geral do RGPD para entender como os dados são tratados e quais extensões opcionais registraram seus dados para serem tratados por esta extensão."
                 }
             },
             "userlist": {
                 "columns": {
                     "user_actions": {
                         "data_export": {
-                            "button": "",
-                            "tooltip": ""
+                            "button": "Exportar",
+                            "tooltip": "Exportar dados de {username}"
                         }
                     }
                 }
@@ -88,30 +88,30 @@
         "lib": {
             "data": {
                 "avatar": {
-                    "delete_description": "",
-                    "export_description": ""
+                    "delete_description": "Elimina o avatar do utilizador do sistema de ficheiros.",
+                    "export_description": "Recupera o avatar do utilizador do sistema de ficheiros e o inclui na exportação."
                 },
                 "discussions": {
-                    "export_description": ""
+                    "export_description": "Exporta todas as discussões iniciadas pelo utilizador. Dados restritos ao título e data de criação."
                 },
                 "forum": {
-                    "export_description": ""
+                    "export_description": "Exporta o título do fórum, Endereço URL, nome de utilizador, e-mail e a data atual."
                 },
-                "default_user_action": "",
-                "no_action": "",
+                "default_user_action": "Sem ação, coberto pelo tratamento predefinição da tabela de utilizadores.",
+                "no_action": "Nenhuma ação tomada.",
                 "posts": {
-                    "anonymize_description": "",
-                    "delete_description": "",
-                    "export_description": ""
+                    "anonymize_description": "Remove o endereço IP de todos as publicações feitos pelo utilizador.",
+                    "delete_description": "Elimina todos as publicações feitos pelo utilizador.",
+                    "export_description": "Exporta todos as publicações feitos pelo utilizador. Dados restritos ao conteúdo, data de criação, endereço IP e ID da discussão."
                 },
                 "tokens": {
-                    "delete_description": "",
-                    "export_description": ""
+                    "delete_description": "Elimina todos os tokens criados pelo utilizador.",
+                    "export_description": "Exporta todos os tokens criados pelo utilizador. Dados restritos à data de criação e tipo de token."
                 },
                 "user": {
-                    "anonymize_description": "",
-                    "delete_description": "",
-                    "export_description": ""
+                    "anonymize_description": "Define todas as colunas na tabela de utilizadores como nulas. Colunas não anuláveis recebem seus valores predefinição ou valores especiais. A palavra-passe é alterada, as preferências voltam ao predefinição e todos os grupos são removidos.",
+                    "delete_description": "Elimina o utilizador da base de dados.",
+                    "export_description": "Exporta dados da tabela de utilizadores. Todas as colunas, exceto id e palavra-passe."
                 },
                 "emailbounceevents": {
                     "anonymize_description": "",
@@ -120,95 +120,95 @@
                 }
             },
             "request_data": {
-                "title": "",
-                "text": "",
-                "request_button": ""
+                "title": "Pedir dados de {username}",
+                "text": "Será preparado um ficheiro ZIP. Quando estiver pronto, receberá uma notificação com uma ligação para o descarregar. A ligação ficará ativa durante um dia.\n",
+                "request_button": "Pedir ficheiro"
             }
         },
         "email": {
             "confirm_erasure": {
-                "subject": "",
-                "body": ""
+                "subject": "Confirme O seu pedido de eliminação de conta",
+                "body": "Foi pedida a eliminação da conta «{display_name}».\n\nPara confirmar esta ação, siga a ligação abaixo. O pedido será então processado pela nossa equipa.\n\n{erasure_confirm_url}\n"
             },
             "erasure_completed": {
                 "deletion": {
-                    "subject": "",
-                    "body": ""
+                    "subject": "Eliminação de conta concluída",
+                    "body": "Esta é uma notificação automática e final de que A sua conta foi eliminada.\n"
                 },
                 "anonymization": {
-                    "subject": "",
-                    "body": ""
+                    "subject": "Anonimização de conta concluída",
+                    "body": "Esta é uma notificação automática e final de que A sua conta foi anonimizada.\n"
                 }
             },
             "erasure_cancelled": {
-                "subject": "",
-                "body": ""
+                "subject": "Pedido de eliminação de conta cancelada",
+                "body": "Esta é uma notificação automática de que O seu pedido para cancelar a eliminação de conta foi processada.\n\nA sua conta não será mais eliminada.\n"
             },
             "export_available": {
-                "subject": "",
-                "body": ""
+                "subject": "Exportação de dados disponível",
+                "body": "Pediu uma exportação dos dados da conta para {username}. Esta exportação foi gerada com sucesso e está disponível:\n\n{url}\n\nEsta exportação permanecerá disponível até {destroys_at}.\n"
             }
         },
         "forum": {
             "badges": {
-                "anonymized_user": ""
+                "anonymized_user": "Utilizador Anonimizado"
             },
             "delete_user": {
-                "title": "",
-                "text": "",
-                "modal_delete_button": "",
-                "delete_button": ""
+                "title": "Eliminar a conta de {username}",
+                "text": "Tem a certeza de que pretende eliminar a conta de {username}?\n\nEsta ação é irreversível.\n",
+                "modal_delete_button": "Eliminar utilizando a ação predefinição",
+                "delete_button": "Eliminar"
             },
             "erasure_requests": {
-                "empty_text": "",
-                "item_text": "",
-                "tooltip": "",
-                "title": ""
+                "empty_text": "Nenhuma pedido de eliminação de conta pendente",
+                "item_text": "{name} pediu a eliminação da conta",
+                "tooltip": "Pedidos de Eliminação de Conta",
+                "title": "Pedidos de Eliminação de Conta"
             },
-            "erasure_request_confirmed": "",
+            "erasure_request_confirmed": "Confirmou O seu pedido de eliminação de conta. A ação será tomada em até 30 dias, conforme exigido pelo RGPD.",
             "settings": {
                 "data": {
-                    "heading": ""
+                    "heading": "Dados pessoais"
                 },
-                "export_data_button": "",
-                "export_data_help": "",
-                "request_erasure_button": "",
-                "request_erasure_help": ""
+                "export_data_button": "Exportar Dados",
+                "export_data_help": "Pedir a exportação de dados fornecerá uma cópia para transferência de todas as informações associadas à A sua conta. Isso inclui publicações, comentários e detalhes do perfil.",
+                "request_erasure_button": "Eliminar Conta",
+                "request_erasure_help": "Pedir a eliminação removerá permanentemente A sua conta e todos os dados associados. Esta ação é irreversível. Antes de prosseguir, certifique-se de ter guardado qualquer conteúdo que deseja manter."
             },
             "process_erasure": {
-                "confirm": "",
-                "title": "",
-                "text": "",
-                "comments_label": "",
-                "anonymization_button": "",
-                "deletion_button": "",
-                "requested_at": "",
-                "confirmed_at": "",
-                "eligible_at": ""
+                "confirm": "Tem a certeza de que pretende eliminar a conta de {name} no modo {mode}?",
+                "title": "Processar pedido de eliminação",
+                "text": "{name} pediu a eliminação da conta.",
+                "comments_label": "Comentários (opcional)",
+                "anonymization_button": "Anonimizar utilizador",
+                "deletion_button": "eliminar utilizador",
+                "requested_at": "Pedida: {date}",
+                "confirmed_at": "Confirmada: {date}",
+                "eligible_at": "Elegível para processamento automático: {date}"
             },
             "request_erasure": {
-                "title": "",
-                "reason": "",
+                "title": "Pedir eliminação de conta",
+                "reason": "Você forneceu o seguinte motivo: {reason}",
                 "status": {
-                    "awaiting_user_confirmation": "",
-                    "user_confirmed": ""
+                    "awaiting_user_confirmation": "Tem de ter recebido um e-mail para confirmar O seu pedido de eliminação de conta.\n",
+                    "user_confirmed": "Confirmou O seu pedido de eliminação de conta. A ação será tomada em até 30 dias, conforme exigido pelo RGPD.\n"
                 },
-                "text": "",
-                "password_label": "",
-                "reason_label": "",
-                "cancel_button": "",
-                "request_button": ""
+                "text": "Após recebida e confirmada, um administrador irá analisar O seu pedido em até 30 dias, conforme exigido pelo RGPD.",
+                "password_label": "Confirme a Senha",
+                "reason_label": "Motivo (opcional)",
+                "cancel_button": "Cancelar pedido",
+                "request_button": "Pedir eliminação"
             },
             "notification": {
-                "export-ready": ""
+                "export-ready": "Sua exportação de dados para {username} está pronta para transferência."
             },
-            "export_file": ""
+            "export_file": "Exportação dos dados do utilizador {username} ({email}) preparada em {date} a partir de {forumTitle} ({url})"
         },
         "views": {
             "confirm_erasure": {
-                "title": "",
-                "text": "",
-                "submit_button": ""
+                "title": "Confirmar a eliminação da conta",
+                "text": "Confirme que pretende eliminar a sua conta e os respetivos dados. Até o pedido ser processado, pode cancelá-lo nas suas definições.",
+                "submit_button": "Confirmar eliminação"
             }
         }
     },
@@ -216,12 +216,12 @@
         "lib": {
             "browser": {
                 "user": {
-                    "gdpr_erasure_requested": "",
-                    "gdpr_erasure_confirmed": "",
-                    "gdpr_erasure_cancelled": "",
-                    "gdpr_anonymized": "",
-                    "gdpr_deleted": "",
-                    "gdpr_exported": ""
+                    "gdpr_erasure_requested": "Pediu a eliminação dos dados de {username}",
+                    "gdpr_erasure_confirmed": "Confirmou a pedido de eliminação dos dados de {username}",
+                    "gdpr_erasure_cancelled": "Cancelou a pedido de eliminação dos dados de {username}",
+                    "gdpr_anonymized": "Anonimizou os dados de {username}",
+                    "gdpr_deleted": "Eliminou os dados de {username}",
+                    "gdpr_exported": "Exportou os dados de {username}"
                 }
             }
         }

@@ -2,65 +2,65 @@
     "fof-pages": {
         "admin": {
             "edit_page": {
-                "content_label": "",
-                "content_placeholder": "",
-                "delete_page_button": "",
-                "delete_page_confirmation": "",
-                "hidden_label": "",
-                "restricted_label": "",
-                "html_label": "",
-                "set_as_home_page_confirmation": "",
-                "set_as_home_page_done": "",
-                "slug_label": "",
-                "slug_placeholder": "",
-                "submit_button": "",
-                "title": "",
-                "title_label": "",
-                "title_placeholder": "",
-                "url_label": "",
-                "url_placeholder": ""
+                "content_label": "=> fof-pages.ref.content",
+                "content_placeholder": "=> fof-pages.ref.content",
+                "delete_page_button": "Eliminar página",
+                "delete_page_confirmation": "Tem a certeza de que pretende eliminar esta página?",
+                "hidden_label": "Guardar como rascunho",
+                "restricted_label": "Restringir o acesso (defina quem tem acesso no separador Permissões)",
+                "html_label": "Ativar HTML",
+                "set_as_home_page_confirmation": "Tem a certeza de que pretende definir esta página como sua página inicial?",
+                "set_as_home_page_done": "Página inicial atualizada",
+                "slug_label": "=> fof-pages.ref.slug",
+                "slug_placeholder": "=> fof-pages.ref.slug",
+                "submit_button": "=> core.ref.save_changes",
+                "title": "=> fof-pages.ref.create_page",
+                "title_label": "=> fof-pages.ref.title",
+                "title_placeholder": "=> fof-pages.ref.title",
+                "url_label": "=> fof-pages.ref.url",
+                "url_placeholder": "=> fof-pages.ref.url"
             },
             "page_selection_modal": {
-                "empty_text": "",
-                "load_more_button": "",
-                "results_text": "",
-                "retry_button": "",
-                "search_error": "",
-                "search_label": "",
-                "search_placeholder": "",
-                "title": ""
+                "empty_text": "Nenhuma página encontrada.",
+                "load_more_button": "=> core.ref.load_more",
+                "results_text": "{count, plural, one {# página carregada} other {# páginas carregadas}}",
+                "retry_button": "=> fof-pages.ref.retry",
+                "search_error": "Não foi possível carregar as páginas.",
+                "search_label": "Pesquisar páginas pelo título",
+                "search_placeholder": "Pesquisar pelo título",
+                "title": "Escolher uma página"
             },
             "pages": {
-                "create_button": ""
+                "create_button": "=> fof-pages.ref.create_page"
             },
             "pages_list": {
-                "empty_text": "",
-                "title": ""
+                "empty_text": "Parece que não há páginas aqui.",
+                "title": "=> fof-pages.ref.title"
             },
             "permissions": {
-                "restricted": ""
+                "restricted": "Ver páginas restritas"
             },
             "select_page_setting": {
-                "choose_button": "",
-                "clear_button": "",
-                "deleted_label": "",
-                "load_error": "",
-                "retry_button": "",
-                "unloaded_label": ""
+                "choose_button": "Escolher página",
+                "clear_button": "Limpar",
+                "deleted_label": "(página eliminada)",
+                "load_error": "Não foi possível carregar a página.",
+                "retry_button": "=> fof-pages.ref.retry",
+                "unloaded_label": "Página {id}"
             },
             "badges": {
-                "hidden": "",
-                "restricted": ""
+                "hidden": "Rascunho",
+                "restricted": "Restrita"
             }
         },
         "ref": {
-            "content": "",
-            "create_page": "",
-            "pages": "",
-            "retry": "",
-            "slug": "",
-            "title": "",
-            "url": ""
+            "content": "Conteúdo",
+            "create_page": "Criar página",
+            "pages": "Páginas",
+            "retry": "Reexecutar",
+            "slug": "Slug",
+            "title": "Título",
+            "url": "URL"
         }
     }
 }

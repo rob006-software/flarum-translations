@@ -23,7 +23,7 @@
                 "make_public": "Tem a certeza que pretende remover os destinatários e tornar a discussão visível a todos que tenham acesso à TAG atibuida?"
             },
             "hero": {
-                "title": ""
+                "title": "=> fof-byobu.forum.nav.nav_item"
             },
             "labels": {
                 "recipients": "{count, plural, one {{count} Destinatário} other {{count} Destinatários}}"
@@ -33,7 +33,7 @@
                 "nav_item": "Discussões Privadas"
             },
             "input": {
-                "search_recipients": ""
+                "search_recipients": "Pesquisar destinatário escrevendo {count, plural, one {o primeiro carácter} other {os primeiros # caracteres}}..."
             },
             "search": {
                 "headings": {
@@ -89,49 +89,49 @@
                 "add_more_than_two_user_recipients": "Adicione mais do que 2 destinatários à discussão privada",
                 "create_private_discussions_with_groups": "Criar discussão privada com grupos",
                 "create_private_discussions_with_blocking_users": "Criar discussão privada com utilizadores que a bloqueiam",
-                "edit_user_recipients": "",
-                "edit_group_recipients": "",
-                "make_private_into_public": "",
-                "view_private_discussions-when-flagged": ""
+                "edit_user_recipients": "Editar os utilizadores participantes de discussões privadas",
+                "edit_group_recipients": "Editar os grupos participantes de discussões privadas",
+                "make_private_into_public": "Transformar uma discussão privada em discussão pública",
+                "view_private_discussions-when-flagged": "Ver discussões privadas de outros utilizadores quando sinalizadas"
             },
             "settings": {
-                "badge-icon": "",
-                "enable-make-public-option": "",
-                "enable-make-public-option-help": "",
-                "post-event-icon": "",
-                "delete_on_last_recipient_left": "",
-                "delete_on_last_recipient_left_help": "",
-                "hide_from_all_discussions_page": "",
-                "hide_from_all_discussions_page_help": ""
+                "badge-icon": "Emblema de Discussão do Byobu",
+                "enable-make-public-option": "Ativar a opção \"tornar pública\"",
+                "enable-make-public-option-help": "Permite que quem tem permissão remova todos os destinatários, atribua uma nova etiqueta e torne a discussão visível publicamente (de acordo com as definições de visibilidade da etiqueta escolhida).",
+                "post-event-icon": "Eventos de Publicação do Byobu",
+                "delete_on_last_recipient_left": "Eliminar DPs quando o último utilizador sair",
+                "delete_on_last_recipient_left_help": "Se ativado, as discussões privadas (DPs) serão eliminadas permanentemente da base de dados quando o último utilizador sair. Caso contrário, a DP será apenas ocultada (soft delete).",
+                "hide_from_all_discussions_page": "Ocultar DPs da página \"Todas as Discussões\"",
+                "hide_from_all_discussions_page_help": "As discussões privadas só poderão ser consultadas pela página \"Discussões Privadas\" ou pelo perfil do utilizador"
             }
         },
         "email": {
             "subject": {
-                "private_discussion_created": "",
-                "private_discussion_replied": "",
-                "recipient_removed": "",
-                "private_discussion_added": ""
+                "private_discussion_created": "[Discussão Privada] {display_name} iniciou uma nova discussão privada consigo",
+                "private_discussion_replied": "[Discussão Privada] {display_name} publicou numa discussão privada",
+                "recipient_removed": "[Discussão Privada] {display_name} saiu da discussão",
+                "private_discussion_added": "[Discussão Privada] {display_name} adicionou-o a uma discussão privada"
             },
             "body": {
-                "private_discussion_created": "",
-                "private_discussion_replied": "",
-                "recipient_removed": "",
-                "private_discussion_added": "",
-                "made_public": ""
+                "private_discussion_created": "{actor_display_name} iniciou uma nova discussão privada consigo como destinatário: {discussion_title}.\n\nVeja aqui:\n{discussion_url}\n\nTalvez seja necessário entrar antes de aceder a este ligação.\n",
+                "private_discussion_replied": "{actor_display_name} publicou numa discussão privada consigo como destinatário: {discussion_title}.\n\nVeja aqui:\n{post_url}\n\nTalvez seja necessário entrar antes de aceder a este ligação.\n",
+                "recipient_removed": "{actor_display_name} saiu da discussão privada {discussion_title} e deixou de poder ver o seu conteúdo.\n\nConsulte a discussão:\n{discussion_url}\n\nPoderá ser necessário iniciar sessão antes de abrir esta ligação.\n",
+                "private_discussion_added": "{actor_display_name} adicionou-o a uma discussão privada existente: {discussion_title}.\n\nVeja aqui:\n{discussion_url}\n\nTalvez seja necessário entrar antes de aceder a este ligação.\n",
+                "made_public": "{actor_display_name} removeu todos os destinatários e tornou a discussão pública: {discussion_title}.\n\nVeja aqui:\n{discussion_url}\n\nTalvez seja necessário entrar antes de aceder a este ligação.\n"
             }
         },
         "lib": {
             "gambits": {
                 "byobu": {
-                    "key": "",
-                    "hint": ""
+                    "key": "byobu",
+                    "hint": "nome de utilizador ou de exibição de um destinatário"
                 },
                 "private": {
-                    "key": ""
+                    "key": "privada"
                 },
                 "allows-pd": {
-                    "key": "",
-                    "hint": ""
+                    "key": "permite-dp",
+                    "hint": "sim"
                 }
             }
         }
@@ -140,11 +140,11 @@
         "email": {
             "notification": {
                 "types": {
-                    "byobuMadePublic": "",
-                    "byobuPrivateDiscussionAdded": "",
-                    "byobuPrivateDiscussionCreated": "",
-                    "byobuPrivateDiscussionReplied": "",
-                    "byobuRecipientRemoved": ""
+                    "byobuMadePublic": "Uma discussão privada em que participo torna-se pública",
+                    "byobuPrivateDiscussionAdded": "Sou adicionado a uma discussão privada",
+                    "byobuPrivateDiscussionCreated": "É iniciada uma discussão privada em que estou incluído",
+                    "byobuPrivateDiscussionReplied": "Há novas publicações numa discussão privada em que participo",
+                    "byobuRecipientRemoved": "Um destinatário abandona uma discussão privada em que participo"
                 }
             }
         }

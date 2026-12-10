@@ -4,13 +4,13 @@
             "settings": {
                 "exclude_users": "Apagar os perfis de utilizador do mapa do site",
                 "exclude_users_help": "Por defeito qualquer utilizador visível a convidados será indexado",
-                "exclude_tags": "",
-                "exclude_tags_help": "",
-                "build_button": "",
-                "build_button_help": "",
-                "build_success": "",
-                "build_error": "",
-                "last_build_time": "",
+                "exclude_tags": "Eliminar todas as páginas de etiquetas do mapa do sítio",
+                "exclude_tags_help": "Por omissão, qualquer etiqueta visível para convidados será indexada",
+                "build_button": "Reconstruir Sitemaps Agora",
+                "build_button_help": "Dispara a reconstrução imediata de todos os ficheiros de mapa do sítio. O job será enviado à fila, se ela estiver configurada; caso contrário, será executado imediatamente.",
+                "build_success": "A reconstrução do mapa do sítio foi colocada na fila com sucesso. Verifique seus registos para acompanhar o progresso.",
+                "build_error": "Falha ao colocar a reconstrução do mapa do sítio na fila. Verifique seus registos e a definição da fila.",
+                "last_build_time": "Horário da Última Geração",
                 "mode_label": "Modo de operação",
                 "mode_help": "Selecionar o modo correcto para o tamanho do Forum é muito importante.",
                 "mode_help_runtime_label": "Modo em tempo de execução",
@@ -24,10 +24,10 @@
                 "frequency_label": "Com que periodicidade deve o cronograma reconstruir a cache do sitemap?",
                 "risky_performance_improvements": "Activar melhorias de performance arriscadas",
                 "risky_performance_improvements_help": "Estas melhorias fazem a tarefa do CRON correr mais depressa para dados na ordem de milhões de linhas mas pode quebrar compatibilidade com agumas extensões.",
-                "include_priority": "",
-                "include_priority_help": "",
-                "include_changefreq": "",
-                "include_changefreq_help": "",
+                "include_priority": "Incluir valores de prioridade no mapa do sítio",
+                "include_priority_help": "Os valores de prioridade são ignorados pelo Google, mas podem ser usados por outros motores de pesquisa, como Bing e Yandex",
+                "include_changefreq": "Incluir valores de frequência de alteração no mapa do sítio",
+                "include_changefreq_help": "Os valores de frequência de alteração são ignorados pelo Google, mas podem ser usados por outros motores de pesquisa para agendar o rastreamento",
                 "modes": {
                     "runtime": "Tempo de execução",
                     "multi_file": "Múltiplos ficheiros"
@@ -38,18 +38,18 @@
                     "daily": "Diariamente"
                 },
                 "soft_404": {
-                    "heading": "",
-                    "help": "",
+                    "heading": "Prevenção de soft 404",
+                    "help": "Quando uma página tem pouco ou nenhum conteúdo relevante, o Google e outros motores de pesquisa podem classificá-la como «soft 404». Para evitar isso, defina o número mínimo de itens que cada página tem de incluir.",
                     "user": {
                         "comments": {
-                            "minimum_item_threshold_label": "",
-                            "minimum_item_threshold_help": ""
+                            "minimum_item_threshold_label": "Utilizador: Número mínimo de comentários/publicações",
+                            "minimum_item_threshold_help": "O número mínimo de comentários/publicações que um utilizador deve ter para que O seu perfil seja incluído no mapa do sítio."
                         }
                     },
                     "tags": {
                         "discussion": {
-                            "minimum_item_threshold_label": "",
-                            "minimum_item_threshold_help": ""
+                            "minimum_item_threshold_label": "Etiqueta: Número mínimo de discussões",
+                            "minimum_item_threshold_help": "O número mínimo de discussões que uma etiqueta deve ter para ser incluída no mapa do sítio."
                         }
                     }
                 }

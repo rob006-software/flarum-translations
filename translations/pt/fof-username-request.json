@@ -2,109 +2,109 @@
     "fof-username-request": {
         "admin": {
             "permissions": {
-                "moderate_requests": "",
+                "moderate_requests": "Aprovar pedidos de alteração de nome de utilizador/alcunha",
                 "request_nickname": "Pedir alteração do nickname",
-                "request_username": ""
+                "request_username": "Pedir alteração de nome de utilizador"
             }
         },
         "forum": {
             "nickname_modals": {
                 "action": {
-                    "title": "",
-                    "help_text": "",
-                    "decision_title": "",
-                    "approval_label": "",
-                    "rejected_label": "",
-                    "submit_button": "",
-                    "reason_title": "",
-                    "success": "",
-                    "name": ""
+                    "title": "=> fof-username-request.ref.nickname_change_request",
+                    "help_text": "Verifique se o pedido de alteração de alcunha respeita as regras do fórum.",
+                    "decision_title": "Decisão",
+                    "approval_label": "Aprovar",
+                    "rejected_label": "Rejeitar",
+                    "submit_button": "Enviar",
+                    "reason_title": "Motivo da Rejeição",
+                    "success": "Decisão enviada.",
+                    "name": "{name} pediu a alteração do alcunha para \"{requestedName}\""
                 },
                 "results": {
-                    "title": "",
-                    "approved": "",
-                    "dismiss_button": "",
-                    "new_name": "",
-                    "rejected": "",
-                    "reason": "",
-                    "resubmit": ""
+                    "title": "Pedido de Alteração de Alcunha",
+                    "approved": "O seu pedido de alteração de alcunha foi aprovada",
+                    "dismiss_button": "=> core.ref.okay",
+                    "new_name": "Seu alcunha foi alterado com sucesso para: {name}",
+                    "rejected": "O seu pedido de alteração de alcunha foi rejeitada",
+                    "reason": "Motivo da rejeição: <i>\"{reason}\"</i>.",
+                    "resubmit": "Agora Pode enviar uma nova pedido de alteração de alcunha nas definições da conta, se quiser."
                 },
                 "request": {
-                    "title": "",
-                    "current_request": "",
-                    "submit_button": "",
-                    "delete_button": "",
-                    "confirmation_message": "",
-                    "dismiss_button": "",
-                    "deleted": ""
+                    "title": "Pedir Alteração de Alcunha",
+                    "current_request": "Já pediu a alteração do seu alcunha para \"{name}\". Pode atualizar ou eliminar a pedido.",
+                    "submit_button": "Enviar Pedido",
+                    "delete_button": "Eliminar Pedido",
+                    "confirmation_message": "O seu pedido de alteração de alcunha foi enviada e aguarda aprovação.",
+                    "dismiss_button": "=> core.ref.okay",
+                    "deleted": "Pedido de alcunha eliminada."
                 }
             },
             "username_modals": {
                 "action": {
-                    "title": "",
-                    "help_text": "",
-                    "decision_title": "",
-                    "approval_label": "",
-                    "rejected_label": "",
-                    "submit_button": "",
-                    "reason_title": "",
-                    "success": "",
-                    "name": ""
+                    "title": "=> fof-username-request.ref.username_change_request",
+                    "help_text": "Verifique se o pedido de alteração de nome de utilizador respeita as regras do fórum.",
+                    "decision_title": "Decisão",
+                    "approval_label": "Aprovar",
+                    "rejected_label": "Rejeitar",
+                    "submit_button": "Enviar",
+                    "reason_title": "Motivo da Rejeição",
+                    "success": "Decisão enviada.",
+                    "name": "{name} pediu a alteração do nome de utilizador para \"{requestedName}\""
                 },
                 "results": {
-                    "title": "",
-                    "approved": "",
-                    "dismiss_button": "",
-                    "new_name": "",
-                    "rejected": "",
-                    "reason": "",
-                    "resubmit": ""
+                    "title": "Pedido de Alteração de Nome de Utilizador",
+                    "approved": "O seu pedido de alteração de nome de utilizador foi aprovada",
+                    "dismiss_button": "=> core.ref.okay",
+                    "new_name": "Seu nome de utilizador foi alterado com sucesso para: {name}",
+                    "rejected": "O seu pedido de alteração de nome de utilizador foi rejeitada",
+                    "reason": "Motivo da rejeição: <i>\"{reason}\"</i>.",
+                    "resubmit": "Agora Pode enviar uma nova pedido de alteração de nome de utilizador nas definições da conta, se quiser."
                 },
                 "request": {
-                    "title": "",
-                    "current_request": "",
-                    "submit_button": "",
-                    "delete_button": "",
-                    "confirmation_message": "",
-                    "dismiss_button": "",
-                    "deleted": ""
+                    "title": "Pedir Alteração de Nome de Utilizador",
+                    "current_request": "Já pediu a alteração do seu nome de utilizador para \"{name}\". Pode atualizar ou eliminar a pedido.",
+                    "submit_button": "Enviar Pedido",
+                    "delete_button": "Eliminar Pedido",
+                    "confirmation_message": "O seu pedido de alteração de nome de utilizador foi enviada e aguarda aprovação.",
+                    "dismiss_button": "=> core.ref.okay",
+                    "deleted": "Pedido de nome de utilizador eliminada."
                 }
             },
             "pending_requests": {
-                "empty_text": "",
-                "group_label": "",
-                "nickname_item_text": "",
-                "nickname_exerpt": "",
-                "tooltip": "",
-                "title": "",
-                "username_item_text": "",
-                "username_exerpt": ""
+                "empty_text": "Nenhuma pedido de alteração de nome encontrada.",
+                "group_label": "Pedidos",
+                "nickname_item_text": "{name} pediu uma alteração de alcunha",
+                "nickname_exerpt": "Alcunha pedido: {requestedName}",
+                "tooltip": "=> fof-username-request.ref.name_change_requests",
+                "title": "=> fof-username-request.ref.name_change_requests",
+                "username_item_text": "{name} pediu uma alteração de nome de utilizador",
+                "username_exerpt": "Nome de utilizador pedido: {requestedName}"
             },
             "settings": {
-                "nickname_request_button": "",
-                "username_request_button": ""
+                "nickname_request_button": "Alterar pseudónimo",
+                "username_request_button": "Alterar Nome de Utilizador"
             },
             "user": {
-                "name_history_link": ""
+                "name_history_link": "Histórico de Nomes"
             }
         },
         "ref": {
-            "name_change_request": "",
-            "name_change_requests": "",
-            "nickname_change_request": "",
-            "nickname_change_requests": "",
-            "username_change_request": "",
-            "username_change_requests": ""
+            "name_change_request": "Pedido de Alteração de Nome",
+            "name_change_requests": "Pedidos de Alteração de Nome",
+            "nickname_change_request": "Pedido de Alteração de Alcunha",
+            "nickname_change_requests": "Pedidos de Alteração de Alcunha",
+            "username_change_request": "Pedido de Alteração de Nome de Utilizador",
+            "username_change_requests": "Pedidos de Alteração de Nome de Utilizador"
         },
         "email": {
             "body": {
-                "noReasonProvided": "",
-                "approved": "",
-                "rejected": ""
+                "noReasonProvided": "Nenhum motivo informado.",
+                "approved": "O seu pedido para alterar seu nome de utilizador para \"{new_username}\" foi aprovada por {actor_display_name}.\n\nAgora Pode entrar com seu novo nome de utilizador: {login_url}\n",
+                "rejected": "O seu pedido para alterar seu nome de utilizador de \"{old_username}\" para \"{requested_username}\" foi rejeitada por {actor_display_name}.\n\nMotivo: {reason}\n"
             },
             "subject": {
-                "approved": "",
-                "rejected": ""
+                "approved": "{display_name} aprovou a alteração do seu nome de utilizador para {requested_username}",
+                "rejected": "{display_name} rejeitou a alteração do seu nome de utilizador para {requested_username}"
             }
         }
     },
@@ -112,12 +112,12 @@
         "lib": {
             "browser": {
                 "user": {
-                    "nickname_requested": "",
-                    "nickname_request_approved": "",
-                    "nickname_request_rejected": "",
-                    "username_requested": "",
-                    "username_request_approved": "",
-                    "username_request_rejected": ""
+                    "nickname_requested": "Pediu o novo alcunha {new_nickname} para o utilizador {username}",
+                    "nickname_request_approved": "Aprovou a alteração do alcunha de {username} de {old_nickname} para {new_nickname}",
+                    "nickname_request_rejected": "Rejeitou a alteração do alcunha de {username}",
+                    "username_requested": "Pediu o novo nome de utilizador {new_username} para o utilizador {username}",
+                    "username_request_approved": "Aprovou a alteração do nome de utilizador de {username} de {old_username} para {new_username}",
+                    "username_request_rejected": "Rejeitou a alteração do nome de utilizador de {username}"
                 }
             }
         }
@@ -126,8 +126,8 @@
         "email": {
             "notification": {
                 "types": {
-                    "usernameRequestApproved": "",
-                    "usernameRequestRejected": ""
+                    "usernameRequestApproved": "Aprovação de pedidos de alteração do meu nome de utilizador",
+                    "usernameRequestRejected": "Rejeição de pedidos de alteração do meu nome de utilizador"
                 }
             }
         }

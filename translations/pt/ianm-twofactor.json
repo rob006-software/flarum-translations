@@ -2,115 +2,115 @@
     "ianm-twofactor": {
         "admin": {
             "edit_group": {
-                "2fa_label": "",
-                "2fa_help": "",
-                "admin_2fa_help": ""
+                "2fa_label": "2FA obrigatória",
+                "2fa_help": "Obriga os membros deste grupo a ativar a autenticação de dois fatores (2FA) nas respetivas contas.",
+                "admin_2fa_help": "Os membros de {adminName} têm de manter a 2FA ativa."
             },
             "permissions": {
-                "see_two_factor_status_label": "",
-                "manage_others_label": ""
+                "see_two_factor_status_label": "Ver o estado da 2FA de outros utilizadores",
+                "manage_others_label": "Gerir a 2FA de outros utilizadores"
             },
             "settings": {
                 "groups": {
-                    "title": "",
-                    "help": ""
+                    "title": "Grupos com 2FA obrigatória",
+                    "help": "Obriga os membros destes grupos a ativar a autenticação de dois fatores (2FA) nas respetivas contas. Os membros de um grupo com 2FA obrigatória não a podem desativar."
                 },
-                "forum_logo_qr": "",
-                "forum_logo_qr_help": "",
-                "forum_logo_qr_width": "",
-                "forum_logo_qr_width_help": "",
-                "logo_qr": "",
-                "logo_qr_help": "",
+                "forum_logo_qr": "Incluir o logótipo do fórum no código QR",
+                "forum_logo_qr_help": "Inclui o logótipo do fórum no código QR apresentado ao ativar a 2FA. Pode ajudar os utilizadores a identificar o código QR a ler.",
+                "forum_logo_qr_width": "Largura do logótipo do fórum no código QR",
+                "forum_logo_qr_width_help": "Largura do logótipo inserido no código QR apresentado ao ativar a 2FA. Máximo de 200.",
+                "logo_qr": "Logótipo no código QR",
+                "logo_qr_help": "Se carregar um logótipo, este será inserido no código QR. Deixe em branco para usar o logótipo do fórum.",
                 "tokens": {
-                    "heading": "",
-                    "help": "",
-                    "kill_inactive_tokens_age_days": "",
-                    "kill_inactive_tokens_age_days_help": "",
-                    "also_kill_developer_tokens": "",
-                    "also_kill_developer_tokens_help": ""
+                    "heading": "Tokens de developer",
+                    "help": "A duração do início de sessão e da opção «Manter sessão iniciada» é definida na página Avançado, em Sessões. Os tokens de programador não expiram nessa página, pelo que podem ser eliminados aqui.",
+                    "kill_inactive_tokens_age_days": "Eliminar tokens de programador após (dias)",
+                    "kill_inactive_tokens_age_days_help": "Número de dias que um token de programador pode ficar sem ser utilizado antes de ser eliminado.",
+                    "also_kill_developer_tokens": "Eliminar tokens de programador não utilizados",
+                    "also_kill_developer_tokens_help": "Elimina tokens de acesso de programador que não foram utilizados durante o número de dias indicado abaixo. Os scripts e as integrações que os utilizam deixarão de funcionar."
                 }
             }
         },
         "forum": {
             "user_2fa": {
-                "alert_message": ""
+                "alert_message": "Tem de ativar a 2FA para continuar a aceder à sua conta."
             },
             "security": {
-                "two_factor_heading": "",
-                "two_factor_help": "",
-                "two_factor_apps": "",
-                "two_factor_enabled": "",
-                "two_factor_disabled": "",
-                "two_factor_title": "",
-                "enable_2fa_button": "",
-                "disable_2fa_button": "",
-                "enable_2fa_modal_text": "",
-                "qr_code_alt": "",
-                "enter_token": "",
-                "verify_button": "",
-                "loading_qr": "",
-                "backup_codes": "",
-                "backup_codes_instruction": "",
-                "saved_backup_codes_button": "",
-                "backup_codes_remaining": "",
-                "two_factor_enabled_confirmation": "",
-                "ok_button": "",
-                "confirm_disable_2fa_title": "",
-                "confirm_disable_2fa_text": "",
-                "confirm_disable_2fa_text_other_user": "",
-                "change_device_heading": "",
-                "change_device_title": "",
-                "change_device_description": "",
-                "change_device_button": "",
-                "verify_current_device_message": "",
-                "enter_current_token": "",
+                "two_factor_heading": "2FA",
+                "two_factor_help": "A autenticação de dois fatores (2FA) protege melhor a sua conta. Depois de a ativar, ao iniciar sessão ou efetuar determinadas ações, terá de introduzir um código da aplicação de autenticação, além da palavra-passe. Mesmo que alguém descubra a sua palavra-passe, também precisará desse código, que muda a cada 30 segundos, para aceder à sua conta.",
+                "two_factor_apps": "Aplicações como {google}, {authy} e {microsoft} estão disponíveis gratuitamente.",
+                "two_factor_enabled": "A 2FA está ativa nesta conta.",
+                "two_factor_disabled": "A 2FA está desativada nesta conta.",
+                "two_factor_title": "Estado:",
+                "enable_2fa_button": "Ativar 2FA",
+                "disable_2fa_button": "Desativar 2FA",
+                "enable_2fa_modal_text": "Leia o código QR abaixo com a sua aplicação de autenticação e introduza o código fornecido para ativar a autenticação de dois fatores.",
+                "qr_code_alt": "Código QR para autenticação de dois fatores",
+                "enter_token": "Introduzir código",
+                "verify_button": "Verificar",
+                "loading_qr": "A carregar o código QR...",
+                "backup_codes": "Os seus códigos de recuperação",
+                "backup_codes_instruction": "Guarde estes códigos num local seguro. Pode usá-los para aceder à sua conta se perder o método de autenticação principal. Os códigos não voltarão a ser apresentados.",
+                "saved_backup_codes_button": "Já guardei estes códigos",
+                "backup_codes_remaining": "Códigos de recuperação restantes:",
+                "two_factor_enabled_confirmation": "A autenticação de dois fatores foi ativada na sua conta.",
+                "ok_button": "OK",
+                "confirm_disable_2fa_title": "Confirmar a desativação da autenticação de dois fatores",
+                "confirm_disable_2fa_text": "Tem a certeza de que pretende desativar a autenticação de dois fatores?",
+                "confirm_disable_2fa_text_other_user": "Tem a certeza de que pretende desativar a autenticação de dois fatores de {username}? Todos os códigos de recuperação serão eliminados e a 2FA será desativada nessa conta.",
+                "change_device_heading": "Alterar o dispositivo de autenticação",
+                "change_device_title": "Alterar dispositivo",
+                "change_device_description": "Transferir a 2FA para um novo dispositivo",
+                "change_device_button": "Alterar dispositivo",
+                "verify_current_device_message": "Introduza um código do dispositivo de autenticação atual para confirmar a sua identidade.",
+                "enter_current_token": "Introduzir o código do dispositivo atual",
                 "current_token_required": "",
-                "scan_new_device_qr": "",
-                "verify_new_device_message": "",
-                "enter_new_token": "",
-                "new_backup_codes": "",
-                "device_changed_confirmation": "",
-                "continue_button": "",
-                "cannot_disable": "",
-                "cannot_disable_tooltip": "",
-                "cancel_button": "",
-                "qr_tab": "",
-                "manual_tab": "",
-                "scan_qr_instruction": "",
-                "manual_entry_instruction": ""
+                "scan_new_device_qr": "Leia este código QR com o novo dispositivo de autenticação.",
+                "verify_new_device_message": "Introduza agora um código do novo dispositivo para concluir a alteração.",
+                "enter_new_token": "Introduzir novo código",
+                "new_backup_codes": "Os seus novos códigos de recuperação",
+                "device_changed_confirmation": "O seu dispositivo de autenticação foi alterado.",
+                "continue_button": "Continuar",
+                "cannot_disable": "As definições atuais impedem a desativação da autenticação de dois fatores.",
+                "cannot_disable_tooltip": "Não é possível desativar a 2FA",
+                "cancel_button": "Cancelar",
+                "qr_tab": "Ler código QR",
+                "manual_tab": "Configuração manual",
+                "scan_qr_instruction": "Leia o código QR acima com a sua aplicação de autenticação e introduza o código fornecido para ativar a autenticação de dois fatores.",
+                "manual_entry_instruction": "Introduza o código apresentado na sua aplicação de autenticação e, em seguida, introduza o código gerado para ativar a autenticação de dois fatores."
             },
             "log_in": {
-                "two_factor_placeholder": "",
-                "two_factor_required_message": "",
-                "two_factor_incorrect_message": ""
+                "two_factor_placeholder": "Código de 2FA, por exemplo, 123456",
+                "two_factor_required_message": "É necessário um código de 2FA válido para continuar.",
+                "two_factor_incorrect_message": "O código de 2FA está incorreto. Tente novamente."
             }
         },
         "email": {
             "subject": {
-                "status_changed": ""
+                "status_changed": "Autenticação de dois fatores {type} na sua conta"
             },
             "body": {
-                "status_changed": ""
+                "status_changed": "Olá, {recipient_display_name},\n\nAutenticação de dois fatores na sua conta em {forum_url}: {type}.\n\nSe iniciou esta ação, não precisa de fazer mais nada. Se não autorizou esta alteração, contacte imediatamente a administração do fórum.\n"
             },
             "status_type": {
-                "enabled": "",
-                "disabled": "",
-                "device_changed": ""
+                "enabled": "ativada",
+                "disabled": "desativada",
+                "device_changed": "dispositivo alterado"
             }
         },
         "views": {
             "log_in": {
-                "two_factor_token_placeholder": "",
-                "two_factor_required_message": "",
-                "two_factor_incorrect_message": ""
+                "two_factor_token_placeholder": "Código de 2FA (se estiver ativa na sua conta)",
+                "two_factor_required_message": "A autenticação de dois fatores está ativa nesta conta. Introduza o código da aplicação de autenticação ou um código de recuperação.",
+                "two_factor_incorrect_message": "O código de 2FA está incorreto. Tente novamente."
             },
             "reset_password": {
-                "two_factor_token_label": ""
+                "two_factor_token_label": "Código de 2FA"
             },
             "two_factor_token": {
-                "title": "",
-                "submit_button": "",
-                "oauth_session_expired": "",
+                "title": "Autenticação de dois fatores",
+                "submit_button": "Enviar código",
+                "oauth_session_expired": "A sessão OAuth expirou. Tente iniciar sessão novamente.",
                 "too_many_attempts_message": ""
             }
         },
@@ -128,8 +128,8 @@
         "lib": {
             "data": {
                 "twofactordata": {
-                    "export_description": "",
-                    "delete_description": ""
+                    "export_description": "Exporta o estado da 2FA e os códigos de recuperação cifrados.",
+                    "delete_description": "Elimina todos os dados relacionados com a 2FA."
                 }
             }
         }
@@ -138,14 +138,14 @@
         "lib": {
             "browser": {
                 "user": {
-                    "two_factor_enabled": "",
-                    "two_factor_disabled": "",
-                    "two_factor_device_changed": "",
-                    "two_factor_backup_code_used": ""
+                    "two_factor_enabled": "Ativou a autenticação de dois fatores de {username}",
+                    "two_factor_disabled": "Desativou a autenticação de dois fatores de {username}",
+                    "two_factor_device_changed": "Alterou o dispositivo de autenticação de dois fatores de {username}",
+                    "two_factor_backup_code_used": "Utilizou um código de recuperação da autenticação de dois fatores de {username} ({remaining} restantes)"
                 },
                 "group": {
-                    "two_factor_required": "",
-                    "two_factor_not_required": ""
+                    "two_factor_required": "Tornou obrigatória a autenticação de dois fatores no grupo {name}",
+                    "two_factor_not_required": "Deixou de exigir a autenticação de dois fatores no grupo {name}"
                 }
             }
         }
@@ -154,7 +154,7 @@
         "email": {
             "notification": {
                 "types": {
-                    "2faStatusChanged": ""
+                    "2faStatusChanged": "Alterações à autenticação de dois fatores"
                 }
             }
         }
