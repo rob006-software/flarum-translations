@@ -2,25 +2,25 @@
     "fof-follow-tags": {
         "forum": {
             "settings": {
-                "notify_new_discussion_label": "",
-                "notify_new_post_label": "",
-                "notify_new_discussion_tag_label": ""
+                "notify_new_discussion_label": "Alguém cria uma discussão numa etiqueta que estou a seguir",
+                "notify_new_post_label": "Alguém posta numa etiqueta que estou a seguir",
+                "notify_new_discussion_tag_label": "Alguém muda a etiqueta de uma discussão para uma etiqueta que estou a seguir"
             },
             "index": {
                 "follow_tag_button": "Seguir",
                 "unfollow_tag_button": "Parar de seguir",
                 "following": {
-                    "following_none_label": "",
-                    "following_tags_label": ""
+                    "following_none_label": "=> fof-follow-tags.ref.filtering_options.none",
+                    "following_tags_label": "=> fof-follow-tags.ref.filtering_options.tags"
                 }
             },
             "badge": {
                 "following_tag_tooltip": "A seguir",
-                "lurking_tag_tooltip": ""
+                "lurking_tag_tooltip": "Espiando"
             },
             "sub_controls": {
-                "header": "",
-                "subscription_label": "",
+                "header": "Inscrição em {tagName}",
+                "subscription_label": "Selecione seu nível de inscrição em {tagName}",
                 "follow_button": "Seguir",
                 "following_button": "=> fof-follow-tags.ref.following",
                 "following_text": "Sê notificado de todas as novas discussões.",
@@ -28,16 +28,16 @@
                 "hiding_text": "Esconder discussões da página “Todas as discussões”.",
                 "ignoring_button": "Ignorando",
                 "ignoring_text": "Nunca ser notificado.",
-                "lurking_button": "",
+                "lurking_button": "=> fof-follow-tags.ref.lurking",
                 "lurking_text": "Sê notificado de todas as novas discussões e respostas.",
                 "not_following_button": "Não seguir",
                 "not_following_text": "Sê notificado apenas quando @mencionado.",
                 "notify_alert_tooltip": "Receber notificações quando haver novas discussões ou posts",
                 "notify_email_tooltip": "Receber um email quando houver novas discussões ou posts",
-                "submit_button": ""
+                "submit_button": "Confirmar inscrição"
             },
             "hero": {
-                "title": ""
+                "title": "=> flarum-subscriptions.forum.index.following_link"
             },
             "notifications": {
                 "new_discussion_text": "{username} começou",
@@ -45,10 +45,10 @@
                 "new_discussion_tag_text": "{username} mudou a tag"
             },
             "prompt": {
-                "choose_button": "",
-                "modal_title": "",
-                "later_button": "",
-                "continue_button": ""
+                "choose_button": "Escolher etiquetas para seguir",
+                "modal_title": "Escolher etiquetas para seguir",
+                "later_button": "Lembrar mais tarde",
+                "continue_button": "Continuar para o fórum"
             },
             "user": {
                 "settings": {
@@ -59,54 +59,54 @@
         },
         "admin": {
             "settings": {
-                "following_page_default_label": "",
-                "following_none_label": "",
-                "following_tags_label": "",
-                "prompt_new_users_label": "",
-                "prompt_new_users_help": "",
-                "prompt_button_on_following_page_label": "",
-                "prompt_tag_strategy_label": "",
+                "following_page_default_label": "Filtro Predefinição da Página A seguir",
+                "following_none_label": "=> fof-follow-tags.ref.filtering_options.none",
+                "following_tags_label": "=> fof-follow-tags.ref.filtering_options.tags",
+                "prompt_new_users_label": "Pedir aos novos utilizadores que escolham etiquetas para seguir",
+                "prompt_new_users_help": "Utilizadores que ainda não confirmaram a escolha verão um modal pedindo que sigam etiquetas. O modal voltará a cada visita até que pressionem \"Continuar para o fórum\".\n",
+                "prompt_button_on_following_page_label": "Mostrar um botão \"Escolher etiquetas para seguir\" na página A seguir",
+                "prompt_tag_strategy_label": "Etiquetas a oferecer no modal",
                 "prompt_tag_strategy_options": {
-                    "primary": "",
-                    "primaryAndChildren": "",
-                    "primaryAndSecondary": "",
-                    "secondary": "",
-                    "all": "",
-                    "list": ""
+                    "primary": "Etiquetas primárias de primeiro nível",
+                    "primaryAndChildren": "Todas as etiquetas primárias de qualquer nível",
+                    "primaryAndSecondary": "Etiquetas primárias de primeiro nível e etiquetas secundárias",
+                    "secondary": "Apenas etiquetas secundárias",
+                    "all": "Todas as etiquetas",
+                    "list": "Etiquetas selecionadas abaixo"
                 },
-                "prompt_tag_ids_label": "",
-                "all_discussions_on_following_page_for_guests_label": ""
+                "prompt_tag_ids_label": "Etiquetas a oferecer",
+                "all_discussions_on_following_page_for_guests_label": "Mostrar todas as discussões na página A seguir para convidados"
             },
             "basics": {
-                "following_label": ""
+                "following_label": "=> flarum-subscriptions.forum.index.following_link"
             }
         },
         "email": {
             "newDiscussionInTag": {
-                "subject": "",
+                "subject": "[Etiqueta | Nova Discussão] {title}",
                 "plain": {
-                    "body": ""
+                    "body": "{actor_display_name} iniciou uma discussão numa etiqueta que segue: {discussion_title}\n\nPara ver a nova discussão, consulte a ligação a seguir:\n{discussion_url}\n\n---\n\n{content}\n"
                 },
                 "html": {
-                    "body": ""
+                    "body": "{actor_display_name} iniciou uma discussão numa etiqueta que segue: [{discussion_title}]({discussion_url})\n"
                 }
             },
             "newPostInTag": {
-                "subject": "",
+                "subject": "[Etiqueta | Novo Publicação] {title}",
                 "plain": {
-                    "body": ""
+                    "body": "{actor_display_name} publicou numa discussão de uma etiqueta que segue: {discussion_title}\n\nPara ver a nova atividade, consulte a ligação a seguir:\n{post_url}\n\n---\n\n{content}\n"
                 },
                 "html": {
-                    "body": ""
+                    "body": "{actor_display_name} publicou numa discussão de uma etiqueta que segue: [{discussion_title}]({post_url})\n"
                 }
             },
             "newDiscussionTag": {
-                "subject": "",
+                "subject": "[Etiqueta | Etiqueta Alterada] {title}",
                 "plain": {
-                    "body": ""
+                    "body": "{actor_display_name} acabou de alterar a etiqueta de uma discussão de {author_display_name} para uma etiqueta que segue: {discussion_title}\n\nPara ver a discussão, consulte a ligação a seguir:\n{discussion_url}\n\n---\n\n{content}\n"
                 },
                 "html": {
-                    "body": ""
+                    "body": "{actor_display_name} acabou de alterar a etiqueta de uma discussão de {author_display_name} para uma etiqueta que segue: [{discussion_title}]({discussion_url})\n"
                 }
             }
         },
@@ -115,7 +115,7 @@
             "following": "A seguir",
             "hiding": "Escondendo",
             "ignoring": "Ignorando",
-            "lurking": "",
+            "lurking": "Espiando",
             "filtering_options": {
                 "none": "Discussões seguidas",
                 "tags": "Tags seguidas"
@@ -126,8 +126,8 @@
         "lib": {
             "data": {
                 "tagsubscription": {
-                    "export_description": "",
-                    "anonymize_description": ""
+                    "export_description": "Exporta detalhes do nível de inscrição numa etiqueta, se houver.",
+                    "anonymize_description": "Remove a inscrição do utilizador na etiqueta."
                 }
             }
         }
@@ -136,9 +136,9 @@
         "email": {
             "notification": {
                 "types": {
-                    "newDiscussionInTag": "",
-                    "newDiscussionTag": "",
-                    "newPostInTag": ""
+                    "newDiscussionInTag": "Novas discussões nas etiquetas que sigo",
+                    "newDiscussionTag": "Discussões passam a ter etiquetas que sigo",
+                    "newPostInTag": "Novas publicações nas etiquetas que sigo"
                 }
             }
         }
