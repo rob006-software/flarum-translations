@@ -2,29 +2,29 @@
     "fof-ignore-users": {
         "admin": {
             "permissions": {
-                "can_not_be_ignored_label": ""
+                "can_not_be_ignored_label": "Não pode ser ignorado"
             }
         },
         "forum": {
-            "profile_link": "",
+            "profile_link": "Ignorar utilizadores",
             "profile_page": {
-                "no_ignored": ""
+                "no_ignored": "Parece que não está ignorando ninguém."
             },
             "user_controls": {
-                "ignore_button": "",
-                "ignore_confirmation": "",
-                "unignore_button": "",
-                "unignore_confirmation": ""
+                "ignore_button": "Ignorar",
+                "ignore_confirmation": "Tem a certeza de que pretende ignorar este utilizador?",
+                "unignore_button": "Deixar de ignorar",
+                "unignore_confirmation": "Tem a certeza de que pretende deixar de ignorar este utilizador?"
             },
             "post": {
-                "toggle_label": ""
+                "toggle_label": "Mostrar ou ocultar a publicação de um utilizador ignorado"
             },
             "messages": {
-                "cannot_send_text": ""
+                "cannot_send_text": "Não pode enviar mensagens nesta conversa."
             },
             "badge": {
-                "user_label": "",
-                "discussion_label": ""
+                "user_label": "Utilizador ignorado",
+                "discussion_label": "Iniciada por um utilizador ignorado"
             }
         }
     }
