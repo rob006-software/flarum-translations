@@ -1,0 +1,56 @@
+{
+    "ernestdefoe-pacer": {
+        "admin": {
+            "permissions": {
+                "bypass": "Start discussions without posting limits"
+            },
+            "rules": {
+                "heading": "Posting limits",
+                "intro": "Limit how many new discussions each member can start in a tag. The window rolls: each discussion counts until the time below has passed since it was started. Hidden and deleted discussions still count, and so does moving a discussion into the tag. Administrators and groups with the \"Start discussions without posting limits\" permission are never limited.",
+                "empty": "No limits yet.",
+                "add_button": "Add a limit",
+                "tag_label": "Tag",
+                "tag_placeholder": "Choose a tag",
+                "include_children": "Include its child tags",
+                "max_label": "Discussions",
+                "period_label": "Every",
+                "unit_hours": "hours",
+                "unit_days": "days",
+                "groups_heading": "More generous limits for groups",
+                "groups_help": "A member in several groups gets the most generous limit that applies to them.",
+                "group_placeholder": "Choose a group",
+                "no_limit": "No limit",
+                "add_group_button": "Add a group",
+                "remove_button": "Remove",
+                "save_button": "Save",
+                "delete_button": "Delete limit",
+                "delete_confirmation": "Delete the limit for {tag}? Members can post there freely again.",
+                "saved": "Saved.",
+                "kiosk_note": "Kiosk is enabled: sell \"Posting in a tag\" credits for a limited tag, and a member over the limit can spend one to post right away. A posting pass lifts the limit while it lasts."
+            }
+        },
+        "api": {
+            "wait": "You can start your next discussion in {tag} {time}.",
+            "not_allowed": "You can't start a new discussion in {tag}.",
+            "use_credit": "{count, plural, one {You have # listing credit: choose to use it in the composer to post now.} other {You have # listing credits: choose to use one in the composer to post now.}}",
+            "busy": "Your last discussion is still being saved. Try again in a moment.",
+            "invalid_group_limits": "Check the group limits; each needs a group, a number and a period.",
+            "unknown_group": "There is no group with ID {id}."
+        },
+        "lib": {
+            "in_minutes": "{count, plural, one {in # minute} other {in # minutes}}",
+            "in_hours": "{count, plural, one {in # hour} other {in # hours}}",
+            "in_days": "{count, plural, one {in # day} other {in # days}}"
+        },
+        "forum": {
+            "composer": {
+                "remaining": "{count, plural, one {You can start # more discussion in {tag} right now.} other {You can start # more discussions in {tag} right now.}}",
+                "wait": "You can start your next discussion in {tag} {time} ({date}).",
+                "not_allowed": "You can't start a new discussion in {tag}.",
+                "pass": "Your posting pass covers {tag}, so you can post here without waiting.",
+                "use_credit": "{count, plural, one {Use my listing credit (# left)} other {Use one of my listing credits (# left)}}",
+                "buy": "Buy listing credits"
+            }
+        }
+    }
+}
