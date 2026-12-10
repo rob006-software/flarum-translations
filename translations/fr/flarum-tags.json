@@ -24,7 +24,10 @@
                 "name_placeholder": "=> flarum-tags.ref.name",
                 "slug_label": "Identifiant texte unique",
                 "submit_button": "=> core.ref.save_changes",
-                "title": "Créer une étiquette"
+                "title": "Créer une étiquette",
+                "icon_image_label": "=> core.ref.icon_image",
+                "icon_image_animated_webp_text": "=> core.ref.icon_image_animated_webp_text",
+                "icon_image_text": "=> core.ref.icon_image_text"
             },
             "nav": {
                 "tags_button": "=> flarum-tags.ref.tags",
@@ -55,6 +58,16 @@
                 "primary_heading": "Étiquettes primaires",
                 "secondary_heading": "Étiquettes secondaires",
                 "settings_heading": "Paramètres"
+            },
+            "sections": {
+                "requirements": {
+                    "label": "Exigences relatives aux étiquettes",
+                    "description": "Combien d'étiquettes sont requises pour chaque nouvelle discussion. Les membres disposant de l'autorisation « Contourner les exigences relatives aux étiquettes » peuvent publier des messages avec autant d'étiquettes qu'ils le souhaitent."
+                }
+            },
+            "tabs": {
+                "settings": "=> flarum-tags.admin.tags.settings_heading",
+                "tags": "=> flarum-tags.ref.tags"
             }
         },
         "forum": {
@@ -119,6 +132,9 @@
             "choose_tags_placeholder": "{count, plural, one {Sélectionner # étiquette supplémentaire} other {Sélectionner # étiquettes supplémentaires}}",
             "name": "Nom",
             "tags": "Étiquettes"
+        },
+        "api": {
+            "cannot_change_is_primary_message": "Pour définir une étiquette comme principale ou secondaire, il suffit de modifier l'ordre des étiquettes."
         }
     },
     "flarum-audit": {

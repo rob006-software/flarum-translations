@@ -1,0 +1,54 @@
+{
+    "ernestdefoe-astrolabe": {
+        "lib": {
+            "calendars": {
+                "gregory": "Gregorianisch",
+                "persian": "Persischer (Sonnenkalender Dschalali / Hidschri)",
+                "islamic-umalqura": "Islamisch (Dschalali, Umm al-Qura)",
+                "hebrew": "Hebräisch",
+                "japanese": "Japanisch (imperiale Ären)",
+                "buddhist": "Buddhistisch (Thai Sonnenkalender)"
+            },
+            "numerals": {
+                "latn": "Westlich (0123456789)",
+                "arabext": "Persisch (۰۱۲۳۴۵۶۷۸۹)",
+                "arab": "Arabisch (٠١٢٣٤٥٦٧٨٩)",
+                "beng": "Bengalisch (০১২৩৪৫৬৭৮৯)",
+                "deva": "Devanagari (०१२३४५६७८९)"
+            },
+            "picker": {
+                "empty": "Wähle ein Datum aus",
+                "time": "Zeit",
+                "previous": "Voriger Monat",
+                "next": "Nächster Monat",
+                "clear": "Löschen"
+            }
+        },
+        "forum": {
+            "settings": {
+                "heading": "Datum und Zahlen",
+                "calendar": "Kalender",
+                "numerals": "Ziffern",
+                "forum_default": "Vorauswahl des Forums",
+                "reload": "Die Seite wird neu geladen, um eine Änderung zu übernehmen."
+            }
+        },
+        "admin": {
+            "calendar": "Kalender",
+            "calendar_help": "Jedes Datum im Forum wird in diesem Kalender angezeigt, einschließlich relativer Zeiten, Tooltips und Datumsauswahlfeldern, sowohl im Kern als auch in anderen Erweiterungen. Die Datumsangaben werden intern weiterhin im gregorianischen Format/UTC gespeichert.",
+            "numerals": "Ziffern",
+            "numerals_help": "Die Ziffern, die für Datumsangaben, Uhrzeiten, Zahlenangaben und andere Zahlen in der Benutzeroberfläche verwendet werden. Beiträge, Titel und Code werden niemals geändert.",
+            "second_calendar": "Zweiter Kalender",
+            "second_calendar_help": "Optional. Fügt das Datum aus diesem Kalender in den Tooltip jedes Datums ein.",
+            "second_none": "Kein",
+            "member_choice": "Mitglieder dürfen selbst auswählen",
+            "member_choice_help": "Fügt den Einstellungen jedes Mitglieds den Punkt „Datum und Zahlen“ hinzu. Ein Mitglied, das die Voreinstellung des Forums beibehält, folgt deiner Einstellung.",
+            "preview": "Vorschau",
+            "fallback": "Dieser Browser kann diesen Kalender bzw. diese Ziffern nicht anzeigen. Stattdessen werden gregorianische Datumsangaben oder westliche Ziffern angezeigt – ebenso wie im Browser jedes Besuchers, der diese Funktionen nicht unterstützt.",
+            "jalali_calendar_notice": "Die Jalali-Kalender-Erweiterung (mabioca/jalali-calendar) ist ebenfalls aktiviert. Astrolabe deckt dessen Funktionen ab, daher solltest du nicht beide gleichzeitig ausführen."
+        },
+        "api": {
+            "unknown_system": "Wähle einen der aufgeführten Kalender oder eine der Ziffern aus."
+        }
+    }
+}

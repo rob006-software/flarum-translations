@@ -34,210 +34,210 @@
                 "image_dimensions_help": ""
             },
             "permissions": {
-                "view_results_without_voting": "",
-                "start": "",
-                "start_global": "",
-                "self_edit": "",
-                "self_post_edit": "",
-                "upload_images": "",
-                "vote": "",
-                "change_vote": "",
-                "moderate": "",
-                "view_group": "",
-                "start_group": "",
-                "moderate_group": ""
+                "view_results_without_voting": "Se resultater uden at stemme",
+                "start": "Start en afstemning",
+                "start_global": "Start en fælles afstemning",
+                "self_edit": "Redigér egne afstemninger (kræver tilladelse til at redigere indlæg)",
+                "self_post_edit": "Redigér *alle* afstemninger i egne indlæg (kræver tilladelse til at redigere indlæg)",
+                "upload_images": "Upload billeder til afstemninger",
+                "vote": "Stem i afstemninger",
+                "change_vote": "Ændr egen stemme",
+                "moderate": "Redigér og fjern afstemninger",
+                "view_group": "Se afstemningsgrupper",
+                "start_group": "Opret afstemningsgrupper",
+                "moderate_group": "Redigér og fjern afstemningsgrupper"
             }
         },
         "forum": {
-            "days_remaining": "",
-            "no_permission": "",
-            "poll_ended": "",
-            "public_poll": "",
-            "max_votes_allowed": "",
-            "polls_count": "",
-            "poll_never_ends": "",
-            "answers": "",
+            "days_remaining": "Afstemningen slutter {time}.",
+            "no_permission": "Du har ikke tilladelse til at stemme",
+            "poll_ended": "Afstemningen er slut.",
+            "public_poll": "Se hvem der har stemt",
+            "max_votes_allowed": "{max, plural, one {Du kan stemme på # svar.} other {Du kan stemme på op til # svar.}}",
+            "polls_count": "{count, plural, one {# stemme} other {# stemmer}}",
+            "poll_never_ends": "Afstemningen slutter ikke",
+            "answers": "Svar",
             "poll": {
-                "cannot_change_vote": "",
-                "submit_button": "",
-                "start_poll_button": "",
-                "cannot_start_poll_button": "",
-                "total_votes": "",
-                "draft_label": "",
-                "scheduled_label": "",
-                "scheduled_error_tooltip": ""
+                "cannot_change_vote": "Du kan ikke ændre din stemme, når du har stemt.",
+                "submit_button": "Stem",
+                "start_poll_button": "Start en fælles afstemning",
+                "cannot_start_poll_button": "Kan ikke starte en afstemning",
+                "total_votes": "{count, plural, one {Der er afgivet # stemme} other {Der er afgivet # stemmer}}",
+                "draft_label": "Kladde",
+                "scheduled_label": "Planlagt til {date}",
+                "scheduled_error_tooltip": "Den planlagte udgivelse mislykkedes. Åbn afstemningen for at se hvorfor."
             },
             "poll_controls": {
-                "toggle_dropdown_accessible_label": "",
-                "edit_label": "",
-                "delete_label": "",
-                "view_label": "",
-                "delete_confirmation": "",
-                "delete_success_message": "",
-                "delete_error_message": "",
-                "publish_label": "",
-                "publish_success": "",
-                "schedule_publish_label": "",
-                "edit_schedule_publish_label": "",
-                "cancel_schedule_label": "",
-                "cancel_schedule_success": "",
-                "unpublish_label": "",
-                "unpublish_confirmation": "",
-                "unpublish_success": "",
-                "unpublish_error_has_votes": ""
+                "toggle_dropdown_accessible_label": "Vis eller skjul menuen for afstemningen",
+                "edit_label": "=> core.ref.edit",
+                "delete_label": "=> core.ref.delete",
+                "view_label": "=> core.ref.view",
+                "delete_confirmation": "Er du sikker på, at du vil slette afstemningen?",
+                "delete_success_message": "Afstemningen er slettet.",
+                "delete_error_message": "Noget gik galt, da afstemningen skulle slettes.",
+                "publish_label": "Udgiv nu",
+                "publish_success": "Afstemningen er udgivet.",
+                "schedule_publish_label": "Planlæg udgivelse",
+                "edit_schedule_publish_label": "Redigér planlagt udgivelse",
+                "cancel_schedule_label": "Annullér planlagt udgivelse",
+                "cancel_schedule_success": "Den planlagte udgivelse er annulleret.",
+                "unpublish_label": "Gør til kladde igen",
+                "unpublish_confirmation": "Gør afstemningen til kladde igen? Den forsvinder fra oversigten.",
+                "unpublish_success": "Afstemningen er gjort til kladde igen.",
+                "unpublish_error_has_votes": "Afstemningen kan ikke gøres til kladde, fordi der allerede er stemt. Slet den i stedet."
             },
             "poll_form": {
-                "delete": "",
-                "error": ""
+                "delete": "Slet afstemning",
+                "error": "Afstemningen kunne ikke gemmes. Kontakt en administrator."
             },
             "poll_groups": {
                 "composer": {
-                    "add_title": "",
-                    "edit_title": "",
-                    "save_changes": "",
-                    "delete": "",
-                    "name_label": "",
-                    "name_required": "",
-                    "error": "",
-                    "groups_manager": "",
-                    "view_group": "",
-                    "success": ""
+                    "add_title": "Tilføj afstemningsgruppe",
+                    "edit_title": "Redigér afstemningsgruppe",
+                    "save_changes": "=> core.ref.save_changes",
+                    "delete": "Slet afstemningsgruppe",
+                    "name_label": "Navn",
+                    "name_required": "En afstemningsgruppe skal have et navn.",
+                    "error": "Afstemningsgruppen kunne ikke gemmes. Kontakt en administrator.",
+                    "groups_manager": "Afstemningsgrupper",
+                    "view_group": "Se afstemningsgruppe",
+                    "success": "Afstemningsgruppen er gemt."
                 },
                 "list_page": {
-                    "title": "",
-                    "start_poll_group_button": "",
-                    "cannot_start_poll_group_button": "",
-                    "empty_text": "",
-                    "load_more_button": "",
-                    "no_polls": "",
-                    "add_poll_button": ""
+                    "title": "Afstemningsgrupper",
+                    "start_poll_group_button": "Start en afstemningsgruppe",
+                    "cannot_start_poll_group_button": "Kan ikke starte en afstemningsgruppe",
+                    "empty_text": "Det ser ud til, at der ikke er nogen afstemningsgrupper her.",
+                    "load_more_button": "=> core.ref.load_more",
+                    "no_polls": "Der er ingen afstemninger i gruppen.",
+                    "add_poll_button": "Tilføj afstemning til gruppen"
                 },
                 "controls": {
-                    "add_poll_label": "",
-                    "edit_label": "",
-                    "view_label": "",
-                    "delete_label": "",
-                    "delete_confirmation": "",
-                    "delete_success_message": "",
-                    "delete_error_message": ""
+                    "add_poll_label": "Tilføj afstemning",
+                    "edit_label": "=> core.ref.edit",
+                    "view_label": "Se afstemningsgruppe",
+                    "delete_label": "=> core.ref.delete",
+                    "delete_confirmation": "Er du sikker på, at du vil slette afstemningsgruppen?",
+                    "delete_success_message": "Afstemningsgruppen er slettet.",
+                    "delete_error_message": "Noget gik galt, da afstemningsgruppen skulle slettes."
                 }
             },
             "polls_page": {
-                "title": ""
+                "title": "Afstemninger"
             },
             "polls_list": {
-                "empty_text": "",
-                "load_more_button": "",
+                "empty_text": "Det ser ud til, at der ikke er nogen fælles afstemninger her.",
+                "load_more_button": "=> core.ref.load_more",
                 "sort_dropdown": {
-                    "newest": "",
-                    "oldest": "",
-                    "most_voted": "",
-                    "least_voted": "",
+                    "newest": "Nyeste",
+                    "oldest": "Ældste",
+                    "most_voted": "Flest stemmer",
+                    "least_voted": "Færrest stemmer",
                     "sort_dropdown": {
-                        "default": ""
+                        "default": "=> fof-polls.forum.polls_list.sort_dropdown.newest"
                     }
                 },
                 "status_filter": {
-                    "all": "",
-                    "published": "",
-                    "draft": ""
+                    "all": "Alle",
+                    "published": "Udgivet",
+                    "draft": "Kladder"
                 }
             },
             "composer_discussion": {
-                "add_poll": "",
-                "edit_poll": "",
-                "no_permission_alert": ""
+                "add_poll": "=> fof-polls.forum.moderation.add",
+                "edit_poll": "=> fof-polls.forum.moderation.edit",
+                "no_permission_alert": "Du har ikke tilladelse til at starte en afstemning."
             },
             "compose": {
-                "add_title": "",
-                "edit_title": "",
-                "polls_manager": "",
-                "polls_preview": "",
-                "continue_editing": "",
-                "success": "",
-                "submit": "",
-                "save_as_draft": "",
-                "update_draft": "",
-                "draft_saved": "",
-                "publish": "",
-                "schedule_publication": "",
-                "schedule_publication_edit": "",
-                "schedule_datetime_label": "",
-                "schedule_submit": "",
-                "schedule": ""
+                "add_title": "Tilføj en afstemning",
+                "edit_title": "Redigér afstemning",
+                "polls_manager": "Afstemninger",
+                "polls_preview": "Se afstemning",
+                "continue_editing": "Fortsæt redigering",
+                "success": "Afstemningen er gemt.",
+                "submit": "Gem",
+                "save_as_draft": "Gem som kladde",
+                "update_draft": "Opdatér kladde",
+                "draft_saved": "Kladden er gemt",
+                "publish": "Udgiv",
+                "schedule_publication": "Planlæg udgivelse",
+                "schedule_publication_edit": "Redigér planlagt udgivelse",
+                "schedule_datetime_label": "Udgiv",
+                "schedule_submit": "Planlæg",
+                "schedule": "Planlæg"
             },
             "modal": {
-                "add_title": "",
-                "add_option_label": "",
-                "date_placeholder": "",
-                "edit_title": "",
-                "include_question": "",
-                "max": "",
-                "min": "",
-                "empty_answers": "",
-                "no_voters": "",
-                "option_placeholder": "",
-                "image_option_placeholder": "",
-                "options_label": "",
-                "settings_label": "",
-                "public_poll_label": "",
-                "allow_multiple_votes_label": "",
-                "max_votes_label": "",
-                "max_votes_help": "",
-                "hide_votes_label": "",
-                "hide_votes_label_help": "",
-                "allow_change_vote_label": "",
-                "question_placeholder": "",
-                "subtitle_placeholder": "",
-                "submit": "",
-                "delete": "",
-                "error": "",
+                "add_title": "Tilføj en afstemning",
+                "add_option_label": "Tilføj et svar",
+                "date_placeholder": "Slutdato (valgfri)",
+                "edit_title": "Redigér afstemning",
+                "include_question": "Afstemningen skal have et spørgsmål",
+                "max": "Der kan højst være {max} svar",
+                "min": "Der skal være mindst 2 svar",
+                "empty_answers": "{count, plural, one {# svar er tomt: udfyld det, eller fjern det.} other {# svar er tomme: udfyld dem, eller fjern dem.}}",
+                "no_voters": "Ingen stemmer",
+                "option_placeholder": "Svar",
+                "image_option_placeholder": "Billedadresse (valgfri)",
+                "options_label": "Svar",
+                "settings_label": "Afstemning",
+                "public_poll_label": "Vis hvem der har stemt",
+                "allow_multiple_votes_label": "Tillad at stemme på flere svar",
+                "max_votes_label": "Maksimalt antal stemmer pr. bruger",
+                "max_votes_help": "Sæt til 0 for at tillade stemmer på alle svar.",
+                "hide_votes_label": "Skjul stemmerne, til afstemningen slutter",
+                "hide_votes_label_help": "Den, der har startet afstemningen, kan altid se stemmerne.",
+                "allow_change_vote_label": "Tillad at ændre sin stemme",
+                "question_placeholder": "Spørgsmål",
+                "subtitle_placeholder": "Undertitel eller beskrivelse (valgfri)",
+                "submit": "Gem",
+                "delete": "=> core.ref.delete",
+                "error": "=> core.lib.error.generic_message",
                 "poll_image": {
-                    "label": "",
-                    "help": "",
-                    "alt_label": "",
-                    "alt_help_text": "",
-                    "url_deprecated": ""
+                    "label": "Billede til afstemningen",
+                    "help": "Upload et billede, der vises sammen med afstemningen (valgfrit).",
+                    "alt_label": "Alternativ tekst til billedet",
+                    "alt_help_text": "Skal udfyldes, når der er et billede. Teksten vises, hvis billedet ikke kan indlæses.",
+                    "url_deprecated": "Afstemningen bruger et billede fra en ekstern adresse. Den mulighed forsvinder i en kommende version, så upload billedet igen med upload-knappen."
                 },
                 "poll_option_image": {
-                    "label": "",
-                    "help": ""
+                    "label": "Billede til svaret",
+                    "help": "Upload et billede, der vises sammen med svaret (valgfrit)."
                 },
-                "date_clear": "",
+                "date_clear": "Fjern slutdato",
                 "tooltip": {
                     "options": {
-                        "add-button": "",
-                        "remove-button": ""
+                        "add-button": "Tilføj svar",
+                        "remove-button": "Fjern svar"
                     }
                 }
             },
             "moderation": {
-                "add": "",
-                "delete": "",
-                "delete_confirm": "",
-                "edit": ""
+                "add": "Tilføj afstemning",
+                "delete": "Fjern afstemning",
+                "delete_confirm": "Er du sikker på, at du vil slette afstemningen?",
+                "edit": "Redigér afstemning"
             },
             "page": {
-                "nav": "",
-                "nav-all": "",
-                "nav-groups": ""
+                "nav": "Afstemninger",
+                "nav-all": "Alle fælles afstemninger",
+                "nav-groups": "Afstemningsgrupper"
             },
             "showcase": {
-                "active-polls": "",
-                "ended-polls": "",
-                "no-active-polls": "",
-                "no-recent-polls": ""
+                "active-polls": "Aktive afstemninger",
+                "ended-polls": "Afsluttede afstemninger",
+                "no-active-polls": "Der er ingen aktive afstemninger lige nu.",
+                "no-recent-polls": "Der er ingen nyligt afsluttede afstemninger."
             },
             "tooltip": {
-                "badge": "",
-                "votes": ""
+                "badge": "Afstemning",
+                "votes": "{count, plural, one {# stemme} other {# stemmer}}"
             },
             "votes_modal": {
-                "title": ""
+                "title": "Hvem har stemt"
             },
             "upload_image": {
-                "remove_button": "",
-                "upload_button": ""
+                "remove_button": "Slet billede",
+                "upload_button": "Upload billede"
             }
         }
     },

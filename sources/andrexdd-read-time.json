@@ -1,0 +1,21 @@
+{
+    "andrexdd-read-time": {
+        "admin": {
+            "settings": {
+                "words_per_minute_label": "Words per minute",
+                "words_per_minute_help": "Used to turn a discussion's word count into an estimated reading time. The average adult reads 200 to 250 words per minute.",
+                "minimum_word_count_label": "Minimum word count",
+                "minimum_word_count_help": "Discussions shorter than this word count will not show a reading time badge. Set to 0 to always show it."
+            }
+        },
+        "forum": {
+            "discussion_list": {
+                "read_time_label": "{count, plural, one {# min read} other {# min read}}",
+                "read_time_a11y_label": "{count, plural, one {Estimated reading time: # minute} other {Estimated reading time: # minutes}}"
+            },
+            "hero": {
+                "read_time_label": "{count, plural, one {# minute read} other {# minutes read}}"
+            }
+        }
+    }
+}

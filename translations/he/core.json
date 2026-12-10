@@ -2,107 +2,143 @@
     "core": {
         "admin": {
             "advanced": {
-                "description": "",
+                "description": "קביעת הגדרות מתקדמות עבור הפורום שלך.",
                 "maintenance": {
                     "bisect": {
-                        "begin_button_text": "",
-                        "continue_button_text": "",
-                        "label": "",
-                        "help": ""
+                        "begin_button_text": "התחלת בידוד",
+                        "continue_button_text": "המשך בידוד",
+                        "label": "בידוד הרחבות (Bisect)",
+                        "help": "מסייע לזהות איזו הרחבה גורמת לתקלה שבה נתקלת. פעולה זו מעבירה את הפורום אוטומטית למצב תחזוקה (נמוך) עד לסיום התהליך."
                     },
                     "bisect_modal": {
-                        "description": "",
-                        "end_button": "",
-                        "issue_question": "",
-                        "issue_question_help": "",
-                        "no_button": "",
-                        "result_description": "",
-                        "start_button": "",
-                        "stop_button": "",
-                        "steps_left": "",
-                        "total_steps": "",
-                        "title": "",
-                        "yes_button": ""
+                        "description": "פעולה זו מעבירה את הפורום למצב תחזוקה (נמוך) עד לסיום התהליך. בכל שלב חלק מההרחבות יושבתו עד שתימצא ההרחבה שגורמת לתקלה, ולכן אל תופתע אם תראה תכונות חסרות או עיצוב שונה. השאר דף זה פתוח, ונסה לשחזר את התקלה לאחר כל שלב בדף נפרד. תמיד תוכל לחזור לדף זה אם תסגור אותו בטעות.\n",
+                        "end_button": "סגירה ומעבר לדף ההרחבה",
+                        "issue_question": "האם התקלה עדיין מתרחשת?",
+                        "issue_question_help": "נסה לשחזר את התקלה בדף נפרד וענה בהתאם לתוצאה.",
+                        "no_button": "לא",
+                        "result_description": "הפורום אינו נמצא עוד במצב תחזוקה. תהליך בידוד ההרחבות הסתיים. בהתבסס על תשובותיך בכל שלב, הגורם לתקלה הוא ההרחבה הבאה:\n",
+                        "start_button": "התחלת בידוד",
+                        "stop_button": "עצירת בידוד",
+                        "steps_left": "שלבים שנותרו: {steps}",
+                        "total_steps": "תהליך זה יארך כ-{steps} שלבים.",
+                        "title": "בידוד הרחבות (Bisect)",
+                        "yes_button": "כן"
                     },
                     "config_override": {
-                        "label": "",
-                        "help": ""
+                        "label": "הקובץ <code>config.php</code> שלך עוקף הגדרות אלו.",
+                        "help": "עדיין אפשר לשנות הגדרות אלו כאן, אך הן לא ייכנסו לתוקף עד שתוגדר <code>offline</code> ל-<code>0</code> בקובץ <code>config.php</code> שלך."
                     },
-                    "help": "",
+                    "help": "העברת הפורום למצב תחזוקה כדי למנוע ממשתמשים לגשת אליו.",
                     "options": {
-                        "none": "",
-                        "high": "",
-                        "low": "",
-                        "safe": ""
+                        "none": "ללא תחזוקה.",
+                        "high": "מצב תחזוקה גבוה. אף אחד לא יכול לגשת לפורום (ניתן להפעיל רק דרך config.php)",
+                        "low": "מצב תחזוקה נמוך. מנהלים יכולים לגשת לפורום.",
+                        "safe": "מצב בטוח. אף הרחבה אינה נטענת ורק מנהלים יכולים לגשת לפורום."
                     },
-                    "safe_mode_extensions": "",
-                    "safe_mode_extensions_override_help": "",
-                    "section_label": ""
+                    "safe_mode_extensions": "הרחבות המורשות להיטען במצב בטוח",
+                    "safe_mode_extensions_override_help": "הגדרה זו נעקפת על ידי המפתח <code>safe_mode_extensions</code> בקובץ <code>config.php</code> שלך. (<b>{extensions}</b>)",
+                    "section_label": "תחזוקה"
                 },
                 "fontawesome": {
-                    "section_label": "",
-                    "source_label": "",
-                    "source_help": "",
-                    "source_local": "",
-                    "source_cdn": "",
-                    "source_kit": "",
-                    "cdn_url_label": "",
-                    "cdn_url_help": "",
-                    "kit_url_label": "",
-                    "kit_url_help": "",
-                    "forced_style_label": "",
-                    "forced_style_help": "",
+                    "section_label": "סמלי FontAwesome",
+                    "source_label": "מקור הסמלים",
+                    "source_help": "בחרו כיצד נטענים סמלי FontAwesome. \"מקומי\" משתמש בגופנים המובנים, \"CDN\" טוען מ-CDN, ו-\"Kit\" משתמש ב-FontAwesome Kits עם סמלים מותאמים אישית.",
+                    "source_local": "מקומי (מובנה)",
+                    "source_cdn": "CDN",
+                    "source_kit": "ערכת FontAwesome",
+                    "cdn_url_label": "כתובת URL של CDN",
+                    "cdn_url_help": "כתובת URL מלאה לקובץ ה-CSS של FontAwesome ב-CDN",
+                    "kit_url_label": "כתובת URL של Kit",
+                    "kit_url_help": "כתובת ה-URL של סקריפט ה-FontAwesome Kit שלך (מתוך kit.fontawesome.com)",
+                    "forced_style_label": "אילוץ סגנון סמלים",
+                    "forced_style_help": "כפייה על כל סמל להשתמש בסגנון FontAwesome מסוים, לדוגמה \"fa-duotone fa-light\" או \"fa-regular\". מחליף את הסגנון שהוגדר על ידי הליבה וההרחבות (סמלי מותגים לעולם אינם משתנים). מקור הסמלים שלך חייב לתמוך בסגנון זה: הסמלים המובנים הם FontAwesome Free, המכסה רק כמה מאות סמלים מחוץ לסגנון solid, כך שאילוץ סגנון אחר ישאיר את רוב הסמלים ריקים. כל הסגנונות זמינים באמצעות FontAwesome Pro דרך CDN או Kit. השאר ריק כדי להשבית.",
                     "config_override": {
-                        "label": "",
-                        "help": ""
+                        "label": "עקיפת תצורה",
+                        "help": "הגדרות FontAwesome מוגדרות כעת בקובץ config.php שלך ולא ניתן לשנותן כאן."
                     },
                     "preview": {
-                        "button": "",
-                        "label": "",
-                        "help": "",
-                        "fa5_fa6_label": "",
-                        "fa7_label": "",
-                        "pro_label": ""
+                        "button": "תצוגה מקדימה של סמלים",
+                        "label": "תצוגה מקדימה של סמלים",
+                        "help": "אימות הגדרות FontAwesome שלך. סמל המוצג כראוי מעיד שרמה זו זמינה; תיבה שבורה מעידה שהיא אינה נטענת.",
+                        "fa5_fa6_label": "כינויי FA5/FA6",
+                        "fa7_label": "מחלקות FA7",
+                        "pro_label": "Pro בלבד"
                     }
                 },
                 "pgsql": {
-                    "search_configuration": ""
+                    "search_configuration": "תצורת החיפוש לשימוש"
                 },
                 "queue": {
-                    "pause_label": "",
-                    "pause_all_label": "",
-                    "pause_queue_label": "",
-                    "pause_help": "",
-                    "section_label": "",
-                    "sync_info": "",
-                    "sync_help": "",
-                    "custom_driver": "",
-                    "retries_label": "",
-                    "retries_help": "",
-                    "memory_label": "",
-                    "memory_help": "",
-                    "timeout_label": "",
-                    "timeout_help": "",
-                    "rest_label": "",
-                    "rest_help": "",
-                    "backoff_label": "",
-                    "backoff_help": ""
+                    "pause_label": "השהיית עיבוד התור",
+                    "pause_all_label": "השהיית כל התורים",
+                    "pause_queue_label": "השהיית התור {queue}",
+                    "pause_help": "בזמן ההשהיה, תהליכי העיבוד מפסיקים למשוך משימות חדשות מהתורים המושפעים — המשימות מצטברות עד לחידוש העיבוד. משימות שכבר פועלות אינן מושפעות.",
+                    "section_label": "תור",
+                    "sync_info": "הפורום שלך משתמש במנהל תור סינכרוני. המשימות מעובדות באופן מיידי בתהליך הראשי.",
+                    "sync_help": "לביצועים טובים יותר ולחוויית משתמש משופרת, אפשר להשתמש במנהל התור של מסד הנתונים. למדו עוד בתיעוד.",
+                    "custom_driver": "הפורום שלך משתמש במנהל התור {driver}, המסופק על ידי הרחבה.",
+                    "retries_label": "ניסיונות חוזרים למשימה",
+                    "retries_help": "המספר המרבי של ניסיונות להרצת משימה לפני כישלון. ברירת המחדל היא 1.",
+                    "memory_label": "מגבלת זיכרון (MB)",
+                    "memory_help": "הזיכרון המרבי שתהליך העיבוד של התור יכול להשתמש בו לפני הפעלה מחדש. ברירת המחדל היא 128 MB.",
+                    "timeout_label": "זמן קצוב למשימה (שניות)",
+                    "timeout_help": "הזמן המרבי שמשימה בודדת יכולה לרוץ לפני שיפוג הזמן הקצוב לה. ברירת המחדל היא 60 שניות.",
+                    "rest_label": "זמן מנוחה (שניות)",
+                    "rest_help": "זמן ההמתנה בין עיבוד משימות. ברירת המחדל היא 0 שניות.",
+                    "backoff_label": "השהיה לפני ניסיון חוזר (שניות)",
+                    "backoff_help": "זמן ההמתנה לפני ניסיון חוזר להרצת משימה שנכשלה. ברירת המחדל היא 0 שניות."
                 },
                 "search": {
-                    "section_label": "",
-                    "driver_heading": "",
-                    "driver_text": "",
+                    "section_label": "מנהלי חיפוש",
+                    "driver_heading": "מנהל חיפוש: {model}",
+                    "driver_text": "בחר מנהל חיפוש שישמש לחיפוש במודל זה.",
                     "driver_options": {
-                        "default": ""
+                        "default": "חיפוש ברירת מחדל במסד הנתונים"
                     },
-                    "no_other_drivers": "",
-                    "cjk_mode_label": "",
-                    "cjk_mode_help": ""
+                    "no_other_drivers": "אין מנהלי חיפוש זמינים עדיין. התקן הרחבת מנהל חיפוש כדי שתוכל להגדיר אותה.",
+                    "cjk_mode_label": "מיטוב החיפוש עבור שפות CJK",
+                    "cjk_mode_help": "הפעל אם הפורום שלך כתוב בעיקר בסינית, יפנית או קוריאנית. החיפוש מבוסס המילים של מסד הנתונים אינו מסוגל להתאים חלקים מטקסט בשפות CJK, ולכן אפשרות זו עוברת להתאמת תת-מחרוזות המסוגלת לכך. שיטה זו איטית יותר בפורומים גדולים מאוד, שבהם הגדרת מפענח טקסט מלא התומך ב-CJK ברמת מסד הנתונים (כגון מפענח ngram של MySQL/MariaDB) היא חלופה מהירה יותר.",
+                    "min_length_label": "אורך חיפוש מינימלי",
+                    "min_length_help": "מספר התווים הנדרש לחיפוש לפני טעינת תוצאות. ברירת המחדל היא 3. ערכים נמוכים יותר מתאימים לשפות עם מילים קצרות, כגון סינית, יפנית או קוריאנית, אך מספקים התאמות רחבות יותר. בחיפוש מבוסס המילים כברירת מחדל ב-MySQL/MariaDB, חיפושי דיונים ופוסטים אינם מוצאים מילים קצרות מאורך המילה המזערי של מסד הנתונים (3 כברירת מחדל), אלא אם חיפוש CJK מופעל."
                 },
-                "title": ""
+                "title": "מתקדם",
+                "sessions": {
+                    "section_label": "הפעלות",
+                    "lifetime_label": "משך הפעלה (דקות)",
+                    "lifetime_help": "כמה זמן הפעלה יכולה להישאר לא פעילה לפני שהיא מבוטלת. ברירת המחדל היא 120 דקות.",
+                    "cookie_expires_on_close_label": "סיום הפעלות בעת סגירת הדפדפן",
+                    "cookie_expires_on_close_help": "ניתוק משתמשים כאשר הם סוגרים את הדפדפן, במקום להשאיר אותם מחוברים עד לפקיעת ההפעלה שלהם. שימושי במחשבים משותפים.",
+                    "duration_value_label": "משך",
+                    "duration_unit_label": "יחידה",
+                    "never_expires": "ללא תפוגה",
+                    "enabled": "מופעל",
+                    "disabled": "מושבת",
+                    "units": {
+                        "seconds": "שניות",
+                        "minutes": "דקות",
+                        "hours": "שעות",
+                        "days": "ימים",
+                        "weeks": "שבועות",
+                        "years": "שנים"
+                    },
+                    "token_types": {
+                        "session": {
+                            "label": "משך התחברות",
+                            "help": "כמה זמן משתמש נשאר מחובר לאחר התחברות מבלי לבחור באפשרות \"זכור אותי\"."
+                        },
+                        "session_remember": {
+                            "label": "משך \"זכור אותי\"",
+                            "help": "כמה זמן משתמש נשאר מחובר כשהוא בוחר באפשרות \"זכור אותי\". הגדרה זו חלה גם על התחברות דרך שירות אחר, שנשמרת תמיד."
+                        }
+                    },
+                    "config_override": {
+                        "label": "מוגדר בקובץ config.php",
+                        "help": "משכי ההפעלה מוגדרים בקובץ config.php ולא ניתן לשנותם כאן."
+                    }
+                }
             },
             "appearance": {
-                "allow_user_color_scheme_label": "",
+                "allow_user_color_scheme_label": "אפשר למשתמשים לבחור ערכת צבעים משלהם",
                 "colored_header_label": "חלק עליון צבעוני",
                 "colors_heading": "צבעים",
                 "colors_primary_label": "צבע ראשי",
@@ -119,56 +155,81 @@
                 "edit_css_button": "עריכת CSS",
                 "edit_footer_button": "=> core.ref.custom_footer_title",
                 "edit_header_button": "=> core.ref.custom_header_title",
-                "email_logo_heading": "",
-                "email_logo_text": "",
-                "enter_hex_message": "הכנס בבקשה צבע הקסדצימלי.",
+                "email_logo_heading": "לוגו לדואר אלקטרוני",
+                "email_logo_text": "העלה תמונה שתוצג בראש הודעות דואר אלקטרוני. היא נשמרת בפורמט שכל תוכנת דואר אלקטרוני יכולה להציג. אם לא תעלה תמונה, הודעות הדואר האלקטרוני ישתמשו בעותק של הלוגו שלך. אם הודעות הדואר האלקטרוני שלך מציגות את כותרת הפורום במקום הלוגו שלך, העלה את הלוגו שלך שוב.",
+                "enter_hex_message": "הכניסו בבקשה צבע הקסדצימלי.",
                 "favicon_heading": "Favicon",
                 "favicon_text": "העלה תמונה שתשמש כלוגו קיצור הדרך של הפורום.",
                 "logo_heading": "לוגו",
                 "logo_text": "העלה תמונה שתחליף את כותרת הפורום.",
-                "logo_dark_mode_heading": "",
-                "logo_dark_mode_text": "",
-                "show_theme_selector_help": "",
-                "show_theme_selector_label": "",
+                "logo_dark_mode_heading": "לוגו למצב כהה",
+                "logo_dark_mode_text": "העלה לוגו חלופי שיוצג כאשר מצב כהה מופעל.",
+                "show_theme_selector_help": "אפשר למשתמשים לעבור בין ערכות הצבעים הזמינות באמצעות פקד בכותרת העליונה.",
+                "show_theme_selector_label": "הצג בורר ערכת נושא",
                 "title": "תצורה",
-                "color_scheme_label": "",
+                "color_scheme_label": "ערכת צבעים (ברירת מחדל)",
                 "color_schemes": {
-                    "auto_mode_label": "",
-                    "dark_hc_mode_label": "",
-                    "dark_mode_label": "",
-                    "light_hc_mode_label": "",
-                    "light_mode_label": ""
-                }
+                    "auto_mode_label": "העדפת מערכת או הגדרה של המשתמש",
+                    "dark_hc_mode_label": "=> core.ref.dark_hc_mode_label",
+                    "dark_mode_label": "=> core.ref.dark_mode_label",
+                    "light_hc_mode_label": "=> core.ref.light_hc_mode_label",
+                    "light_mode_label": "=> core.ref.light_mode_label"
+                },
+                "app_icon_background_help": "ממלא את החלקים השקופים של סמל האפליקציה במכשירי אייפון ואייפד, את המרווח סביבו באנדרואיד ואת מסך הפתיחה.",
+                "app_icon_background_label": "רקע סמל האפליקציה",
+                "app_icon_heading": "סמל האפליקציה",
+                "app_icon_preview_android_label": "אנדרואיד",
+                "app_icon_preview_apple_label": "אייפון ואייפד",
+                "app_icon_text": "העלה תמונה מרובעת, ברוחב של לפחות 512 פיקסלים, שתוצג בטלפונים כאשר מישהו מוסיף את הפורום למסך הבית שלו. אם לא תעלה Favicon, היא תשמש גם כ-Favicon.",
+                "app_start_page_help": "הדף שאליו האפליקציה נפתחת ממסך הבית. אנדרואיד קולט שינוי בפעם הבאה שהדפדפן מעדכן את האפליקציה. מכשירי אייפון ואייפד אינם בודקים שוב לאחר שהאפליקציה כבר נוספה למסך הבית, ולכן בהם השינוי חל רק על אפליקציות שנוספו לאחריו.",
+                "app_start_page_label": "דף הפתיחה של האפליקציה",
+                "app_start_page_options": {
+                    "home_page": "זהה לדף הבית"
+                },
+                "open_as_app_help": "טלפונים פותחים את הפורום ממסך הבית בחלון משלו, ללא סרגל הכלים של הדפדפן, ומציגים מסך פתיחה בזמן הטעינה: סמל האפליקציה על גבי רקע מסך הפתיחה, באופן זהה במכשירי אייפון, אייפד ואנדרואיד. נדרש סמל אפליקציה.",
+                "open_as_app_label": "פתיחה כאפליקציה ממסך הבית",
+                "sections": {
+                    "custom_code": {
+                        "description": "הוסף קוד HTML ו-CSS משלך לכל דף בפורום.",
+                        "label": "קוד מותאם אישית"
+                    },
+                    "logos": {
+                        "description": "התמונות המזהות את הפורום שלך בכותרת העליונה, בכרטיסיות הדפדפן, בהודעות דואר אלקטרוני ובמסכי הבית.",
+                        "label": "לוגואים וסמלים"
+                    }
+                },
+                "splash_screen_background_help": "ממלא את המסך סביב סמל האפליקציה, באופן זהה במכשירי אייפון, אייפד ואנדרואיד. השאר ריק כדי להשתמש בצבע שמאחורי סמל האפליקציה.",
+                "splash_screen_background_label": "רקע מסך פתיחה"
             },
             "basics": {
                 "all_discussions_label": "=> core.ref.all_discussions",
                 "default_language_heading": "שפת ברירת מחדל",
                 "description": "קביעת כותרת לפורום, שפות ושאר ההגדרות הבסיסיות.",
                 "display_name_driver_options": {
-                    "username": ""
+                    "username": "שם משתמש"
                 },
                 "display_name_heading": "שם תצוגה של משתמש",
                 "display_name_text": "בחירת driver שישומש להצגת שמות להצגה. ברירת המחדל, יוצג שם משתמש.",
                 "avatar_driver_options": {
-                    "default": ""
+                    "default": "ברירת מחדל"
                 },
-                "avatar_driver_heading": "",
-                "avatar_driver_text": "",
+                "avatar_driver_heading": "תמונת פרופיל של משתמש",
+                "avatar_driver_text": "בחר מנגנון שישמש לתמונות הפרופיל של המשתמשים כאשר לא זמינה תמונת פרופיל שהמשתמש העלה. כברירת מחדל, לא תוצג תמונת פרופיל כאשר המשתמש לא העלה אחת.",
                 "forum_description_heading": "תיאור הפורום",
-                "forum_description_text": "הכנס משפט או שניים שמתארים את הקהילה. זה יופיע בתג הMeta ובמנועי חיפוש.",
+                "forum_description_text": "הכנס משפט קצר או שניים המתארים את הפורום שלך. זה יופיע בתג ה-meta ויוצג במנועי חיפוש.",
                 "forum_title_heading": "כותרת פורום",
                 "home_page_heading": "דף בית",
                 "home_page_text": "בחר את העמוד אותו משתמשים יראו ראשונים כשהם נכנסים לפורום שלך. אם מוכנס ערך מותאם אישית, השתמש בנתיב יחסי לשורש הפרוום.",
                 "show_language_selector_label": "הצג את כפתור החלפת השפה",
                 "slug_driver_options": {
                     "discussions": {
-                        "default": "",
-                        "utf8": ""
+                        "default": "מזהה עם slug",
+                        "utf8": "מזהה עם slug ב-UTF-8"
                     },
                     "users": {
-                        "default": "",
-                        "id": "",
-                        "id_with_display_name": ""
+                        "default": "שם משתמש",
+                        "id": "מזהה",
+                        "id_with_display_name": "מזהה עם שם תצוגה"
                     }
                 },
                 "slug_driver_heading": "מיקום(slug) של Driver: {model}",
@@ -176,12 +237,42 @@
                 "title": "בסיס",
                 "welcome_banner_heading": "קבלת הפנים",
                 "welcome_banner_text": "ערוך את הטקסט שמופיע בחלון קבלת הפנים בדף כל הדיונים. השתמש בו כדי לקבל את פניהם של האורחים לפורום שלך.",
-                "abandoned_extensions_heading": "",
-                "abandoned_extensions_text": "",
+                "abandoned_extensions_heading": "הרחבות נטושות",
+                "abandoned_extensions_text": "Flarum מתחזקת <a>רשימה קהילתית של הרחבות נטושות</a>. כאשר הרחבה מותקנת מופיעה ברשימה, היא תסומן בלוח הניהול.",
                 "abandoned_extensions_sync_button": "",
                 "abandoned_extensions_sync_success": "",
                 "abandoned_extensions_sync_error": "",
-                "abandoned_extensions_notify_admins_label": ""
+                "abandoned_extensions_notify_admins_label": "",
+                "forum_short_name_heading": "",
+                "forum_short_name_text": "",
+                "sections": {
+                    "extensions": {
+                        "description": "",
+                        "label": ""
+                    },
+                    "forum": {
+                        "description": "",
+                        "label": ""
+                    },
+                    "home": {
+                        "description": "",
+                        "label": ""
+                    },
+                    "language": {
+                        "description": "",
+                        "label": ""
+                    },
+                    "members": {
+                        "description": "",
+                        "label": ""
+                    },
+                    "urls": {
+                        "description": "",
+                        "label": ""
+                    }
+                },
+                "show_post_source_label": "",
+                "show_post_source_text": ""
             },
             "create_user": {
                 "email_placeholder": "=> core.ref.email",
@@ -255,7 +346,8 @@
                     "headers": {
                         "scheduler-status": "מתאם זמנים",
                         "queue-driver": "דרייבד תורים",
-                        "session-driver": "סשן דרייבר"
+                        "session-driver": "סשן דרייבר",
+                        "image-driver": ""
                     },
                     "scheduler": {
                         "active": "פעיל",
@@ -316,7 +408,10 @@
                 "plural_placeholder": "רבים (לדוגמא: מנהלים)",
                 "singular_placeholder": "יחיד (לדוגמא: מנהל)",
                 "submit_button": "=> core.ref.save_changes",
-                "title": "יצירת קבוצה"
+                "title": "יצירת קבוצה",
+                "icon_image_label": "",
+                "icon_image_animated_webp_text": "",
+                "icon_image_text": ""
             },
             "edit_header": {
                 "customize_text": "=> core.ref.custom_header_text",
@@ -361,7 +456,30 @@
                 "send_test_mail_text": "זה ישלח מייל בשימוש ההגדרות למעלה, {email}.",
                 "smtp_heading": "הגדרות SMTP",
                 "smtp_description": "",
-                "title": "=> core.ref.email"
+                "title": "=> core.ref.email",
+                "bounce_handling_heading": "",
+                "bounce_handling_text": "",
+                "mail_mailgun_webhook_signing_key_label": "",
+                "mail_mailgun_webhook_signing_key_help": "",
+                "mailgun_description": "",
+                "sections": {
+                    "sending": {
+                        "description": "",
+                        "label": ""
+                    }
+                },
+                "register_webhook_button": "",
+                "register_webhook_success": "",
+                "unregister_webhook_button": "",
+                "unregister_webhook_success": "",
+                "suppress_bounced_label": "",
+                "suppress_bounced_help": "",
+                "webhook_password_label": "",
+                "webhook_url_label": "",
+                "webhook_url_help": "",
+                "webhook_url_provision_help": "",
+                "webhook_username_label": "",
+                "webhook_username_help": ""
             },
             "extension": {
                 "abandoned_no_replacement": "",
@@ -400,7 +518,10 @@
                     "title": "",
                     "title_extension": ""
                 },
-                "safe_mode_warning": ""
+                "safe_mode_warning": "",
+                "general_tab": "",
+                "no_settings_or_permissions": "",
+                "unsaved_changes": ""
             },
             "header": {
                 "get_help": "השגת עזרה",
@@ -481,7 +602,8 @@
                 "view_forum_label": "צפיה בפורום (דיונים ומשתמשים)",
                 "view_hidden_groups_label": "צפיה בקבוצת תגים מוסתרים",
                 "view_last_seen_at_label": "תמיד להציג פעם אחרונה שמשתמש נראה",
-                "view_post_ips_label": "צפייה בכתובות IP"
+                "view_post_ips_label": "צפייה בכתובות IP",
+                "remove_scope_button": ""
             },
             "permissions_controls": {
                 "allow_indefinitely_button": "ללא הגבלת זמן",
@@ -506,7 +628,9 @@
             },
             "upload_image": {
                 "remove_button": "=> core.ref.remove",
-                "upload_button": "בחר תמונה..."
+                "upload_button": "בחר תמונה...",
+                "set_by_extension_text": "",
+                "set_in_code_text": ""
             },
             "users": {
                 "create_user_button": "משתמש חדש",
@@ -541,13 +665,37 @@
                         "username": {
                             "profile_link_tooltip": "ביקור בפרופיל של {username}",
                             "title": "=> core.ref.username"
+                        },
+                        "email_bounced": {
+                            "title": "",
+                            "bounced": ""
                         }
                     },
                     "invalid_column_content": "לא תקין"
                 },
                 "search_placeholder": "=> core.ref.search_users",
                 "title": "=> core.ref.users",
-                "total_users": "סך הכל משתמשים: {count}"
+                "total_users": "סך הכל משתמשים: {count}",
+                "filters_label": ""
+            },
+            "streaming-warning": {
+                "check_again_button": "",
+                "detail": "",
+                "label": ""
+            },
+            "email_bounces": {
+                "title": "",
+                "about": "",
+                "refresh": "",
+                "load_error": "",
+                "period_hour": "",
+                "period_week": "",
+                "period_month": "",
+                "period_total": "",
+                "affected": "",
+                "recovered": "",
+                "not_configured": "",
+                "view_affected": ""
             }
         },
         "forum": {
@@ -569,7 +717,10 @@
                 "exit_full_screen_tooltip": "צא ממסך מלא",
                 "full_screen_tooltip": "מסך מלא",
                 "minimize_tooltip": "מזער",
-                "preview_tooltip": "צפיה מקדימה"
+                "preview_tooltip": "צפיה מקדימה",
+                "discard_button": "",
+                "keep_writing_button": "",
+                "restore_tooltip": ""
             },
             "composer_discussion": {
                 "body_placeholder": "כתוב פוסט...",
@@ -645,7 +796,10 @@
                 "refresh_tooltip": "",
                 "start_discussion_button": "=> core.ref.start_a_discussion",
                 "skip_to_main_content": "",
-                "toggle_sidenav_dropdown_accessible_label": "פתיחת תפריט ניווט"
+                "toggle_sidenav_dropdown_accessible_label": "פתיחת תפריט ניווט",
+                "mark_all_as_read_button": "",
+                "mark_filtered_as_read_button": "",
+                "mark_filtered_as_read_confirmation": ""
             },
             "index_sort": {
                 "az_button": "",
@@ -677,12 +831,17 @@
                 "mark_as_read_tooltip": "סימון כנקרא",
                 "title": "=> core.ref.notifications",
                 "toggle_dropdown_accessible_label": "צפיה בהתראות",
-                "tooltip": "=> core.ref.notifications"
+                "tooltip": "=> core.ref.notifications",
+                "delete_all_button": ""
             },
             "post": {
                 "edited_text": "נערך",
                 "edited_tooltip": "{username} ערך {ago}",
-                "number_tooltip": "הודעה #{number}"
+                "number_tooltip": "הודעה #{number}",
+                "source_api_label": "",
+                "source_api_tooltip": "",
+                "source_app_tooltip": "",
+                "source_text": ""
             },
             "post_controls": {
                 "delete_button": "=> core.ref.delete",
@@ -824,6 +983,10 @@
             },
             "welcome_hero": {
                 "hide": "הסתרת הודעה ברוכים הבאים"
+            },
+            "user_email_bounced": {
+                "alert_message": "",
+                "update_button": ""
             }
         },
         "lib": {
@@ -857,7 +1020,8 @@
                 "title": "=> core.ref.edit_user",
                 "username_heading": "=> core.ref.username",
                 "username_label": "=> core.ref.username",
-                "nothing_available": "אין באפשרותך לערוך משתמש זה."
+                "nothing_available": "אין באפשרותך לערוך משתמש זה.",
+                "clear_email_bounce_label": ""
             },
             "error": {
                 "circular_dependencies_message": "תלויות חוזרות התגלו: {extensions}. מבטל. אנא בטלו את אחד התוספים ונסו שנית.",
@@ -902,6 +1066,10 @@
                     "discussion": {
                         "key": "",
                         "hint": ""
+                    },
+                    "source": {
+                        "key": "",
+                        "hint": ""
                     }
                 },
                 "users": {
@@ -912,6 +1080,9 @@
                     "group": {
                         "key": "",
                         "hint": ""
+                    },
+                    "bounced": {
+                        "key": ""
                     }
                 }
             },
@@ -1014,6 +1185,41 @@
                 "humanTimeLong": "",
                 "scrubber": "",
                 "userListJoinDate": ""
+            },
+            "confirm_modal": {
+                "cancel_button": "",
+                "confirm_button": ""
+            },
+            "icon_image_input": {
+                "remove_button": "",
+                "replace_button": "",
+                "upload_button": ""
+            },
+            "icon_picker": {
+                "count_text": "",
+                "families": {
+                    "brands": "",
+                    "classic": "",
+                    "duotone": "",
+                    "sharp": "",
+                    "sharp_duotone": ""
+                },
+                "family_label": "",
+                "forced_style_text": "",
+                "label": "",
+                "more_text": "",
+                "no_results_text": "",
+                "open_button": "",
+                "remove_button": "",
+                "search_placeholder": "",
+                "unreadable_text": "",
+                "use_button": "",
+                "weights": {
+                    "light": "",
+                    "regular": "",
+                    "solid": "",
+                    "thin": ""
+                }
             }
         },
         "views": {
@@ -1058,7 +1264,15 @@
                 "not_found": "עמוד שביקשת אינו קיים.",
                 "not_found_return_link": "חזרה ל{forum}",
                 "permission_denied": "אין באפשרותך להגיע לעמוד הזה.",
-                "unknown": "התרחשה שגיאה בטעינת העמוד."
+                "unknown": "התרחשה שגיאה בטעינת העמוד.",
+                "not_found_actions_label": "",
+                "not_found_description": "",
+                "not_found_discussions_link": "",
+                "not_found_home_link": "",
+                "not_found_search_button": "",
+                "not_found_search_label": "",
+                "not_found_search_placeholder": "",
+                "not_found_title": ""
             },
             "index": {
                 "all_discussions_heading": "=> core.ref.all_discussions",
@@ -1096,6 +1310,10 @@
                 "confirm_message": "",
                 "success_message": "",
                 "invalid_message": ""
+            },
+            "offline": {
+                "text": "",
+                "title": ""
             }
         },
         "api": {
@@ -1104,7 +1322,10 @@
                 "must_be_numeric_message": "הסנן {filter} חייב להיות מספרי.",
                 "must_not_be_array_message": "הסנן {filter} צריך להיות לא מערכי(array).",
                 "must_not_be_multidimensional_array_message": "הסנן {filter} חייב להיות לא תלת-מערכי (multidimensional array)."
-            }
+            },
+            "app_icon_too_small_message": "",
+            "image_set_by_code_message": "",
+            "image_set_by_theme_message": ""
         },
         "email": {
             "greeting": "",
@@ -1122,7 +1343,9 @@
                     "unsubscribe_text": "",
                     "unsubscribe_text_plain": "",
                     "settings_text": "",
-                    "settings_text_plain": ""
+                    "settings_text_plain": "",
+                    "main_text_generic": "",
+                    "main_text_generic_plain": ""
                 }
             },
             "activate_account": {
@@ -1216,7 +1439,10 @@
             "users": "משתמשים",
             "view": "צפיה",
             "write_a_reply": "כתיבת תגובה...",
-            "you": "את/ה"
+            "you": "את/ה",
+            "icon_image": "",
+            "icon_image_text": "",
+            "icon_image_animated_webp_text": ""
         },
         "group": {
             "admin": "מנהל",

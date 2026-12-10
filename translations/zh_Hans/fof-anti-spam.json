@@ -1,6 +1,10 @@
 {
     "fof-anti-spam": {
         "admin": {
+            "ai": {
+                "feature_label": "",
+                "feature_description": ""
+            },
             "permissions": {
                 "spamblock_users_label": "标记垃圾用户"
             },
@@ -10,10 +14,8 @@
                 "content_filter": "",
                 "spammer_actions": ""
             },
-            "unsaved_changes": "",
             "settings": {
                 "sign_ups": {
-                    "heading": "",
                     "introduction": "",
                     "honeypot_heading": "",
                     "honeypot_label": "",
@@ -24,7 +26,10 @@
                     "honeypot_strict_help": "",
                     "throttle_heading": "",
                     "registration_throttle_label": "",
-                    "registration_throttle_help": ""
+                    "registration_throttle_help": "",
+                    "retention_heading": "",
+                    "retention_label": "",
+                    "retention_help": ""
                 },
                 "content-filter": {
                     "heading": "内容过滤",
@@ -38,6 +43,10 @@
                     "monitor_post_count_help": "检查发帖数量低于此值的用户，0 表示不检查。",
                     "monitor_hours_old_label": "检查注册时间",
                     "monitor_hours_old_help": "检查注册不满一定时间的用户，0 表示不检查。",
+                    "monitor_dormant_days_label": "",
+                    "monitor_dormant_days_help": "",
+                    "monitor_after_password_change_label": "",
+                    "monitor_after_password_change_help": "",
                     "held_email_domains_heading": "",
                     "held_email_domains_label": "",
                     "held_email_domains_help": "",
@@ -45,10 +54,29 @@
                     "detectors_heading": "识别内容",
                     "detect_phones_label": "识别电话号码",
                     "detect_phones_help": "标记包含国际格式电话号码的内容。",
+                    "detect_local_phones_label": "",
+                    "detect_local_phones_help": "",
                     "detect_emails_label": "识别邮箱地址",
                     "detect_emails_help": "标记包含邮箱地址的内容。",
                     "detect_urls_label": "识别 URL",
                     "detect_urls_help": "标记包含非白名单 URL 的内容。",
+                    "detect_repeats_label": "",
+                    "detect_repeats_help": "",
+                    "hold_after_catch_label": "",
+                    "hold_after_catch_help": "",
+                    "posting_rate_heading": "",
+                    "burst_post_count_label": "",
+                    "burst_post_count_help": "",
+                    "burst_minutes_label": "",
+                    "ai_heading": "",
+                    "ai_introduction": "",
+                    "ai_score_label": "",
+                    "ai_score_help": "",
+                    "ai_hide_confidence_label": "",
+                    "ai_hide_confidence_help": "",
+                    "ai_hold_label": "",
+                    "ai_hold_help": "",
+                    "ai_summary": "",
                     "thresholds_heading": "评分阈值",
                     "flag_threshold_label": "举报阈值（0-100）",
                     "flag_threshold_help": "垃圾内容评分达到此值时，将自动举报并交由社区管理人员处理（需要 flarum/flags 扩展）。",
@@ -142,7 +170,13 @@
                 "vs_last_week": "与前七天相比",
                 "top_reason": "最常见：{reason}（{count, plural, one {拦截 # 次} other {拦截 # 次}}）",
                 "view_all": "查看所有被拦截注册",
-                "failed": "恶意行为统计数据加载失败。"
+                "failed": "恶意行为统计数据加载失败。",
+                "posts_caught": "",
+                "caught_by_rules": "",
+                "caught_by_ai": "",
+                "caught_by_members": "",
+                "overturned": "",
+                "ai_judged_clean": ""
             },
             "blocked_registrations": {
                 "button": "已拦截注册",
@@ -158,6 +192,7 @@
                 "sfs-data": "StopForumSpam 数据",
                 "reasons": "已记录的拦截原因",
                 "delete_entry": "删除记录",
+                "delete_confirmation": "",
                 "total": "{count, plural, one {# 条被拦截注册} other {# 条被拦截注册}}",
                 "filters": {
                     "placeholder": "搜索，或使用 key:value 筛选",
@@ -224,7 +259,8 @@
             },
             "post": {
                 "flagged_as_spam_text": "识别到垃圾内容 · 评分 {score}",
-                "held_email_domain_text": ""
+                "held_email_domain_text": "",
+                "ai_check_text": ""
             },
             "message": {
                 "profile": {

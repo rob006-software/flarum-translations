@@ -16,6 +16,9 @@
             },
             "settings": {
                 "limitedIpAddress": "Wyświetlanie adresów IP"
+            },
+            "tabs": {
+                "log": "Dziennik"
             }
         },
         "forum": {
@@ -53,7 +56,7 @@
                     "negate": "Poprzedź filtr minusem, aby wykluczyć dopasowania, np. -client:cli"
                 },
                 "empty": "Brak wyników",
-                "loadMore": "Załaduj więcej",
+                "loadMore": "Wczytaj więcej",
                 "withoutActor": "=> core.group.guest",
                 "deletedResource": {
                     "discussion": "Dyskusja #{id}",
@@ -78,7 +81,8 @@
                     "api_key": "Klucz API",
                     "access_token": "Token dostępu",
                     "cli": "Wiersz poleceń",
-                    "unknown": "Nieznany klient"
+                    "unknown": "Nieznany klient",
+                    "mcp": "MCP"
                 },
                 "controls": {
                     "title": "Elementy sterujące",
@@ -91,7 +95,7 @@
                     "filterUser": "Pokaż logi dotyczące tego samego użytkownika",
                     "filterDiscussion": "Pokaż logi dotyczące tej samej dyskusji"
                 },
-                "audit_log_cleared": "Usunięto {deleted_count} wpisów z dziennika audytu",
+                "audit_log_cleared": "Usunięto {deleted_count, plural, one {# wpis} few {# wpisy} many {# wpisów} other {# wpisu}} z dziennika audytu",
                 "cache_cleared": "Ręcznie wyczyszczono pamięć podręczną",
                 "developer_token_created": "Utworzono token deweloperski „{title}” dla użytkownika {username}",
                 "discussion": {
@@ -154,6 +158,13 @@
                     "password_reset_attempted_unmatched": "Poproszono o reset hasła dla adresu {email} (brak pasującego konta)",
                     "provider_connected": "Połączono dostawcę {provider} z kontem użytkownika {username}",
                     "username_changed": "Zmieniono nazwę użytkownika {username} z {old_username} na {new_username}",
+                    "email_bounced": "Wiadomość do użytkownika {username} została zwrócona: {reason}",
+                    "email_bounced_unmatched": "Wiadomość na adres {email} została zwrócona (brak pasującego konta): {reason}",
+                    "email_complained": "Użytkownik {username} oznaczył wiadomość z forum jako spam",
+                    "email_complained_unmatched": "Wiadomość na adres {email} została oznaczona jako spam (brak pasującego konta)",
+                    "logged_out_everywhere": "Wylogowano użytkownika {username} ze wszystkich sesji",
+                    "login_failed": "",
+                    "login_failed_unmatched": "",
                     "bio_changed": "Zmieniono bio użytkownika {username}",
                     "impersonated": "Podszyto się pod użytkownika {username}",
                     "nickname_requested": "Poproszono o nowy pseudonim {new_nickname} dla użytkownika {username}",

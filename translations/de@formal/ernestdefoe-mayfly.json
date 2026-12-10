@@ -1,0 +1,86 @@
+{
+    "ernestdefoe-mayfly": {
+        "lib": {
+            "off": "Aus",
+            "duration": {
+                "300": "5 Minuten",
+                "3600": "1 Stunde",
+                "86400": "1 Tag",
+                "604800": "1 Woche",
+                "2419200": "4 Wochen"
+            }
+        },
+        "forum": {
+            "banner": {
+                "sent": "Nachrichten verschwinden {duration} nachdem sie gesendet wurden.",
+                "read": "Nachrichten verschwinden {duration} nachdem sie gelesen wurden.",
+                "forced": "",
+                "change_button": "Ändern"
+            },
+            "controls": {
+                "timer_button": "Verschwindende Nachrichten"
+            },
+            "timer_modal": {
+                "title": "Verschwindende Nachrichten",
+                "intro": "",
+                "duration_label": "Nachrichten löschen",
+                "mode_label": "Herunterzählen ab",
+                "mode_sent": "Versand",
+                "mode_sent_help": "",
+                "mode_read": "Lesen",
+                "mode_read_help": "",
+                "honesty": "",
+                "save_button": "Speichern"
+            },
+            "chip": {
+                "starts_when_read": "",
+                "label": "Verschwindet in {time}",
+                "days": "{count} d",
+                "hours": "{count} h",
+                "minutes": "{count} m"
+            },
+            "event": {
+                "on_sent": "{name} hat Nachrichten zum Verschwinden {duration} nach dem Versand eingerichtet.",
+                "on_read": "{name} hat Nachrichten zum Verschwinden {duration} nach dem Lesen eingerichtet.",
+                "off": "{name} hat verschwindende Nachrichten deaktiviert.",
+                "someone": "Jemand"
+            },
+            "dialog_list": {
+                "no_messages": "Keine Nachrichten",
+                "disappeared": "Nachricht verschwunden",
+                "timed_label": ""
+            }
+        },
+        "api": {
+            "not_allowed_message": "",
+            "invalid_timer_message": ""
+        },
+        "email": {
+            "plain_body": "",
+            "html_body": ""
+        },
+        "admin": {
+            "permissions": {
+                "set_timer_label": "Verschwindende Nachrichten aktivieren"
+            },
+            "settings": {
+                "enabled_label": "Verschwindende Nachrichten",
+                "enabled_help": "",
+                "default_label": "",
+                "default_help": "",
+                "default_mode_label": "",
+                "max_label": "",
+                "max_help": "",
+                "read_mode_label": "",
+                "read_mode_help": "",
+                "forced_label": "",
+                "forced_help": "",
+                "forced_mode_label": "",
+                "mode_sent": "Versand",
+                "mode_read": "Lesen",
+                "limits_heading": "",
+                "limits_text": ""
+            }
+        }
+    }
+}

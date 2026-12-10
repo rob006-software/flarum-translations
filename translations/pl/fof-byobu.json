@@ -33,7 +33,7 @@
                 "nav_item": "Prywatne dyskusje"
             },
             "input": {
-                "search_recipients": "Wpisz 3 pierwsze znaki, aby wyszukać uczestników..."
+                "search_recipients": "Wpisz {count, plural, one {pierwszy znak} few {# pierwsze znaki} many {# pierwszych znaków} other {# pierwszego znaku}}, aby wyszukać uczestników…"
             },
             "search": {
                 "headings": {
@@ -76,7 +76,7 @@
                 "pd_label": "Ktoś dodał mnie do nowej prywatnej dyskusji",
                 "pd_reply_label": "Ktoś odpowiedział w prywatnej dyskusji, w której uczestniczę",
                 "pd_reply_text": "{username} odpowiedział w prywatnej dyskusji, w której uczestniczysz",
-                "pd_text": "{username} utworzył nową prywatną dyskusję z Tobą",
+                "pd_text": "{username} rozpoczął z Tobą nową prywatną dyskusję",
                 "pd_user_left_label": "Jeden z uczestników opuścił prywatną dyskusję, w której uczestniczę",
                 "pd_user_left_text": "{username} opuścił prywatną dyskusję",
                 "pd_added_text": "{username} dodał Cię do prywatnej dyskusji",
@@ -85,10 +85,10 @@
         },
         "admin": {
             "permission": {
-                "create_private_discussions_with_users": "Tworzenie prywatnych dyskusji z użytkownikami",
+                "create_private_discussions_with_users": "Rozpoczynanie prywatnych dyskusji z użytkownikami",
                 "add_more_than_two_user_recipients": "Dodawanie więcej niż 2 użytkowników do prywatnej dyskusji",
-                "create_private_discussions_with_groups": "Tworzenie prywatnych dyskusji z grupami",
-                "create_private_discussions_with_blocking_users": "Tworzenie prywatnych dyskusji z użytkownikami, którzy je blokują",
+                "create_private_discussions_with_groups": "Rozpoczynanie prywatnych dyskusji z grupami",
+                "create_private_discussions_with_blocking_users": "Rozpoczynanie prywatnych dyskusji z użytkownikami, którzy je blokują",
                 "edit_user_recipients": "Edytowanie użytkowników biorących udział w prywatnych dyskusjach",
                 "edit_group_recipients": "Edytowanie grup biorących udział w prywatnych dyskusjach",
                 "make_private_into_public": "Przekształcanie prywatnej dyskusji w dyskusję publiczną",
@@ -100,7 +100,7 @@
                 "enable-make-public-option-help": "Dodaje możliwość, aby osoby z uprawnieniami mogły usunąć wszystkich uczestników, przypisać nowy tag i uczynić dyskusję publicznie widoczną (zgodnie z ustawieniami widoczności wybranego tagu).",
                 "post-event-icon": "Ikona zdarzeń w dyskusjach Byobu",
                 "delete_on_last_recipient_left": "Usuń prywatną dyskusję po tym, jak ostatni uczestnik ją opuści",
-                "delete_on_last_recipient_left_help": "Jeśli włączone, prywatne dyskusje zostaną nieodwracalnie usunięte, gdy ostatni uczestnik opuści dyskusję. W innym wypadku prywatne dyskusje zostaną ukryte (soft deleted).",
+                "delete_on_last_recipient_left_help": "Po włączeniu tej opcji prywatne dyskusje zostaną nieodwracalnie usunięte, gdy ostatni uczestnik opuści dyskusję. W innym wypadku prywatne dyskusje zostaną ukryte (soft deleted).",
                 "hide_from_all_discussions_page": "Ukryj prywatne dyskusje z podstrony „Wszystkie dyskusje”",
                 "hide_from_all_discussions_page_help": "Prywatne dyskusje będą dostępne jedynie na podstronie „Prywatne dyskusje” lub w profilu użytkownika",
                 "general": {
@@ -138,8 +138,21 @@
                     "key": "prywatna"
                 },
                 "allows-pd": {
-                    "key": "zezwala-na-prywatne",
+                    "key": "pozwala-na-pd",
                     "hint": "tak"
+                }
+            }
+        }
+    },
+    "core": {
+        "email": {
+            "notification": {
+                "types": {
+                    "byobuMadePublic": "Upublicznienie prywatnych dyskusji, w których uczestniczysz",
+                    "byobuPrivateDiscussionAdded": "Dodanie do prywatnych dyskusji",
+                    "byobuPrivateDiscussionCreated": "Nowe prywatne dyskusje z Twoim udziałem",
+                    "byobuPrivateDiscussionReplied": "Nowe posty w prywatnych dyskusjach, w których uczestniczysz",
+                    "byobuRecipientRemoved": "Uczestnicy opuszczający prywatne dyskusje, w których bierzesz udział"
                 }
             }
         }

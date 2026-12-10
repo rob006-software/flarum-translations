@@ -2,11 +2,11 @@
     "captchala-flarum": {
         "admin": {
             "settings": {
-                "app_key_label": "",
+                "app_key_label": "Rakenduse võti",
                 "app_key_help": "",
                 "app_secret_label": "",
                 "app_secret_help": "",
-                "product_label": "",
+                "product_label": "Vidina režiim",
                 "product_help": "",
                 "product_options": {
                     "bind": "",
@@ -16,9 +16,9 @@
                 },
                 "lang_label": "",
                 "lang_help": "",
-                "signup": "",
-                "signin": "",
-                "forgot": "",
+                "signup": "=> core.forum.sign_up.title",
+                "signin": "=> core.forum.log_in.title",
+                "forgot": "=> core.forum.forgot_password.title",
                 "post": ""
             },
             "test": {

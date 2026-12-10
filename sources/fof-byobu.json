@@ -33,7 +33,7 @@
                 "nav_item": "Private Discussions"
             },
             "input": {
-                "search_recipients": "Search recipient by typing first three characters..."
+                "search_recipients": "Search recipient by typing the first {count, plural, one {character} other {# characters}}..."
             },
             "search": {
                 "headings": {
@@ -132,6 +132,19 @@
                 "allows-pd": {
                     "key": "allows-pd",
                     "hint": "yes"
+                }
+            }
+        }
+    },
+    "core": {
+        "email": {
+            "notification": {
+                "types": {
+                    "byobuMadePublic": "Private discussions you're part of being made public",
+                    "byobuPrivateDiscussionAdded": "Being added to private discussions",
+                    "byobuPrivateDiscussionCreated": "New private discussions you're included in",
+                    "byobuPrivateDiscussionReplied": "New posts in private discussions you're part of",
+                    "byobuRecipientRemoved": "Recipients leaving private discussions you're part of"
                 }
             }
         }

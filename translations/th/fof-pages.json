@@ -20,6 +20,16 @@
                 "url_label": "=> fof-pages.ref.url",
                 "url_placeholder": "=> fof-pages.ref.url"
             },
+            "page_selection_modal": {
+                "empty_text": "",
+                "load_more_button": "",
+                "results_text": "",
+                "retry_button": "",
+                "search_error": "",
+                "search_label": "",
+                "search_placeholder": "",
+                "title": ""
+            },
             "pages": {
                 "create_button": "=> fof-pages.ref.create_page"
             },
@@ -30,6 +40,14 @@
             "permissions": {
                 "restricted": "เข้าดูหน้าเพจที่จำกัดสิทธิ์ไว้"
             },
+            "select_page_setting": {
+                "choose_button": "",
+                "clear_button": "",
+                "deleted_label": "",
+                "load_error": "",
+                "retry_button": "",
+                "unloaded_label": ""
+            },
             "badges": {
                 "hidden": "แบบร่าง",
                 "restricted": "จำกัดสิทธิ์เข้าถึง"
@@ -39,6 +57,7 @@
             "content": "เนื้อหาหน้าเพจ",
             "create_page": "สร้างหน้าเพจใหม่",
             "pages": "หน้าเพจทั้งหมด",
+            "retry": "",
             "slug": "ชื่อใน URL (Slug)",
             "title": "ชื่อหน้าเพจ",
             "url": "ที่อยู่ลิงก์ URL"

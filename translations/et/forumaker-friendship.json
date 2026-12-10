@@ -3,8 +3,8 @@
         "lib": {
             "errors": {
                 "user_not_found": "Kasutajat ei leitud",
-                "request_not_found": "",
-                "not_friends": "",
+                "request_not_found": "Sõbrapäringut ei leitud",
+                "not_friends": "Sa pole selle kasutajaga sõber",
                 "self_request": "",
                 "already_friends": ""
             }
@@ -13,7 +13,7 @@
             "user": {
                 "friends_tab": "",
                 "friends_count": "",
-                "requests_btn": "",
+                "requests_btn": "Päringud",
                 "requests_btn_count": "",
                 "no_friends": "",
                 "friends_hidden": "",
@@ -83,6 +83,7 @@
             },
             "notifications": {
                 "requested_text": "",
+                "accepted_text": "",
                 "removed_text": "",
                 "declined_text": ""
             },
@@ -91,6 +92,7 @@
                 "show_on_usercard": "",
                 "show_in_posts": "",
                 "notify_requested_label": "",
+                "notify_request_accepted_label": "",
                 "notify_removed_label": "",
                 "notify_declined_label": ""
             }

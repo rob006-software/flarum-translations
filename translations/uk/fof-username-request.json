@@ -121,5 +121,15 @@
                 }
             }
         }
+    },
+    "core": {
+        "email": {
+            "notification": {
+                "types": {
+                    "usernameRequestApproved": "Схвалення ваших запитів на зміну імені користувача",
+                    "usernameRequestRejected": "Відхилення ваших запитів на зміну імені користувача"
+                }
+            }
+        }
     }
 }

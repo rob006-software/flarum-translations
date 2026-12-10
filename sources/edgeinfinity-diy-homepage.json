@@ -15,6 +15,7 @@
             "no_image": "No image has been configured.",
             "load_error": "This section could not be loaded.",
             "retry": "Try again",
+            "refresh_retry": "Update failed. Click to retry.",
             "loading": "Loading…",
             "deleted_user": "Deleted user",
             "reply_count": "{count} replies",
@@ -127,7 +128,13 @@
             "loading_height": "Reserved content height while loading (px)",
             "loading_height_help": "Blank or 0 estimates from the item count. FoF widgets reuse a measured height at the same width, initially reserving 120px. Applies only while loading.",
             "fof_loading_help": "FoF data loading is controlled by its provider. Providers supporting initial data can use the FoF Widgets Core setting. Their components and permission checks are preserved.",
-            "animate_numbers": "Animate statistics after loading (respects reduced motion)",
+            "animate_numbers": "Number animation",
+            "number_animations": {
+                "none": "No animation",
+                "traditional": "Traditional",
+                "mechanical": "Mechanical clock"
+            },
+            "number_animation_help": "Traditional counts up from zero on first display. Mechanical clock also rolls changing digits on refresh. Both respect reduced motion.",
             "custom_font_size": "Custom font size (px)",
             "custom_font_size_help": "Blank uses 24px. Enter a value from 12–120px.",
             "custom_font_family": "Custom font family",
@@ -221,6 +228,7 @@
                 "limit": "Number of items",
                 "featured": "Feature the first discussion",
                 "showExcerpt": "Show post excerpts",
+                "realtime": "Real-time updates",
                 "showBio": "Show the user’s biography when available",
                 "links": "Links and actions",
                 "placeholder": "Search input placeholder",
@@ -230,6 +238,8 @@
                 "stats": "Statistics"
             },
             "field_help": {
+                "realtime": "Use Flarum Realtime’s discussion list setting and refresh interval. Click the update notice to refresh this widget immediately.",
+                "realtime_stats": "Refresh statistics on discussion or post activity. Online counts also refresh every minute while the tab is visible and on FoF presence events when permitted.",
                 "html": "Enter a trusted HTML fragment (up to 50,000 characters; the whole configuration is limited to 128 KiB). It renders directly without sanitization or text-variable substitution. CSS and event attributes can affect the page and its security; never paste untrusted code or secrets. Use widget-specific selectors for styles. The editor shows source only; script tags are not a supported script-loading mechanism.",
                 "query": "Use Flarum search syntax, for example tag:news. For users, use the user search supported by your forum.",
                 "ids": "Numeric IDs separated by commas or spaces; up to 20. If set, they take priority over search and retain this order. Invisible records are omitted.",

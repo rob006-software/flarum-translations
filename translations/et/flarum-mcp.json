@@ -1,0 +1,72 @@
+{
+    "flarum-mcp": {
+        "admin": {
+            "page": {
+                "access_destructive": "",
+                "access_read": "Lugemine",
+                "access_write": "Kirjutamine",
+                "capabilities_failed": "Nimekirja laadimine ebaõnnestus.",
+                "chatgpt_steps": "",
+                "chatgpt_title": "ChatGPT",
+                "claude_steps": "",
+                "claude_title": "Claude",
+                "column_access": "Ligipääs",
+                "column_kind": "",
+                "column_name": "Nimi",
+                "column_source": "Lisas",
+                "copied": "Kopeeritud lõikelauale.",
+                "copy_button": "Kopeeri",
+                "copy_failed": "Lõikelauale kopeerimine ebaõnnestus.",
+                "kind_prompt": "",
+                "kind_resource": "Ressurss",
+                "kind_template": "Ressursi mall",
+                "kind_tool": "Tööriist",
+                "metadata_url_label": "Ressursi metandmete URL",
+                "server_url_label": "Serveri URL",
+                "sub_path_apache": "",
+                "sub_path_nginx": "",
+                "sub_path_warning": "",
+                "token_steps": "",
+                "token_title": "Cursor ja teised kliendid",
+                "vscode_steps": "",
+                "vscode_title": "VS Code"
+            },
+            "permissions": {
+                "heading": "MCP",
+                "use_label": "Ühenda AI assistente (MCP)"
+            },
+            "sections": {
+                "capabilities": {
+                    "description": "",
+                    "label": "Mida assistendid saavad kasutada"
+                },
+                "connect": {
+                    "description": "Liikmed ühendavad nende endi assistendi. Igaüks logib sisse liikme foorumi kontole ning toimetab vastavalt selle liikme õigustele.",
+                    "label": "Ühendamine assistendiga"
+                },
+                "server": {
+                    "description": "",
+                    "label": "Server"
+                }
+            },
+            "tabs": {
+                "capabilities": "Võimalused",
+                "connect": "Ühenda"
+            }
+        },
+        "api": {
+            "fields_not_writable": "Väljasid {fields} liigiga {type} ei saa läbi MCP muuta.",
+            "forbidden": "Sul pole õigusi selle tegemiseks.",
+            "forbidden_description": "Sinu kontol pole lubatud seda foorumi MCP serverit kasutada.",
+            "invalid": "Sinu päring pole korrektne.",
+            "invalid_token": "",
+            "not_exposed": "Toiming {operation} liigiga {type} pole läbi MCP saadaval.",
+            "not_found": "Ei leitud.",
+            "requires_read_scope": "See ligipääsu kood ei anna ligipääsu MCP serverile. Ühenda uuesti ja anna lugemise õigus.",
+            "requires_sign_in": "See nõuab sisselogimist. Ühenda oma foorumi kontoga ja proovi uuesti.",
+            "requires_write_scope": "See nõuab kirjutamise õigust. Ühenda uuesti ja anna õigused muudatuste tegemiseks.",
+            "throttled": "Sa teed seda liiga sageli. Palun oota enne uuesti proovimist.",
+            "unknown_filters": ""
+        }
+    }
+}

@@ -22,27 +22,27 @@
                 "trim_failed_help": "Seda tabelit kasutatakse Horizon töölaual ebaõnnestunud tööde näitamiseks.\n",
                 "trim_monitored": "Kärbi jälgitavaid töid",
                 "trim_monitored_help": "Seda tabelit kasutatakse Horizon töölaual jälgitud tööde näitamiseks.\n",
-                "supervisor_title": "",
+                "supervisor_title": "Töötaja seaded",
                 "supervisor_help": "",
                 "memory_limit": "",
                 "memory_limit_help": ""
             },
             "stats": {
-                "queue_heading": "",
+                "queue_heading": "Järjekord",
                 "full_dashboard": "Horizon töölaud",
                 "auto_refresh": "Automaatne värskendamine",
                 "refresh": "Värskenda",
                 "error": {
-                    "title": "",
+                    "title": "Ühenduse viga",
                     "fetch_failed": "",
                     "setup_docs": ""
                 },
                 "health": {
-                    "excellent": "",
-                    "good": "",
-                    "poor": "",
-                    "critical": "",
-                    "tooltip_heading": "",
+                    "excellent": "Suurepärane",
+                    "good": "Hea",
+                    "poor": "Vilets",
+                    "critical": "Kriitiline",
+                    "tooltip_heading": "Tervis: {score}/100",
                     "factor": {
                         "status": "",
                         "wait": "",
@@ -50,26 +50,26 @@
                     }
                 },
                 "status": {
-                    "running": "",
-                    "paused": "",
-                    "inactive": "",
+                    "running": "Käimas",
+                    "paused": "Peatatud",
+                    "inactive": "Mitteaktiivne",
                     "paused_pending": ""
                 },
                 "period": {
                     "minutes": "",
-                    "hour": "",
+                    "hour": "viimane tund",
                     "hours": "",
-                    "day": "",
+                    "day": "viimane päev",
                     "days": ""
                 },
                 "data": {
                     "processes": "",
                     "jobs-per-minute": "Töid minutis",
-                    "pending-jobs": "",
-                    "recent-jobs": "",
-                    "failed-jobs": "",
-                    "max-wait": "",
-                    "slowest-queue": "",
+                    "pending-jobs": "Ootel tööd",
+                    "recent-jobs": "Tööd",
+                    "failed-jobs": "Ebaõnnestunud tööd",
+                    "max-wait": "Maksimaalne ootamine",
+                    "slowest-queue": "Aeglaseimad järjekorrad",
                     "highest-throughput-queue": "",
                     "redis-used-memory": "Kasutatud Redis mälu",
                     "redis-peak-memory": "Redis mälu kõrgeim kasutus",
@@ -94,10 +94,10 @@
                 "tile": {
                     "processes": "",
                     "jobs_per_minute": "",
-                    "max_wait": "",
-                    "status": ""
+                    "max_wait": "Maks. ootamine",
+                    "status": "Staatus"
                 },
-                "horizon_max_wait_none": "",
+                "horizon_max_wait_none": "Pole",
                 "horizon_max_wait_value": "",
                 "heading": "Järjekorra ülevaade"
             }

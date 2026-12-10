@@ -121,5 +121,15 @@
                 }
             }
         }
+    },
+    "core": {
+        "email": {
+            "notification": {
+                "types": {
+                    "usernameRequestApproved": "Approbation de vos demandes de modification de nom d'utilisateur",
+                    "usernameRequestRejected": "Rejet de vos demandes de modification de nom d'utilisateur"
+                }
+            }
+        }
     }
 }

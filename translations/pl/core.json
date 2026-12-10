@@ -31,8 +31,8 @@
                     "help": "Przełącz forum w tryb konserwacji, aby uniemożliwić użytkownikom dostęp do niego.",
                     "options": {
                         "none": "Brak konserwacji.",
-                        "high": "Tryb intensywnej konserwacji. Nikt nie może uzyskać dostępu do forum (można włączyć tylko za pomocą pliku config.php)",
-                        "low": "Tryb niskiej konserwacji. Administratorzy mogą uzyskać dostęp do forum.",
+                        "high": "Tryb konserwacji – poziom wysoki. Nikt nie może uzyskać dostępu do forum (można włączyć tylko za pomocą pliku config.php)",
+                        "low": "Tryb konserwacji – poziom niski. Administratorzy mogą uzyskać dostęp do forum.",
                         "safe": "Tryb awaryjny. Żadne rozszerzenia nie są uruchamiane, a dostęp do forum mają tylko administratorzy."
                     },
                     "safe_mode_extensions": "Rozszerzenia, które mogą się uruchamiać w trybie awaryjnym",
@@ -41,8 +41,8 @@
                 },
                 "fontawesome": {
                     "section_label": "Ikony FontAwesome",
-                    "source_label": "Źródło ikony",
-                    "source_help": "Wybierz sposób wczytywania ikon FontAwesome. Local korzysta z dołączonych czcionek, CDN ładuje się z CDN, a Kit korzysta z zestawów FontAwesome z niestandardowymi ikonami.",
+                    "source_label": "Źródło ikon",
+                    "source_help": "Wybierz sposób wczytywania ikon FontAwesome. Tryb lokalny korzysta z dołączonych czcionek, CDN wczytuje je z sieci CDN, a zestaw FontAwesome (Kit) korzysta z zestawów z niestandardowymi ikonami.",
                     "source_local": "Lokalny (pakiet)",
                     "source_cdn": "CDN",
                     "source_kit": "Zestaw FontAwesome",
@@ -97,9 +97,45 @@
                     },
                     "no_other_drivers": "Brak dodatkowych sterowników wyszukiwania. Zainstaluj rozszerzenie udostępniające taki sterownik, aby móc go skonfigurować.",
                     "cjk_mode_label": "Optymalizuj wyszukiwanie dla języków CJK",
-                    "cjk_mode_help": "Włącz, jeśli na forum przeważa język chiński, japoński lub koreański. Wyszukiwanie oparte na słowach nie pozwala dopasowywać fragmentów tekstu w tych językach, dlatego ta opcja włącza wyszukiwanie ciągów znaków. Na bardzo dużych forach może ono działać wolniej. Szybszym rozwiązaniem jest wtedy skonfigurowanie w bazie danych parsera wyszukiwania pełnotekstowego obsługującego te języki, np. parsera ngram w MySQL/MariaDB."
+                    "cjk_mode_help": "Włącz, jeśli na forum przeważa język chiński, japoński lub koreański. Wyszukiwanie oparte na słowach nie pozwala dopasowywać fragmentów tekstu w tych językach, dlatego ta opcja włącza wyszukiwanie ciągów znaków. Na bardzo dużych forach może ono działać wolniej. Szybszym rozwiązaniem jest wtedy skonfigurowanie w bazie danych parsera wyszukiwania pełnotekstowego obsługującego te języki, np. parsera ngram w MySQL/MariaDB.",
+                    "min_length_label": "Minimalna długość wyszukiwanej frazy",
+                    "min_length_help": "Liczba znaków, jaką musi zawierać wyszukiwana fraza, zanim zostaną wczytane wyniki. Domyślnie 3. Niższe wartości sprawdzają się w językach z krótkimi słowami, takich jak chiński, japoński czy koreański, ale dają mniej precyzyjne dopasowania. W domyślnym wyszukiwaniu MySQL/MariaDB opartym na słowach wyszukiwanie dyskusji i postów nie znajduje słów krótszych niż minimalna długość słowa ustawiona w bazie danych (domyślnie 3), chyba że włączono wyszukiwanie CJK."
                 },
-                "title": "Zaawansowane"
+                "title": "Zaawansowane",
+                "sessions": {
+                    "section_label": "Sesje",
+                    "lifetime_label": "Długość sesji (minuty)",
+                    "lifetime_help": "Jak długo sesja może pozostawać nieaktywna, zanim zostanie usunięta. Domyślnie 120 minut.",
+                    "cookie_expires_on_close_label": "Kończ sesje po zamknięciu przeglądarki",
+                    "cookie_expires_on_close_help": "Wylogowuj użytkowników po zamknięciu przeglądarki, zamiast utrzymywać ich zalogowanych do wygaśnięcia sesji. Przydatne na współdzielonych komputerach.",
+                    "duration_value_label": "Długość",
+                    "duration_unit_label": "Jednostka",
+                    "never_expires": "Nigdy nie wygasa",
+                    "enabled": "Włączone",
+                    "disabled": "Wyłączone",
+                    "units": {
+                        "seconds": "sekundy",
+                        "minutes": "minuty",
+                        "hours": "godziny",
+                        "days": "dni",
+                        "weeks": "tygodnie",
+                        "years": "lata"
+                    },
+                    "token_types": {
+                        "session": {
+                            "label": "Długość zalogowania",
+                            "help": "Jak długo użytkownik pozostaje zalogowany, jeśli przy logowaniu nie wybrał opcji zapamiętania."
+                        },
+                        "session_remember": {
+                            "label": "Długość zalogowania z opcją „Zapamiętaj mnie”",
+                            "help": "Jak długo użytkownik pozostaje zalogowany, jeśli przy logowaniu wybrał opcję zapamiętania. Dotyczy to również logowania przez inną usługę, które jest zawsze zapamiętywane."
+                        }
+                    },
+                    "config_override": {
+                        "label": "Skonfigurowano w pliku config.php",
+                        "help": "Długości sesji są ustawione w pliku config.php i nie można ich tutaj zmienić."
+                    }
+                }
             },
             "appearance": {
                 "allow_user_color_scheme_label": "Pozwól użytkownikom wybierać motyw kolorystyczny",
@@ -120,12 +156,12 @@
                 "edit_footer_button": "=> core.ref.custom_footer_title",
                 "edit_header_button": "=> core.ref.custom_header_title",
                 "email_logo_heading": "Logo w wiadomościach e-mail",
-                "email_logo_text": "Prześlij obrazek, który będzie wyświetlany u góry wiadomości e-mail. Zostanie zapisany w formacie obsługiwanym przez wszystkie programy pocztowe. Jeśli nie prześlesz osobnego obrazka, w wiadomościach będzie używana kopia logo forum. Jeśli zamiast logo wyświetla się nazwa forum, prześlij logo ponownie.",
+                "email_logo_text": "Prześlij obraz, który będzie wyświetlany u góry wiadomości e-mail. Zostanie zapisany w formacie obsługiwanym przez wszystkie programy pocztowe. Jeśli nie prześlesz osobnego obrazu, w wiadomościach będzie używana kopia logo forum. Jeśli zamiast logo wyświetla się nazwa forum, prześlij logo ponownie.",
                 "enter_hex_message": "Wpisz kod HEX koloru.",
                 "favicon_heading": "Ikona (favicon)",
-                "favicon_text": "Prześlij obrazek, który będzie wyświetlany jako ikona forum.",
+                "favicon_text": "Prześlij obraz, który będzie wyświetlany jako ikona forum.",
                 "logo_heading": "Logo",
-                "logo_text": "Prześlij obrazek, który będzie wyświetlany jako logo w miejscu nazwy forum.",
+                "logo_text": "Prześlij obraz, który będzie wyświetlany jako logo w miejscu nazwy forum.",
                 "logo_dark_mode_heading": "Logo w trybie ciemnym",
                 "logo_dark_mode_text": "Prześlij alternatywne logo, które będzie wyświetlane w trybie ciemnym.",
                 "show_theme_selector_help": "Pozwól użytkownikom zmieniać motyw kolorystyczny za pomocą przełącznika w nagłówku.",
@@ -138,7 +174,32 @@
                     "dark_mode_label": "=> core.ref.dark_mode_label",
                     "light_hc_mode_label": "=> core.ref.light_hc_mode_label",
                     "light_mode_label": "=> core.ref.light_mode_label"
-                }
+                },
+                "app_icon_background_help": "Wypełnia przezroczyste części ikony aplikacji na iPhone’ach i iPadach, obszar wokół niej na Androidzie oraz ekran powitalny.",
+                "app_icon_background_label": "Tło ikony aplikacji",
+                "app_icon_heading": "Ikona aplikacji",
+                "app_icon_preview_android_label": "Android",
+                "app_icon_preview_apple_label": "iPhone i iPad",
+                "app_icon_text": "Prześlij kwadratowy obraz o boku co najmniej 512 pikseli, który telefony będą wyświetlać po dodaniu forum do ekranu głównego. Jeśli nie prześlesz ikony (favicon), ten obraz będzie również używany jako favicon.",
+                "app_start_page_help": "Strona, na której otwiera się aplikacja uruchomiona z ekranu głównego. Android uwzględni zmianę przy najbliższej aktualizacji aplikacji przez przeglądarkę. iPhone’y i iPady nie sprawdzają tego ponownie po dodaniu aplikacji do ekranu głównego, więc tam zmiana dotyczy tylko aplikacji dodanych później.",
+                "app_start_page_label": "Strona startowa aplikacji",
+                "app_start_page_options": {
+                    "home_page": "Taka sama jak strona główna"
+                },
+                "open_as_app_help": "Telefony otwierają forum z ekranu głównego w osobnym oknie, bez paska narzędzi przeglądarki, i podczas wczytywania wyświetlają ekran powitalny: ikonę aplikacji na tle ekranu powitalnego – tak samo na iPhone’ach, iPadach i Androidzie. Wymaga ikony aplikacji.",
+                "open_as_app_label": "Otwieraj jako aplikację z ekranu głównego",
+                "sections": {
+                    "custom_code": {
+                        "description": "Dodaj własny kod HTML i CSS do każdej strony forum.",
+                        "label": "Własny kod"
+                    },
+                    "logos": {
+                        "description": "Obrazy identyfikujące Twoje forum w nagłówku, kartach przeglądarki, wiadomościach e-mail i na ekranach głównych telefonów.",
+                        "label": "Logo i ikony"
+                    }
+                },
+                "splash_screen_background_help": "Wypełnia ekran wokół ikony aplikacji – tak samo na iPhone’ach, iPadach i Androidzie. Pozostaw puste, aby użyć koloru tła ikony aplikacji.",
+                "splash_screen_background_label": "Tło ekranu powitalnego"
             },
             "basics": {
                 "all_discussions_label": "=> core.ref.all_discussions",
@@ -181,7 +242,37 @@
                 "abandoned_extensions_sync_button": "Sprawdź teraz",
                 "abandoned_extensions_sync_success": "Lista porzuconych rozszerzeń została zaktualizowana. Znaleziono pasujące zainstalowane rozszerzenia: {count}.",
                 "abandoned_extensions_sync_error": "Nie udało się pobrać listy porzuconych rozszerzeń. Spróbuj ponownie później.",
-                "abandoned_extensions_notify_admins_label": "Powiadamiaj administratorów e-mailem, gdy podczas cotygodniowego sprawdzania zostanie wykryte nowo porzucone rozszerzenie"
+                "abandoned_extensions_notify_admins_label": "Powiadamiaj administratorów e-mailem, gdy podczas cotygodniowego sprawdzania zostanie wykryte nowo porzucone rozszerzenie",
+                "forum_short_name_heading": "Krótka nazwa",
+                "forum_short_name_text": "Do 16 znaków. Używana tam, gdzie pełna nazwa forum się nie mieści: pod ikoną forum na ekranie głównym telefonu oraz gdy ktoś doda forum jako wyszukiwarkę w przeglądarce. Jeśli jej nie podasz, zostanie użyta nazwa forum, w razie potrzeby skrócona do pełnego słowa.",
+                "sections": {
+                    "extensions": {
+                        "description": "Śledź rozszerzenia, które nie są już rozwijane przez autorów.",
+                        "label": "Rozszerzenia"
+                    },
+                    "forum": {
+                        "description": "Jak Twoje forum jest nazwane i opisane dla odwiedzających i wyszukiwarek.",
+                        "label": "Forum"
+                    },
+                    "home": {
+                        "description": "Co odwiedzający widzą zaraz po wejściu.",
+                        "label": "Strona główna"
+                    },
+                    "language": {
+                        "description": "Język, w którym wyświetlane jest forum.",
+                        "label": "Język"
+                    },
+                    "members": {
+                        "description": "Jak użytkownicy są podpisywani i przedstawiani na forum.",
+                        "label": "Użytkownicy"
+                    },
+                    "urls": {
+                        "description": "Jak tworzone są linki do dyskusji i profili.",
+                        "label": "Linki"
+                    }
+                },
+                "show_post_source_label": "Pokazuj, jak dodano posty",
+                "show_post_source_text": "Dodaje niewielki dopisek „przez …” obok autora postów dodanych przez API lub połączoną aplikację oraz włącza filtr źródła w wyszukiwaniu postów."
             },
             "create_user": {
                 "email_placeholder": "=> core.ref.email",
@@ -194,10 +285,10 @@
                 "username_placeholder": "=> core.ref.username"
             },
             "announcements": {
-                "comments_label": "{count, plural, one {# komentarz} few {# komentarze} other {# komentarzy}}",
+                "comments_label": "{count, plural, one {# komentarz} few {# komentarze} many {# komentarzy} other {# komentarza}}",
                 "description": "Ostatnie wiadomości i ogłoszenia od zespołu Flarum.",
                 "empty": "Nie znaleziono ogłoszeń.",
-                "load_error": "Nie można załadować ogłoszeń. Spróbuj ponownie później.",
+                "load_error": "Nie można wczytać ogłoszeń. Spróbuj ponownie później.",
                 "about": "Najnowsze wiadomości i ogłoszenia pochodzące z oficjalnej społeczności Flarum na stronie discuss.flarum.org.",
                 "hide": "Ukryj ogłoszenia",
                 "read_more": "Czytaj więcej",
@@ -232,7 +323,7 @@
                     "title": "Czyszczenie pamięci podręcznej",
                     "working": "Trwa ponowne generowanie skompilowanych zasobów. Na większych forach może to chwilę potrwać.",
                     "cleared": "Wyczyszczono {name}",
-                    "cleared_files": "Wyczyszczono {name} ({count, plural, one {# plik} few {# pliki} other {# plików}})",
+                    "cleared_files": "Wyczyszczono {name} ({count, plural, one {# plik} few {# pliki} many {# plików} other {# pliku}})",
                     "rebuilt": "Przebudowano {bundle}",
                     "unchanged": "{bundle} – bez zmian",
                     "rewritten": "Zapisano ponownie {bundle}",
@@ -255,7 +346,8 @@
                     "headers": {
                         "scheduler-status": "Harmonogram",
                         "queue-driver": "Sterownik kolejki",
-                        "session-driver": "Sterownik sesji"
+                        "session-driver": "Sterownik sesji",
+                        "image-driver": "Sterownik obrazów"
                     },
                     "scheduler": {
                         "active": "Aktywny",
@@ -284,7 +376,7 @@
                 "suggested_by": "Sugerowane przez {extension}"
             },
             "database-driver-mismatch-warning": {
-                "detail": "W pliku <code>config.php</code> wybrano sterownik bazy danych <code>{configured}</code>, ale Flarum wykrył, że serwer bazy danych to <code>{actual}</code>.\n\nNiewłaściwy sterownik może powodować trudne do zdiagnozowania błędy. W sekcji <code>database</code> pliku <code>config.php</code> ustaw <code>'driver' => ''{actual}''</code>. Więcej informacji znajdziesz w <link>dokumentacji Flarum</link>.\n",
+                "detail": "W pliku <code>config.php</code> wybrano sterownik bazy danych <code>{configured}</code>, ale Flarum wykryło, że serwer bazy danych to <code>{actual}</code>.\n\nNiewłaściwy sterownik może powodować trudne do zdiagnozowania błędy. W sekcji <code>database</code> pliku <code>config.php</code> ustaw <code>'driver' => ''{actual}''</code>. Więcej informacji znajdziesz w <link>dokumentacji Flarum</link>.\n",
                 "label": "Niewłaściwy sterownik bazy danych"
             },
             "database-version-warning": {
@@ -316,7 +408,10 @@
                 "plural_placeholder": "Liczba mnoga (np. Moderatorzy)",
                 "singular_placeholder": "Liczba pojedyncza (np. Moderator)",
                 "submit_button": "=> core.ref.save_changes",
-                "title": "Utwórz grupę"
+                "title": "Utwórz grupę",
+                "icon_image_label": "=> core.ref.icon_image",
+                "icon_image_animated_webp_text": "=> core.ref.icon_image_animated_webp_text",
+                "icon_image_text": "=> core.ref.icon_image_text"
             },
             "edit_header": {
                 "customize_text": "=> core.ref.custom_header_text",
@@ -361,7 +456,30 @@
                 "send_test_mail_text": "Wiadomość zostanie wysłana przy użyciu powyższej konfiguracji na Twój adres e-mail, {email}.",
                 "smtp_heading": "Ustawienia SMTP",
                 "smtp_description": "Skonfiguruj połączenie SMTP. Typowe ustawienia: port 587 z TLS lub port 465 z SSL.",
-                "title": "=> core.ref.email"
+                "title": "=> core.ref.email",
+                "bounce_handling_heading": "Obsługa zwrotów",
+                "bounce_handling_text": "Gdy dostawca poczty zgłosi, że wiadomość na dany adres została trwale zwrócona lub oznaczona jako spam, Flarum może oznaczyć danego użytkownika i opcjonalnie przestać wysyłać do niego e-maile, chroniąc reputację nadawcy.",
+                "mail_mailgun_webhook_signing_key_label": "Klucz podpisywania webhooków",
+                "mail_mailgun_webhook_signing_key_help": "Klucz podpisywania webhooków HTTP z Mailguna, używany do weryfikacji przychodzących webhooków o zwrotach i zgłoszeniach spamu. Znajdziesz go w panelu Mailguna w sekcji Settings → Webhooks. Wymagany do obsługi zwrotów.",
+                "mailgun_description": "Wysyłaj e-maile przez API HTTP usługi Mailgun. Podaj domenę i klucz tajny ze swojego konta Mailgun oraz wybierz region odpowiadający Twojej domenie.",
+                "sections": {
+                    "sending": {
+                        "description": "Od kogo pochodzą e-maile z Twojego forum i jak są wysyłane.",
+                        "label": "Wysyłanie"
+                    }
+                },
+                "register_webhook_button": "Zarejestruj webhook u dostawcy",
+                "register_webhook_success": "Webhook został zarejestrowany u dostawcy poczty.",
+                "unregister_webhook_button": "Usuń webhook u dostawcy",
+                "unregister_webhook_success": "Webhook został usunięty u dostawcy poczty.",
+                "suppress_bounced_label": "Nie wysyłaj e-maili na zwracane adresy",
+                "suppress_bounced_help": "Po włączeniu tej opcji użytkownicy, których adres zwrócił wiadomość lub zgłosił ją jako spam, będą pomijani przy wysyłaniu powiadomień e-mail, dopóki nie zmienią i nie potwierdzą adresu.",
+                "webhook_password_label": "Hasło webhooka",
+                "webhook_url_label": "Adres URL webhooka",
+                "webhook_url_help": "Dodaj ten adres URL jako webhook w panelu dostawcy poczty i włącz w nim zdarzenia zwrotów oraz zgłoszeń spamu.",
+                "webhook_url_provision_help": "Przycisk „Zarejestruj webhook u dostawcy” doda ten adres URL u Twojego dostawcy poczty za Ciebie.",
+                "webhook_username_label": "Nazwa użytkownika webhooka",
+                "webhook_username_help": "Wybierz nazwę użytkownika bez dwukropków i silne hasło. Są one wymagane przez sterowniki, które uwierzytelniają webhooki nazwą użytkownika i hasłem, oraz na forach chronionych podstawowym uwierzytelnianiem HTTP. Dane logowania są dołączane do adresu URL webhooka. Po ich zmianie zarejestruj webhook ponownie lub zaktualizuj jego adres URL w panelu dostawcy."
             },
             "extension": {
                 "abandoned_no_replacement": "To rozszerzenie nie jest już rozwijane przez autora i może nie otrzymać aktualizacji.",
@@ -400,16 +518,19 @@
                     "title": "Resetowanie ustawień",
                     "title_extension": "Resetowanie ustawień {extensionTitle}"
                 },
-                "safe_mode_warning": "Tryb awaryjny jest włączony. Rozszerzenia nie są uruchamiane, dlatego ich ustawienia są niedostępne."
+                "safe_mode_warning": "Tryb awaryjny jest włączony. Rozszerzenia nie są uruchamiane, dlatego ich ustawienia są niedostępne.",
+                "general_tab": "Ogólne",
+                "no_settings_or_permissions": "To rozszerzenie nie posiada żadnych ustawień ani uprawnień.",
+                "unsaved_changes": "Niezapisane zmiany"
             },
             "header": {
                 "get_help": "Uzyskaj pomoc",
                 "log_out_button": "=> core.ref.log_out",
-                "search_placeholder": "Szukaj...",
+                "search_placeholder": "Szukaj…",
                 "search_role_label": "Wyszukiwanie"
             },
             "loading": {
-                "title": "Proszę czekać..."
+                "title": "Proszę czekać…"
             },
             "models": {
                 "discussions": "=> core.ref.discussions",
@@ -481,7 +602,8 @@
                 "view_forum_label": "Przeglądanie forum (dyskusji i użytkowników)",
                 "view_hidden_groups_label": "Przeglądanie etykiet ukrytych grup",
                 "view_last_seen_at_label": "Dostęp do daty ostatniej wizyty użytkownika",
-                "view_post_ips_label": "Przeglądanie IP użytkowników"
+                "view_post_ips_label": "Przeglądanie IP użytkowników",
+                "remove_scope_button": "=> core.ref.remove"
             },
             "permissions_controls": {
                 "allow_indefinitely_button": "Cały czas",
@@ -506,7 +628,9 @@
             },
             "upload_image": {
                 "remove_button": "=> core.ref.remove",
-                "upload_button": "Wybierz obrazek..."
+                "upload_button": "Wybierz obraz…",
+                "set_by_extension_text": "Ustawione przez {extension}, więc nie można tego tutaj zmienić.",
+                "set_in_code_text": "Ustawione w kodzie forum, więc nie można tego tutaj zmienić."
             },
             "users": {
                 "create_user_button": "Nowy użytkownik",
@@ -541,13 +665,37 @@
                         "username": {
                             "profile_link_tooltip": "Zobacz profil {username}",
                             "title": "=> core.ref.username"
+                        },
+                        "email_bounced": {
+                            "title": "Doręczanie e-maili",
+                            "bounced": "Doręczenie nieudane"
                         }
                     },
                     "invalid_column_content": "Nieprawidłowe"
                 },
                 "search_placeholder": "=> core.ref.search_users",
                 "title": "=> core.ref.users",
-                "total_users": "Wszystkich użytkowników: {count}"
+                "total_users": "Wszystkich użytkowników: {count}",
+                "filters_label": "Filtruj według:"
+            },
+            "streaming-warning": {
+                "check_again_button": "Sprawdź ponownie",
+                "detail": "Ten serwer wstrzymuje odpowiedzi, które powinny trafiać do przeglądarki na bieżąco, i wysyła je dopiero po ich zakończeniu. Postęp operacji, np. czyszczenia pamięci podręcznej, oraz odpowiedzi generowane na bieżąco pojawiają się dopiero na końcu. Wyłącz buforowanie dla tej witryny wszędzie, gdzie jest włączone: output_buffering lub zlib.output_compression w PHP, mod_deflate w Apache (lub flushpackets=on dla PHP-FPM za mod_proxy_fcgi), fastcgi_buffering lub proxy_buffering w nginx albo w serwerze proxy lub CDN przed witryną.",
+                "label": "Wstrzymywane odpowiedzi"
+            },
+            "email_bounces": {
+                "title": "Zwroty e-maili",
+                "about": "Zdarzenia zwrotów i zgłoszeń spamu przekazane przez dostawcę poczty, zliczane w każdym okresie. Obejmują zdarzenia dotyczące użytkowników, którzy już poprawili swój adres.",
+                "refresh": "Odśwież",
+                "load_error": "Nie udało się wczytać statystyk zwrotów. Spróbuj ponownie później.",
+                "period_hour": "Ostatnia godzina",
+                "period_week": "Ostatni tydzień",
+                "period_month": "Ostatni miesiąc",
+                "period_total": "Od początku",
+                "affected": "{count, plural, =0 {Brak adresów, których to obecnie dotyczy} one {# adres, którego to obecnie dotyczy} few {# adresy, których to obecnie dotyczy} many {# adresów, których to obecnie dotyczy} other {# adresu, których to obecnie dotyczy}}",
+                "recovered": "{count, plural, =0 {żaden nie został przywrócony} one {# przywrócony} few {# przywrócone} many {# przywróconych} other {# przywróconego}}",
+                "not_configured": "Obsługa zwrotów nie jest w pełni skonfigurowana, więc informacje o zwrotach nie będą odbierane. <a>Sprawdź ustawienia e-mail.</a>",
+                "view_affected": "Pokaż użytkowników, których to dotyczy"
             }
         },
         "forum": {
@@ -569,10 +717,13 @@
                 "exit_full_screen_tooltip": "Wyłącz pełny ekran",
                 "full_screen_tooltip": "Pełny ekran",
                 "minimize_tooltip": "Zminimalizuj",
-                "preview_tooltip": "Podgląd"
+                "preview_tooltip": "Podgląd",
+                "discard_button": "Porzuć",
+                "keep_writing_button": "Pisz dalej",
+                "restore_tooltip": "Przywróć"
             },
             "composer_discussion": {
-                "body_placeholder": "Napisz post...",
+                "body_placeholder": "Napisz post…",
                 "discard_confirmation": "Nie opublikowałeś swojej dyskusji. Czy chcesz ją porzucić?",
                 "submit_button": "Dodaj dyskusję",
                 "title": "=> core.ref.start_a_discussion",
@@ -611,7 +762,7 @@
                 "skip_discussion_list_pane": "Pomiń panel listy dyskusji",
                 "started_text": "{username} rozpoczął {ago}",
                 "total_replies_a11y_label": "{count, plural, one {# odpowiedź} other {# odpowiedzi}}",
-                "unread_replies_a11y_label": "{count, plural, one {# nieodczytana odpowiedź} few {# nieodczytane odpowiedzi} other {# nieodczytanych odpowiedzi}}. Oznacz {count, plural, one {nieodczytaną odpowiedź jako odczytaną} other {nieodczytane odpowiedzi jako odczytane}}."
+                "unread_replies_a11y_label": "{count, plural, one {# nieodczytana odpowiedź} few {# nieodczytane odpowiedzi} many {# nieodczytanych odpowiedzi} other {# nieodczytanej odpowiedzi}}. Oznacz {count, plural, one {nieodczytaną odpowiedź jako odczytaną} other {nieodczytane odpowiedzi jako odczytane}}."
             },
             "forgot_password": {
                 "dismiss_button": "=> core.ref.okay",
@@ -645,7 +796,10 @@
                 "refresh_tooltip": "=> core.ref.refresh",
                 "start_discussion_button": "=> core.ref.start_a_discussion",
                 "skip_to_main_content": "Przejdź do głównej treści",
-                "toggle_sidenav_dropdown_accessible_label": "Przełącz menu rozwijane z nawigacją"
+                "toggle_sidenav_dropdown_accessible_label": "Przełącz menu rozwijane z nawigacją",
+                "mark_all_as_read_button": "=> core.ref.mark_all_as_read",
+                "mark_filtered_as_read_button": "Oznacz jako odczytane",
+                "mark_filtered_as_read_confirmation": "Czy na pewno chcesz oznaczyć dyskusje pasujące do bieżących filtrów jako odczytane?"
             },
             "index_sort": {
                 "az_button": "=> core.ref.title_az",
@@ -677,12 +831,17 @@
                 "mark_as_read_tooltip": "Oznacz jako odczytane",
                 "title": "=> core.ref.notifications",
                 "toggle_dropdown_accessible_label": "Zobacz powiadomienia",
-                "tooltip": "=> core.ref.notifications"
+                "tooltip": "=> core.ref.notifications",
+                "delete_all_button": "Usuń wszystkie"
             },
             "post": {
                 "edited_text": "Edytowany",
                 "edited_tooltip": "{username} edytował {ago}",
-                "number_tooltip": "Post #{number}"
+                "number_tooltip": "Post #{number}",
+                "source_api_label": "API",
+                "source_api_tooltip": "Dodano przez API",
+                "source_app_tooltip": "Dodano przez połączoną aplikację",
+                "source_text": "przez {source}"
             },
             "post_controls": {
                 "delete_button": "=> core.ref.delete",
@@ -701,7 +860,7 @@
             "post_scrubber": {
                 "now_link": "Teraz",
                 "original_post_link": "Początek dyskusji",
-                "unread_text": "{count, plural, one {# nieodczytany} few {# nieodczytane} other {# nieodczytanych}}",
+                "unread_text": "{count, plural, one {# nieodczytany} few {# nieodczytane} many {# nieodczytanych} other {# nieodczytanego}}",
                 "viewing_text": "Post {index} z {formattedCount}"
             },
             "post_stream": {
@@ -729,11 +888,11 @@
                 "cannot_terminate_current_session": "Nie można zakończyć obecnie aktywnej sesji. Zamiast tego, wyloguj się.",
                 "created": "Utworzono",
                 "current_active_session": "Obecnie aktywna sesja",
-                "developer_tokens_heading": "Tokeny developerskie",
+                "developer_tokens_heading": "Tokeny deweloperskie",
                 "empty_text": "Wygląda na to, że nie ma tutaj nic do wyświetlenia.",
                 "global_logout": {
                     "heading": "Globalne wylogowanie",
-                    "help_text": "Czyści obecne ciasteczko sesyjne, wylogowuje wszystkie sesje, unieważnia tokeny developerskie oraz unieważnia wszystkie wiadomości do potwierdzenia adresu e-mail lub resetu hasła.",
+                    "help_text": "Czyści obecne ciasteczko sesyjne, wylogowuje wszystkie sesje, unieważnia tokeny deweloperskie oraz unieważnia wszystkie wiadomości do potwierdzenia adresu e-mail lub resetu hasła.",
                     "log_out_button": "Wyloguj"
                 },
                 "hide_access_token": "Ukryj token",
@@ -748,7 +907,7 @@
                 "revoke_access_token": "Unieważnij",
                 "revoke_access_token_confirmation": "=> core.ref.generic_confirmation_message",
                 "sessions_heading": "Aktywne sesje",
-                "session_terminated": "{count, plural, one {Zakończono jedną sesję} few {Zakończono # sesje} other {Zakończono # sesji}}.",
+                "session_terminated": "{count, plural, one {Zakończono jedną sesję} few {Zakończono # sesje} many {Zakończono # sesji} other {Zakończono # sesji}}.",
                 "session_termination_failed": "Wystąpił błąd podczas kończenia Twoich sesji.",
                 "show_access_token": "Pokaż token",
                 "terminate_all_other_sessions": "Zakończ wszystkie inne sesje",
@@ -824,6 +983,10 @@
             },
             "welcome_hero": {
                 "hide": "Ukryj baner powitalny"
+            },
+            "user_email_bounced": {
+                "alert_message": "Wiadomość wysłana na adres {email} została zwrócona lub zgłoszona jako spam. Sprawdź swój adres e-mail lub skontaktuj się z administratorem.",
+                "update_button": "Zmień adres e-mail"
             }
         },
         "lib": {
@@ -857,7 +1020,8 @@
                 "title": "=> core.ref.edit_user",
                 "username_heading": "=> core.ref.username",
                 "username_label": "=> core.ref.username",
-                "nothing_available": "Nie jesteś upoważniony, aby edytować tego użytkownika."
+                "nothing_available": "Nie jesteś upoważniony, aby edytować tego użytkownika.",
+                "clear_email_bounce_label": "Usuń oznaczenie zwrotu e-maila lub zgłoszenia spamu"
             },
             "error": {
                 "circular_dependencies_message": "Wykryto cykliczne zależności: {extensions}. Operacja została przerwana. Proszę wyłączyć jedno z rozszerzeń i spróbować ponownie.",
@@ -888,7 +1052,7 @@
                         "hint": "nazwa użytkownika lub kilka nazw oddzielonych przecinkami"
                     },
                     "created": {
-                        "key": "utworzono",
+                        "key": "utworzona",
                         "hint": "2020-12-31 lub 2020-12-31..2021-09-30"
                     },
                     "hidden": {
@@ -902,16 +1066,23 @@
                     "discussion": {
                         "key": "dyskusja",
                         "hint": "ID dyskusji"
+                    },
+                    "source": {
+                        "key": "źródło",
+                        "hint": "api lub kilka źródeł oddzielonych przecinkami"
                     }
                 },
                 "users": {
                     "email": {
-                        "key": "email",
+                        "key": "e-mail",
                         "hint": "przyklad@machine.local"
                     },
                     "group": {
                         "key": "grupa",
                         "hint": "nazwa grupy w liczbie pojedynczej lub mnogiej"
+                    },
+                    "bounced": {
+                        "key": "niedoręczalny"
                     }
                 }
             },
@@ -975,7 +1146,7 @@
                 "no_results_text": "Nie znaleziono pasujących wyników.",
                 "no_search_text": "Jeszcze niczego nie wyszukano.",
                 "options_heading": "Opcje wyszukiwania",
-                "placeholder": "Szukaj...",
+                "placeholder": "Szukaj…",
                 "preview_heading": "Podgląd wyników",
                 "search_active_button_accessible_label": "Zmień wyszukiwanie: {query}",
                 "search_clear_button_accessible_label": "Wyczyść wyszukiwanie"
@@ -1014,6 +1185,41 @@
                 "humanTimeLong": "LL",
                 "scrubber": "MMMM YYYY",
                 "userListJoinDate": "LLL"
+            },
+            "confirm_modal": {
+                "cancel_button": "Anuluj",
+                "confirm_button": "Potwierdź"
+            },
+            "icon_image_input": {
+                "remove_button": "Usuń",
+                "replace_button": "Zmień obraz",
+                "upload_button": "Prześlij obraz"
+            },
+            "icon_picker": {
+                "count_text": "{count, plural, one {# ikona} few {# ikony} many {# ikon} other {# ikony}}",
+                "families": {
+                    "brands": "Marki",
+                    "classic": "Classic",
+                    "duotone": "Duotone",
+                    "sharp": "Sharp",
+                    "sharp_duotone": "Sharp Duotone"
+                },
+                "family_label": "Rodzina ikon",
+                "forced_style_text": "Wszystkie ikony na tym forum są wyświetlane w stylu ustawionym na stronie „Zaawansowane”, więc styl wybrany tutaj nie będzie widoczny, dopóki to ustawienie jest włączone.",
+                "label": "Wybierz ikonę",
+                "more_text": "Wyświetlono {shown} z {count}. Wyszukaj, aby zawęzić listę.",
+                "no_results_text": "Brak pasujących ikon.",
+                "open_button": "Wybierz ikonę",
+                "remove_button": "Usuń ikonę",
+                "search_placeholder": "Szukaj ikon lub wpisz klasę",
+                "unreadable_text": "Nie można tutaj wyświetlić listy ikon, ponieważ style tego forum są serwowane z innej witryny, która na to nie pozwala. Zamiast tego wpisz klasę ikony, np. {example}.",
+                "use_button": "Użyj {value}",
+                "weights": {
+                    "light": "Light",
+                    "regular": "Regular",
+                    "solid": "Solid",
+                    "thin": "Thin"
+                }
             }
         },
         "views": {
@@ -1039,7 +1245,7 @@
             },
             "content": {
                 "javascript_disabled_message": "Ta strona najlepiej działa w nowoczesnych przeglądarkach z włączonym JavaScriptem.",
-                "load_error_message": "Coś poszło nie tak podczas ładowania pełnej wersji strony. Jeśli problem będzie się powtarzał, wyczyść pamięć podręczną przeglądarki i spróbuj ponownie.",
+                "load_error_message": "Coś poszło nie tak podczas wczytywania pełnej wersji strony. Jeśli problem będzie się powtarzał, wyczyść pamięć podręczną przeglądarki i spróbuj ponownie.",
                 "loading_text": "=> core.ref.loading"
             },
             "discussion": {
@@ -1058,7 +1264,15 @@
                 "not_found": "Podana strona nie istnieje.",
                 "not_found_return_link": "Wróć na {forum}",
                 "permission_denied": "Nie masz uprawnień, aby przeglądać tę stronę.",
-                "unknown": "Wystąpił błąd podczas próby załadowania tej strony."
+                "unknown": "Wystąpił błąd podczas próby wczytania tej strony.",
+                "not_found_actions_label": "Dokąd teraz",
+                "not_found_description": "Nie udało się znaleźć tej strony. Mogła zostać przeniesiona lub do jej wyświetlenia trzeba się zalogować. Oto kilka sposobów, aby wrócić.",
+                "not_found_discussions_link": "Przeglądaj wszystkie dyskusje",
+                "not_found_home_link": "Przejdź na stronę główną",
+                "not_found_search_button": "Szukaj",
+                "not_found_search_label": "Szukaj na forum",
+                "not_found_search_placeholder": "Szukaj dyskusji",
+                "not_found_title": "Nie znaleziono strony"
             },
             "index": {
                 "all_discussions_heading": "=> core.ref.all_discussions",
@@ -1096,6 +1310,10 @@
                 "confirm_message": "Czy chcesz zrezygnować z powiadomień e-mail typu „{type}” z forum {forumTitle}?",
                 "success_message": "Powiadomienia typu „{type}” z forum {forumTitle} zostały wyłączone. Jeśli zechcesz znów je otrzymywać, [zmień ustawienia]({settingsLink}).",
                 "invalid_message": "Ten link do rezygnacji z powiadomień jest nieprawidłowy lub został już użyty. Aby zmienić powiadomienia e-mail z forum {forumTitle}, [przejdź do ustawień]({settingsLink})."
+            },
+            "offline": {
+                "text": "Nie można połączyć się z {forum}. Sprawdź swoje połączenie – strona wczyta się ponownie, gdy tylko będzie dostępne.",
+                "title": "Brak połączenia"
             }
         },
         "api": {
@@ -1104,10 +1322,13 @@
                 "must_be_numeric_message": "Filtr {filter} musi być liczbą.",
                 "must_not_be_array_message": "Filtr {filter} nie może być tablicą.",
                 "must_not_be_multidimensional_array_message": "Filtr {filter} nie może być tablicą wielowymiarową."
-            }
+            },
+            "app_icon_too_small_message": "Ikona aplikacji musi mieć co najmniej {size} pikseli szerokości lub wysokości, aby wyglądała ostro na ekranach głównych.",
+            "image_set_by_code_message": "Ten obraz jest ustawiony w kodzie forum, więc nie można go tutaj zmienić.",
+            "image_set_by_theme_message": "Ten obraz jest ustawiony przez rozszerzenie {extension}, więc nie można go tutaj zmienić."
         },
         "email": {
-            "greeting": "Cześć, {displayName},",
+            "greeting": "Witaj {displayName},",
             "signoff": "Zespół {forumTitle}",
             "informational": {
                 "default_title": "Informacja",
@@ -1122,7 +1343,9 @@
                     "unsubscribe_text": "Jeśli nie chcesz już otrzymywać takich powiadomień, [wyłącz je tutaj]({unsubscribeLink}).",
                     "unsubscribe_text_plain": "Jeśli nie chcesz już otrzymywać takich powiadomień, wyłącz je tutaj: {unsubscribeLink}",
                     "settings_text": "[Zmień ustawienia powiadomień]({settingsLink}).",
-                    "settings_text_plain": "Ustawienia powiadomień możesz zmienić tutaj: {settingsLink}"
+                    "settings_text_plain": "Ustawienia powiadomień możesz zmienić tutaj: {settingsLink}",
+                    "main_text_generic": "Ta wiadomość została wysłana na adres {email}, ponieważ na forum [{forumTitle}]({forumUrl}) masz włączone powiadomienia e-mail.",
+                    "main_text_generic_plain": "Ta wiadomość została wysłana na adres {email}, ponieważ na forum {forumTitle} masz włączone powiadomienia e-mail."
                 }
             },
             "activate_account": {
@@ -1178,7 +1401,7 @@
             "light_mode_label": "Tryb jasny",
             "load_more": "Wczytaj więcej",
             "latest": "Ostatnio aktywne",
-            "loading": "Ładowanie...",
+            "loading": "Wczytywanie…",
             "log_in": "Zaloguj się",
             "log_out": "Wyloguj się",
             "mark_all_as_read": "Oznacz wszystko jako odczytane",
@@ -1188,7 +1411,7 @@
             "next_page": "Następna strona",
             "notifications": "Powiadomienia",
             "okay": "OK",
-            "oldest": "Najstarsze dyskusje",
+            "oldest": "Najstarsze",
             "password": "Hasło",
             "posts": "Posty",
             "previous_page": "Poprzednia strona",
@@ -1215,8 +1438,11 @@
             "username_or_email_placeholder": "Nazwa użytkownika lub e-mail",
             "users": "Użytkownicy",
             "view": "Zobacz",
-            "write_a_reply": "Napisz odpowiedź...",
-            "you": "Ty"
+            "write_a_reply": "Napisz odpowiedź…",
+            "you": "Ty",
+            "icon_image": "Obraz ikony",
+            "icon_image_text": "Obraz wyświetlany zamiast ikony. Ikona jest nadal używana tam, gdzie nie można wyświetlić obrazu. PNG, JPEG, GIF, WebP lub BMP; z obrazów animowanych zostaje zachowana pierwsza klatka.",
+            "icon_image_animated_webp_text": "Animowane obrazy WebP wymagają sterownika obrazów Imagick."
         },
         "group": {
             "admin": "Administrator",

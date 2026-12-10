@@ -97,9 +97,45 @@
                     },
                     "no_other_drivers": "Aucun pilote de recherche n'est encore disponible. Installez une extension de pilote de recherche pour pouvoir le configurer.",
                     "cjk_mode_label": "Optimiser la recherche pour les langues CJK",
-                    "cjk_mode_help": "Activez cette option si votre forum est principalement en chinois, en japonais ou en coréen. La recherche par mot de la base de données ne permet pas de trouver des extraits de texte CJK ; c'est pourquoi le système bascule vers une recherche par sous-chaîne qui rend cela possible. Elle est plus lente sur les forums très volumineux, où la configuration d'un analyseur de texte intégral prenant en charge les langues CJK au niveau de la base de données (tel que l'analyseur « ngram » de MySQL/MariaDB) constitue une alternative plus rapide."
+                    "cjk_mode_help": "Activez cette option si votre forum est principalement en chinois, en japonais ou en coréen. La recherche par mot de la base de données ne permet pas de trouver des extraits de texte CJK ; c'est pourquoi le système bascule vers une recherche par sous-chaîne qui rend cela possible. Elle est plus lente sur les forums très volumineux, où la configuration d'un analyseur de texte intégral prenant en charge les langues CJK au niveau de la base de données (tel que l'analyseur « ngram » de MySQL/MariaDB) constitue une alternative plus rapide.",
+                    "min_length_label": "Longueur minimale de recherche",
+                    "min_length_help": ""
                 },
-                "title": "Avancé"
+                "title": "Avancé",
+                "sessions": {
+                    "section_label": "Sessions",
+                    "lifetime_label": "Durée de la session (minutes)",
+                    "lifetime_help": "Durée pendant laquelle une session peut rester inactive avant d'être supprimée. La valeur par défaut est de 120 minutes.",
+                    "cookie_expires_on_close_label": "Mettre fin aux sessions lorsque le navigateur se ferme",
+                    "cookie_expires_on_close_help": "Déconnectez les utilisateurs lorsqu’ils ferment leur navigateur, plutôt que de les laisser connectés jusqu’à l’expiration de leur session. Utile sur les ordinateurs partagés.",
+                    "duration_value_label": "Longueur",
+                    "duration_unit_label": "Unité",
+                    "never_expires": "N’expire jamais",
+                    "enabled": "Activé",
+                    "disabled": "Désactivé",
+                    "units": {
+                        "seconds": "secondes",
+                        "minutes": "minutes",
+                        "hours": "heures",
+                        "days": "jours",
+                        "weeks": "semaines",
+                        "years": "années"
+                    },
+                    "token_types": {
+                        "session": {
+                            "label": "Durée de connexion",
+                            "help": "Combien de temps une personne reste-t-elle connectée après s'être connectée sans avoir choisi l'option « Se souvenir de moi »."
+                        },
+                        "session_remember": {
+                            "label": "Durée de « Se souvenir de moi »",
+                            "help": "Combien de temps une personne reste-t-elle connectée lorsqu'elle choisit d'être mémorisée ? Cela inclut également la connexion via un autre service, qui est toujours mémorisé."
+                        }
+                    },
+                    "config_override": {
+                        "label": "Configuré dans config.php",
+                        "help": "La durée des sessions est définie dans le fichier config.php et ne peut pas être modifiée ici."
+                    }
+                }
             },
             "appearance": {
                 "allow_user_color_scheme_label": "Permettre aux utilisateurs de choisir leur propre thème",
@@ -138,7 +174,32 @@
                     "dark_mode_label": "=> core.ref.dark_mode_label",
                     "light_hc_mode_label": "=> core.ref.light_hc_mode_label",
                     "light_mode_label": "=> core.ref.light_mode_label"
-                }
+                },
+                "app_icon_background_help": "Remplit les parties transparentes de l'icône de l'application sur iPhone et iPad, la zone qui l'entoure sur Android, ainsi que l'écran de démarrage.",
+                "app_icon_background_label": "Arrière-plan de l'icône de l'application",
+                "app_icon_heading": "Icône de l'application",
+                "app_icon_preview_android_label": "Android",
+                "app_icon_preview_apple_label": "iPhone et iPad",
+                "app_icon_text": "Transférer une image carrée d'au moins 512 pixels de large, qui s'affichera sur les téléphones lorsqu'un utilisateur ajoutera le forum à son écran d'accueil. Si vous ne transférez pas de favicon, cette image sera également utilisée comme favicon.",
+                "app_start_page_help": "La page qui s'ouvre lorsque l'on lance l'application depuis l'écran d'accueil. Sur Android, cette modification s'applique lors de la prochaine mise à jour de l'application par le navigateur. Sur les iPhone et les iPad, aucune vérification n'est effectuée une fois que l'application figure sur l'écran d'accueil ; la modification ne s'applique donc qu'aux applications ajoutées par la suite.",
+                "app_start_page_label": "Page d'accueil de l'application",
+                "app_start_page_options": {
+                    "home_page": "Identique à la page d'accueil"
+                },
+                "open_as_app_help": "Sur les téléphones, le forum s'ouvre depuis l'écran d'accueil dans une fenêtre distincte, sans la barre d'outils du navigateur, et affiche un écran de démarrage pendant le chargement : l'icône de l'application apparaît en arrière-plan de cet écran, qu'il s'agisse d'un iPhone, d'un iPad ou d'un Android. Une icône d'application est nécessaire.",
+                "open_as_app_label": "Ouvrir en tant qu'application depuis l'écran d'accueil",
+                "sections": {
+                    "custom_code": {
+                        "description": "Ajoutez votre propre code HTML et CSS à chaque page du forum.",
+                        "label": "Code personnalisé"
+                    },
+                    "logos": {
+                        "description": "Les images qui permettent d'identifier votre forum dans l'en-tête, les onglets du navigateur, les courriels et les écrans d'accueil.",
+                        "label": "Logos & Icônes"
+                    }
+                },
+                "splash_screen_background_help": "Remplit la zone autour de l'icône de l'application, de la même manière sur iPhone, iPad et Android. Laissez ce champ vide pour utiliser la couleur d'arrière-plan de l'icône de l'application.",
+                "splash_screen_background_label": "Arrière-plan de l'écran de démarrage"
             },
             "basics": {
                 "all_discussions_label": "=> core.ref.all_discussions",
@@ -181,7 +242,37 @@
                 "abandoned_extensions_sync_button": "Vérifier maintenant",
                 "abandoned_extensions_sync_success": "La liste des extensions abandonnées a été mise à jour. {count} extension(s) installée(s) correspondante(s) trouvée(s).",
                 "abandoned_extensions_sync_error": "Impossible de récupérer la liste des extensions abandonnées. Veuillez réessayer plus tard.",
-                "abandoned_extensions_notify_admins_label": "Envoyer un courriel aux administrateurs lorsqu'une extension récemment abandonnée est détectée lors de la vérification hebdomadaire"
+                "abandoned_extensions_notify_admins_label": "Envoyer un courriel aux administrateurs lorsqu'une extension récemment abandonnée est détectée lors de la vérification hebdomadaire",
+                "forum_short_name_heading": "Nom court",
+                "forum_short_name_text": "Jusqu'à 16 caractères, utilisés lorsque le titre du forum est trop long : sous l'icône du forum sur l'écran d'accueil d'un téléphone, et lorsqu'un utilisateur ajoute le forum comme moteur de recherche dans son navigateur. En l'absence de mot court, c'est le titre du forum qui est utilisé, tronqué à un mot entier s'il est trop long.",
+                "sections": {
+                    "extensions": {
+                        "description": "Gardez un œil sur les extensions qui ne sont plus maintenues par leurs auteurs.",
+                        "label": "Extensions"
+                    },
+                    "forum": {
+                        "description": "Comment votre forum est nommé et décrit aux visiteurs et aux moteurs de recherche.",
+                        "label": "Forum"
+                    },
+                    "home": {
+                        "description": "Ce que les visiteurs voient lorsqu'ils arrivent pour la première fois.",
+                        "label": "Page d'accueil"
+                    },
+                    "language": {
+                        "description": "La langue dans laquelle s'affiche votre forum.",
+                        "label": "Langue"
+                    },
+                    "members": {
+                        "description": "Comment les membres sont nommés et représentés sur le forum.",
+                        "label": "Membres"
+                    },
+                    "urls": {
+                        "description": "Comment sont rédigés les liens vers les discussions et les profils.",
+                        "label": "Liens"
+                    }
+                },
+                "show_post_source_label": "Afficher la source des messages",
+                "show_post_source_text": "Ajoute une petite mention « via… » à côté de l'auteur des messages publiés via l'API ou une application connectée, et active le filtre par source dans la recherche de messages."
             },
             "create_user": {
                 "email_placeholder": "=> core.ref.email",
@@ -255,7 +346,8 @@
                     "headers": {
                         "scheduler-status": "Planificateur",
                         "queue-driver": "Pilote de file d'attente",
-                        "session-driver": "Pilote de session"
+                        "session-driver": "Pilote de session",
+                        "image-driver": "Pilote d'image"
                     },
                     "scheduler": {
                         "active": "Actif",
@@ -316,7 +408,10 @@
                 "plural_placeholder": "Pluriel (p. ex. « Modérateurs »)",
                 "singular_placeholder": "Singulier (p. ex. « Modérateur »)",
                 "submit_button": "=> core.ref.save_changes",
-                "title": "Créer le groupe"
+                "title": "Créer le groupe",
+                "icon_image_label": "=> core.ref.icon_image",
+                "icon_image_animated_webp_text": "=> core.ref.icon_image_animated_webp_text",
+                "icon_image_text": "=> core.ref.icon_image_text"
             },
             "edit_header": {
                 "customize_text": "=> core.ref.custom_header_text",
@@ -361,7 +456,30 @@
                 "send_test_mail_text": "Cela enverra un courriel utilisant la configuration spécifiée ci-dessus à votre adresse de courriel {email}.",
                 "smtp_heading": "Paramètres SMTP",
                 "smtp_description": "Configurez les paramètres de connexion SMTP. Configurations courantes : port 587 avec TLS ou port 465 avec SSL.",
-                "title": "=> core.ref.email"
+                "title": "=> core.ref.email",
+                "bounce_handling_heading": "Gestion des rebonds",
+                "bounce_handling_text": "Lorsque votre fournisseur de messagerie signale qu'une adresse a fait l’objet d’un rejet définitif ou a été marquée comme indésirable, Flarum peut signaler l'utilisateur concerné et, si vous le souhaitez, cesser de lui envoyer des courriels, afin de protéger votre réputation d'expéditeur.",
+                "mail_mailgun_webhook_signing_key_label": "Clé de signature du Webhook",
+                "mail_mailgun_webhook_signing_key_help": "Clé de signature du webhook HTTP de Mailgun, utilisée pour vérifier les webhooks entrants relatifs aux rebonds et aux plaintes. Elle se trouve dans votre tableau de bord Mailgun, sous Paramètres → Webhooks. Elle est indispensable pour la gestion des rebonds.",
+                "mailgun_description": "Envoyez des courriels via l'API HTTP de Mailgun. Saisissez le nom de domaine et la clé secrète de votre compte Mailgun, puis sélectionnez la région correspondant à votre nom de domaine.",
+                "sections": {
+                    "sending": {
+                        "description": "D'où proviennent les courriels de votre forum et comment sont-ils envoyés.",
+                        "label": "Envoi"
+                    }
+                },
+                "register_webhook_button": "Enregistrer un webhook auprès du fournisseur",
+                "register_webhook_success": "Webhook enregistré auprès de votre fournisseur de messagerie.",
+                "unregister_webhook_button": "Retirer le webhook auprès du fournisseur",
+                "unregister_webhook_success": "Webhook supprimé de votre fournisseur de messagerie.",
+                "suppress_bounced_label": "Ne plus envoyer de courriels aux adresses en rebond",
+                "suppress_bounced_help": "Lorsque cette option est activée, les utilisateurs dont l'adresse a renvoyé un message d'erreur ou qui ont déposé une plainte pour spam ne recevront pas les courriels de notification tant qu'ils n'auront pas mis à jour et confirmé leur adresse.",
+                "webhook_password_label": "Mot de passe du Webhook",
+                "webhook_url_label": "URL du webhook",
+                "webhook_url_help": "",
+                "webhook_url_provision_help": "",
+                "webhook_username_label": "",
+                "webhook_username_help": ""
             },
             "extension": {
                 "abandoned_no_replacement": "Cette extension n'est plus maintenue par son auteur et pourrait ne plus recevoir de mises à jour.",
@@ -400,7 +518,10 @@
                     "title": "Réinitialiser les paramètres",
                     "title_extension": "Réinitialiser les paramètres de {extensionTitle}"
                 },
-                "safe_mode_warning": "Le mode sans échec est actuellement activé. Les extensions ne sont pas démarrées et leurs paramètres sont donc inaccessibles."
+                "safe_mode_warning": "Le mode sans échec est actuellement activé. Les extensions ne sont pas démarrées et leurs paramètres sont donc inaccessibles.",
+                "general_tab": "",
+                "no_settings_or_permissions": "",
+                "unsaved_changes": ""
             },
             "header": {
                 "get_help": "Obtenir de l'aide",
@@ -481,7 +602,8 @@
                 "view_forum_label": "Voir le forum (discussions et utilisateurs)",
                 "view_hidden_groups_label": "Voir les badges des groupes masqués",
                 "view_last_seen_at_label": "Toujours afficher la dernière connexion des utilisateurs",
-                "view_post_ips_label": "Voir les adresses IP des messages"
+                "view_post_ips_label": "Voir les adresses IP des messages",
+                "remove_scope_button": ""
             },
             "permissions_controls": {
                 "allow_indefinitely_button": "Indéfiniment",
@@ -506,7 +628,9 @@
             },
             "upload_image": {
                 "remove_button": "=> core.ref.remove",
-                "upload_button": "Sélectionner une image…"
+                "upload_button": "Sélectionner une image…",
+                "set_by_extension_text": "",
+                "set_in_code_text": ""
             },
             "users": {
                 "create_user_button": "Nouvel utilisateur",
@@ -541,13 +665,37 @@
                         "username": {
                             "profile_link_tooltip": "Consulter le profil de {username}",
                             "title": "=> core.ref.username"
+                        },
+                        "email_bounced": {
+                            "title": "",
+                            "bounced": ""
                         }
                     },
                     "invalid_column_content": "Invalide"
                 },
                 "search_placeholder": "=> core.ref.search_users",
                 "title": "=> core.ref.users",
-                "total_users": "Nombre total d'utilisateurs : {count}"
+                "total_users": "Nombre total d'utilisateurs : {count}",
+                "filters_label": ""
+            },
+            "streaming-warning": {
+                "check_again_button": "",
+                "detail": "",
+                "label": ""
+            },
+            "email_bounces": {
+                "title": "",
+                "about": "",
+                "refresh": "",
+                "load_error": "",
+                "period_hour": "",
+                "period_week": "",
+                "period_month": "",
+                "period_total": "",
+                "affected": "",
+                "recovered": "",
+                "not_configured": "",
+                "view_affected": ""
             }
         },
         "forum": {
@@ -569,7 +717,10 @@
                 "exit_full_screen_tooltip": "Quitter le mode plein écran",
                 "full_screen_tooltip": "Mode plein écran",
                 "minimize_tooltip": "Réduire",
-                "preview_tooltip": "Prévisualiser"
+                "preview_tooltip": "Prévisualiser",
+                "discard_button": "",
+                "keep_writing_button": "",
+                "restore_tooltip": ""
             },
             "composer_discussion": {
                 "body_placeholder": "Rédigez un message…",
@@ -645,7 +796,10 @@
                 "refresh_tooltip": "=> core.ref.refresh",
                 "start_discussion_button": "=> core.ref.start_a_discussion",
                 "skip_to_main_content": "Accéder au contenu principal",
-                "toggle_sidenav_dropdown_accessible_label": "Afficher le menu déroulant de navigation"
+                "toggle_sidenav_dropdown_accessible_label": "Afficher le menu déroulant de navigation",
+                "mark_all_as_read_button": "",
+                "mark_filtered_as_read_button": "",
+                "mark_filtered_as_read_confirmation": ""
             },
             "index_sort": {
                 "az_button": "=> core.ref.title_az",
@@ -677,12 +831,17 @@
                 "mark_as_read_tooltip": "Marquer comme lue",
                 "title": "=> core.ref.notifications",
                 "toggle_dropdown_accessible_label": "Voir les notifications",
-                "tooltip": "=> core.ref.notifications"
+                "tooltip": "=> core.ref.notifications",
+                "delete_all_button": ""
             },
             "post": {
                 "edited_text": "Modifié",
                 "edited_tooltip": "{username} a modifié ce message {ago}",
-                "number_tooltip": "Message #{number}"
+                "number_tooltip": "Message #{number}",
+                "source_api_label": "",
+                "source_api_tooltip": "",
+                "source_app_tooltip": "",
+                "source_text": ""
             },
             "post_controls": {
                 "delete_button": "=> core.ref.delete",
@@ -824,6 +983,10 @@
             },
             "welcome_hero": {
                 "hide": "Masquer le message de bienvenue"
+            },
+            "user_email_bounced": {
+                "alert_message": "",
+                "update_button": ""
             }
         },
         "lib": {
@@ -857,7 +1020,8 @@
                 "title": "=> core.ref.edit_user",
                 "username_heading": "=> core.ref.username",
                 "username_label": "=> core.ref.username",
-                "nothing_available": "Vous n'êtes pas autorisé à modifier cet utilisateur."
+                "nothing_available": "Vous n'êtes pas autorisé à modifier cet utilisateur.",
+                "clear_email_bounce_label": ""
             },
             "error": {
                 "circular_dependencies_message": "Dépendances circulaires détectées : {extensions}. Abandon de l'opération. Veuillez désactiver l'une des extensions puis réessayer.",
@@ -902,6 +1066,10 @@
                     "discussion": {
                         "key": "discussion",
                         "hint": "identifiant de la discussion"
+                    },
+                    "source": {
+                        "key": "",
+                        "hint": ""
                     }
                 },
                 "users": {
@@ -912,6 +1080,9 @@
                     "group": {
                         "key": "groupe",
                         "hint": "noms de groupe au singulier ou au pluriel"
+                    },
+                    "bounced": {
+                        "key": ""
                     }
                 }
             },
@@ -1014,6 +1185,41 @@
                 "humanTimeLong": "ll",
                 "scrubber": "MMMM YYYY",
                 "userListJoinDate": "LLL"
+            },
+            "confirm_modal": {
+                "cancel_button": "",
+                "confirm_button": ""
+            },
+            "icon_image_input": {
+                "remove_button": "",
+                "replace_button": "",
+                "upload_button": ""
+            },
+            "icon_picker": {
+                "count_text": "",
+                "families": {
+                    "brands": "",
+                    "classic": "",
+                    "duotone": "",
+                    "sharp": "",
+                    "sharp_duotone": ""
+                },
+                "family_label": "",
+                "forced_style_text": "",
+                "label": "",
+                "more_text": "",
+                "no_results_text": "",
+                "open_button": "",
+                "remove_button": "",
+                "search_placeholder": "",
+                "unreadable_text": "",
+                "use_button": "",
+                "weights": {
+                    "light": "",
+                    "regular": "",
+                    "solid": "",
+                    "thin": ""
+                }
             }
         },
         "views": {
@@ -1058,7 +1264,15 @@
                 "not_found": "La page que vous avez demandée est introuvable.",
                 "not_found_return_link": "Revenir à {forum}",
                 "permission_denied": "Vous n'avez pas l'autorisation d'accéder à cette page.",
-                "unknown": "Une erreur est survenue lors du chargement de la page."
+                "unknown": "Une erreur est survenue lors du chargement de la page.",
+                "not_found_actions_label": "",
+                "not_found_description": "",
+                "not_found_discussions_link": "",
+                "not_found_home_link": "",
+                "not_found_search_button": "",
+                "not_found_search_label": "",
+                "not_found_search_placeholder": "",
+                "not_found_title": ""
             },
             "index": {
                 "all_discussions_heading": "=> core.ref.all_discussions",
@@ -1096,6 +1310,10 @@
                 "confirm_message": "Vous avez demandé à vous désabonner des notifications par e-mail \"{type}\" de {forumTitle}.",
                 "success_message": "Vous vous êtes désabonné avec succès des notifications \"{type}\" de {forumTitle}. Si vous souhaitez les recevoir à nouveau, veuillez [mettre à jour vos paramètres]({settingsLink}).",
                 "invalid_message": "Ce lien de désabonnement n'est pas valide ou a déjà été utilisé. Pour toute modification concernant vos notifications par e-mail provenant de {forumTitle}, veuillez [vérifier vos paramètres]({settingsLink})."
+            },
+            "offline": {
+                "text": "",
+                "title": ""
             }
         },
         "api": {
@@ -1104,7 +1322,10 @@
                 "must_be_numeric_message": "Le filtre {filter} doit être numérique.",
                 "must_not_be_array_message": "Le filtre {filter} ne doit pas être un tableau.",
                 "must_not_be_multidimensional_array_message": "Le filtre {filter} ne doit pas être un tableau multidimensionnel."
-            }
+            },
+            "app_icon_too_small_message": "",
+            "image_set_by_code_message": "",
+            "image_set_by_theme_message": ""
         },
         "email": {
             "greeting": "Bonjour {displayName},",
@@ -1122,7 +1343,9 @@
                     "unsubscribe_text": "Si vous ne souhaitez plus recevoir ce type de notification, [désabonnez-vous ici]({unsubscribeLink}).",
                     "unsubscribe_text_plain": "Si vous ne souhaitez plus recevoir ce type de notification, désabonnez-vous ici : {unsubscribeLink}",
                     "settings_text": "Gérez vos paramètres de notification [ici]({settingsLink}).",
-                    "settings_text_plain": "Gérez vos paramètres de notification ici : {settingsLink}"
+                    "settings_text_plain": "Gérez vos paramètres de notification ici : {settingsLink}",
+                    "main_text_generic": "",
+                    "main_text_generic_plain": ""
                 }
             },
             "activate_account": {
@@ -1216,7 +1439,10 @@
             "users": "Utilisateurs",
             "view": "Voir",
             "write_a_reply": "Répondre…",
-            "you": "Vous"
+            "you": "Vous",
+            "icon_image": "",
+            "icon_image_text": "",
+            "icon_image_animated_webp_text": ""
         },
         "group": {
             "admin": "Administrateur",

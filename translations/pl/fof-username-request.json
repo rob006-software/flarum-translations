@@ -121,5 +121,15 @@
                 }
             }
         }
+    },
+    "core": {
+        "email": {
+            "notification": {
+                "types": {
+                    "usernameRequestApproved": "Zatwierdzone prośby o zmianę nazwy użytkownika",
+                    "usernameRequestRejected": "Odrzucone prośby o zmianę nazwy użytkownika"
+                }
+            }
+        }
     }
 }

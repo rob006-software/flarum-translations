@@ -16,59 +16,59 @@
         "forum": {
             "clubs": {
                 "nav": "",
-                "title": "",
-                "start": "",
-                "none": "",
+                "title": "Klubid",
+                "start": "Alusta klubi",
+                "none": "Ühtegi klubi pole veel.",
                 "members": "",
                 "role_host": "",
-                "role_member": ""
+                "role_member": "Oled klubis"
             },
             "club": {
-                "new_title": "",
-                "edit_title": "",
-                "name_label": "",
+                "new_title": "Alusta klubi",
+                "edit_title": "Muuda klubi",
+                "name_label": "Nimi",
                 "description_label": "",
-                "save": "",
-                "edit": "",
-                "delete": "",
+                "save": "Salvesta",
+                "edit": "Muuda",
+                "delete": "Kustuta",
                 "delete_confirm": "",
-                "join": "",
-                "leave": "",
-                "missing": "",
+                "join": "Liitu klubiga",
+                "leave": "Lahku",
+                "missing": "Seda klubi pole olemas või see kustutati.",
                 "no_picks": "",
                 "no_picks_host": "",
                 "how_to_pick": "",
                 "past": "",
-                "open_discussion": ""
+                "open_discussion": "Ava vestlus"
             },
             "controls": {
                 "make_pick": "",
-                "edit_pick": ""
+                "edit_pick": "Muuda klubi graafikut"
             },
             "pick": {
                 "title": "",
                 "edit_title": "",
                 "no_clubs": "",
-                "club_label": "",
-                "month_label": "",
-                "schedule_label": "",
+                "club_label": "Klubi",
+                "month_label": "Kuu",
+                "schedule_label": "Graafik",
                 "schedule_help": "",
                 "split_into": "",
-                "parts_label": "",
+                "parts_label": "Sektsioonide osa",
                 "split_button": "",
                 "default_part": "",
                 "default_week": "",
                 "section_label": "",
-                "section_placeholder": "",
+                "section_placeholder": "nt. peatõkid 1-5",
                 "due_label": "",
                 "remove_section": "",
-                "add_section": "",
+                "add_section": "Lisa sektsioon",
                 "create": "",
-                "save": ""
+                "save": "Salvesta graafik"
             },
             "panel": {
                 "pick_for": "",
-                "your_progress": "",
+                "your_progress": "Sinu edenemine",
                 "done_of": "",
                 "due": "",
                 "mark": "",
@@ -79,11 +79,11 @@
                 "member_progress": ""
             },
             "section": {
-                "name": "",
-                "number": ""
+                "name": "{number}. {label}",
+                "number": "Sektsioon {number}"
             },
             "composer": {
-                "about": "",
+                "about": "Info",
                 "general": ""
             },
             "spoiler": {

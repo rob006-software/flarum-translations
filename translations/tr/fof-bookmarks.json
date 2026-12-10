@@ -2,9 +2,14 @@
     "fof-bookmarks": {
         "admin": {
             "settings": {
+                "discussion_bookmarks": "",
+                "discussion_bookmarks_help": "",
+                "post_bookmarks": "",
+                "post_bookmarks_help": "",
                 "independent_button": "Tartışma yer imi denetimini kenar çubuğunda göster",
                 "independent_button_help": "Kapalı olduğunda, denetim bunun yerine tartışma açılır menüsünde görünür.",
                 "post_button_position": "Gönderi yer imi düğmesi konumu",
+                "post_button_position_help": "",
                 "post_button_position_header": "Gönderinin üstünde (başlık)",
                 "post_button_position_actions": "Gönderinin altında (hızlı eylemler)",
                 "post_button_position_menu": "Gönderi menüsünde (3 nokta)",
@@ -36,7 +41,9 @@
                 "title": "Yer imleri",
                 "hero": {
                     "title": "",
-                    "subtitle": ""
+                    "subtitle": "",
+                    "subtitle_discussions": "",
+                    "subtitle_posts": ""
                 },
                 "tab": {
                     "discussions": "Tartışmalar",

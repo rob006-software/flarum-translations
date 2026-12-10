@@ -9,8 +9,8 @@
                 "max_edge_help": ""
             },
             "permissions": {
-                "enter": "",
-                "vote": "",
+                "enter": "Sisesta foto võistluseid",
+                "vote": "Hääleta fotovõistlusel",
                 "manage": ""
             },
             "badges": {
@@ -33,7 +33,7 @@
             "block": {
                 "closed": "",
                 "guest": "",
-                "permission": "",
+                "permission": "Sul pole selle tegemiseks õiguseid.",
                 "groups": "",
                 "judge": "",
                 "judges_only": "",
@@ -49,7 +49,7 @@
                 "duplicate": ""
             },
             "vote": {
-                "not_running": "",
+                "not_running": "See foto pole võistlusel.",
                 "own": "",
                 "limit": ""
             },
@@ -57,8 +57,8 @@
                 "range": ""
             },
             "contest": {
-                "required": "",
-                "invalid": "",
+                "required": "See on nõutud.",
+                "invalid": "See väärtus pole korrektne.",
                 "after_opens": "",
                 "after_submissions": "",
                 "too_long": "",
@@ -71,10 +71,10 @@
         },
         "lib": {
             "place": {
-                "1": "",
-                "2": "",
-                "3": "",
-                "4": ""
+                "1": "1.",
+                "2": "2.",
+                "3": "3.",
+                "4": "{n}."
             }
         },
         "email": {
@@ -85,23 +85,23 @@
             }
         },
         "forum": {
-            "nav": "",
+            "nav": "Fotovõistlused",
             "phase": {
-                "upcoming": "",
+                "upcoming": "Avatakse varsti",
                 "submissions": "",
-                "voting": "",
-                "closed": ""
+                "voting": "Hääletamine",
+                "closed": "Otsustatud"
             },
             "controls": {
                 "start": "",
-                "edit": ""
+                "edit": "Muuda fotovõistlust"
             },
             "composer": {
-                "add": "",
+                "add": "Fotovõistlus",
                 "edit": ""
             },
             "notifications": {
-                "placed": "",
+                "placed": "Sinu foto sai {place} koha!",
                 "results": "",
                 "voting_open": ""
             },
@@ -111,37 +111,37 @@
                 "notify_results": ""
             },
             "panel": {
-                "label": "",
-                "rules": "",
+                "label": "Fotovõistlus",
+                "rules": "Reeglid",
                 "judged_by": "",
-                "opens": "",
+                "opens": "Avatakse {when}",
                 "submissions_close": "",
                 "voting_closes": "",
                 "closed": "",
                 "photos": "",
-                "submit": "",
-                "edit": "",
+                "submit": "Sisesta foto",
+                "edit": "Muuda võistlust",
                 "review_votes": "",
-                "winners": "",
+                "winners": "Võitjad",
                 "by": "",
                 "votes": "",
                 "score": "",
-                "slideshow": "",
-                "in_gallery": "",
-                "more": "",
-                "empty": "",
-                "empty_mine": "",
+                "slideshow": "Slaidiseanss",
+                "in_gallery": "Vaata seda galeriis",
+                "more": "Laadi rohkem",
+                "empty": "Fotosid pole veel.",
+                "empty_mine": "Sa pole fotot sisestanud.",
                 "empty_pending": "",
                 "view": {
-                    "all": "",
+                    "all": "Galerii",
                     "mine": "",
                     "pending": ""
                 },
                 "sort": {
-                    "label": "",
+                    "label": "Järjekord",
                     "top": "",
                     "shuffle": "",
-                    "newest": ""
+                    "newest": "Uusimad"
                 },
                 "you": {
                     "entries_left": "",
@@ -154,13 +154,13 @@
             },
             "block": {
                 "kind_enter": "",
-                "kind_vote": "",
+                "kind_vote": "hääleta",
                 "guest": "",
                 "permission": "",
                 "groups": "",
                 "judge": "",
-                "judges_only": "",
-                "not_voting": "",
+                "judges_only": "Selle võistluse tulemuse otsustavad kohtunikud.",
+                "not_voting": "Hääletamine pole avatud.",
                 "too_new": "",
                 "too_few_posts": "",
                 "closed": ""
@@ -169,61 +169,61 @@
                 "vote": "",
                 "unvote": "",
                 "out_of_votes": "",
-                "my_score": "",
+                "my_score": "{score} / 10",
                 "status": {
-                    "pending": "",
-                    "disqualified": "",
-                    "approved": ""
+                    "pending": "Ootab heakskiitu",
+                    "disqualified": "Diskvalifitseeritud",
+                    "approved": "Heakskiidetud"
                 }
             },
             "lightbox": {
-                "previous": "",
-                "next": "",
-                "play": "",
-                "pause": "",
-                "info": "",
-                "fullscreen": "",
-                "close": "",
+                "previous": "Eelmine foto",
+                "next": "Järgmine foto",
+                "play": "Esita slaidiseanss",
+                "pause": "Peata slaidiseanss",
+                "info": "Näita üksikasju",
+                "fullscreen": "Täisekraan",
+                "close": "Sulge",
                 "anonymous": "",
-                "your_score": "",
+                "your_score": "Sinu punktid",
                 "voted_by": "",
                 "discuss": "",
-                "approve": "",
-                "disqualify": "",
+                "approve": "Kiida heaks",
+                "disqualify": "Diskvalifitseeri",
                 "reinstate": "",
-                "delete": "",
+                "delete": "Kustuta",
                 "delete_confirm": "",
-                "edit": "",
-                "save": "",
-                "cancel": "",
+                "edit": "Muuda pealkirja",
+                "save": "Salvesta",
+                "cancel": "Loobu",
                 "withdraw": "",
                 "withdraw_confirm": ""
             },
             "submit": {
-                "title": "",
+                "title": "Sisesta võti",
                 "choose": "",
                 "type": "",
                 "too_big": "",
-                "photo_title": "",
+                "photo_title": "Pealkiri",
                 "caption": "",
                 "privacy": "",
-                "send": "",
+                "send": "Sisesta foto",
                 "done": "",
                 "pending": ""
             },
             "editor": {
-                "title_new": "",
-                "title_edit": "",
-                "schedule": "",
+                "title_new": "Alusta fotovõistlust",
+                "title_edit": "Muuda fotovõistlust",
+                "schedule": "Graafik",
                 "opens_at": "",
                 "opens_at_help": "",
                 "submissions_close_at": "",
-                "voting_close_at": "",
-                "rules": "",
+                "voting_close_at": "Hääletamine lõpetatakse",
+                "rules": "Teemad ja reeglid",
                 "rules_placeholder": "",
                 "entering": "",
-                "entries_per_member": "",
-                "who_enters": "",
+                "entries_per_member": "Fotosid liikme kohta",
+                "who_enters": "Kes saab siseneda",
                 "who_votes": "",
                 "groups_help": "",
                 "moderate_entries": "",
@@ -231,8 +231,8 @@
                 "scoring_votes": "",
                 "scoring_judges": "",
                 "scoring_locked": "",
-                "judges": "",
-                "judges_placeholder": "",
+                "judges": "Kohtunikud",
+                "judges_placeholder": "komadega eraldatud kasutajanimed",
                 "judges_help": "",
                 "votes_per_member": "",
                 "voter_min_days": "",
@@ -242,12 +242,12 @@
                 "hide_entrants": "",
                 "winners_count": "",
                 "atrium_album": "",
-                "atrium_none": "",
+                "atrium_none": "Ära avalda",
                 "atrium_help": "",
-                "save": "",
-                "use": "",
-                "remove_draft": "",
-                "delete": "",
+                "save": "Salvesta võistlus",
+                "use": "Kasuta neid seadeid",
+                "remove_draft": "Pole võistlus",
+                "delete": "Kustuta võistlus",
                 "delete_confirm": ""
             },
             "integrity": {
@@ -256,20 +256,20 @@
                 "help": "",
                 "none": "",
                 "void": "",
-                "restore": "",
+                "restore": "Taasta",
                 "void_all": "",
                 "reason": {
                     "same_network": "",
                     "shared_network": "",
                     "new_account": "",
-                    "no_posts": "",
+                    "no_posts": "Pole kunagi postitatud",
                     "mutual": ""
                 }
             },
             "contests": {
-                "title": "",
+                "title": "Fotovõistlused",
                 "active": "",
-                "past": "",
+                "past": "Otsustatud",
                 "empty_active": "",
                 "empty_past": ""
             }

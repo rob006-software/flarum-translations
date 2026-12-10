@@ -810,6 +810,7 @@ Missing extension? Read [this](https://github.com/rob006-software/flarum-transla
 
 | Extension ID | Package name |
 | --- | --- |
+| [`flarum-ai`](https://weblate.rob006.net/projects/flarum2/flarum-ai) | [`flarum/ai`](https://github.com/flarum/ai) |
 | [`flarum-akismet`](https://weblate.rob006.net/projects/flarum2/flarum-akismet) | [`flarum/akismet`](https://github.com/flarum/akismet) |
 | [`flarum-approval`](https://weblate.rob006.net/projects/flarum2/flarum-approval) | [`flarum/approval`](https://github.com/flarum/approval) |
 | [`flarum-audit`](https://weblate.rob006.net/projects/flarum2/flarum-audit) | [`flarum/audit`](https://github.com/flarum/audit) |
@@ -822,9 +823,11 @@ Missing extension? Read [this](https://github.com/rob006-software/flarum-transla
 | [`flarum-likes`](https://weblate.rob006.net/projects/flarum2/flarum-likes) | [`flarum/likes`](https://github.com/flarum/likes) |
 | [`flarum-lock`](https://weblate.rob006.net/projects/flarum2/flarum-lock) | [`flarum/lock`](https://github.com/flarum/lock) |
 | [`flarum-markdown`](https://weblate.rob006.net/projects/flarum2/flarum-markdown) | [`flarum/markdown`](https://github.com/flarum/markdown) |
+| [`flarum-mcp`](https://weblate.rob006.net/projects/flarum2/flarum-mcp) | [`flarum/mcp`](https://github.com/flarum/mcp) |
 | [`flarum-mentions`](https://weblate.rob006.net/projects/flarum2/flarum-mentions) | [`flarum/mentions`](https://github.com/flarum/mentions) |
 | [`flarum-messages`](https://weblate.rob006.net/projects/flarum2/flarum-messages) | [`flarum/messages`](https://github.com/flarum/messages) |
 | [`flarum-nicknames`](https://weblate.rob006.net/projects/flarum2/flarum-nicknames) | [`flarum/nicknames`](https://github.com/flarum/nicknames) |
+| [`flarum-oauth-provider`](https://weblate.rob006.net/projects/flarum2/flarum-oauth-provider) | [`flarum/oauth-provider`](https://github.com/flarum/oauth-provider) |
 | [`flarum-pusher`](https://weblate.rob006.net/projects/flarum2/flarum-pusher) | [`flarum/pusher`](https://github.com/flarum/pusher) |
 | [`flarum-realtime`](https://weblate.rob006.net/projects/flarum2/flarum-realtime) | [`flarum/realtime`](https://github.com/flarum/realtime) |
 | [`flarum-statistics`](https://weblate.rob006.net/projects/flarum2/flarum-statistics) | [`flarum/statistics`](https://github.com/flarum/statistics) |
@@ -939,6 +942,7 @@ Missing extension? Read [this](https://github.com/rob006-software/flarum-transla
 | [`acpl-lscache`](https://weblate.rob006.net/projects/flarum2/acpl-lscache) | [`acpl/flarum-lscache`](https://github.com/android-com-pl/flarum-lscache) |
 | [`acpl-mobile-tab`](https://weblate.rob006.net/projects/flarum2/acpl-mobile-tab) | [`acpl/mobile-tab`](https://github.com/android-com-pl/mobile-tab) |
 | [`acpl-my-tags`](https://weblate.rob006.net/projects/flarum2/acpl-my-tags) | [`acpl/my-tags`](https://github.com/android-com-pl/my-tags) |
+| [`andrexdd-read-time`](https://weblate.rob006.net/projects/flarum2/andrexdd-read-time) | [`andrexdd/read-time`](https://github.com/andrexdd/flarum-read-time) |
 | [`anto0102-mailguard`](https://weblate.rob006.net/projects/flarum2/anto0102-mailguard) | [`anto0102/mailguard`](https://github.com/anto0102/MailGuard) |
 | [`antoinefr-money`](https://weblate.rob006.net/projects/flarum2/antoinefr-money) | [`antoinefr/flarum-ext-money`](https://github.com/AntoineFr/flarum-ext-money) |
 | [`asyntai-chatbot`](https://weblate.rob006.net/projects/flarum2/asyntai-chatbot) | [`asyntai/flarum-chatbot`](https://github.com/asyntai/flarum-chatbot) |
@@ -949,8 +953,10 @@ Missing extension? Read [this](https://github.com/rob006-software/flarum-transla
 | [`cengizkemec-passkeys`](https://weblate.rob006.net/projects/flarum2/cengizkemec-passkeys) | [`cengizkemec/passkeys`](https://github.com/cengizkemec/flarum-passkeys) |
 | [`cengizkemec-support-tickets`](https://weblate.rob006.net/projects/flarum2/cengizkemec-support-tickets) | [`cengizkemec/support-tickets`](https://github.com/cengizkemec/flarum-support-tickets) |
 | [`clarkwinkelmann-likes-received`](https://weblate.rob006.net/projects/flarum2/clarkwinkelmann-likes-received) | [`clarkwinkelmann/flarum-ext-likes-received`](https://github.com/clarkwinkelmann/flarum-ext-likes-received) |
+| [`clarkwinkelmann-popular-discussion-badge`](https://weblate.rob006.net/projects/flarum2/clarkwinkelmann-popular-discussion-badge) | [`clarkwinkelmann/flarum-ext-popular-discussion-badge`](https://github.com/clarkwinkelmann/flarum-ext-popular-discussion-badge) |
 | [`clarkwinkelmann-prominent-post-numbers`](https://weblate.rob006.net/projects/flarum2/clarkwinkelmann-prominent-post-numbers) | [`clarkwinkelmann/flarum-ext-prominent-post-numbers`](https://github.com/clarkwinkelmann/flarum-ext-prominent-post-numbers) |
 | [`clarkwinkelmann-selective-mediaembed`](https://weblate.rob006.net/projects/flarum2/clarkwinkelmann-selective-mediaembed) | [`clarkwinkelmann/flarum-ext-selective-mediaembed`](https://github.com/clarkwinkelmann/flarum-ext-selective-mediaembed) |
+| [`clarkwinkelmann-who-read`](https://weblate.rob006.net/projects/flarum2/clarkwinkelmann-who-read) | [`clarkwinkelmann/flarum-ext-who-read`](https://github.com/clarkwinkelmann/flarum-ext-who-read) |
 | [`dashzeveg-ads-manager`](https://weblate.rob006.net/projects/flarum2/dashzeveg-ads-manager) | [`dashzeveg/flarum-ads-manager`](https://github.com/dashzeveg/flarum-ads-manager) |
 | [`dashzeveg-custom-head`](https://weblate.rob006.net/projects/flarum2/dashzeveg-custom-head) | [`dashzeveg/flarum-custom-head`](https://github.com/dashzeveg/flarum-custom-head) |
 | [`datitisev-post-galleries`](https://weblate.rob006.net/projects/flarum2/datitisev-post-galleries) | [`datitisev/flarum-post-galleries`](https://github.com/dsevillamartin/flarum-post-galleries) |
@@ -985,8 +991,11 @@ Missing extension? Read [this](https://github.com/rob006-software/flarum-transla
 | [`ekumanov-new-posts-notice`](https://weblate.rob006.net/projects/flarum2/ekumanov-new-posts-notice) | [`ekumanov/flarum-ext-new-posts-notice`](https://github.com/ekumanov/flarum-ext-new-posts-notice) |
 | [`ekumanov-post-search`](https://weblate.rob006.net/projects/flarum2/ekumanov-post-search) | [`ekumanov/flarum-ext-post-search`](https://github.com/ekumanov/flarum-ext-post-search) |
 | [`el-choco-admin-console`](https://weblate.rob006.net/projects/flarum2/el-choco-admin-console) | [`el-choco/admin-console`](https://github.com/el-choco/flarum-admin-console) |
+| [`el-choco-editorial`](https://weblate.rob006.net/projects/flarum2/el-choco-editorial) | [`el-choco/editorial`](https://github.com/el-choco/editorial) |
+| [`el-choco-error-analyzer`](https://weblate.rob006.net/projects/flarum2/el-choco-error-analyzer) | [`el-choco/error-analyzer`](https://github.com/el-choco/error-analyzer) |
 | [`ernestdefoe-answers`](https://weblate.rob006.net/projects/flarum2/ernestdefoe-answers) | [`ernestdefoe/answers`](https://github.com/ernestdefoe/answers) |
 | [`ernestdefoe-anthology`](https://weblate.rob006.net/projects/flarum2/ernestdefoe-anthology) | [`ernestdefoe/anthology`](https://github.com/ernestdefoe/anthology) |
+| [`ernestdefoe-astrolabe`](https://weblate.rob006.net/projects/flarum2/ernestdefoe-astrolabe) | [`ernestdefoe/astrolabe`](https://github.com/ernestdefoe/astrolabe) |
 | [`ernestdefoe-aurora`](https://weblate.rob006.net/projects/flarum2/ernestdefoe-aurora) | [`ernestdefoe/aurora`](https://github.com/ernestdefoe/aurora) |
 | [`ernestdefoe-backdrop`](https://weblate.rob006.net/projects/flarum2/ernestdefoe-backdrop) | [`ernestdefoe/backdrop`](https://github.com/ernestdefoe/backdrop) |
 | [`ernestdefoe-bingo`](https://weblate.rob006.net/projects/flarum2/ernestdefoe-bingo) | [`ernestdefoe/bingo`](https://github.com/ernestdefoe/bingo) |
@@ -996,10 +1005,12 @@ Missing extension? Read [this](https://github.com/rob006-software/flarum-transla
 | [`ernestdefoe-buzz`](https://weblate.rob006.net/projects/flarum2/ernestdefoe-buzz) | [`ernestdefoe/buzz`](https://github.com/ernestdefoe/buzz) |
 | [`ernestdefoe-cadence`](https://weblate.rob006.net/projects/flarum2/ernestdefoe-cadence) | [`ernestdefoe/cadence`](https://github.com/ernestdefoe/cadence) |
 | [`ernestdefoe-calendar`](https://weblate.rob006.net/projects/flarum2/ernestdefoe-calendar) | [`ernestdefoe/calendar`](https://github.com/ernestdefoe/calendar) |
+| [`ernestdefoe-callboard`](https://weblate.rob006.net/projects/flarum2/ernestdefoe-callboard) | [`ernestdefoe/callboard`](https://github.com/ernestdefoe/callboard) |
 | [`ernestdefoe-cascade`](https://weblate.rob006.net/projects/flarum2/ernestdefoe-cascade) | [`ernestdefoe/cascade`](https://github.com/ernestdefoe/cascade) |
 | [`ernestdefoe-chronicle`](https://weblate.rob006.net/projects/flarum2/ernestdefoe-chronicle) | [`ernestdefoe/chronicle`](https://github.com/ernestdefoe/chronicle) |
 | [`ernestdefoe-club`](https://weblate.rob006.net/projects/flarum2/ernestdefoe-club) | [`ernestdefoe/club`](https://github.com/ernestdefoe/club) |
 | [`ernestdefoe-community-goals`](https://weblate.rob006.net/projects/flarum2/ernestdefoe-community-goals) | [`ernestdefoe/community-goals`](https://github.com/ernestdefoe/community-goals) |
+| [`ernestdefoe-community-reviews`](https://weblate.rob006.net/projects/flarum2/ernestdefoe-community-reviews) | [`ernestdefoe/community-reviews`](https://github.com/ernestdefoe/community-reviews) |
 | [`ernestdefoe-concourse`](https://weblate.rob006.net/projects/flarum2/ernestdefoe-concourse) | [`ernestdefoe/concourse`](https://github.com/ernestdefoe/concourse) |
 | [`ernestdefoe-connect`](https://weblate.rob006.net/projects/flarum2/ernestdefoe-connect) | [`ernestdefoe/connect`](https://github.com/ernestdefoe/connect) |
 | [`ernestdefoe-corkboard`](https://weblate.rob006.net/projects/flarum2/ernestdefoe-corkboard) | [`ernestdefoe/corkboard`](https://github.com/ernestdefoe/corkboard) |
@@ -1012,6 +1023,7 @@ Missing extension? Read [this](https://github.com/rob006-software/flarum-transla
 | [`ernestdefoe-discussion-participants`](https://weblate.rob006.net/projects/flarum2/ernestdefoe-discussion-participants) | [`ernestdefoe/discussion-participants`](https://github.com/ernestdefoe/discussion-participants) |
 | [`ernestdefoe-docket`](https://weblate.rob006.net/projects/flarum2/ernestdefoe-docket) | [`ernestdefoe/docket`](https://github.com/ernestdefoe/docket) |
 | [`ernestdefoe-dossier`](https://weblate.rob006.net/projects/flarum2/ernestdefoe-dossier) | [`ernestdefoe/dossier`](https://github.com/ernestdefoe/dossier) |
+| [`ernestdefoe-duskline`](https://weblate.rob006.net/projects/flarum2/ernestdefoe-duskline) | [`ernestdefoe/duskline`](https://github.com/ernestdefoe/duskline) |
 | [`ernestdefoe-earshot`](https://weblate.rob006.net/projects/flarum2/ernestdefoe-earshot) | [`ernestdefoe/earshot`](https://github.com/ernestdefoe/earshot) |
 | [`ernestdefoe-fanfare`](https://weblate.rob006.net/projects/flarum2/ernestdefoe-fanfare) | [`ernestdefoe/fanfare`](https://github.com/ernestdefoe/fanfare) |
 | [`ernestdefoe-federation`](https://weblate.rob006.net/projects/flarum2/ernestdefoe-federation) | [`ernestdefoe/federation`](https://github.com/ernestdefoe/federation) |
@@ -1047,6 +1059,7 @@ Missing extension? Read [this](https://github.com/rob006-software/flarum-transla
 | [`ernestdefoe-ladder`](https://weblate.rob006.net/projects/flarum2/ernestdefoe-ladder) | [`ernestdefoe/ladder`](https://github.com/ernestdefoe/ladder) |
 | [`ernestdefoe-latest-replies`](https://weblate.rob006.net/projects/flarum2/ernestdefoe-latest-replies) | [`ernestdefoe/latest-replies`](https://github.com/ernestdefoe/latest-replies) |
 | [`ernestdefoe-lectern`](https://weblate.rob006.net/projects/flarum2/ernestdefoe-lectern) | [`ernestdefoe/lectern`](https://github.com/ernestdefoe/lectern) |
+| [`ernestdefoe-livery`](https://weblate.rob006.net/projects/flarum2/ernestdefoe-livery) | [`ernestdefoe/livery`](https://github.com/ernestdefoe/livery) |
 | [`ernestdefoe-lobby`](https://weblate.rob006.net/projects/flarum2/ernestdefoe-lobby) | [`ernestdefoe/lobby`](https://github.com/ernestdefoe/lobby) |
 | [`ernestdefoe-logo-manager`](https://weblate.rob006.net/projects/flarum2/ernestdefoe-logo-manager) | [`ernestdefoe/logo-manager`](https://github.com/ernestdefoe/logo-manager) |
 | [`ernestdefoe-longshot`](https://weblate.rob006.net/projects/flarum2/ernestdefoe-longshot) | [`ernestdefoe/longshot`](https://github.com/ernestdefoe/longshot) |
@@ -1055,6 +1068,7 @@ Missing extension? Read [this](https://github.com/rob006-software/flarum-transla
 | [`ernestdefoe-marginalia`](https://weblate.rob006.net/projects/flarum2/ernestdefoe-marginalia) | [`ernestdefoe/marginalia`](https://github.com/ernestdefoe/marginalia) |
 | [`ernestdefoe-marquee`](https://weblate.rob006.net/projects/flarum2/ernestdefoe-marquee) | [`ernestdefoe/marquee`](https://github.com/ernestdefoe/marquee) |
 | [`ernestdefoe-masthead`](https://weblate.rob006.net/projects/flarum2/ernestdefoe-masthead) | [`ernestdefoe/masthead`](https://github.com/ernestdefoe/masthead) |
+| [`ernestdefoe-mayfly`](https://weblate.rob006.net/projects/flarum2/ernestdefoe-mayfly) | [`ernestdefoe/mayfly`](https://github.com/ernestdefoe/mayfly) |
 | [`ernestdefoe-member-desk`](https://weblate.rob006.net/projects/flarum2/ernestdefoe-member-desk) | [`ernestdefoe/member-desk`](https://github.com/ernestdefoe/member-desk) |
 | [`ernestdefoe-member-map`](https://weblate.rob006.net/projects/flarum2/ernestdefoe-member-map) | [`ernestdefoe/member-map`](https://github.com/ernestdefoe/member-map) |
 | [`ernestdefoe-menu-control`](https://weblate.rob006.net/projects/flarum2/ernestdefoe-menu-control) | [`ernestdefoe/menu-control`](https://github.com/ernestdefoe/menu-control) |
@@ -1069,6 +1083,7 @@ Missing extension? Read [this](https://github.com/rob006-software/flarum-transla
 | [`ernestdefoe-parley`](https://weblate.rob006.net/projects/flarum2/ernestdefoe-parley) | [`ernestdefoe/parley`](https://github.com/ernestdefoe/parley) |
 | [`ernestdefoe-phrasebook`](https://weblate.rob006.net/projects/flarum2/ernestdefoe-phrasebook) | [`ernestdefoe/phrasebook`](https://github.com/ernestdefoe/phrasebook) |
 | [`ernestdefoe-pigeonhole`](https://weblate.rob006.net/projects/flarum2/ernestdefoe-pigeonhole) | [`ernestdefoe/pigeonhole`](https://github.com/ernestdefoe/pigeonhole) |
+| [`ernestdefoe-postcards`](https://weblate.rob006.net/projects/flarum2/ernestdefoe-postcards) | [`ernestdefoe/postcards`](https://github.com/ernestdefoe/postcards) |
 | [`ernestdefoe-predictions`](https://weblate.rob006.net/projects/flarum2/ernestdefoe-predictions) | [`ernestdefoe/predictions`](https://github.com/ernestdefoe/predictions) |
 | [`ernestdefoe-projects`](https://weblate.rob006.net/projects/flarum2/ernestdefoe-projects) | [`ernestdefoe/projects`](https://github.com/ernestdefoe/projects) |
 | [`ernestdefoe-question-of-the-day`](https://weblate.rob006.net/projects/flarum2/ernestdefoe-question-of-the-day) | [`ernestdefoe/question-of-the-day`](https://github.com/ernestdefoe/question-of-the-day) |
@@ -1091,17 +1106,20 @@ Missing extension? Read [this](https://github.com/rob006-software/flarum-transla
 | [`ernestdefoe-shelf`](https://weblate.rob006.net/projects/flarum2/ernestdefoe-shelf) | [`ernestdefoe/shelf`](https://github.com/ernestdefoe/shelf) |
 | [`ernestdefoe-shutter`](https://weblate.rob006.net/projects/flarum2/ernestdefoe-shutter) | [`ernestdefoe/shutter`](https://github.com/ernestdefoe/shutter) |
 | [`ernestdefoe-since`](https://weblate.rob006.net/projects/flarum2/ernestdefoe-since) | [`ernestdefoe/since`](https://github.com/ernestdefoe/since) |
+| [`ernestdefoe-skylight`](https://weblate.rob006.net/projects/flarum2/ernestdefoe-skylight) | [`ernestdefoe/skylight`](https://github.com/ernestdefoe/skylight) |
 | [`ernestdefoe-slow-mail`](https://weblate.rob006.net/projects/flarum2/ernestdefoe-slow-mail) | [`ernestdefoe/slow-mail`](https://github.com/ernestdefoe/slow-mail) |
 | [`ernestdefoe-social-groups`](https://weblate.rob006.net/projects/flarum2/ernestdefoe-social-groups) | [`ernestdefoe/social-groups`](https://github.com/ernestdefoe/social-groups) |
 | [`ernestdefoe-sonic`](https://weblate.rob006.net/projects/flarum2/ernestdefoe-sonic) | [`ernestdefoe/sonic`](https://github.com/ernestdefoe/sonic) |
 | [`ernestdefoe-spoiler-shield`](https://weblate.rob006.net/projects/flarum2/ernestdefoe-spoiler-shield) | [`ernestdefoe/spoiler-shield`](https://github.com/ernestdefoe/spoiler-shield) |
 | [`ernestdefoe-stances`](https://weblate.rob006.net/projects/flarum2/ernestdefoe-stances) | [`ernestdefoe/stances`](https://github.com/ernestdefoe/stances) |
+| [`ernestdefoe-stepwise`](https://weblate.rob006.net/projects/flarum2/ernestdefoe-stepwise) | [`ernestdefoe/stepwise`](https://github.com/ernestdefoe/stepwise) |
 | [`ernestdefoe-steward`](https://weblate.rob006.net/projects/flarum2/ernestdefoe-steward) | [`ernestdefoe/steward`](https://github.com/ernestdefoe/steward) |
 | [`ernestdefoe-sticker-book`](https://weblate.rob006.net/projects/flarum2/ernestdefoe-sticker-book) | [`ernestdefoe/sticker-book`](https://github.com/ernestdefoe/sticker-book) |
 | [`ernestdefoe-story-chain`](https://weblate.rob006.net/projects/flarum2/ernestdefoe-story-chain) | [`ernestdefoe/story-chain`](https://github.com/ernestdefoe/story-chain) |
 | [`ernestdefoe-studio`](https://weblate.rob006.net/projects/flarum2/ernestdefoe-studio) | [`ernestdefoe/studio`](https://github.com/ernestdefoe/studio) |
 | [`ernestdefoe-surveyor`](https://weblate.rob006.net/projects/flarum2/ernestdefoe-surveyor) | [`ernestdefoe/surveyor`](https://github.com/ernestdefoe/surveyor) |
 | [`ernestdefoe-syllabus`](https://weblate.rob006.net/projects/flarum2/ernestdefoe-syllabus) | [`ernestdefoe/syllabus`](https://github.com/ernestdefoe/syllabus) |
+| [`ernestdefoe-teaser`](https://weblate.rob006.net/projects/flarum2/ernestdefoe-teaser) | [`ernestdefoe/teaser`](https://github.com/ernestdefoe/teaser) |
 | [`ernestdefoe-testimonials`](https://weblate.rob006.net/projects/flarum2/ernestdefoe-testimonials) | [`ernestdefoe/testimonials`](https://github.com/ernestdefoe/testimonials) |
 | [`ernestdefoe-theme-toggle`](https://weblate.rob006.net/projects/flarum2/ernestdefoe-theme-toggle) | [`ernestdefoe/theme-toggle`](https://github.com/ernestdefoe/theme-toggle) |
 | [`ernestdefoe-tier-lists`](https://weblate.rob006.net/projects/flarum2/ernestdefoe-tier-lists) | [`ernestdefoe/tier-lists`](https://github.com/ernestdefoe/tier-lists) |
@@ -1124,6 +1142,7 @@ Missing extension? Read [this](https://github.com/rob006-software/flarum-transla
 | [`ffans-link-guard`](https://weblate.rob006.net/projects/flarum2/ffans-link-guard) | [`ffans/link-guard`](https://github.com/FFans/link-guard) |
 | [`ffans-threadmarks`](https://weblate.rob006.net/projects/flarum2/ffans-threadmarks) | [`ffans/threadmarks`](https://github.com/FFans/threadmarks) |
 | [`flectar-turnstile`](https://weblate.rob006.net/projects/flarum2/flectar-turnstile) | [`flectar/flarum-turnstile`](https://github.com/flectar/flarum-ext-turnstile) |
+| [`floxum-ad-units`](https://weblate.rob006.net/projects/flarum2/floxum-ad-units) | [`floxum/ad-units`](https://gitlab.com/floxum/extensions/flarum-ext-ad-units) |
 | [`floxum-payments`](https://weblate.rob006.net/projects/flarum2/floxum-payments) | [`floxum/payments`](https://gitlab.com/floxum/extensions/flarum-ext-payments) |
 | [`forumaker-bento`](https://weblate.rob006.net/projects/flarum2/forumaker-bento) | [`forumaker/bento`](https://github.com/forumaker/Bento) |
 | [`forumaker-friendship`](https://weblate.rob006.net/projects/flarum2/forumaker-friendship) | [`forumaker/friendship`](https://github.com/forumaker/Friendship) |
@@ -1162,6 +1181,7 @@ Missing extension? Read [this](https://github.com/rob006-software/flarum-transla
 | [`huseyinfiliz-simple-dark-mode`](https://weblate.rob006.net/projects/flarum2/huseyinfiliz-simple-dark-mode) | [`huseyinfiliz/simple-dark-mode`](https://github.com/huseyinfiliz/simple-dark-mode) |
 | [`huseyinfiliz-stickiest`](https://weblate.rob006.net/projects/flarum2/huseyinfiliz-stickiest) | [`huseyinfiliz/stickiest`](https://github.com/huseyinfiliz/stickiest) |
 | [`huseyinfiliz-sticky-title`](https://weblate.rob006.net/projects/flarum2/huseyinfiliz-sticky-title) | [`huseyinfiliz/sticky-title`](https://github.com/huseyinfiliz/sticky-title) |
+| [`huseyinfiliz-theme-transitions`](https://weblate.rob006.net/projects/flarum2/huseyinfiliz-theme-transitions) | [`huseyinfiliz/theme-transitions`](https://github.com/huseyinfiliz/theme-transitions) |
 | [`huseyinfiliz-traderfeedback`](https://weblate.rob006.net/projects/flarum2/huseyinfiliz-traderfeedback) | [`huseyinfiliz/traderfeedback`](https://github.com/huseyinfiliz/traderfeedback) |
 | [`ianm-boring-avatars`](https://weblate.rob006.net/projects/flarum2/ianm-boring-avatars) | [`ianm/boring-avatars`](https://github.com/imorland/flarum-ext-boring-avatars) |
 | [`ianm-follow-users`](https://weblate.rob006.net/projects/flarum2/ianm-follow-users) | [`ianm/follow-users`](https://github.com/imorland/follow-users) |
@@ -1204,6 +1224,10 @@ Missing extension? Read [this](https://github.com/rob006-software/flarum-transla
 | [`michaelbelgium-profile-views`](https://weblate.rob006.net/projects/flarum2/michaelbelgium-profile-views) | [`michaelbelgium/flarum-profile-views`](https://github.com/MichaelBelgium/flarum-profile-views) |
 | [`michaelbelgium-mybb-to-flarum`](https://weblate.rob006.net/projects/flarum2/michaelbelgium-mybb-to-flarum) | [`michaelbelgium/mybb-to-flarum`](https://github.com/MichaelBelgium/mybb_to_flarum) |
 | [`migratetoflarum-fake-data`](https://weblate.rob006.net/projects/flarum2/migratetoflarum-fake-data) | [`migratetoflarum/fake-data`](https://github.com/migratetoflarum/fake-data) |
+| [`mrcaspan-flarum2-events-calendar`](https://weblate.rob006.net/projects/flarum2/mrcaspan-flarum2-events-calendar) | [`mrcaspan/flarum2-events-calendar`](https://github.com/MrCaspan/flarum2-events-calendar) |
+| [`nwnuyhs-for-you`](https://weblate.rob006.net/projects/flarum2/nwnuyhs-for-you) | [`nwnuyhs/flarum-for-you`](https://github.com/nwnuyhs/flarum-for-you) |
+| [`nwnuyhs-history`](https://weblate.rob006.net/projects/flarum2/nwnuyhs-history) | [`nwnuyhs/flarum-history`](https://github.com/nwnuyhs/flarum-history) |
+| [`nwnuyhs-user-manager`](https://weblate.rob006.net/projects/flarum2/nwnuyhs-user-manager) | [`nwnuyhs/flarum-user-manager`](https://github.com/nwnuyhs/flarum-user-manager) |
 | [`peopleinside-fla-powcaptcha`](https://weblate.rob006.net/projects/flarum2/peopleinside-fla-powcaptcha) | [`peopleinside/fla-powcaptcha`](https://github.com/PeopleInside/fla-powcaptcha) |
 | [`peopleinside-antiflood`](https://weblate.rob006.net/projects/flarum2/peopleinside-antiflood) | [`peopleinside/flarum-ext-antiflood`](https://github.com/PeopleInside/flarum-ext-antiflood) |
 | [`peopleinside-restricted-visibility`](https://weblate.rob006.net/projects/flarum2/peopleinside-restricted-visibility) | [`peopleinside/flarum-restricted-visibility`](https://github.com/PeopleInside/flarum-restricted-visibility) |
@@ -1278,6 +1302,7 @@ Missing extension? Read [this](https://github.com/rob006-software/flarum-transla
 | [`tryhackx-topic-rating`](https://weblate.rob006.net/projects/flarum2/tryhackx-topic-rating) | [`tryhackx/flarum-topic-rating`](https://github.com/TryHackX/flarum-topic-rating) |
 | [`u0-ani-nya-ani-nya_i18n`](https://weblate.rob006.net/projects/flarum2/u0-ani-nya-ani-nya_i18n) | [`u0-ani-nya/ani-nya_i18n`](https://github.com/u0-ani-nya/ani-nya_i18n) |
 | [`vlssu-cravatar`](https://weblate.rob006.net/projects/flarum2/vlssu-cravatar) | [`vlssu/flarum-cravatar`](https://github.com/vlssu/flarum-cravatar) |
+| [`walsgit-custom-heroes`](https://weblate.rob006.net/projects/flarum2/walsgit-custom-heroes) | [`walsgit/flarum-custom-heroes`](https://github.com/WalsGit/flarum-custom-heroes) |
 | [`walsgit-discussion-cards`](https://weblate.rob006.net/projects/flarum2/walsgit-discussion-cards) | [`walsgit/flarum-discussion-cards`](https://github.com/WalsGit/flarum-discussion-cards) |
 | [`walsgit-recycle-bin`](https://weblate.rob006.net/projects/flarum2/walsgit-recycle-bin) | [`walsgit/recycle-bin`](https://github.com/WalsGit/recycle-bin) |
 | [`xxb5724-catch-the-fish`](https://weblate.rob006.net/projects/flarum2/xxb5724-catch-the-fish) | [`xxb5724/catch-the-fish`](https://github.com/Xiaoxiaobai5724/catch-the-fish) |

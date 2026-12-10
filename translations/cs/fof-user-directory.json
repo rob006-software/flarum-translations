@@ -5,7 +5,7 @@
                 "back_to_user_directory_tooltip": "Zpět na adresář uživatelů"
             },
             "hero": {
-                "title": ""
+                "title": "=> fof-user-directory.forum.page.nav"
             },
             "search": {
                 "users_heading": "Vyhledat všechny uživatele pro \"{query}\"",
@@ -23,6 +23,7 @@
                 "load_more_button": "=> core.ref.load_more",
                 "empty_text": "Nenašli jsme žádného uživatele, který by odpovídal vašemu hledání.",
                 "filter_button": "Skupiny filtrů",
+                "sort_toggle_accessible_label": "",
                 "usercard": {
                     "discussion-count": "{count, plural, one {{count} diskuze} few {{count} diskuze} other {{count} diskuzí}}",
                     "post-count": "{count, plural, one {{count} příspěvek} few {{count} příspěvky} other {{count} příspěvků}}"
@@ -51,8 +52,8 @@
                 "oldest": "Nejstarší",
                 "most_discussions": "Nejvíce diskuzí",
                 "least_discussions": "Nejméně diskuzí",
-                "seen_recent": "",
-                "seen_oldest": "",
+                "seen_recent": "Naposledy online",
+                "seen_oldest": "Nejdéle neaktivní",
                 "most_posts": "Nejvíce příspěvků",
                 "least_posts": "Nejméně příspěvků"
             }

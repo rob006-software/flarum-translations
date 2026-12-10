@@ -7,6 +7,12 @@
             "settings": {
                 "allow_username_format_label": "Tillad omtale af brugernavn (@brugernavn)",
                 "allow_username_format_text": "Det aktuelle format for brugeromtaler er @\"Visningsnavn\"#ID.\nDenne indstilling tillader brug af det gamle format af @Brugernavn, men det vil stadig blive konverteret til det nye format ved lagring.\n"
+            },
+            "sections": {
+                "format": {
+                    "description": "",
+                    "label": ""
+                }
             }
         },
         "forum": {
@@ -15,28 +21,29 @@
                 "reply_to_post_text": "Svar på #{number}"
             },
             "mentioned_by": {
-                "title": "",
-                "load_more_button": ""
+                "title": "Svar på indlægget",
+                "load_more_button": "=> core.ref.load_more"
             },
             "notifications": {
-                "others_text": "",
+                "others_text": "=> core.ref.some_others",
                 "post_mentioned_text": "{username} svarede på dit indlæg",
                 "user_mentioned_text": "{username} nævnte dig",
-                "group_mentioned_text": ""
+                "group_mentioned_text": "{username} nævnte en gruppe, du er medlem af"
             },
             "post": {
-                "mentioned_by_more_text": "",
+                "mentioned_by_more_text": "{count} svar mere.",
                 "mentioned_by_self_text": "{users} svarede på dette.",
                 "mentioned_by_text": "{users} svarede på dette.",
-                "others_text": "",
+                "others_text": "=> core.ref.some_others",
                 "quote_button": "Citér",
-                "reply_link": "",
-                "you_text": ""
+                "reply_link": "=> core.ref.reply",
+                "you_text": "=> core.ref.you",
+                "mentioned_by_self_only_text": ""
             },
             "settings": {
                 "notify_post_mentioned_label": "Der er en der svarer på et af mine indlæg",
                 "notify_user_mentioned_label": "Der er en der omtaler mig i et indlæg",
-                "notify_group_mentioned_label": ""
+                "notify_group_mentioned_label": "Nogen nævner en gruppe, jeg er medlem af, i et indlæg"
             },
             "user": {
                 "mentions_link": "Omtaler"
@@ -45,35 +52,35 @@
                 "deleted_text": "[ukendt]"
             },
             "group_mention": {
-                "deleted_text": ""
+                "deleted_text": "[ukendt gruppe]"
             }
         },
         "email": {
             "post_mentioned": {
                 "subject": "{replier_display_name} svarede på dit indlæg i {title}",
                 "plain": {
-                    "body": ""
+                    "body": "{replier_display_name} svarede på dit indlæg (#{post_number}) i {title}.\n\n{url}\n\n---\n\n{content}\n"
                 },
                 "html": {
-                    "body": ""
+                    "body": "{replier_display_name} svarede på dit indlæg (#{post_number}) i [{title}]({url})."
                 }
             },
             "user_mentioned": {
                 "subject": "{mentioner_display_name} omtalte dig i {title}",
                 "plain": {
-                    "body": ""
+                    "body": "{mentioner_display_name} nævnte dig i et indlæg i {title}.\n\n{url}\n\n---\n\n{content}\n"
                 },
                 "html": {
-                    "body": ""
+                    "body": "{mentioner_display_name} nævnte dig i et indlæg i [{title}]({url})."
                 }
             },
             "group_mentioned": {
-                "subject": "",
+                "subject": "{mentioner_display_name} nævnte en af dine grupper i {title}",
                 "plain": {
-                    "body": ""
+                    "body": "{mentioner_display_name} nævnte en gruppe, du er medlem af, i {title}.\n\n{url}\n\n---\n\n{content}\n"
                 },
                 "html": {
-                    "body": ""
+                    "body": "{mentioner_display_name} nævnte en gruppe, du er medlem af, i [{title}]({url})."
                 }
             }
         },
@@ -84,6 +91,17 @@
                         "key": "",
                         "hint": ""
                     }
+                }
+            }
+        }
+    },
+    "core": {
+        "email": {
+            "notification": {
+                "types": {
+                    "groupMentioned": "",
+                    "postMentioned": "",
+                    "userMentioned": ""
                 }
             }
         }

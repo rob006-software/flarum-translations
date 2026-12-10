@@ -1,12 +1,16 @@
 {
     "fof-translate": {
         "admin": {
+            "ai": {
+                "feature_description": "Übersetzt Beiträge, Diskussionstitel und Umfragen, wenn ein Leser darum bittet.",
+                "feature_label": "Übersetzen"
+            },
             "detection": {
                 "cancel_button": "Abbrechen",
                 "counts_failed_text": "Der Erkennungsstatus konnte nicht geladen werden.",
                 "detect_missing_button": "Fehlende Sprachen erkennen",
                 "discussions_status_text": "{total, plural, one {# Diskussion} other {# Diskussionen}}: {detected} erkannt, {undetermined} unbestimmt, {pending} konnten nicht geprüft werden.",
-                "heading": "Sprachenerkennung",
+                "heading": "Inhalt, der vor der Installation erstellt wurde",
                 "help": "Die Schaltfläche „Übersetzen“ wird bei Inhalten ausgeblendet, die bereits in der Sprache des Lesers vorliegen; hierfür muss die Sprache des Inhalts bekannt sein. Neue Beiträge und Diskussionen werden beim Speichern automatisch erkannt, Umfragen werden in Echtzeit erkannt. Verwende diese Funktion, um Inhalte zu erkennen, die vor der Installation der Erweiterung verfasst wurden. Die Erkennung erfolgt lokal auf deinem Server: Es werden keine Anfragen an den Übersetzungsanbieter gestellt, und es entstehen keine Kosten. Dasselbe lässt sich über die Befehlszeile mit {command} ausführen.",
                 "posts_status_text": "{total, plural, one {# Beitrag} other {# Beiträge}}: {detected} erkannt, {undetermined} unbestimmt, {pending} konnten nicht geprüft werden.",
                 "progress_discussions_text": "Diskussionen werden erkannt… {processed} von {expected}",
@@ -24,31 +28,44 @@
                 "translate_any_language_label": "In jede Forums-Sprache übersetzen",
                 "translate_label": "Inhalt übersetzen"
             },
+            "sections": {
+                "detection": {
+                    "description": "Wenn man die Sprache eines Beitrags oder einer Diskussion kennt, wird die Schaltfläche „Übersetzen“ ausgeblendet, sofern der Text bereits in der Sprache des Lesers vorliegt.",
+                    "label": "Sprachenerkennung"
+                },
+                "provider": {
+                    "description": "Der Dienst zur Übersetzung von Beiträgen, Diskussionstiteln und Umfragen.",
+                    "label": "Übersetzungsanbieter"
+                },
+                "reading": {
+                    "description": "In welche Sprachen die Leser übersetzen können und wie Übersetzungen angezeigt werden.",
+                    "label": "Lesen"
+                },
+                "requests": {
+                    "description": "Was aus Übersetzungen weggelassen wird und wie oft Leser eine Übersetzung anfordern dürfen.",
+                    "label": "Anfragen"
+                }
+            },
+            "tabs": {
+                "detection": "Sprachenerkennung",
+                "translation": "Übersetzung"
+            },
             "settings": {
                 "ai": {
-                    "de_variant_help": "Welche Art von Deutsch die KI-Autoren verwenden, wenn sie ins Deutsche übersetzen.",
+                    "de_variant_help": "Welche Art von Deutsch die KI verwendet, wenn sie ins Deutsche übersetzt.",
                     "de_variant_label": "Deutsche Sprachvarietät",
                     "de_variant_options": {
                         "casual": "Umgangsdeutsch (du)",
                         "swiss": "Schweizer Standarddeutsch"
                     },
-                    "en_variant_help": "Welche Schreibweise die KI-Autoren bei der Übersetzung ins Englische verwenden.",
-                    "en_variant_label": "Englische Sprachvarietät"
+                    "enable_extension_help": "Um mit einem KI-Anbieter wie Anthropic, OpenAI, Gemini oder einem selbst betriebenen Modell zu übersetzen, aktiviere die KI-Erweiterung.",
+                    "en_variant_help": "Welche Schreibweise die KI bei der Übersetzung ins Englische verwendet.",
+                    "en_variant_label": "Englische Sprachvarietät",
+                    "extension_disabled_notice": "Die Übersetzung wurde unterbrochen, da sie die KI-Erweiterung nutzt, die deaktiviert ist. Aktiviere die KI-Erweiterung oder wähle unten einen anderen Übersetzungs-Treiber aus.",
+                    "intro": "Die Übersetzung erfolgt über die KI-Erweiterung. Wähle auf der Registerkarte <features>Funktionen</features> die Verbindung, das Modell und das tägliche Token-Limit für die Übersetzungsfunktion aus. Leser benötigen außerdem die Berechtigung „KI verwenden: Übersetzen“ auf der Registerkarte <permissions>Berechtigungen</permissions> sowie die Übersetzungs-Berechtigung hier.",
+                    "not_configured": "Die Übersetzungsfunktion ist deaktiviert oder verfügt über keine Verbindung. Aktiviere sie und wähle die entsprechende Verbindung auf der Registerkarte <a>Funktionen</a> der KI-Erweiterung aus."
                 },
                 "api_key_help": "Kann auch über die Umgebungsvariable {env} festgelegt werden, die Vorrang vor diesem Feld hat.",
-                "claude": {
-                    "api_key_label": "Anthropic API-Schlüssel",
-                    "effort_help": "Wie lange das Modell nachdenkt, bevor es antwortet. Da Übersetzen eine einfache Aufgabe ist, reicht in der Regel eine kurze Überlegungszeit aus, die zudem am kostengünstigsten ist.",
-                    "effort_label": "Aufwand",
-                    "effort_options": {
-                        "high": "Hoch",
-                        "low": "Gering",
-                        "medium": "Mittel"
-                    },
-                    "intro": "Verwendet die Claude-Modelle von Anthropic. Erstelle einen API-Schlüssel in der <a>Claude-Konsole</a>.",
-                    "model_help": "Opus liefert die besten Übersetzungen, Haiku ist am günstigsten. Sonnet liegt dazwischen.",
-                    "model_label": "Modell"
-                },
                 "deepl": {
                     "api_key_label": "DeepL API-Schlüssel",
                     "en_choice_help": "DeepL benötigt bei der Übersetzung ins Englische eine regionale Variante.",
@@ -84,7 +101,6 @@
                 "driver_not_configured": "Bei diesem Treiber fehlen erforderliche Einstellungen. Gib diese ein und speichere die Einstellungen, um mit der Übersetzung zu beginnen.",
                 "driver_recommended_option": "{driver} (empfohlen)",
                 "driver_section_heading": "{driver}-Einstellungen",
-                "driver_self_hosted_option": "{driver} (selbst gehostet)",
                 "driver_unofficial_option": "{driver} (kostenlos, inoffiziell)",
                 "disabled_notice": "Die Übersetzung ist deaktiviert, bis du unten einen Übersetzungstreiber auswählst und konfigurierst.",
                 "english_options": {
@@ -108,6 +124,36 @@
                 "google": {
                     "intro": "Nutzt den kostenlosen Web-Endpunkt von Google Translate, sodass kein Konto und kein API-Schlüssel erforderlich sind. Es handelt sich um eine inoffizielle Lösung, die nach bestem Wissen und Gewissen bereitgestellt wird: Google kann stark ausgelastete Server drosseln oder sperren, und die Qualität liegt unter der der KI-basierten Übersetzer. Die Formatierung wird nach jeder Übersetzung überprüft, und eine Übersetzung, die nicht verifiziert werden kann, wird nicht gespeichert. Empfohlen zum Ausprobieren der Erweiterung oder für kleine Foren."
                 },
+                "post_translation_display_help": "Wo die Übersetzung angezeigt wird, nachdem der Leser auf „Übersetzen“ geklickt hat.",
+                "post_translation_display_label": "Anzeige von Beitrags-Übersetzungen",
+                "post_translation_display_options": {
+                    "below": "Unterhalb des Originals",
+                    "replace": "Ersetzt das Original"
+                },
+                "short_content_length_help": "Inhalte, die kürzer als diese Zeichenanzahl sind, sind zu kurz, um die Sprache zuverlässig zu erkennen. Es wird davon ausgegangen, dass sie in der Sprache verfasst sind, in der der Autor das Forum nutzt, d. h. in der von ihm gewählten Ländereinstellung oder der Standard-Ländereinstellung des Forums.",
+                "short_content_length_label": "Mindestlänge für die Sprachenerkennung",
+                "throttle_per_minute_help": "Wie viele Übersetzungen jeder Benutzer (oder jede Gast-IP-Adresse) pro Minute anfordern darf.",
+                "throttle_per_minute_label": "Übersetzungen pro Minute",
+                "timeout_help": "Wie lange man in Sekunden auf die Antwort des Dienstes warten muss.",
+                "timeout_label": "Zeitüberschreitung",
+                "translate_all_enabled_help": "Jeder, der übersetzen möchte, darf eine beliebige Forensprache auswählen, nicht nur seine eigene.",
+                "translate_all_enabled_label": "Übersetzung in jede beliebige Sprache zulassen",
+                "use_native_locale_names_help": "Sprachnamen als Endonym - in ihrer jeweiligen Sprache (فارسی, 日本語) anzeigen, anstatt in der Sprache des Lesers.",
+                "use_native_locale_names_label": "Namen in der jeweiligen Landessprache verwenden",
+                "claude": {
+                    "api_key_label": "Anthropic API-Schlüssel",
+                    "effort_help": "Wie lange das Modell nachdenkt, bevor es antwortet. Da Übersetzen eine einfache Aufgabe ist, reicht in der Regel eine kurze Überlegungszeit aus, die zudem am kostengünstigsten ist.",
+                    "effort_label": "Aufwand",
+                    "effort_options": {
+                        "high": "Hoch",
+                        "low": "Gering",
+                        "medium": "Mittel"
+                    },
+                    "intro": "Verwendet die Claude-Modelle von Anthropic. Erstelle einen API-Schlüssel in der <a>Claude-Konsole</a>.",
+                    "model_help": "Opus liefert die besten Übersetzungen, Haiku ist am günstigsten. Sonnet liegt dazwischen.",
+                    "model_label": "Modell"
+                },
+                "driver_self_hosted_option": "{driver} (selbst gehostet)",
                 "ollama": {
                     "api_key_help": "Optionales Bearer-Token für einen Ollama-Server hinter einem authentifizierenden Reverse-Proxy. Kann auch über die Umgebungsvariable {env} festgelegt werden.",
                     "api_key_label": "API-Token",
@@ -126,23 +172,16 @@
                     }
                 },
                 "openai": {
-                    "api_key_label": "OpenAI API-Schlüssel",
-                    "intro": "Verwendet die GPT-Modelle von OpenAI. Erstelle einen API-Schlüssel auf der <a>OpenAI-Plattform</a>.",
+                    "api_key_label": "API-Schlüssel",
+                    "base_url_env_help": "Wenn der API-Schlüssel vom Server verwaltet wird, nutzt der Endpunkt OpenAI, es sei denn, der Server legt {env} fest.",
+                    "base_url_help": "Lasse das Feld leer, um OpenAI zu verwenden. Gib für ein kompatibles Gateway dessen API-Basis-URL ein, z. B. https://gateway.example/v1.",
+                    "base_url_label": "API-Basis-URL",
+                    "intro": "Verwendet OpenAI oder ein OpenAI-kompatibles Gateway. Für OpenAI erstelle einen Schlüssel auf der <a>OpenAI-Plattform</a>. Für ein Gateway verwende dessen API-Schlüssel und Modellnamen.",
                     "max_tokens_help": "Obergrenze für die Länge jeder Übersetzung.",
                     "max_tokens_label": "Maximale Tokenanzahl",
-                    "model_help": "Das für die Übersetzung verwendete OpenAI-Modell.",
+                    "model_help": "Die ID des Chat-Modells oder der Alias des Gateway-Modells, das bzw. der für die Übersetzung verwendet wird.",
                     "model_label": "Modell"
-                },
-                "short_content_length_help": "Inhalte, die kürzer als diese Zeichenanzahl sind, sind zu kurz, um die Sprache zuverlässig zu erkennen. Es wird davon ausgegangen, dass sie in der Sprache verfasst sind, in der der Autor das Forum nutzt, d. h. in der von ihm gewählten Ländereinstellung oder der Standard-Ländereinstellung des Forums.",
-                "short_content_length_label": "Mindestlänge für die Sprachenerkennung",
-                "throttle_per_minute_help": "Wie viele Übersetzungen jeder Benutzer (oder jede Gast-IP-Adresse) pro Minute anfordern darf.",
-                "throttle_per_minute_label": "Übersetzungen pro Minute",
-                "timeout_help": "Wie lange man in Sekunden auf die Antwort des Dienstes warten muss.",
-                "timeout_label": "Zeitüberschreitung",
-                "translate_all_enabled_help": "Jeder, der übersetzen möchte, darf eine beliebige Forensprache auswählen, nicht nur seine eigene.",
-                "translate_all_enabled_label": "Übersetzung in jede beliebige Sprache zulassen",
-                "use_native_locale_names_help": "Sprachnamen als Endonym - in ihrer jeweiligen Sprache (فارسی, 日本語) anzeigen, anstatt in der Sprache des Lesers.",
-                "use_native_locale_names_label": "Namen in der jeweiligen Landessprache verwenden"
+                }
             },
             "test": {
                 "button": "Übersetzung testen",
@@ -184,15 +223,17 @@
             "already_in_language": "Dieser Inhalt ist bereits in der ausgewählten Sprache verfügbar.",
             "glossaries_failed": "Die DeepL-Glossare konnten nicht geladen werden. Bitte überprüfe den API-Schlüssel.",
             "invalid_detection_cursor": "Ungültige Erkennungsposition.",
-            "invalid_detection_type": "Unbekannter Inhaltstyp für die Spracherkennung.",
+            "invalid_detection_type": "Unbekannter Inhaltstyp für die Sprachenerkennung.",
             "no_driver": "In diesem Forum ist die Übersetzungsfunktion nicht konfiguriert.",
             "not_translatable": "Dieser Beitrag kann nicht übersetzt werden.",
             "too_long": "Dieser Text ist zu lang, um ihn zu übersetzen.",
             "translation_failed": "Die Übersetzung ist fehlgeschlagen. Bitte versuche es später erneut.",
-            "unsupported_locale": "Diese Sprache steht nicht zur Übersetzung zur Verfügung."
+            "unsupported_locale": "Diese Sprache steht nicht zur Übersetzung zur Verfügung.",
+            "invalid_openai_base_url": "Verwende eine HTTP- oder HTTPS-API-Basis-URL ohne Anmeldedaten, Abfrage oder Fragment."
         },
         "lib": {
             "drivers": {
+                "ai": "KI",
                 "claude": "Claude",
                 "deepl": "DeepL",
                 "google": "Google Translate",

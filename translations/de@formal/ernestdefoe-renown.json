@@ -1,16 +1,17 @@
 {
     "ernestdefoe-renown": {
         "lib": {
+            "source_other": "",
             "ranks": {
-                "1": "",
-                "2": "",
-                "3": "",
+                "1": "Neuling",
+                "2": "Besucher",
+                "3": "Mitglied",
                 "4": "",
                 "5": "",
                 "6": "",
                 "7": "",
                 "8": "",
-                "9": "",
+                "9": "Veteran",
                 "10": "",
                 "11": "",
                 "12": "",
@@ -52,16 +53,16 @@
             }
         },
         "forum": {
-            "nav": "",
+            "nav": "Rangliste",
             "card": {
-                "level": ""
+                "level": "Stufe {level}"
             },
             "toast": {
-                "ranked_up": "",
-                "title": ""
+                "ranked_up": "Stufenanstieg",
+                "title": "{rank} · Stufe {level}"
             },
             "notification": {
-                "prestige_ready": "",
+                "prestige_ready": "Du hast Stufe 100 erreicht. Prestige wartet ab jetzt auf dich.",
                 "preference": ""
             },
             "buzz": {
@@ -69,17 +70,17 @@
                 "prestige": ""
             },
             "boost": {
-                "title_2": "",
-                "title_3": "",
-                "until": "",
-                "starts": "",
-                "in_tag": ""
+                "title_2": "Doppelte EP",
+                "title_3": "Dreifache EP",
+                "until": "bis {time}",
+                "starts": "beginnt {time}",
+                "in_tag": "in {tag}"
             },
             "board": {
-                "title": "",
-                "period_all": "",
-                "period_month": "",
-                "period_week": "",
+                "title": "Rangliste",
+                "period_all": "Allzeit",
+                "period_month": "Diesen Monat",
+                "period_week": "Diese Woche",
                 "period_prestiged": "",
                 "kicker_all": "",
                 "kicker_month": "",
@@ -161,6 +162,12 @@
                 "corkboard_card": "",
                 "panels_publish": "",
                 "panels_read": "",
+                "syllabus_enroll": "",
+                "syllabus_complete": "",
+                "syllabus_certificate": "",
+                "rosette_entry": "",
+                "rosette_place": "",
+                "rosette_award": "",
                 "admin": ""
             },
             "prestige": {
@@ -225,7 +232,9 @@
                 "ernestdefoe-answers": "",
                 "ernestdefoe-testimonials": "",
                 "ernestdefoe-corkboard": "",
-                "ernestdefoe-panels": ""
+                "ernestdefoe-panels": "",
+                "ernestdefoe-syllabus": "",
+                "ernestdefoe-rosette": ""
             },
             "status": {
                 "heading": "",
@@ -256,7 +265,15 @@
                 "testimonial": "",
                 "corkboard_card": "",
                 "panels_publish": "",
-                "panels_read": ""
+                "panels_read": "",
+                "syllabus_enroll": "",
+                "syllabus_complete": "",
+                "syllabus_certificate": "",
+                "rosette_entry": "",
+                "rosette_place_1": "",
+                "rosette_place_2": "",
+                "rosette_place_3": "",
+                "rosette_award": ""
             },
             "rules": {
                 "heading": "",

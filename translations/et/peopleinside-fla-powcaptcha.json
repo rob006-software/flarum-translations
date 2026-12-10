@@ -8,23 +8,52 @@
                 "enabled_signup_help": "",
                 "enabled_forgot_label": "",
                 "enabled_forgot_help": "",
-                "level_label": "",
+                "level_label": "Raskustase",
                 "level_help": "",
                 "level_1": "",
                 "level_2": "",
                 "level_3": "",
+                "level_4": "",
+                "level_5": "",
+                "signup_limit_label": "",
+                "signup_limit_help": "",
+                "login_limit_label": "",
+                "login_limit_help": "",
+                "forgot_limit_label": "",
+                "forgot_limit_help": "",
+                "behavior_checks_label": "",
+                "behavior_checks_help": "",
                 "adaptive_label": "",
                 "adaptive_help": "",
                 "protect_token_endpoint_label": "",
                 "protect_token_endpoint_help": "",
                 "log_enabled_label": "",
                 "log_enabled_help": "",
+                "log_keep_label": "",
+                "log_keep_help": "",
+                "log_prune_age_label": "",
+                "log_prune_age_help": "",
+                "log_max_age_days_label": "",
+                "log_max_age_days_help": "",
                 "log_ip_label": "",
-                "log_ip_help": ""
+                "log_ip_help": "HOIATUS: IP-aadress on isikuandmete kaitse üldmääruse (GDPR) kohaselt isikuandmed. Selle valiku lubamisega vastutad sina kui vastutav töötleja selle eest, et olemas oleks kehtiv õiguslik alus (nt õigustatud huvi turvalisuse tagamiseks), et andmetöötlus oleks kirjeldatud sinu privaatsuspoliitikas, et andmete säilitamine oleks piiratud ning et andmesubjektide taotlusi menetletaks nõuetekohaselt. Nõuetele mittevastav kasutamine võib kujutada endast GDPR-i rikkumist ja tuua kaasa trahvid. IP-aadresse säilitatakse ainult seni, kuni kirje kuulub viimaste alleshoitavate sündmuste hulka (vt „Säilitatavad logikirjed“) ja ei ole vanem kui määratud päevade arv, või kuni logi tühjendamiseni. Vaikimisi välja lülitatud: kui sa seda ei vaja, jäta see väljalülitatuks. See ei ole õiguslik nõuanne; kahtluse korral pea nõu spetsialistiga.",
+                "dashboard_widget_label": "",
+                "dashboard_widget_help": "",
+                "privacy_notice_label": "",
+                "privacy_notice_help": "",
+                "privacy_url_label": "",
+                "privacy_url_help": "",
+                "privacy_align_label": "",
+                "privacy_align_help": "",
+                "privacy_align_left": "",
+                "privacy_align_center": "",
+                "privacy_align_right": ""
             },
             "logs": {
                 "title": "",
                 "help": "",
+                "help_age": "",
+                "counter": "",
                 "refresh": "",
                 "clear": "",
                 "confirm_clear": "",
@@ -62,8 +91,23 @@
                     "bad_solution": "",
                     "replayed": "",
                     "honeypot": "",
+                    "rate_limited": "",
+                    "signup_limit": "",
+                    "suspicious": "",
                     "cache_error": ""
                 }
+            },
+            "widget": {
+                "title": "",
+                "today": "",
+                "week": "",
+                "cell_blocked": "",
+                "cell_passed": "",
+                "open_logs": "",
+                "refresh": "",
+                "load_error": "",
+                "not_ready": "",
+                "note": ""
             }
         },
         "forum": {
@@ -72,10 +116,22 @@
             "error": "",
             "rate_limited": "",
             "retry": "",
-            "challenge_not_ready": ""
+            "challenge_not_ready": "",
+            "privacy": {
+                "toggle": "",
+                "title": "",
+                "intro": "",
+                "data": "",
+                "behavior": "",
+                "ip": "",
+                "ip_days": "",
+                "policy": ""
+            }
         },
         "validation": {
-            "pow_captcha": ""
+            "pow_captcha": "",
+            "rate_limited": "",
+            "signup_limit": ""
         }
     }
 }

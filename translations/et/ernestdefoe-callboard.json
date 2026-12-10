@@ -1,0 +1,278 @@
+{
+    "ernestdefoe-callboard": {
+        "forum": {
+            "nav": "",
+            "board": {
+                "title": "",
+                "subtitle": "",
+                "new": "Uus postitus",
+                "mine": "Minu postitused",
+                "empty": "",
+                "empty_filtered": "Ükski postitus ei vasta neile filtritele.",
+                "more": "Laadi rohkem"
+            },
+            "type": {
+                "looking": "Otsin kaastöölisi",
+                "offering": "",
+                "specialist": "",
+                "project": ""
+            },
+            "type_short": {
+                "looking": "Otsin",
+                "offering": "Pakun",
+                "specialist": "Spetsialst",
+                "project": "Projekt"
+            },
+            "compensation": {
+                "paid": "Makstud",
+                "volunteer": "Vabatahtlik"
+            },
+            "state": {
+                "open": "Avatud",
+                "discussing": "Vestluses",
+                "filled": "",
+                "closed": "",
+                "expired": "",
+                "hidden": ""
+            },
+            "colors": {
+                "yellow": "Kollane",
+                "green": "Roheline",
+                "blue": "Sinine",
+                "pink": "Roosa",
+                "lavender": "Lavendel"
+            },
+            "note": {
+                "interested": "{count, plural, one {# huvitatud} other {# huvitatud}}",
+                "ends_in": "{count, plural, =0 {lõpeb täna} one {lõpeb homme} other {lõppeb # päeva pärast}}",
+                "garage": ""
+            },
+            "filters": {
+                "all": "Kõik",
+                "search": "Otsi postitusi",
+                "button": "Filtrid",
+                "title": "Filtrid",
+                "skills": "Oskused",
+                "skills_placeholder": "Filtreeri oskuste järgi",
+                "pay": "Maksud või vabatahtlik",
+                "any_pay": "Maksud või vabatahtlik",
+                "any": "Ükskõik",
+                "state": "Staatus",
+                "sort": "Sorteeri",
+                "clear": "Tühjenda",
+                "done": "Tehtud",
+                "states": {
+                    "active": "Avatud + vestluses",
+                    "open": "Avatud",
+                    "discussing": "Vestluses",
+                    "filled": "Täidetud",
+                    "closed": "Suletud",
+                    "expired": "Lõppenud",
+                    "ended": "Kõik lõppenud"
+                },
+                "sorts": {
+                    "newest": "Uusimad",
+                    "ending": "Lõppeb varsti",
+                    "interest": "",
+                    "activity": "Hiljuti uuendatud"
+                }
+            },
+            "skills": {
+                "placeholder": "Lisa oskus",
+                "remove": "Eemalda {name}"
+            },
+            "form": {
+                "new_title": "Uus postitus",
+                "edit_title": "Muuda postitust",
+                "title": "Pealkiri",
+                "summary": "Lühikirjeldus",
+                "type": "Liik",
+                "pay": "Maksud või vabatahtlik",
+                "pay_none": "Pole märgitud",
+                "skills": "Oskused",
+                "details": "Üksikasjad",
+                "details_placeholder": "",
+                "ends": "Lõppeb",
+                "ends_keep": "",
+                "ends_keep_none": "",
+                "ends_days": "",
+                "ends_never": "Lõpu kuupäeva pole",
+                "color": "",
+                "discussion": "",
+                "discussion_always": "",
+                "submit": "",
+                "save": "Salvesta muudatused"
+            },
+            "interest": {
+                "title": "",
+                "intro": "",
+                "skill": "",
+                "skill_none": "",
+                "message": "Lühike märkus",
+                "message_placeholder": "",
+                "private": "",
+                "send": "Saada"
+            },
+            "requests": {
+                "title_author": "",
+                "title_public": "",
+                "none": "Pole veel päringuid",
+                "accept": "Aktsepteeri",
+                "decline": "Lükka tagasi",
+                "message": "Sõnum",
+                "private": "",
+                "private_public": "",
+                "status": {
+                    "pending": "ootel",
+                    "accepted": "vastu võetud",
+                    "declined": "tagasi lükatud"
+                },
+                "team": {
+                    "pending": "kutsutud meeskonda",
+                    "accepted": "meeskonnas"
+                }
+            },
+            "post": {
+                "back": "",
+                "ends": "Lõpeb {date}",
+                "ended": "Lõppes {date}",
+                "discussion": "Jätka vestluses",
+                "replies": "",
+                "garage": "",
+                "garage_published": "",
+                "garage_draft": "",
+                "interested": "Olen huvitatud",
+                "cannot_request": "Sa ei saa sellele postitusele päringut saata.",
+                "not_open": "",
+                "withdraw": "",
+                "message_author": "",
+                "mine": {
+                    "pending": "",
+                    "accepted": "",
+                    "declined": ""
+                },
+                "yours": "Sin upostitused",
+                "status": "Staatus",
+                "renew": "Uuenda",
+                "edit": "Muuda",
+                "hide": "Peida",
+                "unhide": "Näita uuesti",
+                "delete": "Kustuta",
+                "delete_confirm": ""
+            },
+            "steps": {
+                "title": "Järgmised sammud",
+                "discussion": "",
+                "corkboard": "",
+                "garage": "",
+                "invite": "",
+                "invite_after_publish": ""
+            },
+            "garage": {
+                "title": "",
+                "intro": "",
+                "category": "",
+                "create": ""
+            },
+            "profile": {
+                "nav": "",
+                "active": "Avatud postitused",
+                "ended": "Täidetud, suletud või lõppenud",
+                "joined": "",
+                "empty": "Postitusi pole veel.",
+                "empty_own": ""
+            },
+            "notifications": {
+                "interest": "",
+                "accepted": "",
+                "declined": "",
+                "expiring": "",
+                "interest_setting": "",
+                "answered_setting": "",
+                "expiring_setting": ""
+            }
+        },
+        "api": {
+            "too_many_posts": "",
+            "too_many_active": "",
+            "build_not_yours": "",
+            "cannot_request": "",
+            "too_many_requests": "",
+            "already_requested": "",
+            "skill_name": ""
+        },
+        "lib": {
+            "discussion_footer": "",
+            "discussion": {
+                "busy": "",
+                "already": "Sellel postitusel juba on vestlus.",
+                "needs_tag": "",
+                "cannot": ""
+            },
+            "gdpr": {
+                "export": "",
+                "delete": ""
+            }
+        },
+        "email": {
+            "interest": {
+                "subject": "",
+                "body": "",
+                "link": ""
+            },
+            "answered": {
+                "subject_accepted": "",
+                "subject_declined": "",
+                "body_accepted": "",
+                "body_declined": "",
+                "link": "Ava postitus"
+            },
+            "expiring": {
+                "subject": "",
+                "body": "",
+                "link": "Ava postitus"
+            }
+        },
+        "admin": {
+            "settings": {
+                "nav": "",
+                "type_looking": "",
+                "type_offering": "",
+                "type_specialist": "",
+                "type_project": "",
+                "default_days": "",
+                "default_days_help": "",
+                "max_days": "",
+                "max_days_help": "",
+                "max_active": "",
+                "max_active_help": "",
+                "posts_per_day": "",
+                "requests_per_day": "",
+                "public_interest": "",
+                "public_interest_help": "",
+                "discussion_mode": "",
+                "mode_click": "",
+                "mode_always": "",
+                "discussion_tag": "",
+                "discussion_tag_help": "",
+                "tag_none": ""
+            },
+            "permissions": {
+                "view": "",
+                "post": "",
+                "request": "",
+                "moderate": ""
+            },
+            "skills": {
+                "title": "Oskused",
+                "help": "",
+                "empty": "Oskusi pole veel.",
+                "rename": "Nimeta ümber",
+                "save": "Salvesta",
+                "delete": "Kustuta",
+                "uses": "{count, plural, one {# postitus} other {# postitust}}",
+                "delete_confirm": "Kas kustutada “{name}” igalt postituselt?"
+            }
+        }
+    }
+}

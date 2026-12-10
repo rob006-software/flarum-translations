@@ -3,7 +3,7 @@
         "admin": {
             "basics": {
                 "display_name_driver_options": {
-                    "nickname": ""
+                    "nickname": "Hüüdnimi"
                 }
             },
             "permissions": {
@@ -18,7 +18,17 @@
                 "set_on_registration_label": "Luba registreerumisel hüüdnime valida",
                 "unique_label": "Nõua unikaalseid hüüdnimesid"
             },
-            "wrong_driver": "Selleks, et see laiendus rakenduks, pead <a><strong>Põhiseadete lehel</strong></a> valima kuvatavaks nimeks hüüdnime."
+            "wrong_driver": "Selleks, et see laiendus rakenduks, pead <a><strong>Põhiseadete lehel</strong></a> valima kuvatavaks nimeks hüüdnime.",
+            "sections": {
+                "registration": {
+                    "description": "Mida uuelt liikmelt küsitakse, kui nad liituvad.",
+                    "label": "Registreerumine"
+                },
+                "validation": {
+                    "description": "Reeglid, mida kõik hüüdnimed peavad järgima.",
+                    "label": "Kontrollimine"
+                }
+            }
         },
         "api": {
             "invalid_nickname_message": "See hüüdnimi ei sobi. Palun võta nüüdnime reeglite asjus ühendust administraatoriga."
@@ -48,7 +58,7 @@
         "lib": {
             "browser": {
                 "user": {
-                    "nickname_changed": ""
+                    "nickname_changed": "Muutis kasutaja {username} hüüdnime. Vana oli {old_nickname}. Uus on {new_nickname}"
                 }
             }
         }

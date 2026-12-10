@@ -74,7 +74,7 @@
                     "pause_queue_label": "Warteschlange {queue} pausieren",
                     "pause_help": "Während der Pause nehmen Worker keine neuen Aufträge aus den betroffenen Warteschlangen mehr an – die Aufträge sammeln sich an, bis die Bearbeitung wieder aufgenommen wird. Bereits laufende Aufträge sind davon nicht betroffen.",
                     "section_label": "Warteschlange",
-                    "sync_info": "Dein Forum verwendet den synchronen Warteschlangentreiber. Jobs werden sofort im Hauptprozess-Thread verarbeitet.",
+                    "sync_info": "Dein Forum verwendet den synchronen Warteschlangentreiber. Aufträge werden sofort im Hauptprozess-Thread verarbeitet.",
                     "sync_help": "Für eine bessere Leistung und Benutzererfahrung solltest du die Verwendung des Datenbank-Warteschlangentreibers in Betracht ziehen. Weitere Informationen findest du in der Dokumentation.",
                     "custom_driver": "Dein Forum verwendet den {driver} Queue-Treiber, der von einer Erweiterung bereitgestellt wird.",
                     "retries_label": "Job-Wiederholungsversuche",
@@ -84,7 +84,7 @@
                     "timeout_label": "Zeitlimit für Jobs (Sekunden)",
                     "timeout_help": "Maximaldauer, die ein einzelner Job ausgeführt werden kann. Der Standardwert beträgt 60 Sekunden.",
                     "rest_label": "Restzeit (Sekunden)",
-                    "rest_help": "Zeit, die zwischen der Verarbeitung von Jobs gewartet werden soll. Der Standardwert ist 0 Sekunden.",
+                    "rest_help": "Zeit, die zwischen der Verarbeitung von Aufträgen gewartet werden soll. Der Standardwert ist 0 Sekunden.",
                     "backoff_label": "Zurückstellen (Sekunden)",
                     "backoff_help": "Zeit, die vor dem erneuten Versuch eines fehlgeschlagenen Jobs gewartet werden soll. Der Standardwert ist 0 Sekunden."
                 },
@@ -97,9 +97,45 @@
                     },
                     "no_other_drivers": "Es sind noch keine Suchtreiber verfügbar. Installiere eine Suchtreiber-Erweiterung, um diese konfigurieren zu können.",
                     "cjk_mode_label": "Suche für CJK-Sprachen optimieren",
-                    "cjk_mode_help": "Aktiviere diese Option, wenn dein Forum hauptsächlich auf Chinesisch, Japanisch oder Koreanisch verwendet wird. Die wortbasierte Suche der Datenbank kann keine Teilzeichenfolgen in CJK-Texten finden, daher wird hier auf eine Teilzeichenfolgen-Suche umgeschaltet, die dies ermöglicht. Bei sehr großen Foren ist dieser Vorgang langsamer; in diesem Fall ist die Konfiguration eines CJK-fähigen Volltext-Parsers auf Datenbankebene (wie beispielsweise der ngram-Parser von MySQL/MariaDB) eine schnellere Alternative."
+                    "cjk_mode_help": "Aktiviere diese Option, wenn dein Forum hauptsächlich auf Chinesisch, Japanisch oder Koreanisch verwendet wird. Die wortbasierte Suche der Datenbank kann keine Teilzeichenfolgen in CJK-Texten finden, daher wird hier auf eine Teilzeichenfolgen-Suche umgeschaltet, die dies ermöglicht. Bei sehr großen Foren ist dieser Vorgang langsamer; in diesem Fall ist die Konfiguration eines CJK-fähigen Volltext-Parsers auf Datenbankebene (wie beispielsweise der ngram-Parser von MySQL/MariaDB) eine schnellere Alternative.",
+                    "min_length_label": "Mindestlänge für Suche",
+                    "min_length_help": "Die Anzahl der Zeichen, die bei einer Suche eingegeben werden müssen, bevor Ergebnisse geladen werden. Der Standardwert ist 3. Niedrigere Werte eignen sich für Sprachen mit kurzen Wörtern, wie Chinesisch, Japanisch oder Koreanisch, führen jedoch zu einer weniger genauen Übereinstimmung. Bei der standardmäßigen wortbasierten Suche von MySQL/MariaDB werden bei der Suche in Diskussionen und Beiträgen keine Wörter gefunden, die kürzer sind als die minimale Wortlänge der Datenbank (standardmäßig 3), es sei denn, die CJK-Suche ist aktiviert."
                 },
-                "title": "Fortgeschritten"
+                "title": "Fortgeschritten",
+                "sessions": {
+                    "section_label": "Sitzungen",
+                    "lifetime_label": "Sitzungsdauer (Minuten)",
+                    "lifetime_help": "Wie lange eine Sitzung inaktiv bleiben darf, bevor sie gelöscht wird. Der Standardwert beträgt 120 Minuten.",
+                    "cookie_expires_on_close_label": "Sitzungen beenden, wenn der Browser geschlossen wird",
+                    "cookie_expires_on_close_help": "Melde Benutzer ab, sobald sie ihren Browser schließen, anstatt sie so lange angemeldet zu lassen, bis ihre Sitzung abläuft. Dies ist besonders auf gemeinsam genutzten Computern sinnvoll.",
+                    "duration_value_label": "Dauer",
+                    "duration_unit_label": "Einheit",
+                    "never_expires": "Unbegrenzt gültig",
+                    "enabled": "Aktiviert",
+                    "disabled": "Deaktiviert",
+                    "units": {
+                        "seconds": "Sekunden",
+                        "minutes": "Minuten",
+                        "hours": "Stunden",
+                        "days": "Tage",
+                        "weeks": "Wochen",
+                        "years": "Jahre"
+                    },
+                    "token_types": {
+                        "session": {
+                            "label": "Anmeldedauer",
+                            "help": "Wie lange jemand nach der Anmeldung angemeldet bleibt, ohne die Option „Angemeldet bleiben“ ausgewählt zu haben."
+                        },
+                        "session_remember": {
+                            "label": "Dauer mit aktiviertem „Angemeldet bleiben“",
+                            "help": "Wie lange jemand angemeldet bleibt, wenn die Option „Angemeldet bleiben“ aktiviert ist. Dies gilt auch für die Anmeldung über einen anderen Dienst, bei der die Anmeldung immer gespeichert wird."
+                        }
+                    },
+                    "config_override": {
+                        "label": "In config.php konfiguriert",
+                        "help": "Die Sitzungsdauer wird in der Datei „config.php“ festgelegt und kann hier nicht geändert werden."
+                    }
+                }
             },
             "appearance": {
                 "allow_user_color_scheme_label": "Benutzern die Auswahl ihres eigenen Farbschemas ermöglichen",
@@ -138,7 +174,32 @@
                     "dark_mode_label": "=> core.ref.dark_mode_label",
                     "light_hc_mode_label": "=> core.ref.light_hc_mode_label",
                     "light_mode_label": "=> core.ref.light_mode_label"
-                }
+                },
+                "app_icon_background_help": "Füllt die transparenten Bereiche des App-Symbols auf iPhones und iPads, den umgebenden Bereich auf Android-Geräten sowie den Startbildschirm aus.",
+                "app_icon_background_label": "Hintergrund des App-Symbols",
+                "app_icon_heading": "App-Symbol",
+                "app_icon_preview_android_label": "Android",
+                "app_icon_preview_apple_label": "iPhone und iPad",
+                "app_icon_text": "Lade ein quadratisches Bild mit einer Breite von mindestens 512 Pixeln hoch, das auf Smartphones angezeigt wird, wenn jemand das Forum zu seinem Startbildschirm hinzufügt. Wenn du kein Favicon hochlädst, wird dieses Bild ebenfalls als Favicon verwendet.",
+                "app_start_page_help": "Die Seite, die die App vom Startbildschirm aus öffnet. Android übernimmt die Änderung beim nächsten Aktualisierungsvorgang der App durch den Browser. iPhones und iPads führen keine erneute Überprüfung durch, sobald die App auf dem Startbildschirm steht; daher gilt die Änderung dort nur für Apps, die danach hinzugefügt werden.",
+                "app_start_page_label": "Startseite der App",
+                "app_start_page_options": {
+                    "home_page": "Wie die Forum-Startseite"
+                },
+                "open_as_app_help": "Auf Smartphones wird das Forum vom Startbildschirm aus in einem eigenen Fenster ohne die Symbolleiste des Browsers geöffnet, und während des Ladens wird ein Startbildschirm angezeigt: Das App-Symbol ist auf dem Hintergrund des Startbildschirms zu sehen – auf iPhones, iPads und Android-Geräten ist es identisch. Es wird ein App-Symbol benötigt.",
+                "open_as_app_label": "Vom Startbildschirm aus als eigene App öffnen",
+                "sections": {
+                    "custom_code": {
+                        "description": "Füge auf jeder Seite des Forums deinen eigenen HTML- und CSS-Code hinzu.",
+                        "label": "Benutzerdefinierter Code"
+                    },
+                    "logos": {
+                        "description": "Die Bilder, die dein Forum in der Kopfzeile, in Browser-Registerkarten, in E-Mails und auf Startbildschirmen kennzeichnen.",
+                        "label": "Logos & Symbole"
+                    }
+                },
+                "splash_screen_background_help": "Füllt den Bereich um das App-Symbol herum aus – dies gilt gleichermaßen für iPhones, iPads und Android-Geräte. Lasse das Feld leer, um die Farbe hinter dem App-Symbol zu verwenden.",
+                "splash_screen_background_label": "Hintergrund des Startbildschirms"
             },
             "basics": {
                 "all_discussions_label": "=> core.ref.all_discussions",
@@ -172,7 +233,7 @@
                     }
                 },
                 "slug_driver_heading": "Slug-Treiber: {model}",
-                "slug_driver_text": "Wähle den Treiber, welcher die Foren-URLs mit einem \"Slug\" ausstattet.",
+                "slug_driver_text": "Wähle den Treiber, welcher die Foren-URLs mit einem „Slug“ ausstattet.",
                 "title": "Grundeinstellungen",
                 "welcome_banner_heading": "Willkommensnachricht",
                 "welcome_banner_text": "Lege den Text fest, der auf der Seite \"Alle Diskussionen\" erscheint, um Besucher zu begrüßen.",
@@ -181,7 +242,37 @@
                 "abandoned_extensions_sync_button": "Jetzt prüfen",
                 "abandoned_extensions_sync_success": "Liste der verwaisten Erweiterungen wurde aktualisiert. {count} installierte Erweiterung(en) wurden gefunden.",
                 "abandoned_extensions_sync_error": "Das Abrufen der Liste verwaister Erweiterungen ist fehlgeschlagen. Bitte versuche es später erneut.",
-                "abandoned_extensions_notify_admins_label": "Administratoren per E-Mail benachrichtigen, wenn bei der wöchentlichen Prüfung eine neue verwaiste Erweiterung erkannt wird"
+                "abandoned_extensions_notify_admins_label": "Administratoren per E-Mail benachrichtigen, wenn bei der wöchentlichen Prüfung eine neue verwaiste Erweiterung erkannt wird",
+                "forum_short_name_heading": "Kurzname",
+                "forum_short_name_text": "Bis zu 16 Zeichen; wird verwendet, wenn der Forumstitel nicht vollständig angezeigt werden kann: unter dem Forumssymbol auf dem Startbildschirm eines Smartphones und wenn jemand das Forum als Lesezeichen in seinem Browser speichert. Ist kein Kurzname vorhanden, wird der lange Forumstitel verwendet, der unter Umständen in der Wortmitte abgeschnitten wird.",
+                "sections": {
+                    "extensions": {
+                        "description": "Behalte den Überblick über Erweiterungen, die von ihren Autoren nicht mehr gepflegt werden.",
+                        "label": "Erweiterungen"
+                    },
+                    "forum": {
+                        "description": "Wie dein Forum benannt und gegenüber Besuchern und Suchmaschinen beschrieben wird.",
+                        "label": "Forum"
+                    },
+                    "home": {
+                        "description": "Was Besucher sehen, wenn sie zum ersten Mal hier ankommen.",
+                        "label": "Startseite"
+                    },
+                    "language": {
+                        "description": "Die Sprache, in der dein Forum angezeigt wird.",
+                        "label": "Sprache"
+                    },
+                    "members": {
+                        "description": "Wie Mitglieder im gesamten Forum benannt und abgebildet werden.",
+                        "label": "Mitglieder"
+                    },
+                    "urls": {
+                        "description": "Wie Links zu Diskussionen und Profilen geschrieben werden.",
+                        "label": "Links"
+                    }
+                },
+                "show_post_source_label": "Anzeigen, wie Beiträge erstellt wurden",
+                "show_post_source_text": "Fügt neben dem Autor von Beiträgen, die über die API oder eine verbundene App erstellt wurden, einen kleinen Vermerk „via …“ hinzu und aktiviert den Quellenfilter bei der Beitragsuche."
             },
             "create_user": {
                 "email_placeholder": "=> core.ref.email",
@@ -255,7 +346,8 @@
                     "headers": {
                         "scheduler-status": "Scheduler",
                         "queue-driver": "Warteschlangen-Treiber",
-                        "session-driver": "Session-Treiber"
+                        "session-driver": "Session-Treiber",
+                        "image-driver": "Bild-Treiber"
                     },
                     "scheduler": {
                         "active": "Aktiv",
@@ -316,7 +408,10 @@
                 "plural_placeholder": "Pluralform (z.B. Moderatoren)",
                 "singular_placeholder": "Singularform (z.B. Moderator)",
                 "submit_button": "=> core.ref.save_changes",
-                "title": "Gruppe erstellen"
+                "title": "Gruppe erstellen",
+                "icon_image_label": "=> core.ref.icon_image",
+                "icon_image_animated_webp_text": "=> core.ref.icon_image_animated_webp_text",
+                "icon_image_text": "=> core.ref.icon_image_text"
             },
             "edit_header": {
                 "customize_text": "=> core.ref.custom_header_text",
@@ -361,7 +456,30 @@
                 "send_test_mail_text": "Versende eine E-Mail mit der gegebenen Konfiguration an deine Adresse, {email}.",
                 "smtp_heading": "SMTP Einstellungen",
                 "smtp_description": "Konfiguriere die SMTP-Verbindungseinstellungen. Gängige Konfigurationen: Port 587 mit TLS oder Port 465 mit SSL.",
-                "title": "=> core.ref.email"
+                "title": "=> core.ref.email",
+                "bounce_handling_heading": "Umgang mit E-Mail-Bounces",
+                "bounce_handling_text": "Wenn dein E-Mail-Anbieter meldet, dass eine Adresse dauerhaft zurückgewiesen oder als Spam markiert wurde, kann Flarum den betroffenen Nutzer kennzeichnen und optional den E-Mail-Versand an ihn einstellen, um deine Absenderreputation zu schützen.",
+                "mail_mailgun_webhook_signing_key_label": "Webhook-Signaturschlüssel",
+                "mail_mailgun_webhook_signing_key_help": "Der HTTP-Webhook-Signaturschlüssel von Mailgun, der zur Überprüfung eingehender Bounce-/Beschwerde-Webhooks verwendet wird. Zu finden in deinem Mailgun-Dashboard unter „Einstellungen“ → „Webhooks“. Erforderlich für die Bearbeitung von Bounces.",
+                "mailgun_description": "Versende E-Mails über die HTTP-API von Mailgun. Gib die Domain und den geheimen Schlüssel aus deinem Mailgun-Konto ein und wähle die Region aus, die deiner Domain entspricht.",
+                "sections": {
+                    "sending": {
+                        "description": "Von welchem Absender die E-Mails deines Forums stammen und wie sie versendet werden.",
+                        "label": "Versand"
+                    }
+                },
+                "register_webhook_button": "Webhook mit Anbieter registrieren",
+                "register_webhook_success": "Webhook mit deinem E-Mail-Anbieter registriert.",
+                "unregister_webhook_button": "Webhook vom Anbieter entfernen",
+                "unregister_webhook_success": "Webhook von deinem E-Mail-Anbieter entfernt.",
+                "suppress_bounced_label": "Sende keine E-Mails mehr an Adressen, bei denen die Zustellung fehlgeschlagen ist",
+                "suppress_bounced_help": "Wenn aktiviert, werden Nutzer, deren E-Mail-Adresse zu einem Rücklauf geführt hat oder die eine Spam-Beschwerde eingereicht haben, beim Versand von Benachrichtigungs-E-Mails übersprungen, bis sie ihre E-Mail-Adresse aktualisieren und bestätigen.",
+                "webhook_password_label": "Webhook-Passwort",
+                "webhook_url_label": "Webhook-URL",
+                "webhook_url_help": "Füge diese URL als Webhook im Dashboard deines E-Mail-Anbieters hinzu und aktiviere dabei die Ereignisse für Bounce-Meldungen und Spam-Beschwerden.",
+                "webhook_url_provision_help": "„Webhook mit Anbieter registrieren“ fügt diese URL automatisch bei deinem E-Mail-Anbieter hinzu.",
+                "webhook_username_label": "Webhook-Benutzername",
+                "webhook_username_help": "Wähle einen Benutzernamen ohne Doppelpunkte und ein sicheres Passwort. Diese Angaben sind für Treiber erforderlich, die Webhooks anhand von Benutzername und Passwort authentifizieren, sowie für Foren, die hinter einer HTTP-Basisauthentifizierung liegen. Die Anmeldedaten sind in der Webhook-URL enthalten. Nachdem du diese geändert hast, registriere den Webhook erneut oder aktualisiere dessen URL im Dashboard deines Anbieters."
             },
             "extension": {
                 "abandoned_no_replacement": "Diese Erweiterung wird vom Autor nicht mehr gepflegt und erhält möglicherweise keine Updates mehr.",
@@ -400,12 +518,15 @@
                     "title": "Einstellungen zurücksetzen",
                     "title_extension": "Einstellungen für {extensionTitle} zurücksetzen"
                 },
-                "safe_mode_warning": "Der abgesicherte Modus ist derzeit aktiviert. Erweiterungen werden nicht gestartet, sodass auf ihre Einstellungen nicht zugegriffen werden kann."
+                "safe_mode_warning": "Der abgesicherte Modus ist derzeit aktiviert. Erweiterungen werden nicht gestartet, sodass auf ihre Einstellungen nicht zugegriffen werden kann.",
+                "general_tab": "Allgemein",
+                "no_settings_or_permissions": "Diese Erweiterung hat keine Einstellungen und erfordert keine Berechtigungen.",
+                "unsaved_changes": "Ungespeicherte Änderungen"
             },
             "header": {
                 "get_help": "Hilfe erhalten",
                 "log_out_button": "=> core.ref.log_out",
-                "search_placeholder": "Suchen...",
+                "search_placeholder": "Suchen",
                 "search_role_label": "Suche"
             },
             "loading": {
@@ -481,7 +602,8 @@
                 "view_forum_label": "Forum ansehen (Diskussionen und Benutzer)",
                 "view_hidden_groups_label": "Symbole verborgener Gruppen ansehen",
                 "view_last_seen_at_label": "Zuletzt online einsehen",
-                "view_post_ips_label": "IP-Adressen einsehen"
+                "view_post_ips_label": "IP-Adressen einsehen",
+                "remove_scope_button": "=> core.ref.remove"
             },
             "permissions_controls": {
                 "allow_indefinitely_button": "Immer",
@@ -506,7 +628,9 @@
             },
             "upload_image": {
                 "remove_button": "=> core.ref.remove",
-                "upload_button": "Ein Bild hochladen…"
+                "upload_button": "Ein Bild hochladen…",
+                "set_by_extension_text": "Wird von {extension} festgelegt, sodass es hier nicht geändert werden kann.",
+                "set_in_code_text": "Dies ist im Code des Forums festgelegt, sodass es hier nicht geändert werden kann."
             },
             "users": {
                 "create_user_button": "Neuen Benutzer erstellen",
@@ -541,13 +665,37 @@
                         "username": {
                             "profile_link_tooltip": "Profil von {username} besichtigen",
                             "title": "=> core.ref.username"
+                        },
+                        "email_bounced": {
+                            "title": "E-Mail-Zustellung",
+                            "bounced": "Zustellung fehlgeschlagen"
                         }
                     },
                     "invalid_column_content": "Ungültig"
                 },
                 "search_placeholder": "=> core.ref.search_users",
                 "title": "=> core.ref.users",
-                "total_users": "Gesamtzahl der Benutzer: {count}"
+                "total_users": "Gesamtzahl der Benutzer: {count}",
+                "filters_label": "Filtern nach:"
+            },
+            "streaming-warning": {
+                "check_again_button": "Erneut prüfen",
+                "detail": "Dieser Server hält Antworten, die den Browser erreichen sollten, während sie geschrieben werden, zurück und sendet sie erst, wenn sie vollständig sind. Der Fortschritt, wie beispielsweise das Leeren des Caches, sowie Antworten, die bei ihrem Eintreffen geschrieben werden, werden erst am Ende angezeigt. Deaktiviere die Pufferung für diese Website, wo immer sie aktiviert ist: PHPs `output_buffering` oder `zlib.output_compression`, Apaches `mod_deflate` (oder `flushpackets=on` für PHP-FPM hinter `mod_proxy_fcgi`), nginx’ `fastcgi_buffering` oder `proxy_buffering` sowie einen Proxy oder ein CDN vor der Website.",
+                "label": "Zurückgehaltene Antworten"
+            },
+            "email_bounces": {
+                "title": "E-Mail-Rückläufer",
+                "about": "Von deinem E-Mail-Anbieter gemeldete Rückläufer und Spam-Beschwerden, gezählt pro Zeitraum. Umfasst auch Ereignisse bei Nutzern, die ihre Adresse inzwischen korrigiert haben.",
+                "refresh": "Aktualisieren",
+                "load_error": "Rückläufer-Statistiken konnten nicht geladen werden. Bitte versuche es später erneut.",
+                "period_hour": "Letzte Stunde",
+                "period_week": "Letzte Woche",
+                "period_month": "Letzter Monat",
+                "period_total": "Allzeit",
+                "affected": "{count, plural, =0 {Derzeit sind keine Adressen betroffen} one {# derzeit betroffene Adresse} other {# derzeit betroffene Adressen}}",
+                "recovered": "{count, plural, =0 {keine wiederhergestellt} one {# wiederhergestellt} other {# wiederhergestellt}}",
+                "not_configured": "Die Bearbeitung von Rückläufern ist noch nicht vollständig eingerichtet, daher werden keine Rückläufer empfangen. <a>Überprüfe deine E-Mail-Einstellungen</a>.",
+                "view_affected": "Betroffene Benutzer anzeigen"
             }
         },
         "forum": {
@@ -569,7 +717,10 @@
                 "exit_full_screen_tooltip": "Vollbild beenden",
                 "full_screen_tooltip": "Vollbild",
                 "minimize_tooltip": "Minimieren",
-                "preview_tooltip": "Vorschau"
+                "preview_tooltip": "Vorschau",
+                "discard_button": "Verwerfen",
+                "keep_writing_button": "Weiter schreiben",
+                "restore_tooltip": "Wiederherstellen"
             },
             "composer_discussion": {
                 "body_placeholder": "Beitrag verfassen…",
@@ -598,7 +749,7 @@
                 "delete_button": "=> core.ref.delete",
                 "delete_confirmation": "Möchtest du die Diskussion wirklich löschen?",
                 "delete_forever_button": "=> core.ref.delete_forever",
-                "log_in_to_reply_button": "Anmelden zum Antworten",
+                "log_in_to_reply_button": "Antworten (Anmelden)",
                 "rename_button": "=> core.ref.rename",
                 "reply_button": "=> core.ref.reply",
                 "restore_button": "=> core.ref.restore",
@@ -645,7 +796,10 @@
                 "refresh_tooltip": "=> core.ref.refresh",
                 "start_discussion_button": "=> core.ref.start_a_discussion",
                 "skip_to_main_content": "Zum Hauptinhalt springen",
-                "toggle_sidenav_dropdown_accessible_label": "Dropdown-Menü für die Navigation umschalten"
+                "toggle_sidenav_dropdown_accessible_label": "Dropdown-Menü für die Navigation umschalten",
+                "mark_all_as_read_button": "=> core.ref.mark_all_as_read",
+                "mark_filtered_as_read_button": "Als gelesen markieren",
+                "mark_filtered_as_read_confirmation": "Möchtest du die Diskussionen, die den aktuellen Filtern entsprechen, wirklich als gelesen markieren?"
             },
             "index_sort": {
                 "az_button": "=> core.ref.title_az",
@@ -677,12 +831,17 @@
                 "mark_as_read_tooltip": "Als gelesen markieren",
                 "title": "=> core.ref.notifications",
                 "toggle_dropdown_accessible_label": "Benachrichtigungen anzeigen",
-                "tooltip": "=> core.ref.notifications"
+                "tooltip": "=> core.ref.notifications",
+                "delete_all_button": "Alle löschen"
             },
             "post": {
                 "edited_text": "Bearbeitet",
                 "edited_tooltip": "{ago} geändert von {username}",
-                "number_tooltip": "Beitrag Nr. {number}"
+                "number_tooltip": "Beitrag Nr. {number}",
+                "source_api_label": "API",
+                "source_api_tooltip": "Über die API veröffentlicht",
+                "source_app_tooltip": "Über eine verbundene App veröffentlicht",
+                "source_text": "über {source}"
             },
             "post_controls": {
                 "delete_button": "=> core.ref.delete",
@@ -824,6 +983,10 @@
             },
             "welcome_hero": {
                 "hide": "Willkommensnachricht ausblenden"
+            },
+            "user_email_bounced": {
+                "alert_message": "Die E-Mail an {email} war ein Rückläufer oder wurde als Spam gemeldet. Bitte überprüfe deine E-Mail-Adresse oder wende dich an einen Administrator.",
+                "update_button": "E-Mail aktualisieren"
             }
         },
         "lib": {
@@ -857,7 +1020,8 @@
                 "title": "Benutzer bearbeiten",
                 "username_heading": "=> core.ref.username",
                 "username_label": "=> core.ref.username",
-                "nothing_available": "Du bist nicht berechtigt, diesen Benutzer zu bearbeiten."
+                "nothing_available": "Du bist nicht berechtigt, diesen Benutzer zu bearbeiten.",
+                "clear_email_bounce_label": "Markierung für E-Mail-Rücklauf oder Spam-Beschwerde löschen"
             },
             "error": {
                 "circular_dependencies_message": "Zirkuläre Abhängigkeiten erkannt: {extensions}. Prozess abgebrochen. Bitte deaktiviere eine der Erweiterungen und versuche es erneut.",
@@ -902,6 +1066,10 @@
                     "discussion": {
                         "key": "diskussion",
                         "hint": "die ID der Diskussion"
+                    },
+                    "source": {
+                        "key": "quelle",
+                        "hint": "API oder eine durch Kommas getrennte Liste von Quellen"
                     }
                 },
                 "users": {
@@ -912,6 +1080,9 @@
                     "group": {
                         "key": "gruppe",
                         "hint": "Singular- oder Plural-Gruppennamen"
+                    },
+                    "bounced": {
+                        "key": "rückläufer"
                     }
                 }
             },
@@ -975,7 +1146,7 @@
                 "no_results_text": "Es sieht so aus, als gäbe es hier keine Ergebnisse.",
                 "no_search_text": "Du hast noch nicht nach etwas gesucht.",
                 "options_heading": "Suchoptionen",
-                "placeholder": "Suchen...",
+                "placeholder": "Suchen",
                 "preview_heading": "Suchvorschau",
                 "search_active_button_accessible_label": "Suche ändern: {query}",
                 "search_clear_button_accessible_label": "Suchanfrage löschen"
@@ -1014,6 +1185,41 @@
                 "humanTimeLong": "ll",
                 "scrubber": "MMMM YYYY",
                 "userListJoinDate": "LLL"
+            },
+            "confirm_modal": {
+                "cancel_button": "Abbrechen",
+                "confirm_button": "Bestätigen"
+            },
+            "icon_image_input": {
+                "remove_button": "Entfernen",
+                "replace_button": "Bild ersetzen",
+                "upload_button": "Bild hochladen"
+            },
+            "icon_picker": {
+                "count_text": "{count, plural, one {# Symbol} other {# Symbole}}",
+                "families": {
+                    "brands": "Marken",
+                    "classic": "Klassisch",
+                    "duotone": "Duotone",
+                    "sharp": "Sharp",
+                    "sharp_duotone": "Sharp Duotone"
+                },
+                "family_label": "Symbolfamilie",
+                "forced_style_text": "Jedes Symbol in diesem Forum wird in dem auf der Seite „Erweitert“ festgelegten Stil angezeigt, sodass der hier gewählte Stil nicht angezeigt wird, solange diese Einstellung aktiviert ist.",
+                "label": "Wähle ein Symbol",
+                "more_text": "Es werden {shown} von {count} angezeigt. Verfeinere deine Suche.",
+                "no_results_text": "Keine passenden Symbole gefunden.",
+                "open_button": "Symbol auswählen",
+                "remove_button": "Symbol entfernen",
+                "search_placeholder": "Nach Symbolen suchen oder gib eine Klasse ein",
+                "unreadable_text": "Symbole können hier nicht aufgelistet werden, da die Stile dieses Forums von einer anderen Website bereitgestellt werden, die dies nicht zulässt. Gib stattdessen die Klasse eines Symbols ein, zum Beispiel {example}.",
+                "use_button": "{value} verwenden",
+                "weights": {
+                    "light": "Dünn",
+                    "regular": "Normal",
+                    "solid": "Fett",
+                    "thin": "Schlank"
+                }
             }
         },
         "views": {
@@ -1058,7 +1264,15 @@
                 "not_found": "Die angeforderte Seite konnte nicht gefunden werden.",
                 "not_found_return_link": "Zurück zu {forum}",
                 "permission_denied": "Du hast keine Berechtigung, auf diese Seite zuzugreifen.",
-                "unknown": "Beim Laden dieser Seite ist ein Fehler aufgetreten."
+                "unknown": "Beim Laden dieser Seite ist ein Fehler aufgetreten.",
+                "not_found_actions_label": "Wohin als Nächstes",
+                "not_found_description": "Diese Seite konnte nicht gefunden werden. Möglicherweise wurde sie verschoben, oder du musst dich anmelden, um sie anzuzeigen. Hier findest du einige andere Möglichkeiten.",
+                "not_found_discussions_link": "Alle Diskussionen durchsuchen",
+                "not_found_home_link": "Zur Startseite gehen",
+                "not_found_search_button": "Suchen",
+                "not_found_search_label": "Im Forum suchen",
+                "not_found_search_placeholder": "Diskussionen durchsuchen",
+                "not_found_title": "Seite nicht gefunden"
             },
             "index": {
                 "all_discussions_heading": "=> core.ref.all_discussions",
@@ -1096,6 +1310,10 @@
                 "confirm_message": "Du hast darum gebeten, sich von den E-Mail-Benachrichtigungen „{type}” von {forumTitle} abzumelden.",
                 "success_message": "Du hast dich erfolgreich von den Benachrichtigungen zu „{type}“ aus {forumTitle} abgemeldet. Wenn du diese wieder erhalten möchtest, aktualisiere bitte deine Einstellungen ({settingsLink}).",
                 "invalid_message": "Dieser Abmeldelink ist ungültig oder wurde bereits verwendet. Für Änderungen an deinen E-Mail-Benachrichtigungen von {forumTitle} überprüfe bitte deine Einstellungen ({settingsLink})."
+            },
+            "offline": {
+                "text": "{forum} ist derzeit nicht erreichbar. Bitte überprüfe deine Internetverbindung: Die Seite wird automatisch neu geladen, sobald die Verbindung wiederhergestellt ist.",
+                "title": "Keine Verbindung"
             }
         },
         "api": {
@@ -1104,7 +1322,10 @@
                 "must_be_numeric_message": "Der {filter} Filter muss numerisch sein.",
                 "must_not_be_array_message": "Der {filter} Filter darf kein Array sein.",
                 "must_not_be_multidimensional_array_message": "Der {filter} Filter darf kein mehrdimensionales Array sein."
-            }
+            },
+            "app_icon_too_small_message": "Das App-Symbol muss mindestens {size} Pixel breit oder hoch sein, damit es auf dem Startbildschirm scharf dargestellt wird.",
+            "image_set_by_code_message": "Dieses Bild ist im Code des Forums fest vorgegeben, daher kann es hier nicht geändert werden.",
+            "image_set_by_theme_message": "Dieses Bild wird durch die Erweiterung {extension} festgelegt und kann daher hier nicht geändert werden."
         },
         "email": {
             "greeting": "Hallo {displayName},",
@@ -1122,7 +1343,9 @@
                     "unsubscribe_text": "Wenn du diese Art von Benachrichtigungen nicht mehr erhalten möchtest, [melde dich hier ab]({unsubscribeLink}).",
                     "unsubscribe_text_plain": "Wenn du diese Art von Benachrichtigungen nicht mehr erhalten möchtest, kannst du dich hier abmelden: {unsubscribeLink}",
                     "settings_text": "Verwalte deine Benachrichtigungseinstellungen [hier]({settingsLink}).",
-                    "settings_text_plain": "Verwalte deine Benachrichtigungseinstellungen hier: {settingsLink}"
+                    "settings_text_plain": "Verwalte deine Benachrichtigungseinstellungen hier: {settingsLink}",
+                    "main_text_generic": "Diese E-Mail wurde an {email} gesendet, da für dein Konto auf [{forumTitle}]({forumUrl}) E-Mail-Benachrichtigungen aktiviert sind.",
+                    "main_text_generic_plain": "Diese E-Mail wurde an {email} gesendet, da für dein Konto auf {forumTitle} E-Mail-Benachrichtigungen aktiviert sind."
                 }
             },
             "activate_account": {
@@ -1216,7 +1439,10 @@
             "users": "Benutzer",
             "view": "Anzeigen",
             "write_a_reply": "Eine Antwort schreiben…",
-            "you": "Du"
+            "you": "Du",
+            "icon_image": "Symbol-Bild",
+            "icon_image_text": "Ein Bild, das anstelle des Symbols angezeigt werden soll. Das Symbol wird weiterhin verwendet, wenn ein Bild nicht angezeigt werden kann. PNG, JPEG, GIF, WebP oder BMP; animierte Bilder behalten ihr erstes Bild bei.",
+            "icon_image_animated_webp_text": "Animierte WebP-Dateien benötigen den Imagick-Bildtreiber."
         },
         "group": {
             "admin": "Administrator",

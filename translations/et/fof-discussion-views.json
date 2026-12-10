@@ -2,18 +2,18 @@
     "core": {
         "ref": {
             "most_viewed": "Enim vaadatud",
-            "least_viewed": ""
+            "least_viewed": "Vähim vaadatud"
         },
         "forum": {
             "index_sort": {
-                "most_viewed_button": "",
-                "least_viewed_button": ""
+                "most_viewed_button": "=> core.ref.most_viewed",
+                "least_viewed_button": "=> core.ref.least_viewed"
             }
         },
         "lib": {
             "index_sort": {
-                "most_viewed_button": "",
-                "least_viewed_button": ""
+                "most_viewed_button": "=> core.ref.most_viewed",
+                "least_viewed_button": "=> core.ref.least_viewed"
             }
         }
     },
@@ -23,7 +23,7 @@
                 "title": "Nulli vestluste vaatamiste arv",
                 "submit": "OK",
                 "label": "Määra vaatamiste arv",
-                "invalid": ""
+                "invalid": "Palun sisesta number, mis on suurem või võrdne kui 0"
             },
             "discussion_controls": {
                 "resetviews_button": "Määra vaatamiste arv"
@@ -35,14 +35,14 @@
             },
             "settings": {
                 "ignore_crawlers": "Ignoreeri roboteid",
-                "dedupe_ttl": "",
-                "dedupe_ttl_help": ""
+                "dedupe_ttl": "Sekundeid enne kui vaatajat uuesti arvestatakse",
+                "dedupe_ttl_help": "Kui kaua hoitakse külastajat meeles pärast vestluse vaatamist, et teda ei loetaks mitmeks vaatajaks. Sisesta 0 kui soovid loendada igat vaatamist."
             }
         },
         "lib": {
             "gambits": {
                 "popular": {
-                    "key": ""
+                    "key": "populaarne"
                 }
             }
         }

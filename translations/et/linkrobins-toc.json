@@ -2,16 +2,16 @@
     "linkrobins-toc": {
         "admin": {
             "settings": {
-                "max_depth_label": "",
-                "max_depth_help": "",
-                "min_headings_label": "",
-                "min_headings_help": ""
+                "max_depth_label": "Maksimaalne pealkirja sügavus",
+                "max_depth_help": "Kõige sügavam pealkirja tase, mis lisatakse sisukorda (1-3). Vaikeväärtus on 3.",
+                "min_headings_label": "Minimaalne pealkiri, mida näidata",
+                "min_headings_help": "Näita sisukorda ainult postitustest, milles on vähemalt nii palju pealkirjasid. Vaikeväärtus on 2."
             }
         },
         "forum": {
             "toc": {
-                "heading": "",
-                "copy_link": ""
+                "heading": "Sisu",
+                "copy_link": "Link on kopeeritud"
             }
         }
     }

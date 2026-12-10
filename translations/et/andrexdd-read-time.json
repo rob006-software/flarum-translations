@@ -1,0 +1,21 @@
+{
+    "andrexdd-read-time": {
+        "admin": {
+            "settings": {
+                "words_per_minute_label": "Sõnu minutis",
+                "words_per_minute_help": "",
+                "minimum_word_count_label": "Minimaalne sõnade arv",
+                "minimum_word_count_help": ""
+            }
+        },
+        "forum": {
+            "discussion_list": {
+                "read_time_label": "{count, plural, one {# min. lugemine} other {# min. lugemine}}",
+                "read_time_a11y_label": "{count, plural, one {Hinnanguline lugemise aeg: # minut} other {Hinnanguline lugemise aeg: # minutit}}"
+            },
+            "hero": {
+                "read_time_label": "{count, plural, one {# minut loetud} other {# minutit loetud}}"
+            }
+        }
+    }
+}

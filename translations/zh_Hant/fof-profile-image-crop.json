@@ -2,11 +2,13 @@
     "fof-profile-image-crop": {
         "forum": {
             "modal": {
+                "animation_flattened": "",
                 "crop_too_small": "",
                 "error": {
-                    "failed_to_load_cropper": "無法載入圖像裁剪器。",
                     "generic_resize": "裁剪圖像和調整圖像大小時出現問題。",
-                    "get_image_data": "裁剪失敗。請確保瀏覽器的指紋識別保護已禁用。"
+                    "get_image_data": "裁剪失敗。請確保瀏覽器的指紋識別保護已禁用。",
+                    "unreadable_image": "",
+                    "failed_to_load_cropper": "無法載入圖像裁剪器。"
                 },
                 "help_text": "",
                 "submit_button": "上傳",

@@ -1,9 +1,9 @@
 {
     "ernestdefoe-member-map": {
         "admin": {
-            "widget": "",
+            "widget": "Kus me oleme",
             "permissions": {
-                "view": "",
+                "view": "Vaata liikmete kaarti",
                 "list": "",
                 "travel": "",
                 "meetup": ""
@@ -11,8 +11,17 @@
             "settings": {
                 "nav": "",
                 "profile": "",
+                "distance_units": "",
+                "distance_units_help": "",
+                "distance_units_auto": "",
+                "distance_units_km": "",
+                "distance_units_mi": "",
                 "jitter": "",
                 "jitter_help": "",
+                "trip_radius_km": "",
+                "trip_radius_km_help": "",
+                "trip_max_alerts": "",
+                "trip_max_alerts_help": "",
                 "allow_indexing": "",
                 "allow_indexing_help": "",
                 "meetup_tag": "",
@@ -166,6 +175,7 @@
                 "member_map_no_place": "",
                 "member_map_slow_down": "",
                 "member_map_unavailable": "",
+                "member_map_busy": "",
                 "member_map_bad_trip": "",
                 "member_map_too_many_trips": "",
                 "member_map_bad_meetup": "",

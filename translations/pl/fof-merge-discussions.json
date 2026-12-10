@@ -3,7 +3,7 @@
         "forum": {
             "modal": {
                 "title": "Scal dyskusje",
-                "search_discussions_placeholder": "Szukaj dyskusji...",
+                "search_discussions_placeholder": "Szukaj dyskusji…",
                 "ordering_heading": "Kolejność scalania",
                 "ordering_date_label": "Włącz posty wg daty utworzenia",
                 "ordering_date_help": "Posty w docelowej dyskusji będą posortowane na podstawie ich daty utworzenia",
@@ -28,7 +28,7 @@
                 "merge": "=> fof-merge-discussions.ref.merge"
             },
             "post": {
-                "merged": "{count, plural, one {Scalono # post z {titles}.} few {Scalono # posty z {titles}.} other {Scalono # postów z {titles}.}}"
+                "merged": "{count, plural, one {Scalono # post z {titles}.} few {Scalono # posty z {titles}.} many {Scalono # postów z {titles}.} other {Scalono # posta z {titles}.}}"
             }
         },
         "admin": {
@@ -65,8 +65,17 @@
         "lib": {
             "browser": {
                 "discussion": {
-                    "merged_away": "Włączono {discussion} do {new_discussion}",
-                    "merged_into": "Do {discussion} scalono posty z {original_discussion_ids_count} dyskusji (łącznie: {post_count})"
+                    "merged_away": "Scalono dyskusję {discussion} z {new_discussion}",
+                    "merged_into": "Scalono {post_count, plural, one {# post} few {# posty} many {# postów} other {# posta}} z {original_discussion_ids_count} dyskusji w dyskusję {discussion}"
+                }
+            }
+        }
+    },
+    "core": {
+        "email": {
+            "notification": {
+                "types": {
+                    "discussionMerged": "Scalenie Twoich dyskusji"
                 }
             }
         }

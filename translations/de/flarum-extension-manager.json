@@ -9,14 +9,18 @@
                     "submit_button": "Senden",
                     "token_label": "Token",
                     "type_label": "Typ",
-                    "unchanged_token_placeholder": "(unverändert)"
+                    "unchanged_token_placeholder": "(unverändert)",
+                    "username_placeholder": "Benutzername",
+                    "secret_placeholder": "Token oder Passwort"
                 },
                 "delete_confirmation": "Bist du sicher, dass du diese Authentifizierungsmethode löschen möchtest?",
                 "delete_label": "Authentifizierungsmethode löschen",
                 "edit_label": "Authentifizierungsmethode bearbeiten",
                 "fields": {
                     "host": "Host",
-                    "token": "Token"
+                    "token": "Token",
+                    "username": "Benutzername",
+                    "password": "Passwort"
                 },
                 "no_auth_methods_configured": "Keine Authentifizierungsmethoden konfiguriert. Dies ist eine optionale fortgeschrittene Funktion, um die Installation aus privaten Repositories zu ermöglichen.",
                 "remove_button_label": "Authentifizierungsmethode entfernen",
@@ -25,8 +29,28 @@
                     "github-oauth": "GitHub OAuth",
                     "gitlab-oauth": "GitLab OAuth",
                     "gitlab-token": "GitLab Token",
-                    "bearer": "HTTP-Bearer"
-                }
+                    "bearer": "HTTP-Bearer",
+                    "http-basic": "Benutzername & Passwort"
+                },
+                "help": "Für private Repositorys und kostenpflichtige Marktplätze. Die Daten werden in der Datei „auth.json“ gespeichert, die von Composer gelesen wird und sich außerhalb des Web-Stammverzeichnisses befindet.",
+                "stat": "{count, plural, one {Host kann sich anmelden} other {Hosts können sich anmelden}}",
+                "remove_host_label": "{name} entfernen",
+                "remove_q": "Entfernen?",
+                "submit_button": "Anmeldedaten speichern",
+                "token_stored": "Token gespeichert",
+                "username_stored": "Benutzername {username}",
+                "show": "Anzeigen",
+                "hide": "Ausblenden",
+                "type_help": {
+                    "github-oauth": "Private GitHub-Repositories",
+                    "gitlab-token": "GitLab.com oder dein eigenes GitLab",
+                    "bearer": "Marktplätze, die dir einen API-Token zum Zugriff geben",
+                    "http-basic": "Private Packagist und ältere Repositorys"
+                },
+                "create_github_token": "GitHub-Token mit Repo-Scope erstellen",
+                "create_gitlab_token": "GitLab-Zugangstoken erstellen",
+                "github_token_note": "Composer auf {forum}",
+                "write_only": "Der Extension Manager zeigt gespeicherte Anmeldedaten niemals an – auch dir nicht. Er zeigt lediglich an, für welche Hosts Anmeldedaten vorhanden sind. Um Anmeldedaten zu ändern, gib den neuen Wert ein; dieser ersetzt den alten."
             },
             "composer": {
                 "add_repository_label": "Repository hinzufügen",
@@ -43,6 +67,23 @@
                         "beta": "Beta",
                         "alpha": "Alpha",
                         "dev": "Dev"
+                    },
+                    "stat": "niedrigste akzeptierte Version",
+                    "recommended": "empfohlen",
+                    "prefer_stable": "Stabile Version bevorzugen, sofern eine verfügbar ist",
+                    "prefer_stable_help": "Wenn für eine Erweiterung sowohl eine Beta- als auch eine fertige Version verfügbar ist, die funktionieren würde, solltest du die fertige Version wählen.",
+                    "short": {
+                        "stable": "nur fertige",
+                        "rc": "Release-Kandidaten",
+                        "alpha": "Vorschauversionen",
+                        "dev": "Unveröffentlichter Code"
+                    },
+                    "means": {
+                        "stable": "Nur fertige Versionen. Flarum 2 selbst ist stabil, aber viele der Erweiterungen befinden sich noch in der Beta-Phase oder sind Release-Kandidaten, und diese können hier nicht installiert werden.",
+                        "rc": "Release-Kandidaten sowie fertige Versionen.",
+                        "beta": "Auch Beta-Versionen. Viele Flarum-2-Erweiterungen werden nach wie vor als Beta-Versionen oder Release-Kandidaten veröffentlicht, daher ist dies die übliche Wahl.",
+                        "alpha": "Auch Alpha-Versionen – frühe Programmcode-Versionen, bei denen Änderungen zu erwarten sind.",
+                        "dev": "Unveröffentlichter Code direkt aus einem Entwicklungszweig, der sich ändern kann, ohne dass sich die Versionsnummer ändert."
                     }
                 },
                 "repositories": {
@@ -51,15 +92,36 @@
                     "types": {
                         "composer": "composer",
                         "vcs": "vcs",
-                        "path": "pfad"
+                        "path": "pfad",
+                        "artifact": "Ordner mit Paketarchiven"
                     },
                     "add_modal": {
                         "name_label": "Name",
                         "type_label": "Typ",
                         "url": "URL",
                         "submit_button": "Senden"
+                    },
+                    "none": "Nur Packagist. Es können keine privaten oder kostenpflichtigen Pakete installiert werden.",
+                    "stat": "{count, plural, one {Repository} other {Repositorys}}",
+                    "filter": "Repositorys filtern",
+                    "no_match": "Kein Repository gefunden, das mit „{query}“ übereinstimmt.",
+                    "open": "In neuem Tab öffnen",
+                    "remove_named": "{name} entfernen?",
+                    "duplicate": "Dieses Repository wurde bereits eingetragen.",
+                    "will_add": "Fügt {name} von {where} hinzu.",
+                    "type_help": {
+                        "vcs": "GitHub, GitLab, Bitbucket oder einem beliebigen Git-Host",
+                        "composer": "Private Packagist oder ein bezahlter Marktplatz",
+                        "path": "Ein lokaler Checkout, zu Entwicklungszwecken"
+                    },
+                    "placeholders": {
+                        "vcs": "https://github.com/du/deine-erweiterung",
+                        "composer": "https://repo.beispiel.de",
+                        "path": "/home/du/extensions/deine-erweiterung"
                     }
-                }
+                },
+                "config_failed": "Der Extension Manager konnte die Datei „composer.json“ nicht lesen. Es wurden keine Änderungen vorgenommen.",
+                "remove_repository_label": "{name} entfernen"
             },
             "exceptions": {
                 "composer_command_failure": "Ausführung fehlgeschlagen. Überprüfe die Composer-Logs in storage/logs/composer.",
@@ -75,7 +137,7 @@
             "extensions": {
                 "already_installed": "Diese Erweiterung ist bereits installiert",
                 "check_why_it_failed_updating": "Zeige, warum sie nicht auf die neueste Version aktualisiert wurde.",
-                "install": "Installiere eine neue Erweiterung",
+                "install": "Neue Erweiterung installieren",
                 "install_help": "Gib den Namen des Erweiterungspakets ein, um fortzufahren. Du kannst eine <semantic_link>semantische Version</semantic_link> im Format <code>Anbieter/Paketname:Version</code> angeben. Besuche {link}, um verfügbare Pakete zu durchsuchen.\n",
                 "proceed": "Fortfahren",
                 "remove": "Deinstallieren",
@@ -84,7 +146,20 @@
                 "successful_update": "{extension} wurde erfolgreich aktualisiert, leite weiter...",
                 "update": "Aktualisieren",
                 "update_soft_label": "Soft-Aktualisierung",
-                "update_hard_label": "Hard-Aktualisierung"
+                "update_hard_label": "Hard-Aktualisierung",
+                "update_one": "{name} aktualisieren",
+                "repin_confirm": "Dieses Forum erfordert eine bestimmte Version {count, plural, one {einer Erweiterung} other {von # Erweiterungen}}; daher kann eine neuere Version erst installiert werden, wenn diese Anforderung geändert wird. Wenn du fortfährst, wird die Datei „composer.json“ aktualisiert, sodass die neue Version vorausgesetzt wird, bevor etwas heruntergeladen wird. Durch ein Rollback wird die Anforderung wieder auf den ursprünglichen Stand zurückgesetzt.",
+                "remove_files": "Dateien entfernen",
+                "remove_confirm": "",
+                "enabled": "aktiviert",
+                "disabled": "deaktiviert",
+                "version_unknown": "unbekannte Version",
+                "library": "Composer-Paket",
+                "library_why": "Eine Bibliothek, die dieses Forum in seiner eigenen composer.json-Datei benötigt. Du verfügst über keine Einstellungsseite, und der Extension Manager bietet nie an, sie zu entfernen.",
+                "path_install": "lokaler Checkout",
+                "path_install_why": "Diese Erweiterung ist ein symbolischer Link zu einem Verzeichnis auf diesem Server, es handelt sich also wahrscheinlich um eine Erweiterung, an der du gerade arbeitest. Der Extension Manager wird sie nicht ersetzen – aktualisiere sie stattdessen mittels Git.",
+                "open_settings": "Einstellungen von {name} öffnen",
+                "learn_more": "Mehr erfahren"
             },
             "file_permissions": "Der Erweiterungsmanager benötigt Lese- und Schreibrechte auf den folgenden Dateien und Verzeichnissen: composer.json, composer.lock, vendor, storage, storage/.composer\n",
             "major_updater": {
@@ -116,9 +191,17 @@
                             "premium": "Premium",
                             "unstable": "Instabil"
                         },
-                        "downloads": "{count, plural, one {{formattedCount} Download} other {{formattedCount} Downloads}}"
+                        "downloads": "{count, plural, one {{formattedCount} Download} other {{formattedCount} Downloads}}",
+                        "abandoned_why": "Dem Autor zufolge – oder laut Flarums Liste der eingestellten Erweiterungen – wird sie nicht mehr gepflegt. Möglicherweise funktioniert sie aber noch.",
+                        "abandoned_for": "Wird nicht mehr gepflegt: Verwende stattdessen {replacement}.",
+                        "replaced": "ersetzt",
+                        "replaced_by": "ersetzt durch {replacement}",
+                        "replaced_why": "Dieser Name ist veraltet. Die Erweiterung wurde in ein neues Paket verschoben, und wenn du den alten Namen installierst, erhältst du die neue Erweiterung unter der falschen ID, die dann nicht aktiviert werden kann.",
+                        "install_replacement": "{replacement} installieren",
+                        "installed_as": "als {replacement} installiert",
+                        "replacement_installed": "{replacement} ist installiert"
                     },
-                    "search": "Suchen...",
+                    "search": "Suchen",
                     "server_error": "Der Dienst ist derzeit nicht verfügbar. Bitte versuche es später erneut.",
                     "sort": {
                         "top": "Meistgeladen",
@@ -129,9 +212,28 @@
                         "discover": "Entdecken",
                         "extensions": "Erweiterungen",
                         "languages": "Sprachen",
-                        "themes": "Themen"
+                        "themes": "Themen",
+                        "label": "Anzeigen",
+                        "all": "Alle",
+                        "widgets": "Widgets"
                     },
                     "title": "Erweiterungen",
+                    "search_button": "Suchen",
+                    "searching": "Wird gesucht…",
+                    "hint": "Alle auf Packagist veröffentlichten Flarum-Erweiterungen, sortiert nach der höchsten Nutzungshäufigkeit.",
+                    "against": "Mit der Flarum-Version {version} abgeglichen, auf der dieses Forum läuft.",
+                    "no_match": "Auf Packagist gibt es keine Treffer für „{query}“.",
+                    "show_more": "Mehr anzeigen",
+                    "loading_more": "Wird geladen…",
+                    "open_packagist": "{name} auf Packagist",
+                    "compat": {
+                        "incompatible": "nicht für dieses Flarum",
+                        "incompatible_why": "Die neueste Version erfordert „flarum/core“ {requires}.",
+                        "unknown": "konnte nicht prüfen",
+                        "needs_stability": "benötigt {level} in Quellen",
+                        "prerelease": "{version} – eine Vorabversion",
+                        "checking": "Wird geprüft…"
+                    },
                     "premium_extension_terms": "Bedingungen für Premium-Erweiterungen",
                     "party_filter": {
                         "all": "Alle",
@@ -170,14 +272,23 @@
                         "success": "Erfolgreich",
                         "failure": "Fehlgeschlagen",
                         "pending": "Ausstehend",
-                        "running": "In Bearbeitung"
+                        "running": "In Bearbeitung",
+                        "rolled_back": "Rückgängig gemacht"
                     },
                     "task_just_started": "Aufgabe hat gerade begonnen",
-                    "title": "Warteschlange"
+                    "title": "Warteschlange",
+                    "flarum": "Flarum",
+                    "new_version": "{version} (neu)",
+                    "removed_version": "{version} (entfernt)",
+                    "nothing": "Nichts wurde geändert",
+                    "migrations": "Datenbank geändert ({count, plural, one {# Änderung} other {# Änderungen}})."
                 },
                 "settings": {
                     "title": "Optionen und Warteschlange",
                     "description": "Konfiguriere den Erweiterungsmanager und überprüfe die Vorgänge in der Warteschlange."
+                },
+                "installed": {
+                    "title": "Installiert ({count})"
                 }
             },
             "settings": {
@@ -197,11 +308,511 @@
                 "last_update_checked_at": "Letzte Überprüfung auf Updates: ",
                 "run_global_update": "Globale Aktualisierung starten",
                 "updater_title": "Aktualisierungen",
-                "updater_help": "Führt eine Überprüfung auf neue Erweiterungen und Flarum-Updates durch."
+                "updater_help": "Führt eine Überprüfung auf neue Erweiterungen und Flarum-Updates durch.",
+                "some_newer": "{count, plural, one {# Erweiterung hat} other {# Erweiterungen haben}} eine neuere Version.",
+                "core_newer": "Von Flarum selbst gibt es eine neuere Version.",
+                "some_newer_and_core": "{count, plural, one {# Erweiterung hat} other {# Erweiterungen haben}} eine neuere Version und von Flarum auch.",
+                "check_line": "",
+                "check_now": "Jetzt prüfen",
+                "check_overdue": "",
+                "checking": "Wird geprüft…",
+                "update_all": "Alle {count} aktualisieren",
+                "starting": "Wird gestartet…",
+                "ago": {
+                    "minutes": "vor {count, plural, one {# Minute} other {# Minuten}}",
+                    "hours": "vor {count, plural, one {# Stunde} other {# Stunden}}",
+                    "days": "vor {count, plural, one {# Tag} other {# Tagen}}"
+                },
+                "banner": {
+                    "title": "{count, plural, one {# Paket hat} other {# Pakete haben}} eine neuere Version",
+                    "details": "",
+                    "more": "und {count} weitere",
+                    "open": "Näher ansehen",
+                    "dismiss": "Nicht jetzt"
+                },
+                "core": {
+                    "loading": "Flarum wird geprüft…",
+                    "running": "Dieses Forum verwendet Flarum {version}.",
+                    "current": "Keine neuere Flarum-Version seit der letzten Überprüfung veröffentlicht.",
+                    "update_to": "Flarum auf {version} aktualisieren",
+                    "confirm": "",
+                    "preflight": "",
+                    "failed": "",
+                    "blocked": "",
+                    "clear": "Für jede installierte Erweiterung gibt es eine Version, die mit Flarum {version} kompatibel ist.",
+                    "updating_too": "",
+                    "checking": "{count, plural, one {# weitere Erweiterung} other {# weitere Erweiterungen}} werden geprüft…",
+                    "overrides": "",
+                    "row_overrides": "",
+                    "row_blocked": "",
+                    "row_updating": "",
+                    "row_unknown": "",
+                    "nightly": {
+                        "title": "",
+                        "help": "",
+                        "button": "",
+                        "confirm": ""
+                    }
+                }
             },
             "update_successful": "Flarum erfolgreich aktualisiert.",
             "why_not_modal": {
                 "title": "Warum wird es nicht aktualisiert"
+            },
+            "actions": {
+                "add": "Hinzufügen",
+                "cancel": "Abbrechen",
+                "remove": "Entfernen",
+                "save": "Speichern"
+            },
+            "page": {
+                "load_failed": "",
+                "load_timeout": "",
+                "try_again": "Erneut versuchen"
+            },
+            "release_notes": {
+                "title": "{name}: was ist neu seit {from}",
+                "on_github": "",
+                "none": "",
+                "empty_release": "",
+                "failed": ""
+            },
+            "run": {
+                "abandoned": {
+                    "intro": "",
+                    "intro_stopped": "",
+                    "announce": "",
+                    "no_replacement": "",
+                    "replaced": ""
+                },
+                "working": "Wird aktualisiert",
+                "done": "Aktualisierung abgeschlossen",
+                "failed": "Aktualisierung abgebrochen",
+                "rolled_back": "Aktualisierung rückgängig gemacht",
+                "target": {
+                    "update": "{packages} wird aktualisiert",
+                    "install": "{packages} wird installiert",
+                    "remove": "{packages} wird entfernt",
+                    "more": "{shown} und {count} weitere"
+                },
+                "details": "Details zur Aktualisierung",
+                "start_failed": "Die Aktualisierung konnte nicht gestartet werden, und im Forum wurde kein Grund dafür genannt. Es hat sich nichts geändert.",
+                "phases_label": "Fortschritt",
+                "phases": {
+                    "plan": "Ermitteln, was sich ändern wird",
+                    "fetch": "Wird heruntergeladen",
+                    "apply": "Dateien werden ausgetauscht",
+                    "finalise": "Wird abgeschlossen"
+                },
+                "working_out": "",
+                "working_on": "{item} — {index} von {total}",
+                "steps": {
+                    "check_the_site": "Überprüfung der Website",
+                    "work_out_what_changes": "Ermitteln, was sich ändern wird",
+                    "check_file_permissions": "Dateiberechtigungen prüfen",
+                    "register": "Composer-Einträge aktualisieren",
+                    "migrations": "Datenbank-Migration ausführen",
+                    "assets": "Assets veröffentlichen",
+                    "caches": "Caches leeren",
+                    "code_cache": "PHP Code-Cache leeren",
+                    "check_the_site_again": "Erneute Überprüfung der Website",
+                    "tidy_the_trash": "Aufräumen alter Kopien"
+                },
+                "failed_at": "Abgebrochen während: {step}",
+                "failed_at_step": "Abgebrochen während: {phase} → {step}",
+                "roll_back": "Diese Aktualisierung rückgängig machen",
+                "rolling_back": "Wird rückgängig gemacht…",
+                "roll_back_confirm": "",
+                "roll_back_confirm_db": "",
+                "rollback_failed": "",
+                "dismiss": "Verwerfen",
+                "reload_page": "Seite neu laden",
+                "reload_page_why": "",
+                "another_driver": "Ein Hintergrundprozess führt gerade den nächsten Schritt aus, daher überwacht diese Seite lediglich.",
+                "nothing_moved": "",
+                "cannot_drive": "",
+                "cannot_reach_short": "",
+                "cannot_reach": ""
+            },
+            "trash": {
+                "title": "Rollback-Kopien",
+                "help": "Bei jeder Aktualisierung werden die ersetzten Versionen beibehalten, sodass ein Rollback möglich ist. Kopien, die für kein Rollback mehr benötigt werden, werden nach jeder Aktualisierung und jede Nacht bereinigt. Die Kopien, die für die neueste Aktualisierung benötigt werden, werden niemals entfernt.",
+                "size": "Platzbedarf",
+                "size_value": "{size} in {count, plural, one {# Kopie} other {# Kopien}}",
+                "freeable": "",
+                "freeable_value": "{size} — {count, plural, one {# Eintrag} other {# Einträge}}",
+                "freeable_none": "Nichts – alles, was aufbewahrt wird, wird noch gebraucht",
+                "last": "Zuletzt aufgeräumt",
+                "last_value": "{when} — {count, plural, =0 {Nichts aufzuräumen} other {# entfernt, {size} freigegeben}}",
+                "last_never": "Noch nie",
+                "keep_days": "Rollback-Kopien aufbewahren für",
+                "days": "Tage",
+                "keep_runs": "oder die letzten",
+                "runs": "Aktualisierungen",
+                "prune": "Jetzt aufräumen",
+                "pruning": "Wird aufgeräumt…",
+                "saved": "Gespeichert.",
+                "rule": "",
+                "confirm": "",
+                "done": "",
+                "failed": "Der Extension Manager konnte seine Rollback-Kopien nicht lesen."
+            },
+            "host": {
+                "title": "Dieser Host",
+                "status": {
+                    "ok": "OK",
+                    "warn": "Warnung",
+                    "fail": "Problem"
+                },
+                "spawn_ok": "",
+                "spawn_ok_why": "",
+                "in_process": "",
+                "in_process_why": "",
+                "in_process_limits": "",
+                "in_process_fix_ini": "",
+                "in_process_fix": "",
+                "in_process_no_php": "",
+                "memory_in_process": "Speicher: {limit} (angehoben während Composer läuft)",
+                "memory_in_process_why": "",
+                "time_none": "Ausführungslimit: keines",
+                "time_limit": "Ausführungslimit: {seconds} Sekunden",
+                "time_in_process_lifted": "",
+                "time_in_process_locked": "",
+                "time_in_process_retry": "",
+                "git_needed": "",
+                "git_needed_why": "",
+                "git_needed_token": "",
+                "git_needed_git": "",
+                "ssh_differs": "",
+                "php_found": "PHP auf der Befehlszeile: {path} {version}",
+                "php_found_why": "",
+                "php_found_override_why": "",
+                "php_hidden": "",
+                "php_hidden_why": "",
+                "php_hidden_fix_plesk": "",
+                "php_hidden_fix_cpanel": "",
+                "php_hidden_fix_generic": "",
+                "php_fails": "",
+                "php_fails_why": "Ausführung fehlgeschlagen mit: {error}",
+                "php_missing": "Kein PHP auf der Befehlszeile wurde gefunden",
+                "php_missing_why": "",
+                "php_override_broken_title": "",
+                "php_override_broken": "",
+                "php_override_detected": "",
+                "php_override_hint": "",
+                "summary_in_process": "",
+                "summary_in_process_time": "",
+                "summary_in_process_git": "",
+                "php_setting_label": "",
+                "php_setting_help": "",
+                "php_setting_save": "Speichern",
+                "php_setting_clear": "Löschen",
+                "php_setting_saved": "Gespeichert. Der Extension Manager wird dieses PHP verwenden.",
+                "php_setting_cleared": ""
+            }
+        },
+        "api": {
+            "unknown_action": "Unbekannte Aktion.",
+            "apply": {
+                "local_path": "",
+                "move_aside_failed": "",
+                "move_in_failed": "",
+                "previous_unfinished": ""
+            },
+            "change": {
+                "added": "{package} {version} (neu)",
+                "removed": "{package} {version} (entfernt)"
+            },
+            "check": {
+                "no_lock": ""
+            },
+            "composer": {
+                "abandoned_no_replacement": "",
+                "abandoned_replaced": "",
+                "advice_memory": "",
+                "advice_time": "",
+                "and_more": "und {count} weitere",
+                "assets_published": "Assets veröffentlicht",
+                "autoloader_copy_failed": "",
+                "broke_site_no_restore": "",
+                "broke_site_restored": "",
+                "caches_cleared": "",
+                "autoload_files_pruned": "",
+                "composer_failed": "Composer fehlgeschlagen:",
+                "core_db_failed": "",
+                "core_db_failed_undone": "",
+                "core_db_unchanged": "",
+                "core_moved": "",
+                "core_same_version": "",
+                "downloaded": "{package} heruntergeladen",
+                "flarum_command_failed": "`flarum {command}` fehlgeschlagen:",
+                "health_503_waiting": "",
+                "health_down_before": "",
+                "health_no_address": "",
+                "health_not_checked": "",
+                "health_ok_after": "Die Website antwortet nach der Aktualisierung normal.",
+                "health_ok_before": "Die Webseite antwortet vor dem Beginn.",
+                "health_still_down": "",
+                "limit_joiner": "und ",
+                "limit_memory": "",
+                "limit_note": "",
+                "limit_time": "",
+                "migrations_none": "",
+                "migrations_run": "",
+                "missing": "",
+                "needs_git": "",
+                "no_archive": "",
+                "not_in_plan": "{package} wurde nicht eingeplant.",
+                "nothing_changed_install": "Es hat sich nichts geändert – dieses Paket ist in dieser Version bereits installiert.",
+                "nothing_changed_remove": "",
+                "nothing_moved_pinned": "",
+                "nothing_to_do": "nichts zu tun",
+                "nothing_to_update": "",
+                "permissions_not_checked": "Dateiberechtigungen wurden auf diesem Host nicht überprüft",
+                "plan_unreadable": "",
+                "permissions_ok": "Jede Datei, die durch diese Aktualisierung geändert wird, ist schreibbar",
+                "pin_raised": "{package} wird in {version} statt in {current} benötigt",
+                "pinned_to": "",
+                "plan_unwritable": "",
+                "registered": "",
+                "reread_done": "",
+                "resolve_failed": "",
+                "abandoned_blocked": "",
+                "resolve_gave_up": "",
+                "resolve_retrying": "",
+                "save_before_resolve_failed": "Eine Kopie von {file} konnte vor der Auflösung nicht gespeichert werden, daher wurde nichts gestartet.",
+                "still_wants_changes": "",
+                "stopped": "",
+                "stopped_memory": "",
+                "stopped_time": "",
+                "stopped_unknown": "",
+                "the_error_was": "Der Fehler war: {error}",
+                "replaced_core_class": "",
+                "tidy_left": "",
+                "tidy_no_storage": "",
+                "tidy_nothing": "",
+                "tidy_removed": "",
+                "tidy_rest_tonight": "Der Rest wird heute nacht aufgeräumt.",
+                "wait_too_long": "Die Dateien wurden aktualisiert. Dieser Host liest sie erst {seconds, plural, one {in einer Sekunde} other { alle # Sekunden}} erneut ein, was hier zu lange dauert – starte PHP-FPM neu, damit die Aktualisierung sofort wirksam wird.",
+                "waiting_reread": "",
+                "web_cache_cleared": "",
+                "will_change": "{count, plural, one {# Paket} other {# Pakete}} werden geändert: {list}"
+            },
+            "config": {
+                "basic_needs_username": "https-basic benötigt einen Benutzernamen sowie ein Passwort.",
+                "credential_empty": "",
+                "json_encode_failed": "{file} konnte nicht kodiert werden: {error}",
+                "json_invalid": "{file} ist kein gültiges JSON, daher wird es vom Extension Manager nicht überschrieben. Korrigiere es zunächst manuell – {error}.",
+                "json_refuse_write": "Das Schreiben von {file} wird verweigert: Das Ergebnis lässt sich nicht analysieren.",
+                "json_replace_failed": "{path} konnte nicht ersetzt werden.",
+                "json_unreadable": "{path} konnte nicht gelesen werden.",
+                "json_write_failed": "",
+                "no_credential": "",
+                "not_a_hostname": "",
+                "repo_ambiguous": "",
+                "repo_bad_url": "",
+                "repo_exists": "Dieses Repository ist bereits eingerichtet.",
+                "repo_insecure": "",
+                "repo_missing": "Dieses Repository ist nicht in composer.json.",
+                "repo_needs_url": "Ein Repository benötigt eine URL.",
+                "repo_path_not_url": "",
+                "repo_type_unsupported": "",
+                "stability_invalid": "",
+                "takes_effect_next_time": "",
+                "unknown_credential_type": "",
+                "unknown_error": "unbekannter Fehler"
+            },
+            "core": {
+                "no_lock": ""
+            },
+            "discover": {
+                "unexpected": "",
+                "unreachable": "Packagist konnte nicht erreicht werden."
+            },
+            "fetch": {
+                "checksum": "",
+                "download_failed": "",
+                "not_archive": "",
+                "not_https": "",
+                "path_escapes": "",
+                "private_hint": "",
+                "read_entry_failed": "",
+                "staging_failed": ""
+            },
+            "flarum_command": {
+                "no_console": "",
+                "unknown": ""
+            },
+            "fresh": {
+                "cleared": "",
+                "needs_web": "",
+                "waiting_request": ""
+            },
+            "fs": {
+                "create_failed": "{path} konnte nicht erstellt werden",
+                "read_failed": "{path} konnte nicht gelesen werden."
+            },
+            "git": {
+                "add_token": "",
+                "blocked": "",
+                "git_only": ""
+            },
+            "health": {
+                "answered": "Die Webseite hat geantwortet mit {status}.",
+                "asked_directly": "",
+                "never_reached": "",
+                "no_answer": "",
+                "no_response": "keine Antwort"
+            },
+            "capability": {
+                "disk_free": "Speicherplatz: {gb} GB frei",
+                "disk_unknown": "Speicherplatz: unbekannt",
+                "disk_why": "",
+                "memory": "Speicher: {memory}",
+                "memory_full": "",
+                "memory_none": "",
+                "memory_targeted": "",
+                "opcache_delay": "",
+                "opcache_handled": "",
+                "opcache_never_rereads": "",
+                "opcache_off": "",
+                "opcache_off_why": "",
+                "opcache_rereads": "",
+                "opcache_restart": "",
+                "summary_full": "",
+                "summary_none": "",
+                "summary_targeted": "",
+                "time_limit": "",
+                "time_limit_why": "",
+                "time_none": "",
+                "time_none_why": "",
+                "unlimited": "unbegrenzt"
+            },
+            "installed": {
+                "rewrite_failed": ""
+            },
+            "journal": {
+                "append_failed": "",
+                "dir_failed": "",
+                "read_failed": "",
+                "write_failed": ""
+            },
+            "migrations": {
+                "already_reversed": "",
+                "irreversible": "",
+                "irreversible_ext": "",
+                "none_reversed": "",
+                "reversed": "",
+                "undo_stopped": ""
+            },
+            "opcache": {
+                "cleared": "",
+                "cli_delay": "",
+                "cli_restart": "",
+                "fine": "",
+                "not_cleared_delay": "",
+                "not_cleared_restart": ""
+            },
+            "permissions": {
+                "and_more": "… und {count} weitere",
+                "blocked": "",
+                "web_user": ""
+            },
+            "php": {
+                "exit_code": "",
+                "wrong_sapi": ""
+            },
+            "php_path": {
+                "not_absolute": "Gib den vollständigen Pfad ein, beginnend mit /.",
+                "missing": "",
+                "not_executable": "",
+                "hidden_and_silent": "",
+                "did_not_run": "",
+                "not_cli": ""
+            },
+            "process": {
+                "start_failed": "",
+                "the_command": "der Befehl",
+                "the_command_start": "Der Befehl",
+                "timeout": ""
+            },
+            "prune": {
+                "base_not_dir": "",
+                "cannot_list": "",
+                "journal_unreadable": "",
+                "not_inside": "",
+                "not_readable": "{path} konnte nicht gelesen werden.",
+                "not_single_name": "",
+                "remove_dir_failed": "",
+                "remove_failed": "",
+                "resolves_outside": ""
+            },
+            "release_notes": {
+                "none": ""
+            },
+            "restore": {
+                "assets_rebuilt": "",
+                "command_failed": "",
+                "composer_failed": "",
+                "migrations_queued": "",
+                "record_failed": "",
+                "record_put_back": ""
+            },
+            "rollback": {
+                "busy": "",
+                "move_aside_failed": "",
+                "nothing": "",
+                "nothing_changed": "",
+                "put_back_failed": "",
+                "remove_failed": "",
+                "restore_failed": "",
+                "restored": ""
+            },
+            "run": {
+                "dir_failed": "",
+                "failed_database": "",
+                "failed_during": "",
+                "failed_internal": "",
+                "failed_network": "",
+                "finished": "Abgeschlossen",
+                "finished_phase": "{phase} abgeschlossen",
+                "lock_dir_failed": "",
+                "lock_failed": "",
+                "no_worker": "In diesem Forum gibt es keinen Hintergrundprozess, lasse diese Seite daher bitte geöffnet, bis der Vorgang abgeschlossen ist. Solltest du die Seite dennoch schließen, wird der Vorgang an der Stelle fortgesetzt, an der er unterbrochen wurde.",
+                "nothing_to_undo": "",
+                "put_back": "",
+                "queue_worker": "Warteschlangenprozess",
+                "rolled_back": "Rückgängig gemacht: {undone}",
+                "starting": "Wird gestartet",
+                "state_move_failed": "",
+                "state_write_failed": "",
+                "worker_available": "Ein Hintergrundprozess ist aktiv, sodass der Vorgang auch dann weiterläuft, wenn du diese Seite schließt.",
+                "worker_stopped": "Der Hintergrundprozess, der diese Aktualisierung ausführt, wurde angehalten: {error}"
+            },
+            "stale_cache": {
+                "set_aside": ""
+            },
+            "start": {
+                "abandoned_for": "",
+                "abandoned_no_usable": "",
+                "in_progress": "Eine Aktualisierung wird bereits ausgeführt.",
+                "in_progress_stale": "Eine Aktualisierung ist bereits im Gange, auch wenn sich seit {minutes} Minuten nichts getan hat.",
+                "lock_unwritable": "",
+                "no_nightly": "",
+                "not_a_package": "",
+                "not_direct": "",
+                "not_enough_memory": "",
+                "nothing_selected": "",
+                "replaced": "",
+                "replaced_by": "",
+                "replaced_unchecked": "",
+                "still_enabled": ""
+            },
+            "updater": {
+                "answered": "",
+                "no_storage": "",
+                "token_refused": "",
+                "unreachable": ""
             }
         }
     }

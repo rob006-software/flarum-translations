@@ -28,7 +28,7 @@
             },
             "user": {
                 "card": {
-                    "points": "{count, plural, one {{count} punkt} few {{count} punkty} other {{count} punktów}}"
+                    "points": "{count, plural, one {{count} punkt} few {{count} punkty} many {{count} punktów} other {{count} punktu}}"
                 },
                 "rank": "{rank}",
                 "votes_link": "Głosy"
@@ -75,7 +75,7 @@
                     "icon_name": "Alternatywne ikonki głosowania"
                 },
                 "votes": {
-                    "points_title": "Placeholder dla punktów",
+                    "points_title": "Etykieta punktów",
                     "points_placeholder": "Punkty: ",
                     "color_holder": "#ffffff",
                     "auto_upvote": "Automatycznie oceń pozytywnie posty po ich opublikowaniu",
@@ -98,7 +98,7 @@
                     "button": "Konwertuj polubienia na głosy pozytywne",
                     "help": "Przekonwertuj istniejące polubienia z flarum/likes na głosy pozytywne oraz przelicz popularność dla wszystkich istniejących dyskusji.",
                     "converting": "Twoje polubienia są właśnie konwertowane. Odśwież stronę po kilku minutach, aby zobaczyć czy proces się zakończył (konwersja może potrwać chwilę w zależności od liczby polubień na Twoim forum).",
-                    "converted": "Pomyślnie przekonwertowano wszystkie {number} polubień"
+                    "converted": "Pomyślnie przekonwertowano {number, plural, one {# polubienie} few {# polubienia} many {# polubień} other {# polubienia}}"
                 },
                 "ranks": {
                     "title": "Rangi",
@@ -136,7 +136,7 @@
     "lib": {
         "gambits": {
             "hot": {
-                "key": "gorące"
+                "key": "gorąca"
             }
         }
     }

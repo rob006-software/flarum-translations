@@ -15,6 +15,7 @@
             "no_image": "No se ha configurado ninguna imagen.",
             "load_error": "No se pudo cargar esta sección.",
             "retry": "Reintentar",
+            "refresh_retry": "",
             "loading": "Cargando…",
             "deleted_user": "Usuario eliminado",
             "reply_count": "{count} respuestas",
@@ -42,8 +43,8 @@
             },
             "widgets": {
                 "html": {
-                    "name": "",
-                    "title": ""
+                    "name": "HTML personalizado",
+                    "title": "Contenido personalizado"
                 },
                 "divider": {
                     "name": "Divisor / espaciador",
@@ -128,6 +129,12 @@
             "loading_height_help": "En blanco o 0 la calcula según la cantidad de elementos. Los widgets FoF reutilizan la altura calculada con el mismo ancho, reservando inicialmente 120px. Solo se aplica durante la carga.",
             "fof_loading_help": "La carga de datos de FoF la gestiona su propio proveedor. Los proveedores que admitan datos iniciales pueden usar la configuración de FoF Widgets Core. Se conservan sus componentes y verificaciones de permisos.",
             "animate_numbers": "Animar las estadísticas tras la carga (respeta la configuración de reducción de movimiento)",
+            "number_animations": {
+                "none": "",
+                "traditional": "",
+                "mechanical": ""
+            },
+            "number_animation_help": "",
             "custom_font_size": "Tamaño de fuente personalizado (px)",
             "custom_font_size_help": "En blanco utiliza 24px. Ingrese un valor de 12 a 120px.",
             "custom_font_family": "Familia de fuentes personalizada",
@@ -199,12 +206,12 @@
             "configuration": "JSON de configuración de la página de inicio",
             "apply_json": "Aplicar JSON al editor",
             "invalid_config": "Utilice versión 1, un máximo de 50 widgets, identificadores únicos y regiones y audiencias válidas.",
-            "invalid_html": "",
+            "invalid_html": "El código fuente HTML no debe superar los 50.000 caracteres.",
             "unavailable_type": "La extensión que proporciona este widget no está disponible. Se conservará su configuración.",
             "choose_fof": "Seleccione un widget FoF registrado…",
             "bridge_help": "Con la extensión opcional Friends of Flarum Widgets habilitada, las instancias nativas también aparecerán en su catálogo de widgets y podrán ubicarse en otras páginas del foro. Esta configuración solo excluye la instancia de esta página de inicio; los ajustes de visibilidad y estado activo se seguirán aplicando.",
             "fields": {
-                "html": "",
+                "html": "Código fuente HTML",
                 "dividerStyle": "Estilo de separador",
                 "height": "Altura del contenido (px)",
                 "eyebrow": "Título pequeño / antetítulo",
@@ -221,6 +228,7 @@
                 "limit": "Cantidad de elementos",
                 "featured": "Destacar la primera discusión",
                 "showExcerpt": "Mostrar extractos de la publicación",
+                "realtime": "",
                 "showBio": "Mostrar la biografía del usuario cuando esté disponible",
                 "links": "Enlaces y acciones",
                 "placeholder": "Texto de sugerencia en el cuadro de búsqueda",
@@ -230,7 +238,9 @@
                 "stats": "Estadísticas"
             },
             "field_help": {
-                "html": "",
+                "realtime": "",
+                "realtime_stats": "",
+                "html": "Introduzca un fragmento HTML de confianza (máximo 50.000 caracteres; toda la configuración tiene un límite de 128 KiB). El código se inserta tal cual, sin filtrado de seguridad ni reemplazo de variables. Tanto los estilos CSS como los atributos de eventos pueden alterar la página y comprometer su seguridad; nunca pegue código de origen dudoso ni datos confidenciales. Utilice selectores exclusivos de este widget para aplicar sus estilos. Este editor muestra únicamente el código fuente y no admite la carga de scripts mediante etiquetas <script>..",
                 "query": "Utilice la sintaxis de búsqueda de Flarum, por ejemplo tag:noticias. Para usuarios, utilice la búsqueda de usuarios admitida por su foro.",
                 "ids": "ID numéricos separados por comas o espacios; hasta 20. Si se configuran, tienen prioridad sobre la búsqueda y mantienen este orden. Se omiten los registros invisibles.",
                 "discussion_ids": "Hasta 20 ID numéricos, separados por comas o espacios. Se mostrarán al inicio en el orden especificado; los resultados de búsqueda completarán los huecos restantes sin duplicar. Se omiten los registros invisibles.",

@@ -1,6 +1,10 @@
 {
     "fof-anti-spam": {
         "admin": {
+            "ai": {
+                "feature_label": "",
+                "feature_description": ""
+            },
             "permissions": {
                 "spamblock_users_label": "Marcar utilizador como spammer"
             },
@@ -10,10 +14,8 @@
                 "content_filter": "Filtro de Conteúdo",
                 "spammer_actions": "Ações contra Spammers"
             },
-            "unsaved_changes": "Tem alterações não guardadas neste separador. Pretende sair sem guardar?",
             "settings": {
                 "sign_ups": {
-                    "heading": "Verificações de Registo",
                     "introduction": "Verificações realizadas pelo próprio fórum em cada registo, sem envio de dados para serviços externos. As consultas ao StopForumSpam encontram-se num separador dedicado.",
                     "honeypot_heading": "Honeypot (Armadilha)",
                     "honeypot_label": "Apanhar bots de preenchimento automático",
@@ -24,7 +26,10 @@
                     "honeypot_strict_help": "Recusa também registos de visitantes enviados sem o formulário, tal como fazem os scripts que submetem diretamente para a API. Deixe desativado se uma aplicação externa, ponte SSO ou outra ferramenta criar contas através da API.",
                     "throttle_heading": "Limite de Frequência (Rate Limit)",
                     "registration_throttle_label": "Segundos entre registos a partir do mesmo endereço IP",
-                    "registration_throttle_help": "O Flarum limita a frequência com que alguém pode publicar, mas não com que pode criar contas. 0 desativa esta opção. Tenha em atenção que escritórios, escolas e redes móveis partilham o mesmo endereço IP entre muitos utilizadores."
+                    "registration_throttle_help": "O Flarum limita a frequência com que alguém pode publicar, mas não com que pode criar contas. 0 desativa esta opção. Tenha em atenção que escritórios, escolas e redes móveis partilham o mesmo endereço IP entre muitos utilizadores.",
+                    "retention_heading": "",
+                    "retention_label": "",
+                    "retention_help": ""
                 },
                 "content-filter": {
                     "heading": "Filtro de Conteúdo",
@@ -33,22 +38,45 @@
                     "enabled_help": "Quando ativado, publicações e discussões de novos utilizadores serão analisados em busca de indicadores de spam.",
                     "user_targeting_heading": "Utilizadores-Alvo",
                     "monitor_all_users_label": "Monitorizar todos os utilizadores",
-                    "monitor_all_users_help": "Verifica todas as publicações, não só as de contas novas. Sem isto, uma conta nunca mais é examinada depois de ultrapassar os limites abaixo — exatamente o caso de um membro cuja conta foi comprometida, ou de quem espera os limites passarem antes de publicar spam. Administradores e qualquer pessoa cujo grupo possa ocultar discussões nunca são monitorizados, em nenhum dos casos. Espere mais falsos positivos de membros antigos; reveja os seus limites antes de ativar.\n",
+                    "monitor_all_users_help": "",
                     "monitor_post_count_label": "Monitorizar utilizadores até este número de publicações",
                     "monitor_post_count_help": "Analisa apenas o conteúdo de utilizadores com menos publicações do que este número. Defina 0 para desativar a verificação por número de publicações.",
                     "monitor_hours_old_label": "Monitorizar utilizadores até esta idade (horas)",
                     "monitor_hours_old_help": "Analisa apenas o conteúdo de utilizadores cujas contas são mais novas do que este número de horas. Defina 0 para desativar a verificação por idade.",
+                    "monitor_dormant_days_label": "",
+                    "monitor_dormant_days_help": "",
+                    "monitor_after_password_change_label": "",
+                    "monitor_after_password_change_help": "",
                     "held_email_domains_heading": "Reter Novas Contas por Domínio de E-mail",
                     "held_email_domains_label": "Domínios de e-mail a reter",
                     "held_email_domains_help": "Todas as publicações de uma nova conta cujo e-mail pertença a um destes domínios são retidas para aprovação, independentemente do seu conteúdo. Introduza um domínio por linha; os subdomínios estão incluídos. Uma conta é considerada nova enquanto estiver dentro dos limites de publicações ou idade acima, mesmo quando todos os utilizadores estão a ser monitorizados, e as publicações retidas só contam após aprovação. Apenas publicações novas são retidas: as edições são tratadas pelo filtro de conteúdo. Isto aplica-se mesmo com o filtro de conteúdo desativado. Administradores e utilizadores com permissão para ocultar discussões nunca são retidos. Os moderadores com acesso a denúncias verão o domínio correspondente.\n",
-                    "monitor_window_held_only": "Com todos os utilizadores monitorizados, os dois limites abaixo decidem apenas a que contas se aplica a retenção por domínio de e-mail.",
+                    "monitor_window_held_only": "",
                     "detectors_heading": "Métodos de Detecção",
                     "detect_phones_label": "detetar números de telefone",
-                    "detect_phones_help": "Sinaliza conteúdo com números de telefone em formato internacional.",
+                    "detect_phones_help": "",
+                    "detect_local_phones_label": "",
+                    "detect_local_phones_help": "",
                     "detect_emails_label": "detetar endereços de e-mail",
                     "detect_emails_help": "Sinaliza conteúdo com endereços de e-mail.",
                     "detect_urls_label": "detetar URLs",
                     "detect_urls_help": "Sinaliza conteúdo com URLs fora da lista de permitidos.",
+                    "detect_repeats_label": "",
+                    "detect_repeats_help": "",
+                    "hold_after_catch_label": "",
+                    "hold_after_catch_help": "",
+                    "posting_rate_heading": "",
+                    "burst_post_count_label": "",
+                    "burst_post_count_help": "",
+                    "burst_minutes_label": "",
+                    "ai_heading": "",
+                    "ai_introduction": "",
+                    "ai_score_label": "",
+                    "ai_score_help": "",
+                    "ai_hide_confidence_label": "",
+                    "ai_hide_confidence_help": "",
+                    "ai_hold_label": "",
+                    "ai_hold_help": "",
+                    "ai_summary": "",
                     "thresholds_heading": "Limites de Pontuação de Spam",
                     "flag_threshold_label": "Limite de sinalização (0-100)",
                     "flag_threshold_help": "Conteúdo com pontuação de spam igual ou superior a este valor será sinalizado para moderação (requer a extensão flarum/flags).",
@@ -82,13 +110,13 @@
                     "delete_user_label": "eliminar utilizador",
                     "delete_user_help": "Isso excluirá o utilizador permanentemente. Quando desativado, o utilizador será suspenso.",
                     "delete_discussions_label": "eliminar discussões",
-                    "delete_discussions_help": "Isso excluirá permanentemente todas as discussões iniciadas por este utilizador. Quando desativado, as discussões serão apenas ocultadas.",
+                    "delete_discussions_help": "",
                     "delete_posts_label": "eliminar publicações",
-                    "delete_posts_help": "Isto eliminará permanentemente todas as publicações feitas por este utilizador. Quando desativado, as publicações serão apenas ocultadas.",
+                    "delete_posts_help": "",
                     "heading": "Ações de moderação predefinição",
-                    "introduction": "Quando um utilizador é marcado como spammer, os moderadores podem escolher entre várias ações para lidar com cada caso. Estas configurações permitem predefinir as ações habitualmente tomadas, para agilizar o processo, sem impedir variações quando necessário.",
+                    "introduction": "",
                     "move_discussions_to_tags_label": "Mover discussões para tag(s)",
-                    "move_discussions_to_tags_help": "Isso moverá todas as discussões iniciadas por este utilizador para a(s) tag(s) especificada(s). Limpe a seleção de tags para manter as discussões nas tags originais. Não tem efeito se a opção \"eliminar discussões\" estiver ativada."
+                    "move_discussions_to_tags_help": ""
                 },
                 "stopforumspam": {
                     "introduction": "Verifica os novos registos de utilizadores na base de dados do <a>StopForumSpam</a>. Se o limite de <code>confidence</code> ou de <code>frequency</code> for atingido, o utilizador é impedido de concluir o registo no seu fórum.\n\nO registo por SSO via <code>fof/oauth</code> e <code>fof/passport</code> também é compatível. Outros fornecedores de SSO deverão funcionar, mas não foram testados.\n",
@@ -137,7 +165,13 @@
                 "vs_last_week": "Comparado com os sete dias anteriores",
                 "top_reason": "Mais frequente: {reason} ({count, plural, one {# bloqueio} other {# bloqueios}})",
                 "view_all": "Ver cadastros bloqueados",
-                "failed": "Falha ao carregar as estatísticas de spam."
+                "failed": "Falha ao carregar as estatísticas de spam.",
+                "posts_caught": "",
+                "caught_by_rules": "",
+                "caught_by_ai": "",
+                "caught_by_members": "",
+                "overturned": "",
+                "ai_judged_clean": ""
             },
             "blocked_registrations": {
                 "button": "Registos Bloqueados",
@@ -153,6 +187,7 @@
                 "sfs-data": "Dados do StopForumSpam",
                 "reasons": "Motivos de bloqueio registados",
                 "delete_entry": "eliminar entrada",
+                "delete_confirmation": "",
                 "total": "{count, plural, one {# registo bloqueado} other {# registos bloqueados}}",
                 "filters": {
                     "placeholder": "Pesquise ou filtre com chave:valor",
@@ -219,7 +254,8 @@
             },
             "post": {
                 "flagged_as_spam_text": "Detecção Automática de Spam - pontuação {score}",
-                "held_email_domain_text": "Retido para aprovação: nova conta com endereço de e-mail no domínio {domain}"
+                "held_email_domain_text": "Retido para aprovação: nova conta com endereço de e-mail no domínio {domain}",
+                "ai_check_text": ""
             },
             "message": {
                 "profile": {
@@ -235,14 +271,14 @@
             },
             "spammer_modal": {
                 "hard_delete_discussions_label": "eliminar discussões",
-                "hard_delete_discussions_help": "Isto eliminará permanentemente todas as discussões iniciadas por este utilizador. Quando desativado, as discussões serão apenas ocultadas.",
+                "hard_delete_discussions_help": "",
                 "hard_delete_posts_label": "eliminar publicações",
-                "hard_delete_posts_help": "Isto eliminará permanentemente todas as publicações (comentários, respostas, etc.) feitas por este utilizador. Quando desativado, as publicações serão apenas ocultadas.",
+                "hard_delete_posts_help": "",
                 "hard_delete_user_label": "eliminar utilizador",
                 "hard_delete_user_help": "Isto eliminará o utilizador permanentemente. Quando desativado, o utilizador será suspenso.",
                 "intro": "Ao marcar um utilizador como spammer, várias ações serão executadas, dependendo das extensões disponíveis no seu fórum.",
                 "move_discussions_tag_label": "Mover discussões para a tag de quarentena",
-                "move_discussions_tag_help": "Isto moverá todas as discussões iniciadas por este utilizador para a etiqueta especificada nas configurações do fórum. Quando desativado, as discussões permanecerão nas etiquetas atuais.",
+                "move_discussions_tag_help": "",
                 "process_button": "Processar",
                 "success": "Marcou {username} como spammer.",
                 "title": "Marcar {username} como spammer",

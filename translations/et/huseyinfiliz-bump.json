@@ -1,4 +1,13 @@
 {
+    "flarum-audit": {
+        "lib": {
+            "browser": {
+                "discussion": {
+                    "manually_bumped": ""
+                }
+            }
+        }
+    },
     "huseyinfiliz-bump": {
         "admin": {
             "tabs": {
@@ -10,7 +19,7 @@
             "stats": {
                 "total_bumps": "",
                 "today_bumps": "",
-                "week_bumps": "",
+                "week_bumps": "See nädal",
                 "last_bump": "",
                 "no_bumps_yet": "",
                 "absorber_status": "",

@@ -1,6 +1,10 @@
 {
     "fof-anti-spam": {
         "admin": {
+            "ai": {
+                "feature_label": "Spamprüfungen",
+                "feature_description": "Fragt das Modell ab, ob Beiträge, Diskussionstitel und Profilfelder von Konten, die vom FoF-Anti-Spam-Inhaltsfilter überwacht werden, Spam sind.\n"
+            },
             "permissions": {
                 "spamblock_users_label": "Benutzer als Spammer markieren"
             },
@@ -10,10 +14,8 @@
                 "content_filter": "Inhaltsfilter",
                 "spammer_actions": "Spammer-Aktivitäten"
             },
-            "unsaved_changes": "Auf diesem Tab sind noch nicht gespeicherte Änderungen vorhanden. Möchtest du diesen Tab verlassen, ohne sie zu speichern?",
             "settings": {
                 "sign_ups": {
-                    "heading": "Registrierungschecks",
                     "introduction": "Diese Überprüfungen führt das Forum bei jeder Registrierung selbst durch, ohne dass Daten an einen externen Dienst übermittelt werden. Abfragen bei StopForumSpam haben einen eigenen Reiter.",
                     "honeypot_heading": "Honeypot",
                     "honeypot_label": "Bots, die Formularfelder ausfüllen, abfangen",
@@ -24,7 +26,11 @@
                     "honeypot_strict_help": "Lehnt außerdem Gastanregistrierungen ab, die ohne das Formular gesendet werden, wie dies bei Skripten der Fall ist, die Daten direkt an die API übermitteln. Lasse diese Option deaktiviert, wenn eine App, eine SSO-Brücke oder ein anderes Tool Konten über die API erstellt.",
                     "throttle_heading": "Ratenbegrenzung",
                     "registration_throttle_label": "Sekunden zwischen Registrierungen von einer Adresse",
-                    "registration_throttle_help": "Flarum schränkt ein, wie oft jemand Beiträge verfassen darf, nicht jedoch, wie oft er Konten erstellen darf. Mit dem Wert 0 wird diese Einschränkung deaktiviert. Beachte, dass in Büros, Schulen und Mobilfunknetzen oft viele Personen dieselbe IP-Adresse gemeinsam nutzen."
+                    "registration_throttle_help": "Flarum schränkt ein, wie oft jemand Beiträge verfassen darf, nicht jedoch, wie oft er Konten erstellen darf. Mit dem Wert 0 wird diese Einschränkung deaktiviert. Beachte, dass in Büros, Schulen und Mobilfunknetzen oft viele Personen dieselbe IP-Adresse gemeinsam nutzen.",
+                    "retention_heading": "Datenhaltung",
+                    "retention_label": "Gesperrte Registrierungen löschen nach (Tage)",
+                    "retention_help": "Blockierte Versuche, die älter als dieser Zeitraum sind, werden einmal täglich gelöscht, wofür der Flarum-Scheduler laufen muss. Bei der Einstellung „0“ bleiben alle erhalten. Gelöschte Versuche fließen nicht mehr in die Gesamtzahlen, Diagramme und Aufschlüsselungen des Dashboards ein. Bei einem Zeitraum von weniger als 14 Tagen ist der Vergleich des Dashboards mit der Vorwoche verzerrt, da ein Teil oder die gesamte Woche bereits gelöscht wurde.",
+                    "heading": "Registrierungschecks"
                 },
                 "content-filter": {
                     "heading": "Inhaltsfilter",
@@ -33,22 +39,45 @@
                     "enabled_help": "Wenn aktiviert, werden Beiträge und Diskussionen neuer Benutzer auf Spam-Indikatoren analysiert.",
                     "user_targeting_heading": "Zielgruppenmonitoring",
                     "monitor_all_users_label": "Alle Benutzer überwachen",
-                    "monitor_all_users_help": "Überprüfe jeden Beitrag, nicht nur diejenigen von neuen Konten. Andernfalls wird ein Konto nie wieder überprüft, sobald es die unten genannten Grenzwerte überschreitet – was genau bei Mitgliedern der Fall ist, deren Konto gehackt wurde, oder bei solchen, die erst ein paar harmlose Beiträge veröffentlichen, bevor sie Spam posten. Administratoren und alle, deren Gruppe Diskussionen ausblenden kann, werden in keinem Fall überwacht. Rechne mit mehr Fehlalarmen bei etablierten Mitgliedern, überprüfe daher deine Schwellenwerte, bevor du diese Funktion aktivierst.\n",
+                    "monitor_all_users_help": "Überprüfe jeden Beitrag, nicht nur die von neuen Konten. Andernfalls wird ein Konto, das die unten genannten Grenzwerte einhält, erst nach einer längeren Inaktivität oder einer Änderung der E-Mail-Adresse (bzw. des Passworts, falls diese Option unten aktiviert ist) erneut überprüft. Dabei werden kompromittierte Konten übersehen, bei denen der Hacker keine dieser Angaben ändert, sowie solche, die zunächst eine Zeit lang harmlose Beiträge veröffentlichen, bevor sie Spam versenden. Administratoren und alle, deren Gruppe Diskussionen ausblenden kann, werden in keinem Fall überwacht. Rechne bei etablierten Mitgliedern mit mehr Fehlalarmen; überprüfe daher deine Schwellenwerte, bevor du diese Funktion aktivierst.\n",
                     "monitor_post_count_label": "Benutzer bis zu dieser Beitragsanzahl überwachen",
                     "monitor_post_count_help": "Ein Konto wird so lange überwacht, bis es mehr als diese Anzahl öffentlicher Beiträge verfasst hat und zudem die unten angegebene Altersgrenze überschritten hat. Beiträge, die noch auf Freigabe warten, werden erst gezählt, nachdem sie freigegeben wurden.\n",
                     "monitor_hours_old_label": "Benutzer bis zu dieser Anzahl Stunden nach ihrem ersten Beitrag überwachen",
                     "monitor_hours_old_help": "Ein Konto wird so lange überwacht, bis diese Anzahl an Stunden seit der Veröffentlichung seines ersten öffentlichen Beitrags verstrichen ist und es zudem die oben angegebene Beitragsanzahl überschritten hat. Die Stunden werden ab diesem Beitrag gezählt, nicht ab der Registrierung; ein Konto hat also keinen Vorteil davon, ungenutzt zu bleiben, bevor es mit dem Posten beginnt. Bei 0 entscheidet ausschließlich die Beitragsanzahl.\n",
+                    "monitor_dormant_days_label": "Benutzer nach Tagen ohne Beitrag erneut überprüfen",
+                    "monitor_dormant_days_help": "Ein Konto, das nach so vielen Tagen ohne öffentlichen Beitrag wieder aktiv wird, wird erneut wie ein neues Konto behandelt: Die oben genannte Beitragszahl und die Zeitdauer beginnen ab dem ersten Beitrag nach der Rückkehr von Neuem. Das Gleiche gilt, wenn sich die E-Mail-Adresse ändert – ab dem ersten Beitrag nach der Änderung. Auf diese Weise beginnen gestohlene Konten in der Regel wieder mit dem Posten. Bei einem Stand von 0 wird das Zeitfenster durch eine Pause nicht zurückgesetzt; eine neue E-Mail-Adresse hingegen schon.\n",
+                    "monitor_after_password_change_label": "Benutzer nach einer Passwortänderung erneut überwachen",
+                    "monitor_after_password_change_help": "Behandle ein Konto nach einer Passwortänderung hinsichtlich der oben genannten Beitragszahl und Stunden ab dem ersten Beitrag wieder wie ein neues Konto. Dadurch werden Diebe abgefangen, die das Konto über das E-Mail-Konto des Besitzers übernehmen und die E-Mail-Adresse unverändert lassen; gleichzeitig werden jedoch auch Mitglieder überprüft, die ihr Passwort aus ganz normalen Gründen ändern.\n",
                     "held_email_domains_heading": "Neue Konten nach E-Mail-Domain zurückhalten",
                     "held_email_domains_label": "Zurückzuhaltende E-Mail-Domains",
                     "held_email_domains_help": "Jeder Beitrag eines neuen Kontos, dessen E-Mail-Adresse zu einer dieser Domains gehört, wird zur Freigabe zurückgehalten, unabhängig vom Inhalt. Gib eine Domain pro Zeile ein; Subdomains sind darin enthalten. Ein Konto gilt als neu, solange es die oben genannten Kriterien hinsichtlich der Anzahl der Beiträge oder des Alters erfüllt, selbst wenn alle Benutzer überwacht werden, und zurückgehaltene Beiträge zählen erst nach ihrer Freigabe zur Beitragsanzahl. Es werden nur neue Beiträge zurückgehalten: Bearbeitungen werden dem Inhaltsfilter überlassen. Dies gilt auch dann, wenn der Inhaltsfilter deaktiviert ist. Administratoren und alle, deren Gruppe Diskussionen ausblenden kann, werden niemals zurückgehalten. Moderatoren, die Markierungen sehen können, wird die übereinstimmende Domain angezeigt.\n",
-                    "monitor_window_held_only": "Da alle Benutzer überwacht werden, legen die beiden folgenden Grenzwerte lediglich fest, für welche Konten die Einschränkung für die E-Mail-Domain gilt.",
+                    "monitor_window_held_only": "Da alle Benutzer überwacht werden, legen die folgenden Grenzwerte lediglich fest, für welche Konten die Einschränkung für die E-Mail-Domain gilt.",
                     "detectors_heading": "Detektionsmethoden",
                     "detect_phones_label": "Telefonnummern erkennen",
-                    "detect_phones_help": "Melde Inhalte, die Telefonnummern im internationalen Format enthalten.",
+                    "detect_phones_help": "Meldet Inhalte, die Telefonnummern im internationalen Format enthalten, wie beispielsweise +62 815 9933 929, oder die ohne das „+“ unmittelbar nach einem Wort wie „WhatsApp“ oder „Ruf mich an“ geschrieben sind.\n",
+                    "detect_local_phones_label": "Außerdem Telefonnummern im lokalen Format erkennen",
+                    "detect_local_phones_help": "Berücksichtigt auch Nummern ohne Ländervorwahl, die mit einer 0 beginnen, wie beispielsweise 0811-2506-6288 oder 020 7946 0958. Aktiviere diese Option, wenn in deinem Forum Spam-Beiträge mit lokalen Rufnummern erscheinen. Diese lassen sich schwerer von Datumsangaben und Referenznummern unterscheiden als internationale Rufnummern, sodass es vorkommen kann, dass gelegentlich auch normale Beiträge als Spam markiert werden. Dazu muss die Erkennung von Telefonnummern aktiviert sein.\n",
                     "detect_emails_label": "E-Mail-Adressen erkennen",
                     "detect_emails_help": "Melde Inhalte, die E-Mail-Adressen enthalten.",
                     "detect_urls_label": "URLs erkennen",
                     "detect_urls_help": "Melde Inhalte, die URLs enthalten, die nicht auf der Zulassungsliste stehen.",
+                    "detect_repeats_label": "Wiederholt eingereichte Beiträge erkennen",
+                    "detect_repeats_help": "Markiere einen Beitrag eines neuen Kontos, der denselben Inhalt wie einer seiner letzten Beiträge hat, wobei Groß- und Kleinschreibung, Leerzeichen, Zeichensetzung und Formatierung ignoriert werden. Dies gilt nur für neue Konten, auch wenn alle Nutzer überwacht werden. Beiträge mit weniger als 40 Zeichen können wiederholt werden, und Beiträge, die der Autor gelöscht hat, zählen nicht.\n",
+                    "hold_after_catch_label": "",
+                    "hold_after_catch_help": "Sobald ein Beitrag eines neuen Kontos als Spam zurückgehalten wird, sind auch dessen spätere Beiträge zurückzuhalten, bis ein Moderator den zuletzt zurückgehaltenen Beitrag freigibt oder die Markierung aufhebt. Ein Spammer, dessen Beitrag zurückgehalten wird, überarbeitet ihn andernfalls so lange, bis eine Version durchkommt. Ein Beitrag, der lediglich markiert und weiterhin veröffentlicht blieb, zählt erst dann, wenn ein Moderator ihn entfernt, und ein Beitrag, der allein von der KI zurückgehalten wurde, zählt erst dann, wenn ein Moderator darüber entschieden hat. Dies gilt nur für neue Konten, auch wenn alle Nutzer überwacht werden.\n",
+                    "posting_rate_heading": "Beitragsfrequenz",
+                    "burst_post_count_label": "In kurzer Zeit erlaubte Beiträge",
+                    "burst_post_count_help": "Sobald ein neues Konto innerhalb der unten angegebenen Minuten so viele Beiträge in anderen Diskussionen verfasst hat, wird jeder weitere Beitrag als Spam gewertet, bis sich die Frequenz verringert. Dies gilt nur für neue Konten, auch wenn alle Nutzer überwacht werden. Beiträge in der Diskussion, in der gerade gepostet wird, zählen nicht, sodass eine Unterhaltung in einem Thread nicht erfasst wird. Beiträge, die auf Freigabe warten, zählen ebenfalls, Bearbeitungen hingegen nicht. Bei 0 gibt es keine Begrenzung.\n",
+                    "burst_minutes_label": "Innerhalb wie vieler Minuten",
+                    "ai_heading": "KI-Prüfung",
+                    "ai_introduction": "Ein KI-Modell kann beurteilen, was in den Beiträgen, Diskussionstiteln und Profilfeldern der überwachten Konten steht, und erhöht den Spam-Wert, wenn es etwas als Spam einstuft. Es senkt den Wert niemals und wird nur dann hinzugezogen, wenn seine Bewertung Auswirkungen auf den weiteren Ablauf haben könnte. Private Diskussionen, Benutzernamen und alles, was bei der Anmeldung eingegeben wird, werden niemals übermittelt. Ein Beitrag wird bewertet, sobald er gespeichert wird: mithilfe eines Queue-Workers im Hintergrund; andernfalls am Ende der Anfrage, die dann auf das Modell wartet. Wenn ein Aufruf fehlschlägt oder ein Limit ausgeschöpft ist, entscheiden die anderen Prüfungen allein. Aktiviere die Funktion und wähle das Modell auf der <a>KI-Seite</a> aus. Lege dort auch ein tägliches Token-Limit fest: Ein Konto kann höchstens 20 Aufrufe pro Stunde verursachen, aber viele neue Konten können eine große Anzahl verursachen.\n",
+                    "ai_score_label": "Punktzahl, wenn die KI den Text als Spam einstuft (0–100)",
+                    "ai_score_help": "Bei den Standardschwellenwerten sorgt der Wert 30 dafür, dass die KI einen Beitrag zwar für einen Moderator markieren, ihn aber nicht ausblenden kann. Ab dem Spam-Schwellenwert kann die KI einen Beitrag allein zur Freigabe zurückhalten oder ein Profilfeld ablehnen. Unterhalb dieses Schwellenwerts wird ein Profilfeld nur dann abgelehnt, wenn andere Prüfungen zusammen einen Wert ergeben, der den Spam-Schwellenwert erreicht. Bei 0 wird nichts gesendet.\n",
+                    "ai_hide_confidence_label": "Konfidenzniveau, ab dem die KI allein Inhalte ausblenden kann (0–100)",
+                    "ai_hide_confidence_help": "",
+                    "ai_hold_label": "Beiträge zurückhalten, die die KI verbergen könnte, bis sie sie bewertet hat",
+                    "ai_hold_help": "Ein neuer Beitrag, dessen Bewertung durch die KI den Spam-Schwellenwert erreichen könnte, bleibt zunächst verborgen und wird für Moderatoren als „zur Überprüfung“ markiert, bis die KI ihn bewertet hat: Wird er als kein Spam eingestuft, wird er veröffentlicht; ist er Spam, wird er zur Freigabe zurückgehalten. Ohne diese Vorgehensweise wird ein solcher Beitrag sofort veröffentlicht und anschließend verborgen, falls die KI ihn als Spam einstuft – nachdem die entsprechenden Benachrichtigungen bereits versendet wurden. Ein Beitrag, den die KI nicht innerhalb von 10 Minuten bewertet hat, wird veröffentlicht; hierfür muss der Scheduler laufen.\n",
+                    "ai_summary": "In den letzten 30 Tagen: Die KI hat {judged, plural, one {# Beitrag} other {# Beiträge}} geprüft und {caught} entdeckt, die bei den anderen Prüfungen übersehen wurden. Moderatoren haben davon {confirmed} bestätigt und {overturned} aufgehoben. Mitglieder haben {missed, plural, one {# Beitrag} other {# Beiträge}} als Spam gemeldet, die die KI als unbedenklich eingestuft hatte.\n",
                     "thresholds_heading": "Schwellenwerte für die Spam-Bewertung",
                     "flag_threshold_label": "Meldungs-Schwellwert (0-100)",
                     "flag_threshold_help": "Inhalte mit einer Spam-Bewertung, die diesem Wert entspricht oder darüber liegt, werden zur Moderation markiert (erfordert die Erweiterung „flarum/flags“).",
@@ -84,13 +113,13 @@
                     "delete_user_label": "Benutzer löschen",
                     "delete_user_help": "Dadurch wird der Benutzer endgültig gelöscht. Wenn deaktiviert, wird der Benutzer stattdessen gesperrt.",
                     "delete_discussions_label": "Diskussionen löschen",
-                    "delete_discussions_help": "Dadurch werden alle von diesem Benutzer gestarteten Diskussionen dauerhaft gelöscht. Wenn diese Option deaktiviert ist, werden Diskussionen stattdessen nur vorübergehend gelöscht.",
+                    "delete_discussions_help": "Dadurch werden alle von diesem Benutzer gestarteten Diskussionen dauerhaft gelöscht, die der Moderator löschen darf. Wenn deaktiviert, werden Diskussionen stattdessen nur vorübergehend gelöscht, wie auch solche, für die der Moderator keine Löschberechtigung besitzt.",
                     "delete_posts_label": "Beiträge löschen",
-                    "delete_posts_help": "Hierdurch werden alle Beiträge dieses Benutzers dauerhaft gelöscht. Wenn diese Option deaktiviert ist, werden Beiträge stattdessen „weich“ gelöscht.",
+                    "delete_posts_help": "Hierdurch werden alle Beiträge dieses Benutzers dauerhaft gelöscht, die der Moderator löschen darf. Wenn deaktiviert, werden Beiträge stattdessen „weich“ gelöscht, wie auch solche, für die der Moderator keine Löschberechtigung besitzt.",
                     "heading": "Standard-Moderationsmaßnahmen",
-                    "introduction": "Wenn ein Benutzer als Spammer markiert wird, können Moderatoren aus verschiedenen Aktionen auswählen, wie sie mit dem jeweiligen Anwendungsfall umgehen möchten. Mit diesen Einstellungen kannst du die Aktionen, die du normalerweise durchführst, vorab festlegen, um den Prozess zu beschleunigen, aber auch Variationen nach Bedarf zulassen.",
+                    "introduction": "Wenn ein Benutzer als Spammer markiert wird, können Moderatoren aus verschiedenen Aktionen auswählen, wie sie mit dem jeweiligen Anwendungsfall umgehen möchten. Mit diesen Einstellungen kannst du die Aktionen, die du normalerweise durchführst, vorab festlegen, um den Prozess zu beschleunigen, aber auch Variationen nach Bedarf zulassen. Einem Moderator werden nur die Löschaktionen angeboten, die seine eigenen Berechtigungen zulassen, und für einen Moderator ohne diese Berechtigung wird keine Standard-Löschoption angewendet.",
                     "move_discussions_to_tags_label": "Diskussionen in Tags verschieben",
-                    "move_discussions_to_tags_help": "Dadurch werden alle Diskussionen, die von diesem Benutzer begonnen wurden, in die von dir angegebenen Tags verschoben. Lösche die Tag-Auswahl, um Diskussionen in ihren ursprünglichen Tags zu belassen. Hat keinen Effekt, wenn die Option „Diskussionen löschen“ aktiviert ist."
+                    "move_discussions_to_tags_help": "Dadurch werden alle Diskussionen, die von diesem Benutzer begonnen wurden, in die von dir angegebenen Tags verschoben. Lösche die Tag-Auswahl, um Diskussionen in ihren ursprünglichen Tags zu belassen. Gelöschte Diskussionen werden nicht verschoben."
                 },
                 "stopforumspam": {
                     "introduction": "Prüft neue Benutzerregistrierungen anhand der <a>StopForumSpam</a>-Datenbank. Wenn entweder der Schwellenwert für die <code>Zuverlässigkeit</code> oder der Schwellenwert für die <code>Häufigkeit</code> erreicht ist, wird der Benutzer daran gehindert, seine Registrierung in Ihrem Forum abzuschließen.\n\nSSO-Registrierung über <code>fof/oauth</code> und <code>fof/passport</code> wird ebenfalls unterstützt. Andere SSO-Anbieter sollten funktionieren, wurden jedoch nicht getestet.\n",
@@ -142,7 +171,13 @@
                 "vs_last_week": "Verglichen mit den vorherigen sieben Tagen",
                 "top_reason": "Am häufigsten: {reason} ({count, plural, one {# Block} other {# Blöcke}})",
                 "view_all": "Blockierte Registrierungen anzeigen",
-                "failed": "Spam-Statistiken konnten nicht geladen werden."
+                "failed": "Spam-Statistiken konnten nicht geladen werden.",
+                "posts_caught": "Erwischte Beiträge diese Woche",
+                "caught_by_rules": "Durch Inhaltsfilter-Regeln: {count}",
+                "caught_by_ai": "Durch KI: {count}",
+                "caught_by_members": "Von Mitgliedern als Spam gemeldet: {count}",
+                "overturned": "({count} von Moderatoren aufgehoben)",
+                "ai_judged_clean": "({count} von der KI als unbedenklich eingestuft)"
             },
             "blocked_registrations": {
                 "button": "Blockierte Registrierungen",
@@ -158,6 +193,7 @@
                 "sfs-data": "StopForumSpam-Daten",
                 "reasons": "Aufgenommene Gründe für Blockierung",
                 "delete_entry": "Eintrag löschen",
+                "delete_confirmation": "Diesen Eintrag einer gesperrten Registrierung löschen? Dieser Vorgang kann nicht rückgängig gemacht werden.",
                 "total": "{count, plural, one {# blockierte Registrierung} other {# blockierte Registrierungen}}",
                 "filters": {
                     "placeholder": "Suche, oder filtere mit key:value",
@@ -216,7 +252,8 @@
                     "copied": "In die Zwischenablage kopiert.",
                     "copy_failed": "Konnte nicht in die Zwischenablage kopiert werden."
                 }
-            }
+            },
+            "unsaved_changes": "Auf diesem Tab sind noch nicht gespeicherte Änderungen vorhanden. Möchtest du diesen Tab verlassen, ohne sie zu speichern?"
         },
         "forum": {
             "sign_up": {
@@ -224,7 +261,8 @@
             },
             "post": {
                 "flagged_as_spam_text": "Automatische Spam-Erkennung – Bewertung {score}",
-                "held_email_domain_text": "Bis zur Freigabe zurückgehalten: Neues Konto mit einer E-Mail-Adresse unter {domain}"
+                "held_email_domain_text": "Bis zur Freigabe zurückgehalten: Neues Konto mit einer E-Mail-Adresse unter {domain}",
+                "ai_check_text": "Wird von einer KI geprüft: Der Beitrag wird automatisch veröffentlicht, sofern er nicht als Spam eingestuft wird"
             },
             "message": {
                 "profile": {
@@ -240,14 +278,14 @@
             },
             "spammer_modal": {
                 "hard_delete_discussions_label": "Diskussionen löschen",
-                "hard_delete_discussions_help": "Dadurch werden alle von diesem Benutzer gestarteten Diskussionen dauerhaft gelöscht. Wenn diese Option deaktiviert ist, werden Diskussionen stattdessen nur verborgen.",
+                "hard_delete_discussions_help": "Dadurch werden alle von diesem Benutzer gestarteten Diskussionen dauerhaft gelöscht, die du löschen darfst. Wenn deaktiviert, werden Diskussionen stattdessen nur verborgen, wie auch solche, für die du keine Löschberechtigung besitzt.",
                 "hard_delete_posts_label": "Beiträge löschen",
-                "hard_delete_posts_help": "Dadurch werden alle von diesem Benutzer gestarteten Beiträge (Kommentare, Antworten, u.Ä.) dauerhaft gelöscht. Wenn diese Option deaktiviert ist, werden Beiträge stattdessen nur verborgen.",
+                "hard_delete_posts_help": "Dadurch werden alle von diesem Benutzer gestarteten Beiträge (Kommentare, Antworten, u.Ä.) dauerhaft gelöscht, die du löschen darfst. Wenn deaktiviert, werden Beiträge stattdessen nur verborgen, wie auch solche, für die du keine Löschberechtigung besitzt.",
                 "hard_delete_user_label": "Benutzer löschen",
                 "hard_delete_user_help": "Dadurch wird dieser Benutzer dauerhaft gelöscht. Wenn diese Option deaktiviert ist, wird der Benutzer stattdessen nur eingeschränkt.",
                 "intro": "Wenn ein Benutzer als Spammer markiert wird, werden mehrere Aktionen vorgenommen, abhängig von den in deinem Forum aktivierten Erweiterungen.",
                 "move_discussions_tag_label": "Diskussion in Quarantäne-Tag verschieben",
-                "move_discussions_tag_help": "Dadurch werden alle von diesem Benutzer gestarteten Diskussionen in das Tag verschoben, das du in den Forumeinstellungen festgelegt hast. Wenn diese Option deaktiviert ist, verbleiben Diskussionen im bisherigen Tag.",
+                "move_discussions_tag_help": "Dadurch werden alle von diesem Benutzer gestarteten Diskussionen, die nicht gelöscht wurden, in das Tag verschoben, das du in den Forumeinstellungen festgelegt hast. Wenn deaktiviert, verbleiben Diskussionen im bisherigen Tag.",
                 "process_button": "Aktionen anwenden",
                 "success": "{username} wurde als Spammer markiert.",
                 "title": "Markiere {username} als Spammer",

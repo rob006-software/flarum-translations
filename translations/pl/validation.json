@@ -55,7 +55,7 @@
             "string": "Pole :attribute musi być dłuższe lub równe :value znaków."
         },
         "hex_color": "Pole :attribute musi być prawidłowym kolorem w zapisie szesnastkowym.",
-        "image": "Pole :attribute musi być obrazkiem.",
+        "image": "Pole :attribute musi być obrazem.",
         "in": "Zaznaczony element :attribute jest nieprawidłowy.",
         "in_array": "Pole :attribute musi znajdować się w :other.",
         "integer": "Pole :attribute musi być liczbą całkowitą.",
@@ -154,6 +154,9 @@
             "name_plural": "nazwa w liczbie mnogiej",
             "tag_count_primary": "liczba tagów głównych",
             "tag_count_secondary": "liczba tagów dodatkowych"
-        }
+        },
+        "animated_webp": "Animowane obrazy WebP nie są obsługiwane. Użyj zamiast tego pliku GIF lub obrazu statycznego.",
+        "file_too_large": "Pole :attribute jest za duże.",
+        "file_upload_failed": "Nie udało się przesłać pliku :attribute."
     }
 }

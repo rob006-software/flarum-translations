@@ -1,6 +1,6 @@
 {
     "validation": {
-        "accepted": "",
+        "accepted": "Vali :attribute peab olema aktsepteeritud.",
         "accepted_if": "",
         "active_url": "",
         "after": "",
@@ -21,7 +21,7 @@
         "boolean": ":attribute peab olemas kas tõene või väär.",
         "can": "",
         "confirmed": "",
-        "current_password": "",
+        "current_password": "Parool on vale.",
         "date": "",
         "date_equals": "",
         "date_format": "",
@@ -154,6 +154,9 @@
             "name_plural": "nimi mitmuses",
             "tag_count_primary": "põhisiltide arv",
             "tag_count_secondary": "teisejärguliste siltide arv"
-        }
+        },
+        "animated_webp": "",
+        "file_too_large": ":attribute on liiga suur.",
+        "file_upload_failed": ":attribute üleslaadimine ebaõnnestus."
     }
 }

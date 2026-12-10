@@ -2,7 +2,7 @@
     "fof-move-posts": {
         "admin": {
             "settings": {
-                "moved_first_post_content": "",
+                "moved_first_post_content": "Liigutatud vestluse (esimene postitus) sisu",
                 "moved_first_post_content_help": "",
                 "group_sequential_posts": ""
             },
@@ -46,16 +46,16 @@
             "post": {
                 "unmove": "",
                 "move": "",
-                "moving": ""
+                "moving": "Postituse liigutamine"
             },
             "post_stream": {
-                "post_moved": ""
+                "post_moved": "{count, plural, one {{username} liigutas postituse {target_discussion}.} other {{username} liigutas {count} postitust vestlusesse {target_discussion}.}}"
             }
         },
         "ref": {
-            "move_posts": "",
+            "move_posts": "Liiguta postitusi",
             "status": {
-                "old_to_new_move": ""
+                "old_to_new_move": "Vana postitust ei saa liigutada uuemasse vestlusesse."
             }
         },
         "lib": {
@@ -71,7 +71,7 @@
             "browser": {
                 "posts": {
                     "moved": "",
-                    "moved_to_new_discussion": ""
+                    "moved_to_new_discussion": "{post_count, plural, one {Üks postitus} other {{post_count} postitust}} liigutati vestlusest {discussion} uude vetlusesse {new_discussion}"
                 }
             }
         }

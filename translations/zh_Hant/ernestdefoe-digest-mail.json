@@ -85,6 +85,7 @@
                 "saved": ""
             },
             "sections": {
+                "email_style": "",
                 "content_limits": "",
                 "schedule": "",
                 "user_frequency_options": "",
@@ -201,8 +202,11 @@
                 "error_generic": ""
             },
             "stats": {
-                "total_members": "",
+                "can_get_digests": "",
+                "members_of_total": "",
+                "unconfirmed_members": "",
                 "subscribers": "",
+                "subscribers_hint": "",
                 "subscription_rate": "",
                 "of_confirmed_members": "",
                 "user_count": "",
@@ -382,7 +386,29 @@
                 "tbl_r7_mode": "",
                 "tbl_r7_strategy": ""
             },
+            "style": {
+                "style_label": "",
+                "style_help": "",
+                "classic": "",
+                "discourse": "",
+                "header_label": "",
+                "header_help": "",
+                "header_logo": "",
+                "header_title": "",
+                "accent_label": "",
+                "accent_help": "",
+                "accent_reset": "",
+                "popular_label": "",
+                "popular_help": "",
+                "best_replies_label": "",
+                "best_replies_help": "",
+                "excerpts_label": "",
+                "excerpts_help": "",
+                "excerpts_show": "",
+                "excerpts_hide": ""
+            },
             "test_send": {
+                "preview_button": "",
                 "heading": "寄送測試郵件",
                 "help": "立即寄送一封摘要測試郵件至指定信箱。",
                 "email_placeholder": "recipient@example.com",
@@ -606,6 +632,31 @@
             },
             "button": {
                 "visit": ""
+            },
+            "discourse": {
+                "preheader": "",
+                "greeting": "",
+                "stat_discussions_one": "",
+                "stat_discussions_other": "",
+                "stat_replies_one": "",
+                "stat_replies_other": "",
+                "stat_unread": "",
+                "stat_members_one": "",
+                "stat_members_other": "",
+                "popular": "",
+                "started": "",
+                "likes_one": "",
+                "likes_other": "",
+                "replies_one": "",
+                "replies_other": "",
+                "people_one": "",
+                "people_other": "",
+                "best_replies": "",
+                "read_reply": "",
+                "more_new": "",
+                "say_hello_one": "",
+                "say_hello_other": "",
+                "footer_notice": ""
             },
             "footer": {
                 "notice": "",

@@ -2,14 +2,19 @@
     "fof-bookmarks": {
         "admin": {
             "settings": {
+                "discussion_bookmarks": "Włącz zakładki dyskusji",
+                "discussion_bookmarks_help": "Pozwala użytkownikom dodawać dyskusje do zakładek. Po wyłączeniu zakładki dyskusji są ukryte wszędzie, także na stronie zakładek, ale istniejące zakładki zostają zachowane.",
+                "post_bookmarks": "Włącz zakładki postów",
+                "post_bookmarks_help": "Pozwala użytkownikom dodawać posty do zakładek. Po wyłączeniu zakładki postów są ukryte wszędzie, także na stronie zakładek, ale istniejące zakładki zostają zachowane.",
                 "independent_button": "Pokaż przycisk zakładki dyskusji na pasku bocznym",
-                "independent_button_help": "Po wyłączeniu przycisk będzie dostępny w menu dyskusji.",
+                "independent_button_help": "Po wyłączeniu przycisk będzie dostępny w menu dyskusji. Działa tylko, gdy zakładki dyskusji są włączone.",
                 "post_button_position": "Położenie przycisku zakładki wpisu",
+                "post_button_position_help": "Działa tylko, gdy zakładki postów są włączone.",
                 "post_button_position_header": "Nad postem (nagłówek)",
                 "post_button_position_actions": "Pod postem (szybkie akcje)",
                 "post_button_position_menu": "W menu posta (trzy kropki)",
                 "post_header_badge": "Oznacz zapisane posty",
-                "post_header_badge_help": "Wyświetla oznaczenie nad zapisanym postem. Działa tylko, gdy przycisk nie znajduje się w nagłówku."
+                "post_header_badge_help": "Wyświetla oznaczenie nad zapisanym postem. Działa tylko, gdy zakładki postów są włączone, a przycisk nie znajduje się w nagłówku."
             }
         },
         "forum": {
@@ -36,7 +41,9 @@
                 "title": "Zakładki",
                 "hero": {
                     "title": "Zakładki",
-                    "subtitle": "Dyskusje i posty zapisane na później, aby móc łatwo do nich wrócić."
+                    "subtitle": "Dyskusje i posty zapisane na później, aby móc łatwo do nich wrócić.",
+                    "subtitle_discussions": "Dyskusje zapisane na później, aby móc łatwo do nich wrócić.",
+                    "subtitle_posts": "Posty zapisane na później, aby móc łatwo do nich wrócić."
                 },
                 "tab": {
                     "discussions": "Dyskusje",
@@ -47,7 +54,7 @@
         "lib": {
             "gambits": {
                 "bookmarked": {
-                    "key": "w-zakladkach"
+                    "key": "w-zakładkach"
                 }
             }
         }

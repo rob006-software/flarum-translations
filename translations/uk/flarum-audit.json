@@ -16,6 +16,9 @@
             },
             "settings": {
                 "limitedIpAddress": "Переглядати IP-адресу"
+            },
+            "tabs": {
+                "log": "Журнал"
             }
         },
         "forum": {
@@ -78,7 +81,8 @@
                     "api_key": "Ключ API",
                     "access_token": "Токен доступу",
                     "cli": "Командний рядок",
-                    "unknown": "Невідомий клієнт"
+                    "unknown": "Невідомий клієнт",
+                    "mcp": "MCP"
                 },
                 "controls": {
                     "title": "Елементи керування",
@@ -144,7 +148,14 @@
                     "password_reset_attempted": "Надіслано запит на скидання пароля користувача {username}",
                     "password_reset_attempted_unmatched": "Надіслано запит на скидання пароля для {email} (відповідного облікового запису немає)",
                     "provider_connected": "Сервіс {provider} під’єднано до облікового запису користувача {username}",
-                    "username_changed": "Ім’я користувача {username} змінено з {old_username} на {new_username}"
+                    "username_changed": "Ім’я користувача {username} змінено з {old_username} на {new_username}",
+                    "email_bounced": "Не вдалося доставити лист користувачу {username}. Причина: {reason}",
+                    "email_bounced_unmatched": "Не вдалося доставити лист на {email} (відповідного облікового запису немає). Причина: {reason}",
+                    "email_complained": "Користувач {username} позначив лист із форуму як спам",
+                    "email_complained_unmatched": "Лист на {email} позначено як спам (відповідного облікового запису немає)",
+                    "logged_out_everywhere": "Завершено всі сеанси користувача {username}",
+                    "login_failed": "",
+                    "login_failed_unmatched": ""
                 }
             }
         }

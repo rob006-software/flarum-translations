@@ -2,121 +2,248 @@
     "flarum-messages": {
         "admin": {
             "permissions": {
-                "send_messages_label": "",
-                "message_users_without_permission_label": "",
-                "delete_own_messages_label": "",
+                "send_messages_label": "Saada privaatsõnumeid",
+                "message_users_without_permission_label": "Sõnumi saatmine kasutajale, kellel pole sõnumite saatmise õigust",
+                "delete_own_messages_label": "Omaenda sõnumite kustutamine",
                 "send_without_throttle_label": "",
-                "view_ips_label": ""
+                "view_ips_label": "Vaata sõnumite IP aadresse",
+                "delete_messages_forever_label": "Kustuta sõnumid jäädavaks",
+                "edit_own_messages_label": "Omaenda sõnumite muutmine",
+                "flag_messages_label": "",
+                "message_groups_label": "Alusta vestlust gruppidega",
+                "remove_members_label": "Eemalda grupivestlustest",
+                "view_message_flags_label": ""
+            },
+            "sections": {
+                "groups": {
+                    "description": "Mitme kasutajaga samal ajal alustatud vestlused.",
+                    "label": "Grupivestlused"
+                }
+            },
+            "settings": {
+                "recipient_groups_label": "Grupid, mis võivad sõnumeid saada",
+                "recipient_groups_help": "",
+                "allow_group_names_help": "",
+                "allow_group_names_label": "Luba liikmetel grupi vestlusi ümbernimetada",
+                "max_recipients_help": "",
+                "max_recipients_label": "Saajaid sõnumi kohta"
             }
         },
         "forum": {
             "composer": {
-                "discard_confirmation": "",
-                "placeholder": "",
-                "recipients": "",
-                "submit_button": "",
-                "to": ""
+                "discard_confirmation": "Sa pole oma sõnumit saatnud. Oled sa kindel, et soovid sellest loobuda?",
+                "placeholder": "Kirjuta sõnum...",
+                "recipients": "Saajad",
+                "submit_button": "Saada sõnum",
+                "to": "Saaja:",
+                "title": "Uus sõnum"
             },
             "dialog_list": {
-                "load_more_button": "",
-                "mark_as_read_tooltip": "",
-                "own_last_message_preview": "",
-                "title": "",
-                "unread_count_text": "",
-                "view_all": ""
+                "load_more_button": "=> core.ref.load_more",
+                "mark_as_read_tooltip": "Märgi loetuks",
+                "own_last_message_preview": "Sina: {content}",
+                "title": "Sõnumid",
+                "unread_count_text": "{count} lugemata",
+                "view_all": "Vaata kõiki sõnumeid",
+                "group_last_message_preview": "{username}: {content}"
             },
             "dialog_section": {
-                "back_label": "",
-                "cannot_reply_text": "",
+                "back_label": "Mine tagasi",
+                "cannot_reply_text": "See kasutaja ei saa vastata",
                 "controls": {
-                    "details_button": ""
+                    "details_button": "Üksikasjad",
+                    "add_members_button": "Lisa inimesi",
+                    "leave_button": "Lahku vestlusest",
+                    "rename_button": "Nimeta vestlus ümber"
                 },
                 "controls_toggle_label": "",
                 "details_modal": {
-                    "created_at": "",
-                    "recipients": "",
-                    "title": ""
-                }
+                    "created_at": "Loomise kuupäev",
+                    "recipients": "Osalajad",
+                    "title": "Vestluse üksikasjad",
+                    "add_members_button": "Lisa inimesi või gruppe",
+                    "remove_button": "Eemalda {name}",
+                    "remove_confirmation": ""
+                },
+                "leave_confirmation": "",
+                "members_button": "{count, plural, one {# liige} other {# liiget}}"
             },
             "header": {
-                "dropdown_tooltip": ""
+                "dropdown_tooltip": "Sõnumid"
             },
             "index": {
-                "messages_link": ""
+                "messages_link": "Sõnumid"
             },
             "index_sort": {
-                "latest_button": "",
-                "newest_button": "",
-                "oldest_button": ""
+                "latest_button": "Viimased",
+                "newest_button": "Uusimad",
+                "oldest_button": "Vanimad"
             },
             "message_controls": {
-                "delete_button": "",
-                "delete_confirmation": ""
+                "delete_button": "Kustuta",
+                "delete_confirmation": "Oled sa kindel, et soovid selle sõnumi kustutada? Seda tegevust ei saa tagasi võtta.",
+                "delete_forever_button": "=> core.ref.delete_forever",
+                "delete_forever_confirmation": "Oled sa kindel, et soovid selle sõnumi jäädavalt kustutada? Seda tegevust ei saa tagasi võtta.",
+                "edit_button": "=> core.ref.edit",
+                "report_button": "",
+                "restore_button": "=> core.ref.restore"
             },
             "messages_page": {
-                "cannot_send_message_button": "",
-                "empty_text": "",
+                "cannot_send_message_button": "Ei saa sõnumit saata",
+                "empty_text": "Uusi sõnumeid pole",
                 "hero": {
-                    "title": "",
-                    "subtitle": ""
+                    "title": "Sõnumeid",
+                    "subtitle": "Sinu privaatsed vestlused teiste kasutajatega"
                 },
-                "mark_all_as_read_tooltip": "",
-                "refresh_tooltip": "",
-                "send_message_button": "",
+                "mark_all_as_read_tooltip": "Märgi kõik loetuks",
+                "refresh_tooltip": "Värskenda",
+                "send_message_button": "Saada sõnum",
                 "stream": {
-                    "load_previous_button": "",
-                    "load_next_button": "",
-                    "start_of_the_conversation": "",
-                    "time_lapsed_text": ""
+                    "load_previous_button": "Laadi eelmised sõnumid",
+                    "load_next_button": "Laadi järgmised sõnumid",
+                    "start_of_the_conversation": "Alusta vestlust",
+                    "time_lapsed_text": "=> core.forum.post_stream.time_lapsed_text",
+                    "name_removed_text": "{username} eemaldas vestluse nime",
+                    "renamed_text": "{username} nimetas vestluse ümber. Uus nimi “{name}”",
+                    "user_left_text": "{username} lahkus vestlusest",
+                    "users_added_text": "{username} lisas {users}",
+                    "users_removed_text": "{username} eemaldas {users}",
+                    "groups_added_text": "{username} lisas {groups}",
+                    "groups_removed_text": "{username} eemaldas {groups}"
                 },
-                "title": ""
+                "title": "Sõnumid",
+                "no_dialog_text": ""
             },
             "recipient_selection_modal": {
-                "cannot_reply_text": "",
-                "title": ""
+                "cannot_reply_text": "Ei saa sõnumitele vastata",
+                "title": "Vali selle sõnumi saajad",
+                "groups_heading": "Grupid",
+                "groups_help": "",
+                "refuses_new_messages_text": "Ei võta uusi sõnumeid vastu"
             },
             "search_source": {
-                "conversation_with": "",
-                "heading": ""
+                "conversation_with": "Vestlused kasutajaga {username}",
+                "heading": "Sõnumid"
             },
             "settings": {
-                "notify_message_received_label": ""
+                "notify_message_received_label": "Keegi saatis mulle sõnumi",
+                "notify_message_liked_label": "Kellelegi meeldis üks mu sõnumitest",
+                "privacy_disclose_read_receipts_label": "Näita teistele, kui ma olen nende sõnumeid lugenud (ja näe, millal nad on minu omi lugenud)",
+                "privacy_refuse_new_messages_help": "Foorumi personal saab ikka sulle sõnumeid saata ja vestlused, milles sa oled saavad ikka jätkuda.",
+                "privacy_refuse_new_messages_label": "Ära luba teistel minuga privaatseid vestlusi alustada"
             },
             "user_controls": {
-                "send_message_button": "",
-                "cannot_reply_text": ""
+                "send_message_button": "Saada sõnum",
+                "cannot_reply_text": "See kasutaja ei saa vastata",
+                "refuses_new_messages_text": "See kasutaja ei võta uusi sõnumeid vastu"
             },
             "notifications": {
-                "message_received_text": ""
+                "message_received_text": "Sõnum kasutajalt {user}",
+                "message_liked_text": "Kasutajale {username} meeldis sinu sõnum"
+            },
+            "compose_link": {
+                "cannot_send_message_text": "Sul pole õigusi sõnumite saatmiseks.",
+                "more_recipients_text": "{count, plural, one {veel #} other { veel #}}",
+                "recipients_skipped_text": ""
+            },
+            "composer_edit": {
+                "discard_confirmation": "=> core.forum.composer_edit.discard_confirmation",
+                "submit_button": "=> core.ref.save_changes",
+                "title": "Muuda sõnumit"
+            },
+            "add_members_modal": {
+                "title": "Lisa inimesi sellele vestlusele"
+            },
+            "message": {
+                "deleted_text": "See sõnum kustuti.",
+                "edited_text": "=> core.forum.post.edited_text",
+                "edited_tooltip": "=> core.forum.post.edited_tooltip",
+                "read_status": {
+                    "read_by_everyone_tooltip": "Kõigi poolt loetud",
+                    "read_by_some_tooltip": "",
+                    "read_tooltip": "Loetud",
+                    "sent_tooltip": "Saadetud"
+                }
+            },
+            "message_flags": {
+                "empty_text": "",
+                "item_text": "",
+                "load_more_button": "",
+                "title": ""
+            },
+            "message_flag_modal": {
+                "dismiss_button": "",
+                "edited_text": "",
+                "privacy_text": "",
+                "reported_by_text": "",
+                "reported_by_with_reason_text": "",
+                "reported_label": "",
+                "show_copy_button": "",
+                "title": ""
+            },
+            "read_by_modal": {
+                "title": "Loetud:"
+            },
+            "report_message": {
+                "confirmation_message": "",
+                "dismiss_button": "",
+                "include_context_help": "",
+                "include_context_label": "",
+                "message_only_help": "",
+                "reason_inappropriate_text": "",
+                "reason_inappropriate_text_no_guidelines": "",
+                "reason_other_placeholder": "",
+                "reason_spam_text": "",
+                "submit_button": "",
+                "title": ""
+            },
+            "rename_dialog_modal": {
+                "help_text": "",
+                "name_label": "Nimi",
+                "submit_button": "Salvesta",
+                "title": "Nimeta vestlus ümber"
             }
         },
         "email": {
             "message_received": {
-                "subject": "",
+                "subject": "{user_display_name} saatis sulle sõnumi",
                 "plain": {
                     "body": ""
                 },
                 "html": {
                     "body": ""
-                }
+                },
+                "group_subject": ""
             }
         },
         "lib": {
             "dialog": {
-                "title": ""
+                "title": "Sõnum kasutajale {username}",
+                "private_group_title": "Privaatne vestlus",
+                "group_title": "{names}{others, plural, =0 {} other { +#}}"
             },
-            "no_other_members_message": "",
-            "recipient_cannot_reply_message": "",
-            "recipient_unavailable_message": ""
+            "no_other_members_message": "Selles vestluses pole mitte kedagi teist.",
+            "recipient_cannot_reply_message": "{username} ei saa sõnumitele vastata.",
+            "recipient_unavailable_message": "{username} ei saa sõnumeid vastu võtta.",
+            "too_many_groups_message": "Sõnum saab minna maksimaalselt {count} grupile.",
+            "groups_unavailable_message": "Need grupid ei saa sõnumeid vastu võtta.",
+            "not_members_message": "Vestlusest saab eemaldada ainult neid, kes juba on vestluses.",
+            "cannot_remove_administrator_message": "",
+            "cannot_remove_member_message": "",
+            "cannot_bring_back_message": "Ainult vestluse alustaja või moderaator saab tagasi tuua kasutaja, kes lahkus või eemaldati.",
+            "recipient_refuses_message": "{username} ei võta uusi sõnumeid vastu.",
+            "remove_yourself_message": "Enda vestlusest eemaldamiseks lihtsalt lahku.",
+            "add_yourself_message": "Sa ei saa iseennast vestlusele lisada.",
+            "too_many_recipients_message": "{count, plural, one {Sõnum võib minna ainult ühele liikmele.} other {Sõnum võib minna maksimaalselt # liikmele.}}"
         }
     },
     "flarum-gdpr": {
         "lib": {
             "data": {
                 "messages": {
-                    "export_description": "",
-                    "anonymize_description": "",
-                    "delete_description": ""
+                    "export_description": "Sinu privaatsõnumid koos saatmise aja ja saatja aadressiga.",
+                    "anonymize_description": "Aadressid, millelt su privaatsõnumid on saadetud on eemaldatud. Sõnumid on alles.",
+                    "delete_description": "Sinu privaatsõnumid on kustutatud."
                 }
             }
         }
@@ -125,8 +252,20 @@
         "lib": {
             "browser": {
                 "dialog": {
-                    "started": "",
-                    "posted": ""
+                    "started": "Alustas privaatset vestlust kasutajaga {username}",
+                    "posted": "Saatis privaatsõnumi kasutajale {username}",
+                    "group_started": "Alustas privaatset vestlust grupiga {group_id}",
+                    "group_posted": "Saatis privaatsõnumi grupile {group_id}",
+                    "message_edited": "Muutis kasutaja {username} privaatsõnumit",
+                    "message_hidden": "Kustutas kasutaja {username} privaatsõnumi",
+                    "message_restored": "Taastas kasutaja {username} privaatsõnumi",
+                    "message_deleted": "Kustutas jäädavalt kasutaja {username} privaatsõnumi",
+                    "member_added": "Lisas kasutaja {username} privaatsesse vestlusse",
+                    "member_removed": "Eemaldas kasutaja {username} privaatsest vestlusest",
+                    "group_added": "Lisas grupi {group_id} privaatsesse vestlusesse",
+                    "group_removed": "Eemaldas grupi {group_id} privaatsest vestlusest",
+                    "message_flagged": "",
+                    "message_flags_dismissed": ""
                 }
             }
         }
@@ -134,8 +273,17 @@
     "flarum-statistics": {
         "admin": {
             "statistics": {
-                "dialogs_heading": "",
-                "dialog_replies_heading": ""
+                "dialogs_heading": "Privaatsõnumid algasid",
+                "dialog_replies_heading": "Privaatsõnumi vastuseid"
+            }
+        }
+    },
+    "core": {
+        "email": {
+            "notification": {
+                "types": {
+                    "messageReceived": "Sulle saadetud sõnumid"
+                }
             }
         }
     }

@@ -1,14 +1,14 @@
 {
     "ernestdefoe-dossier": {
         "api": {
-            "required": "",
-            "invalid": "",
+            "required": "Täida see.",
+            "invalid": "See pole kehtiv.",
             "too_long": "",
             "too_many": "",
             "invalid_month": "",
-            "end_before_start": "",
-            "invalid_kind": "",
-            "invalid_level": "",
+            "end_before_start": "Lõpp on enne algust.",
+            "invalid_kind": "Vali liik.",
+            "invalid_level": "Vali tase.",
             "invalid_percent": "",
             "invalid_url": "",
             "invalid_visibility": "",
@@ -85,7 +85,9 @@
                 "months": ""
             },
             "skills": {
-                "other": ""
+                "other": "",
+                "verified": "",
+                "verified_by": ""
             },
             "languages": {
                 "native": "",
@@ -114,11 +116,19 @@
                 "all": "",
                 "finished": "",
                 "pin": "",
-                "pinned": ""
+                "pinned": "",
+                "team": "",
+                "role": ""
             },
             "certificates": {
                 "verify": "",
-                "picture_of": ""
+                "picture_of": "",
+                "from_course": "",
+                "hidden": "",
+                "hide": "",
+                "show": "",
+                "hide_from": "",
+                "show_on": ""
             },
             "links": {
                 "kinds": {
@@ -217,7 +227,9 @@
                     "name_help": "",
                     "category": "",
                     "level": "",
-                    "level_percent": ""
+                    "level_percent": "",
+                    "earned": "",
+                    "verified_option": ""
                 }
             }
         },

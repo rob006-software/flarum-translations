@@ -85,6 +85,7 @@
                 "saved": "Saved"
             },
             "sections": {
+                "email_style": "Email style",
                 "content_limits": "Content Limits",
                 "schedule": "Schedule",
                 "user_frequency_options": "User Frequency Options",
@@ -201,10 +202,13 @@
                 "error_generic": "Failed to check token."
             },
             "stats": {
-                "total_members": "Total Members",
+                "can_get_digests": "Members who can get digests",
+                "members_of_total": "{confirmed} of {total} members.",
+                "unconfirmed_members": "{count, plural, one {# hasn't} other {# haven't}} confirmed their email.",
                 "subscribers": "Subscribers",
+                "subscribers_hint": "chose to get a digest",
                 "subscription_rate": "Subscription Rate",
-                "of_confirmed_members": "of confirmed members",
+                "of_confirmed_members": "of members who can get digests",
                 "user_count": "{count, plural, one{# user} other{# users}}",
                 "view": "View",
                 "hide": "Hide",
@@ -382,7 +386,29 @@
                 "tbl_r7_mode": "4+ hr window",
                 "tbl_r7_strategy": "Ten+ workers, 4+ hour window, consider Redis + Supervisor"
             },
+            "style": {
+                "style_label": "Digest style",
+                "style_help": "Classic is the original layout. Discourse-inspired puts the period's numbers on your forum's color and shows popular discussions as cards, with the best replies in speech bubbles.",
+                "classic": "Classic",
+                "discourse": "Discourse-inspired",
+                "header_label": "Header",
+                "header_help": "The forum title shows when there is no logo.",
+                "header_logo": "Forum logo",
+                "header_title": "Forum title",
+                "accent_label": "Accent color",
+                "accent_help": "Buttons in the email. Leave it empty to use your forum's primary color.",
+                "accent_reset": "Use the forum color",
+                "popular_label": "Popular discussions",
+                "popular_help": "How many of the period's busiest discussions get a full card. 0 shows none.",
+                "best_replies_label": "Best replies",
+                "best_replies_help": "How many of the period's most-liked replies to show. Needs Likes. 0 hides them.",
+                "excerpts_label": "Excerpts",
+                "excerpts_help": "The start of each popular discussion's first post, under its title.",
+                "excerpts_show": "Show",
+                "excerpts_hide": "Hide"
+            },
             "test_send": {
+                "preview_button": "Preview in browser",
                 "heading": "Send Test Email",
                 "help": "Send a live digest email immediately to any address. Uses your account's visibility to build content. Does not affect scheduled sends or unsubscribe tokens.",
                 "email_placeholder": "recipient@example.com",
@@ -469,9 +495,9 @@
                 "votes": "votes"
             },
             "meta": {
-                "started_by": "Started by {user}",
-                "by": "By {user}",
-                "last_reply_by": "Last reply by {user}",
+                "started_by": "Started by {name}",
+                "by": "By {name}",
+                "last_reply_by": "Last reply by {name}",
                 "started": "Started {time_ago}",
                 "last_activity": "Last activity {time_ago}"
             },
@@ -606,6 +632,31 @@
             },
             "button": {
                 "visit": "Visit {forum}"
+            },
+            "discourse": {
+                "preheader": "Popular discussions, best replies and new members on {forum} this {period}.",
+                "greeting": "Here's your {period} on {forum}, {name}",
+                "stat_discussions_one": "new discussion",
+                "stat_discussions_other": "new discussions",
+                "stat_replies_one": "reply",
+                "stat_replies_other": "replies",
+                "stat_unread": "unread for you",
+                "stat_members_one": "new member",
+                "stat_members_other": "new members",
+                "popular": "Popular this {period}",
+                "started": "started {time_ago}",
+                "likes_one": "{count} like",
+                "likes_other": "{count} likes",
+                "replies_one": "{count} reply",
+                "replies_other": "{count} replies",
+                "people_one": "{count} person",
+                "people_other": "{count} people",
+                "best_replies": "Best replies",
+                "read_reply": "Read the reply",
+                "more_new": "More new discussions",
+                "say_hello_one": "Say hello to our new member",
+                "say_hello_other": "Say hello to {count} new members",
+                "footer_notice": "You're getting this because you chose a {frequency} digest from {forum}."
             },
             "footer": {
                 "notice": "You're receiving this because you're a member of {forum}. Your digest is currently set to {frequency}.",

@@ -43,21 +43,21 @@
                     "display_text": "",
                     "display_options": {
                         "standalone": "",
-                        "minimal_ui": "",
-                        "fullscreen": "",
-                        "browser": ""
+                        "minimal_ui": "Minimaalne kasutajaliides",
+                        "fullscreen": "Täisekraan",
+                        "browser": "Sirvija"
                     },
-                    "orientation_label": "",
-                    "orientation_text": "",
+                    "orientation_label": "Suund",
+                    "orientation_text": "Suvaline: lase rakendusel pöörelda koos seadmega.\nLoomulik: kasuta seadme tavapärast ekraanisuunda – telefonides enamasti püstpaigutust ja kuvaritel rõhtpaigutust.\nPüstpaigutus: hoia rakendust püstasendis.\nRõhtpaigutus: hoia rakendust rõhtasendis.\n\nNii püst- kui ka rõhtpaigutus võimaldavad kaht asendit, mis on teineteise suhtes 180 kraadi pööratud. Ainult ühe asendi kasutamiseks vali peaminevõi teisejärguline valik. Telefonis tähendab peamine püstpaigutus tavaliselt püstist asendit ja teisene tagurpidi asendit. Rõhtpaigutuse puhul sõltub seadmest, kumb suund on peamine.\n\nMõned brauserid ja seadmed võivad valitud ekraanisuunda eirata.\n",
                     "orientation_options": {
                         "any": "",
                         "natural": "",
-                        "portrait": "",
-                        "portrait_primary": "",
-                        "portrait_secondary": "",
-                        "landscape": "",
-                        "landscape_primary": "",
-                        "landscape_secondary": ""
+                        "portrait": "Püstine",
+                        "portrait_primary": "Püstine (peamine)",
+                        "portrait_secondary": "Püstine (teisejärguline)",
+                        "landscape": "Pikali",
+                        "landscape_primary": "Pikali (peamine)",
+                        "landscape_secondary": "Pikali (teisejärguline)"
                     },
                     "push_notif_preference_default_to_email_label": "",
                     "push_notif_preference_default_to_email_text": "",
@@ -87,13 +87,40 @@
                 "no_vapid_keys": "",
                 "key_gen_failed": "",
                 "suggest_gmp": "",
-                "success": ""
+                "success": "Potensiaalseid probleeme ei leitud!",
+                "check_failed": ""
+            },
+            "tabs": {
+                "app": "",
+                "push": ""
+            },
+            "sections": {
+                "status": {
+                    "label": "",
+                    "description": ""
+                },
+                "home_screen": {
+                    "label": "",
+                    "description": ""
+                },
+                "sharing": {
+                    "label": ""
+                },
+                "delivery": {
+                    "label": ""
+                },
+                "keys": {
+                    "label": ""
+                },
+                "troubleshooting": {
+                    "label": ""
+                }
             }
         },
         "forum": {
             "alerts": {
                 "optin": "",
-                "optin_enable_button": "",
+                "optin_enable_button": "Lülita sisse",
                 "optin_success": "",
                 "optin_declined": "",
                 "optin_deferred": ""
@@ -129,7 +156,7 @@
                 "chromium_instructions": "",
                 "firefox_title": "",
                 "firefox_instructions": "",
-                "safari_mac_title": "",
+                "safari_mac_title": "Apple Safari (macOS)",
                 "safari_mac_instructions": "",
                 "safari_ios_title": "",
                 "safari_ios_instructions": ""

@@ -25,6 +25,10 @@
                         "label": "Anzeigen, wer gerade tippt"
                     }
                 }
+            },
+            "session-ended": {
+                "log-in": "=> core.ref.log_in",
+                "message": "Deine Sitzung ist abgelaufen, daher wird diese Seite nicht mehr aktualisiert. Melde dich erneut an, um fortzufahren."
             }
         },
         "admin": {
@@ -45,6 +49,20 @@
                 "index-typing-indicator-help": "Wenn aktiviert, erscheint in der Diskussionsliste ein Symbol für jede öffentlich sichtbare Diskussion, in der gerade jemand einen Beitrag eingibt. Es werden keine Namen angezeigt.",
                 "index-typing-indicator-restricted": "Eingabe-Punkte in der Diskussionsliste für eingeschränkte Tags",
                 "index-typing-indicator-restricted-help": "Zeige auch Eingabe-Punkte für Diskussionen in eingeschränkten Tags an – für Benutzer, die diese Tags sehen können. Erfordert die „Tags“-Erweiterung. Standardmäßig deaktiviert."
+            },
+            "sections": {
+                "discussion-list": {
+                    "description": "Wie neue Beiträge in die Diskussionsliste gelangen, wenn diese geöffnet ist.",
+                    "label": "Diskussionsliste"
+                },
+                "notifications": {
+                    "description": "So werden Echtzeit-Benachrichtigungen angezeigt.",
+                    "label": "Benachrichtigungen"
+                },
+                "typing": {
+                    "description": "Mitgliedern anzeigen, wenn gerade jemand anderes eine Antwort schreibt.",
+                    "label": "Schreibanzeigen"
+                }
             }
         }
     }

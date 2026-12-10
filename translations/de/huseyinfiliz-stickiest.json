@@ -1,5 +1,9 @@
 {
     "huseyinfiliz-stickiest": {
+        "validation": {
+            "invalid_tag_ids": "Die IDs der Sticky-Tags müssen eine Liste eindeutiger positiver Ganzzahlen sein.",
+            "unrelated_tags": "Sticky-Tags müssen zu dieser Diskussion gehören."
+        },
         "admin": {
             "settings": {
                 "show_tag_sticky_label": "Angepinnte Themen in „Alle Diskussionen“ anzeigen",
@@ -67,6 +71,19 @@
             "super_sticky": "Besonders wichtig",
             "tag_sticky": "Gepinntes Thema",
             "super_tag_sticky": "Besonders wichtiges Thema"
+        }
+    },
+    "flarum-audit": {
+        "lib": {
+            "browser": {
+                "discussion": {
+                    "super_stickied": "Diskussion {discussion} als „besonders wichtig“ markiert",
+                    "super_unstickied": "Diskussion {discussion} nicht mehr als „besonders wichtig“ markiert",
+                    "tag_stickied": "Gepinntes Tag für Diskussion {discussion} aktiviert",
+                    "tag_unstickied": "Gepinntes Tag für Diskussion {discussion} deaktiviert",
+                    "tag_sticky_tags_changed": "Gepinntes Tag für Diskussion {discussion} geändert"
+                }
+            }
         }
     }
 }

@@ -10,12 +10,12 @@
             },
             "edit_tag": {
                 "color_label": "=> core.ref.color",
-                "delete_tag_button": "Smazat štítek",
+                "delete_tag_button": "Odstranit štítek",
                 "default_sort_label": "",
                 "default_sort_none": "",
                 "default_sort_text": "",
                 "default_sort_unavailable": "",
-                "delete_tag_confirmation": "Opravdu chcete smazat tento štítek? Diskuze s tímto štítkem smazány NEBUDOU.",
+                "delete_tag_confirmation": "Opravdu chcete odstranit tento štítek? Diskuze s tímto štítkem odstraněny NEBUDOU.",
                 "description_label": "Popis",
                 "hide_label": "Skrýt z přehledu diskuzí",
                 "icon_label": "=> core.ref.icon",
@@ -24,7 +24,10 @@
                 "name_placeholder": "=> flarum-tags.ref.name",
                 "slug_label": "Slug (část adresy URL)",
                 "submit_button": "=> core.ref.save_changes",
-                "title": "Vytvořit štítek"
+                "title": "Vytvořit štítek",
+                "icon_image_label": "",
+                "icon_image_animated_webp_text": "",
+                "icon_image_text": ""
             },
             "nav": {
                 "tags_button": "=> flarum-tags.ref.tags",
@@ -55,6 +58,16 @@
                 "primary_heading": "Hlavní štítky",
                 "secondary_heading": "Vedlejší štítky",
                 "settings_heading": "Nastavení"
+            },
+            "sections": {
+                "requirements": {
+                    "label": "",
+                    "description": ""
+                }
+            },
+            "tabs": {
+                "settings": "",
+                "tags": ""
             }
         },
         "forum": {
@@ -70,9 +83,9 @@
                 "choose_tags_link": "=> flarum-tags.ref.choose_tags"
             },
             "deck": {
-                "column_label": "",
-                "tag_label": "",
-                "tag_placeholder": ""
+                "column_label": "Štítek",
+                "tag_label": "Štítek",
+                "tag_placeholder": "Hledat štítek"
             },
             "discussion_controls": {
                 "edit_tags_button": "Upravit štítky"
@@ -96,12 +109,12 @@
             }
         },
         "lib": {
-            "deleted_tag_text": "Smazaný štítek",
+            "deleted_tag_text": "Odstraněný štítek",
             "gambits": {
                 "discussions": {
                     "tag": {
-                        "key": "",
-                        "hint": ""
+                        "key": "štítek",
+                        "hint": "název štítku, seznam názvů oddělených čárkou, nebo „untagged“"
                     }
                 }
             },
@@ -119,6 +132,9 @@
             "choose_tags_placeholder": "{count, plural, one {Vyberte ještě 1 štítek} other {Vyberte ještě # štítků}}",
             "name": "Název",
             "tags": "Štítky"
+        },
+        "api": {
+            "cannot_change_is_primary_message": ""
         }
     },
     "flarum-audit": {

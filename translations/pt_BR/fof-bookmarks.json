@@ -2,9 +2,14 @@
     "fof-bookmarks": {
         "admin": {
             "settings": {
+                "discussion_bookmarks": "",
+                "discussion_bookmarks_help": "",
+                "post_bookmarks": "",
+                "post_bookmarks_help": "",
                 "independent_button": "Mostrar o controle de favoritos da discussão na barra lateral",
                 "independent_button_help": "Quando desativado, o controle aparece no menu suspenso da discussão.",
                 "post_button_position": "Posição do botão de favoritar posts",
+                "post_button_position_help": "",
                 "post_button_position_header": "Acima do post (cabeçalho)",
                 "post_button_position_actions": "Abaixo do post (ações rápidas)",
                 "post_button_position_menu": "No menu do post (três pontos)",
@@ -36,7 +41,9 @@
                 "title": "Favoritos",
                 "hero": {
                     "title": "",
-                    "subtitle": ""
+                    "subtitle": "",
+                    "subtitle_discussions": "",
+                    "subtitle_posts": ""
                 },
                 "tab": {
                     "discussions": "Discussões",

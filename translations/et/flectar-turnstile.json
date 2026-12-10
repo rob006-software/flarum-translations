@@ -13,19 +13,19 @@
         "forum": {
             "not_loaded_error": "Cloudflare Turnstile laadimine ebaõnnestus. Palun värskenda lehekülge ja kontrolli oma reklaamide blokeerijat.",
             "validation_error": "Palun lõpeta Turnstile väljakutse.",
-            "error": "",
-            "verifying": "",
-            "slow_error": ""
+            "error": "Meil ei õnnestunud teha kindlaks, kas sa oled inimene. Palun proovi uuesti.",
+            "verifying": "Kinnita, et oled inimene...",
+            "slow_error": "Turnstile väljakutse võtab rohkem aega kui tavapärane. Palun proovi hetke pärast uuesti."
         }
     },
     "validation": {
         "turnstile": "Me ei suutnud kinnitada kas sa oled robot või mitte. Palun värskenda lehekülge ja proovi uuesti.",
         "custom": {
             "turnstileToken": {
-                "required": ""
+                "required": "Palun lahenda see Turnstile väljakutse."
             },
             "turnstile": {
-                "required": ""
+                "required": "Palun lahenda see Turnstile väljakutse."
             }
         }
     }

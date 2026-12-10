@@ -15,6 +15,7 @@
             "no_image": "",
             "load_error": "",
             "retry": "Erneut versuchen",
+            "refresh_retry": "",
             "loading": "Wird geladen…",
             "deleted_user": "Gelöschter Benutzer",
             "reply_count": "{count} Antworten",
@@ -128,6 +129,12 @@
             "loading_height_help": "",
             "fof_loading_help": "",
             "animate_numbers": "",
+            "number_animations": {
+                "none": "",
+                "traditional": "",
+                "mechanical": ""
+            },
+            "number_animation_help": "",
             "custom_font_size": "",
             "custom_font_size_help": "",
             "custom_font_family": "",
@@ -221,6 +228,7 @@
                 "limit": "Anzahl der Elemente",
                 "featured": "Erste Diskussion hervorheben",
                 "showExcerpt": "",
+                "realtime": "",
                 "showBio": "",
                 "links": "",
                 "placeholder": "",
@@ -230,6 +238,8 @@
                 "stats": "Statistiken"
             },
             "field_help": {
+                "realtime": "",
+                "realtime_stats": "",
                 "html": "",
                 "query": "",
                 "ids": "",

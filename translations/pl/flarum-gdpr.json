@@ -65,9 +65,23 @@
                     "user_actions": {
                         "data_export": {
                             "button": "Eksportuj",
-                            "tooltip": "Dane eksportu dla {username}"
+                            "tooltip": "Eksportuj dane użytkownika {username}"
                         }
                     }
+                }
+            },
+            "sections": {
+                "anonymization": {
+                    "description": "Jak nazywani są zanonimizowani użytkownicy po usunięciu ich danych.",
+                    "label": "Anonimizacja"
+                },
+                "erasure": {
+                    "description": "Które metody usunięcia danych mogą wybrać użytkownicy i która jest używana domyślnie.",
+                    "label": "Wnioski o usunięcie danych"
+                },
+                "overview": {
+                    "description": "Które dane są eksportowane i usuwane, w tym dane zarejestrowane przez inne rozszerzenia.",
+                    "label": "Przegląd danych"
                 }
             }
         },
@@ -98,6 +112,11 @@
                     "anonymize_description": "Ustawia wszystkie kolumny w tabeli użytkownika na null. Kolumny, które nie mogą być puste, są ustawiane na ich domyślne wartości lub specjalne wartości. Hasło jest zmieniane, preferencje są resetowane, a wszystkie grupy są usuwane.",
                     "delete_description": "Usuwa użytkownika z bazy danych.",
                     "export_description": "Eksportuje dane z tabeli użytkownika. Wszystkie kolumny oprócz id, hasła."
+                },
+                "emailbounceevents": {
+                    "anonymize_description": "Usuwa adres e-mail z historii zwrotów wiadomości użytkownika, zachowując anonimowe wpisy na potrzeby statystyk.",
+                    "delete_description": "Usuwa historię zwrotów wiadomości e-mail użytkownika.",
+                    "export_description": "Eksportuje historię zwrotów wiadomości e-mail i zgłoszeń spamu użytkownika."
                 }
             },
             "request_data": {
@@ -160,7 +179,7 @@
                 "confirm": "Czy na pewno chcesz usunąć konto {name} w trybie {mode}?",
                 "title": "Przetwarzanie żądania usunięcia",
                 "text": "{name} zażądał usunięcia konta.",
-                "comments_label": "Komentarze (opcjonalnie)",
+                "comments_label": "Komentarze (opcjonalne)",
                 "anonymization_button": "Anonimizuj użytkownika",
                 "deletion_button": "Usuń użytkownika",
                 "requested_at": "Złożono: {date}",
@@ -176,7 +195,7 @@
                 },
                 "text": "Po otrzymaniu i potwierdzeniu administrator przejrzy Twój wniosek w ciągu 30 dni, zgodnie z wymogami RODO.",
                 "password_label": "Potwierdź hasło",
-                "reason_label": "Powód (opcjonalnie)",
+                "reason_label": "Powód (opcjonalny)",
                 "cancel_button": "Anuluj wniosek",
                 "request_button": "Złóż wniosek o usunięcie"
             },

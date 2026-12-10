@@ -3,13 +3,13 @@
         "admin": {
             "loader_label": "",
             "loader_help": "",
-            "size_label": "",
+            "size_label": "Ikooni suurus",
             "size": {
-                "small": "",
+                "small": "Väike",
                 "medium": "",
                 "large": ""
             },
-            "color_label": "",
+            "color_label": "Ikooni värv",
             "color_help": "",
             "transitions_label": "",
             "transitions_help": "",
@@ -18,11 +18,13 @@
                 "fade": "",
                 "off": ""
             },
-            "speed_label": "",
-            "speed": {
-                "fast": "",
-                "normal": "",
-                "slow": ""
+            "duration_label": "",
+            "duration_help": "",
+            "exclude": {
+                "label": "",
+                "help": "",
+                "placeholder": "",
+                "invalid": ""
             },
             "full_page_label": "",
             "full_page_help": "",

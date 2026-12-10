@@ -7,10 +7,10 @@
                     "help": "Need seaded määravad küsitluste lisaprogrammi peamised funktsioonid."
                 },
                 "discussion_polls": {
-                    "heading": "",
+                    "heading": "Vestluse küsitlused",
                     "help": ""
                 },
-                "enable_discussion_polls": "",
+                "enable_discussion_polls": "Lülita küsitluste kasutamine sisse",
                 "enable_discussion_polls_help": "",
                 "global_polls": {
                     "heading": "Üldised küsitlused",
@@ -63,8 +63,8 @@
                 "start_poll_button": "Alusta üldist küsitlust",
                 "cannot_start_poll_button": "Küsitluse käivitamine ebaõnnestus",
                 "total_votes": "Anti {count, plural, one {# hääl} other {# häält}}",
-                "draft_label": "",
-                "scheduled_label": "",
+                "draft_label": "Mustand",
+                "scheduled_label": "Ajastatud {date}",
                 "scheduled_error_tooltip": ""
             },
             "poll_controls": {
@@ -75,16 +75,16 @@
                 "delete_confirmation": "Oled sa kindel, et soovid seda küsitlust kustutada?",
                 "delete_success_message": "Küsitlus on kustutatud.",
                 "delete_error_message": "Küsitluse kustutamisel läks midagi valesti.",
-                "publish_label": "",
-                "publish_success": "",
-                "schedule_publish_label": "",
-                "edit_schedule_publish_label": "",
-                "cancel_schedule_label": "",
-                "cancel_schedule_success": "",
-                "unpublish_label": "",
-                "unpublish_confirmation": "",
-                "unpublish_success": "",
-                "unpublish_error_has_votes": ""
+                "publish_label": "Avalda kohe",
+                "publish_success": "Küsitlus on avaldatud.",
+                "schedule_publish_label": "Ajasta avaldamine",
+                "edit_schedule_publish_label": "Muuda ajastatud avaldamist",
+                "cancel_schedule_label": "Tühista ajastatud avaldamine",
+                "cancel_schedule_success": "Ajastatud avaldamine tühistati.",
+                "unpublish_label": "Mine tagasi mustandisse",
+                "unpublish_confirmation": "Kas teha see küsitlus tagasi mustandiks? See pole seejärel enam nähtav.",
+                "unpublish_success": "Küsitlus tehti mustandiks.",
+                "unpublish_error_has_votes": "Ei saa peita. Küsitlusele on juba vastatud. Alternatiivina võid selle hoopis kustutada."
             },
             "poll_form": {
                 "delete": "Kustuta küsitlus",
@@ -96,9 +96,9 @@
                     "edit_title": "Muuda küsitluse gruppi",
                     "save_changes": "=> core.ref.save_changes",
                     "delete": "Kustuta küsitluse grupp",
-                    "name_label": "",
-                    "name_required": "",
-                    "error": "",
+                    "name_label": "Nimi",
+                    "name_required": "Küsitluse grupil peab olema nimi.",
+                    "error": "Küsitluse grupi salvestamisel tekkis tõrge. Palun võta ühendust saidi adminiga.",
                     "groups_manager": "Küsitluste gruppide haldamine",
                     "view_group": "Vaata küsitluste gruppe",
                     "success": "Küsitluste grupp on salvestatud."
@@ -129,18 +129,18 @@
                 "empty_text": "Näib, et siin pole ühtegi üldist kogukonna küsitlust.",
                 "load_more_button": "=> core.ref.load_more",
                 "sort_dropdown": {
-                    "newest": "",
-                    "oldest": "",
-                    "most_voted": "",
-                    "least_voted": "",
+                    "newest": "Uusimad",
+                    "oldest": "Vanimad",
+                    "most_voted": "Enim hääletatud",
+                    "least_voted": "Vähim hääletatud",
                     "sort_dropdown": {
-                        "default": ""
+                        "default": "=> fof-polls.forum.polls_list.sort_dropdown.newest"
                     }
                 },
                 "status_filter": {
-                    "all": "",
-                    "published": "",
-                    "draft": ""
+                    "all": "Kõik",
+                    "published": "Avaldatud",
+                    "draft": "Mustandid"
                 }
             },
             "composer_discussion": {
@@ -155,16 +155,16 @@
                 "polls_preview": "Vaata küsitlust",
                 "continue_editing": "Jätka muutmist",
                 "success": "Küsitlus on salvestatud.",
-                "submit": "",
-                "save_as_draft": "",
-                "update_draft": "",
-                "draft_saved": "",
-                "publish": "",
-                "schedule_publication": "",
-                "schedule_publication_edit": "",
-                "schedule_datetime_label": "",
-                "schedule_submit": "",
-                "schedule": ""
+                "submit": "OK",
+                "save_as_draft": "Salvesta mustandina",
+                "update_draft": "Uuenda mustandit",
+                "draft_saved": "Mustand on salvestatud",
+                "publish": "Avalda",
+                "schedule_publication": "Ajastatud avaldamine",
+                "schedule_publication_edit": "Muuda ajastatud avaldamist",
+                "schedule_datetime_label": "Avaldatud",
+                "schedule_submit": "Ajastata",
+                "schedule": "Ajasta"
             },
             "modal": {
                 "add_title": "Lisa küsitlus",
@@ -179,7 +179,7 @@
                 "option_placeholder": "Vastus",
                 "image_option_placeholder": "Link pildile (valikuline)",
                 "options_label": "Vastused",
-                "settings_label": "",
+                "settings_label": "Vastamine",
                 "public_poll_label": "Luba inimestel näha, kes vastasid",
                 "allow_multiple_votes_label": "Luba inimestel valida mitu valikuvarianti",
                 "max_votes_label": "Maksimaalseid vastuseid kasutaja kohta",
@@ -203,11 +203,11 @@
                     "label": "Küsitluse vastuse pilt",
                     "help": "Laadi üles pilt, mida näidatakse küsitluse vastusevariantide juures (valikuline)."
                 },
-                "date_clear": "",
+                "date_clear": "Eemalda lõpu kuupäev",
                 "tooltip": {
                     "options": {
                         "add-button": "Lisa vastus",
-                        "remove-button": ""
+                        "remove-button": "Eemalda vastus"
                     }
                 }
             },
@@ -245,17 +245,17 @@
         "lib": {
             "browser": {
                 "poll": {
-                    "created": "",
-                    "updated": "",
-                    "deleted": "",
-                    "published": "",
-                    "unpublished": "",
-                    "voted": ""
+                    "created": "Loodi küsitlus {title}",
+                    "updated": "Uuendati küsitlust {title}",
+                    "deleted": "Kustutati küsitlus {title}",
+                    "published": "Avaldati küsitlus {title}",
+                    "unpublished": "Peideti küsitlus {title}",
+                    "voted": "Küsitlusele {title} vastati"
                 },
                 "poll_group": {
-                    "created": "",
-                    "updated": "",
-                    "deleted": ""
+                    "created": "Loodi küsitluste grupp {name}",
+                    "updated": "Uuendati küsitluste grupp {name}",
+                    "deleted": "Kustutati küsitluste grupp {name}"
                 }
             }
         }

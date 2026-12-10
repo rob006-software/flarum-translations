@@ -85,6 +85,7 @@
                 "saved": "Đã lưu"
             },
             "sections": {
+                "email_style": "",
                 "content_limits": "Giới hạn nội dung",
                 "schedule": "Lên lịch",
                 "user_frequency_options": "Tùy chọn tần suất cho người dùng",
@@ -201,8 +202,11 @@
                 "error_generic": "Không kiểm tra được token."
             },
             "stats": {
-                "total_members": "Tổng số thành viên",
+                "can_get_digests": "",
+                "members_of_total": "",
+                "unconfirmed_members": "",
                 "subscribers": "Người đăng ký",
+                "subscribers_hint": "",
                 "subscription_rate": "Tỷ lệ đăng ký",
                 "of_confirmed_members": "trong số thành viên đã xác nhận",
                 "user_count": "{count, plural, one{# người dùng} other{# người dùng}}",
@@ -224,7 +228,8 @@
                 "no_subscribers_found": "Không tìm thấy người đăng ký nào.",
                 "never": "Không bao giờ",
                 "error_load_subscribers": "Không tải được danh sách người đăng ký.",
-                "error_load_stats": "Không thể tải thống kê."
+                "error_load_stats": "Không thể tải thống kê.",
+                "total_members": "Tổng số thành viên"
             },
             "server": {
                 "copy_to_clipboard": "Sao chép vào bộ nhớ tạm",
@@ -382,7 +387,29 @@
                 "tbl_r7_mode": "Khung từ 4 giờ trở lên",
                 "tbl_r7_strategy": "Từ mười tiến trình xử lý trở lên, khung từ 4 giờ, nên cân nhắc Redis + Supervisor"
             },
+            "style": {
+                "style_label": "",
+                "style_help": "",
+                "classic": "",
+                "discourse": "",
+                "header_label": "",
+                "header_help": "",
+                "header_logo": "",
+                "header_title": "",
+                "accent_label": "",
+                "accent_help": "",
+                "accent_reset": "",
+                "popular_label": "",
+                "popular_help": "",
+                "best_replies_label": "",
+                "best_replies_help": "",
+                "excerpts_label": "",
+                "excerpts_help": "",
+                "excerpts_show": "",
+                "excerpts_hide": ""
+            },
             "test_send": {
+                "preview_button": "",
                 "heading": "Gửi email thử nghiệm",
                 "help": "Gửi ngay một email tổng hợp thật đến bất kỳ địa chỉ nào. Nội dung được xây dựng dựa trên phạm vi hiển thị của tài khoản của bạn. Không ảnh hưởng đến các lần gửi theo lịch hay token hủy đăng ký.",
                 "email_placeholder": "recipient@example.com",
@@ -606,6 +633,31 @@
             },
             "button": {
                 "visit": "Truy cập {forum}"
+            },
+            "discourse": {
+                "preheader": "",
+                "greeting": "",
+                "stat_discussions_one": "",
+                "stat_discussions_other": "",
+                "stat_replies_one": "",
+                "stat_replies_other": "",
+                "stat_unread": "",
+                "stat_members_one": "",
+                "stat_members_other": "",
+                "popular": "",
+                "started": "",
+                "likes_one": "",
+                "likes_other": "",
+                "replies_one": "",
+                "replies_other": "",
+                "people_one": "",
+                "people_other": "",
+                "best_replies": "",
+                "read_reply": "",
+                "more_new": "",
+                "say_hello_one": "",
+                "say_hello_other": "",
+                "footer_notice": ""
             },
             "footer": {
                 "notice": "Bạn nhận được thư này vì bạn là thành viên của {forum}. Bản tin của bạn hiện được đặt ở mức {frequency}.",

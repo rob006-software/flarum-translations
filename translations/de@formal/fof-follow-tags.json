@@ -131,5 +131,16 @@
                 }
             }
         }
+    },
+    "core": {
+        "email": {
+            "notification": {
+                "types": {
+                    "newDiscussionInTag": "Neue Diskussionen in Tags, denen du folgst",
+                    "newDiscussionTag": "Diskussionen werden in Tags umgetaggt, denen du folgst",
+                    "newPostInTag": "Neue Beiträge in Tags, denen du folgst"
+                }
+            }
+        }
     }
 }

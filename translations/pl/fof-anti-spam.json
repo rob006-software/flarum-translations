@@ -1,6 +1,10 @@
 {
     "fof-anti-spam": {
         "admin": {
+            "ai": {
+                "feature_label": "",
+                "feature_description": ""
+            },
             "permissions": {
                 "spamblock_users_label": "Oznacz użytkownika jako spamera"
             },
@@ -10,10 +14,8 @@
                 "content_filter": "Filtr treści",
                 "spammer_actions": "Działania wobec spamerów"
             },
-            "unsaved_changes": "Na tej karcie masz niezapisane zmiany. Opuścić ją bez zapisywania?",
             "settings": {
                 "sign_ups": {
-                    "heading": "Kontrola rejestracji",
                     "introduction": "Kontrole wykonywane przez forum przy każdej rejestracji, bez przesyłania danych do usług zewnętrznych. Sprawdzanie w StopForumSpam znajduje się na osobnej karcie.",
                     "honeypot_heading": "Pułapka na boty",
                     "honeypot_label": "Wykrywaj boty wypełniające formularz",
@@ -24,7 +26,11 @@
                     "honeypot_strict_help": "Odrzuca również rejestracje gości przesyłane bez formularza, np. przez skrypty wysyłające żądania bezpośrednio do API. Wyłącz tę opcję, jeśli aplikacja, integracja SSO lub inne narzędzie tworzy konta przez API.",
                     "throttle_heading": "Ograniczenie częstotliwości",
                     "registration_throttle_label": "Minimalny odstęp między rejestracjami z jednego adresu (sekundy)",
-                    "registration_throttle_help": "Flarum ogranicza częstotliwość publikowania, ale nie zakładania kont. Ustaw 0, aby wyłączyć limit. Pamiętaj, że w biurach, szkołach i sieciach komórkowych wiele osób może korzystać z jednego adresu IP."
+                    "registration_throttle_help": "Flarum ogranicza częstotliwość publikowania, ale nie zakładania kont. Ustaw 0, aby wyłączyć limit. Pamiętaj, że w biurach, szkołach i sieciach komórkowych wiele osób może korzystać z jednego adresu IP.",
+                    "retention_heading": "",
+                    "retention_label": "",
+                    "retention_help": "",
+                    "heading": "Kontrola rejestracji"
                 },
                 "content-filter": {
                     "heading": "Filtr treści",
@@ -33,22 +39,45 @@
                     "enabled_help": "Po włączeniu posty i dyskusje nowych użytkowników będą analizowane pod kątem oznak spamu.",
                     "user_targeting_heading": "Użytkownicy objęci kontrolą",
                     "monitor_all_users_label": "Monitoruj wszystkich użytkowników",
-                    "monitor_all_users_help": "Sprawdzaj każdy post, a nie tylko treści publikowane przez nowe konta. Jeśli ta opcja jest wyłączona, użytkownik przestaje być monitorowany po przekroczeniu ustawionych poniżej limitów. Oznacza to, że filtr może nie wykryć spamu np. z przejętego konta albo od użytkownika, który przez jakiś czas publikuje nieszkodliwe treści, zanim zacznie publikować spam. Administratorzy oraz użytkownicy należący do grup z uprawnieniem do ukrywania dyskusji nigdy nie są monitorowani. Włączenie tej opcji może zwiększyć liczbę fałszywych alarmów wśród stałych użytkowników, dlatego wcześniej warto sprawdzić ustawione progi.\n",
+                    "monitor_all_users_help": "Sprawdzaj każdy post, a nie tylko treści publikowane przez nowe konta. Po wyłączeniu tej opcji użytkownik przestaje być monitorowany po przekroczeniu ustawionych poniżej limitów. Oznacza to, że filtr może nie wykryć spamu np. z przejętego konta albo od użytkownika, który przez jakiś czas publikuje nieszkodliwe treści, zanim zacznie publikować spam. Administratorzy oraz użytkownicy należący do grup z uprawnieniem do ukrywania dyskusji nigdy nie są monitorowani. Włączenie tej opcji może zwiększyć liczbę fałszywych alarmów wśród stałych użytkowników, dlatego wcześniej warto sprawdzić ustawione progi.\n",
                     "monitor_post_count_label": "Monitoruj do określonej liczby postów",
                     "monitor_post_count_help": "Konto przestaje być monitorowane dopiero wtedy, gdy opublikuje więcej publicznych postów niż podana liczba i jednocześnie przekroczy ustawiony poniżej limit czasu. Posty oczekujące na zatwierdzenie są liczone dopiero po ich zatwierdzeniu.\n",
-                    "monitor_hours_old_label": "Monitoruj konta przez określoną liczbę godzin od pierwszego postu",
-                    "monitor_hours_old_help": "Konto przestaje być monitorowane dopiero wtedy, gdy od napisania jego pierwszego postu, który jest obecnie publiczny, minie podana liczba godzin i jednocześnie przekroczy ono ustawiony powyżej limit postów. Czas jest liczony od tego postu, a nie od rejestracji, więc konto nic nie zyskuje, jeśli przed rozpoczęciem publikowania pozostaje nieużywane. Przy wartości 0 decyduje tylko liczba postów.\n",
+                    "monitor_hours_old_label": "Monitoruj konta przez określoną liczbę godzin od pierwszego posta",
+                    "monitor_hours_old_help": "Konto przestaje być monitorowane dopiero wtedy, gdy od napisania jego pierwszego posta, który jest obecnie publiczny, minie podana liczba godzin i jednocześnie przekroczy ono ustawiony powyżej limit postów. Czas jest liczony od tego posta, a nie od rejestracji, więc konto nic nie zyskuje, jeśli przed rozpoczęciem publikowania pozostaje nieużywane. Przy wartości 0 decyduje tylko liczba postów.\n",
+                    "monitor_dormant_days_label": "",
+                    "monitor_dormant_days_help": "",
+                    "monitor_after_password_change_label": "",
+                    "monitor_after_password_change_help": "",
                     "held_email_domains_heading": "Wstrzymywanie nowych kont według domeny e-mail",
                     "held_email_domains_label": "Domeny e-mail do wstrzymywania",
                     "held_email_domains_help": "Każdy post z nowego konta, którego adres e-mail należy do jednej z tych domen, jest wstrzymywany do zatwierdzenia, niezależnie od treści. Wpisz jedną domenę w każdym wierszu; subdomeny są uwzględniane. Konto jest nowe, dopóki mieści się w powyższym limicie postów lub czasu, nawet jeśli monitorowani są wszyscy użytkownicy, a wstrzymane posty są wliczane do limitu postów dopiero po zatwierdzeniu. Wstrzymywane są tylko nowe posty – edycje sprawdza filtr treści. Ta opcja działa nawet wtedy, gdy filtr treści jest wyłączony. Administratorzy oraz użytkownicy należący do grup z uprawnieniem do ukrywania dyskusji nigdy nie są wstrzymywani. Moderatorzy, którzy mogą widzieć zgłoszenia, zobaczą dopasowaną domenę.\n",
                     "monitor_window_held_only": "Gdy monitorowani są wszyscy użytkownicy, dwa poniższe limity określają jedynie, których kont dotyczy wstrzymywanie według domeny e-mail.",
                     "detectors_heading": "Metody wykrywania",
                     "detect_phones_label": "Wykrywaj numery telefonów",
-                    "detect_phones_help": "Oznaczaj treści zawierające numery telefonów w formacie międzynarodowym.",
+                    "detect_phones_help": "Oznaczaj treści zawierające numery telefonów w formacie międzynarodowym, np. +62 815 9933 929, lub zapisane bez znaku + krótko po słowie takim jak WhatsApp albo „call me”.\n",
+                    "detect_local_phones_label": "Wykrywaj także numery telefonów w formacie lokalnym",
+                    "detect_local_phones_help": "Uwzględniaj także numery zapisane bez kodu kraju, zaczynające się od 0, np. 0811-2506-6288 lub 020 7946 0958. Włącz tę opcję, jeśli spamerzy na Twoim forum podają numery lokalne. Trudniej je odróżnić od dat i numerów referencyjnych niż numery międzynarodowe, więc od czasu do czasu może zostać oznaczony zwykły post. Wymaga włączonego wykrywania numerów telefonów.\n",
                     "detect_emails_label": "Wykrywaj adresy e-mail",
                     "detect_emails_help": "Oznaczaj treści zawierające adresy e-mail.",
                     "detect_urls_label": "Wykrywaj adresy URL",
                     "detect_urls_help": "Oznaczaj treści zawierające adresy URL z domen spoza listy dozwolonych.",
+                    "detect_repeats_label": "Wykrywaj powtarzające się posty",
+                    "detect_repeats_help": "Oznaczaj post z nowego konta, który powtarza treść jednego z jego ostatnich postów, z pominięciem wielkości liter, odstępów, interpunkcji i formatowania. Dotyczy tylko nowych kont, nawet jeśli monitorowani są wszyscy użytkownicy. Posty krótsze niż 40 znaków mogą się powtarzać, a posty usunięte przez autora nie są brane pod uwagę.\n",
+                    "hold_after_catch_label": "",
+                    "hold_after_catch_help": "",
+                    "posting_rate_heading": "Częstotliwość publikowania",
+                    "burst_post_count_label": "Liczba postów dozwolona w krótkim czasie",
+                    "burst_post_count_help": "Gdy nowe konto opublikuje tyle postów w innych dyskusjach w ciągu podanej poniżej liczby minut, każdy kolejny post będzie oceniany jako spam, dopóki tempo publikowania nie spadnie. Dotyczy tylko nowych kont, nawet jeśli monitorowani są wszyscy użytkownicy. Posty w tej samej dyskusji nie są liczone, więc rozmowa w jednym wątku nie zostanie uznana za spam. Posty oczekujące na zatwierdzenie są liczone, a edycje nie. Przy wartości 0 nie ma limitu.\n",
+                    "burst_minutes_label": "W ciągu ilu minut",
+                    "ai_heading": "",
+                    "ai_introduction": "",
+                    "ai_score_label": "",
+                    "ai_score_help": "",
+                    "ai_hide_confidence_label": "",
+                    "ai_hide_confidence_help": "",
+                    "ai_hold_label": "",
+                    "ai_hold_help": "",
+                    "ai_summary": "",
                     "thresholds_heading": "Progi punktacji spamu",
                     "flag_threshold_label": "Próg zgłoszenia (0–100)",
                     "flag_threshold_help": "Treści z wynikiem spamu równym tej wartości lub wyższym zostaną zgłoszone do moderacji (wymaga rozszerzenia flarum/flags).",
@@ -123,7 +152,7 @@
                     "block_tor_exit_nodes_label": "Blokuj węzły wyjściowe Tor",
                     "block_tor_exit_nodes_help": "Po włączeniu rejestracje ze znanych węzłów wyjściowych Tor będą automatycznie blokowane. Może to ograniczyć anonimowe rejestracje spamerskie, ale może też uniemożliwić rejestrację legalnym użytkownikom korzystającym z Tor dla ochrony prywatności.",
                     "sfs_lookup_label": "Weryfikuj rejestracje",
-                    "sfs_lookup_help": "Jeśli ta opcja jest włączona, będziemy sprawdzać bazę danych StopForumSpam, gdy nowy użytkownik zarejestruje się na Twoim forum. Jeśli użytkownik zostanie znaleziony (nazwa użytkownika, adres IP, e-mail) i ten punkt danych jest włączony wraz z poziomem zaufania SFS osiągającym zdefiniowany poziom, uniemożliwimy mu dokończenie rejestracji.",
+                    "sfs_lookup_help": "Po włączeniu tej opcji będziemy sprawdzać bazę danych StopForumSpam, gdy nowy użytkownik zarejestruje się na Twoim forum. Jeśli użytkownik zostanie znaleziony (nazwa użytkownika, adres IP, e-mail) i ten punkt danych jest włączony wraz z poziomem zaufania SFS osiągającym zdefiniowany poziom, uniemożliwimy mu dokończenie rejestracji.",
                     "report_blocked_registrations_label": "Zgłoś blokowane rejestracje",
                     "report_blocked_registrations_help": "Gdy rejestracja zostanie zablokowana na podstawie danych StopForumSpam, próba zostanie zgłoszona do tej usługi, aby potwierdzić aktywność spamera. Blokady wynikające z korzystania z sieci Tor lub zablokowanej sieci nie są zgłaszane, ponieważ wynikają z zasad obowiązujących na forum, a nie z dowodów na spam. Wymaga klucza API StopForumSpam (zobacz wyżej).",
                     "registration_throttle_label": "Minimalny odstęp między rejestracjami z jednego adresu (sekundy)",
@@ -140,9 +169,15 @@
                 "awaiting_review": "Zgłoszenia oczekujące na sprawdzenie",
                 "this_week": "{count, plural, other {# w tym tygodniu}}",
                 "vs_last_week": "W porównaniu z poprzednimi siedmioma dniami",
-                "top_reason": "Najczęściej: {reason} ({count, plural, one {# blokada} few {# blokady} other {# blokad}})",
+                "top_reason": "Najczęściej: {reason} ({count, plural, one {# blokada} few {# blokady} many {# blokad} other {# blokady}})",
                 "view_all": "Zobacz zablokowane rejestracje",
-                "failed": "Nie udało się wczytać statystyk spamu."
+                "failed": "Nie udało się wczytać statystyk spamu.",
+                "posts_caught": "",
+                "caught_by_rules": "",
+                "caught_by_ai": "",
+                "caught_by_members": "",
+                "overturned": "",
+                "ai_judged_clean": ""
             },
             "blocked_registrations": {
                 "button": "Zablokowane rejestracje",
@@ -158,7 +193,8 @@
                 "sfs-data": "Dane StopForumSpam",
                 "reasons": "Zapisane przyczyny blokady",
                 "delete_entry": "Usuń rekord",
-                "total": "{count, plural, one {# zablokowana rejestracja} few {# zablokowane rejestracje} other {# zablokowanych rejestracji}}",
+                "delete_confirmation": "",
+                "total": "{count, plural, one {# zablokowana rejestracja} few {# zablokowane rejestracje} many {# zablokowanych rejestracji} other {# zablokowanej rejestracji}}",
                 "filters": {
                     "placeholder": "Szukaj lub użyj filtra klucz:wartość",
                     "apply": "Zastosuj",
@@ -216,7 +252,8 @@
                     "copied": "Skopiowano do schowka.",
                     "copy_failed": "Nie udało się skopiować do schowka."
                 }
-            }
+            },
+            "unsaved_changes": "Na tej karcie masz niezapisane zmiany. Opuścić ją bez zapisywania?"
         },
         "forum": {
             "sign_up": {
@@ -224,7 +261,8 @@
             },
             "post": {
                 "flagged_as_spam_text": "Automatyczne wykrywanie spamu – wynik: {score}",
-                "held_email_domain_text": "Wstrzymano do zatwierdzenia: nowe konto z adresem e-mail w domenie {domain}"
+                "held_email_domain_text": "Wstrzymano do zatwierdzenia: nowe konto z adresem e-mail w domenie {domain}",
+                "ai_check_text": ""
             },
             "message": {
                 "profile": {

@@ -131,5 +131,16 @@
                 }
             }
         }
+    },
+    "core": {
+        "email": {
+            "notification": {
+                "types": {
+                    "newDiscussionInTag": "Nouvelles discussions dans les étiquettes que vous suivez",
+                    "newDiscussionTag": "Discussions réétiquetées avec les étiquettes que vous suivez",
+                    "newPostInTag": "Nouveaux messages dans les étiquettes que vous suivez"
+                }
+            }
+        }
     }
 }

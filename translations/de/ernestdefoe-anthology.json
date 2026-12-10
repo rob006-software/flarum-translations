@@ -54,6 +54,7 @@
                 "remove": "Aus {the_noun} entfernen",
                 "back": "{noun, select, novel {Alle Romane} story {Alle Geschichten} book {Alle Bücher} other {Alle Serien}}"
             },
+            "list_badge": "",
             "chapter_bar": {
                 "label": "Kapitel {number} von {count}",
                 "previous": "Vorheriges",
@@ -89,10 +90,10 @@
                 "status": "Status",
                 "cover": "Titelbild",
                 "cover_help": "",
-                "cover_choose": "Wähle ein Bild",
                 "cover_remove": "Titelbild entfernen",
                 "save": "Speichern",
-                "create": "Erstellen"
+                "create": "Erstellen",
+                "cover_choose": "Wähle ein Bild"
             },
             "profile": {
                 "nav": "{noun, select, novel {Romane} story {Geschichten} book {Bücher} other {Serien}}",
@@ -121,7 +122,8 @@
                     "story": "Geschichte",
                     "book": "Buch"
                 },
-                "show_nav": "Link in der Seitenleiste anzeigen"
+                "show_nav": "Link in der Seitenleiste anzeigen",
+                "list_badge": ""
             },
             "permissions": {
                 "view": "Bände anzeigen",

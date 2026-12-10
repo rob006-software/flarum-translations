@@ -70,6 +70,20 @@
                         }
                     }
                 }
+            },
+            "sections": {
+                "anonymization": {
+                    "description": "Wie anonymisierte Mitglieder benannt werden, nachdem ihre Daten gelöscht wurden.",
+                    "label": "Anonymisierung"
+                },
+                "erasure": {
+                    "description": "Welche Löschmethoden Mitglieder anfordern können und welche standardmäßig verwendet wird.",
+                    "label": "Löschanfragen"
+                },
+                "overview": {
+                    "description": "Welche daten exportiert und gelöscht werden, inklusive Daten, die von anderen Erweiterungen erfasst wurden.",
+                    "label": "Datenübersicht"
+                }
             }
         },
         "lib": {
@@ -99,6 +113,11 @@
                     "anonymize_description": "Setzt alle Spalten in der Benutzertabelle auf null. Spalten, die dies nicht zulassen, werden auf ihre Standardwerte oder spezielle Werte gesetzt. Das Passwort wird geändert, Einstellungen auf Standard zurückgesetzt und alle Gruppenzugehörigkeiten werden entfernt.",
                     "delete_description": "Löscht den Nutzer aus der Datenbank.",
                     "export_description": "Exportiert Daten aus der Benutzertabelle. Alle Spalten außer ID und Passwort."
+                },
+                "emailbounceevents": {
+                    "anonymize_description": "Entfernt die E-Mail-Adresse aus dem Bounce-Verlauf des Benutzers, wobei anonyme Datensätze für statistische Zwecke erhalten bleiben.",
+                    "delete_description": "Löscht den Bounce-Verlauf der E-Mail des Benutzers.",
+                    "export_description": "Exportiert den Verlauf der E-Mail-Bounce-Meldungen und Spam-Beschwerden des Benutzers."
                 }
             },
             "request_data": {

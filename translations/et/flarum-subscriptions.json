@@ -21,7 +21,7 @@
             },
             "settings": {
                 "follow_after_reply_label": "Jälgi neid vestlusi, milles ma osalen",
-                "follow_after_create_label": "",
+                "follow_after_create_label": "Jälgi automaatselt vestlusi, mida ma ise loon",
                 "notify_for_all_posts_label": "Teavita igast uuest postitusest ainult siis, kui see on viimane postitus vestluses",
                 "notify_new_post_label": "Keegi postitab teemasse, mida ma jälgin"
             },
@@ -34,17 +34,20 @@
                 "not_following_button": "Ei jälgi",
                 "not_following_text": "Teavita ainult siis, kui mind @mainitakse.",
                 "notify_alert_tooltip": "Teavita uutest postitustest foorumi veebilehel",
-                "notify_email_tooltip": "Teavita uutest postitustest meili teel"
+                "notify_email_tooltip": "Teavita uutest postitustest meili teel",
+                "following_option": "=> flarum-subscriptions.ref.following",
+                "ignoring_option": "=> flarum-subscriptions.ref.ignoring",
+                "not_following_option": "=> flarum-subscriptions.forum.sub_controls.not_following_button"
             }
         },
         "email": {
             "new_post": {
                 "subject": "[Uus postitus] {title}",
                 "plain": {
-                    "body": ""
+                    "body": "{poster_display_name} postitas vestlusesse, mida sa jälgid: {title}.\n\nUute postituste vaatamiseks heida pilk järgmisele lingile:\n{url}\n\n---\n\n{content}\n\n---\n\nSe ei saa uusi teavitusi enne, kui oled vestlust vaadanud.\n"
                 },
                 "html": {
-                    "body": ""
+                    "body": "{poster_display_name} postitas vestlusesse, mida sa jälgid: [{title}]({url}).\n\nSe ei saa uusi teavitusi enne, kui oled vestlust vaadanud.\n"
                 }
             }
         },
@@ -52,8 +55,8 @@
             "gambits": {
                 "discussions": {
                     "subscription": {
-                        "following_key": "",
-                        "ignoring_key": ""
+                        "following_key": "jälgimine",
+                        "ignoring_key": "ignoreerin"
                     }
                 }
             }
@@ -62,6 +65,15 @@
             "follow": "Jälgi",
             "following": "Jälgitud",
             "ignoring": "Ignoreeritud"
+        }
+    },
+    "core": {
+        "email": {
+            "notification": {
+                "types": {
+                    "newPost": "Uued postitused vestluses, mida sa jälgid"
+                }
+            }
         }
     }
 }

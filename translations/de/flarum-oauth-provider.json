@@ -1,0 +1,159 @@
+{
+    "flarum-oauth-provider": {
+        "admin": {
+            "clients": {
+                "applications": {
+                    "heading": "Anwendungen",
+                    "help": "Anwendungen, die du manuell hinzufügst, wie beispielsweise eine andere Website, auf der sich Mitglieder mit ihrem Konto hier anmelden können. Jede davon erhält eine Client-ID und, sofern möglich, ein Geheimnis.",
+                    "empty": "Noch keine Anwendungen hinzugefügt.",
+                    "off": "Von einem Administrator hinzugefügte Anwendungen sind in den Einstellungen deaktiviert: Sie können Mitglieder nicht anmelden und auch nicht die von Mitgliedern gewährten Zugriffsrechte nutzen."
+                },
+                "self_registered": {
+                    "heading": "Selbst registrierte Anwendungen",
+                    "help": "Anwendungen, die sich selbstständig verbunden haben, wie beispielsweise KI-Assistenten, die MCP nutzen (Claude, ChatGPT, Codex). Diese registrieren sich selbst oder identifizieren sich anhand der URL eines Metadaten-Dokuments.",
+                    "empty": "Keine Anwendung hat sich bisher selbst registriert.",
+                    "off": "Selbstregistrierte Anwendungen sind in den Einstellungen deaktiviert: Neue Anwendungen können keine Verbindung herstellen, und diese können keine Mitglieder anmelden oder die von den Mitgliedern erteilten Zugriffsrechte nutzen."
+                },
+                "new_button": "Client hinzufügen",
+                "connections": "{count, plural, one {# Mitglied} other {# Mitglieder}}",
+                "connections_none": "Keine Mitglieder",
+                "last_used": "Zuletzt verwendet {ago}",
+                "never_used": "Nie verwendet",
+                "name_column": "Name",
+                "id_column": "Client-ID",
+                "redirects_column": "Redirect-URIs",
+                "status_column": "Status",
+                "status_active": "Aktiv",
+                "status_revoked": "Widerrufen",
+                "edit_button": "Bearbeiten",
+                "delete_button": "Löschen",
+                "rotate_button": "Geheimnis rotieren",
+                "delete_confirm": "Diesen OAuth-Client löschen? Dadurch werden alle bereits für ihn ausgestellten Tokens ungültig.",
+                "rotate_confirm": "Geheimnis dieses Clients rotieren? Das alte Geheimnis wird sofort ungültig, alle bestehenden Zugriffs- und Aktualisierungstoken werden widerrufen, und alle Apps, die das alte Geheimnis verwenden, benötigen das neue, um die Verbindung wiederherzustellen."
+            },
+            "form": {
+                "new_title": "OAuth-Client hinzufügen",
+                "edit_title": "OAuth-Client bearbeiten",
+                "name_label": "Anzeigename",
+                "redirect_uris_label": "Redirect-URIs",
+                "redirect_uris_help": "Eine URI pro Zeile. Der Client muss eine dieser Adressen als „redirect_uri“ in der Autorisierungsanfrage übermitteln.",
+                "scopes_label": "Erlaubte Geltungsbereiche",
+                "scopes_help": "Durch Leerzeichen getrennte Liste der Geltungsbereich, die dieser Client anfordern darf. Lasse das Feld leer, um alle Zugriffsbereiche zuzulassen.",
+                "confidential_label": "Vertrauenswürdiger Client (das Backend kann ein Secret bewahren)",
+                "confidential_help": "Deaktiviere diese Option für öffentliche Clients (SPA, Mobilgeräte), die PKCE verwenden müssen. Diese Einstellung kann nach der Erstellung nicht mehr geändert werden.",
+                "revoked_label": "Widerrufen (lehnt alle neuen Autorisierungsanfragen ab)",
+                "save_button": "Speichern"
+            },
+            "sections": {
+                "registration": {
+                    "label": "Erlaubte Anwendungen",
+                    "description": "Welche Anwendungen Mitglieder anmelden können. Wenn eine Kategorie deaktiviert wird, funktionieren die dazugehörigen Anwendungen nicht mehr, ohne dass sie gelöscht werden, bis die Kategorie wieder aktiviert wird."
+                }
+            },
+            "settings": {
+                "allow_self_registered_clients_label": "Selbst registrierte Anwendungen erlauben",
+                "allow_self_registered_clients_help": "Ermöglicht Anwendungen wie MCP-Clients (Claude, ChatGPT), sich selbstständig anzumelden: Mithilfe der dynamischen Client-Registrierung (RFC 7591) registrieren sie sich unter /oauth/register und identifizieren sich mithilfe eines Client-ID-Metadaten-Dokuments über eine URL, die sie beschreibt. Es handelt sich dabei stets um öffentliche Clients, die PKCE verwenden müssen.",
+                "allow_admin_clients_label": "",
+                "allow_admin_clients_help": "",
+                "source_metadata_document": "Metadata-Dokument",
+                "source_dynamic": "Selbst-registriert"
+            },
+            "tabs": {
+                "applications": "Anwendungen",
+                "self_registered": "Selbst-registriert",
+                "settings": "Einstellungen"
+            },
+            "permissions": {
+                "connect_label": ""
+            },
+            "secret_modal": {
+                "title": "Client erstellt",
+                "intro": "",
+                "rotated_title": "",
+                "rotated_intro": "",
+                "client_id_label": "Client-ID",
+                "client_secret_label": "Client-Geheimnis",
+                "close_button": ""
+            }
+        },
+        "lib": {
+            "gambits": {
+                "users": {
+                    "connected": {
+                        "key": "verbunden",
+                        "hint": ""
+                    }
+                }
+            }
+        },
+        "api": {
+            "scopes_empty_message": "",
+            "scope_unknown_message": "Unbekannter Geltungsbereich: {scope}."
+        },
+        "forum": {
+            "consent": {
+                "title": "Anwendung genehmigen",
+                "intro": "Hallo {username}, {client} möchte auf dein Konto zugreifen.",
+                "scopes_heading": "Dadurch wird es in die Lage versetzt:",
+                "approve_button": "Genehmigen",
+                "deny_button": "Abbrechen",
+                "from_host": "von {host}",
+                "unverified": "nicht verifiziert, selbst registriert",
+                "redirect_host": "Nach deiner Entscheidung wirst du zu {host} geschickt.",
+                "details_changed": "",
+                "details_changed_to": ""
+            },
+            "authorize_error": {
+                "title": "",
+                "intro": "",
+                "intro_unknown": "",
+                "not_redirected": "",
+                "error_code": ""
+            },
+            "connected_apps": {
+                "heading": "Verbundene Anwendungen",
+                "help_text": "Anwendungen, denen du die Nutzung deines Kontos gestattet hast, wie beispielsweise KI-Assistenten. Wenn du einer davon die Berechtigung entziehst, wird diese Anwendung abgemeldet. Wenn du dich überall abmeldest oder dein Passwort änderst, werden alle Verbindungen zu diesen Anwendungen getrennt.",
+                "empty": "Du hast noch keine Anwendungen verbunden.",
+                "from_host": "von {host}",
+                "connected": "Verbunden",
+                "last_used": "Zuletzt verwendet",
+                "never_used": "Nie",
+                "revoke_button": "Widerrufen",
+                "revoke_confirm": "Zugriff für {client} widerrufen? Er wird abgemeldet und muss erneut um Erlaubnis bitten.",
+                "revoked": "{client} hat keinen Zugriff auf dein Konto mehr.",
+                "revoke_all_button": "Alle widerrufen",
+                "revoke_all_confirm": "",
+                "revoked_all": ""
+            }
+        }
+    },
+    "flarum-gdpr": {
+        "lib": {
+            "data": {
+                "connectedapplications": {
+                    "export_description": "",
+                    "anonymize_description": "=> flarum-gdpr.lib.data.connectedapplications.delete_description",
+                    "delete_description": ""
+                }
+            }
+        }
+    },
+    "flarum-audit": {
+        "lib": {
+            "browser": {
+                "user": {
+                    "oauth_connected": "",
+                    "oauth_signed_in": "",
+                    "oauth_disconnected": "",
+                    "oauth_disconnected_all": ""
+                },
+                "oauth_client": {
+                    "created": "",
+                    "updated": "",
+                    "deleted": "",
+                    "secret_rotated": ""
+                }
+            }
+        }
+    }
+}

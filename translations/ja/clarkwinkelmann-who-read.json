@@ -1,0 +1,63 @@
+{
+    "clarkwinkelmann-who-read": {
+        "forum": {
+            "tooltip": {
+                "last-read-at": "{username} が {ago} に閲覧",
+                "last-read-at-behind": "{username} が {ago} に閲覧",
+                "last-read-at-up-to-date": "{username} は {ago} に最新の返信を閲覧しました"
+            },
+            "more": {
+                "show": "あと {count} 件表示",
+                "info": "他に {count} 件"
+            },
+            "footer": {
+                "read-this-post": "{count, plural, =0 {誰もこの投稿を読んでいない} =1 {1 人がこの投稿を見ました} other {# 人がこの投稿を見ました}}",
+                "read-no-further": "{count, plural, =0 {全員がさらに読み進めました} =1 {1 人はここから先を読んでいません} other {# 人はここから先を読んでいません}}",
+                "read-to-end": "{count, plural, =0 {誰も最後まで読んでいない} =1 {1 人がすべて読む} other {# 人がすべて読む}}"
+            },
+            "controls": {
+                "set-unread": "未読にする",
+                "remove-unread": "既読にする"
+            },
+            "badges": {
+                "following": "=> flarum-subscriptions.forum.badge.following_tooltip",
+                "ignoring": "=> flarum-subscriptions.forum.badge.ignoring_tooltip",
+                "unread": "未読にする"
+            },
+            "modal": {
+                "title": "閲覧者",
+                "up-to-this-post": "この投稿まで読んだユーザー",
+                "past-this-post": "この投稿以降も読んでいるユーザー",
+                "to-the-end": "最後まで読んだユーザー",
+                "behind": "最後まで読んでいないユーザー"
+            }
+        },
+        "admin": {
+            "permissions": {
+                "see-read": "既読ステータスを表示",
+                "see-subscription": "購読ステータスを表示",
+                "see-unread": "他のユーザーの未読ステータスを見る",
+                "mark-unread": "ユーザーがスレッドを未読としてマークできるようにする"
+            },
+            "settings": {
+                "show-in-discussion-list": "ディスカッション一覧に閲覧者を表示",
+                "show-in-hero": "ディスカッションのヘッダーに閲覧者を表示",
+                "show-between-posts": "投稿の間に既読ステータスを表示",
+                "show-count-of-readers-who-stopped": "投稿の間に「総閲覧数」ではなく「閲覧を止めたユーザー数」を表示",
+                "hide-when-behind": "指定した投稿数分遅れているユーザーを完全に非表示にする",
+                "max-visible": "「もっと見る」が表示される前の最大表示人数",
+                "unread-icon": "未読バッジのアイコン",
+                "only-groups": "指定したグループに属するユーザーの既読ステータスのみ表示"
+            }
+        },
+        "lib": {
+            "gambits": {
+                "discussions": {
+                    "readbyeveryone": {
+                        "key": ""
+                    }
+                }
+            }
+        }
+    }
+}

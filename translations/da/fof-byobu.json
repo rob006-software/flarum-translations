@@ -3,128 +3,128 @@
         "forum": {
             "badges": {
                 "is_private": {
-                    "tooltip": ""
+                    "tooltip": "Privat diskussion"
                 }
             },
             "buttons": {
-                "add_recipients": "",
-                "submit": "",
-                "edit_recipients": "",
-                "send_pd": "",
-                "cancel": "",
-                "make_public": "",
-                "remove_from_discussion": ""
+                "add_recipients": "Modtagere",
+                "submit": "OK",
+                "edit_recipients": "Redigér modtagere",
+                "send_pd": "Send {username} en besked",
+                "cancel": "Annullér",
+                "make_public": "Gør diskussionen offentlig",
+                "remove_from_discussion": "Forlad den private diskussion"
             },
             "composer_private_discussion": {
-                "submit_button": "",
-                "title_placeholder": ""
+                "submit_button": "Opret privat diskussion",
+                "title_placeholder": "Diskussionens overskrift"
             },
             "confirm": {
-                "make_public": ""
+                "make_public": "Er du sikker på, at du vil fjerne modtagerne og gøre diskussionen synlig for alle, der kan se det valgte mærkat?"
             },
             "hero": {
-                "title": ""
+                "title": "=> fof-byobu.forum.nav.nav_item"
             },
             "labels": {
-                "recipients": ""
+                "recipients": "{count, plural, one {# modtager} other {# modtagere}}"
             },
             "nav": {
-                "start_button": "",
-                "nav_item": ""
+                "start_button": "Start en privat diskussion",
+                "nav_item": "Private diskussioner"
             },
             "input": {
-                "search_recipients": ""
+                "search_recipients": "Søg efter en modtager ved at skrive {count, plural, one {det første tegn} other {de første # tegn}} ..."
             },
             "search": {
                 "headings": {
-                    "groups": ""
+                    "groups": "Grupper"
                 }
             },
             "modal": {
                 "titles": {
-                    "update_recipients": "",
-                    "add_recipients": ""
+                    "update_recipients": "Redigér modtagerne af {title}",
+                    "add_recipients": "Tilføj modtagere til din diskussion"
                 },
                 "labels": {
-                    "selected_users": "",
-                    "search_field": ""
+                    "selected_users": "Valgte brugere",
+                    "search_field": "Søg efter bruger"
                 },
                 "help": {
-                    "add_recipients": "",
-                    "update_recipients": "",
-                    "selected_users": "",
-                    "click_user_to_remove_tooltip": ""
+                    "add_recipients": "Kun de brugere, du vælger her, kan se diskussionen. Der skal være mindst én modtager ud over dig selv.",
+                    "update_recipients": "Kun de brugere, du vælger her, kan se diskussionen.",
+                    "selected_users": "Klik på en brugers navn for at fjerne vedkommende.",
+                    "click_user_to_remove_tooltip": "Klik for at fjerne"
                 }
             },
             "post": {
                 "recipients_modified": {
-                    "added_and_removed": "",
-                    "added": "",
-                    "made_public": "",
-                    "removed": "",
-                    "removed_self": ""
+                    "added_and_removed": "{username} tilføjede modtagerne {added} og fjernede {removed}.",
+                    "added": "{username} tilføjede modtagerne {added}.",
+                    "made_public": "{username} fjernede alle modtagere og gjorde diskussionen offentlig.",
+                    "removed": "{username} fjernede modtagerne {removed}.",
+                    "removed_self": "{username} forlod den private diskussion."
                 }
             },
             "user": {
                 "settings": {
-                    "block_pd": ""
+                    "block_pd": "Bloker private diskussioner"
                 },
-                "byobu_link": "",
-                "dropdown_label": ""
+                "byobu_link": "Private diskussioner",
+                "dropdown_label": "Private diskussioner"
             },
             "notifications": {
-                "pd_label": "",
-                "pd_reply_label": "",
-                "pd_reply_text": "",
-                "pd_text": "",
-                "pd_user_left_label": "",
-                "pd_user_left_text": "",
-                "pd_added_text": "",
-                "pd_added_label": ""
+                "pd_label": "Nogen starter en ny privat diskussion med mig",
+                "pd_reply_label": "Nogen skriver i en privat diskussion, jeg deltager i",
+                "pd_reply_text": "{username} skrev i en privat diskussion, du deltager i",
+                "pd_text": "{username} startede en ny privat diskussion med dig",
+                "pd_user_left_label": "En modtager forlader en privat diskussion, jeg deltager i",
+                "pd_user_left_text": "{username} forlod den private diskussion",
+                "pd_added_text": "{username} tilføjede dig til en privat diskussion",
+                "pd_added_label": "Nogen tilføjer mig til en eksisterende privat diskussion"
             }
         },
         "admin": {
             "permission": {
-                "create_private_discussions_with_users": "",
-                "add_more_than_two_user_recipients": "",
-                "create_private_discussions_with_groups": "",
-                "create_private_discussions_with_blocking_users": "",
-                "edit_user_recipients": "",
-                "edit_group_recipients": "",
-                "make_private_into_public": "",
-                "view_private_discussions-when-flagged": ""
+                "create_private_discussions_with_users": "Start private diskussioner med brugere",
+                "add_more_than_two_user_recipients": "Tilføj mere end 2 brugere som modtagere af en privat diskussion",
+                "create_private_discussions_with_groups": "Start private diskussioner med grupper",
+                "create_private_discussions_with_blocking_users": "Start private diskussioner med brugere, der har blokeret dem",
+                "edit_user_recipients": "Redigér hvilke brugere der deltager i private diskussioner",
+                "edit_group_recipients": "Redigér hvilke grupper der deltager i private diskussioner",
+                "make_private_into_public": "Gør en privat diskussion offentlig",
+                "view_private_discussions-when-flagged": "Se andre brugeres private diskussioner, når de er rapporteret"
             },
             "settings": {
-                "badge-icon": "",
-                "enable-make-public-option": "",
-                "enable-make-public-option-help": "",
-                "post-event-icon": "",
-                "delete_on_last_recipient_left": "",
-                "delete_on_last_recipient_left_help": "",
-                "hide_from_all_discussions_page": "",
-                "hide_from_all_discussions_page_help": ""
+                "badge-icon": "Ikon for private diskussioner",
+                "enable-make-public-option": "Gør det muligt at gøre private diskussioner offentlige",
+                "enable-make-public-option-help": "Lader dem med tilladelse fjerne alle modtagere, vælge et nyt mærkat og gøre diskussionen synlig efter det valgte mærkats synlighed.",
+                "post-event-icon": "Ikon for hændelser i private diskussioner",
+                "delete_on_last_recipient_left": "Slet private diskussioner, når den sidste bruger forlader dem",
+                "delete_on_last_recipient_left_help": "Er det slået til, slettes diskussionen permanent fra databasen, når den sidste bruger forlader den. Ellers bliver den skjult.",
+                "hide_from_all_discussions_page": "Skjul private diskussioner på siden \"Alle diskussioner\"",
+                "hide_from_all_discussions_page_help": "Private diskussioner kan så kun findes via siden \"Private diskussioner\" eller brugerprofilen."
             }
         },
         "email": {
             "subject": {
-                "private_discussion_created": "",
-                "private_discussion_replied": "",
-                "recipient_removed": "",
-                "private_discussion_added": ""
+                "private_discussion_created": "[Privat diskussion] {display_name} har startet en privat diskussion med dig",
+                "private_discussion_replied": "[Privat diskussion] {display_name} har skrevet i en privat diskussion",
+                "recipient_removed": "[Privat diskussion] {display_name} har forladt diskussionen",
+                "private_discussion_added": "[Privat diskussion] {display_name} har tilføjet dig til en privat diskussion"
             },
             "body": {
-                "private_discussion_created": "",
-                "private_discussion_replied": "",
-                "recipient_removed": "",
-                "private_discussion_added": "",
-                "made_public": ""
+                "private_discussion_created": "{actor_display_name} har startet en ny privat diskussion med dig som modtager: {discussion_title}.\n\nSe den her:\n{discussion_url}\n\nDu skal måske logge ind, før linket virker.\n",
+                "private_discussion_replied": "{actor_display_name} har skrevet i en privat diskussion, du deltager i: {discussion_title}.\n\nSe indlægget her:\n{post_url}\n\nDu skal måske logge ind, før linket virker.\n",
+                "recipient_removed": "{actor_display_name} har forladt den private diskussion: {discussion_title}. Vedkommende kan ikke længere se, hvad der bliver skrevet.\n\nSe den her:\n{discussion_url}\n\nDu skal måske logge ind, før linket virker.\n",
+                "private_discussion_added": "{actor_display_name} har tilføjet dig til en privat diskussion: {discussion_title}.\n\nSe den her:\n{discussion_url}\n\nDu skal måske logge ind, før linket virker.\n",
+                "made_public": "{actor_display_name} har fjernet alle modtagere og gjort diskussionen offentlig: {discussion_title}.\n\nSe den her:\n{discussion_url}\n\nDu skal måske logge ind, før linket virker.\n"
             }
         },
         "lib": {
             "gambits": {
                 "byobu": {
                     "key": "",
-                    "hint": ""
+                    "hint": "brugernavn eller visningsnavn på en modtager"
                 },
                 "private": {
                     "key": ""
@@ -132,6 +132,19 @@
                 "allows-pd": {
                     "key": "",
                     "hint": ""
+                }
+            }
+        }
+    },
+    "core": {
+        "email": {
+            "notification": {
+                "types": {
+                    "byobuMadePublic": "Private diskussioner, jeg deltager i, bliver gjort offentlige",
+                    "byobuPrivateDiscussionAdded": "Nogen tilføjer mig til en privat diskussion",
+                    "byobuPrivateDiscussionCreated": "Nogen starter en privat diskussion med mig",
+                    "byobuPrivateDiscussionReplied": "Nye indlæg i private diskussioner, jeg deltager i",
+                    "byobuRecipientRemoved": "Nogen forlader en privat diskussion, jeg deltager i"
                 }
             }
         }

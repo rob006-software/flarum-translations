@@ -16,6 +16,9 @@
             },
             "settings": {
                 "limitedIpAddress": "Afficher l'adresse IP"
+            },
+            "tabs": {
+                "log": "Journal"
             }
         },
         "forum": {
@@ -78,7 +81,8 @@
                     "api_key": "Clé API",
                     "access_token": "Jeton d'accès",
                     "cli": "Ligne de commande",
-                    "unknown": "Client inconnu"
+                    "unknown": "Client inconnu",
+                    "mcp": "MCP"
                 },
                 "controls": {
                     "title": "Commandes",
@@ -154,6 +158,13 @@
                     "password_reset_attempted_unmatched": "A demandé une réinitialisation du mot de passe pour {email} (aucun compte correspondant)",
                     "provider_connected": "A connecté le fournisseur {provider} au compte de {username}",
                     "username_changed": "A modifié le nom d'utilisateur de {username}, {old_username} en {new_username}",
+                    "email_bounced": "Courriel envoyé à {username} rejeté : {reason}",
+                    "email_bounced_unmatched": "Courriel envoyé à {email} rejeté (aucun compte correspondant) : {reason}",
+                    "email_complained": "{username} a marqué un courriel du forum comme indésirable",
+                    "email_complained_unmatched": "Le courriel envoyé à {email} a été marqué comme indésirable (aucun compte correspondant)",
+                    "logged_out_everywhere": "Déconnexion du compte {username} sur tous les appareils",
+                    "login_failed": "A échoué à se connecter au compte de {username}",
+                    "login_failed_unmatched": "A échoué à se connecter avec un nom d'utilisateur ou une adresse courriel inconnu(e)",
                     "bio_changed": "A modifié la biographie de {username}",
                     "impersonated": "A usurpé l'identité de {username}",
                     "nickname_requested": "A demandé un nouveau pseudonyme {new_nickname} pour l'utilisateur {username}",

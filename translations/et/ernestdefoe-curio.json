@@ -3,15 +3,15 @@
         "forum": {
             "status": {
                 "owned": "",
-                "wishlist": "",
-                "trade": ""
+                "wishlist": "Soovide nimekiri",
+                "trade": "Avatud vahetamiseks"
             },
             "progress": {
-                "label": "",
-                "none": "",
+                "label": "Edenemine",
+                "none": "Pole määratud",
                 "any": "",
-                "pending": "",
-                "in_progress": "",
+                "pending": "Alustamata",
+                "in_progress": "Töös",
                 "completed": "",
                 "on_hold": "",
                 "abandoned": ""
@@ -259,6 +259,9 @@
                 "new": "",
                 "empty": "",
                 "empty_own": "",
+                "played_heading": "",
+                "played_empty_in_progress": "",
+                "played_empty_completed": "",
                 "wishlist_heading": ""
             },
             "browse": {

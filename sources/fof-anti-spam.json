@@ -1,6 +1,10 @@
 {
     "fof-anti-spam": {
         "admin": {
+            "ai": {
+                "feature_label": "Spam checks",
+                "feature_description": "Asks the model whether posts, discussion titles and profile fields from accounts the FoF Anti Spam content filter monitors are spam.\n"
+            },
             "permissions": {
                 "spamblock_users_label": "Mark user as spammer"
             },
@@ -10,10 +14,8 @@
                 "content_filter": "Content Filter",
                 "spammer_actions": "Spammer Actions"
             },
-            "unsaved_changes": "You have unsaved changes on this tab. Leave without saving them?",
             "settings": {
                 "sign_ups": {
-                    "heading": "Sign-up Checks",
                     "introduction": "Checks this forum makes on every sign-up by itself, with nothing sent to an outside service. Lookups against StopForumSpam have a tab of their own.",
                     "honeypot_heading": "Honeypot",
                     "honeypot_label": "Trap form-filling bots",
@@ -24,7 +26,10 @@
                     "honeypot_strict_help": "Also refuses guest sign-ups sent without the form, as scripts posting straight to the API do. Leave this off if an app, an SSO bridge or another tool creates accounts through the API.",
                     "throttle_heading": "Rate Limit",
                     "registration_throttle_label": "Seconds between registrations from one address",
-                    "registration_throttle_help": "Flarum limits how often somebody can post, but not how often they can create accounts. 0 disables this. Bear in mind that offices, schools and mobile networks share one address between many people."
+                    "registration_throttle_help": "Flarum limits how often somebody can post, but not how often they can create accounts. 0 disables this. Bear in mind that offices, schools and mobile networks share one address between many people.",
+                    "retention_heading": "Record Keeping",
+                    "retention_label": "Delete blocked registrations after (days)",
+                    "retention_help": "Blocked attempts older than this are deleted once a day, which needs Flarum's scheduler running. 0 keeps them all. Deleted attempts no longer count towards the dashboard's totals, chart and breakdowns. Below 14 days the dashboard's comparison with the week before is skewed, as part or all of that week has already been deleted."
                 },
                 "content-filter": {
                     "heading": "Content Filter",
@@ -33,22 +38,45 @@
                     "enabled_help": "When enabled, posts and discussions from new users will be analyzed for spam indicators.",
                     "user_targeting_heading": "User Targeting",
                     "monitor_all_users_label": "Monitor all users",
-                    "monitor_all_users_help": "Check every post, not just those from new accounts. Without this, an account is never examined again once it passes the limits below — which is exactly the case for a member whose account is compromised, or one that posts harmlessly for a while before posting spam. Administrators, and anyone whose group can hide discussions, are never monitored either way. Expect more false positives from established members, so review your thresholds before turning this on.\n",
+                    "monitor_all_users_help": "Check every post, not just those from new accounts. Without this, an account that passes the limits below is examined again only after a long silence or a change of email address (or password, if turned on below). That misses a compromised account whose thief changes none of those, and one that posts harmlessly for a while before posting spam. Administrators, and anyone whose group can hide discussions, are never monitored either way. Expect more false positives from established members, so review your thresholds before turning this on.\n",
                     "monitor_post_count_label": "Monitor users up to post count",
                     "monitor_post_count_help": "An account is monitored until it has made more than this many public posts and is also past the age limit below. Posts waiting for approval do not count until they are approved.\n",
                     "monitor_hours_old_label": "Monitor users up to hours after their first post",
                     "monitor_hours_old_help": "An account is monitored until this many hours after it wrote its first post that is now public, and is also past the post count above. The hours count from that post, not from registration, so an account gains nothing by sitting unused before it starts posting. With 0, only the post count decides.\n",
+                    "monitor_dormant_days_label": "Monitor users again after days without a post",
+                    "monitor_dormant_days_help": "An account that posts after this many days without a public post is monitored again as if new: the post count and hours above start again from its first post back. So do they when its email address changes, from its first post after the change. That is how a stolen account usually starts posting. With 0, a silence never restarts the window; a new email address still does.\n",
+                    "monitor_after_password_change_label": "Monitor users again after a password change",
+                    "monitor_after_password_change_help": "Treat an account as new again from its first post after its password changes, for the post count and hours above. This catches a thief who takes over through the owner's mailbox and leaves the email address alone, but it also checks members who change their password for ordinary reasons.\n",
                     "held_email_domains_heading": "Hold New Accounts by Email Domain",
                     "held_email_domains_label": "Email domains to hold",
                     "held_email_domains_help": "Every post from a new account whose email address is on one of these domains is held for approval, whatever it says. Enter one domain per line; subdomains are included. An account is new while it is inside the post count or age above, even when all users are monitored, and held posts only count towards the post count once approved. Only new posts are held: edits are left to the content filter. This applies even with the content filter switched off. Administrators, and anyone whose group can hide discussions, are never held. Moderators who can see flags are shown the domain that matched.\n",
-                    "monitor_window_held_only": "With all users monitored, the two limits below only decide which accounts the email domain hold applies to.",
+                    "monitor_window_held_only": "With all users monitored, the limits below only decide which accounts the email domain hold applies to.",
                     "detectors_heading": "Detection Methods",
                     "detect_phones_label": "Detect phone numbers",
-                    "detect_phones_help": "Flag content containing phone numbers in international format.",
+                    "detect_phones_help": "Flag content containing phone numbers in international format, such as +62 815 9933 929, or written without the + shortly after a word such as WhatsApp or \"call me\".\n",
+                    "detect_local_phones_label": "Also detect phone numbers in local format",
+                    "detect_local_phones_help": "Also count numbers written without a country code, starting with 0, such as 0811-2506-6288 or 020 7946 0958. Turn this on if spam on your forum gives local numbers. They are harder to tell apart from dates and reference numbers than international ones, so expect the odd ordinary post to be flagged. Needs phone number detection on.\n",
                     "detect_emails_label": "Detect email addresses",
                     "detect_emails_help": "Flag content containing email addresses.",
                     "detect_urls_label": "Detect URLs",
                     "detect_urls_help": "Flag content containing URLs not in the allowlist.",
+                    "detect_repeats_label": "Detect repeated posts",
+                    "detect_repeats_help": "Flag a post from a new account that says the same as one of its recent posts, ignoring case, spacing, punctuation and formatting. New accounts only, even when all users are monitored. Posts shorter than 40 characters may be repeated, and posts the author deleted don't count.\n",
+                    "hold_after_catch_label": "Keep holding after a post is held",
+                    "hold_after_catch_help": "Once a post from a new account is held as spam, hold its later posts too, until a moderator approves the latest held post or dismisses its flag. A spammer whose post is held otherwise rewrites it until a version gets through. A post that was only flagged, and left published, counts once a moderator removes it, and one the AI alone held once a moderator decides on it. New accounts only, even when all users are monitored.\n",
+                    "posting_rate_heading": "Posting Rate",
+                    "burst_post_count_label": "Posts allowed in a short time",
+                    "burst_post_count_help": "Once a new account has made this many posts in other discussions within the minutes below, every further post scores as spam until it slows down. This applies to new accounts only, even when all users are monitored. Posts in the discussion being posted in don't count, so a conversation in one thread isn't caught. Posts waiting for approval count too, and edits don't. With 0, there is no limit.\n",
+                    "burst_minutes_label": "Within how many minutes",
+                    "ai_heading": "AI Check",
+                    "ai_introduction": "An AI model can judge what monitored accounts write in posts, discussion titles and profile fields, adding to the spam score when it calls something spam. It never lowers a score, and is only asked when its score could change what happens. With the text, it is told how old the account is, roughly, and how many posts it made in the last hour and had caught as spam before. Private discussions, usernames and anything written while signing up are never sent. A post is judged once it is saved: with a queue worker, in the background; otherwise at the end of the request, which then waits for the model. If a call fails or a limit is used up, the other checks decide alone. Turn it on, and choose its model, on the <a>AI page</a>. Set a daily token limit for it there too: one account can cause at most 20 calls an hour, but many new accounts can cause many.\n",
+                    "ai_score_label": "Score when the AI calls it spam (0-100)",
+                    "ai_score_help": "At the spam threshold or above, as by default, the AI alone holds a new discussion, or a reply in the author's own discussion, for approval, and refuses a profile field. A reply in someone else's discussion and a renamed title count at most one point below the spam threshold, so the AI alone only flags them: another member wrote part of what the model reads. Below the flag threshold, the AI alone does nothing unless it is sure enough (below). With 0, nothing is sent.\n",
+                    "ai_hide_confidence_label": "Confidence at which the AI alone can hide content (0-100)",
+                    "ai_hide_confidence_help": "A spam verdict the model is at least this sure of counts at least as much as the spam threshold on a new discussion, or a reply in the author's own discussion, so it holds the post for approval even with a lower score above. Less sure verdicts, and verdicts on other replies, renamed titles and profile fields, add the score above. A post already published is still only flagged. With 0, the AI's word never counts for more than its score.\n",
+                    "ai_hold_label": "Hold posts the AI could hide until it has judged them",
+                    "ai_hold_help": "A new post whose score the AI's could carry to the spam threshold (with the defaults, a monitored account's new discussions and its replies in its own) waits, hidden and marked for moderators as being checked, until the AI has judged it: published if it isn't spam, held for approval if it is. Without this, such a post is published at once and hidden afterwards if the AI calls it spam, after its notifications have gone out. A post the AI hasn't judged within 10 minutes is published, which needs the scheduler running.\n",
+                    "ai_summary": "Last 30 days: the AI judged {judged, plural, one {# post} other {# posts}} and caught {caught} that the other checks let through. Moderators confirmed {confirmed} and overturned {overturned} of those. Members reported {missed, plural, one {# post} other {# posts}} as spam that the AI had judged clean.\n",
                     "thresholds_heading": "Spam Score Thresholds",
                     "flag_threshold_label": "Flag threshold (0-100)",
                     "flag_threshold_help": "Content with a spam score at or above this value will be flagged for moderation (requires flarum/flags extension).",
@@ -82,13 +110,13 @@
                     "delete_user_label": "Delete user",
                     "delete_user_help": "This will permanently delete the user. When disabled, the user will be suspended instead.",
                     "delete_discussions_label": "Delete discussions",
-                    "delete_discussions_help": "This will permanently delete all discussions started by this user. When disabled, discussions will be soft deleted instead.",
+                    "delete_discussions_help": "This will permanently delete all discussions started by this user that the moderator is allowed to delete. When disabled, discussions will be soft deleted instead, as are any the moderator is not allowed to delete.",
                     "delete_posts_label": "Delete posts",
-                    "delete_posts_help": "This will permanently delete all posts made by this user. When disabled, posts will be soft deleted instead.",
+                    "delete_posts_help": "This will permanently delete all posts made by this user that the moderator is allowed to delete. When disabled, posts will be soft deleted instead, as are any the moderator is not allowed to delete.",
                     "heading": "Default moderation actions",
-                    "introduction": "When a user is marked as a spammer, moderators are able to choose from various actions on how to deal with the particular use case. These settings allow you to pre-set the actions you'll normally take, to speed up the process, but also allowing for variations as needed.",
+                    "introduction": "When a user is marked as a spammer, moderators are able to choose from various actions on how to deal with the particular use case. These settings allow you to pre-set the actions you'll normally take, to speed up the process, but also allowing for variations as needed. A moderator is only offered the deletions their own permissions allow, and a default to delete is not applied for a moderator without that permission.",
                     "move_discussions_to_tags_label": "Move discussions to tag(s)",
-                    "move_discussions_to_tags_help": "This will move all discussions started by this user to the tag(s) you specified. Clear the tag selection to leave discussions in their original tag(s). Has no effect if the 'Delete discussions' option is enabled."
+                    "move_discussions_to_tags_help": "This will move all discussions started by this user to the tag(s) you specified. Clear the tag selection to leave discussions in their original tag(s). Discussions that are deleted are not moved."
                 },
                 "stopforumspam": {
                     "introduction": "Checks new user registrations against the <a>StopForumSpam</a> database. If either the <code>confidence</code> or <code>frequency</code> thresholds are reached, the user is prevented from completing their registration on your forum.\n\nSSO register via <code>fof/oauth</code> and <code>fof/passport</code> is also supported. Other SSO providers should work, but are untested.\n",
@@ -137,7 +165,13 @@
                 "vs_last_week": "Compared with the previous seven days",
                 "top_reason": "Most often: {reason} ({count, plural, one {# block} other {# blocks}})",
                 "view_all": "View blocked registrations",
-                "failed": "Could not load spam statistics."
+                "failed": "Could not load spam statistics.",
+                "posts_caught": "Posts caught this week",
+                "caught_by_rules": "By the content filter's rules: {count}",
+                "caught_by_ai": "By the AI: {count}",
+                "caught_by_members": "Reported as spam by members: {count}",
+                "overturned": "({count} overturned by moderators)",
+                "ai_judged_clean": "({count} the AI had judged clean)"
             },
             "blocked_registrations": {
                 "button": "Blocked Registrations",
@@ -153,6 +187,7 @@
                 "sfs-data": "StopForumSpam Data",
                 "reasons": "Recorded block reasons",
                 "delete_entry": "Delete entry",
+                "delete_confirmation": "Delete this record of a blocked registration? This cannot be undone.",
                 "total": "{count, plural, one {# blocked registration} other {# blocked registrations}}",
                 "filters": {
                     "placeholder": "Search, or filter with key:value",
@@ -219,7 +254,8 @@
             },
             "post": {
                 "flagged_as_spam_text": "Automatic Spam Detection - score {score}",
-                "held_email_domain_text": "Held for approval: new account with an email address on {domain}"
+                "held_email_domain_text": "Held for approval: new account with an email address on {domain}",
+                "ai_check_text": "Being checked by AI: it will be published on its own unless it's judged spam"
             },
             "message": {
                 "profile": {
@@ -235,14 +271,14 @@
             },
             "spammer_modal": {
                 "hard_delete_discussions_label": "Delete discussions",
-                "hard_delete_discussions_help": "This will permanently delete all discussions started by this user. When disabled, discussions will be hidden instead.",
+                "hard_delete_discussions_help": "This will permanently delete all discussions started by this user that you are allowed to delete. When disabled, discussions will be hidden instead, as are any you are not allowed to delete.",
                 "hard_delete_posts_label": "Delete posts",
-                "hard_delete_posts_help": "This will permanently delete all posts (comments, replies, etc) made by this user. When disabled, posts will be hidden instead.",
+                "hard_delete_posts_help": "This will permanently delete all posts (comments, replies, etc) made by this user that you are allowed to delete. When disabled, posts will be hidden instead, as are any you are not allowed to delete.",
                 "hard_delete_user_label": "Delete user",
                 "hard_delete_user_help": "This will permanently delete the user. When disabled, the user will be suspended instead.",
                 "intro": "When marking a user as a spammer, several actions will be taken, which depends on the extensions available on your forum.",
                 "move_discussions_tag_label": "Move discussions to quarantined tag",
-                "move_discussions_tag_help": "This will move all discussions started by this user to the tag you specified in the forum settings. When disabled, discussions will be left in their current tags.",
+                "move_discussions_tag_help": "This will move all discussions started by this user that are not deleted to the tag you specified in the forum settings. When disabled, discussions will be left in their current tags.",
                 "process_button": "Process",
                 "success": "{username} has been marked as a spammer.",
                 "title": "Mark {username} as a spammer",

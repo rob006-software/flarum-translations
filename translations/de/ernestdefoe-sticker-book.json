@@ -16,7 +16,7 @@
                 "stickers": "Aufkleber",
                 "sets": "{count, plural, one {Satz vollständig} other {Sätze vollständig}}",
                 "packs": "{count, plural, one {Pack geöffnet} other {Packs geöffnet}}",
-                "intro": "Sammle Aufkleber, vervollständige dein Album und handle mit deinen Duplikaten.",
+                "intro": "Sammle Aufkleber, vervollständige dein Album und handle mit deinen Doppelten.",
                 "open_daily": "Öffne das heutige kostenlose Pack",
                 "open_pack": "Öffne ein Pack",
                 "waiting": "{count, plural, one {# Pack wartet} other {# Packs warten}}",
@@ -35,10 +35,13 @@
                 "no_sets": "Es gibt noch keine sammelbaren Aufkleber.",
                 "complete": "Abgeschlossen",
                 "progress_label": "{have} von {total} gesammelt",
+                "window_upcoming": "",
+                "window_open": "",
+                "window_ended": "",
                 "filter": {
                     "all": "Alle",
                     "missing": "Fehlend",
-                    "spares": "Doppelt"
+                    "spares": "Doppelte"
                 }
             },
             "sticker": {
@@ -49,7 +52,7 @@
                 "offer_spare": "Jemandem eine Doppelte anbieten",
                 "ask": "{name} nach einer Doppelten fragen",
                 "find_spare": "Jemanden mit einer Doppelten finden",
-                "no_spares": "Davon hat noch niemand ein Doppeltes Exemplar. Öffnet weiter die Packs!",
+                "no_spares": "Davon hat noch niemand ein doppeltes Exemplar. Öffnet weiter Packs!",
                 "spares_title": "Mitglieder mit einer Doppelten",
                 "spare_count": "{count, plural, one {# Doppelte} other {# Doppelte}}",
                 "propose": "Tausch vorschlagen"
@@ -68,10 +71,12 @@
                 "message_placeholder": "Notiz hinzufügen (optional)",
                 "send": "Angebot senden",
                 "send_gift": "Als Geschenk schicken",
+                "needed": "",
+                "needed_hint": "",
                 "sent": "Angebot gesendet an {name}."
             },
             "trades": {
-                "intro": "",
+                "intro": "Tausche deine Doppelten mit anderen Mitgliedern. Dein Album behält immer mindestens ein Exemplar.",
                 "new": "Neuer Tausch",
                 "incoming": "Tauschangebote für dich",
                 "outgoing": "Deine Tauschangebote",
@@ -111,7 +116,7 @@
                 "new": "Neu",
                 "completed": "Satz vervollständigt: {set}!",
                 "summary_new": "{count, plural, one {# neuer Aufkleber für dein Album!} other {# neue Aufkleber für dein Album!}}",
-                "summary_none": "Diesmal gibt es keine Neuen, aber die Ersatzaufkleber eignen sich hervorragend zum Tauschen.",
+                "summary_none": "Diesmal gibt es keine Neuen, aber die Doppelten eignen sich hervorragend zum Tauschen.",
                 "next": "Öffen das nächste Pack ({count})",
                 "see_album": "Mein Album ansehen",
                 "none_title": "Derzeit keine Packs",
@@ -150,7 +155,7 @@
             },
             "sets": {
                 "title": "Sätze und Aufkleber",
-                "help": "",
+                "help": "Die Mitglieder sammeln die Sticker Satz für Satz. Ein verstecktes Satz ist in keinem Päckchen und in keinem Album enthalten, sodass du es als Erstes zusammenstellen kannst. Lade Bilder im PNG-, WebP- oder JPEG-Format hoch (PNG oder WebP mit transparentem Hintergrund sehen am besten aus); jedes Bild wird in der Größe angepasst und als WebP gespeichert.",
                 "empty": "",
                 "add_starter": "Startersätze hinzufügen",
                 "starter_added": "",
@@ -167,14 +172,19 @@
                 "description": "Beschreibung (optional)",
                 "no_badge": "Kein Abzeichen zur Vervollständigung",
                 "badge_option": "Abzeichen verleihen: {name}",
-                "badges_help": "",
-                "visible": "",
+                "badges_help": "Mit FoF Badges kannst du Abzeichen an Mitglieder zuweisen, wenn sie ein Satz vervollständigen.",
+                "visible": "Diesen Satz Mitgliedern anzeigen",
+                "available_from": "",
+                "available_until": "",
+                "window_help": "",
+                "window_from_tag": "",
+                "window_until_tag": "",
                 "art": "Aufkleber-Bild",
                 "replace_art": "Bild ersetzen (optional)",
                 "save": "Speichern",
                 "cancel": "Abbrechen",
                 "delete": "Löschen",
-                "delete_set_confirm": "",
+                "delete_set_confirm": "Den Satz „{name}“ und alle darin enthaltenen Sticker löschen? Mitglieder verlieren sie aus ihren Alben. Dies kann nicht rückgängig gemacht werden.",
                 "delete_sticker_confirm": "",
                 "gift_title": "Packs ausgeben",
                 "gift_help": "Gib einem Mitglied ein extra Pack, bspw. als Preise für Wettbewerbe oder auf Veranstaltungen. Sie werden nicht für das Tageslimit mitgezählt.",
@@ -184,20 +194,20 @@
             },
             "settings": {
                 "nav": "Sammelalbum in der Seitenleiste anzeigen",
-                "reactions": "",
-                "reactions_help": "",
+                "reactions": "Mitglieder dürfen Sticker auf Beiträge anwenden",
+                "reactions_help": "Jedes Mitglied darf einen Aufkleber aus seinem eigenen Album auf einen Beitrag kleben.",
                 "pack_size": "Aufkleber in einem Pack",
                 "odds": "Auftrittswahrscheinlichkeiten in Packs",
-                "odds_help": "",
+                "odds_help": "Wie oft jede Seltenheitsstufe pro Packung vorkommt, in Prozent. Die Werte müssen nicht unbedingt zusammen 100 ergeben; sie dienen als Gewichtung.",
                 "odds_common": "Häufig",
                 "odds_rare": "Selten",
                 "odds_epic": "Episch",
                 "odds_legendary": "Legendär",
                 "pity": "Garantie für legendär",
                 "pity_help": "",
-                "guarantee_rare": "",
-                "guarantee_rare_help": "",
-                "first_post": "",
+                "guarantee_rare": "Mindestens ein seltener Aufkleber pro Pack",
+                "guarantee_rare_help": "Der letzte Aufkleber eines Packs ist selten oder besser, wenn alle anderen häufig sind.",
+                "first_post": "Ein Zusatzpack für Mitglieder bei ihrem ersten Beitrag des Tages",
                 "likes_per_pack": "",
                 "likes_per_pack_help": "",
                 "extra_cap": "",
@@ -215,15 +225,17 @@
         "lib": {
             "errors": {
                 "sticker_book_empty": "",
+                "sticker_none_in_packs": "",
                 "sticker_no_pack": "",
+                "sticker_window_invalid": "",
                 "sticker_slow_down": "",
                 "sticker_trade_self": "Du kannst nicht mit dir selbst tauschen.",
                 "sticker_trade_unavailable": "Dieses Mitglied darf keine Aufkleber tauschen.",
-                "sticker_trade_empty": "",
+                "sticker_trade_empty": "Wähle mindestens eine deiner Doppelten als Angebot.",
                 "sticker_trade_same": "",
                 "sticker_trade_too_many": "",
-                "sticker_trade_no_spares": "",
-                "sticker_trade_they_have_no_spares": "",
+                "sticker_trade_no_spares": "Du hast keine Doppelten mehr.",
+                "sticker_trade_they_have_no_spares": "Sie haben diese nicht mehr als Doppelte.",
                 "sticker_trade_not_found": "",
                 "sticker_trade_closed": "",
                 "sticker_trade_spares_gone": "",
@@ -236,6 +248,120 @@
                 "sticker_art_required": "",
                 "sticker_user_not_found": "",
                 "sticker_trade_too_new": ""
+            },
+            "starter": {
+                "forest-friends": {
+                    "name": "",
+                    "description": "",
+                    "fox": {
+                        "name": ""
+                    },
+                    "owl": {
+                        "name": ""
+                    },
+                    "hedgehog": {
+                        "name": ""
+                    },
+                    "raccoon": {
+                        "name": ""
+                    },
+                    "bear-cub": {
+                        "name": ""
+                    },
+                    "bunny": {
+                        "name": ""
+                    },
+                    "frog": {
+                        "name": ""
+                    },
+                    "golden-stag": {
+                        "name": ""
+                    }
+                },
+                "space-cadets": {
+                    "name": "",
+                    "description": "",
+                    "rocket": {
+                        "name": ""
+                    },
+                    "astronaut-helmet": {
+                        "name": ""
+                    },
+                    "ringed-planet": {
+                        "name": ""
+                    },
+                    "ufo": {
+                        "name": ""
+                    },
+                    "moon-face": {
+                        "name": ""
+                    },
+                    "comet": {
+                        "name": ""
+                    },
+                    "alien-buddy": {
+                        "name": ""
+                    },
+                    "supernova": {
+                        "name": ""
+                    }
+                },
+                "snack-attack": {
+                    "name": "",
+                    "description": "",
+                    "taco": {
+                        "name": ""
+                    },
+                    "donut": {
+                        "name": ""
+                    },
+                    "sushi-roll": {
+                        "name": ""
+                    },
+                    "pizza-slice": {
+                        "name": ""
+                    },
+                    "coffee-cup": {
+                        "name": ""
+                    },
+                    "avocado": {
+                        "name": ""
+                    },
+                    "ice-cream-cone": {
+                        "name": ""
+                    },
+                    "golden-pancake-stack": {
+                        "name": ""
+                    }
+                },
+                "forum-life": {
+                    "name": "",
+                    "description": "",
+                    "first": {
+                        "name": ""
+                    },
+                    "plus-one": {
+                        "name": ""
+                    },
+                    "bump": {
+                        "name": ""
+                    },
+                    "tldr": {
+                        "name": ""
+                    },
+                    "lurker": {
+                        "name": ""
+                    },
+                    "404": {
+                        "name": ""
+                    },
+                    "mod-hammer": {
+                        "name": ""
+                    },
+                    "thread-legend": {
+                        "name": ""
+                    }
+                }
             },
             "gdpr": {
                 "export": "",

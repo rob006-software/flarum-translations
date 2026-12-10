@@ -1,0 +1,120 @@
+{
+    "ernestdefoe-postcards": {
+        "forum": {
+            "card": {
+                "started": "Vor {ago} begonnen",
+                "views": "{count, plural, one {# Aufruf} other {# Aufrufe}}",
+                "minutes": "{count} m",
+                "hours": "{count} h",
+                "days": "{count} d"
+            },
+            "toggle": {
+                "show_cards": "Als Karten anzeigen",
+                "show_list": "Als Liste anzeigen"
+            }
+        },
+        "admin": {
+            "settings": {
+                "layout": "",
+                "layout_help": "",
+                "layout_options": {
+                    "masonry": "Masonry",
+                    "grid": "Raster",
+                    "wide": "Breit"
+                },
+                "masonry_order": "",
+                "masonry_order_help": "",
+                "masonry_order_options": {
+                    "across": "",
+                    "down": ""
+                },
+                "columns": "",
+                "columns_help": "",
+                "ratio": "",
+                "ratio_help": "",
+                "ratio_options": {
+                    "16_by_9": "",
+                    "3_by_2": "",
+                    "1_by_1": "",
+                    "2_by_1": "2:1"
+                },
+                "excerpt": "Länge des Auszugs",
+                "excerpt_help": "",
+                "excerpt_on": "",
+                "excerpt_on_help": "",
+                "excerpt_on_options": {
+                    "all": "",
+                    "sticky": ""
+                },
+                "featured": "Erste Karte",
+                "featured_help": "",
+                "featured_options": {
+                    "off": "Keine",
+                    "sticky": "",
+                    "first": "Die erste Diskussion"
+                },
+                "avatar": "",
+                "avatar_link": "",
+                "avatar_link_help": "",
+                "show_started": "",
+                "show_index": "Karten in „Alle Diskussionen“",
+                "show_help": "",
+                "show_tags": "Karten auf Tag-Seiten",
+                "show_following": "",
+                "show_search": "Karten auf Suchergebnissen",
+                "show_user": "",
+                "toggle": "",
+                "toggle_help": "",
+                "toggle_default": "",
+                "toggle_default_help": "",
+                "toggle_default_options": {
+                    "cards": "",
+                    "list": ""
+                },
+                "foot_replies": "Anzahl der Antworten anzeigen",
+                "foot_views": "Anzahl der Aufrufe anzeigen",
+                "foot_views_help": "",
+                "foot_last": "Anzeigen, wer zuletzt geantwortet hat"
+            },
+            "covers": {
+                "default_heading": "Standard-Coverbild",
+                "default_help": "",
+                "tags_heading": "Tags",
+                "tags_help": "",
+                "tag": "Tag",
+                "cards": "Karten",
+                "layout": "",
+                "cover": "Coverbild",
+                "use": "",
+                "inherit": "Standard",
+                "cards_on": "An",
+                "cards_off": "Aus (Liste)",
+                "layout_masonry": "",
+                "layout_grid": "Raster",
+                "layout_wide": "",
+                "use_empty": "",
+                "use_always": "",
+                "upload": "Hochladen",
+                "replace": "Ersetzen",
+                "remove": "Entfernen"
+            },
+            "tools": {
+                "heading": "Werkzeuge",
+                "rebuild_help": "",
+                "rebuild": "",
+                "rebuild_queued": "",
+                "import_help": "",
+                "import": "",
+                "import_queued": ""
+            }
+        },
+        "api": {
+            "busy": "",
+            "no_image": "",
+            "too_large": "",
+            "bad_type": "",
+            "too_many_pixels": "",
+            "no_views_to_import": ""
+        }
+    }
+}

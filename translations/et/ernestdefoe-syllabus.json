@@ -2,7 +2,42 @@
     "ernestdefoe-syllabus": {
         "lib": {
             "kiosk": {
-                "course": ""
+                "course": "Kursus"
+            },
+            "designer": {
+                "template": "Mall",
+                "forum_default": "Foorumi vaikeväärtus",
+                "templates": {
+                    "classic": "Klassikaline",
+                    "modern": "Kaasaegne",
+                    "minimal": "",
+                    "academic": "Akadeemiline"
+                },
+                "signer_name": "Allakirjutaja nimi",
+                "signer_title": "Allakirjutaja tiitel",
+                "logo": "",
+                "background": "",
+                "signature": "",
+                "uploaded": "",
+                "using_default": "",
+                "logo_none": "",
+                "background_none": "",
+                "signature_none": "",
+                "upload": "",
+                "replace": "",
+                "remove": "",
+                "help_course": "",
+                "help_forum": "",
+                "preview_alt": "",
+                "preview_failed": "",
+                "font": "",
+                "font_template_default": "",
+                "fonts_help": "",
+                "font_upload": "",
+                "font_remove": "",
+                "font_share_image": "",
+                "font_page_only": "",
+                "preview_caption": ""
             }
         },
         "admin": {
@@ -13,16 +48,18 @@
                 "no_tag": "",
                 "certificate_text": "",
                 "certificate_text_help": "",
-                "certificate_signature": "",
-                "certificate_signature_help": "",
-                "certificate_logo": "",
-                "certificate_logo_help": "",
                 "max_file_mb": "",
                 "file_types": "",
                 "file_types_help": "",
                 "max_video_mb": "",
                 "max_video_mb_help": "",
                 "submissions_per_hour": ""
+            },
+            "certificate": {
+                "heading": "",
+                "help": "",
+                "save": "",
+                "saved": ""
             },
             "permissions": {
                 "view": "",
@@ -89,6 +126,7 @@
                 "back": ""
             },
             "course": {
+                "skills": "",
                 "draft": "",
                 "draft_notice": "",
                 "featured": "",
@@ -194,6 +232,11 @@
                 "badge_help": "",
                 "co_instructors": "",
                 "co_instructors_help": "",
+                "certificate": "",
+                "certificate_after_save": "",
+                "skills": "",
+                "skills_placeholder": "",
+                "skills_help": "",
                 "find_member": "",
                 "remove": "",
                 "published": "",
@@ -297,7 +340,13 @@
                 "verified_text": "",
                 "issued_by_forum": "",
                 "invalid": "",
-                "see_course": ""
+                "see_course": "",
+                "download": "",
+                "share_title": "",
+                "sample_course": "",
+                "seal_line1": "",
+                "seal_line2": "",
+                "unsupported_text": ""
             },
             "profile": {
                 "nav": "",
@@ -345,6 +394,12 @@
             "upload_failed": "",
             "too_big": "",
             "not_an_image": "",
+            "not_a_font": "",
+            "svg_font": "",
+            "font_too_big": "",
+            "too_many_fonts": "",
+            "image_too_large": "",
+            "too_many_skills": "",
             "video_off": "",
             "video_type": "",
             "file_type": "",

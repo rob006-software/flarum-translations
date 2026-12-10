@@ -6,7 +6,27 @@
                 "message_users_without_permission_label": "Enviar mensagens a usuários sem permissão de mensagens",
                 "delete_own_messages_label": "Excluir as próprias mensagens",
                 "send_without_throttle_label": "Enviar mensagens sem limite de frequência",
-                "view_ips_label": "Ver endereços IP das mensagens"
+                "view_ips_label": "Ver endereços IP das mensagens",
+                "delete_messages_forever_label": "",
+                "edit_own_messages_label": "",
+                "flag_messages_label": "",
+                "message_groups_label": "",
+                "remove_members_label": "",
+                "view_message_flags_label": ""
+            },
+            "sections": {
+                "groups": {
+                    "description": "",
+                    "label": ""
+                }
+            },
+            "settings": {
+                "recipient_groups_label": "",
+                "recipient_groups_help": "",
+                "allow_group_names_help": "",
+                "allow_group_names_label": "",
+                "max_recipients_help": "",
+                "max_recipients_label": ""
             }
         },
         "forum": {
@@ -15,7 +35,8 @@
                 "placeholder": "Escreva uma mensagem...",
                 "recipients": "Destinatários",
                 "submit_button": "Enviar mensagem",
-                "to": "Para:"
+                "to": "Para:",
+                "title": ""
             },
             "dialog_list": {
                 "load_more_button": "=> core.ref.load_more",
@@ -23,20 +44,29 @@
                 "own_last_message_preview": "Você: {content}",
                 "title": "Mensagens",
                 "unread_count_text": "{count, plural, one {# não lida} other {# não lidas}}",
-                "view_all": "Ver todas as mensagens"
+                "view_all": "Ver todas as mensagens",
+                "group_last_message_preview": ""
             },
             "dialog_section": {
                 "back_label": "Voltar",
                 "cannot_reply_text": "Este usuário não pode responder",
                 "controls": {
-                    "details_button": "Detalhes"
+                    "details_button": "Detalhes",
+                    "add_members_button": "",
+                    "leave_button": "",
+                    "rename_button": ""
                 },
                 "controls_toggle_label": "Ações de controle do diálogo",
                 "details_modal": {
                     "created_at": "Data de criação",
                     "recipients": "Participantes",
-                    "title": "Detalhes da conversa"
-                }
+                    "title": "Detalhes da conversa",
+                    "add_members_button": "",
+                    "remove_button": "",
+                    "remove_confirmation": ""
+                },
+                "leave_confirmation": "",
+                "members_button": ""
             },
             "header": {
                 "dropdown_tooltip": "Mensagens"
@@ -51,7 +81,12 @@
             },
             "message_controls": {
                 "delete_button": "Excluir",
-                "delete_confirmation": "Tem certeza de que deseja excluir esta mensagem? Esta ação não pode ser desfeita."
+                "delete_confirmation": "Tem certeza de que deseja excluir esta mensagem? Esta ação não pode ser desfeita.",
+                "delete_forever_button": "",
+                "delete_forever_confirmation": "",
+                "edit_button": "",
+                "report_button": "",
+                "restore_button": ""
             },
             "messages_page": {
                 "cannot_send_message_button": "Não Pode Enviar Mensagem",
@@ -67,27 +102,106 @@
                     "load_previous_button": "Carregar mensagens anteriores",
                     "load_next_button": "Carregar próximas mensagens",
                     "start_of_the_conversation": "Início da conversa",
-                    "time_lapsed_text": "=> core.forum.post_stream.time_lapsed_text"
+                    "time_lapsed_text": "=> core.forum.post_stream.time_lapsed_text",
+                    "name_removed_text": "",
+                    "renamed_text": "",
+                    "user_left_text": "",
+                    "users_added_text": "",
+                    "users_removed_text": "",
+                    "groups_added_text": "",
+                    "groups_removed_text": ""
                 },
-                "title": "Mensagens"
+                "title": "Mensagens",
+                "no_dialog_text": ""
             },
             "recipient_selection_modal": {
                 "cannot_reply_text": "Não pode responder a mensagens",
-                "title": "Selecione os destinatários desta mensagem"
+                "title": "Selecione os destinatários desta mensagem",
+                "groups_heading": "",
+                "groups_help": "",
+                "refuses_new_messages_text": ""
             },
             "search_source": {
                 "conversation_with": "Conversa com {username}",
                 "heading": "Mensagens"
             },
             "settings": {
-                "notify_message_received_label": "Alguém me envia uma mensagem"
+                "notify_message_received_label": "Alguém me envia uma mensagem",
+                "notify_message_liked_label": "",
+                "privacy_disclose_read_receipts_label": "",
+                "privacy_refuse_new_messages_help": "",
+                "privacy_refuse_new_messages_label": ""
             },
             "user_controls": {
                 "send_message_button": "Enviar uma mensagem",
-                "cannot_reply_text": "Este usuário não pode responder"
+                "cannot_reply_text": "Este usuário não pode responder",
+                "refuses_new_messages_text": ""
             },
             "notifications": {
-                "message_received_text": "Notificação de mensagem recebida de {user}"
+                "message_received_text": "Notificação de mensagem recebida de {user}",
+                "message_liked_text": ""
+            },
+            "compose_link": {
+                "cannot_send_message_text": "",
+                "more_recipients_text": "",
+                "recipients_skipped_text": ""
+            },
+            "composer_edit": {
+                "discard_confirmation": "",
+                "submit_button": "",
+                "title": ""
+            },
+            "add_members_modal": {
+                "title": ""
+            },
+            "message": {
+                "deleted_text": "",
+                "edited_text": "",
+                "edited_tooltip": "",
+                "read_status": {
+                    "read_by_everyone_tooltip": "",
+                    "read_by_some_tooltip": "",
+                    "read_tooltip": "",
+                    "sent_tooltip": ""
+                }
+            },
+            "message_flags": {
+                "empty_text": "",
+                "item_text": "",
+                "load_more_button": "",
+                "title": ""
+            },
+            "message_flag_modal": {
+                "dismiss_button": "",
+                "edited_text": "",
+                "privacy_text": "",
+                "reported_by_text": "",
+                "reported_by_with_reason_text": "",
+                "reported_label": "",
+                "show_copy_button": "",
+                "title": ""
+            },
+            "read_by_modal": {
+                "title": ""
+            },
+            "report_message": {
+                "confirmation_message": "",
+                "dismiss_button": "",
+                "include_context_help": "",
+                "include_context_label": "",
+                "message_only_help": "",
+                "reason_inappropriate_text": "",
+                "reason_inappropriate_text_no_guidelines": "",
+                "reason_other_placeholder": "",
+                "reason_spam_text": "",
+                "submit_button": "",
+                "title": ""
+            },
+            "rename_dialog_modal": {
+                "help_text": "",
+                "name_label": "",
+                "submit_button": "",
+                "title": ""
             }
         },
         "email": {
@@ -98,16 +212,29 @@
                 },
                 "html": {
                     "body": "{user_display_name} enviou uma [nova mensagem]({url}) para você.\n\nVocê não receberá mais e-mails sobre esta conversa até que a leia.\n"
-                }
+                },
+                "group_subject": ""
             }
         },
         "lib": {
             "dialog": {
-                "title": "Conversando com {username}"
+                "title": "Conversando com {username}",
+                "private_group_title": "",
+                "group_title": ""
             },
             "no_other_members_message": "Não há mais ninguém nesta conversa.",
             "recipient_cannot_reply_message": "{username} não pode responder a mensagens.",
-            "recipient_unavailable_message": "{username} não pode receber mensagens."
+            "recipient_unavailable_message": "{username} não pode receber mensagens.",
+            "too_many_groups_message": "",
+            "groups_unavailable_message": "",
+            "not_members_message": "",
+            "cannot_remove_administrator_message": "",
+            "cannot_remove_member_message": "",
+            "cannot_bring_back_message": "",
+            "recipient_refuses_message": "",
+            "remove_yourself_message": "",
+            "add_yourself_message": "",
+            "too_many_recipients_message": ""
         }
     },
     "flarum-gdpr": {
@@ -126,7 +253,19 @@
             "browser": {
                 "dialog": {
                     "started": "Iniciou uma conversa privada com {username}",
-                    "posted": "Enviou uma mensagem privada para {username}"
+                    "posted": "Enviou uma mensagem privada para {username}",
+                    "group_started": "",
+                    "group_posted": "",
+                    "message_edited": "",
+                    "message_hidden": "",
+                    "message_restored": "",
+                    "message_deleted": "",
+                    "member_added": "",
+                    "member_removed": "",
+                    "group_added": "",
+                    "group_removed": "",
+                    "message_flagged": "",
+                    "message_flags_dismissed": ""
                 }
             }
         }
@@ -136,6 +275,15 @@
             "statistics": {
                 "dialogs_heading": "MPs iniciadas",
                 "dialog_replies_heading": "Respostas de MP"
+            }
+        }
+    },
+    "core": {
+        "email": {
+            "notification": {
+                "types": {
+                    "messageReceived": ""
+                }
             }
         }
     }

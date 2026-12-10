@@ -22,14 +22,14 @@
                 "logo_qr": "Logo na kodzie QR",
                 "logo_qr_help": "Jeśli logo zostało przesłane, zostanie ono osadzone na kodzie QR. Pozostaw puste, aby użyć logo forum.",
                 "tokens": {
-                    "heading": "Tokeny dostępu",
-                    "help": "W celu zwiększenia bezpieczeństwa możesz tutaj zarządzać dodatkowymi zachowaniami związanymi z tokenami dostępu.",
+                    "heading": "Tokeny deweloperskie",
+                    "help": "Długość zalogowania (również z opcją „Zapamiętaj mnie”) ustawia się na stronie „Zaawansowane”, w sekcji „Sesje”. Tokeny deweloperskie nigdy tam nie wygasają, dlatego można je usuwać tutaj.",
+                    "kill_inactive_tokens_age_days": "Usuwaj tokeny deweloperskie po (dniach)",
+                    "kill_inactive_tokens_age_days_help": "Liczba dni, przez które token deweloperski może pozostawać nieużywany, zanim zostanie usunięty.",
+                    "also_kill_developer_tokens": "Usuwaj nieużywane tokeny deweloperskie",
+                    "also_kill_developer_tokens_help": "Po włączeniu tej opcji tokeny deweloperskie nieużywane przez liczbę dni podaną poniżej będą usuwane. Skrypty i integracje korzystające z takiego tokenu przestaną działać.",
                     "kill_inactive_tokens": "Unieważniaj nieaktywne tokeny",
-                    "kill_inactive_tokens_help": "Automatycznie unieważnia tokeny dostępu, które były nieaktywne przez określony czas.",
-                    "kill_inactive_tokens_age_days": "Unieważniaj nieaktywne tokeny po (dniach)",
-                    "kill_inactive_tokens_age_days_help": "Liczba dni braku aktywności, po których tokeny dostępu zostaną usunięte.",
-                    "also_kill_developer_tokens": "Unieważniaj także tokeny deweloperskie",
-                    "also_kill_developer_tokens_help": "Unieważnia również tokeny dostępu dewelopera, które były nieaktywne przez określony czas."
+                    "kill_inactive_tokens_help": "Automatycznie unieważnia tokeny dostępu, które były nieaktywne przez określony czas."
                 }
             }
         },
@@ -50,7 +50,7 @@
                 "qr_code_alt": "Kod QR uwierzytelniania dwuskładnikowego",
                 "enter_token": "Wpisz token",
                 "verify_button": "Zweryfikuj",
-                "loading_qr": "Wczytywanie kodu QR...",
+                "loading_qr": "Wczytywanie kodu QR…",
                 "backup_codes": "Twoje kody zapasowe",
                 "backup_codes_instruction": "Prosimy o zapisanie tych kodów w bezpiecznym miejscu. Mogą one zostać użyte do uzyskania dostępu do konta w przypadku utraty podstawowej metody uwierzytelniania. Nie będą one wyświetlane ponownie.",
                 "saved_backup_codes_button": "Zapisałem te kody",
@@ -66,6 +66,7 @@
                 "change_device_button": "Zmień urządzenie",
                 "verify_current_device_message": "Wprowadź token z bieżącego urządzenia uwierzytelniającego, aby zweryfikować swoją tożsamość.",
                 "enter_current_token": "Wprowadź token z bieżącego urządzenia",
+                "current_token_required": "Wprowadź token z bieżącego urządzenia, aby kontynuować.",
                 "scan_new_device_qr": "Zeskanuj ten kod QR za pomocą nowego urządzenia uwierzytelniającego.",
                 "verify_new_device_message": "Teraz wprowadź token z nowego urządzenia, aby zakończyć zmianę.",
                 "enter_new_token": "Wprowadź token z nowego urządzenia",
@@ -111,7 +112,17 @@
             "two_factor_token": {
                 "title": "Uwierzytelnianie dwuskładnikowe",
                 "submit_button": "Prześlij token",
-                "oauth_session_expired": "Sesja uwierzytelniania OAuth wygasła. Spróbuj zalogować się ponownie."
+                "oauth_session_expired": "Sesja uwierzytelniania OAuth wygasła. Spróbuj zalogować się ponownie.",
+                "too_many_attempts_message": "Zbyt wiele nieprawidłowych kodów 2FA. Odczekaj kilka minut i spróbuj ponownie."
+            }
+        },
+        "lib": {
+            "gambits": {
+                "users": {
+                    "twofactor": {
+                        "key": "2fa"
+                    }
+                }
             }
         }
     },
@@ -137,6 +148,15 @@
                 "group": {
                     "two_factor_required": "Włączono wymóg uwierzytelniania dwuskładnikowego dla grupy {name}",
                     "two_factor_not_required": "Wyłączono wymóg uwierzytelniania dwuskładnikowego dla grupy {name}"
+                }
+            }
+        }
+    },
+    "core": {
+        "email": {
+            "notification": {
+                "types": {
+                    "2faStatusChanged": "Zmiany w Twoim uwierzytelnianiu dwuskładnikowym"
                 }
             }
         }

@@ -25,6 +25,10 @@
                         "label": "Tampilkan siapa yang sedang mengetik"
                     }
                 }
+            },
+            "session-ended": {
+                "log-in": "",
+                "message": ""
             }
         },
         "admin": {
@@ -45,6 +49,20 @@
                 "index-typing-indicator-help": "",
                 "index-typing-indicator-restricted": "",
                 "index-typing-indicator-restricted-help": ""
+            },
+            "sections": {
+                "discussion-list": {
+                    "description": "",
+                    "label": ""
+                },
+                "notifications": {
+                    "description": "",
+                    "label": ""
+                },
+                "typing": {
+                    "description": "",
+                    "label": ""
+                }
             }
         }
     }

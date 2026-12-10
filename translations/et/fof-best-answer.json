@@ -4,38 +4,38 @@
             "permissions": {
                 "best_answer": "Vali parim vastus (omaenda arutelu)",
                 "best_answer_not_own_discussion": "Vali parim vastus (mitte omaenda arutelu)",
-                "allow_select_own_post": ""
+                "allow_select_own_post": "Oma postituse valimine parimaks vastuseks"
             },
             "settings": {
                 "label": {
                     "tags": "Parimad vastused sildid",
                     "general": "Üldine",
                     "reminders": "Meeldetuletused",
-                    "reminders_notice": "Meeldetuletuste töötamiseks pead sa esmalt seadistama korrektselt Flarumi ajastusprogrammi.",
+                    "reminders_notice": "Meeldetuletused paluvad vestluse autoril valida parima vastuse. Need saadetakse iga tunni tagant käivitatava ülesande poolt ning seega pead sa seadistama Flarumi ajastusprogrammi.",
                     "advanced": "Lisavalikud"
                 },
                 "show_max_lines_label": "Maksimaalne ridade arv eelvaates",
-                "show_max_lines_help": "",
-                "select_best_answer_reminder_days": "Meeldetuletuste sagedus",
-                "select_best_answer_reminder_days_help": "",
+                "show_max_lines_help": "Sisesta 0 et välja lülitada. Kui postitus on pikem, kui määratud ridade arv, siis see lõigatakse postituse eelvaates sujuva üleminekuefektiga ära.",
+                "select_best_answer_reminder_days": "Päevi enne meelde tuletamist",
+                "select_best_answer_reminder_days_help": "Tuleta autoritele meelde parima vastuse valimist nii mitu päeva pärast arutelu alustamist. Iga arutelu kohta saadetakse meeldetuletus üks kord ja ainult siis, kui autoril on lubatud valida üks selle vastustest. Arutelud, mis on alustatud rohkem kui 7 päeva enne seda, jäetakse vahele. 0 lülitab meeldetuletused välja.",
                 "select_best_answer_tags_label": "Parimate vastustega vestluste sildid",
-                "select_best_answer_tags_help": "",
-                "schedule_stop_overnight": "Takista teavituste saamist ebasobivatel kellaaegadel",
-                "schedule_stop_overnight_help": "9pl - 8el serveri aeg",
-                "schedule_log_output": "",
-                "schedule_log_output_help": "",
+                "select_best_answer_tags_help": "Valib, millised sildid (kui üldse) lisatakse vestlusele, kui parim vastus on määratud. Lubatud on ainult teisejärgulised sildid. Need sildid eemaldatakse, kui parim vastus eemaldatakse.",
+                "schedule_stop_overnight": "Ära saada teavitusi öösel",
+                "schedule_stop_overnight_help": "Meeldetuletusi saadetakse ainult vahemikus 08:00 ja 21:00 UTC.",
+                "schedule_log_output": "Logi meeldetuletuste käivitamine",
+                "schedule_log_output_help": "Lisab iga käivitamise väljundi faili storage/logs/fof-best-answer.log.",
                 "show_filter_label": "Näitab filtris parima vastuse valikut",
-                "show_filter_help": "",
+                "show_filter_help": "Siltidel, millel on parima vastuse määramine sisse lülitatud saad valida, kas vestluste nimekirjas näidatakse lahendatud/lahendamata filtri valikut",
                 "use_alt_ui": "Alternatiivne paigutus",
                 "use_alt_ui_help": "Parima vaesust nupud postituse jaluses",
                 "documentation": "Dokumentatsioon",
                 "enabled_tags_label": "Valitud sildid",
                 "enabled_tags_help": "Vali, mis siltide puhul saab parimaid vastuseid märkida. Neid siltide kasutatakse siis stiilis küsimused ja vastused, et saada parima vastused funktsioonidest suurimat kasu.",
                 "remind_tags_label": "Meeldetuletused siltides",
-                "remind_tags_help": "Vali, mis siltides meeldetuletusi saadetakse. Meeldetuletusi saadetakse ainult nende vaatluste kohta, millel on valitud sildid.",
-                "tags_info": "",
-                "discussion_sidebar_jump_button": "",
-                "discussion_sidebar_jump_button_help": "",
+                "remind_tags_help": "Meeldetuletusi saadetakse ainult nende siltide puhul. Vestlus peab olema ka üks sisse lülitatud siltidest.",
+                "tags_info": "Kui sildil on parima vastuse funktsioon lubatud, määra õigused igale kasutajarühmale, kes võib vastuseid määrata (oma vestluses, mis tahes vestluses). Õigusi saab määrata üldiselt (kõigile parima vastuse funktsiooniga siltidele) või iga sildi jaoks eraldi.\n",
+                "discussion_sidebar_jump_button": "Näita hüpet parima vastuse nupule vestluse külgribal",
+                "discussion_sidebar_jump_button_help": "Lisab arutelu külgribale nupu, mis hüppab postituste voos otse parima vastuse juurde.",
                 "schedule_on_one_server": "Kasuta ajastaja jaoks 'onOneServer()' direktiivi",
                 "schedule_on_one_server_help": "Nõuab Redis/Memcache kasutamist"
             },
@@ -69,8 +69,8 @@
                 "unsolved_link": "Lahendamata vestlused"
             },
             "deck": {
-                "best_answers": "",
-                "unsolved_questions": ""
+                "best_answers": "Parimad vastused",
+                "unsolved_questions": "Lahendamata küsimused"
             },
             "filter": {
                 "all_label": "Kõik küsimused",
@@ -95,21 +95,21 @@
                 "select": "Kas sa said oma küsimusele vastuse?"
             },
             "body": {
-                "awarded": "Hei {recipient_display_name},\n\nSuurepärane töö, {actor_display_name} märkis just sinu postituse vestluses {discussion_title} parimaks vastuseks. Aitäh, et olid abiks.\n\nVaata vestlust: {discussion_url}\n",
-                "ba-set": "Hei {recipient_display_name},\n\n{actor_display_name} märkis just vestluses {discussion_title}, milles sa osaled parima vastuse.\n\nHeida pilk peale: {discussion_url}\n",
-                "select": "Hei {recipient_display_name},\n\nLihtsalt mainime, et su küsimusele {discussion_title} on tulnud juba palju vastuseid. Loodetavasti on mõni neist aidanud sul sinu probleemi lahendada.\n\nSamuti oleks ka teistele kasutajatele abiks kui saaksid märkida selles vestluses parima vastuse. See aitab kasutajaid, kellel on sama küsimus ning väljendab tänu kasutajale, kes su küsimusele vastas. Nad annavad oma aega vabatahtlikult ning on kena neid selle eest tänada.\n\nVaata vestlust siit: {discussion_url} ja vali parim vastus.\n\nAitäh!\n"
+                "awarded": "Suurepärane töö, {actor_display_name} märkis just sinu postituse vestluses {discussion_title} parimaks vastuseks. Aitäh, et olid abiks.\n\nVaata vestlust: {discussion_url}\n",
+                "ba-set": "{actor_display_name} märkis just vestluses {discussion_title}, milles sa osaled parima vastuse.\n\nHeida pilk peale: {discussion_url}\n",
+                "select": "Lihtsalt mainime, et su küsimusele {discussion_title} on tulnud juba palju vastuseid. Loodetavasti on mõni neist aidanud sul sinu probleemi lahendada.\n\nSamuti oleks ka teistele kasutajatele abiks kui saaksid märkida selles vestluses parima vastuse. See aitab kasutajaid, kellel on sama küsimus ning väljendab tänu kasutajale, kes su küsimusele vastas. Nad annavad oma aega vabatahtlikult ning on kena neid selle eest tänada.\n\nVaata vestlust siit: {discussion_url} ja vali parim vastus.\n\nAitäh!\n"
             }
         },
         "lib": {
             "gambits": {
                 "solved-discussions": {
-                    "key": ""
+                    "key": "lahendatud"
                 },
                 "qna": {
-                    "key": ""
+                    "key": "küsimus"
                 },
                 "solution": {
-                    "key": ""
+                    "key": "lahendus"
                 }
             }
         }
@@ -126,8 +126,19 @@
         "lib": {
             "browser": {
                 "discussion": {
-                    "best_answer_set": "",
-                    "best_answer_unset": ""
+                    "best_answer_set": "Määra postitus {post} parimaks vestuseks vestluses {discussion}",
+                    "best_answer_unset": "Võta ära parima vastuse märge postituselt {post} vestluses {discussion}"
+                }
+            }
+        }
+    },
+    "core": {
+        "email": {
+            "notification": {
+                "types": {
+                    "awardedBestAnswer": "Sinu parimaks vastuseks märgitud postitused",
+                    "bestAnswerInDiscussion": "Parimad vastused vestlustes, milles sa osalesid",
+                    "selectBestAnswer": "Meeldetuletused parima vastuse märkimiseks seinu vestlustes"
                 }
             }
         }

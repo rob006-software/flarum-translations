@@ -9,8 +9,8 @@
                 "type_label": "reCAPTCHA liik",
                 "type_help": "",
                 "type_options": {
-                    "checkbox": "",
-                    "invisible": "",
+                    "checkbox": "v2 märkekast",
+                    "invisible": "v2 nähtamatu",
                     "v3": ""
                 },
                 "v3_threshold_label": "",
@@ -31,6 +31,9 @@
                 "post_without_captcha": "Postituste ja vestluste loomine ilma capthata"
             }
         },
+        "api": {
+            "not_available_to_clients": ""
+        },
         "lib": {
             "error": "",
             "not_completed": "",
@@ -42,7 +45,7 @@
         "recaptcha": "reCAPTCHA kontroll ebaõnnestus.",
         "recaptcha-unknown": "reCAPTCHA kinnitamisel tekkis tundmatu tõrge ({errors}).",
         "attributes": {
-            "g-recaptcha-response": ""
+            "g-recaptcha-response": "reCAPTCHA"
         }
     }
 }

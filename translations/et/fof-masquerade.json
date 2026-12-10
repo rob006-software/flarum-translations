@@ -2,7 +2,7 @@
     "fof-masquerade": {
         "forum": {
             "profile": {
-                "empty-text": ""
+                "empty-text": "See kasutaja pole veel ühtegi profiil välja täitnud."
             },
             "alerts": {
                 "profile-completion-required": "Palun täida allpool nõutud profiili väljad.\n",
@@ -27,12 +27,12 @@
         "admin": {
             "buttons": {
                 "add-field": "Loo väli",
-                "add-option": "",
-                "delete-option": "",
+                "add-option": "Lisa valik",
+                "delete-option": "Kustuta valik",
                 "edit-field": "Salvesta muudatused",
-                "delete-field": "Kustuta väli",
-                "restore-field": "",
-                "delete-field-permanently": ""
+                "delete-field": "Liiguta prügikasti",
+                "restore-field": "Taasta väli \"{field}\"",
+                "delete-field-permanently": "Kustuta väli \"{field}\" jäädavalt"
             },
             "permissions": {
                 "edit-others-profile": "Teiste kasutajate profiili muutmine",
@@ -41,14 +41,14 @@
             },
             "fields": {
                 "title": "Väljad",
-                "trash": "",
-                "create": "",
-                "edit": "Lisa väli {field}",
-                "delete-confirmation": "",
-                "delete-permanently-confirmation": "",
-                "is_restricted": "",
-                "permissions": "",
-                "permissions-alert": "",
+                "trash": "Prügikasti",
+                "create": "Loo väli",
+                "edit": "Muuda välja \"{field}\"",
+                "delete-confirmation": "Kas liigutada väli \"{field}\" prügikasti?",
+                "delete-permanently-confirmation": "Kas kustutada jäädavalt väli \"{field}\" ja kõik selle vastused? Seda ei saa hiljem tühistada.",
+                "is_restricted": "Piira välja nähtavust",
+                "permissions": "Välja nähtavus",
+                "permissions-alert": "Õiguste seaded on nähtavad muutmisel pärast välja loomist.",
                 "name": "Välja nimi",
                 "name-help": "Avalikult nähtav (mittetõlgitav) välja silt.\n",
                 "description": "Välja kirjeldus",
@@ -61,7 +61,7 @@
                 "icon": "Ikoon",
                 "icon-help": "Näita ikoonina kasutaja sisestatud väärtuse ees. Ikoone näed <a>FontAwesome veebisaidilt</a>. Kasuta ikooninimesid eesliitega \"fa-\" näiteks nii \"fas fa-info\".\n",
                 "force-user-to-completion": "Sunni kasutaja profiil täitma",
-                "hide-empty-fields": "",
+                "hide-empty-fields": "Peida tühjad väljad",
                 "options": "Valikud",
                 "option-new": "Uus valik",
                 "option-comma-warning": "Valiku sildis ei tohi olla koma (\",\").",
@@ -79,8 +79,8 @@
         "lib": {
             "gambits": {
                 "answer": {
-                    "key": "",
-                    "hint": ""
+                    "key": "vastus",
+                    "hint": "kasutajaprofiili väärtused"
                 }
             }
         }
@@ -100,12 +100,12 @@
         "lib": {
             "browser": {
                 "masquerade": {
-                    "field_created": "",
-                    "field_updated": "",
-                    "field_deleted": "",
-                    "field_restored": "",
-                    "field_permanently_deleted": "",
-                    "profile_updated": ""
+                    "field_created": "Loodi profiili väli \"{name}\"",
+                    "field_updated": "Uuendati profiili välja \"{name}\"",
+                    "field_deleted": "Kustutati profiili väli \"{name}\"",
+                    "field_restored": "Taastatud profiili väli \"{name}\"",
+                    "field_permanently_deleted": "Profiil väli \"{name}\" on jäädavalt kustutatud",
+                    "profile_updated": "Uuendatud kasutaja {username} profiili väljad"
                 }
             }
         }

@@ -2,14 +2,19 @@
     "fof-bookmarks": {
         "admin": {
             "settings": {
+                "discussion_bookmarks": "Enable discussion bookmarks",
+                "discussion_bookmarks_help": "Lets users bookmark discussions. When off, discussion bookmarks are hidden everywhere, including the bookmarks page, but existing ones are kept.",
+                "post_bookmarks": "Enable post bookmarks",
+                "post_bookmarks_help": "Lets users bookmark posts. When off, post bookmarks are hidden everywhere, including the bookmarks page, but existing ones are kept.",
                 "independent_button": "Show the discussion bookmark control in the sidebar",
-                "independent_button_help": "When off, the control appears in the discussion dropdown menu instead.",
+                "independent_button_help": "When off, the control appears in the discussion dropdown menu instead. Only applies when discussion bookmarks are enabled.",
                 "post_button_position": "Post bookmark button position",
+                "post_button_position_help": "Only applies when post bookmarks are enabled.",
                 "post_button_position_header": "Above post (header)",
                 "post_button_position_actions": "Below post (quick actions)",
                 "post_button_position_menu": "In post menu (three dots)",
                 "post_header_badge": "Label bookmarked posts",
-                "post_header_badge_help": "Shows a label above a bookmarked post. Only applies when the button is not in the header."
+                "post_header_badge_help": "Shows a label above a bookmarked post. Only applies when post bookmarks are enabled and the button is not in the header."
             }
         },
         "forum": {
@@ -36,7 +41,9 @@
                 "title": "Bookmarks",
                 "hero": {
                     "title": "Bookmarks",
-                    "subtitle": "The discussions and posts you've saved to come back to."
+                    "subtitle": "The discussions and posts you've saved to come back to.",
+                    "subtitle_discussions": "The discussions you've saved to come back to.",
+                    "subtitle_posts": "The posts you've saved to come back to."
                 },
                 "tab": {
                     "discussions": "Discussions",

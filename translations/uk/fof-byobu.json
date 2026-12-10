@@ -33,7 +33,7 @@
                 "nav_item": "Приватні обговорення"
             },
             "input": {
-                "search_recipients": "Знайдіть одержувача за першими трьома символами..."
+                "search_recipients": "Щоб знайти одержувача, введіть {count, plural, one {перший символ} few {перші # символи} many {перші # символів} other {перші # символу}}…"
             },
             "search": {
                 "headings": {
@@ -140,6 +140,19 @@
                 "allows-pd": {
                     "key": "allows-pd",
                     "hint": "yes"
+                }
+            }
+        }
+    },
+    "core": {
+        "email": {
+            "notification": {
+                "types": {
+                    "byobuMadePublic": "Оприлюднення приватних обговорень, у яких ви берете участь",
+                    "byobuPrivateDiscussionAdded": "Додавання вас до приватних обговорень",
+                    "byobuPrivateDiscussionCreated": "Нові приватні обговорення, до яких вас додано",
+                    "byobuPrivateDiscussionReplied": "Нові дописи в приватних обговореннях, у яких ви берете участь",
+                    "byobuRecipientRemoved": "Вихід одержувачів із приватних обговорень, у яких ви берете участь"
                 }
             }
         }

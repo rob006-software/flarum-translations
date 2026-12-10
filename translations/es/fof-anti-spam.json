@@ -1,6 +1,10 @@
 {
     "fof-anti-spam": {
         "admin": {
+            "ai": {
+                "feature_label": "",
+                "feature_description": ""
+            },
             "permissions": {
                 "spamblock_users_label": "Marcar usuario como spammer"
             },
@@ -10,10 +14,8 @@
                 "content_filter": "Filtro de contenido",
                 "spammer_actions": "Acciones contra spammers"
             },
-            "unsaved_changes": "Tiene cambios sin guardar en esta pestaña. ¿Desea salir sin guardarlos?",
             "settings": {
                 "sign_ups": {
-                    "heading": "Verificaciones de registro",
                     "introduction": "Comprobaciones que realiza el foro de forma interna en cada registro, sin enviar datos a servicios externos. Las consultas a la base de datos de StopForumSpam disponen de su propia pestaña.",
                     "honeypot_heading": "Trampa de bots (Honeypot)",
                     "honeypot_label": "Capturar bots de formulario",
@@ -24,20 +26,28 @@
                     "honeypot_strict_help": "Rechaza también los registros enviados sin el formulario web, como las peticiones directas a la API. Desactive esta opción si utiliza aplicaciones móviles, puentes SSO u otras herramientas para crear cuentas por API.",
                     "throttle_heading": "Límite de frecuencia",
                     "registration_throttle_label": "Segundos entre registros desde una misma dirección IP",
-                    "registration_throttle_help": "Flarum limita la frecuencia de publicación, pero no la creación de cuentas. Configure 0 para desactivar. Tenga en cuenta que oficinas, centros educativos o redes móviles comparten una misma IP entre múltiples usuarios."
+                    "registration_throttle_help": "Flarum limita la frecuencia de publicación, pero no la creación de cuentas. Configure 0 para desactivar. Tenga en cuenta que oficinas, centros educativos o redes móviles comparten una misma IP entre múltiples usuarios.",
+                    "retention_heading": "",
+                    "retention_label": "",
+                    "retention_help": "",
+                    "heading": "Verificaciones de registro"
                 },
                 "content-filter": {
                     "heading": "Filtro de contenido",
-                    "introduction": "Detecta y marca automáticamente contenido spam publicado por usuarios nuevos. El sistema analiza publicaciones y discusiones en busca de patrones sospechosos como números telefónicos, correos o enlaces no autorizados.",
+                    "introduction": "Detecta y marca automáticamente el contenido no deseado (spam) de usuarios nuevos. Este sistema supervisa las publicaciones y discusiones de las cuentas nuevas en busca de indicadores habituales de spam, como números de teléfono, direcciones de correo electrónico y URL sospechosas.",
                     "enabled_label": "Activar filtrado de contenido",
                     "enabled_help": "Al activarse, se analizarán las publicaciones y discusiones de los nuevos usuarios en busca de patrones de spam.",
                     "user_targeting_heading": "Alcance de usuarios",
                     "monitor_all_users_label": "Supervisar a todos los usuarios",
-                    "monitor_all_users_help": "Analiza cada publicación, no solo las de cuentas nuevas. Sin esta opción, una cuenta deja de evaluarse tras superar los límites inferiores (riesgo en cuentas comprometidas o spammers que esperan a superar el límite de tiempo). Los administradores y grupos con permiso para ocultar discusiones nunca son supervisados. Evalúe sus umbrales antes de activar esta opción para evitar falsos positivos.\n",
+                    "monitor_all_users_help": "Revisa todas las publicaciones, no solo las de cuentas nuevas. Sin esta opción, una cuenta no vuelve a analizarse una vez que supera los límites indicados a continuación —que es precisamente el caso de un miembro cuya cuenta ha sido comprometida, o de uno que publica contenido inofensivo durante un tiempo antes de enviar spam—. Los administradores, así como cualquier usuario cuyo grupo tenga permiso para ocultar discusiones, nunca son supervisados en ningún caso. Es de esperar que se produzcan más falsos positivos entre los miembros veteranos, por lo que le recomendamos revisar sus umbrales antes de activar esta opción.\n",
                     "monitor_post_count_label": "Supervisar usuarios hasta alcanzar este número de publicaciones",
-                    "monitor_post_count_help": "Solo analiza el contenido de usuarios con un recuento de publicaciones inferior al configurado. Ajuste a 0 para desactivar la comprobación por publicaciones.",
-                    "monitor_hours_old_label": "Supervisar usuarios hasta alcanzar esta antigüedad en horas",
+                    "monitor_post_count_help": "Una cuenta se supervisa hasta que haya realizado más de esta cantidad de publicaciones públicas y también haya superado el límite de antigüedad indicado a continuación. Las publicaciones pendientes de aprobación no cuentan hasta que sean aprobadas.\n",
+                    "monitor_hours_old_label": "Supervisar a los usuarios hasta esta cantidad de horas después de su primera publicación",
                     "monitor_hours_old_help": "Solo analiza el contenido de cuentas con un tiempo de creación inferior a estas horas. Ajuste a 0 para desactivar la comprobación por antigüedad.",
+                    "monitor_dormant_days_label": "",
+                    "monitor_dormant_days_help": "",
+                    "monitor_after_password_change_label": "",
+                    "monitor_after_password_change_help": "",
                     "held_email_domains_heading": "",
                     "held_email_domains_label": "",
                     "held_email_domains_help": "",
@@ -45,10 +55,29 @@
                     "detectors_heading": "Métodos de detección",
                     "detect_phones_label": "Detectar números de teléfono",
                     "detect_phones_help": "Marca el contenido que contenga números telefónicos en formato internacional.",
+                    "detect_local_phones_label": "",
+                    "detect_local_phones_help": "",
                     "detect_emails_label": "Detectar direcciones de correo electrónico",
                     "detect_emails_help": "Marca el contenido que incluya direcciones de correo electrónico.",
                     "detect_urls_label": "Detectar enlaces URL",
                     "detect_urls_help": "Marca el contenido con enlaces no incluidos en la lista de dominios permitidos.",
+                    "detect_repeats_label": "",
+                    "detect_repeats_help": "",
+                    "hold_after_catch_label": "",
+                    "hold_after_catch_help": "",
+                    "posting_rate_heading": "",
+                    "burst_post_count_label": "",
+                    "burst_post_count_help": "",
+                    "burst_minutes_label": "",
+                    "ai_heading": "",
+                    "ai_introduction": "",
+                    "ai_score_label": "",
+                    "ai_score_help": "",
+                    "ai_hide_confidence_label": "",
+                    "ai_hide_confidence_help": "",
+                    "ai_hold_label": "",
+                    "ai_hold_help": "",
+                    "ai_summary": "",
                     "thresholds_heading": "Umbrales de puntuación de spam",
                     "flag_threshold_label": "Umbral para marcar (0-100)",
                     "flag_threshold_help": "El contenido con una puntuación de spam igual o superior a este valor se marcará para revisión de moderación (requiere la extensión flarum/flags).",
@@ -137,7 +166,13 @@
                 "vs_last_week": "Comparado con los siete días anteriores",
                 "top_reason": "Más frecuente: {reason} ({count, plural, one {# bloqueo} other {# bloqueos}})",
                 "view_all": "Ver registros bloqueados",
-                "failed": "No se pudieron cargar las estadísticas de spam."
+                "failed": "No se pudieron cargar las estadísticas de spam.",
+                "posts_caught": "",
+                "caught_by_rules": "",
+                "caught_by_ai": "",
+                "caught_by_members": "",
+                "overturned": "",
+                "ai_judged_clean": ""
             },
             "blocked_registrations": {
                 "button": "Registros bloqueados",
@@ -153,6 +188,7 @@
                 "sfs-data": "Datos de StopForumSpam",
                 "reasons": "Motivos de bloqueo registrados",
                 "delete_entry": "Eliminar registro",
+                "delete_confirmation": "",
                 "total": "{count, plural, one {# registro bloqueado} other {# registros bloqueados}}",
                 "filters": {
                     "placeholder": "Buscar o filtrar con clave:valor",
@@ -211,7 +247,8 @@
                     "copied": "Copiado al portapapeles.",
                     "copy_failed": "No se pudo copiar al portapapeles."
                 }
-            }
+            },
+            "unsaved_changes": "Tiene cambios sin guardar en esta pestaña. ¿Desea salir sin guardarlos?"
         },
         "forum": {
             "sign_up": {
@@ -219,7 +256,8 @@
             },
             "post": {
                 "flagged_as_spam_text": "Detección automática de spam - puntuación {score}",
-                "held_email_domain_text": ""
+                "held_email_domain_text": "",
+                "ai_check_text": ""
             },
             "message": {
                 "profile": {

@@ -3,14 +3,14 @@
         "forum": {
             "discussion-removed": "Ta dyskusja została usunięta.",
             "push": {
-                "discussion-list-new-activity": "{count, plural, one {Pokaż # zaktualizowaną dyskusję} few {Pokaż # zaktualizowane dyskusje} other {Pokaż # zaktualizowanych dyskusji}}",
-                "discussion-list-new-activity-with-auto-release": "{count, plural, one {# dyskusja ma} few {# dyskusje mają} other {# dyskusji ma}} nową aktywność. Zmiany pojawią się za {releaseTimeout, plural, one {# sekundę} few {# sekundy} other {# sekund}}. Kliknij, by zobaczyć je teraz."
+                "discussion-list-new-activity": "{count, plural, one {Pokaż # zaktualizowaną dyskusję} few {Pokaż # zaktualizowane dyskusje} many {Pokaż # zaktualizowanych dyskusji} other {Pokaż # zaktualizowanej dyskusji}}",
+                "discussion-list-new-activity-with-auto-release": "{count, plural, one {# dyskusja ma} few {# dyskusje mają} many {# dyskusji ma} other {# dyskusji ma}} nową aktywność. Zmiany pojawią się za {releaseTimeout, plural, one {# sekundę} few {# sekundy} many {# sekund} other {# sekundy}}. Kliknij, by zobaczyć je teraz."
             },
             "typing-indicator": {
                 "anonymous-user": "[Ukryty]",
                 "hidden-user": "{username} (ukryty)",
-                "people-are-typing": "{number, plural, one {# osoba pisze} few {# osoby piszą} other {# osób pisze}}",
-                "users-are-typing": "{count, plural, one {{users} pisze} other {{users}{others, plural, =1 { i # inna osoba} =0 {} few { i # inne osoby} other { i # innych osób}} piszą}}",
+                "people-are-typing": "{number, plural, one {# osoba pisze} few {# osoby piszą} many {# osób pisze} other {# osoby pisze}}",
+                "users-are-typing": "{count, plural, one {{users} pisze} other {{users}{others, plural, =1 { i # inna osoba} =0 {} few { i # inne osoby} many { i # innych osób} other { i # innej osoby}} piszą}}",
                 "no-activity": "Nikt nie pisze"
             },
             "index-typing": {
@@ -25,6 +25,10 @@
                         "label": "Pokazuj, kto pisze"
                     }
                 }
+            },
+            "session-ended": {
+                "log-in": "=> core.ref.log_in",
+                "message": "Twoja sesja zakończyła się, więc ta strona nie jest już aktualizowana. Zaloguj się ponownie, aby kontynuować."
             }
         },
         "admin": {
@@ -45,6 +49,20 @@
                 "index-typing-indicator-help": "Po włączeniu na liście dyskusji pojawi się kropka przy każdej publicznej dyskusji, w której ktoś aktualnie pisze. Nazwy użytkowników nie będą wyświetlane.",
                 "index-typing-indicator-restricted": "Wskaźniki pisania w tagach z ograniczonym dostępem",
                 "index-typing-indicator-restricted-help": "Pokazuj wskaźniki pisania również przy dyskusjach w tagach z ograniczonym dostępem, ale tylko użytkownikom, którzy mają dostęp do tych tagów. Wymaga rozszerzenia Tags. Domyślnie wyłączone."
+            },
+            "sections": {
+                "discussion-list": {
+                    "description": "Jak nowa aktywność trafia na otwartą listę dyskusji.",
+                    "label": "Lista dyskusji"
+                },
+                "notifications": {
+                    "description": "Jak wyświetlane są powiadomienia w czasie rzeczywistym.",
+                    "label": "Powiadomienia"
+                },
+                "typing": {
+                    "description": "Pokazuj użytkownikom, że ktoś inny pisze odpowiedź.",
+                    "label": "Wskaźniki pisania"
+                }
             }
         }
     }

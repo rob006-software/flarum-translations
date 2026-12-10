@@ -25,6 +25,10 @@
                         "label": "Показывать печатающих"
                     }
                 }
+            },
+            "session-ended": {
+                "log-in": "",
+                "message": ""
             }
         },
         "admin": {
@@ -45,6 +49,20 @@
                 "index-typing-indicator-help": "Если эта функция включена, в списке тем появляется значок, указывающий на то, что кто-то в данный момент пишет в общедоступной теме. Имена не отображаются.",
                 "index-typing-indicator-restricted": "Список тем с ограниченным доступом, отображение точек набора",
                 "index-typing-indicator-restricted-help": "Отображать точки набора для тем в закрытых тегах для пользователей, которые могут их видеть. Требует расширения Tags. По умолчанию отключено."
+            },
+            "sections": {
+                "discussion-list": {
+                    "description": "",
+                    "label": ""
+                },
+                "notifications": {
+                    "description": "",
+                    "label": ""
+                },
+                "typing": {
+                    "description": "",
+                    "label": ""
+                }
             }
         }
     }

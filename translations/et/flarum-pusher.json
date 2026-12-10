@@ -10,9 +10,19 @@
                 "app_key_help": "",
                 "app_secret_label": "Rakenduse salasõna",
                 "app_secret_help": "",
-                "server_hostname_label": "",
+                "server_hostname_label": "Serveri hostinimi",
                 "server_hostname_help": "",
                 "title": "Pusheri seaded"
+            },
+            "sections": {
+                "connection": {
+                    "description": "",
+                    "label": "Ühendus"
+                },
+                "server": {
+                    "description": "Vajalik ainult siis, kui kasutad omaenda Pusherida ühilduvat serverit.",
+                    "label": "Kohandatud server"
+                }
             }
         },
         "forum": {

@@ -1,6 +1,10 @@
 {
     "fof-translate": {
         "admin": {
+            "ai": {
+                "feature_description": "",
+                "feature_label": ""
+            },
             "detection": {
                 "cancel_button": "",
                 "counts_failed_text": "",
@@ -24,6 +28,28 @@
                 "translate_any_language_label": "",
                 "translate_label": ""
             },
+            "sections": {
+                "detection": {
+                    "description": "",
+                    "label": ""
+                },
+                "provider": {
+                    "description": "",
+                    "label": ""
+                },
+                "reading": {
+                    "description": "",
+                    "label": ""
+                },
+                "requests": {
+                    "description": "",
+                    "label": ""
+                }
+            },
+            "tabs": {
+                "detection": "",
+                "translation": ""
+            },
             "settings": {
                 "ai": {
                     "de_variant_help": "",
@@ -32,23 +58,14 @@
                         "casual": "",
                         "swiss": ""
                     },
+                    "enable_extension_help": "",
                     "en_variant_help": "",
-                    "en_variant_label": ""
+                    "en_variant_label": "",
+                    "extension_disabled_notice": "",
+                    "intro": "",
+                    "not_configured": ""
                 },
                 "api_key_help": "",
-                "claude": {
-                    "api_key_label": "",
-                    "effort_help": "",
-                    "effort_label": "",
-                    "effort_options": {
-                        "high": "",
-                        "low": "",
-                        "medium": ""
-                    },
-                    "intro": "",
-                    "model_help": "",
-                    "model_label": ""
-                },
                 "deepl": {
                     "api_key_label": "",
                     "en_choice_help": "",
@@ -84,7 +101,6 @@
                 "driver_not_configured": "",
                 "driver_recommended_option": "",
                 "driver_section_heading": "",
-                "driver_self_hosted_option": "",
                 "driver_unofficial_option": "",
                 "disabled_notice": "",
                 "english_options": {
@@ -108,30 +124,11 @@
                 "google": {
                     "intro": ""
                 },
-                "ollama": {
-                    "api_key_help": "",
-                    "api_key_label": "",
-                    "base_url_help": "",
-                    "base_url_label": "",
-                    "intro": "",
-                    "model_help": "",
-                    "model_label": "",
-                    "think_help": "",
-                    "think_label": "",
-                    "think_options": {
-                        "high": "",
-                        "low": "",
-                        "medium": "",
-                        "off": ""
-                    }
-                },
-                "openai": {
-                    "api_key_label": "",
-                    "intro": "",
-                    "max_tokens_help": "",
-                    "max_tokens_label": "",
-                    "model_help": "",
-                    "model_label": ""
+                "post_translation_display_help": "",
+                "post_translation_display_label": "",
+                "post_translation_display_options": {
+                    "below": "",
+                    "replace": ""
                 },
                 "short_content_length_help": "",
                 "short_content_length_label": "",
@@ -193,6 +190,7 @@
         },
         "lib": {
             "drivers": {
+                "ai": "",
                 "claude": "",
                 "deepl": "",
                 "google": "",

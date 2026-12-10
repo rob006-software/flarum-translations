@@ -41,9 +41,11 @@
                 "none": "No background image"
             },
             "backdrop_color_label": "Card color without a background image",
-            "backdrop_color_help": "Used by any card that has no background image. Leave it empty to use the forum's banner color, as the welcome banner does.",
-            "backdrop_tag_color_label": "Use the discussion's tag color when no card color is set",
-            "backdrop_tag_color_help": "As Flarum's own discussion header does. A discussion whose tags have no color uses the banner color.",
+            "backdrop_color_help": "Used by any card that has no background image. Leave it empty to use the forum's banner color, or the primary color; under a theme whose banner is see-through (Skylight, Duskline) the card then looks like the theme's own header.",
+            "image_backdrop_color_label": "Card color behind a background image",
+            "image_backdrop_color_help": "Shown below and beside a card's background image. Leave it empty to use the forum's color, as above; enter",
+            "backdrop_tag_color_label": "Color cards by the discussion's tag",
+            "backdrop_tag_color_help": "A card takes its discussion's tag color, with or without a background image (the first colored tag, a top-level one first). When its tags have different colors, or none, it uses the card color above, or the forum's color when that is empty. It is darkened like those colors so the text stays readable.",
             "tags_label": "Which tags use which source",
             "tags_help": "When someone starts a discussion under one of these tags, the title field searches that source and the discussion shows the title's card in its header. Every other tag keeps the normal composer.",
             "source_none": "Normal discussion",
@@ -145,6 +147,7 @@
                 "details": "View details"
             },
             "hero": {
+                "peek": "Show only the background image",
                 "series": "Titles in this discussion",
                 "user_score": "TMDB user score",
                 "season_score": "TMDB season score",

@@ -24,7 +24,10 @@
                 "name_placeholder": "=> flarum-tags.ref.name",
                 "slug_label": "Slug",
                 "submit_button": "=> core.ref.save_changes",
-                "title": "Utwórz tag"
+                "title": "Utwórz tag",
+                "icon_image_label": "=> core.ref.icon_image",
+                "icon_image_animated_webp_text": "=> core.ref.icon_image_animated_webp_text",
+                "icon_image_text": "=> core.ref.icon_image_text"
             },
             "nav": {
                 "tags_button": "=> flarum-tags.ref.tags",
@@ -55,6 +58,16 @@
                 "primary_heading": "Główne tagi",
                 "secondary_heading": "Tagi dodatkowe",
                 "settings_heading": "Ustawienia"
+            },
+            "sections": {
+                "requirements": {
+                    "label": "Wymagania dotyczące tagów",
+                    "description": "Ile tagów musi mieć każda nowa dyskusja. Użytkownicy z uprawnieniem „Pomijanie wymogu podania tagów” mogą rozpoczynać dyskusje z dowolną liczbą tagów."
+                }
+            },
+            "tabs": {
+                "settings": "=> flarum-tags.admin.tags.settings_heading",
+                "tags": "=> flarum-tags.ref.tags"
             }
         },
         "forum": {
@@ -81,7 +94,7 @@
                 "back_to_tags_tooltip": "Wróć do listy tagów"
             },
             "index": {
-                "more_link": "Więcej...",
+                "more_link": "Więcej…",
                 "tags_link": "=> flarum-tags.ref.tags",
                 "untagged_link": "Bez tagów"
             },
@@ -107,7 +120,7 @@
             },
             "tag_selection_modal": {
                 "bypass_requirements": "Pomiń wymóg podania tagów",
-                "choose_primary_placeholder": "{count, plural, one {Wybierz główny tag} few {Wybierz # główne tagi} other {Wybierz # głównych tagów}}",
+                "choose_primary_placeholder": "{count, plural, one {Wybierz główny tag} few {Wybierz # główne tagi} many {Wybierz # głównych tagów} other {Wybierz # głównego tagu}}",
                 "choose_secondary_placeholder": "=> flarum-tags.ref.choose_tags_placeholder",
                 "choose_tags_placeholder": "=> flarum-tags.ref.choose_tags_placeholder",
                 "submit_button": "=> core.ref.okay",
@@ -116,9 +129,12 @@
         },
         "ref": {
             "choose_tags": "Wybierz tagi",
-            "choose_tags_placeholder": "{count, plural, one {Wybierz 1 dodatkowy tag} few {Wybierz # dodatkowe tagi} other {Wybierz # dodatkowych tagów}}",
+            "choose_tags_placeholder": "{count, plural, one {Wybierz 1 dodatkowy tag} few {Wybierz # dodatkowe tagi} many {Wybierz # dodatkowych tagów} other {Wybierz # dodatkowego tagu}}",
             "name": "Nazwa",
             "tags": "Tagi"
+        },
+        "api": {
+            "cannot_change_is_primary_message": "Tag staje się główny lub dodatkowy poprzez zmianę kolejności tagów."
         }
     },
     "flarum-audit": {

@@ -8,15 +8,15 @@
         },
         "forum": {
             "links": {
-                "mail_individual": "",
-                "mail_all": ""
+                "mail_individual": "E-post sellele kasutajale",
+                "mail_all": "Saada e-post"
             },
             "modal_mail": {
                 "title_text": "",
                 "recipients_label": "",
                 "recipients_placeholder": "",
-                "subject_label": "",
-                "default_subject": "",
+                "subject_label": "Teema",
+                "default_subject": "=> fof-mailing.ref.default_subject",
                 "message_label": "",
                 "submit_button": ""
             },
@@ -34,7 +34,7 @@
             "no_recipients": ""
         },
         "email": {
-            "default_subject": ""
+            "default_subject": "=> fof-mailing.ref.default_subject"
         },
         "ref": {
             "default_subject": ""

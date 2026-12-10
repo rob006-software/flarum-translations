@@ -36,7 +36,7 @@
                 "warning_notification_label": "Ein Moderator warnt mich"
             },
             "validation": {
-                "public_comment_required": "Du musst eine öffentliche Begründung abgeben.",
+                "public_comment_required": "Du musst eine öffentliche Begründung angeben.",
                 "invalid_strike_count": "Die Anzahl der Strikes muss eine ganze Zahl zwischen 0 und 5 sein."
             },
             "warning_controls": {
@@ -75,6 +75,15 @@
                     "hidden": "Hat Warnung für {username} entfernt",
                     "restored": "Hat Warnung für {username} wiederhergestellt",
                     "deleted": "Hat Warnung für {username} dauerhaft gelöscht"
+                }
+            }
+        }
+    },
+    "core": {
+        "email": {
+            "notification": {
+                "types": {
+                    "warning": "Moderationswarnungen, die du erhältst"
                 }
             }
         }

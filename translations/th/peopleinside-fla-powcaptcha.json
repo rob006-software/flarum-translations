@@ -13,14 +13,41 @@
                 "level_1": "",
                 "level_2": "",
                 "level_3": "",
+                "level_4": "",
+                "level_5": "",
+                "signup_limit_label": "",
+                "signup_limit_help": "",
+                "login_limit_label": "",
+                "login_limit_help": "",
+                "forgot_limit_label": "",
+                "forgot_limit_help": "",
+                "behavior_checks_label": "",
+                "behavior_checks_help": "",
                 "adaptive_label": "",
                 "adaptive_help": "",
                 "protect_token_endpoint_label": "",
                 "protect_token_endpoint_help": "",
                 "log_enabled_label": "",
                 "log_enabled_help": "",
+                "log_keep_label": "",
+                "log_keep_help": "",
+                "log_prune_age_label": "",
+                "log_prune_age_help": "",
+                "log_max_age_days_label": "",
+                "log_max_age_days_help": "",
                 "log_ip_label": "",
                 "log_ip_help": "",
+                "dashboard_widget_label": "",
+                "dashboard_widget_help": "",
+                "privacy_notice_label": "",
+                "privacy_notice_help": "",
+                "privacy_url_label": "",
+                "privacy_url_help": "",
+                "privacy_align_label": "",
+                "privacy_align_help": "",
+                "privacy_align_left": "",
+                "privacy_align_center": "",
+                "privacy_align_right": "",
                 "difficulty_label": "ความยาก",
                 "difficulty_help": "ความยากสูงขึ้นทำให้ bot ทำงานหนักขึ้น ระดับ 1 อาจถูก bot บางตัวข้ามได้ (~100 ms) ระดับ 2 ให้การป้องกันที่ดีกว่าและเป็นค่าแนะนำ (~1 วินาที) ระดับ 3 พยายามรับประกันการป้องกันและความยากสูงสุดสำหรับ bot (~10 วินาที)",
                 "difficulty_3": "ระดับ 1 – ต่ำ (~100 ms)",
@@ -30,6 +57,8 @@
             "logs": {
                 "title": "",
                 "help": "",
+                "help_age": "",
+                "counter": "",
                 "refresh": "",
                 "clear": "",
                 "confirm_clear": "",
@@ -67,8 +96,23 @@
                     "bad_solution": "",
                     "replayed": "",
                     "honeypot": "",
+                    "rate_limited": "",
+                    "signup_limit": "",
+                    "suspicious": "",
                     "cache_error": ""
                 }
+            },
+            "widget": {
+                "title": "",
+                "today": "",
+                "week": "",
+                "cell_blocked": "",
+                "cell_passed": "",
+                "open_logs": "",
+                "refresh": "",
+                "load_error": "",
+                "not_ready": "",
+                "note": ""
             }
         },
         "forum": {
@@ -78,10 +122,22 @@
             "rate_limited": "",
             "retry": "ลองใหม่",
             "challenge_not_ready": "การทดสอบความปลอดภัยยังดำเนินอยู่หรือยังไม่เสร็จสมบูรณ์ กรุณารอสักครู่",
+            "privacy": {
+                "toggle": "",
+                "title": "",
+                "intro": "",
+                "data": "",
+                "behavior": "",
+                "ip": "",
+                "ip_days": "",
+                "policy": ""
+            },
             "submitting": "กำลังยืนยันความปลอดภัย… จะส่งข้อมูลโดยอัตโนมัติ"
         },
         "validation": {
-            "pow_captcha": "ไม่สามารถยืนยันการทดสอบความปลอดภัยได้ กรุณาลองใหม่อีกครั้ง"
+            "pow_captcha": "ไม่สามารถยืนยันการทดสอบความปลอดภัยได้ กรุณาลองใหม่อีกครั้ง",
+            "rate_limited": "",
+            "signup_limit": ""
         }
     }
 }

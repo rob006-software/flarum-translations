@@ -2,16 +2,17 @@
     "ernestdefoe-connect": {
         "admin": {
             "intro": "",
-            "new_key": "",
+            "new_key": "Loo võti",
             "label_placeholder": "",
             "scope_read": "",
-            "scope_write": "",
+            "scope_write": "Kirjuta (tegevused",
             "create": "",
-            "key_created": "",
-            "key_error": "",
+            "key_created": "API võti on loodud.",
+            "key_error": "Võtme loomine ebaõnnestus",
             "confirm_revoke": "",
             "copied": "",
             "secret": "",
+            "token_once": "",
             "zapier_heading": "",
             "zapier_intro": "",
             "zapier_settings_btn": "",
@@ -98,7 +99,8 @@
             }
         },
         "api": {
-            "untitled_rule": ""
+            "untitled_rule": "",
+            "invalid_pattern": ""
         }
     }
 }

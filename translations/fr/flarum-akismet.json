@@ -10,6 +10,12 @@
             },
             "permissions": {
                 "bypass_akismet": "Contourner Akismet"
+            },
+            "sections": {
+                "spam_filtering": {
+                    "description": "Connectez votre compte Akismet et choisissez ce qu'il adviendra des messages marqués comme indésirables.",
+                    "label": "Filtrage des indésirables"
+                }
             }
         },
         "forum": {

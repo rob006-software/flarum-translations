@@ -24,7 +24,10 @@
                 "name_placeholder": "=> flarum-tags.ref.name",
                 "slug_label": "Шлях",
                 "submit_button": "=> core.ref.save_changes",
-                "title": "Створити тег"
+                "title": "Створити тег",
+                "icon_image_label": "=> core.ref.icon_image",
+                "icon_image_animated_webp_text": "=> core.ref.icon_image_animated_webp_text",
+                "icon_image_text": "=> core.ref.icon_image_text"
             },
             "nav": {
                 "tags_button": "=> flarum-tags.ref.tags",
@@ -55,6 +58,16 @@
                 "primary_heading": "Основні теги",
                 "secondary_heading": "Додаткові теги",
                 "settings_heading": "Налаштування"
+            },
+            "sections": {
+                "requirements": {
+                    "label": "Вимоги до тегів",
+                    "description": "Скільки тегів потрібно для кожного нового обговорення. Учасники з дозволом обходити вимоги до тегів можуть публікувати обговорення з будь-якою кількістю тегів."
+                }
+            },
+            "tabs": {
+                "settings": "=> flarum-tags.admin.tags.settings_heading",
+                "tags": "=> flarum-tags.ref.tags"
             }
         },
         "forum": {
@@ -119,6 +132,9 @@
             "choose_tags_placeholder": "{count, plural, one {Оберіть ще # тег} few {Оберіть ще # теги} many {Оберіть ще # тегів} other {Оберіть ще тегів: #}}",
             "name": "Назва",
             "tags": "Теги"
+        },
+        "api": {
+            "cannot_change_is_primary_message": "Щоб зробити тег основним або другорядним, змініть порядок тегів."
         }
     },
     "flarum-audit": {

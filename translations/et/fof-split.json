@@ -23,8 +23,8 @@
         },
         "api": {
             "errors": {
-                "first_post": "",
-                "end_before_start": ""
+                "first_post": "Vestluse esimest postituse juurest ei saa vestlust kaheks jagada.",
+                "end_before_start": "Jagamine peab lõppema postitusega, millega see algab või mõnega selle järel."
             }
         }
     },
@@ -32,8 +32,8 @@
         "lib": {
             "browser": {
                 "discussion": {
-                    "split_away": "",
-                    "split_into": ""
+                    "split_away": "{post_count} postitust vestlusest {discussion} liigutati uude vestlusesse {new_discussion}",
+                    "split_into": "Liigutas {post_count} postitust uude vestlusesse {discussion}"
                 }
             }
         }

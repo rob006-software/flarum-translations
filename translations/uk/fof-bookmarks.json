@@ -2,9 +2,14 @@
     "fof-bookmarks": {
         "admin": {
             "settings": {
+                "discussion_bookmarks": "",
+                "discussion_bookmarks_help": "",
+                "post_bookmarks": "",
+                "post_bookmarks_help": "",
                 "independent_button": "Показувати елемент додавання обговорення до закладок на бічній панелі",
                 "independent_button_help": "Якщо вимкнено, цей елемент показується в спадному меню обговорення.",
                 "post_button_position": "Розташування кнопки закладки допису",
+                "post_button_position_help": "",
                 "post_button_position_header": "Над дописом (у заголовку)",
                 "post_button_position_actions": "Під дописом (швидкі дії)",
                 "post_button_position_menu": "У меню допису (три крапки)",
@@ -36,7 +41,9 @@
                 "title": "Закладки",
                 "hero": {
                     "title": "Закладки",
-                    "subtitle": "Обговорення й дописи, які ви зберегли, щоб повернутися до них."
+                    "subtitle": "Обговорення й дописи, які ви зберегли, щоб повернутися до них.",
+                    "subtitle_discussions": "",
+                    "subtitle_posts": ""
                 },
                 "tab": {
                     "discussions": "Обговорення",

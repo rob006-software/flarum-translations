@@ -2,16 +2,16 @@
     "datlechin-ai": {
         "admin": {
             "drivers": {
-                "anthropic": "",
-                "gemini": "",
-                "openai": "",
+                "anthropic": "Anthropic",
+                "gemini": "Google Gemini",
+                "openai": "OpenAI",
                 "openai-compatible": ""
             },
             "fields": {
                 "anthropic_api_key_help": "",
                 "api_key_label": "",
                 "base_url_help": "",
-                "base_url_label": "",
+                "base_url_label": "Baas URL",
                 "gemini_api_key_help": "",
                 "model_help": "",
                 "model_label": "",

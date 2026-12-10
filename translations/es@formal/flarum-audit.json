@@ -16,6 +16,9 @@
             },
             "settings": {
                 "limitedIpAddress": "Ver dirección IP"
+            },
+            "tabs": {
+                "log": "Registro"
             }
         },
         "forum": {
@@ -78,7 +81,8 @@
                     "api_key": "Clave API",
                     "access_token": "Token de acceso",
                     "cli": "Línea de comandos",
-                    "unknown": "Cliente desconocido"
+                    "unknown": "Cliente desconocido",
+                    "mcp": ""
                 },
                 "controls": {
                     "title": "Controles",
@@ -154,6 +158,13 @@
                     "password_reset_attempted_unmatched": "Solicitó un restablecimiento de contraseña para {email} (sin cuenta coincidente)",
                     "provider_connected": "Conectó el proveedor {provider} a la cuenta de {username}",
                     "username_changed": "Cambió el nombre de usuario de {username} de {old_username} a {new_username}",
+                    "email_bounced": "El correo a {username} fue rechazado: {reason}",
+                    "email_bounced_unmatched": "El correo a {email} fue rechazado (no existe una cuenta asociada): {reason}",
+                    "email_complained": "{username} marcó correos del foro como spam",
+                    "email_complained_unmatched": "El correo a {email} fue marcado como spam (no existe una cuenta asociada)",
+                    "logged_out_everywhere": "Sesión de {username} cerrada en todos los dispositivos",
+                    "login_failed": "",
+                    "login_failed_unmatched": "",
                     "bio_changed": "Editó la biografía de {username}",
                     "impersonated": "Suplantó a {username}",
                     "nickname_requested": "Solicitó un nuevo apodo {new_nickname} para el usuario {username}",

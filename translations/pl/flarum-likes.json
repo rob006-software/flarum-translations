@@ -2,11 +2,17 @@
     "flarum-likes": {
         "admin": {
             "permissions": {
-                "like_posts_label": "Polubienie postów"
+                "like_posts_label": "Polubianie postów"
             },
             "settings": {
-                "like_own_posts_help": "Jeśli włączone, w zależności od uprawnień, użytkownicy mogą polubić swoje własne posty na forum. Wyłącz tę opcję, jeśli chcesz uniknąć polubień postów przez ich autorów.",
+                "like_own_posts_help": "Po włączeniu tej opcji, w zależności od uprawnień, użytkownicy mogą polubić swoje własne posty na forum. Wyłącz tę opcję, jeśli chcesz uniknąć polubień postów przez ich autorów.",
                 "like_own_posts_label": "Użytkownicy mogą polubić swoje własne posty"
+            },
+            "sections": {
+                "liking": {
+                    "description": "Dodatkowe zasady określające, kto może polubić post, oprócz uprawnienia „Polubianie postów”.",
+                    "label": "Polubianie postów"
+                }
             }
         },
         "forum": {
@@ -37,7 +43,7 @@
             "gambits": {
                 "posts": {
                     "likedBy": {
-                        "key": "polubiono",
+                        "key": "polubiony-przez",
                         "hint": "ID lub nazwa użytkownika"
                     }
                 }

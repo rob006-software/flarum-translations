@@ -12,7 +12,7 @@
             "modal_resetviews": {
                 "title": "Zresetuj liczbę wyświetleń dyskusji",
                 "submit_button": "Tak, usuń wszystkie",
-                "label": "{count, plural, one {Czy na pewno chcesz usunąć {count} wyświetlenie tej dyskusji?} few {Czy na pewno chcesz usunąć {count} wyświetlenia tej dyskusji?} other {Czy na pewno chcesz usunąć {count} wyświetleń tej dyskusji?}}"
+                "label": "{count, plural, one {Czy na pewno chcesz usunąć {count} wyświetlenie tej dyskusji?} few {Czy na pewno chcesz usunąć {count} wyświetlenia tej dyskusji?} many {Czy na pewno chcesz usunąć {count} wyświetleń tej dyskusji?} other {Czy na pewno chcesz usunąć {count} wyświetlenia tej dyskusji?}}"
             },
             "discussion_controls": {
                 "resetviews_button": "Zresetuj wyświetlenia"
@@ -32,7 +32,7 @@
             "permissions": {
                 "reset_views_label": "Resetowanie liczby wyświetleń",
                 "view_number_label": "Dostęp do liczby wyświetleń",
-                "view_list_label": ""
+                "view_list_label": "Dostęp do list wyświetleń dyskusji (pasek boczny i stopka)"
             },
             "settings": {
                 "title": "Ustawienia liczby wyświetleń dyskusji",
@@ -40,7 +40,7 @@
                 "track_unique_text": "Zliczaj tylko pierwsze wyświetlenie dla danego adresu IP",
                 "track_guests_label": "Zliczaj wyświetlenia gości",
                 "abbr_numbers_label": "Skróć liczbę wyświetleń („1k” zamiast „1000”)",
-                "abbr_numbers_text": "Jeśli włączone, duże liczby zostaną skrócone (np. 1000 = 1K)",
+                "abbr_numbers_text": "Po włączeniu tej opcji duże liczby zostaną skrócone (np. 1000 = 1K)",
                 "show_filter_label": "Włącz sortowanie dyskusji na podstawie liczby wyświetleń",
                 "max_viewcount_label": "Liczba ostatnio oglądających wyświetlanych na liście",
                 "max_viewcount_text": "Ustaw liczbę wyświetlanych użytkowników na liście (dotyczy zarówno listy na pasku bocznym, jak i w stopce)",

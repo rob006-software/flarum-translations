@@ -98,46 +98,46 @@
                 },
                 "egg_play": {
                     "1": "Das Ei wackelt fröhlich hin und her. Danke, {member}!",
-                    "2": "",
-                    "3": "",
-                    "4": ""
+                    "2": "Tipp tipp! Etwas tippt zurück, {member}.",
+                    "3": "Das Ei rollt vor und zurück. Spassig, {member}!",
+                    "4": "Ein kleines Spaßknäuel für dich, {member}."
                 }
             },
             "already": {
-                "feed": "",
-                "play": ""
+                "feed": "Du hast {pet} heute bereits gefüttert. Schau morgen noch einmal vorbei!",
+                "play": "Du hast heute bereits mit {pet} gespielt. Schau morgen noch einmal vorbei!"
             },
             "evolved": {
-                "baby": "",
-                "adult": "",
-                "special": ""
+                "baby": "Knack! {pet} ist geschlüpft, und du warst dabei, {member}!",
+                "adult": "Schau dir das an! {pet} ist groß geworden – dank dir und allen anderen, {member}!",
+                "special": "Wow! {pet} hat seine Spezialform erreicht! Das hast du geschafft, {member}!"
             },
             "grow": {
                 "to_baby": "Bis es schlüpft",
                 "to_adult": "Bis es aufwächst",
                 "to_special": "Bis zur Spezialform",
-                "complete": "",
-                "count": "",
-                "aria": ""
+                "complete": "{pet} ist ausgewachsen",
+                "count": "{done} / {need}",
+                "aria": "Wie nah {pet} an der nächsten Stufe ist"
             },
             "carers": {
-                "today": "",
-                "none": ""
+                "today": "{count, plural, one {# Betreuer heute} other {# Betreuer heute}}",
+                "none": "Heute hat noch niemand {pet} besucht."
             },
             "banner": {
-                "baby": "",
-                "adult": "",
-                "special": "",
+                "baby": "{pet} ist heute geschlüpft! Komm vorbei und sag Hallo.",
+                "adult": "{pet} ist heute gewachsen – vielen Dank an alle, die sich um es gekümmert haben.",
+                "special": "{pet} hat heute seine Spezialform erreicht. Was für eine Community!",
                 "milestone": "Wir haben gerade die Marke von {count} Beiträgen überschritten, und {pet} jubelt!",
                 "visit": "{pet} besuchen",
                 "dismiss": "Verwerfen"
             },
             "error": {
-                "feed": "",
-                "play": "",
-                "not_allowed": "",
-                "offline": "",
-                "dismiss": ""
+                "feed": "{pet} konnte gerade nicht gefüttert werden. Versuche es in einem Moment erneut.",
+                "play": "{pet} konnte gerade nicht spielen. Versuche es in einem Moment erneut.",
+                "not_allowed": "Du kannst {pet} gerade weder füttern noch mit ihm spielen.",
+                "offline": "Du scheinst gerade offline zu sein, daher hat {pet} das nicht mitbekommen. Versuche es noch einmal, sobald du wieder online bist.",
+                "dismiss": "Verwerfen"
             },
             "corner": {
                 "open": "Öffne {pet}, das Forum-Haustier",
@@ -152,21 +152,21 @@
                 "name_help": "Bis zu 40 Zeichen.",
                 "species": "Tierart",
                 "skin": "Hautton",
-                "look_help": "",
+                "look_help": "Änderungen werden im Forum angezeigt, sobald du sie speicherst. Das hochgeladene Bild (unten) ersetzt das standardmäßige Bild, sobald das Ei geschlüpft ist.",
                 "growth": "Wie viel Pflege es zur Weiterentwicklung benötigt",
                 "growth_hatch": "Zum Schlüpfen",
                 "growth_grow": "Zum Aufwachsen",
                 "growth_special": "Spezialform",
-                "growth_help": "",
+                "growth_help": "Jede Fütterung und jedes Spiel zählt als eine Pflegeaktion. Jedes Mitglied kann einmal am Tag füttern und spielen.",
                 "growth_invalid": "Verwende drei aufeinanderfolgende ganze Zahlen, beginnend mit 1. Bis dahin werden die Standardwerte (15, 75, 300) verwendet.",
                 "reset": "Mit einem neuen Ei von Vorne starten",
                 "reset_confirm": "Von vorne anfangen? Das Haustier wird wieder in ein Ei zurückverwandelt und die heutige Pflege wird gelöscht. Frühere Pflegemaßnahmen bleiben im Verlauf des Mitglieds erhalten.",
                 "reset_done": "Ein neues Ei liegt im Nest.",
                 "timezone": "Zeitzone für den Haustiertag",
-                "timezone_help": "",
-                "sidebar": "",
-                "corner": "",
-                "corner_help": "",
+                "timezone_help": "Wann „heute“ in Bezug auf Fütterung und Spielzeit beginnt und endet, als Zeitzonenname wie z. B. „America/New_York“ oder „Europe/Berlin“. Bei unbekannten Namen wird UTC verwendet.",
+                "sidebar": "Haustierkarte in der Seitenleiste anzeigen",
+                "corner": "Kleines Haustier in der Ecke anzeigen, solange die Karte in der Seitenleiste nicht angezeigt wird",
+                "corner_help": "Auf Mobilgeräten, auf Seiten ohne Seitenleiste und bei Designs, bei denen die Seitenleiste ausgeblendet ist, erscheint in der unteren linken Ecke ein kleines Tierchen, das seine Karte öffnet.",
                 "nav": "Link zur Haustierseite in der Seitenleiste",
                 "art": "Deine eigenen Zeichnungen",
                 "art_help": "Lade ein Bild für eine beliebige Stimmung hoch (PNG, GIF, WebP oder JPEG, bis zu 2 MB, am besten quadratisch). Es ersetzt das integrierte Haustier in dieser Stimmung ab dem Babyalter; das Ei bleibt so, wie es gezeichnet wurde. Die Uploads werden sofort wirksam.",
@@ -175,10 +175,10 @@
                 "art_remove": "Entfernen"
             },
             "errors": {
-                "forum_pet_upload_too_big": "",
-                "forum_pet_upload_not_image": "",
-                "forum_pet_upload_failed": "",
-                "forum_pet_remove_failed": ""
+                "forum_pet_upload_too_big": "Das Bild ist größer als 2 MB. Versuche es mit einem kleineren.",
+                "forum_pet_upload_not_image": "Diese Datei ist kein PNG-, GIF-, WebP- oder JPEG-Bild mit einer Breite zwischen 16 und 4096 Pixel. SVG-Dateien werden nicht akzeptiert.",
+                "forum_pet_upload_failed": "Das Bild konnte nicht hochgeladen werden. Erneut versuchen.",
+                "forum_pet_remove_failed": "Das Bild konnte nicht entfernt werden. Erneut versuchen."
             },
             "species": {
                 "dumpling": "Dumpling",
@@ -211,8 +211,8 @@
         },
         "lib": {
             "gdpr": {
-                "export": "",
-                "delete": ""
+                "export": "Die Tage, an denen du das Forum-Haustier gefüttert oder mit ihm gespielt hast.",
+                "delete": "Entfernt die Tage, an denen du das Forum-Haustier gefüttert oder mit ihm gespielt hast."
             }
         }
     }

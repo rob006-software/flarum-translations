@@ -3,15 +3,15 @@
         "admin": {
             "settings": {
                 "section_main": "Seaded",
-                "section_pagination": "",
+                "section_pagination": "Lehekülgedeks jagamine",
                 "enable_readmore": "Loe lisa eelvaade profiili lehel",
-                "enable_readmore_help": "",
-                "enable_pagination": "Lehekülgedeks jagmine vestluse sees",
-                "enable_pagination_help": "",
+                "enable_readmore_help": "Peidab profiili lehelt pikad postitused ja lisab nupud nende laiendamiseks",
+                "enable_pagination": "Lisa navigeerimine kerimisriba alla",
+                "enable_pagination_help": "Vestluse kerimisriba on nähtav ja lisab selle alla lehekülje valiku",
                 "enable_counter": "Redaktoris kasutatud märkide arvu näitamine",
-                "enable_counter_help": "",
-                "enable_discussion_pager": "",
-                "enable_discussion_pager_help": ""
+                "enable_counter_help": "Lisab vestluse tekstiakna üles paremale nurka märkide loenduri",
+                "enable_discussion_pager": "Kerimisriba asemel näidatakse lehekülgedeks jagamist",
+                "enable_discussion_pager_help": "Eemaldab vestluse kerimisriba, lisab lehe algusesse ja lõppu lehekülgedeks jagamise valiku ning lülitab automaatse kerimise välja"
             }
         },
         "forum": {
@@ -20,13 +20,13 @@
                 "label": "Kirjamärke"
             },
             "pager": {
-                "first": "",
-                "prev": "",
-                "next": "",
-                "last": "",
-                "page": "",
-                "go": "",
-                "input_label": ""
+                "first": "Tagasi algusesse",
+                "prev": "Eelmine leht",
+                "next": "Järgmine leht",
+                "last": "Mine viimasele lehele",
+                "page": "Leht",
+                "go": "Mine",
+                "input_label": "Mine lehele"
             }
         }
     }

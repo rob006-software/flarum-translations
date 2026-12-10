@@ -1,6 +1,10 @@
 {
     "fof-anti-spam": {
         "admin": {
+            "ai": {
+                "feature_label": "",
+                "feature_description": ""
+            },
             "permissions": {
                 "spamblock_users_label": "Отмечать пользователя как спамера"
             },
@@ -10,10 +14,8 @@
                 "content_filter": "Фильтр контента",
                 "spammer_actions": "Действия спамеров"
             },
-            "unsaved_changes": "У вас есть несохраненные изменения на этой вкладке. Уйти без сохранения?",
             "settings": {
                 "sign_ups": {
-                    "heading": "Проверки регистрации",
                     "introduction": "Этот форум самостоятельно проверяет каждую регистрацию, не передавая данные сторонним сервисам. Для проверки на соответствие требованиям StopForumSpam есть отдельная вкладка.",
                     "honeypot_heading": "Ловушка",
                     "honeypot_label": "Ловить ботов, заполняющих формы",
@@ -24,7 +26,11 @@
                     "honeypot_strict_help": "Также отклоняет гостевые регистрации, отправленные без заполнения формы, как это делают скрипты, отправляющие данные непосредственно в API. Оставьте этот параметр отключенным, если приложение, мост SSO или другой инструмент создают учетные записи через API.",
                     "throttle_heading": "Ограничение скорости",
                     "registration_throttle_label": "Секунды между регистрациями с одного адреса",
-                    "registration_throttle_help": "Flarum ограничивает частоту публикаций, но не количество создаваемых аккаунтов. 0 отключает эту функцию. Имейте в виду, что офисы, школы и мобильные сети используют один адрес для множества пользователей."
+                    "registration_throttle_help": "Flarum ограничивает частоту публикаций, но не количество создаваемых аккаунтов. 0 отключает эту функцию. Имейте в виду, что офисы, школы и мобильные сети используют один адрес для множества пользователей.",
+                    "retention_heading": "",
+                    "retention_label": "",
+                    "retention_help": "",
+                    "heading": "Проверки регистрации"
                 },
                 "content-filter": {
                     "heading": "Фильтр контента",
@@ -38,6 +44,10 @@
                     "monitor_post_count_help": "Анализировать контент только от пользователей, у которых меньше указанного количества сообщений. Установите 0, чтобы отключить проверку.",
                     "monitor_hours_old_label": "Отслеживать пользователей не старше указанного количества часов",
                     "monitor_hours_old_help": "Анализировать контент только от пользователей, чьи аккаунты моложе указанного количества часов. Установите 0, чтобы отключить проверку.",
+                    "monitor_dormant_days_label": "",
+                    "monitor_dormant_days_help": "",
+                    "monitor_after_password_change_label": "",
+                    "monitor_after_password_change_help": "",
                     "held_email_domains_heading": "",
                     "held_email_domains_label": "",
                     "held_email_domains_help": "",
@@ -45,10 +55,29 @@
                     "detectors_heading": "Методы обнаружения",
                     "detect_phones_label": "Обнаруживать номера телефонов",
                     "detect_phones_help": "Помечать контент, который содержит номера телефонов в международном формате.",
+                    "detect_local_phones_label": "",
+                    "detect_local_phones_help": "",
                     "detect_emails_label": "Обнаруживать адреса электронной почты",
                     "detect_emails_help": "Помечать контент, который содержит адреса электронной почты.",
                     "detect_urls_label": "Обнаруживать URL",
                     "detect_urls_help": "Помечать контент, который содержит ссылки, не входящие в список разрешённых.",
+                    "detect_repeats_label": "",
+                    "detect_repeats_help": "",
+                    "hold_after_catch_label": "",
+                    "hold_after_catch_help": "",
+                    "posting_rate_heading": "",
+                    "burst_post_count_label": "",
+                    "burst_post_count_help": "",
+                    "burst_minutes_label": "",
+                    "ai_heading": "",
+                    "ai_introduction": "",
+                    "ai_score_label": "",
+                    "ai_score_help": "",
+                    "ai_hide_confidence_label": "",
+                    "ai_hide_confidence_help": "",
+                    "ai_hold_label": "",
+                    "ai_hold_help": "",
+                    "ai_summary": "",
                     "thresholds_heading": "Пороги оценки спама",
                     "flag_threshold_label": "Порог определения спама (0–100)",
                     "flag_threshold_help": "Контент с оценкой спама, равной или превышающей это значение, будет помечен для модерации. Требуется расширение flarum/flags.",
@@ -142,7 +171,13 @@
                 "vs_last_week": "По сравнению с предыдущими семью днями",
                 "top_reason": "Чаще всего: {reason} ({count, plural, one {# блокировка} few {# блокировки} many {# блокировок} other {# блокировки}})",
                 "view_all": "Посмотреть все заблокированные регистрации",
-                "failed": "Не удалось загрузить статистику спама."
+                "failed": "Не удалось загрузить статистику спама.",
+                "posts_caught": "",
+                "caught_by_rules": "",
+                "caught_by_ai": "",
+                "caught_by_members": "",
+                "overturned": "",
+                "ai_judged_clean": ""
             },
             "blocked_registrations": {
                 "button": "Заблокированные регистрации",
@@ -158,6 +193,7 @@
                 "sfs-data": "Данные StopForumSpam",
                 "reasons": "Записанные причины блокировки",
                 "delete_entry": "Удалить запись",
+                "delete_confirmation": "",
                 "total": "{count, plural, one {# заблокированная регистрация} few {# заблокированные регистрации} many {# заблокированных регистраций} other {# заблокированных регистраций}}",
                 "filters": {
                     "placeholder": "Искать или фильтровать с помощью ключ:значение",
@@ -216,7 +252,8 @@
                     "copied": "Скопировано в буфер обмена.",
                     "copy_failed": "Не удалось скопировать в буфер обмена."
                 }
-            }
+            },
+            "unsaved_changes": "У вас есть несохраненные изменения на этой вкладке. Уйти без сохранения?"
         },
         "forum": {
             "sign_up": {
@@ -224,7 +261,8 @@
             },
             "post": {
                 "flagged_as_spam_text": "Автоматическое обнаружение спама — оценка {score}",
-                "held_email_domain_text": ""
+                "held_email_domain_text": "",
+                "ai_check_text": ""
             },
             "message": {
                 "profile": {

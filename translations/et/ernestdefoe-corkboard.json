@@ -2,15 +2,15 @@
     "ernestdefoe-corkboard": {
         "lib": {
             "template": {
-                "simple": "",
-                "event": "",
-                "content": "",
+                "simple": "Lihtne",
+                "event": "Sündmuse planeerimine",
+                "content": "Sisu kalender",
                 "raid": "",
                 "column": {
                     "todo": "",
                     "doing": "",
-                    "done": "",
-                    "ideas": "",
+                    "done": "Valmis",
+                    "ideas": "Ideed",
                     "booked": "",
                     "volunteer": "",
                     "ready": "",
@@ -31,10 +31,14 @@
                 "discussion_footer": ""
             },
             "error": {
+                "busy": "",
+                "assignees": "",
                 "min_posts": "",
                 "template": "",
                 "title": "",
                 "card_title": "",
+                "due": "",
+                "due_shift": "",
                 "column_title": "",
                 "visibility": "",
                 "public": "",
@@ -60,7 +64,8 @@
             },
             "gdpr": {
                 "export": "",
-                "anonymize": ""
+                "anonymize": "",
+                "delete": ""
             },
             "widget": {
                 "mine_title": "",
@@ -98,6 +103,7 @@
             "save": "",
             "cancel": "",
             "deleted_user": "",
+            "hidden_group": "",
             "error": {
                 "gone": ""
             },

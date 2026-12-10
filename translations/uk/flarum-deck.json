@@ -9,6 +9,12 @@
                 "max_columns_label": "Максимальна кількість стовпців на користувача",
                 "poll_interval_help": "Як часто перевіряти нову активність у стовпцях, коли немає з’єднання з Realtime. Установіть 0, щоб вимкнути перевірку; мінімальне значення — 15.",
                 "poll_interval_label": "Інтервал оновлення (секунди)"
+            },
+            "sections": {
+                "columns": {
+                    "description": "Скільки стовпців учасники можуть додати до своєї панелі та як часто вони оновлюються.",
+                    "label": "Стовпці"
+                }
             }
         },
         "forum": {
@@ -30,7 +36,8 @@
                 "pick_a_result_message": "Виберіть значення для поля «{field}» із запропонованих варіантів.",
                 "submit_button": "Додати стовпець",
                 "title": "Додати стовпець",
-                "use_filters_button": "Використати ці фільтри"
+                "use_filters_button": "Використати ці фільтри",
+                "filter_unknown_message": "{count, plural, one {{parts} — непідтримуваний фільтр обговорень.} few {{parts} — непідтримувані фільтри обговорень.} many {{parts} — непідтримувані фільтри обговорень.} other {{parts} — непідтримувані фільтри обговорень.}} Використовуйте фільтри на зразок tag:support або is:unread."
             },
             "column": {
                 "controls_label": "Параметри стовпця «{title}»",
@@ -42,12 +49,13 @@
                 "moved_announcement": "Переміщено на позицію {position} із {count}.",
                 "moved_in_bottom_row_announcement": "Переміщено на позицію {position} із {count} у нижньому ряду.",
                 "moved_in_top_row_announcement": "Переміщено на позицію {position} із {count} у верхньому ряду.",
-                "new_items_button": "{count, plural, one {# нове} other {# нових}}",
+                "new_items_button": "{count, plural, other {Нових: #}}",
                 "open_discussion_button": "Відкрити обговорення",
                 "refresh_button": "Оновити",
                 "remove_button": "Видалити стовпець",
                 "reset_width_button": "Скинути ширину",
-                "resize_label": "Змінити розмір стовпця «{title}»"
+                "resize_label": "Змінити розмір стовпця «{title}»",
+                "edit_button": "Редагувати стовпець"
             },
             "column_types": {
                 "all": "Усі обговорення",
@@ -99,6 +107,11 @@
                 "scroll_left_label": "Прокрутити ліворуч",
                 "scroll_right_label": "Прокрутити праворуч",
                 "title": "Deck"
+            },
+            "edit_column": {
+                "name_label": "Назва",
+                "submit_button": "Зберегти",
+                "title": "Редагування стовпця"
             }
         }
     }
