@@ -7,18 +7,18 @@
                     "help": "Estas definições controlam as funcionalidades básicas da extensão Polls."
                 },
                 "discussion_polls": {
-                    "heading": "",
-                    "help": ""
+                    "heading": "Sondagens de Discussão",
+                    "help": "Essas definições controlam as sondagens anexadas a publicações de discussões."
                 },
-                "enable_discussion_polls": "",
-                "enable_discussion_polls_help": "",
+                "enable_discussion_polls": "Ativar sondagens de discussão",
+                "enable_discussion_polls_help": "Quando ativado, os utilizadores podem criar sondagens em publicações de discussões. Desative se quiser usar apenas sondagens globais.",
                 "global_polls": {
                     "heading": "Sondagens globais",
                     "help": "Estas definições controlam a funcionalidade de sondagens globais."
                 },
                 "image": {
                     "heading": "Definições de Imagem",
-                    "help": ""
+                    "help": "Configure os limites de carregamento e as dimensões das imagens. As imagens são convertidas automaticamente para WebP e variantes responsivas são geradas."
                 },
                 "enable_global_polls": "Ativar sondagens globais",
                 "enable_global_polls_help": "As sondagens globais não são referentes a uma publicação específica e podem ser acedidas através de uma página de sondagens dedicada.",
@@ -27,11 +27,11 @@
                 "max_options": "Máximo número de opções por sondagem",
                 "options_color_blend": "Cor do texto com mistura de cores nas opções da sondagem",
                 "options_color_blend_help": "Utilize esta opção para misturar cores e fazer com que as opções da sondagem sejam mais legíveis. Desativar se esta função causar problemas com a aparência do fórum, reduzindo a legibilidade.",
-                "max_image_upload_size": "",
-                "max_image_upload_size_help": "",
-                "image_height": "",
-                "image_width": "",
-                "image_dimensions_help": ""
+                "max_image_upload_size": "Tamanho máximo de carregamento de imagem (KB)",
+                "max_image_upload_size_help": "O tamanho máximo de ficheiro para carregamento de imagens, em kilobytes. As imagens são convertidas automaticamente para WebP e redimensionadas após o carregamento, então o tamanho final armazenado costuma ser bem menor. O predefinição é 10240 KB (10 MB).",
+                "image_height": "Redimensionar altura da imagem (px)",
+                "image_width": "Redimensionar largura da imagem (px)",
+                "image_dimensions_help": "As dimensões base das imagens armazenadas. Variantes HiDPI (@2x, @3x) são geradas automaticamente quando a imagem original é grande o bastante."
             },
             "permissions": {
                 "view_results_without_voting": "Visualizar resultados sem votar",
@@ -63,28 +63,28 @@
                 "start_poll_button": "Iniciar sondagem global",
                 "cannot_start_poll_button": "Não foi possível iniciar a sondagem",
                 "total_votes": "{count, plural, one {# voto foi realizado} other {# votos foram realizados}}",
-                "draft_label": "",
-                "scheduled_label": "",
-                "scheduled_error_tooltip": ""
+                "draft_label": "Rascunho",
+                "scheduled_label": "Agendada para {date}",
+                "scheduled_error_tooltip": "Esta publicação agendada falhou. Abra a sondagem para ver o motivo."
             },
             "poll_controls": {
-                "toggle_dropdown_accessible_label": "",
+                "toggle_dropdown_accessible_label": "Alternar menu de controles da sondagem",
                 "edit_label": "=> core.ref.edit",
                 "delete_label": "=> core.ref.delete",
                 "view_label": "=> core.ref.view",
                 "delete_confirmation": "Tem a certeza que seja apagar esta sondagem?",
                 "delete_success_message": "A sondagem foi apagada com sucesso.",
                 "delete_error_message": "Ocorreu algo enquanto se tentava apagar a sondagem.",
-                "publish_label": "",
-                "publish_success": "",
-                "schedule_publish_label": "",
-                "edit_schedule_publish_label": "",
-                "cancel_schedule_label": "",
-                "cancel_schedule_success": "",
-                "unpublish_label": "",
-                "unpublish_confirmation": "",
-                "unpublish_success": "",
-                "unpublish_error_has_votes": ""
+                "publish_label": "Publicar agora",
+                "publish_success": "Sondagem publicada.",
+                "schedule_publish_label": "Agendar publicação",
+                "edit_schedule_publish_label": "Editar publicação agendada",
+                "cancel_schedule_label": "Cancelar publicação agendada",
+                "cancel_schedule_success": "Publicação agendada cancelada.",
+                "unpublish_label": "Voltar para rascunho",
+                "unpublish_confirmation": "Voltar esta sondagem para rascunho? Ela sairá da vitrine.",
+                "unpublish_success": "Sondagem movida para rascunho.",
+                "unpublish_error_has_votes": "Já não é possível retirar esta sondagem de publicação porque tem votos. Elimine-a."
             },
             "poll_form": {
                 "delete": "Apagar sondagem",
@@ -96,9 +96,9 @@
                     "edit_title": "Editar grupo de sondagens",
                     "save_changes": "=> core.ref.save_changes",
                     "delete": "Apagar grupo de sondagens",
-                    "name_label": "",
-                    "name_required": "",
-                    "error": "",
+                    "name_label": "Nome",
+                    "name_required": "Um grupo de sondagens precisa de um nome.",
+                    "error": "Ocorreu um erro ao guardar o grupo de sondagens, contacte um administrador.",
                     "groups_manager": "Gestor de grupos de sondagens",
                     "view_group": "Visualizar grupo de sondagens",
                     "success": "O grupo de sondagens foi guardado com sucesso."
@@ -129,18 +129,18 @@
                 "empty_text": "Parece que não existem sondagens a decorrer na comunidade.",
                 "load_more_button": "=> core.ref.load_more",
                 "sort_dropdown": {
-                    "newest": "",
-                    "oldest": "",
-                    "most_voted": "",
-                    "least_voted": "",
+                    "newest": "Mais novas",
+                    "oldest": "Mais antigas",
+                    "most_voted": "Mais Votadas",
+                    "least_voted": "Menos Votadas",
                     "sort_dropdown": {
-                        "default": ""
+                        "default": "=> fof-polls.forum.polls_list.sort_dropdown.newest"
                     }
                 },
                 "status_filter": {
-                    "all": "",
-                    "published": "",
-                    "draft": ""
+                    "all": "Todas",
+                    "published": "Publicadas",
+                    "draft": "Rascunhos"
                 }
             },
             "composer_discussion": {
@@ -155,16 +155,16 @@
                 "polls_preview": "Visualizar sondagem",
                 "continue_editing": "Continuar a editar",
                 "success": "A sondagem foi guardada com sucesso.",
-                "submit": "",
-                "save_as_draft": "",
-                "update_draft": "",
-                "draft_saved": "",
-                "publish": "",
-                "schedule_publication": "",
-                "schedule_publication_edit": "",
-                "schedule_datetime_label": "",
-                "schedule_submit": "",
-                "schedule": ""
+                "submit": "Enviar",
+                "save_as_draft": "Guardar como rascunho",
+                "update_draft": "Atualizar rascunho",
+                "draft_saved": "Rascunho guardado",
+                "publish": "Publicar",
+                "schedule_publication": "Agendar publicação",
+                "schedule_publication_edit": "Editar publicação agendada",
+                "schedule_datetime_label": "Publicar em",
+                "schedule_submit": "Agendar",
+                "schedule": "Agendar"
             },
             "modal": {
                 "add_title": "Adicionar sondagem",
@@ -174,12 +174,12 @@
                 "include_question": "É necessário incluir uma pergunta",
                 "max": "Pode ter no máximo {max} respostas",
                 "min": "Tem que incluir no mínimo 2 respostas",
-                "empty_answers": "",
+                "empty_answers": "{count, plural, one {# resposta está vazia — preencha-a ou remova-a.} other {# respostas estão vazias — preencha-as ou remova-as.}}",
                 "no_voters": "Sem votos",
                 "option_placeholder": "Resposta",
                 "image_option_placeholder": "Endereço URL da imagem (opcional)",
                 "options_label": "Respostas",
-                "settings_label": "",
+                "settings_label": "Votação",
                 "public_poll_label": "Permitir aos utilizadores visualizar quem votou",
                 "allow_multiple_votes_label": "Permitir que os utilizadores votem em múltiplas opções",
                 "max_votes_label": "Máximo de votações por utilizador",
@@ -197,17 +197,17 @@
                     "help": "Envie uma imagem para ser exibida junto à sondagem (opcional).",
                     "alt_label": "Texto alternativo da imagem",
                     "alt_help_text": "O texto é necessário quando se deifne uma imagem, sendo exibido caso a imagem não possa ser carregada.",
-                    "url_deprecated": ""
+                    "url_deprecated": "Esta sondagem usa um endereço URL de imagem externa. Endereços URL externos estão obsoletas e serão removidas numa versão futura. Reenvie a imagem utilizando o botão de carregamento."
                 },
                 "poll_option_image": {
                     "label": "Imagem de uma resposta da sondagem",
                     "help": "Envie uma imagem para ser exibida junto da resposta da sondagem (opcional)."
                 },
-                "date_clear": "",
+                "date_clear": "Limpar data final",
                 "tooltip": {
                     "options": {
                         "add-button": "Adicionar resposta",
-                        "remove-button": ""
+                        "remove-button": "Remover Resposta"
                     }
                 }
             },
@@ -245,17 +245,17 @@
         "lib": {
             "browser": {
                 "poll": {
-                    "created": "",
-                    "updated": "",
-                    "deleted": "",
-                    "published": "",
-                    "unpublished": "",
-                    "voted": ""
+                    "created": "Criou a sondagem {title}",
+                    "updated": "Atualizou a sondagem {title}",
+                    "deleted": "Eliminou a sondagem {title}",
+                    "published": "Publicou a sondagem {title}",
+                    "unpublished": "Despublicou a sondagem {title}",
+                    "voted": "Votou na sondagem {title}"
                 },
                 "poll_group": {
-                    "created": "",
-                    "updated": "",
-                    "deleted": ""
+                    "created": "Criou o grupo de sondagens {name}",
+                    "updated": "Atualizou o grupo de sondagens {name}",
+                    "deleted": "Eliminou o grupo de sondagens {name}"
                 }
             }
         }
