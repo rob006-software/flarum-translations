@@ -1025,6 +1025,7 @@ Missing extension? Read [this](https://github.com/rob006-software/flarum-transla
 | [`ernestdefoe-dossier`](https://weblate.rob006.net/projects/flarum2/ernestdefoe-dossier) | [`ernestdefoe/dossier`](https://github.com/ernestdefoe/dossier) |
 | [`ernestdefoe-duskline`](https://weblate.rob006.net/projects/flarum2/ernestdefoe-duskline) | [`ernestdefoe/duskline`](https://github.com/ernestdefoe/duskline) |
 | [`ernestdefoe-earshot`](https://weblate.rob006.net/projects/flarum2/ernestdefoe-earshot) | [`ernestdefoe/earshot`](https://github.com/ernestdefoe/earshot) |
+| [`ernestdefoe-encore`](https://weblate.rob006.net/projects/flarum2/ernestdefoe-encore) | [`ernestdefoe/encore`](https://github.com/ernestdefoe/encore) |
 | [`ernestdefoe-fanfare`](https://weblate.rob006.net/projects/flarum2/ernestdefoe-fanfare) | [`ernestdefoe/fanfare`](https://github.com/ernestdefoe/fanfare) |
 | [`ernestdefoe-federation`](https://weblate.rob006.net/projects/flarum2/ernestdefoe-federation) | [`ernestdefoe/federation`](https://github.com/ernestdefoe/federation) |
 | [`ernestdefoe-festoon`](https://weblate.rob006.net/projects/flarum2/ernestdefoe-festoon) | [`ernestdefoe/festoon`](https://github.com/ernestdefoe/festoon) |
@@ -1079,6 +1080,7 @@ Missing extension? Read [this](https://github.com/rob006-software/flarum-transla
 | [`ernestdefoe-onair`](https://weblate.rob006.net/projects/flarum2/ernestdefoe-onair) | [`ernestdefoe/onair`](https://github.com/ernestdefoe/onair) |
 | [`ernestdefoe-onramp`](https://weblate.rob006.net/projects/flarum2/ernestdefoe-onramp) | [`ernestdefoe/onramp`](https://github.com/ernestdefoe/onramp) |
 | [`ernestdefoe-opensearch`](https://weblate.rob006.net/projects/flarum2/ernestdefoe-opensearch) | [`ernestdefoe/opensearch`](https://github.com/ernestdefoe/opensearch) |
+| [`ernestdefoe-pacer`](https://weblate.rob006.net/projects/flarum2/ernestdefoe-pacer) | [`ernestdefoe/pacer`](https://github.com/ernestdefoe/pacer) |
 | [`ernestdefoe-panels`](https://weblate.rob006.net/projects/flarum2/ernestdefoe-panels) | [`ernestdefoe/panels`](https://github.com/ernestdefoe/panels) |
 | [`ernestdefoe-parley`](https://weblate.rob006.net/projects/flarum2/ernestdefoe-parley) | [`ernestdefoe/parley`](https://github.com/ernestdefoe/parley) |
 | [`ernestdefoe-phrasebook`](https://weblate.rob006.net/projects/flarum2/ernestdefoe-phrasebook) | [`ernestdefoe/phrasebook`](https://github.com/ernestdefoe/phrasebook) |
