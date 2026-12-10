@@ -1,62 +1,62 @@
 {
     "fof-ban-ips": {
         "forum": {
-            "ban_ip_button": "",
-            "unban_ip_button": "",
+            "ban_ip_button": "=> fof-ban-ips.ref.ban_ip_button",
+            "unban_ip_button": "=> fof-ban-ips.ref.unban_ip_button",
             "modal": {
-                "ban_options_only_ip": "",
-                "ban_options_all_ip": "",
-                "ban_ip_no_users": ""
+                "ban_options_only_ip": "Banir apenas o IP atual (<code>{ip}</code>)",
+                "ban_options_all_ip": "Banir todos os Endereços IP usados por <i>{username}</i>",
+                "ban_ip_no_users": "Ninguém mais será banido"
             },
             "user_badge": {
-                "banned_tooltip": ""
+                "banned_tooltip": "Banido por IP"
             },
             "user_controls": {
-                "ban_button": "",
-                "unban_button": ""
+                "ban_button": "=> fof-ban-ips.ref.ban_label",
+                "unban_button": "=> fof-ban-ips.ref.unban_label"
             }
         },
         "admin": {
             "permissions": {
-                "ban_ip_label": "",
-                "view_banned_ip_list_label": ""
+                "ban_ip_label": "=> fof-ban-ips.ref.ban_ip_addresses",
+                "view_banned_ip_list_label": "Ver a lista de endereços IP banidos"
             },
             "page": {
-                "create_button": "",
-                "creator_label": "",
-                "user_label": "",
-                "address_label": "",
-                "reason_label": "",
-                "date_label": ""
+                "create_button": "=> fof-ban-ips.ref.ban_ip_button",
+                "creator_label": "Criado por",
+                "user_label": "Utilizador",
+                "address_label": "=> fof-ban-ips.ref.address_label",
+                "reason_label": "=> fof-ban-ips.ref.reason_label",
+                "date_label": "Data"
             },
             "modal": {
-                "update_title": "",
-                "ban_ip_no_users": ""
+                "update_title": "Atualizar IP Banido",
+                "ban_ip_no_users": "Ninguém será banido"
             },
-            "empty_text": ""
+            "empty_text": "Nenhum IP banido encontrado."
         },
         "error": {
-            "banned_ip_message": "",
-            "no_ips_found_message": ""
+            "banned_ip_message": "Falha na autorização.",
+            "no_ips_found_message": "Nenhum IP encontrado para o utilizador."
         },
         "lib": {
             "modal": {
-                "title": "",
-                "unban_title": "",
-                "address_label": "",
-                "reason_label": "",
-                "check_button": "",
-                "save_button": "",
-                "ban_ip_confirmation": "",
-                "ban_ip_users": "",
-                "unban_ip_confirmation": "",
-                "unban_options_only_ip": "",
-                "unban_options_all_ip": "",
-                "unban_ip_no_users": "",
-                "unban_ip_users": "",
-                "unbanned_ips": "",
-                "ban_button": "",
-                "unban_button": ""
+                "title": "=> fof-ban-ips.ref.ban_ip_addresses",
+                "unban_title": "=> fof-ban-ips.ref.unban_ip_addresses",
+                "address_label": "=> fof-ban-ips.ref.address_label",
+                "reason_label": "=> fof-ban-ips.ref.reason_label",
+                "check_button": "Verificar",
+                "save_button": "Guardar",
+                "ban_ip_confirmation": "Tem a certeza de que pretende bloquear o uso deste endereço IP no fórum? Isso impedirá que utilizadores com este(s) endereço(s) IP entrem e se registem.",
+                "ban_ip_users": "{count, plural, one {O utilizador {users} será banido} other {Os utilizadores {users} serão banidos}}",
+                "unban_ip_confirmation": "Tem a certeza de que pretende anular o banimento de este utilizador e todos os outros utilizadores não banidos por outros Endereços IP?",
+                "unban_options_only_ip": "Anular o banimento de apenas o IP atual (<code>{ip}</code>)",
+                "unban_options_all_ip": "Anular o banimento de todos os Endereços IP usados por <i>{username}</i>",
+                "unban_ip_no_users": "Ninguém mais voltará a ter acesso",
+                "unban_ip_users": "{count, plural, one {O utilizador {users} voltará a ter acesso} other {Os utilizadores {users} voltarão a ter acesso}}",
+                "unbanned_ips": "Bloqueio de endereços IP anulado: <code>{ips}</code>.",
+                "ban_button": "=> fof-ban-ips.ref.ban_label",
+                "unban_button": "=> fof-ban-ips.ref.unban_label"
             },
             "gambits": {
                 "users": {
@@ -67,22 +67,22 @@
             }
         },
         "ref": {
-            "ban_label": "",
-            "ban_ip_addresses": "",
-            "ban_ip_button": "",
-            "unban_label": "",
-            "unban_ip_addresses": "",
-            "unban_ip_button": "",
-            "address_label": "",
-            "reason_label": ""
+            "ban_label": "Banir por IP",
+            "ban_ip_addresses": "Banir IP(s)",
+            "ban_ip_button": "Banir IP",
+            "unban_label": "Anular o banimento de por IP",
+            "unban_ip_addresses": "Anular o banimento de IP(s)",
+            "unban_ip_button": "Anular o banimento de IP",
+            "address_label": "Endereço IP",
+            "reason_label": "Motivo"
         }
     },
     "flarum-gdpr": {
         "lib": {
             "data": {
                 "bannedipdata": {
-                    "export_description": "",
-                    "anonymize_description": ""
+                    "export_description": "Se um registo de banimento de IP estiver associado a um utilizador (ou seja, o utilizador foi banido por IP), o endereço IP do utilizador será incluído na exportação, junto com o motivo do banimento e a data de criação.",
+                    "anonymize_description": "Os endereços IP associados ao utilizador são dissociados, mas continuam bloqueados com o motivo indicado. Certifique-se de que o campo «motivo» não contém dados pessoais identificáveis."
                 }
             }
         }
@@ -91,8 +91,8 @@
         "lib": {
             "browser": {
                 "fof_ban_ips": {
-                    "banned": "",
-                    "unbanned": ""
+                    "banned": "Baniu o IP {ip}",
+                    "unbanned": "Desbaniu o IP {ip}"
                 }
             }
         }
