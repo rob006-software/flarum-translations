@@ -30,7 +30,7 @@
                 "warning_button": "Hoiata kasutajat"
             },
             "user": {
-                "warnings": ""
+                "warnings": "Hoiatused"
             },
             "settings": {
                 "warning_notification_label": "Moderaator hoiatas mind"
@@ -58,9 +58,9 @@
                 "linked_post": "Lingitud postitus"
             },
             "warning_modal": {
-                "confirmation_message": "Sinu hoiatus on salvestatud. Selle nägemiseks värskenda lehekülge.",
+                "confirmation_message": "Sinu hoiatus on salvestatud.",
                 "heading": "Hoiata kasutajat <strong>{username}</strong>",
-                "strikes_heading": "",
+                "strikes_heading": "Kui palju hoiatusi peaks antama?",
                 "public_comment_heading": "",
                 "private_comment_heading": "Miks saab kasutaja <strong>{username}</strong> neid hoiatusi? Need kommentaarid on nähtavad AINULT teistele moderaatoritele.",
                 "submit_button": "Salvesta hoiatus"
@@ -71,10 +71,10 @@
         "lib": {
             "browser": {
                 "warning": {
-                    "created": "",
-                    "hidden": "",
-                    "restored": "",
-                    "deleted": ""
+                    "created": "Hoiatati kasutajat {username}",
+                    "hidden": "Kasutaja {username} hoiatus on eemaldatud",
+                    "restored": "Kasutaja {username} hoiatus taastati",
+                    "deleted": "Kasutaja {username} hoiatus on jäädavalt kustutatud"
                 }
             }
         }
