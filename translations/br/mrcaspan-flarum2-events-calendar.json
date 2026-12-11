@@ -98,7 +98,12 @@
                     "note": "",
                     "note_prompt": "",
                     "remove": "",
-                    "remove_confirm": ""
+                    "remove_confirm": "",
+                    "remind": "",
+                    "remind_confirm": "",
+                    "remind_title": "",
+                    "remind_send": "",
+                    "remind_sent": ""
                 }
             },
             "schedule_next": {
@@ -124,7 +129,8 @@
                 "approved_seat": "",
                 "approved_waitlist": "",
                 "expired": "",
-                "expired_host": ""
+                "expired_host": "",
+                "reminder": ""
             }
         },
         "email": {
@@ -171,10 +177,17 @@
             "expired_host": {
                 "subject": "",
                 "body": ""
+            },
+            "reminder": {
+                "subject": "",
+                "body": ""
             }
         },
         "api": {
             "waitlist_off": "",
+            "nobody_to_remind": "",
+            "event_started": "",
+            "reminders_off": "",
             "full_no_waitlist": "",
             "date_required": "",
             "no_list": "",
@@ -203,6 +216,8 @@
                 "go_placeholder": "",
                 "waitlist_enabled": "",
                 "waitlist_enabled_help": "",
+                "reminders_enabled": "",
+                "reminders_enabled_help": "",
                 "require_date": "",
                 "require_date_help": "",
                 "who_help": "",

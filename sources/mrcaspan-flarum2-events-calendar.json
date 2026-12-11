@@ -98,7 +98,12 @@
                     "note": "Edit note",
                     "note_prompt": "Note shown after the name (e.g. real first name):",
                     "remove": "Remove",
-                    "remove_confirm": "Remove {name} from this {event}?"
+                    "remove_confirm": "Remove {name} from this {event}?",
+                    "remind": "Email a reminder to everyone who hasn't confirmed",
+                    "remind_confirm": "{count, plural, one {Email a reminder to the # {attendee} who hasn't confirmed yet?} other {Email a reminder to the # {attendees} who haven't confirmed yet?}}",
+                    "remind_title": "Send a reminder",
+                    "remind_send": "Send reminder",
+                    "remind_sent": "{count, plural, one {Reminder sent to # {attendee}.} other {Reminder sent to # {attendees}.}}"
                 }
             },
             "schedule_next": {
@@ -124,7 +129,8 @@
                 "approved_seat": "{username} approved your request to join the {event}",
                 "approved_waitlist": "{username} put you on the wait list for the {event}",
                 "expired": "Your {spot} offer expired",
-                "expired_host": "{username} didn't take the offered {spot} in time"
+                "expired_host": "{username} didn't take the offered {spot} in time",
+                "reminder": "Reminder: {username} is waiting to hear if you're coming to their {event}"
             }
         },
         "email": {
@@ -171,10 +177,17 @@
             "expired_host": {
                 "subject": "[{Event}] {actor} didn't take the {spot} in {title}",
                 "body": "{actor} didn't reply to the {spot} offer for **{title}** in time. The {spot} is open again.\n\n{url}"
+            },
+            "reminder": {
+                "subject": "[{Event}] Reminder: please confirm your {spot} for {title}",
+                "body": "{actor} is still waiting to hear if you're coming to **{title}**. Please confirm your {spot}, or let them know you can't make it, so they can plan:\n\n{url}"
             }
         },
         "api": {
             "waitlist_off": "This {event} has no wait list.",
+            "nobody_to_remind": "Everyone with a {spot} has already confirmed.",
+            "event_started": "This {event} has already started.",
+            "reminders_off": "Reminders are turned off on this forum.",
             "full_no_waitlist": "This {event} is full and has no wait list.",
             "date_required": "Every {event} needs a date and time. Fill in \"When?\" to continue.",
             "no_list": "This {event} has no {attendees} list.",
@@ -203,6 +216,8 @@
                 "go_placeholder": "It's on! See you there.",
                 "waitlist_enabled": "Allow wait lists",
                 "waitlist_enabled_help": "When this is on, each event's attendee list can have a wait list for when it's full, and hosts can still turn it off for their own event. When it's off, no event has a wait list. Once every spot is taken nobody else can join, and the wait list options are hidden. People already on a wait list stay listed until the host moves or removes them.",
+                "reminders_enabled": "Let hosts email reminders",
+                "reminders_enabled_help": "When this is on, hosts get an envelope button on their attendee list that emails a reminder to everyone who hasn't confirmed yet. Turn it off to hide the button.",
                 "require_date": "Every event must have a date and time",
                 "require_date_help": "When this is on, a new discussion in the events tag can't be posted until \"When?\" is filled in, and an event's date can be changed but not removed. Discussions that already exist without a date aren't changed.",
                 "who_help": "Who can post events: anyone who can start a discussion in the events tag can post an event. To limit it to certain groups, go to <a>Permissions</a>, restrict the events tag, and choose who can \"Start discussions\" in it. Viewing and replying work the same way, through the tag's own permissions.",

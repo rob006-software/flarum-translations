@@ -11,10 +11,17 @@
         "forum": {
             "discussion_list": {
                 "read_time_label": "{count, plural, one {# min read} other {# min read}}",
-                "read_time_a11y_label": "{count, plural, one {Estimated reading time: # minute} other {Estimated reading time: # minutes}}"
+                "read_time_hours_label": "{hours} hr read",
+                "read_time_hours_minutes_label": "{hours} hr {minutes} min read",
+                "read_time_days_label": "{days, plural, one {# day} other {# days}} read",
+                "read_time_days_hours_label": "{days, plural, one {# day} other {# days}} {hours} hr read"
             },
             "hero": {
-                "read_time_label": "{count, plural, one {# minute read} other {# minutes read}}"
+                "read_time_label": "{count, plural, one {# minute read} other {# minutes read}}",
+                "read_time_hours_label": "{hours, plural, one {# hour} other {# hours}} read",
+                "read_time_hours_minutes_label": "{hours, plural, one {# hour} other {# hours}} {minutes, plural, one {# minute} other {# minutes}} read",
+                "read_time_days_label": "{days, plural, one {# day} other {# days}} read",
+                "read_time_days_hours_label": "{days, plural, one {# day} other {# days}} {hours, plural, one {# hour} other {# hours}} read"
             }
         }
     }

@@ -11,10 +11,18 @@
         "forum": {
             "discussion_list": {
                 "read_time_label": "{count, plural, one {# хв читання} other {# хв читання}}",
+                "read_time_hours_label": "",
+                "read_time_hours_minutes_label": "",
+                "read_time_days_label": "",
+                "read_time_days_hours_label": "",
                 "read_time_a11y_label": "{count, plural, one {Орієнтовний час читання: # хвилина} few {Орієнтовний час читання: # хвилини} many {Орієнтовний час читання: # хвилин} other {Орієнтовний час читання: # хвилини}}"
             },
             "hero": {
-                "read_time_label": "{count, plural, one {# хвилина читання} few {# хвилини читання} many {# хвилин читання} other {# хвилини читання}}"
+                "read_time_label": "{count, plural, one {# хвилина читання} few {# хвилини читання} many {# хвилин читання} other {# хвилини читання}}",
+                "read_time_hours_label": "",
+                "read_time_hours_minutes_label": "",
+                "read_time_days_label": "",
+                "read_time_days_hours_label": ""
             }
         }
     }
