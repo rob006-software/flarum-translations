@@ -75,15 +75,15 @@
                 }
             },
             "settings": {
-                "heading": "",
+                "heading": "Seaded",
                 "search": "Otsi võtmeid",
                 "total_doorkeys": "Võtmeid kokku: {count}",
                 "create_doorkey_button": "Loo kutse kood",
                 "optional_usage": "Tee kutse kood liitumisel valikuliseks",
-                "optional_usage_help": ""
+                "optional_usage_help": "Kui see on sisse lülitatud, siis saavad külastajad registreeruda ilma kutse koodi sisestamata."
             },
             "list": {
-                "heading": "",
+                "heading": "Kutsete koodid",
                 "columns": {
                     "id": "ID",
                     "key": "=> fof-doorman.admin.ref.fields.key.label",
@@ -106,15 +106,15 @@
                     "no_created_by": "Tundmatu kasutaja"
                 },
                 "actions": {
-                    "notify": "",
-                    "edit": "",
-                    "delete": ""
+                    "notify": "Saada see kutse kood E-postiga",
+                    "edit": "Saada kutse kood",
+                    "delete": "Kustuta kutse kood"
                 },
                 "pagination": {
                     "first_page_button": "=> core.lib.pagination.first_button",
                     "back_button": "=> core.lib.pagination.back_button",
                     "page_counter": "=> core.lib.pagination.page_counter",
-                    "go_to_page_textbox_a11y_label": "",
+                    "go_to_page_textbox_a11y_label": "=> core.lib.pagination.go_to_page_textbox_a11y_label",
                     "next_button": "=> core.lib.pagination.next_button",
                     "last_page_button": "=> core.lib.pagination.last_button"
                 }
@@ -130,7 +130,7 @@
         },
         "email": {
             "subject": "Kutsu liituma",
-            "body": ""
+            "body": "Sind on kutsutud liituma foorumiga {forum}.\n\nKui oled valmis oma kontot looma, siis lihtsalt kliki allolevale lingile ja sisesta liitumisel allolev kood:\n\nLink: {url}\nKutse kood: {code}\n\nKui tundub, et see kiri pole sulle mõeldud, siis lihtsalt ignoreeri seda.\n"
         }
     }
 }
