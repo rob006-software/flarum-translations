@@ -4,18 +4,18 @@
             "widget": "Kus me oleme",
             "permissions": {
                 "view": "Vaata liikmete kaarti",
-                "list": "",
+                "list": "Nähtav liikmete kaardil",
                 "travel": "",
                 "meetup": ""
             },
             "settings": {
                 "nav": "",
                 "profile": "",
-                "distance_units": "",
+                "distance_units": "Näita vahemaid kasutades",
                 "distance_units_help": "",
                 "distance_units_auto": "",
-                "distance_units_km": "",
-                "distance_units_mi": "",
+                "distance_units_km": "Kilomeetrid",
+                "distance_units_mi": "Miilid",
                 "jitter": "",
                 "jitter_help": "",
                 "trip_radius_km": "",
@@ -25,9 +25,9 @@
                 "allow_indexing": "",
                 "allow_indexing_help": "",
                 "meetup_tag": "",
-                "meetup_tag_none": "",
+                "meetup_tag_none": "Vali silt",
                 "meetup_tag_help": "",
-                "style_url": "",
+                "style_url": "Kaardi stiili aadress",
                 "style_url_help": "",
                 "style_dark_url": "",
                 "style_dark_url_help": "",
@@ -44,17 +44,17 @@
             }
         },
         "forum": {
-            "nav": "",
+            "nav": "Liikmete kaart",
             "page": {
-                "title": "",
+                "title": "Liikmete kaart",
                 "intro": "",
-                "map_label": "",
+                "map_label": "Liikmete kaart",
                 "guest": "",
                 "no_permission": "",
-                "add_me": "",
-                "change": "",
-                "remove": "",
-                "you_are": "",
+                "add_me": "Lisa mind kaardile",
+                "change": "Muuda minu asukohta",
+                "remove": "Eemalda mind kaardilt",
+                "you_are": "Sind näidatakse {label}.",
                 "not_listed": "",
                 "empty": "",
                 "load_error": "",
@@ -64,17 +64,17 @@
                 "members": ""
             },
             "pin": {
-                "member": "",
+                "member": "{name}, {place}",
                 "cluster": "",
                 "trip": "",
                 "meetup": ""
             },
             "card": {
-                "label": "",
-                "close": "",
-                "online": "",
+                "label": "Üksikasjad",
+                "close": "Sulge",
+                "online": "Praegu veebis",
                 "local_time": "",
-                "profile": ""
+                "profile": "Vaata profiili"
             },
             "stats": {
                 "members": "",
@@ -85,87 +85,87 @@
             },
             "search": {
                 "label": "",
-                "placeholder": "",
-                "button": "",
-                "none": ""
+                "placeholder": "Leia koht",
+                "button": "Otsi",
+                "none": "Ühtegi kohta ei leitud."
             },
             "filters": {
-                "label": "",
-                "online": "",
-                "following": "",
-                "group": "",
-                "any_group": "",
-                "travelers": "",
-                "meetups": ""
+                "label": "Näita",
+                "online": "Praegu veebis",
+                "following": "Inimesed, keda ma jälgin",
+                "group": "Grupp",
+                "any_group": "Kõik",
+                "travelers": "Reisijad",
+                "meetups": "Kohtumised"
             },
             "view": {
-                "label": "",
-                "map": "",
-                "list": ""
+                "label": "Vaata",
+                "map": "Kaart",
+                "list": "Nimekiri"
             },
             "list": {
-                "elsewhere": ""
+                "elsewhere": "Kuskil"
             },
             "near": {
-                "heading": "",
-                "add_prompt": "",
-                "none": "",
-                "same_area": "",
-                "km": "",
-                "mi": "",
-                "show": ""
+                "heading": "Sinu lähedal",
+                "add_prompt": "Lisa end kaardile, et näha, kes elavad sinu lähedal.",
+                "none": "Kedagi teist pole veel kaardil.",
+                "same_area": "Sinu piirkonnas",
+                "km": "umbes {count} km",
+                "mi": "umbes {count} miili",
+                "show": "Näita {name} kaardil"
             },
             "trip": {
-                "button": "",
-                "title": "",
+                "button": "Reisin",
+                "title": "Reisin",
                 "help": "",
-                "where": "",
-                "from": "",
-                "to": "",
-                "save": "",
+                "where": "Kuhu sa lähed?",
+                "from": "Kust",
+                "to": "Kuhu",
+                "save": "Lisa reisipunkt",
                 "saved": "",
-                "mine": "",
-                "visiting": "",
-                "remove": ""
+                "mine": "Sinu reisid",
+                "visiting": "Külastus: {place}, {dates}",
+                "remove": "Eemalda"
             },
             "meetup": {
-                "button": "",
-                "title": "",
-                "name": "",
-                "name_placeholder": "",
-                "where": "",
-                "when": "",
-                "when_help": "",
-                "details": "",
+                "button": "Planeeri kohtumist",
+                "title": "Planeeri kohtumist",
+                "name": "Mis see on?",
+                "name_placeholder": "Näiteks: Tallinnas kohvikus",
+                "where": "Kus?",
+                "when": "Millal?",
+                "when_help": "Sihtkoha kohalik aeg.",
+                "details": "Üksikasjad",
                 "details_placeholder": "",
-                "save": "",
+                "save": "Planeeri",
                 "saved": "",
-                "heading": "",
-                "open": ""
+                "heading": "Tulevased kokkusaamised",
+                "open": "Ava vestlus"
             },
             "location": {
-                "title": "",
-                "search_label": "",
-                "search_placeholder": "",
-                "search": "",
+                "title": "Sinu koht kaardil",
+                "search_label": "Otsi oma linna, piirkonda või riiki",
+                "search_placeholder": "Näiteks: Pärnumaa",
+                "search": "Otsi",
                 "no_results": "",
                 "or_pin": "",
                 "pin_help": "",
                 "pin_failed": "",
                 "precision_label": "",
                 "precision": {
-                    "city": "",
-                    "region": "",
-                    "country": ""
+                    "city": "Linn",
+                    "region": "Piirkond",
+                    "country": "Ainult riik"
                 },
                 "preview": "",
                 "preview_loading": "",
-                "who_label": "",
+                "who_label": "Kes seda näevad?",
                 "profile": "",
                 "members_only": "",
-                "save": "",
-                "saved": "",
-                "removed": "",
+                "save": "Salvesta",
+                "saved": "Sinu koht kaardil on salvestatud.",
+                "removed": "Oled kaardilt eemaldatud.",
                 "pick_first": "",
                 "finer": ""
             },
@@ -187,22 +187,22 @@
                 "preference": ""
             },
             "settings": {
-                "heading": "",
+                "heading": "Liikmete kaart",
                 "none": "",
-                "shown_as": "",
+                "shown_as": "Sind näidatakse kui {label}.",
                 "members_only": ""
             },
             "profile": {
                 "mini_label": ""
             },
             "widget": {
-                "title": "",
+                "title": "Kus me oleme",
                 "line": "",
-                "open": ""
+                "open": "Ava liikmete kaart"
             }
         },
         "lib": {
-            "meetup_on_map": "",
+            "meetup_on_map": "Vaata seda liikmete kaardil",
             "gdpr": {
                 "export": "",
                 "delete": ""
