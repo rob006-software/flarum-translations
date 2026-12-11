@@ -2,8 +2,8 @@
     "fof-mailing": {
         "admin": {
             "permissions": {
-                "mail_individual": "",
-                "mail_all": ""
+                "mail_individual": "Saada kirju üksikutele kasutajatele",
+                "mail_all": "Saada kirju kasutajagruppidele või kõigile kasutajatele"
             }
         },
         "forum": {
@@ -12,32 +12,32 @@
                 "mail_all": "Saada e-post"
             },
             "modal_mail": {
-                "title_text": "",
-                "recipients_label": "",
-                "recipients_placeholder": "",
+                "title_text": "Koosta kiri",
+                "recipients_label": "Saajad",
+                "recipients_placeholder": "Lisa rohkem saajaid...",
                 "subject_label": "Teema",
                 "default_subject": "=> fof-mailing.ref.default_subject",
-                "message_label": "",
-                "submit_button": ""
+                "message_label": "Sõnum",
+                "submit_button": "Saada"
             },
             "modal_sent": {
-                "title_text": "",
-                "on_its_way": ""
+                "title_text": "Kiri on saadetud!",
+                "on_its_way": "Super! Sinu kiri on teel {recipientsCount} saajani!"
             },
             "recipient_kinds": {
-                "user": "",
-                "group": "",
-                "email": ""
+                "user": "Kasutaja",
+                "group": "Grupp",
+                "email": "E-kiri"
             }
         },
         "api": {
-            "no_recipients": ""
+            "no_recipients": "Ühtegi saajat ei leitud"
         },
         "email": {
             "default_subject": "=> fof-mailing.ref.default_subject"
         },
         "ref": {
-            "default_subject": ""
+            "default_subject": "Sõnum foorumi haldurilt"
         }
     }
 }
