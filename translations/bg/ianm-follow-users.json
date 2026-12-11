@@ -19,7 +19,10 @@
             },
             "settings": {
                 "button-on-profile-label": "Показване на бутона Следване директно в заглавието в профила на потребителите",
-                "stats-on-profile-label": "Покажи последовател и брой следващи в потребителските профили"
+                "stats-on-profile-label": "Покажи последовател и брой следващи в потребителските профили",
+                "quick-follow-label": "",
+                "quick-follow-help": "",
+                "quick-follow-off": ""
             }
         },
         "forum": {
@@ -35,6 +38,11 @@
                 "follow_button": "=> ianm-follow-users.lib.follow",
                 "unfollow_button": "=> ianm-follow-users.lib.change_follow_type",
                 "change_button": ""
+            },
+            "quick_follow": {
+                "change_button": "",
+                "followed_follow_message": "",
+                "followed_lurk_message": ""
             },
             "settings": {
                 "notify_new_follower_label": "Някой ме следва",

@@ -19,7 +19,10 @@
             },
             "settings": {
                 "button-on-profile-label": "Show the Follow button directly on the user profile header",
-                "stats-on-profile-label": "Show follower and following counts on user profiles"
+                "stats-on-profile-label": "Show follower and following counts on user profiles",
+                "quick-follow-label": "Quick follow",
+                "quick-follow-help": "When set, clicking Follow on someone the user doesn't follow yet follows them straight away at this level, without asking. They can change the level afterwards.",
+                "quick-follow-off": "Off (ask which follow type to use)"
             }
         },
         "forum": {
@@ -35,6 +38,11 @@
                 "follow_button": "=> ianm-follow-users.lib.follow",
                 "unfollow_button": "=> ianm-follow-users.lib.unfollow",
                 "change_button": "=> ianm-follow-users.lib.change_follow_type"
+            },
+            "quick_follow": {
+                "change_button": "=> ianm-follow-users.lib.change_follow_type",
+                "followed_follow_message": "You're now following {username}'s new discussions.",
+                "followed_lurk_message": "You're now following all of {username}'s activity."
             },
             "settings": {
                 "notify_new_follower_label": "Someone follows me",

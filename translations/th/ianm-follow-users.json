@@ -19,7 +19,10 @@
             },
             "settings": {
                 "button-on-profile-label": "แสดงปุ่ม Follow โดยตรงในส่วนหัวของ profile ผู้ใช้",
-                "stats-on-profile-label": "แสดงจำนวน follower และ following ใน profile ผู้ใช้"
+                "stats-on-profile-label": "แสดงจำนวน follower และ following ใน profile ผู้ใช้",
+                "quick-follow-label": "",
+                "quick-follow-help": "",
+                "quick-follow-off": ""
             }
         },
         "forum": {
@@ -35,6 +38,11 @@
                 "follow_button": "=> ianm-follow-users.lib.follow",
                 "unfollow_button": "=> ianm-follow-users.lib.unfollow",
                 "change_button": "=> ianm-follow-users.lib.change_follow_type"
+            },
+            "quick_follow": {
+                "change_button": "",
+                "followed_follow_message": "",
+                "followed_lurk_message": ""
             },
             "settings": {
                 "notify_new_follower_label": "มีคนติดตามฉัน",

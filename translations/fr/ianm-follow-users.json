@@ -19,7 +19,10 @@
             },
             "settings": {
                 "button-on-profile-label": "Afficher le bouton « Suivre » directement sur l'en-tête du profil de l'utilisateur",
-                "stats-on-profile-label": "Afficher le nombre d'abonnés et d'abonnements sur le profil des utilisateurs"
+                "stats-on-profile-label": "Afficher le nombre d'abonnés et d'abonnements sur le profil des utilisateurs",
+                "quick-follow-label": "",
+                "quick-follow-help": "",
+                "quick-follow-off": ""
             }
         },
         "forum": {
@@ -35,6 +38,11 @@
                 "follow_button": "=> ianm-follow-users.lib.follow",
                 "unfollow_button": "=> ianm-follow-users.lib.unfollow",
                 "change_button": "=> ianm-follow-users.lib.change_follow_type"
+            },
+            "quick_follow": {
+                "change_button": "",
+                "followed_follow_message": "",
+                "followed_lurk_message": ""
             },
             "settings": {
                 "notify_new_follower_label": "Quelqu'un me suit",

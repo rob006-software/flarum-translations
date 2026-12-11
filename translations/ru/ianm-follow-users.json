@@ -19,7 +19,10 @@
             },
             "settings": {
                 "button-on-profile-label": "Показать кнопку Подписка прямо на заголовке профиля пользователя",
-                "stats-on-profile-label": "Показать подписчика и число подписок на профиле пользователя"
+                "stats-on-profile-label": "Показать подписчика и число подписок на профиле пользователя",
+                "quick-follow-label": "",
+                "quick-follow-help": "",
+                "quick-follow-off": ""
             }
         },
         "forum": {
@@ -35,6 +38,11 @@
                 "follow_button": "=> ianm-follow-users.lib.follow",
                 "unfollow_button": "=> ianm-follow-users.lib.unfollow",
                 "change_button": "=> ianm-follow-users.lib.change_follow_type"
+            },
+            "quick_follow": {
+                "change_button": "",
+                "followed_follow_message": "",
+                "followed_lurk_message": ""
             },
             "settings": {
                 "notify_new_follower_label": "Кто-то подписался на меня",

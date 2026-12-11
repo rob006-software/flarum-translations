@@ -19,7 +19,10 @@
             },
             "settings": {
                 "button-on-profile-label": "在个人主页顶部显示「关注」按钮",
-                "stats-on-profile-label": "在个人主页显示粉丝和关注数量"
+                "stats-on-profile-label": "在个人主页显示粉丝和关注数量",
+                "quick-follow-label": "",
+                "quick-follow-help": "",
+                "quick-follow-off": ""
             }
         },
         "forum": {
@@ -35,6 +38,11 @@
                 "follow_button": "=> ianm-follow-users.lib.follow",
                 "unfollow_button": "=> ianm-follow-users.lib.unfollow",
                 "change_button": "=> ianm-follow-users.lib.change_follow_type"
+            },
+            "quick_follow": {
+                "change_button": "",
+                "followed_follow_message": "",
+                "followed_lurk_message": ""
             },
             "settings": {
                 "notify_new_follower_label": "有人关注我",

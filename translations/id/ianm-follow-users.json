@@ -19,7 +19,10 @@
             },
             "settings": {
                 "button-on-profile-label": "Tampilkan tombol Ikuti secara langsung di header profil pengguna",
-                "stats-on-profile-label": "Tampilkan jumlah pengikut dan yang mengikuti pada profil pengguna"
+                "stats-on-profile-label": "Tampilkan jumlah pengikut dan yang mengikuti pada profil pengguna",
+                "quick-follow-label": "",
+                "quick-follow-help": "",
+                "quick-follow-off": ""
             }
         },
         "forum": {
@@ -35,6 +38,11 @@
                 "follow_button": "=> ianm-follow-users.lib.follow",
                 "unfollow_button": "=> ianm-follow-users.lib.unfollow",
                 "change_button": "=> ianm-follow-users.lib.change_follow_type"
+            },
+            "quick_follow": {
+                "change_button": "",
+                "followed_follow_message": "",
+                "followed_lurk_message": ""
             },
             "settings": {
                 "notify_new_follower_label": "Seseorang mengikuti Saya",

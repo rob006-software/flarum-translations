@@ -19,7 +19,10 @@
             },
             "settings": {
                 "button-on-profile-label": "",
-                "stats-on-profile-label": ""
+                "stats-on-profile-label": "",
+                "quick-follow-label": "",
+                "quick-follow-help": "",
+                "quick-follow-off": ""
             }
         },
         "forum": {
@@ -35,6 +38,11 @@
                 "follow_button": "متابعة",
                 "unfollow_button": "إلغاء المتابعة",
                 "change_button": "تغيير نوع المتابعة"
+            },
+            "quick_follow": {
+                "change_button": "",
+                "followed_follow_message": "",
+                "followed_lurk_message": ""
             },
             "settings": {
                 "notify_new_follower_label": "شخص ما يبدأ بمتابعتي",
