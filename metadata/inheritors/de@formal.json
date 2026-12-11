@@ -148,6 +148,27 @@
             }
         }
     },
+    "andrexdd-read-time.json": {
+        "andrexdd-read-time": {
+            "admin": {
+                "settings": {
+                    "minimum_word_count_help": "237d9645bdb287dad512a3fa9273f7ed 237d9645bdb287dad512a3fa9273f7ed",
+                    "minimum_word_count_label": "740097c3aed0444ff08d70955b33467d 740097c3aed0444ff08d70955b33467d",
+                    "words_per_minute_help": "e34c2fe8fa09efdba987cb293e2c2966 e34c2fe8fa09efdba987cb293e2c2966",
+                    "words_per_minute_label": "01fd2778548ef419994a4cb2a7d686e2 01fd2778548ef419994a4cb2a7d686e2"
+                }
+            },
+            "forum": {
+                "discussion_list": {
+                    "read_time_a11y_label": "1d9ce97a885a517fffa04fbcf624f78b 1d9ce97a885a517fffa04fbcf624f78b",
+                    "read_time_label": "2d3c423fd4af0bd599ebfea04315eda0 2d3c423fd4af0bd599ebfea04315eda0"
+                },
+                "hero": {
+                    "read_time_label": "5897ea9a878e7ca584f0826fe9440aa4 5897ea9a878e7ca584f0826fe9440aa4"
+                }
+            }
+        }
+    },
     "anto0102-mailguard.json": {
         "anto0102-mailguard": {
             "admin": {
@@ -7631,6 +7652,44 @@
                 },
                 "widget": {
                     "all": "c4eb1bde7697c05b338714fb89317525 c4eb1bde7697c05b338714fb89317525"
+                }
+            }
+        }
+    },
+    "ernestdefoe-encore.json": {
+        "ernestdefoe-encore": {
+            "admin": {
+                "permissions": {
+                    "manage": "7580cefe64267cdbe98a21ca588b7abe 7580cefe64267cdbe98a21ca588b7abe"
+                },
+                "settings": {
+                    "authors": "744d3376b0bcbe97d410f1e43aff8511 744d3376b0bcbe97d410f1e43aff8511",
+                    "authors_help": "fb921b6cb154e95e51f1bc44dc7a89c4 fb921b6cb154e95e51f1bc44dc7a89c4",
+                    "log_days": "40e4699046d973ad8f1cdf124cdd7917 40e4699046d973ad8f1cdf124cdd7917",
+                    "log_days_help": "9de906b44b552ba1ca2358b32564c8f4 9de906b44b552ba1ca2358b32564c8f4",
+                    "timezone": "c4f3ad5877537dedc296e8ba2ccc3307 c4f3ad5877537dedc296e8ba2ccc3307",
+                    "timezone_help": "d25c2a08f1e8c047766fe2f37307a970 d25c2a08f1e8c047766fe2f37307a970"
+                }
+            },
+            "forum": {
+                "card": {
+                    "delete": "1010b01ca33474b21dfca7411a13552c 1010b01ca33474b21dfca7411a13552c",
+                    "edit": "5ad05dd4fa8fe82c3a85570683c368ad 5ad05dd4fa8fe82c3a85570683c368ad",
+                    "next": "fc8ceb7060f664e08178406be1130c22 fc8ceb7060f664e08178406be1130c22",
+                    "paused": "077895de1b6b20fa44e785e19dce059a 077895de1b6b20fa44e785e19dce059a",
+                    "resume": "527daf946ecbce65d72213a2bf6460f2 527daf946ecbce65d72213a2bf6460f2"
+                },
+                "log": {
+                    "load_more": "5cc9dddd6270544a19301d3227a40a18 5cc9dddd6270544a19301d3227a40a18"
+                },
+                "nav": {
+                    "schedules": "ce8afad4f53c92f4ed144319b52cc833 ce8afad4f53c92f4ed144319b52cc833"
+                },
+                "page": {
+                    "title": "ce8afad4f53c92f4ed144319b52cc833 ce8afad4f53c92f4ed144319b52cc833"
+                },
+                "repeat": {
+                    "daily": "5a04addd0f56638042c2877a6900a9a5 5a04addd0f56638042c2877a6900a9a5"
                 }
             }
         }

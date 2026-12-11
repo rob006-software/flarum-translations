@@ -2,30 +2,30 @@
     "ernestdefoe-encore": {
         "admin": {
             "permissions": {
-                "manage": ""
+                "manage": "Geplante Diskussionen verwalten"
             },
             "settings": {
-                "authors": "",
-                "authors_help": "",
-                "timezone": "",
-                "timezone_help": "",
-                "log_days": "",
-                "log_days_help": ""
+                "authors": "Konten, die Moderatoren zur Veröffentlichung verwenden dürfen",
+                "authors_help": "Benutzernamen (nicht Anzeigenamen), durch Kommas getrennt (z. B. ein Bot-Konto). Moderatoren können immer unter ihrem eigenen Namen Beiträge verfassen.",
+                "timezone": "Forum-Zeitzone",
+                "timezone_help": "Die Zeitzone, in der die neuen Zeitpläne gelten, z. B. Europe/Berlin. Leer: je nach Moderator.",
+                "log_days": "Das Ausführungsprotokoll (Tage) aufbewahren",
+                "log_days_help": "Ältere Einträge werden entfernt. Jeder Zeitplan behält in jedem Fall seinen letzten Beitrag bei. 7 bis 3650 Tage."
             }
         },
         "forum": {
             "nav": {
-                "schedules": ""
+                "schedules": "Geplante Diskussionen"
             },
             "page": {
-                "title": "",
+                "title": "Geplante Diskussionen",
                 "intro": "",
                 "new_button": "",
                 "empty": ""
             },
             "card": {
-                "paused": "",
-                "next": "",
+                "paused": "Pausiert",
+                "next": "Nächster Beitrag",
                 "finished": "",
                 "last": "",
                 "never": "",
@@ -36,9 +36,9 @@
                 "post_now_confirm": "",
                 "posted": "",
                 "pause": "",
-                "resume": "",
-                "edit": "",
-                "delete": "",
+                "resume": "Fortsetzen",
+                "edit": "Bearbeiten",
+                "delete": "Löschen",
                 "delete_confirm": ""
             },
             "log": {
@@ -50,11 +50,11 @@
                 "manual": "",
                 "scheduled": "",
                 "missed": "",
-                "load_more": ""
+                "load_more": "Mehr laden"
             },
             "repeat": {
                 "once": "",
-                "daily": "",
+                "daily": "Jeden Tag",
                 "weekly": "",
                 "monthly": "",
                 "interval": "",
