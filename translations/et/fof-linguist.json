@@ -83,7 +83,7 @@
                 "title": "Ekspordi",
                 "warning": "Eksportimisel kasutatakse Flarumi Yaml-vormingul põhinevaid tõlkefaile, mis on kavandatud jagama tõlkeid erinevate foorumite ja keelepaki haldajate vahel. Vorming pole mõeldud kõikide tõlgete liigutamiseks uude foorumisse. Sõltuvalt sinu olukorrast, võib andmebaasi otsene kopeerimine olla parem variant.\n",
                 "locale": "Keel",
-                "locale-all": "",
+                "locale-all": "Liba tõlge \"Kõik\"",
                 "namespace": "Nimeruum",
                 "namespace-all": "Kõik",
                 "include-originals": "Kaasa algsed tõlked",
@@ -101,8 +101,8 @@
                 "locale-all": "",
                 "override-existing": "Kirjuta minu olemas olevad kohandatud tõlked üle",
                 "submit": "Impordi",
-                "results": "Importimine on lõpetatud. {imported} teksti impodriti ja {identical} identset teksti jäeti vahele. Lehekülge värskendatakse nüüd, et näidata uusi tõlkeid.\n",
-                "results-with-ignore": "Importimine on lõpetatud. {imported} teksti impodriti, {ignored} olemasolevat teksti ignoreeriti ja {identical} identset teksti jäeti vahele. Lehekülge värskendatakse nüüd, et näidata uusi tõlkeid.\n"
+                "results": "Importimine on lõpetatud. {imported} teksti impodriti ja {identical} identset ja {empty} tühja teksti jäeti vahele. Lehekülge värskendatakse nüüd, et näidata uusi tõlkeid.\n",
+                "results-with-ignore": "Importimine on lõpetatud. {imported} teksti imporditi, {ignored} olemasolevat teksti ignoreeriti ja {identical} identset ja {empty} tühja teksti jäeti vahele. Lehekülge värskendatakse nüüd, et näidata uusi tõlkeid.\n"
             },
             "known-namespace": {
                 "core": "Flarumi tuum",
@@ -118,7 +118,7 @@
         },
         "api": {
             "invalid_icu_syntax": "",
-            "cannot_change_key_or_locale": ""
+            "cannot_change_key_or_locale": "Salvestatud tõlke võtit ja keelekoodi ei saa muuta."
         }
     }
 }
