@@ -6,6 +6,15 @@
                     "title": "Proxy gravatar",
                     "helptext": "Di default, gli URL gravatar vengono recuperati direttamente da gravatar.com. Ciò consente a tutte le richieste gravatar di essere servite direttamente dal forum stesso."
                 },
+                "base-url": {
+                    "title": "",
+                    "helptext": "",
+                    "invalid": ""
+                },
+                "allow-uploads": {
+                    "title": "",
+                    "helptext": ""
+                },
                 "replace-flarum-custom": {
                     "title": "Sostituisci gli avatar personalizzati caricati sul forum",
                     "helptext": "Sostituisci gli avatar personalizzati già caricati sul forum con un Gravatar"

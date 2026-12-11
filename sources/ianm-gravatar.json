@@ -6,9 +6,18 @@
                     "title": "Proxy gravatars",
                     "helptext": "By default, gravatar URLs are fetched directly from gravatar.com. This enables all gravatar requests to be served directly by the forum itself."
                 },
+                "base-url": {
+                    "title": "Gravatar mirror URL",
+                    "helptext": "Leave empty to use gravatar.com. Where gravatar.com is blocked or slow, enter the avatar URL of a Gravatar-compatible mirror, such as https://gravatar.loli.net/avatar/. Proxied gravatars are fetched from it too.",
+                    "invalid": "The Gravatar mirror URL must be an https:// URL without a query string, fragment or login details."
+                },
+                "allow-uploads": {
+                    "title": "Allow avatar uploads",
+                    "helptext": "Let users upload an avatar to the forum instead of using their Gravatar. Users who haven't uploaded one, or who remove theirs, are shown their Gravatar."
+                },
                 "replace-flarum-custom": {
                     "title": "Replace custom avatars uploaded to Forum",
-                    "helptext": "Replace custom avatars already uploaded to the forum with a Gravatar"
+                    "helptext": "Replace custom avatars already uploaded to the forum with a Gravatar. Has no effect while avatar uploads are allowed."
                 },
                 "defaults": {
                     "title": "Defaults",

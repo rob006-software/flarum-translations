@@ -6,6 +6,15 @@
                     "title": "Gravatarok proxyzása",
                     "helptext": "Alapértelmezés szerint a gravataros webcímek közvetlenül a gravatar.com-ról kerülnek lekérésre. Ez lehetővé teszi, hogy az összes gravatar kérést közvetlenül a fórum szolgálja ki."
                 },
+                "base-url": {
+                    "title": "",
+                    "helptext": "",
+                    "invalid": ""
+                },
+                "allow-uploads": {
+                    "title": "",
+                    "helptext": ""
+                },
                 "replace-flarum-custom": {
                     "title": "A fórumra feltöltött egyéni profilképek lecserélése",
                     "helptext": "A fórumra már feltöltött egyéni profilképek lecserélése Gravatarra"

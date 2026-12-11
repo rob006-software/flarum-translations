@@ -6,6 +6,15 @@
                     "title": "Proxy gravatar",
                     "helptext": "Secara default, URL gravatar diambil langsung dari gravatar.com. Hal ini memungkinkan semua permintaan gravatar dilayani secara langsung oleh forum itu sendiri."
                 },
+                "base-url": {
+                    "title": "",
+                    "helptext": "",
+                    "invalid": ""
+                },
+                "allow-uploads": {
+                    "title": "",
+                    "helptext": ""
+                },
                 "replace-flarum-custom": {
                     "title": "Ganti avatar yang diunggah ke Forum",
                     "helptext": "Mengganti avatar yang telah diunggah ke forum dengan Gravatar"

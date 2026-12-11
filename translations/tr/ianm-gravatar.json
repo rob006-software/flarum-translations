@@ -6,6 +6,15 @@
                     "title": "Proxy gravatarlar",
                     "helptext": "Varsayılan olarak, gravatar URL'leri doğrudan gravatar.com'dan alınır. Bu, tüm gravatar isteklerinin doğrudan forumun kendisi tarafından sunulmasını sağlar."
                 },
+                "base-url": {
+                    "title": "",
+                    "helptext": "",
+                    "invalid": ""
+                },
+                "allow-uploads": {
+                    "title": "",
+                    "helptext": ""
+                },
                 "replace-flarum-custom": {
                     "title": "Foruma yüklenen özel avatarları değiştirin",
                     "helptext": "Foruma önceden yüklenmiş özel avatarları bir Gravatar ile değiştirin"

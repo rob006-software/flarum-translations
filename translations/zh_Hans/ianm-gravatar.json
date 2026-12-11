@@ -6,6 +6,15 @@
                     "title": "Gravatars 头像代理",
                     "helptext": "默认情况下，Gravatar 头像的 URL 直接从 gravatar.com 获取。代理可以允许站点自己提供 Gravatar 请求服务。"
                 },
+                "base-url": {
+                    "title": "",
+                    "helptext": "",
+                    "invalid": ""
+                },
+                "allow-uploads": {
+                    "title": "",
+                    "helptext": ""
+                },
                 "replace-flarum-custom": {
                     "title": "替换上传到论坛的自定义头像",
                     "helptext": "用 Gravatar 替换已上传到论坛的自定义头像"
