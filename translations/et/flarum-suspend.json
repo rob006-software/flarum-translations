@@ -41,19 +41,19 @@
             "suspended": {
                 "subject": "Sinu konto on suletud",
                 "plain": {
-                    "body": ""
+                    "body": "Sinu konto on keelatud järgneval põhjusel:\n\n---\n{suspension_message}\n---\n"
                 },
                 "html": {
-                    "body": ""
+                    "body": "Sinu konto on nüüd foorumis {forumTitle} keelatud. Põhjus:"
                 }
             },
             "unsuspended": {
                 "subject": "Sinu konto on taas avatud",
                 "plain": {
-                    "body": ""
+                    "body": "Sinu konto pole enam keelatud. Võid minna tagasi foorumisse alloleva lingiga:\n\n{forum_url}\n"
                 },
                 "html": {
-                    "body": ""
+                    "body": "Sinu konto pole enam keelatud. Võid nüüd minna tagasi foorumisse [{forumTitle}]({forum_url}), millal iganes soovid."
                 }
             }
         },
@@ -61,7 +61,7 @@
             "gambits": {
                 "users": {
                     "suspended": {
-                        "key": ""
+                        "key": "keelatud"
                     }
                 }
             }
@@ -71,8 +71,8 @@
         "lib": {
             "browser": {
                 "user": {
-                    "suspended": "",
-                    "unsuspended": ""
+                    "suspended": "Kasutaja {username} on keelatud kuni {until}",
+                    "unsuspended": "Keelatud kasutaja {username}"
                 }
             }
         }
