@@ -3,21 +3,21 @@
         "admin": {
             "edit_link": {
                 "title": "Loo link",
-                "title_child": "",
+                "title_child": "Uus link lingi {parent} all",
                 "title_label": "Pealkiri",
                 "title_placeholder": "Pealkiri",
                 "icon_label": "Ikoon",
                 "icon_text": "Ikooni tekst",
                 "icon_additional_text": "Kui soovid kasutada brändi ikooni, siis kasuta eesliidet <code>fab fa-</code>.",
                 "type": {
-                    "heading": "",
+                    "heading": "Mida see link teeb",
                     "internal": {
-                        "label": "",
-                        "help": ""
+                        "label": "Läheb lehele selles foorumis",
+                        "help": "Avab ilma lehte uuesti laadimata."
                     },
                     "external": {
-                        "label": "",
-                        "help": ""
+                        "label": "Läheb teisele veebisaidile",
+                        "help": "Avab aadressi väljaspool seda foorumit."
                     },
                     "label": {
                         "label": "Ei lähe kuhugi",
@@ -26,55 +26,55 @@
                 },
                 "url_label": "URL",
                 "url_help": {
-                    "internal": "",
-                    "external": ""
+                    "internal": "Osa aadressist pärast {baseUrl}. Algab kaldkriipsuga.",
+                    "external": "Täielik aadress koos eesliitega <code>https://</code>."
                 },
                 "url_placeholder": "URL",
                 "options_label": "Valikud",
                 "open_newtab": "Ava uuel vahekaardil",
                 "use_rel_me": "Lisa <code>rel=\"me\"</code> omadus",
-                "use_rel_me_help": "",
+                "use_rel_me_help": "Võimaldab saidil, millele sa lingid kinnitada, et foorum on sinu oma.",
                 "visibility": {
                     "label": "Kes seda näevad",
-                    "help": "Lingid on vaikimisi nähtaval ainult <code>{admin}</code> kasutajatele. Kohanda õigusi, et määrata, kes näevad seda linki.",
-                    "help-disabled": "Salvesta link enne, kui muudad selle nähtavuse seadeid.",
+                    "help": "Lingid on vaikimisi nähtaval ainult {admin} kasutajatele. Kohanda õigusi, et määrata, kes näevad seda linki.",
+                    "help-disabled": "Salvesta link enne, kui valid, kes seda näha saavad.",
                     "guest-only": {
                         "label": "Näita ainult {guest}",
-                        "help": ""
+                        "help": "Sisse loginud kasutajad ei näe seda linki. Ülalolevad õigused oeaks olema määratud kui {everyone}."
                     }
                 },
                 "submit_button": "Salvesta muudatused",
                 "delete_link_button": "Kustuta link",
-                "delete_link_confirmation": "Oled sa kindel, et soovid seda linki kustutada?",
+                "delete_link_confirmation": "Oled sa kindel, et soovid linki \"{title}\" kustutada?",
                 "url_placeholder.internal": "/sildid",
-                "url_placeholder.external": "",
+                "url_placeholder.external": "https://example.com",
                 "internal_link": "Kas see on sisemine link?",
                 "url_description": "Jäta tühjaks, et näidata sildina."
             },
             "links": {
                 "links": "Lingid",
-                "description": "",
+                "description": "Neid näidatakse sinu foorumi menüüs samas järjekorras, milles nad siin on.",
                 "create_button": "Loo link",
                 "preconfigured": "Selle foorumi lingid on eelseadistatud ja neid ei saa siin muuta.",
-                "no_url": "",
-                "reorder_help": "",
-                "reorder_loading": "",
-                "reorder_accessible_label": "",
+                "no_url": "Linki pole. Näidatakse sildina",
+                "reorder_help": "Lingi järjekorra muutmiseks lohista see teise kohta või kui soovid selle muuta alamkirjeks, siis teise kirje kohale. Kui link on fookuses, siis saad sama teha ka nooleklahvidega.",
+                "reorder_loading": "Nimekirja ettevalmistamine järjestuse muutmiseks…",
+                "reorder_accessible_label": "Muuda {title} järjestust. Kasuta nooleklahve, et liigutada seda üles, alla, lingi alla või lingi alt välja.",
                 "edit_accessible_label": "Muuda {title}",
-                "add_child_accessible_label": "",
+                "add_child_accessible_label": "Lisa link {title} alla",
                 "audience_everyone": "Nähtav kõigile",
                 "flag": {
                     "new_tab": "Uus vahekaart",
                     "rel_me": "rel=\"me\"",
                     "guest_only": "Ainult külalised"
                 },
-                "moved": "",
-                "moved_under": ""
+                "moved": "{title} liigutati kohale {position} / {total}.",
+                "moved_under": "{title} liigutati {parent} alla kohale {position}/{total}."
             },
             "settings": {
                 "heading": "Seaded",
                 "show_icons_only_on_tablet": "Näita ikoone ainult tahvlite ekraanidel",
-                "show_icons_only_on_tablet_help": ""
+                "show_icons_only_on_tablet_help": "Peidab linkide pealkirjad vahemikus 768-991 pikslit, kus menüül on kõige vähem ruumi. Pealkirjad loetakse ekraanilugejas ikka ette."
             }
         },
         "forum": {
