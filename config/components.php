@@ -972,7 +972,7 @@ return [
 		'tag' => 'https://raw.githubusercontent.com/imorland/level-ranks/1.1.1/resources/locale/en.yml',
 	],
 	'ianm-log-viewer' => [
-		'tag' => 'https://raw.githubusercontent.com/imorland/flarum-ext-log-viewer/1.0.1/locale/en.yml',
+		'tag' => 'https://raw.githubusercontent.com/imorland/flarum-ext-log-viewer/1.0.2/locale/en.yml',
 	],
 	'ianm-oauth-amazon' => [
 		'tag' => 'https://raw.githubusercontent.com/imorland/flarum-ext-oauth-amazon/1.0.2/locale/en.yml',
