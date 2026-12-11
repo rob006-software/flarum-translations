@@ -2,19 +2,19 @@
     "andrexdd-read-time": {
         "admin": {
             "settings": {
-                "words_per_minute_label": "",
-                "words_per_minute_help": "",
-                "minimum_word_count_label": "",
-                "minimum_word_count_help": ""
+                "words_per_minute_label": "Wörter pro Minute",
+                "words_per_minute_help": "Wird verwendet, um die Wortzahl einer Diskussion in eine geschätzte Lesezeit umzurechnen. Ein durchschnittlicher Erwachsener liest 200 bis 250 Wörter pro Minute.",
+                "minimum_word_count_label": "Minimale Wortanzahl",
+                "minimum_word_count_help": "Bei Beiträgen, die kürzer sind als diese Wortanzahl, wird kein Lesezeit-Symbol angezeigt. Setze den Wert auf 0, um es immer anzuzeigen."
             }
         },
         "forum": {
             "discussion_list": {
-                "read_time_label": "",
-                "read_time_a11y_label": ""
+                "read_time_label": "{count, plural, one {# m lesen} other {# m lesen}}",
+                "read_time_a11y_label": "{count, plural, one {Geschätzte Lesezeit: # Minute} other {Geschätzte Lesezeit: # Minuten}}"
             },
             "hero": {
-                "read_time_label": ""
+                "read_time_label": "{count, plural, one {# Minute Lesezeit} other {# Minuten Lesezeit}}"
             }
         }
     }
