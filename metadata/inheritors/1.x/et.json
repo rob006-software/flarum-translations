@@ -4170,6 +4170,9 @@
         },
         "fof-follow-tags": {
             "admin": {
+                "basics": {
+                    "following_label": "d41d8cd98f00b204e9800998ecf8427e 086e2a8bf22e6ba068f28a69e9dfecbb"
+                },
                 "settings": {
                     "following_none_label": "c2b7927faa73f9f639de8389ee34c245 c2b7927faa73f9f639de8389ee34c245",
                     "following_page_default_label": "7a1ca28d49c337938c5411c5eec36147 7a1ca28d49c337938c5411c5eec36147",
@@ -4177,7 +4180,9 @@
                     "prompt_tag_ids_label": "d41d8cd98f00b204e9800998ecf8427e 58d8d7d2440adba72e7a22e3bed51545",
                     "prompt_tag_strategy_options": {
                         "all": "d41d8cd98f00b204e9800998ecf8427e 6fd89d0c640b3907a083d20868a88e70",
-                        "list": "d41d8cd98f00b204e9800998ecf8427e c4afccc59e4782f9207183d779bed92a"
+                        "list": "d41d8cd98f00b204e9800998ecf8427e c4afccc59e4782f9207183d779bed92a",
+                        "primary": "d41d8cd98f00b204e9800998ecf8427e fd06c81cf05bf3fd5ccae52c712efac4",
+                        "secondary": "d41d8cd98f00b204e9800998ecf8427e 27b28952fbba4cfc3b99c1d26870713a"
                     }
                 }
             },
@@ -4482,6 +4487,8 @@
                 },
                 "settings": {
                     "access_key_label": "251576ffe1ce1acbc9a53b788d246e79 251576ffe1ce1acbc9a53b788d246e79",
+                    "error_code_prefix": "d41d8cd98f00b204e9800998ecf8427e d8898fd3d3ed8c13cb1afab77da9accc",
+                    "error_prefix": "d41d8cd98f00b204e9800998ecf8427e f1a51634ec3be8bf148c65b0c4d4b22d",
                     "general": {
                         "heading": "7a897056cec987352218b33a1188ef55 7a897056cec987352218b33a1188ef55",
                         "help": "4eeef41261efdb8dd2985ea7acac71c8 4eeef41261efdb8dd2985ea7acac71c8"
@@ -4491,19 +4498,38 @@
                         "help": "c7006dd4de05c00cdf61952b10c439cb c7006dd4de05c00cdf61952b10c439cb"
                     },
                     "quota_label": "4408dd3e49760967f52e84afaf8cc416 4408dd3e49760967f52e84afaf8cc416",
+                    "request_options_label": "d41d8cd98f00b204e9800998ecf8427e 26f6ca27677079b2760158ce98a7b7a2",
+                    "request_url_label": "d41d8cd98f00b204e9800998ecf8427e 441e54cf0b5344bc67fa37c603d3351e",
+                    "response_headers_label": "d41d8cd98f00b204e9800998ecf8427e 589cedfd9872922ff5fb83e08320ce21",
                     "service_ipapi-pro_description": "966a0eef4c9b9d822fa3bfa6205b04e8 966a0eef4c9b9d822fa3bfa6205b04e8",
                     "service_ipapi-pro_label": "46a7287cd613d8fc0d32158cca8985cb 46a7287cd613d8fc0d32158cca8985cb",
                     "service_ipapi_description": "6c1e0a939665f5d21aa07bf6394b03eb 6c1e0a939665f5d21aa07bf6394b03eb",
                     "service_ipapi_label": "ce1c88a6a8c409e9c87c53579a509ff7 ce1c88a6a8c409e9c87c53579a509ff7",
                     "service_ipdata_description": "349c50de52242bbd986cb1d761422a2b 349c50de52242bbd986cb1d761422a2b",
                     "service_ipdata_label": "77b328c8cd067d63d7d3436c41885800 77b328c8cd067d63d7d3436c41885800",
+                    "service_ipinfo-lite_label": "d41d8cd98f00b204e9800998ecf8427e d83a215a63c5a2738b0dac21a710d97b",
                     "service_iplocation_description": "72e2d23ee1d4c9ac7ebfb941f293da7d 72e2d23ee1d4c9ac7ebfb941f293da7d",
                     "service_iplocation_label": "f4ef2ac8d5c67cfd7e16489e6ed2118f f4ef2ac8d5c67cfd7e16489e6ed2118f",
                     "service_ipsevenex_description": "75433c67454fa8c49b65a9354c384570 75433c67454fa8c49b65a9354c384570",
                     "service_ipsevenex_label": "565119aa5b5f8bcd0a4a6d06c564fc6f 565119aa5b5f8bcd0a4a6d06c564fc6f",
                     "service_label": "190c8fef1baed3b2ba6177e32911cf88 190c8fef1baed3b2ba6177e32911cf88",
                     "show_flag_help": "c11023b30ba51f459d57099c4d096910 c11023b30ba51f459d57099c4d096910",
-                    "show_flag_label": "e7f78ed44f8fa08c8db7f086f747107b e7f78ed44f8fa08c8db7f086f747107b"
+                    "show_flag_label": "e7f78ed44f8fa08c8db7f086f747107b e7f78ed44f8fa08c8db7f086f747107b",
+                    "status_error": "d41d8cd98f00b204e9800998ecf8427e fc81153dba8f70ffd1bd7394c8adc29e",
+                    "status_success": "d41d8cd98f00b204e9800998ecf8427e 7d5fa8ee36a42da6a01d063e01a46f7e",
+                    "status_unknown": "d41d8cd98f00b204e9800998ecf8427e 37ec127aaebe74b1987633ea40ab494d",
+                    "test": {
+                        "heading": "d41d8cd98f00b204e9800998ecf8427e 62b31bf6aba554b9a90effacf374e2be"
+                    },
+                    "test_error_details_label": "d41d8cd98f00b204e9800998ecf8427e d07947adb29ca7f921ea0c22258e15fe",
+                    "test_http_status_code_label": "d41d8cd98f00b204e9800998ecf8427e 7a176d2d52095282bdb5a96bc6071ade",
+                    "test_ip_required": "d41d8cd98f00b204e9800998ecf8427e 7dc5666a39e5c406a6db60b7f0b0d446",
+                    "test_response_time_label": "d41d8cd98f00b204e9800998ecf8427e 947e771466e79d580891bfb893c42808",
+                    "test_result_title": "d41d8cd98f00b204e9800998ecf8427e 7699b3e34b965275aabc16eb76c73cbc",
+                    "test_service_label_result": "d41d8cd98f00b204e9800998ecf8427e cf346c7096898a8b5a8264b2f2ab7b0f",
+                    "test_status_label": "d41d8cd98f00b204e9800998ecf8427e 77fb9f4748eea90a8356774f60c13f83",
+                    "test_timestamp_label": "d41d8cd98f00b204e9800998ecf8427e 0cf4cfeaa54ccd99e4321cd8cd7b55b2",
+                    "testing": "d41d8cd98f00b204e9800998ecf8427e b856d40abef84cc6046832bba3d2cdba"
                 }
             },
             "forum": {
@@ -4528,8 +4554,31 @@
                 },
                 "user": {
                     "settings": {
+                        "custom_flag_label": "d41d8cd98f00b204e9800998ecf8427e fb1c4b30bda3b0c549622a23c008e53c",
                         "ip_country": "f317391868aa5dd640321d54057ad830 f317391868aa5dd640321d54057ad830"
                     }
+                }
+            },
+            "lib": {
+                "alerts": {
+                    "ip_copied": "d41d8cd98f00b204e9800998ecf8427e 43b005b5d661988187bd8f90f4a7d5a6"
+                },
+                "custom_flag": {
+                    "none": "d41d8cd98f00b204e9800998ecf8427e 6bd52ff545162b92f3eb9c551a602861"
+                },
+                "map_button_label": "d41d8cd98f00b204e9800998ecf8427e 2f71443f930ea8777a2cd35737995cee",
+                "map_modal": {
+                    "as": "d41d8cd98f00b204e9800998ecf8427e dec20b35ad94f1a61d9de894338ba93f",
+                    "error": "d41d8cd98f00b204e9800998ecf8427e d49f36172c4e67075a4b7aced9015a4e",
+                    "ip_address": "d41d8cd98f00b204e9800998ecf8427e 87aeb4999b1e415230ced2c7833a4e38",
+                    "isp": "d41d8cd98f00b204e9800998ecf8427e a5e9ad0a63d0af143a586a7d3e8687f8",
+                    "mobile": "d41d8cd98f00b204e9800998ecf8427e c220b618e396ed4a1d159a5f8563fe9c",
+                    "not_enough_data": "d41d8cd98f00b204e9800998ecf8427e 4f9b6519a612fcc15db54d817889ffd8",
+                    "organization": "d41d8cd98f00b204e9800998ecf8427e 4b6f5e058b1752010f0532e1e07ec215",
+                    "threat_level": "d41d8cd98f00b204e9800998ecf8427e 4391b6309b2b314ee4c1048482722a9b",
+                    "threat_types": "d41d8cd98f00b204e9800998ecf8427e 243799cae1e2f697f3cfcd048a8604ac",
+                    "title": "d41d8cd98f00b204e9800998ecf8427e 047298699c4992a31b60081531c55fea",
+                    "zip_code": "d41d8cd98f00b204e9800998ecf8427e a8809b648143fe3e1cdcecadd6fd6b51"
                 }
             }
         }
@@ -4721,6 +4770,7 @@
                     "download": "d95af363c16cc789a6fb59f7387c4b5a d95af363c16cc789a6fb59f7387c4b5a",
                     "include-originals": "c223428bf405225a2ebd68605de82a92 c223428bf405225a2ebd68605de82a92",
                     "locale": "4ef00a200b9361cd76bb7e612b171c41 4ef00a200b9361cd76bb7e612b171c41",
+                    "locale-all": "d41d8cd98f00b204e9800998ecf8427e 7f4fba8cb78716218d65bdc99a4f7dac",
                     "namespace": "19dc8fb949c06dc3a6fe08434a8a5bfa 19dc8fb949c06dc3a6fe08434a8a5bfa",
                     "namespace-all": "904194c95bd357ff915f86f4d15f6b71 904194c95bd357ff915f86f4d15f6b71",
                     "output": "835a5a384c7e6ec876c700bc7cf2eccf 835a5a384c7e6ec876c700bc7cf2eccf",
@@ -4841,6 +4891,15 @@
     },
     "fof-mailing.json": {
         "fof-mailing": {
+            "admin": {
+                "permissions": {
+                    "mail_all": "d41d8cd98f00b204e9800998ecf8427e 470568e3dc6bf638082a6e65f3ff38db",
+                    "mail_individual": "d41d8cd98f00b204e9800998ecf8427e 5a6af6c215b692938a3b17f6305c993a"
+                }
+            },
+            "api": {
+                "no_recipients": "d41d8cd98f00b204e9800998ecf8427e 6485db23e0a4d11f77c370ea56672fd1"
+            },
             "email": {
                 "default_subject": "d41d8cd98f00b204e9800998ecf8427e 322775d3288a0c24d266034f3a5dfa8f"
             },
@@ -4851,8 +4910,25 @@
                 },
                 "modal_mail": {
                     "default_subject": "d41d8cd98f00b204e9800998ecf8427e 322775d3288a0c24d266034f3a5dfa8f",
-                    "subject_label": "d41d8cd98f00b204e9800998ecf8427e aa4f9da2b25a412891a329b2da00cf5f"
+                    "message_label": "d41d8cd98f00b204e9800998ecf8427e a8896e33fa9e7a2dbd39fa5e89acba3e",
+                    "recipients_label": "d41d8cd98f00b204e9800998ecf8427e f3211a69ac8ec9f7a9042ba074d59315",
+                    "recipients_placeholder": "d41d8cd98f00b204e9800998ecf8427e 580ace6de8b65b8fa3a02b945795ef05",
+                    "subject_label": "d41d8cd98f00b204e9800998ecf8427e aa4f9da2b25a412891a329b2da00cf5f",
+                    "submit_button": "d41d8cd98f00b204e9800998ecf8427e 447d65f0ceef21b9b509dd83b918ae56",
+                    "title_text": "d41d8cd98f00b204e9800998ecf8427e c6770e52ce4d82d90e548a80e40d5f28"
+                },
+                "modal_sent": {
+                    "on_its_way": "d41d8cd98f00b204e9800998ecf8427e 49a58d754515c3aa5f7c39a996265df3",
+                    "title_text": "d41d8cd98f00b204e9800998ecf8427e 7e6877390bf6085a94e758bb6eab9bff"
+                },
+                "recipient_kinds": {
+                    "email": "d41d8cd98f00b204e9800998ecf8427e d7ea5ecc74acba8b69fd87f2ec51b467",
+                    "group": "d41d8cd98f00b204e9800998ecf8427e e3fff669d6092973fb125db80aa01a04",
+                    "user": "d41d8cd98f00b204e9800998ecf8427e d4ecb267c792f3647fe2545e50234b13"
                 }
+            },
+            "ref": {
+                "default_subject": "d41d8cd98f00b204e9800998ecf8427e 76e78253bd2c527a863dcb1f76113c78"
             }
         }
     },
@@ -5155,6 +5231,7 @@
                     "confirmation_message": "536085a5b7eff804ad2eb338494be4f9 536085a5b7eff804ad2eb338494be4f9",
                     "heading": "a7d8f65994107a5c9c803c4334cd15be a7d8f65994107a5c9c803c4334cd15be",
                     "private_comment_heading": "1da66eb56c81512d2aed0969091e15f4 1da66eb56c81512d2aed0969091e15f4",
+                    "strikes_heading": "d41d8cd98f00b204e9800998ecf8427e 3d8cb02c8726fa855b6efaa83c10e26f",
                     "submit_button": "0afddaf8c238a159d068ce980674726c 0afddaf8c238a159d068ce980674726c"
                 }
             }
@@ -5193,7 +5270,9 @@
                     "title": "460fcdce371ae0e10e0ee0c12c79d2e4 460fcdce371ae0e10e0ee0c12c79d2e4"
                 },
                 "post": {
-                    "moving": "d41d8cd98f00b204e9800998ecf8427e cc0b65cbc992ccb118a0c7d03afac81f"
+                    "move": "d41d8cd98f00b204e9800998ecf8427e 441a5fceee3e58352a62d0a49e5f3fcc",
+                    "moving": "d41d8cd98f00b204e9800998ecf8427e cc0b65cbc992ccb118a0c7d03afac81f",
+                    "unmove": "d41d8cd98f00b204e9800998ecf8427e 4ad25ad0249493545fbb5eb1674a9511"
                 },
                 "post_stream": {
                     "post_moved": "d41d8cd98f00b204e9800998ecf8427e 96f69da944128ac0aef10787dc20aaee"
