@@ -1623,7 +1623,7 @@ return [
 		'__builtInLanguages' => ['fr'],
 	],
 	'tokenjenny-web3' => [
-		'tag' => 'https://raw.githubusercontent.com/tokenjenny/flarum-ext-web3/v0.0.2/resources/locale/en.yml',
+		'tag' => 'https://raw.githubusercontent.com/sijad/flarum-ext-web3/v0.0.2/resources/locale/en.yml',
 	],
 	'tpokorra-post-notification' => [
 		'tag' => 'https://raw.githubusercontent.com/tpokorra/flarum-ext-post-notification/0.4.8/resources/locale/en.yml',
