@@ -715,11 +715,11 @@
                 "missing": "Kaustas {path} pole midagi.",
                 "not_executable": "Kaust {path} on olemas, aga see pole käivitatav.",
                 "hidden_and_silent": "",
-                "did_not_run": "{path}",
+                "did_not_run": "Kausta {path} ei käivitatud. {error}",
                 "not_cli": ""
             },
             "process": {
-                "start_failed": "",
+                "start_failed": "Ei suutnud käivitada käsku {command}.",
                 "the_command": "käsk",
                 "the_command_start": "Käsk",
                 "timeout": ""
@@ -729,10 +729,10 @@
                 "cannot_list": "",
                 "journal_unreadable": "",
                 "not_inside": "",
-                "not_readable": "",
+                "not_readable": "Kaust {path} pole loetav.",
                 "not_single_name": "",
                 "remove_dir_failed": "",
-                "remove_failed": "",
+                "remove_failed": "Ei suutnud eemaldada kausta {path}.",
                 "resolves_outside": ""
             },
             "release_notes": {
@@ -754,7 +754,7 @@
                 "put_back_failed": "",
                 "remove_failed": "",
                 "restore_failed": "",
-                "restored": ""
+                "restored": "taastatud {file}"
             },
             "run": {
                 "dir_failed": "",
@@ -763,13 +763,13 @@
                 "failed_internal": "",
                 "failed_network": "",
                 "finished": "Lõpetatud",
-                "finished_phase": "",
+                "finished_phase": "Lõpetatud {phase}",
                 "lock_dir_failed": "",
                 "lock_failed": "",
                 "no_worker": "",
-                "nothing_to_undo": "",
-                "put_back": "",
-                "queue_worker": "",
+                "nothing_to_undo": "pole midagi tühistada",
+                "put_back": "Pane automaatselt tagasi: {undone}",
+                "queue_worker": "järjekorra töötaja",
                 "rolled_back": "",
                 "starting": "Alustamine",
                 "state_move_failed": "",
@@ -783,11 +783,11 @@
             "start": {
                 "abandoned_for": "",
                 "abandoned_no_usable": "",
-                "in_progress": "",
+                "in_progress": "Uuendamine on juba käimas.",
                 "in_progress_stale": "",
                 "lock_unwritable": "",
                 "no_nightly": "",
-                "not_a_package": "",
+                "not_a_package": "See pole paki nimi: {package}",
                 "not_direct": "",
                 "not_enough_memory": "",
                 "nothing_selected": "",
