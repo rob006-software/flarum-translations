@@ -1282,7 +1282,7 @@ return [
 		'beta' => 'https://raw.githubusercontent.com/migratetoflarum/fake-data/2.0.0-beta.1/resources/locale/en.yml',
 	],
 	'mrcaspan-flarum2-events-calendar' => [
-		'tag' => 'https://raw.githubusercontent.com/MrCaspan/flarum2-events-calendar/v1.3.1/resources/locale/en.yml',
+		'tag' => 'https://raw.githubusercontent.com/MrCaspan/flarum2-events-calendar/v1.4.0/resources/locale/en.yml',
 	],
 	'nwnuyhs-for-you' => [
 		'tag' => 'https://raw.githubusercontent.com/nwnuyhs/flarum-for-you/v1.0.2/locale/en.yml',
