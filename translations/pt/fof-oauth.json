@@ -4,27 +4,27 @@
             "configure_button_label": "Configurar com FoF OAuth",
             "settings_accessibility_label": "{name} definições",
             "permissions": {
-                "moderate_user_providers": ""
+                "moderate_user_providers": "Moderar as contas associadas dos utilizadores"
             },
             "settings": {
                 "advanced": {
-                    "heading": "",
-                    "log-oauth-errors-label": "",
-                    "log-oauth-errors-help": ""
+                    "heading": "Avançado",
+                    "log-oauth-errors-label": "Registar erros de OAuth",
+                    "log-oauth-errors-help": "Se ativado, os erros de OAuth serão registrados no registo do Flarum. Isso pode ajudar a depurar problemas de OAuth, mas também pode conter informações sensíveis."
                 },
                 "only_icons_label": "Mostrar apenas ícones dos botões de login (layout alternativo)",
-                "update_email_from_provider_label": "",
-                "update_email_from_provider_help": "",
-                "oauth_only_label": "",
-                "oauth_only_help": "",
-                "oauth_only_sign_up_closed_warning": "",
-                "disable_avatars_label": "",
-                "disable_avatars_help": "",
+                "update_email_from_provider_label": "Atualizar o endereço de e-mail pelo fornecedor",
+                "update_email_from_provider_help": "Quando esta opção está ativa, se iniciar sessão com um fornecedor OAuth cujo e-mail verificado difira do e-mail da conta no fórum, é enviada uma ligação de confirmação para o novo endereço e um aviso para o endereço atual. O endereço é alterado após a confirmação. Os fornecedores que não conseguem verificar o endereço, incluindo os que ainda não suportam esta funcionalidade, não alteram o e-mail.",
+                "oauth_only_label": "Permitir login e registo apenas com fornecedores OAuth",
+                "oauth_only_help": "Quando está ativa, esta opção obriga os membros a usar os fornecedores configurados para iniciar sessão e registar-se. Também impede a reposição da palavra-passe. Os administradores continuam a poder iniciar sessão com palavra-passe através da ligação «Início de sessão de administrador» na janela de início de sessão. As contas existentes sem fornecedor associado são associadas no primeiro início de sessão através de um fornecedor que confirme o mesmo endereço de e-mail. Nos restantes casos, é necessária a ajuda de um administrador. A opção só tem efeito se houver um fornecedor ativo. Mantenha «Registar» definido como «Aberto» em Permissões para permitir registos através de um fornecedor.\n",
+                "oauth_only_sign_up_closed_warning": "O registo está definido como Fechado em <a>Permissões</a>. O Flarum também usa essa definição para registos por fornecedores, então ninguém pode se registar enquanto estiver fechado.",
+                "disable_avatars_label": "Desativar avatares do fornecedor",
+                "disable_avatars_help": "Se ativado, o avatar do utilizador não será em dia para o avatar do fornecedor no registo. Isso afeta apenas registos futuros e não altera o avatar de utilizadores existentes.\n",
                 "providers": {
                     "callback_url_text": "Se necessário, definir o URL de callback para {url}.",
-                    "group_label": "",
-                    "group_help": "",
-                    "no_group_label": "",
+                    "group_label": "Atribuir Grupo",
+                    "group_help": "Selecione um grupo para atribuir automaticamente aos utilizadores que se registarem utilizando este fornecedor.",
+                    "no_group_label": "Sem atribuição de grupo",
                     "discord": {
                         "description": "Criei uma aplicação no seguinte endereço {link}. Adicione o endereço de redirecionamento no tabulador OAuth2.",
                         "client_id_label": "=> fof-oauth.ref.settings.client_id",
@@ -36,10 +36,10 @@
                         "app_secret_label": "=> fof-oauth.ref.settings.app_secret"
                     },
                     "flarum": {
-                        "description": "",
-                        "forum_url_label": "",
-                        "client_id_label": "",
-                        "client_secret_label": ""
+                        "description": "Permite aos membros iniciar sessão com a sua conta noutro fórum Flarum. Esse fórum precisa da extensão OAuth Provider ({link}). Na página de administração desse fórum, adicione um cliente com o endereço URL de retorno indicado abaixo e copie para aqui o ID e o segredo do cliente.",
+                        "forum_url_label": "Endereço URL do fórum (por exemplo, https://discuss.example.com)",
+                        "client_id_label": "=> fof-oauth.ref.settings.client_id",
+                        "client_secret_label": "=> fof-oauth.ref.settings.client_secret"
                     },
                     "github": {
                         "description": "Crie uma aplicação OAuth em {link}.",
@@ -56,7 +56,7 @@
                         "description": "Criar um link para a aplicação em {link}.",
                         "client_id_label": "=> fof-oauth.ref.settings.client_id",
                         "client_secret_label": "=> fof-oauth.ref.settings.client_secret",
-                        "hosted_domain_label": ""
+                        "hosted_domain_label": "Domínio Hospedado (G suite/Google Apps for Business, opcional)"
                     },
                     "linkedin": {
                         "description": "Crie uma aplicação em {link}.",
@@ -73,13 +73,13 @@
         },
         "forum": {
             "log_in": {
-                "unverified_email_in_use": "",
-                "unverified_email_in_use_oauth_only": "",
-                "admin_log_in_link": "",
+                "unverified_email_in_use": "{provider} não confirmou este endereço de e-mail, pelo que não o podemos usar para iniciar sessão. Se já tem uma conta, inicie sessão abaixo e associe {provider} nas definições da conta.",
+                "unverified_email_in_use_oauth_only": "{provider} não confirmou este endereço de e-mail, então não podemos usá-lo para o seu login. Confirme o endereço com {provider} e tente novamente, ou peça ajuda a um administrador.",
+                "admin_log_in_link": "Iniciar sessão como administrador",
                 "with_button": "Entrar com {provider}",
                 "with_discord_button": "=> fof-oauth.forum.log_in.with_button",
                 "with_facebook_button": "=> fof-oauth.forum.log_in.with_button",
-                "with_flarum_button": "",
+                "with_flarum_button": "=> fof-oauth.forum.log_in.with_button",
                 "with_github_button": "=> fof-oauth.forum.log_in.with_button",
                 "with_gitlab_button": "=> fof-oauth.forum.log_in.with_button",
                 "with_google_button": "=> fof-oauth.forum.log_in.with_button",
@@ -92,7 +92,7 @@
                         "label": "Contas associadas",
                         "last-used-label": "Usado em",
                         "link-created-label": "Hiperligação criada",
-                        "identification-label": "",
+                        "identification-label": "ID {provider}",
                         "orphaned-account": "Ligou-se anteriormente com este provedor, mas este forum entretanto desactivou a opção de entrar com este método.",
                         "help": "Estas contas ligadas permitem que efectue o login no forum usando outros provedores.",
                         "identifier-label": "ID {provider}",
@@ -103,7 +103,7 @@
             "providers": {
                 "discord": "=> fof-oauth.lib.providers.discord",
                 "facebook": "=> fof-oauth.lib.providers.facebook",
-                "flarum": "",
+                "flarum": "=> fof-oauth.lib.providers.flarum",
                 "github": "=> fof-oauth.lib.providers.github",
                 "gitlab": "=> fof-oauth.lib.providers.gitlab",
                 "google": "=> fof-oauth.lib.providers.google",
@@ -111,9 +111,9 @@
                 "twitter": "=> fof-oauth.lib.providers.twitter"
             },
             "account_linked": {
-                "title": "",
-                "body": "",
-                "dismiss_button": ""
+                "title": "Conta associada",
+                "body": "A sua conta <strong>{username}</strong> em {forum} agora está associada a {provider}. De agora em diante, Pode entrar com a palavra-passe do fórum ou com {provider}.",
+                "dismiss_button": "Entendi"
             },
             "signup": {
                 "username_help": "Por favor escolha um Nome de utilizador pelo qual será conhecido aqui"
@@ -122,21 +122,21 @@
             "error": {
                 "bad_verification_code": "Token de verificação inválido ou expirado. Por favor tente novamente.",
                 "invalid_state": "Estado inválido. Por favor tente novamente.",
-                "already_linked": "",
-                "provider_misconfigured": ""
+                "already_linked": "Esta conta já está associada a outro utilizador.",
+                "provider_misconfigured": "Este método de início de sessão não está configurado corretamente. Contacte a administração do fórum."
             }
         },
         "email": {
             "provider_email_change_notice": {
-                "subject": "",
-                "body": ""
+                "subject": "Alteração de Endereço de E-mail Pedida",
+                "body": "Depois de iniciar sessão em {forum} com {provider}, foi pedida a alteração do endereço de e-mail da sua conta para {new_email}. A alteração entra em vigor quando confirmar o novo endereço.\n\nSe não pediu esta alteração, a sua conta {provider} pode estar comprometida. Proteja-a e contacte a administração de {forum}.\n"
             }
         },
         "lib": {
             "providers": {
                 "discord": "Discord",
                 "facebook": "Facebook",
-                "flarum": "",
+                "flarum": "Flarum",
                 "github": "GitHub",
                 "gitlab": "GitLab",
                 "google": "Google",
@@ -145,8 +145,8 @@
             },
             "gambits": {
                 "sso": {
-                    "key": "",
-                    "hint": ""
+                    "key": "sso",
+                    "hint": "um fornecedor de login"
                 }
             }
         },
