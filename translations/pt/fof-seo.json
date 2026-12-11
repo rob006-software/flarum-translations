@@ -11,12 +11,12 @@
                 "category_label": "SEO"
             },
             "header": {
-                "title": "Otimização para Motores de Busca",
+                "title": "Otimização para motores de pesquisa",
                 "tools": "Ferramentas",
                 "health_check": "Verificação de saúde",
                 "seo_settings": "Configurações de SEO",
                 "sitemap_info": "Informações do sitemap",
-                "search_engines_info": "Informações dos motores de busca",
+                "search_engines_info": "Informações sobre motores de pesquisa",
                 "setup_ssl": "Configurar SSL"
             },
             "dashboard": {
@@ -30,9 +30,9 @@
                     "title": "Configurações de rastreamento de publicações",
                     "intro": "<b>Leia este diálogo com atenção.</b> Esta função só será executada ao atualizar a página de uma discussão. Pode alterar esta opção mais tarde.",
                     "mode_main_title": "Indexar apenas a publicação principal (predefinição)",
-                    "mode_main_help": "O motor de busca mostrará apenas a publicação principal nos resultados de pesquisa. Isto não afetará a velocidade de carregamento quando navegar até ela através de ligações do fórum.",
+                    "mode_main_help": "O motor de pesquisa apresenta apenas a publicação principal nos resultados. Isto não afeta o tempo de carregamento quando acede à publicação através de ligações do fórum.",
                     "mode_all_title": "Indexar todas as publicações de uma discussão (configuração ativada)",
-                    "mode_all_help": "Os motores de busca compreenderão as discussões e poderão até mostrar algumas publicações relevantes abaixo dos resultados de pesquisa. Com a extensão \"<a>Best Answer</a>\" instalada e ativada no seu fórum, a discussão será marcada como \"respondida\" nos resultados de pesquisa e o utilizador será redirecionado para essa publicação específica. Cada resposta é também exposta com as suas contagens de gostos e votos positivos, para que os motores de busca identifiquem as respostas mais úteis mesmo sem a extensão Best Answer. <b>No entanto, dependendo das configurações do seu servidor, isto pode ser mais pesado</b>. Pode custar algum desempenho, pelo que depende da velocidade do seu servidor para ativar esta funcionalidade.",
+                    "mode_all_help": "Os motores de pesquisa podem interpretar as discussões e apresentar publicações relevantes por baixo dos resultados. Se a extensão «<a>Best Answer</a>» estiver instalada e ativa, a discussão é assinalada como respondida nos resultados, que encaminham o utilizador para a publicação da resposta. O número de gostos e de votos positivos de cada resposta também fica disponível para ajudar os motores de pesquisa a identificar as respostas mais úteis, mesmo sem a extensão Best Answer. <b>Esta opção pode exigir mais recursos, consoante as definições do servidor</b>. Considere o desempenho do servidor antes de a ativar.",
                     "question": "Pretende ativar esta funcionalidade?",
                     "switch_label": "Rastrear todas as publicações (mais lento ao atualizar a página, mas os resultados de pesquisa serão melhores)"
                 },
@@ -70,14 +70,14 @@
                 },
                 "crawl": {
                     "heading": "Rastreamento de publicações",
-                    "help": "Configure como os motores de busca rastreiam as publicações do seu fórum.",
+                    "help": "Define como os motores de pesquisa rastreiam as publicações das discussões para as apresentar nos resultados.",
                     "button": "Configurar rastreamento de publicações"
                 },
                 "indexing": {
                     "heading": "Indexação",
                     "profiles_label": "Perfis de indexação",
                     "profiles_help": "Selecione os perfis de indexação para o seu fórum.",
-                    "tags_help": "Selecione as etiquetas que pretende incluir ou excluir da indexação.",
+                    "tags_help": "As discussões com as etiquetas selecionadas e as páginas dessas etiquetas ficam fora dos resultados de pesquisa através da metaetiqueta «noindex». Os motores de pesquisa continuam a seguir as ligações. A seleção de uma etiqueta principal também abrange as suas subetiquetas.",
                     "tags_button": "Configurar etiquetas",
                     "tags_none_selected": "Nenhuma etiqueta selecionada"
                 },
@@ -93,14 +93,14 @@
                 },
                 "updated": {
                     "heading": "Data de atualização",
-                    "help": "Mostra a data da última atualização nos resultados dos motores de busca.",
+                    "help": "Quando estiver pronto, clique no botão abaixo para voltar a verificar o estado desta definição.",
                     "button": "Configurar data de atualização"
                 }
             },
             "pages": {
                 "search_engines": {
-                    "heading": "Motores de busca",
-                    "intro": "Submeta o seu sitemap aos principais motores de busca para uma indexação mais rápida.",
+                    "heading": "Registar o sítio nos motores de pesquisa",
+                    "intro": "É útil dar a conhecer o seu sítio aos motores de pesquisa. Esta página explica como o fazer.",
                     "sitemap_tip": "Recomenda-se ter um sitemap pronto antes de concluir este guia. Se ainda não tem um sitemap, <a>clique aqui para saber mais sobre eles</a>.",
                     "google_heading": "Google Search Console",
                     "google_visit": "Se pretende adicionar o seu site aos resultados de pesquisa do Google, visite o {link}. Terá de adicionar o seu site e verificar que é o proprietário do nome de domínio associado.",
@@ -118,21 +118,21 @@
                 },
                 "sitemap": {
                     "why_heading": "Porquê um sitemap?",
-                    "why_body": "Um sitemap ajuda os motores de busca a descobrir e indexar o conteúdo do seu fórum de forma mais eficiente.",
+                    "why_body": "Um mapa do sítio é um ficheiro XML que lista as páginas disponíveis. Os rastreadores e os motores de pesquisa utilizam-no para encontrar as páginas do seu sítio.",
                     "generated_note": "O sitemap é gerado automaticamente por esta extensão.",
                     "which_extension_heading": "Qual extensão de sitemap devo utilizar?",
                     "which_extension_body": "{link} é a extensão sugerida para instalar no Flarum. Recomendamos vivamente que instale e ative esta extensão.",
                     "which_extension_details": "Esta extensão garante que os rastreadores encontrem as <b>discussões</b> do seu fórum, as <b>etiquetas</b> (quando a extensão está ativada) e a extensão <b>Pages</b> (quando instalada e ativada). Disponibiliza automaticamente um sitemap.xml.",
                     "robots_heading": "Ficheiro robots.txt",
-                    "robots_body": "A mesma extensão gera também um <b>robots.txt</b> para o seu fórum. Este ficheiro informa os motores de busca sobre as áreas que podem rastrear e aponta para o seu sitemap, pelo que a instalação trata de ambos os ficheiros de uma só vez — não há mais nada a configurar.",
+                    "robots_body": "A mesma extensão também gera um ficheiro <b>robots.txt</b> para o fórum. O ficheiro indica aos motores de pesquisa as áreas que podem rastrear e onde encontrar o mapa do sítio. A instalação da extensão trata dos dois ficheiros sem configuração adicional.",
                     "just_installed_heading": "Acabou de instalar a extensão?",
-                    "just_installed_body": "Após a instalação, submeta o seu sitemap aos motores de busca para uma indexação mais rápida."
+                    "just_installed_body": "Nesse caso, clique na extensão na barra lateral esquerda e ative-a. O aviso desaparecerá."
                 },
                 "ssl": {
                     "intro_heading": "SSL e SEO",
                     "intro_body": "A consciência sobre segurança e privacidade na web está a crescer. <b>Quase todos</b> os programadores/proprietários de sites querem que o seu site seja seguro para os visitantes, para que não precisem de temer que os seus dados sejam comprometidos por hackers ou por quem se faz passar pelo site.",
-                    "rankings_heading": "Os motores de busca {icon} as ligações seguras",
-                    "rankings_body": "Os sites sem SSL podem ser penalizados pelos motores de busca.",
+                    "rankings_heading": "Os motores de pesquisa {icon} ligações seguras",
+                    "rankings_body": "Quando o sítio não usa uma ligação segura, os motores de pesquisa podem colocá-lo abaixo de outros nos resultados ou deixar de o indexar.",
                     "rankings_body_ssl": "O seu site já utiliza SSL. Excelente!",
                     "what_heading": "O que é o SSL?",
                     "what_body": "A maioria das pessoas conhece o <b>https</b> utilizado em ligações seguras como SSL: <i>Secure Sockets Layer</i>. Oficialmente chama-se TLS: <i>Transport Layer Security</i>. Este método é utilizado para criar uma ligação segura ao seu servidor web, o que impede que atacantes ou outros servidores se façam passar pelo seu site e mantém os seus visitantes seguros. Se isso acontecer, a ligação SSL será quebrada e o navegador do visitante avisará que não é de confiança.",
@@ -141,10 +141,10 @@
                     "added_heading": "SSL configurado?",
                     "added_body": "Ótimo! Agora edite o seu <b>config.php</b> e altere a <b>'url'</b> para <b>https</b>!",
                     "no_ssl_heading": "E se eu não quiser adicionar SSL?",
-                    "no_ssl_body": "Nesse caso, pode desinstalar esta extensão, pois os motores de busca <b>não indexarão o seu fórum</b> ou irão classificá-lo muito abaixo de outros sites por razões de segurança."
+                    "no_ssl_body": "Nesse caso, pode desinstalar esta extensão. Por razões de segurança, os motores de pesquisa <b>podem deixar de indexar o fórum</b> ou colocá-lo muito abaixo de outros sítios nos resultados."
                 },
                 "health": {
-                    "legend": "Para os melhores resultados de busca, garanta que todas as verificações estejam verdes.",
+                    "legend": "Para melhorar os resultados de pesquisa, certifique-se de que todas as verificações aparecem a verde.",
                     "default_button": "Atualizar configuração",
                     "table": {
                         "technique": "Técnica",
@@ -157,29 +157,29 @@
                     "checks": {
                         "description": {
                             "label": "Verifica se o seu fórum tem uma descrição",
-                            "reason_missing": "ainda não definiu uma descrição para o fórum!",
-                            "reason_default": "não alterou a descrição predefinida do fórum após a instalação!",
+                            "reason_missing": "Ainda não definiu uma descrição para o fórum.",
+                            "reason_default": "Ainda não alterou a descrição predefinida do fórum após a instalação.",
                             "reason_too_short": "A descrição do seu fórum tem menos de 20 caracteres. Amplie-a para obter melhores resultados de pesquisa.",
                             "button": "Atualizar descrição"
                         },
                         "keywords": {
                             "label": "Verifica se o seu fórum tem palavras-chave definidas",
-                            "reason": "ainda não definiu palavras-chave para o fórum!",
+                            "reason": "Ainda não definiu palavras-chave para o fórum.",
                             "button": "Atualizar palavras-chave"
                         },
                         "ssl": {
                             "label": "Verifica se o seu site tem uma ligação segura disponível (SSL/TLS)",
-                            "reason": "O seu fórum não força uma ligação SSL/TLS (uma ligação segura com o seu site). A maioria dos motores de busca não indexará o seu site ou rebaixará a sua classificação se não tiver uma ligação segura disponível.",
+                            "reason": "O fórum não redireciona obrigatoriamente para uma ligação segura SSL/TLS. Sem uma ligação segura, a maioria dos motores de pesquisa não indexa o sítio ou coloca-o mais abaixo nos resultados.",
                             "button": "Como configurar SSL"
                         },
                         "crawl": {
                             "label": "Reveja as configurações de rastreamento de publicações",
-                            "reason": "precisa de rever esta configuração para passar.",
+                            "reason": "Tem de rever esta definição para que a verificação passe.",
                             "button": "Rever configurações de publicações"
                         },
                         "social_media": {
                             "label": "Configure uma imagem de redes sociais",
-                            "reason": "não definiu uma imagem de redes sociais para o seu fórum. Recomenda-se definir uma. Por agora, o seu favicon será usado como pré-visualização nas redes sociais.",
+                            "reason": "Ainda não definiu uma imagem do fórum para as redes sociais. É aconselhável definir uma. Até lá, o ícone do fórum será usado nas pré-visualizações nas redes sociais.",
                             "button": "Atualizar imagem"
                         },
                         "sitemap": {
@@ -189,15 +189,15 @@
                         },
                         "robots": {
                             "label": "Verifica se o seu fórum tem um robots.txt disponível",
-                            "reason": "O seu robots.txt é fornecido pela extensão FriendsOfFlarum sitemap. Instale-a e ative-a para disponibilizar um robots.txt aos motores de busca.",
+                            "reason": "A extensão FriendsOfFlarum Sitemap fornece o ficheiro robots.txt. Instale e ative a extensão para disponibilizar esse ficheiro aos motores de pesquisa.",
                             "button": "Ler mais sobre como adicionar um robots.txt"
                         },
                         "meta_tags": {
                             "label": "Verifica se o seu fórum tem meta tags disponíveis (geradas por este plugin)"
                         },
                         "search_engines": {
-                            "label": "Registe o seu fórum nos motores de busca",
-                            "reason": "precisa de rever isto para passar.",
+                            "label": "Registar o fórum nos motores de pesquisa",
+                            "reason": "Tem de rever esta opção para que a verificação passe.",
                             "button": "Mais informações"
                         },
                         "review": {
@@ -240,12 +240,12 @@
                 },
                 "meta_title": {
                     "label": "Meta título",
-                    "help": "Título nos motores de busca.",
+                    "help": "Título apresentado nos motores de pesquisa.",
                     "placeholder": "Introduza o título da página"
                 },
                 "meta_description": {
                     "label": "Meta descrição",
-                    "help": "Descreve o item e é apresentada nos motores de busca."
+                    "help": "Descrição do item apresentada nos motores de pesquisa."
                 },
                 "keywords": {
                     "label": "Palavras-chave",

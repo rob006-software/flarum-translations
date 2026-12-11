@@ -164,8 +164,8 @@
         },
         "api": {
             "keys_invalid": "Não foi possível ativar as notificações push porque o seu navegador forneceu chaves de encriptação inválidas. Por favor, tente ativar as notificações novamente.",
-            "endpoint_https_required": "Não foi possível ativar as notificações push porque o seu navegador forneceu um URL de serviço push inválido: '{url}'. É obrigatório um URL HTTPS válido.",
-            "endpoint_host_not_allowed": "Não foi possível ativar as notificações push porque o servidor do serviço push '{host}' utilizado pelo seu navegador não é permitido. Por favor, contacte o administrador do fórum."
+            "endpoint_https_required": "Não foi possível ativar as notificações push porque o browser indicou um endereço URL inválido para o serviço push: «{url}». É necessário um endereço URL HTTPS válido.",
+            "endpoint_host_not_allowed": "Não foi possível ativar as notificações push porque o servidor do serviço push utilizado pelo browser, «{host}», não é permitido. Contacte a administração do fórum."
         },
         "views": {
             "offline": {

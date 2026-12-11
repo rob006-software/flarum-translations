@@ -54,7 +54,7 @@
                 "links": "=> fof-links.ref.links",
                 "description": "Eles aparecem na navegação do fórum, na ordem em que estão listados aqui.",
                 "create_button": "=> fof-links.ref.create_link",
-                "preconfigured": "Os ligações deste fórum foram pré-configurados no código e não podem ser editados aqui.",
+                "preconfigured": "As ligações deste fórum foram definidas no código e não podem ser editadas aqui.",
                 "no_url": "Sem ligação, apresentado como etiqueta",
                 "reorder_help": "Arraste uma ligação pela alça para reordená-lo, ou solte-o sobre outro para aninhá-lo abaixo. Com uma alça em foco, as setas do teclado fazem o mesmo.",
                 "reorder_loading": "Preparando a lista para reordenação…",
@@ -73,12 +73,12 @@
             "settings": {
                 "heading": "Definições",
                 "show_icons_only_on_tablet": "Mostrar apenas ícones em ecrãs de tablet",
-                "show_icons_only_on_tablet_help": "Oculta os títulos dos ligações entre 768px e 991px de largura, onde a navegação tem menos espaço. Os títulos continuam sendo anunciados por leitores de ecrã."
+                "show_icons_only_on_tablet_help": "Oculta os títulos das ligações entre 768 e 991 píxeis de largura, quando a navegação tem menos espaço. Os leitores de ecrã continuam a anunciar os títulos."
             }
         },
         "forum": {
             "header": {
-                "toggle_dropdown_accessible_label": "Mostrar os ligações abaixo de {title}"
+                "toggle_dropdown_accessible_label": "Mostrar as ligações abaixo de {title}"
             }
         },
         "ref": {

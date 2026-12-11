@@ -53,7 +53,7 @@
                 "help": {
                     "toggle": "Ajuda da pesquisa",
                     "multiple": "Combine valores com vírgulas para corresponder a qualquer um deles, ex.: action:post.created,post.deleted",
-                    "negate": "Prefixe um filtro com um sinal de menos para excluir correspondências, ex.: -client:cli"
+                    "negate": "Anteponha um sinal de menos a um filtro para omitir as correspondências, por exemplo, -client:cli"
                 },
                 "empty": "Sem resultados",
                 "loadMore": "Carregar mais",

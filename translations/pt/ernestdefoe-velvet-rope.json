@@ -90,13 +90,13 @@
                 "lead_in": "Introdução após o limite",
                 "lead_in_help": "Quantos caracteres da primeira publicação um visitante ainda vê. 0 para nenhum.",
                 "by_ip": "Contar também por endereço de rede",
-                "by_ip_help": "Deteta visitantes que limpam ou recusam cookies. Pessoas que partilham o mesmo endereço (um escritório, uma escola, uma rede móvel) partilham a mesma quota e, com os motores de busca desativados abaixo, um rastreador também seria contado. Apenas um hash com chave do endereço é guardado durante o período.",
+                "by_ip_help": "Deteta visitantes que apagam ou recusam cookies. Quem partilha um endereço IP, por exemplo, num escritório, numa escola ou numa rede móvel, partilha o mesmo limite de acesso. Se o acesso dos motores de pesquisa estiver desativado abaixo, os rastreadores também contam para esse limite. Durante o período definido, só é guardado um hash do endereço calculado com uma chave.",
                 "exempt": "Sempre gratuito nestas etiquetas",
                 "exempt_help": "As discussões nestas etiquetas nunca são contadas."
             },
             "crawlers": {
-                "heading": "Motores de busca",
-                "enabled": "Permitir que os motores de busca leiam conteúdo restrito",
+                "heading": "Motores de pesquisa",
+                "enabled": "Permitir que os motores de pesquisa leiam conteúdo com acesso restrito",
                 "help": "Os rastreadores da Google, Bing, Apple, Yandex e Baidu, verificados por DNS (nunca apenas pelo user agent), leem tudo e indexam-no com os dados estruturados de paywall que a Google exige (isAccessibleForFree), para que não seja considerado cloaking. Desative e verão o mesmo que os visitantes: o seu SEO mantém apenas as publicações gratuitas."
             },
             "preview": {

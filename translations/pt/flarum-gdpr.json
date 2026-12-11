@@ -100,9 +100,9 @@
                 "default_user_action": "Sem ação, coberto pelo tratamento predefinição da tabela de utilizadores.",
                 "no_action": "Nenhuma ação tomada.",
                 "posts": {
-                    "anonymize_description": "Remove o endereço IP de todos as publicações feitos pelo utilizador.",
-                    "delete_description": "Elimina todos as publicações feitos pelo utilizador.",
-                    "export_description": "Exporta todos as publicações feitos pelo utilizador. Dados restritos ao conteúdo, data de criação, endereço IP e ID da discussão."
+                    "anonymize_description": "Remove o endereço IP de todas as publicações feitas pelo utilizador.",
+                    "delete_description": "Elimina todas as publicações feitas pelo utilizador.",
+                    "export_description": "Exporta todas as publicações feitas pelo utilizador. Inclui apenas o conteúdo, a data de criação, o endereço IP e o ID da discussão."
                 },
                 "tokens": {
                     "delete_description": "Elimina todos os tokens criados pelo utilizador.",
@@ -181,14 +181,14 @@
                 "text": "{name} pediu a eliminação da conta.",
                 "comments_label": "Comentários (opcional)",
                 "anonymization_button": "Anonimizar utilizador",
-                "deletion_button": "eliminar utilizador",
+                "deletion_button": "Eliminar utilizador",
                 "requested_at": "Pedida: {date}",
                 "confirmed_at": "Confirmada: {date}",
                 "eligible_at": "Elegível para processamento automático: {date}"
             },
             "request_erasure": {
                 "title": "Pedir eliminação de conta",
-                "reason": "Você forneceu o seguinte motivo: {reason}",
+                "reason": "Indicou o seguinte motivo: {reason}",
                 "status": {
                     "awaiting_user_confirmation": "Tem de ter recebido um e-mail para confirmar O seu pedido de eliminação de conta.\n",
                     "user_confirmed": "Confirmou O seu pedido de eliminação de conta. A ação será tomada em até 30 dias, conforme exigido pelo RGPD.\n"

@@ -5,7 +5,7 @@
                 "locked_by_env": "Definido por uma variável de ambiente como {value} — altere lá, não aqui.",
                 "locked_by_code": "Definido no código (config.php ou extend.php) como {value} — altere lá, não aqui.",
                 "mail_title": "Entrega de E-mails",
-                "mail_help": "Controle quantos e-mails são enviados ao mesmo tempo. Cada worker envia um\ne-mail de cada vez, pelo que este é o número de mensagens de saída simultâneas.\nDefina para o limite de ligações simultâneas do seu fornecedor de e-mail para não\no exceder. Deixe em branco para a predefinição (1).\n",
+                "mail_help": "Define quantos e-mails podem ser enviados em simultâneo. Cada processo de trabalho envia um e-mail de cada vez, pelo que o valor corresponde ao número de mensagens que podem sair ao mesmo tempo. Utilize o limite de ligações simultâneas do serviço de e-mail para evitar excedê-lo. Para usar o valor predefinido (1), deixe em branco.\n",
                 "email_concurrency": "E-mails de saída simultâneos",
                 "email_concurrency_help": "O número máximo de e-mails entregues de uma só vez. Uma variável de ambiente\n(REDIS_HORIZON_EMAIL_CONCURRENCY) ou um valor no config.php, se definidos,\nsubstituem este valor.\n",
                 "trim_title": "Configurações de Limpeza",
