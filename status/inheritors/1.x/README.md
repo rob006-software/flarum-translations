@@ -15,7 +15,7 @@ are fully in sync and are not listed here.
 | [German (formal)](de@formal.md) (`de@formal`) | 3 | 7 | 3 |
 | [Hebrew](he.md) (`he`) | 1 | 2 | 1 |
 | [Japanese](ja.md) (`ja`) | 20 | 0 | 1 |
-| [Persian](fa.md) (`fa`) | 0 | 4 | 1 |
+| [Persian](fa.md) (`fa`) | 0 | 5 | 2 |
 | [Polish](pl.md) (`pl`) | 1 | 0 | 1 |
 | [Spanish](es.md) (`es`) | 3 | 8 | 2 |
 | [Spanish (formal)](es@formal.md) (`es@formal`) | 3 | 8 | 2 |
