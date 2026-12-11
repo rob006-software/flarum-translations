@@ -2,39 +2,39 @@
     "tapao-moderationai": {
         "admin": {
             "settings": {
-                "title": "",
-                "api_key_label": "",
-                "api_key_placeholder": "",
-                "model_label": "",
-                "enabled_label": "",
-                "mode_label": "",
-                "mode_sync": "",
-                "mode_async": "",
-                "scan_images_label": "",
-                "scan_private_messages_label": "",
-                "exempt_groups_label": "",
-                "thresholds_heading": "",
-                "trust_skip_threshold_label": "",
-                "trust_skip_threshold_help": "",
-                "webhook_url_label": "",
-                "webhook_url_help": "",
-                "test_connection": "",
-                "connection_ok": "",
-                "connection_fail": ""
+                "title": "Definições da ModerationAI",
+                "api_key_label": "Chave da API da OpenAI",
+                "api_key_placeholder": "sk-...",
+                "model_label": "Modelo de moderação",
+                "enabled_label": "Ativar moderação automática",
+                "mode_label": "Modo de moderação",
+                "mode_sync": "Síncrono (bloquear antes de guardar)",
+                "mode_async": "Assíncrono (rever depois de guardar)",
+                "scan_images_label": "Moderar imagens (requer omni-moderation-latest)",
+                "scan_private_messages_label": "Moderar mensagens privadas (fof/byobu)",
+                "exempt_groups_label": "Grupos de utilizadores isentos",
+                "thresholds_heading": "Limiares e ações por categoria",
+                "trust_skip_threshold_label": "Pontuação de confiança — limiar de isenção (0–100)",
+                "trust_skip_threshold_help": "Os utilizadores acima deste limiar ficam isentos de moderação (sistema de confiança).",
+                "webhook_url_label": "Endereço URL do webhook (opcional)",
+                "webhook_url_help": "Envia dados JSON por POST sempre que um item é sinalizado.",
+                "test_connection": "Testar ligação à API",
+                "connection_ok": "✓ Ligação à API estabelecida",
+                "connection_fail": "✗ Falha na ligação à API — verifique a chave da API"
             },
             "log": {
-                "title": "",
-                "approve": "",
-                "reject": "",
-                "escalate": "",
-                "pending": "",
-                "decision_approved": "",
-                "decision_rejected": ""
+                "title": "Registo de moderação",
+                "approve": "Aprovar",
+                "reject": "Rejeitar (restaurar conteúdo)",
+                "escalate": "Encaminhar para revisão",
+                "pending": "A aguardar revisão",
+                "decision_approved": "✓ Aprovado",
+                "decision_rejected": "✗ Rejeitado (restaurado)"
             }
         },
         "forum": {
-            "post_under_review": "",
-            "upload_rejected": ""
+            "post_under_review": "A sua publicação está a ser revista pelo nosso sistema de moderação e aparecerá em breve.",
+            "upload_rejected": "Este ficheiro foi rejeitado pelo sistema de moderação de conteúdos."
         }
     }
 }

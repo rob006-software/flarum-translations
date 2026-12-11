@@ -2,15 +2,15 @@
     "fof-first-post-approval": {
         "admin": {
             "permissions": {
-                "bypass": ""
+                "bypass": "Publicar sem aprovação do primeiro publicação"
             },
             "settings": {
-                "discussionCount": "",
-                "discussionCount_help": "",
-                "postCount": "",
-                "postCount_help": "",
-                "restrictPrivateDiscussions": "",
-                "restrictPrivateDiscussions_help": ""
+                "discussionCount": "Número de primeiras discussões que exigem aprovação",
+                "discussionCount_help": "Defina 0 para reter novas discussões para aprovação com base no número de publicações.",
+                "postCount": "Número de publicações iniciais que exigem aprovação",
+                "postCount_help": "Depois de aprovar este número de publicações de um utilizador, as suas publicações passam a ser publicadas imediatamente.",
+                "restrictPrivateDiscussions": "Impedir discussões privadas até a aprovação",
+                "restrictPrivateDiscussions_help": "Discussões privadas não podem ser retidas para aprovação, então utilizadores ainda sujeitos à aprovação do primeiro publicação são impedidos de iniciá-las. Desative para deixá-los iniciar discussões privadas livremente."
             }
         }
     }

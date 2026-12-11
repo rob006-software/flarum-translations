@@ -2,132 +2,132 @@
     "fof-webhooks": {
         "actions": {
             "discussion": {
-                "started": "",
+                "started": "Iniciou a discussão `{1}`",
                 "renamed": {
                     "title": "Discussão renomeada `{1}`",
-                    "description": ""
+                    "description": "Novo título: {1}"
                 },
-                "hidden": "",
-                "restored": "",
-                "deleted": ""
+                "hidden": "Ocultou a discussão `{1}`",
+                "restored": "Restaurou a discussão `{1}`",
+                "deleted": "Eliminou a discussão `{1}`"
             },
             "group": {
-                "created": "",
-                "renamed": "",
-                "deleted": ""
+                "created": "Criou o grupo `{1}`",
+                "renamed": "Renomeou um grupo para `{1}`",
+                "deleted": "Eliminou o grupo `{1}`"
             },
             "post": {
-                "posted": "",
-                "revised": "",
-                "hidden": "",
-                "restored": "",
-                "deleted": "",
-                "approved": ""
+                "posted": "Novo publicação em `{1}`",
+                "revised": "Editou uma publicação em `{1}`",
+                "hidden": "Ocultou uma publicação em `{1}`",
+                "restored": "Restaurou uma publicação em `{1}`",
+                "deleted": "Eliminou uma publicação em `{1}`",
+                "approved": "Aprovou uma publicação em `{1}`"
             },
             "user": {
-                "registered": "",
+                "registered": "Novo utilizador registado",
                 "renamed": {
-                    "title": "",
-                    "description": ""
+                    "title": "Alterou o nome de utilizador de `{1}`",
+                    "description": "Novo nome de utilizador: {1}"
                 },
-                "deleted": ""
+                "deleted": "Eliminou o utilizador `{1}`"
             }
         },
         "adapters": {
             "errors": {
-                "404": ""
+                "404": "Webhook Não Encontrado"
             }
         },
         "admin": {
             "errors": {
-                "service_not_found": "",
-                "url_invalid": "",
-                "tag_invalid": "",
-                "tag_disabled": ""
+                "service_not_found": "O serviço \"{service}\" não foi encontrado.",
+                "url_invalid": "O endereço URL não é válida para o serviço selecionado.",
+                "tag_invalid": "Este webhook está restrito a uma etiqueta inválida. A restrição não será aplicada. Confirme se é isto que pretende.",
+                "tag_disabled": "Este webhook estava restrito a uma etiqueta, mas a extensão Tags está desativada. A restrição não será aplicada. Confirme se é isto que pretende."
             },
             "nav": {
-                "desc": ""
+                "desc": "Webhooks de saída personalizáveis para o seu fórum."
             },
             "settings": {
-                "debug_label": "",
-                "debug_help": "",
+                "debug_label": "Depurar",
+                "debug_help": "Adiciona registos extras ao ficheiro de registo do Flarum para depurar problemas com webhooks e/ou eventos que não funcionam corretamente.",
                 "item": {
-                    "tag_any_label": "",
-                    "edit_tooltip": "",
-                    "delete_tooltip": "",
-                    "delete_confirm_alert": "",
-                    "create_button": "",
-                    "edit_tags_button": ""
+                    "tag_any_label": "Qualquer Etiqueta",
+                    "edit_tooltip": "Editar definições do webhook",
+                    "delete_tooltip": "Eliminar webhook",
+                    "delete_confirm_alert": "Tem a certeza de que pretende eliminar este webhook do {service}?",
+                    "create_button": "Criar",
+                    "edit_tags_button": "Editar etiquetas"
                 },
                 "help": {
-                    "disabled": "",
-                    "general": "",
-                    "tags": "",
-                    "url": ""
+                    "disabled": "Este webhook está desativado porque não tem nenhum evento ativado.",
+                    "general": "Aqui Pode adicionar, editar e remover webhooks do seu fórum.",
+                    "tags": "Pode restringir webhooks a etiquetas específicas. Se selecionar alguma etiqueta, o webhook só será disparado se o evento ocorrer num recurso que tenha alguma das etiquetas selecionadas.",
+                    "url": "O endpoint do webhook a ser executado"
                 },
                 "modal": {
-                    "title": "",
-                    "description": "",
-                    "use_plain_text_label": "",
-                    "max_post_content_length_label": "",
-                    "max_post_content_length_help": "",
-                    "extra_text_label": "",
-                    "extra_text_help": "",
-                    "group_label": "",
-                    "group_help": "",
-                    "name_label": "",
-                    "name_help": "",
-                    "events_label": "",
-                    "include_matching_tags_label": ""
+                    "title": "Definições do Webhook",
+                    "description": "Escolha os eventos que acionam o webhook.",
+                    "use_plain_text_label": "Reduzir a formatação no conteúdo da publicação",
+                    "max_post_content_length_label": "Tamanho Máximo do Conteúdo da publicação",
+                    "max_post_content_length_help": "Defina um número para limitar o conteúdo da publicação em todos os eventos relacionados a publicações. Use 0 ou deixe em branco para remover o limite.",
+                    "extra_text_label": "Texto Extra",
+                    "extra_text_help": "Texto extra a incluir no webhook enviado.",
+                    "group_label": "Grupo",
+                    "group_help": "Enviar recursos que este grupo pode ver",
+                    "name_label": "Nome",
+                    "name_help": "O nome do webhook. Será usado em coisas como o nome de utilizador no Discord, o nome do bot no Slack etc.",
+                    "events_label": "Eventos",
+                    "include_matching_tags_label": "Incluir etiquetas correspondentes -- em webhooks restritos a etiquetas específicas, mostra com quais o evento correspondeu"
                 },
                 "services": {
-                    "discord": "",
-                    "slack": "",
-                    "microsoft-teams": ""
+                    "discord": "Discord",
+                    "slack": "Slack",
+                    "microsoft-teams": "Microsoft Teams"
                 },
                 "actions": {
                     "flarum": {
                         "discussion": {
-                            "title": "",
-                            "started": "",
-                            "renamed": "",
-                            "hidden": "",
-                            "restored": "",
-                            "deleted": ""
+                            "title": "Discussão do Flarum",
+                            "started": "Início",
+                            "renamed": "=> fof-webhooks.ref.renamed",
+                            "hidden": "=> fof-webhooks.ref.hidden",
+                            "restored": "=> fof-webhooks.ref.restored",
+                            "deleted": "=> fof-webhooks.ref.deleted"
                         },
                         "group": {
-                            "title": "",
-                            "created": "",
-                            "renamed": "",
-                            "deleted": ""
+                            "title": "Grupo do Flarum",
+                            "created": "Criado",
+                            "renamed": "=> fof-webhooks.ref.renamed",
+                            "deleted": "=> fof-webhooks.ref.deleted"
                         },
                         "post": {
-                            "title": "",
-                            "posted": "",
-                            "revised": "",
-                            "hidden": "",
-                            "restored": "",
-                            "deleted": ""
+                            "title": "Publicação do Flarum",
+                            "posted": "Publicação",
+                            "revised": "Editado",
+                            "hidden": "=> fof-webhooks.ref.hidden",
+                            "restored": "=> fof-webhooks.ref.restored",
+                            "deleted": "=> fof-webhooks.ref.deleted"
                         },
                         "user": {
-                            "title": "",
-                            "registered": "",
-                            "renamed": "",
-                            "deleted": ""
+                            "title": "Utilizador do Flarum",
+                            "registered": "Registo",
+                            "renamed": "=> fof-webhooks.ref.renamed",
+                            "deleted": "=> fof-webhooks.ref.deleted"
                         },
                         "approval": {
-                            "title": "",
-                            "postwasapproved": ""
+                            "title": "Aprovação do Flarum",
+                            "postwasapproved": "Publicação Aprovado"
                         }
                     }
                 }
             }
         },
         "ref": {
-            "deleted": "",
-            "hidden": "",
-            "renamed": "",
-            "restored": ""
+            "deleted": "Apagada",
+            "hidden": "Escondido",
+            "renamed": "Renomeação",
+            "restored": "Restauração"
         }
     }
 }

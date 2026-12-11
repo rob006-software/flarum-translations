@@ -2,66 +2,66 @@
     "fof-move-posts": {
         "admin": {
             "settings": {
-                "moved_first_post_content": "",
-                "moved_first_post_content_help": "",
-                "group_sequential_posts": ""
+                "moved_first_post_content": "Movido conteúdo da discussão (primeira publicação)",
+                "moved_first_post_content_help": "Quando uma discussão tem uma única publicação, movê-la faz com que a publicação inicial da discussão original seja alterada para apontar para a nova discussão. Pode editar aqui o conteúdo dessa publicação.\n",
+                "group_sequential_posts": "Agrupar publicações consecutivas que registam a movimentação numa só."
             },
             "permissions": {
-                "move_posts": ""
+                "move_posts": "=> fof-move-posts.ref.move_posts"
             }
         },
         "forum": {
             "badge": {
-                "first_moved_tooltip": ""
+                "first_moved_tooltip": "Movida"
             },
             "discussion": {
-                "move_posts": ""
+                "move_posts": "=> fof-move-posts.ref.move_posts"
             },
             "error": {
-                "move_old_post_to_newer_discussion": "",
-                "move_posts_to_same_discussion": ""
+                "move_old_post_to_newer_discussion": "=> fof-move-posts.ref.status.old_to_new_move",
+                "move_posts_to_same_discussion": "Não pode mover publicações para a mesma discussão."
             },
             "modal": {
-                "check": "",
-                "destination": "",
-                "discussion_help": "",
-                "discussion_name": "",
-                "new_discussion": "",
-                "selected_posts": "",
+                "check": "Verificar Tipo de Operação",
+                "destination": "Discussão de Destino",
+                "discussion_help": "As etiquetas da discussão de origem serão usadas e podem ser alteradas após a criação.",
+                "discussion_name": "=> core.forum.composer_discussion.title_placeholder",
+                "new_discussion": "Nova Discussão",
+                "selected_posts": "{count, plural, one {# publicação selecionada} other {# publicações selecionadas}}",
                 "status": {
-                    "complex_move": "",
-                    "old_to_new_move": "",
-                    "simple_move": ""
+                    "complex_move": "Esta movimentação é complexa: as publicações serão inseridas entre outras publicações. As referências a endereços URL antigos das publicações na discussão de destino também mudarão.",
+                    "old_to_new_move": "=> fof-move-posts.ref.status.old_to_new_move",
+                    "simple_move": "Esta movimentação é simples: todas as publicações serão adicionadas no fim da discussão."
                 },
-                "submit": "",
-                "title": "",
-                "confirm_move_all_to_new_discussion": ""
+                "submit": "Prosseguir",
+                "title": "=> fof-move-posts.ref.move_posts",
+                "confirm_move_all_to_new_discussion": "Está prestes a mover todas as publicações desta discussão para uma nova. Na maioria dos casos, é preferível editar a discussão existente e alterar o título, as etiquetas ou outros atributos. Pretende continuar?"
             },
             "alerts": {
-                "posts_moved_to": ""
+                "posts_moved_to": "{count, plural, one {Publicação movida para {target_discussion}.} other {Foram movidas # publicações para {target_discussion}.}}"
             },
             "notifications": {
-                "post_moved_text": ""
+                "post_moved_text": "Um ou mais dos seus publicações foram movidos para {targetDiscussionTitle}."
             },
             "post": {
-                "unmove": "",
-                "move": "",
-                "moving": ""
+                "unmove": "Desmarcar para mover",
+                "move": "Selecionar para mover",
+                "moving": "Movendo Publicação"
             },
             "post_stream": {
-                "post_moved": ""
+                "post_moved": "{count, plural, one {{username} moveu uma publicação para {target_discussion}.} other {{username} moveu # publicações para {target_discussion}.}}"
             }
         },
         "ref": {
-            "move_posts": "",
+            "move_posts": "Mover Publicações",
             "status": {
-                "old_to_new_move": ""
+                "old_to_new_move": "Não é possível mover uma publicação antiga para uma discussão mais recente."
             }
         },
         "lib": {
             "discussion": {
                 "first_post": {
-                    "default_content": ""
+                    "default_content": "*Esta publicação foi movido para **[%DISCUSSION_NAME%](%POST_LINK%)**.*\n"
                 }
             }
         }
@@ -70,8 +70,8 @@
         "lib": {
             "browser": {
                 "posts": {
-                    "moved": "",
-                    "moved_to_new_discussion": ""
+                    "moved": "Moveu {post_count, plural, one {# publicação} other {# publicações}} de {discussion} para {new_discussion}",
+                    "moved_to_new_discussion": "Moveu {post_count, plural, one {# publicação} other {# publicações}} de {discussion} para a nova discussão {new_discussion}"
                 }
             }
         }
