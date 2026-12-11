@@ -67,10 +67,10 @@
                 "prompt_button_on_following_page_label": "",
                 "prompt_tag_strategy_label": "",
                 "prompt_tag_strategy_options": {
-                    "primary": "",
+                    "primary": "Esimese taseme peamised sildid",
                     "primaryAndChildren": "",
                     "primaryAndSecondary": "",
-                    "secondary": "",
+                    "secondary": "Ainult teisejärgulised sildid",
                     "all": "Kõik sildid",
                     "list": "All valitud sildid"
                 },
@@ -78,12 +78,12 @@
                 "all_discussions_on_following_page_for_guests_label": ""
             },
             "basics": {
-                "following_label": ""
+                "following_label": "=> flarum-subscriptions.forum.index.following_link"
             }
         },
         "email": {
             "newDiscussionInTag": {
-                "subject": "",
+                "subject": "[Silt | Uus vestlus] {title}",
                 "plain": {
                     "body": ""
                 },
@@ -92,7 +92,7 @@
                 }
             },
             "newPostInTag": {
-                "subject": "",
+                "subject": "[Silt | Uus postitus] {title}",
                 "plain": {
                     "body": ""
                 },
@@ -101,7 +101,7 @@
                 }
             },
             "newDiscussionTag": {
-                "subject": "",
+                "subject": "[Silt | Muudetud silt] {title}",
                 "plain": {
                     "body": ""
                 },
