@@ -1,0 +1,23 @@
+{
+    "nuovacaptur-registration-roles": {
+        "admin": {
+            "allowed": "Allowed roles",
+            "help": "Select only public groups without additional permissions.",
+            "multiple": "Allow multiple roles",
+            "required": "Require a role during registration"
+        },
+        "forum": {
+            "roles": "Roles",
+            "required": "Selection required",
+            "optional": "Selection optional",
+            "saved": "Roles saved.",
+            "save": "Save roles"
+        },
+        "api": {
+            "invalid": "Invalid selection.",
+            "forbidden": "Role not allowed. Contact an administrator.",
+            "single": "Select only one role.",
+            "required": "Select at least one role."
+        }
+    }
+}
