@@ -1,59 +1,59 @@
 {
     "ernestdefoe-pigeonhole": {
         "api": {
-            "too_many_folders": "",
+            "too_many_folders": "Sul võib olla kuni {count} kausta.",
             "unknown_folder": "Seda kausta pole olemas.",
-            "invalid_order": ""
+            "invalid_order": "Kaustade järjekorra lugemine ebaõnnestus."
         },
         "lib": {
             "gdpr": {
-                "export_description": "",
-                "anonymize_description": "",
-                "delete_description": ""
+                "export_description": "Liikmete sõnumite kaustad: nimed, värvid ja ikoonid.",
+                "anonymize_description": "Kustutab liikme sõnumite kaustad.",
+                "delete_description": "Kustutab liimete sõnumite kaustad."
             }
         },
         "forum": {
             "nav": {
                 "folders": "Kaustad",
                 "all": "Kõik",
-                "archive": "",
-                "more": "",
-                "fewer": "",
-                "manage_folders": "",
-                "new_folder": "",
-                "unread_count": ""
+                "archive": "Arhiiv",
+                "more": "Näita kõiki kaustasid",
+                "fewer": "Näita vähem kaustasid",
+                "manage_folders": "Halda kaustasid",
+                "new_folder": "Uus kaust",
+                "unread_count": "{count} lugemata"
             },
             "dialog": {
-                "move_to": "",
-                "remove_from_folder": "",
-                "archive": "",
-                "unarchive": "",
-                "archived_alert": "",
-                "in_folder": ""
+                "move_to": "Liiguta kausta",
+                "remove_from_folder": "Eemalda kaustast",
+                "archive": "Arhiiv",
+                "unarchive": "Liiguta arhiivist välja",
+                "archived_alert": "Vestlus on arhiveeritud. See tõstetakse sealt välja, kui sinna tuleb uus sõnum.",
+                "in_folder": "Kaustas {folder}"
             },
             "list": {
                 "folder_empty": "",
-                "archive_empty": ""
+                "archive_empty": "Midagi pole arhiveeritud. Arhiveeritud vestlus jääb sinna seni, kuni keegi sinna uuesti kirjutab."
             },
             "manage": {
-                "title": "",
+                "title": "Kaustad",
                 "empty": "",
                 "new_button": "",
                 "edit_button": "",
                 "delete_button": "",
                 "delete_confirm": "",
                 "drag_handle": "",
-                "count": ""
+                "count": "{count, plural, one {# vestlus} other {# vestlust}}"
             },
             "edit": {
-                "new_title": "",
-                "edit_title": "",
-                "name_label": "",
-                "color_label": "",
-                "icon_label": "",
-                "icon_help": "",
-                "no_color": "",
-                "save_button": ""
+                "new_title": "Uus kaust",
+                "edit_title": "Muuda kausta",
+                "name_label": "Nimi",
+                "color_label": "Värv",
+                "icon_label": "Ikoon",
+                "icon_help": "Font Awesome ikoon, näiteks fas fa-briefcase.",
+                "no_color": "Pole",
+                "save_button": "Salvesta"
             }
         }
     }
