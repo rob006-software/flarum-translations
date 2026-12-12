@@ -2,8 +2,8 @@
     "fof-anti-spam": {
         "admin": {
             "ai": {
-                "feature_label": "",
-                "feature_description": ""
+                "feature_label": "Wykrywanie spamu",
+                "feature_description": "Pyta model, czy posty, tytuły dyskusji i pola profilu kont monitorowanych przez filtr treści FoF Anti Spam są spamem.\n"
             },
             "permissions": {
                 "spamblock_users_label": "Oznacz użytkownika jako spamera"
@@ -27,9 +27,9 @@
                     "throttle_heading": "Ograniczenie częstotliwości",
                     "registration_throttle_label": "Minimalny odstęp między rejestracjami z jednego adresu (sekundy)",
                     "registration_throttle_help": "Flarum ogranicza częstotliwość publikowania, ale nie zakładania kont. Ustaw 0, aby wyłączyć limit. Pamiętaj, że w biurach, szkołach i sieciach komórkowych wiele osób może korzystać z jednego adresu IP.",
-                    "retention_heading": "",
-                    "retention_label": "",
-                    "retention_help": "",
+                    "retention_heading": "Przechowywanie danych",
+                    "retention_label": "Usuwaj zablokowane rejestracje po (dni)",
+                    "retention_help": "Próby starsze niż podana liczba dni są usuwane raz dziennie, co wymaga działającego harmonogramu zadań Flarum. Ustaw 0, aby zachować wszystkie. Usunięte próby nie są już uwzględniane w sumach, na wykresie ani w zestawieniach w kokpicie. Przy wartości poniżej 14 dni porównanie z poprzednim tygodniem w kokpicie jest zniekształcone, ponieważ część lub całość tego tygodnia została już usunięta.",
                     "heading": "Kontrola rejestracji"
                 },
                 "content-filter": {
@@ -39,19 +39,19 @@
                     "enabled_help": "Po włączeniu posty i dyskusje nowych użytkowników będą analizowane pod kątem oznak spamu.",
                     "user_targeting_heading": "Użytkownicy objęci kontrolą",
                     "monitor_all_users_label": "Monitoruj wszystkich użytkowników",
-                    "monitor_all_users_help": "Sprawdzaj każdy post, a nie tylko treści publikowane przez nowe konta. Po wyłączeniu tej opcji użytkownik przestaje być monitorowany po przekroczeniu ustawionych poniżej limitów. Oznacza to, że filtr może nie wykryć spamu np. z przejętego konta albo od użytkownika, który przez jakiś czas publikuje nieszkodliwe treści, zanim zacznie publikować spam. Administratorzy oraz użytkownicy należący do grup z uprawnieniem do ukrywania dyskusji nigdy nie są monitorowani. Włączenie tej opcji może zwiększyć liczbę fałszywych alarmów wśród stałych użytkowników, dlatego wcześniej warto sprawdzić ustawione progi.\n",
+                    "monitor_all_users_help": "Sprawdzaj każdy post, a nie tylko treści publikowane przez nowe konta. Po wyłączeniu tej opcji konto, które przekroczy ustawione poniżej limity, jest ponownie sprawdzane dopiero po długiej przerwie w publikowaniu lub po zmianie adresu e-mail (albo hasła, jeśli włączono to poniżej). Oznacza to, że filtr może nie wykryć spamu z przejętego konta, jeśli osoba, która je przejęła, nie zmieni żadnej z tych rzeczy, ani od użytkownika, który przez jakiś czas publikuje nieszkodliwe treści, zanim zacznie publikować spam. Administratorzy oraz użytkownicy należący do grup z uprawnieniem do ukrywania dyskusji nigdy nie są monitorowani. Włączenie tej opcji może zwiększyć liczbę fałszywych alarmów wśród stałych użytkowników, dlatego wcześniej warto sprawdzić ustawione progi.\n",
                     "monitor_post_count_label": "Monitoruj do określonej liczby postów",
                     "monitor_post_count_help": "Konto przestaje być monitorowane dopiero wtedy, gdy opublikuje więcej publicznych postów niż podana liczba i jednocześnie przekroczy ustawiony poniżej limit czasu. Posty oczekujące na zatwierdzenie są liczone dopiero po ich zatwierdzeniu.\n",
                     "monitor_hours_old_label": "Monitoruj konta przez określoną liczbę godzin od pierwszego posta",
                     "monitor_hours_old_help": "Konto przestaje być monitorowane dopiero wtedy, gdy od napisania jego pierwszego posta, który jest obecnie publiczny, minie podana liczba godzin i jednocześnie przekroczy ono ustawiony powyżej limit postów. Czas jest liczony od tego posta, a nie od rejestracji, więc konto nic nie zyskuje, jeśli przed rozpoczęciem publikowania pozostaje nieużywane. Przy wartości 0 decyduje tylko liczba postów.\n",
-                    "monitor_dormant_days_label": "",
-                    "monitor_dormant_days_help": "",
-                    "monitor_after_password_change_label": "",
-                    "monitor_after_password_change_help": "",
+                    "monitor_dormant_days_label": "Ponownie monitoruj użytkowników po określonej liczbie dni bez posta",
+                    "monitor_dormant_days_help": "Konto, które opublikuje post po podanej liczbie dni bez publicznego posta, jest ponownie monitorowane jak nowe: limity liczby postów i godzin ustawione powyżej są liczone od nowa od jego pierwszego posta po przerwie. Tak samo dzieje się po zmianie adresu e-mail – od pierwszego posta po zmianie. Właśnie tak zwykle zaczyna publikować przejęte konto. Przy wartości 0 przerwa w publikowaniu nigdy nie wznawia monitorowania, ale zmiana adresu e-mail nadal je wznawia.\n",
+                    "monitor_after_password_change_label": "Ponownie monitoruj użytkowników po zmianie hasła",
+                    "monitor_after_password_change_help": "Traktuj konto ponownie jak nowe od jego pierwszego posta po zmianie hasła – w zakresie limitów liczby postów i godzin ustawionych powyżej. Pozwala to wykryć osobę, która przejęła konto przez skrzynkę pocztową właściciela i nie zmieniła adresu e-mail, ale obejmuje też użytkowników, którzy zmieniają hasło ze zwykłych powodów.\n",
                     "held_email_domains_heading": "Wstrzymywanie nowych kont według domeny e-mail",
                     "held_email_domains_label": "Domeny e-mail do wstrzymywania",
                     "held_email_domains_help": "Każdy post z nowego konta, którego adres e-mail należy do jednej z tych domen, jest wstrzymywany do zatwierdzenia, niezależnie od treści. Wpisz jedną domenę w każdym wierszu; subdomeny są uwzględniane. Konto jest nowe, dopóki mieści się w powyższym limicie postów lub czasu, nawet jeśli monitorowani są wszyscy użytkownicy, a wstrzymane posty są wliczane do limitu postów dopiero po zatwierdzeniu. Wstrzymywane są tylko nowe posty – edycje sprawdza filtr treści. Ta opcja działa nawet wtedy, gdy filtr treści jest wyłączony. Administratorzy oraz użytkownicy należący do grup z uprawnieniem do ukrywania dyskusji nigdy nie są wstrzymywani. Moderatorzy, którzy mogą widzieć zgłoszenia, zobaczą dopasowaną domenę.\n",
-                    "monitor_window_held_only": "Gdy monitorowani są wszyscy użytkownicy, dwa poniższe limity określają jedynie, których kont dotyczy wstrzymywanie według domeny e-mail.",
+                    "monitor_window_held_only": "Gdy monitorowani są wszyscy użytkownicy, poniższe limity określają jedynie, których kont dotyczy wstrzymywanie według domeny e-mail.",
                     "detectors_heading": "Metody wykrywania",
                     "detect_phones_label": "Wykrywaj numery telefonów",
                     "detect_phones_help": "Oznaczaj treści zawierające numery telefonów w formacie międzynarodowym, np. +62 815 9933 929, lub zapisane bez znaku + krótko po słowie takim jak WhatsApp albo „call me”.\n",
@@ -63,21 +63,21 @@
                     "detect_urls_help": "Oznaczaj treści zawierające adresy URL z domen spoza listy dozwolonych.",
                     "detect_repeats_label": "Wykrywaj powtarzające się posty",
                     "detect_repeats_help": "Oznaczaj post z nowego konta, który powtarza treść jednego z jego ostatnich postów, z pominięciem wielkości liter, odstępów, interpunkcji i formatowania. Dotyczy tylko nowych kont, nawet jeśli monitorowani są wszyscy użytkownicy. Posty krótsze niż 40 znaków mogą się powtarzać, a posty usunięte przez autora nie są brane pod uwagę.\n",
-                    "hold_after_catch_label": "",
-                    "hold_after_catch_help": "",
+                    "hold_after_catch_label": "Wstrzymuj kolejne posty po wstrzymaniu posta",
+                    "hold_after_catch_help": "Gdy post z nowego konta zostanie wstrzymany jako spam, wstrzymuj także kolejne posty tego konta, dopóki moderator nie zatwierdzi ostatniego wstrzymanego posta lub nie odrzuci jego zgłoszenia. W przeciwnym razie spamer, którego post został wstrzymany, przerabia go tak długo, aż któraś wersja przejdzie. Post, który został tylko zgłoszony i pozostał opublikowany, jest liczony, gdy moderator go usunie, a post wstrzymany wyłącznie przez AI – gdy moderator podejmie w jego sprawie decyzję. Dotyczy tylko nowych kont, nawet jeśli monitorowani są wszyscy użytkownicy.\n",
                     "posting_rate_heading": "Częstotliwość publikowania",
                     "burst_post_count_label": "Liczba postów dozwolona w krótkim czasie",
                     "burst_post_count_help": "Gdy nowe konto opublikuje tyle postów w innych dyskusjach w ciągu podanej poniżej liczby minut, każdy kolejny post będzie oceniany jako spam, dopóki tempo publikowania nie spadnie. Dotyczy tylko nowych kont, nawet jeśli monitorowani są wszyscy użytkownicy. Posty w tej samej dyskusji nie są liczone, więc rozmowa w jednym wątku nie zostanie uznana za spam. Posty oczekujące na zatwierdzenie są liczone, a edycje nie. Przy wartości 0 nie ma limitu.\n",
                     "burst_minutes_label": "W ciągu ilu minut",
-                    "ai_heading": "",
-                    "ai_introduction": "",
-                    "ai_score_label": "",
-                    "ai_score_help": "",
-                    "ai_hide_confidence_label": "",
-                    "ai_hide_confidence_help": "",
-                    "ai_hold_label": "",
-                    "ai_hold_help": "",
-                    "ai_summary": "",
+                    "ai_heading": "Sprawdzanie przez AI",
+                    "ai_introduction": "Model AI może oceniać treści publikowane przez monitorowane konta w postach, tytułach dyskusji i polach profilu i zwiększać wynik spamu, gdy uzna coś za spam. Nigdy nie obniża wyniku i jest pytany tylko wtedy, gdy jego ocena może zmienić dalsze działanie. Wraz z tekstem otrzymuje przybliżony wiek konta, liczbę postów opublikowanych przez nie w ciągu ostatniej godziny oraz liczbę jego postów wcześniej uznanych za spam. Prywatne dyskusje, nazwy użytkowników i dane podawane podczas rejestracji nigdy nie są wysyłane. Post jest oceniany po zapisaniu: przy działającym procesie obsługującym kolejkę – w tle, a w przeciwnym razie – na końcu żądania, które wtedy czeka na odpowiedź modelu. Jeśli wywołanie się nie powiedzie lub limit zostanie wyczerpany, decydują wyłącznie pozostałe kontrole. Włącz tę funkcję i wybierz jej model na <a>stronie AI</a>. Ustaw tam też dzienny limit tokenów: jedno konto może spowodować najwyżej 20 wywołań na godzinę, ale wiele nowych kont może spowodować ich bardzo dużo.\n",
+                    "ai_score_label": "Wynik, gdy AI uzna treść za spam (0–100)",
+                    "ai_score_help": "Przy wartości równej progowi spamu lub wyższej (tak jest domyślnie) sama ocena AI wstrzymuje do zatwierdzenia nową dyskusję lub odpowiedź we własnej dyskusji autora oraz odrzuca pole profilu. Odpowiedź w cudzej dyskusji i zmieniony tytuł są liczone najwyżej jeden punkt poniżej progu spamu, więc sama ocena AI tylko je zgłasza: część tekstu czytanego przez model napisał inny użytkownik. Poniżej progu zgłoszenia sama ocena AI nie powoduje żadnego działania, chyba że model jest wystarczająco pewny (patrz niżej). Przy wartości 0 nic nie jest wysyłane.\n",
+                    "ai_hide_confidence_label": "Pewność, przy której sama ocena AI może ukryć treść (0–100)",
+                    "ai_hide_confidence_help": "Werdykt „spam”, co do którego model ma co najmniej taką pewność, liczy się w nowej dyskusji lub odpowiedzi we własnej dyskusji autora co najmniej tak jak próg spamu, więc wstrzymuje post do zatwierdzenia nawet przy niższym wyniku ustawionym powyżej. Mniej pewne werdykty oraz werdykty dotyczące innych odpowiedzi, zmienionych tytułów i pól profilu dodają wynik ustawiony powyżej. Post już opublikowany jest nadal tylko zgłaszany. Przy wartości 0 werdykt AI nigdy nie liczy się bardziej niż jego wynik.\n",
+                    "ai_hold_label": "Wstrzymuj posty, które AI może ukryć, do czasu ich oceny",
+                    "ai_hold_help": "Nowy post, którego wynik ocena AI może podnieść do progu spamu (przy ustawieniach domyślnych: nowe dyskusje monitorowanego konta i jego odpowiedzi we własnych dyskusjach), czeka ukryty i oznaczony dla moderatorów jako sprawdzany, aż model AI go oceni: zostaje opublikowany, jeśli nie jest spamem, albo wstrzymany do zatwierdzenia, jeśli jest. Bez tej opcji taki post jest publikowany od razu i ukrywany dopiero wtedy, gdy model AI uzna go za spam – już po wysłaniu powiadomień. Post, którego model AI nie oceni w ciągu 10 minut, zostaje opublikowany, co wymaga działającego harmonogramu zadań.\n",
+                    "ai_summary": "Ostatnie 30 dni: model AI ocenił {judged, plural, one {# post} few {# posty} many {# postów} other {# posta}} i w {caught} z nich wykrył spam, który przepuściły pozostałe kontrole. Moderatorzy potwierdzili tę ocenę w {confirmed}, a podważyli w {overturned} z tych przypadków. Użytkownicy zgłosili jako spam {missed, plural, one {# post uznany przez model AI za prawidłowy} few {# posty uznane przez model AI za prawidłowe} many {# postów uznanych przez model AI za prawidłowe} other {# posta uznanego przez model AI za prawidłowy}}.\n",
                     "thresholds_heading": "Progi punktacji spamu",
                     "flag_threshold_label": "Próg zgłoszenia (0–100)",
                     "flag_threshold_help": "Treści z wynikiem spamu równym tej wartości lub wyższym zostaną zgłoszone do moderacji (wymaga rozszerzenia flarum/flags).",
@@ -113,13 +113,13 @@
                     "delete_user_label": "Usuń użytkownika",
                     "delete_user_help": "Spowoduje to nieodwracalne usunięcie użytkownika. Po wyłączeniu tej opcji, użytkownik zostanie zbanowany.",
                     "delete_discussions_label": "Usuń dyskusje",
-                    "delete_discussions_help": "Spowoduje to nieodwracalne usunięcie wszystkich dyskusji rozpoczętych przez tego użytkownika. Po wyłączeniu tej opcji dyskusje zostaną ukryte.",
+                    "delete_discussions_help": "Spowoduje to nieodwracalne usunięcie wszystkich dyskusji rozpoczętych przez tego użytkownika, które moderator może usuwać. Po wyłączeniu tej opcji dyskusje zostaną ukryte – podobnie jak te, których moderator nie może usunąć.",
                     "delete_posts_label": "Usuń posty",
-                    "delete_posts_help": "Spowoduje to nieodwracalne usunięcie wszystkich postów napisanych przez tego użytkownika. Po wyłączeniu tej opcji posty zostaną ukryte.",
+                    "delete_posts_help": "Spowoduje to nieodwracalne usunięcie wszystkich postów napisanych przez tego użytkownika, które moderator może usuwać. Po wyłączeniu tej opcji posty zostaną ukryte – podobnie jak te, których moderator nie może usunąć.",
                     "heading": "Domyślne akcje moderacyjne",
-                    "introduction": "Gdy użytkownik zostanie oznaczony jako spamer, moderatorzy mogą wybierać spośród różnych działań, jak poradzić sobie z konkretnym przypadkiem. Ustawienia te pozwalają na wstępne ustawienie działań, które zwykle podejmujesz, aby przyspieszyć proces, ale także pozwalają na zmiany w razie potrzeby.",
+                    "introduction": "Gdy użytkownik zostanie oznaczony jako spamer, moderatorzy mogą wybierać spośród różnych działań, jak poradzić sobie z konkretnym przypadkiem. Ustawienia te pozwalają na wstępne ustawienie działań, które zwykle podejmujesz, aby przyspieszyć proces, ale także pozwalają na zmiany w razie potrzeby. Moderator widzi tylko te opcje usuwania, na które pozwalają jego uprawnienia, a domyślne usuwanie nie jest stosowane w przypadku moderatora bez takiego uprawnienia.",
                     "move_discussions_to_tags_label": "Przenieś dyskusje do tagu/tagów",
-                    "move_discussions_to_tags_help": "Spowoduje to przeniesienie wszystkich dyskusji rozpoczętych przez tego użytkownika do określonych tagów. Wyczyść wybór tagów, aby pozostawić dyskusje w ich oryginalnych tagach. To nie ma wpływu, jeśli opcja „Usuń dyskusje” jest włączona."
+                    "move_discussions_to_tags_help": "Spowoduje to przeniesienie wszystkich dyskusji rozpoczętych przez tego użytkownika do określonych tagów. Wyczyść wybór tagów, aby pozostawić dyskusje w ich oryginalnych tagach. Usunięte dyskusje nie są przenoszone."
                 },
                 "stopforumspam": {
                     "introduction": "Sprawdza nowe rejestracje użytkowników w bazie danych <a>StopForumSpam</a>. Jeśli osiągnięte zostaną progi <code>confidence</code> (pewności) lub <code>frequency</code> (częstotliwości), użytkownikowi uniemożliwione zostanie dokończenie rejestracji na Twoim forum.\n\nObsługiwane jest także SSO przez <code>fof/oauth</code> i <code>fof/passport</code>. Inni dostawcy SSO powinni działać, ale nie są przetestowani.\n",
@@ -172,12 +172,12 @@
                 "top_reason": "Najczęściej: {reason} ({count, plural, one {# blokada} few {# blokady} many {# blokad} other {# blokady}})",
                 "view_all": "Zobacz zablokowane rejestracje",
                 "failed": "Nie udało się wczytać statystyk spamu.",
-                "posts_caught": "",
-                "caught_by_rules": "",
-                "caught_by_ai": "",
-                "caught_by_members": "",
-                "overturned": "",
-                "ai_judged_clean": ""
+                "posts_caught": "Posty wykryte w tym tygodniu",
+                "caught_by_rules": "Przez reguły filtra treści: {count}",
+                "caught_by_ai": "Przez AI: {count}",
+                "caught_by_members": "Zgłoszone jako spam przez użytkowników: {count}",
+                "overturned": "(podważone przez moderatorów: {count})",
+                "ai_judged_clean": "(wcześniej uznane przez AI za prawidłowe: {count})"
             },
             "blocked_registrations": {
                 "button": "Zablokowane rejestracje",
@@ -193,7 +193,7 @@
                 "sfs-data": "Dane StopForumSpam",
                 "reasons": "Zapisane przyczyny blokady",
                 "delete_entry": "Usuń rekord",
-                "delete_confirmation": "",
+                "delete_confirmation": "Czy na pewno chcesz usunąć ten zapis zablokowanej rejestracji? Tej operacji nie można cofnąć.",
                 "total": "{count, plural, one {# zablokowana rejestracja} few {# zablokowane rejestracje} many {# zablokowanych rejestracji} other {# zablokowanej rejestracji}}",
                 "filters": {
                     "placeholder": "Szukaj lub użyj filtra klucz:wartość",
@@ -262,7 +262,7 @@
             "post": {
                 "flagged_as_spam_text": "Automatyczne wykrywanie spamu – wynik: {score}",
                 "held_email_domain_text": "Wstrzymano do zatwierdzenia: nowe konto z adresem e-mail w domenie {domain}",
-                "ai_check_text": ""
+                "ai_check_text": "Sprawdzanie przez AI: post zostanie opublikowany automatycznie, chyba że zostanie uznany za spam"
             },
             "message": {
                 "profile": {
@@ -278,14 +278,14 @@
             },
             "spammer_modal": {
                 "hard_delete_discussions_label": "Usuń dyskusje",
-                "hard_delete_discussions_help": "Spowoduje to nieodwracalne usunięcie wszystkich dyskusji rozpoczętych przez tego użytkownika. Po wyłączeniu tej opcji dyskusje zostaną ukryte.",
+                "hard_delete_discussions_help": "Spowoduje to nieodwracalne usunięcie wszystkich dyskusji rozpoczętych przez tego użytkownika, które możesz usuwać. Po wyłączeniu tej opcji dyskusje zostaną ukryte – podobnie jak te, których nie możesz usunąć.",
                 "hard_delete_posts_label": "Usuń posty",
-                "hard_delete_posts_help": "Spowoduje to trwałe usunięcie wszystkich postów (komentarzy, odpowiedzi itp.) utworzonych przez tego użytkownika. Po wyłączeniu tej opcji, posty zostaną ukryte.",
+                "hard_delete_posts_help": "Spowoduje to trwałe usunięcie wszystkich postów (komentarzy, odpowiedzi itp.) utworzonych przez tego użytkownika, które możesz usuwać. Po wyłączeniu tej opcji posty zostaną ukryte – podobnie jak te, których nie możesz usunąć.",
                 "hard_delete_user_label": "Usuń użytkownika",
                 "hard_delete_user_help": "Spowoduje to nieodwracalne usunięcie użytkownika. Po wyłączeniu tej opcji, użytkownik zostanie zbanowany.",
                 "intro": "Po oznaczeniu użytkownika jako spamera zostaną wykonane działania zależne od rozszerzeń zainstalowanych na forum.",
                 "move_discussions_tag_label": "Przenieś dyskusje do tagu kwarantanny",
-                "move_discussions_tag_help": "Spowoduje to przeniesienie wszystkich dyskusji rozpoczętych przez tego użytkownika do tagu określonego w ustawieniach forum. Gdy opcja ta jest wyłączona, dyskusje pozostaną w swoich aktualnych tagach.",
+                "move_discussions_tag_help": "Spowoduje to przeniesienie wszystkich nieusuniętych dyskusji rozpoczętych przez tego użytkownika do tagu określonego w ustawieniach forum. Gdy opcja ta jest wyłączona, dyskusje pozostaną w swoich aktualnych tagach.",
                 "process_button": "Wykonaj",
                 "success": "{username} został oznaczony jako spamer.",
                 "title": "Oznacz {username} jako spamera",
