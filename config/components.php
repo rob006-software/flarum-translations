@@ -1396,7 +1396,7 @@ return [
 		'__builtInLanguages' => ['pt_BR'],
 	],
 	'ramon-avocado' => [
-		'tag' => 'https://raw.githubusercontent.com/ram0ng1/avocado/v2.2.13/locale/en.yml',
+		'tag' => 'https://raw.githubusercontent.com/ram0ng1/avocado/v2.2.14/locale/en.yml',
 		'__builtInLanguages' => ['pt_BR'],
 	],
 	'ramon-backup' => [
