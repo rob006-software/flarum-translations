@@ -21,14 +21,14 @@
                 "url_placeholder": "=> fof-pages.ref.url"
             },
             "page_selection_modal": {
-                "empty_text": "",
-                "load_more_button": "",
-                "results_text": "",
-                "retry_button": "",
-                "search_error": "",
-                "search_label": "",
-                "search_placeholder": "",
-                "title": ""
+                "empty_text": "Nie znaleziono stron.",
+                "load_more_button": "=> core.ref.load_more",
+                "results_text": "{count, plural, one {Wczytano # stronę} few {Wczytano # strony} many {Wczytano # stron} other {Wczytano # strony}}",
+                "retry_button": "=> fof-pages.ref.retry",
+                "search_error": "Nie udało się wczytać stron.",
+                "search_label": "Szukaj stron według tytułu",
+                "search_placeholder": "Szukaj według tytułu",
+                "title": "Wybierz stronę"
             },
             "pages": {
                 "create_button": "=> fof-pages.ref.create_page"
@@ -41,12 +41,12 @@
                 "restricted": "Przeglądanie stron z ograniczeniem dostępu"
             },
             "select_page_setting": {
-                "choose_button": "",
-                "clear_button": "",
-                "deleted_label": "",
-                "load_error": "",
-                "retry_button": "",
-                "unloaded_label": ""
+                "choose_button": "Wybierz stronę",
+                "clear_button": "Wyczyść",
+                "deleted_label": "(usunięta strona)",
+                "load_error": "Nie udało się wczytać strony.",
+                "retry_button": "=> fof-pages.ref.retry",
+                "unloaded_label": "Strona {id}"
             },
             "badges": {
                 "hidden": "Szkic",
@@ -57,7 +57,7 @@
             "content": "Treść",
             "create_page": "Stwórz stronę",
             "pages": "Strony",
-            "retry": "",
+            "retry": "Spróbuj ponownie",
             "slug": "Slug",
             "title": "Tytuł",
             "url": "URL"
