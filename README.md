@@ -1227,6 +1227,7 @@ Missing extension? Read [this](https://github.com/rob006-software/flarum-transla
 | [`michaelbelgium-mybb-to-flarum`](https://weblate.rob006.net/projects/flarum2/michaelbelgium-mybb-to-flarum) | [`michaelbelgium/mybb-to-flarum`](https://github.com/MichaelBelgium/mybb_to_flarum) |
 | [`migratetoflarum-fake-data`](https://weblate.rob006.net/projects/flarum2/migratetoflarum-fake-data) | [`migratetoflarum/fake-data`](https://github.com/migratetoflarum/fake-data) |
 | [`mrcaspan-flarum2-events-calendar`](https://weblate.rob006.net/projects/flarum2/mrcaspan-flarum2-events-calendar) | [`mrcaspan/flarum2-events-calendar`](https://github.com/MrCaspan/flarum2-events-calendar) |
+| [`nuovacaptur-registration-roles`](https://weblate.rob006.net/projects/flarum2/nuovacaptur-registration-roles) | [`nuovacaptur/registration-roles`](https://github.com/Dom-9494/registration-roles) |
 | [`nwnuyhs-for-you`](https://weblate.rob006.net/projects/flarum2/nwnuyhs-for-you) | [`nwnuyhs/flarum-for-you`](https://github.com/nwnuyhs/flarum-for-you) |
 | [`nwnuyhs-history`](https://weblate.rob006.net/projects/flarum2/nwnuyhs-history) | [`nwnuyhs/flarum-history`](https://github.com/nwnuyhs/flarum-history) |
 | [`nwnuyhs-user-manager`](https://weblate.rob006.net/projects/flarum2/nwnuyhs-user-manager) | [`nwnuyhs/flarum-user-manager`](https://github.com/nwnuyhs/flarum-user-manager) |
