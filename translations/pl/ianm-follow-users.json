@@ -20,9 +20,9 @@
             "settings": {
                 "button-on-profile-label": "Pokaż przycisk do obserwowania bezpośrednio w nagłówku profilu użytkownika",
                 "stats-on-profile-label": "Wyświetl liczbę obserwujących i obserwowanych w profilu użytkownika",
-                "quick-follow-label": "",
-                "quick-follow-help": "",
-                "quick-follow-off": ""
+                "quick-follow-label": "Szybkie obserwowanie",
+                "quick-follow-help": "Po ustawieniu tej opcji kliknięcie „Obserwuj” przy osobie, której użytkownik jeszcze nie obserwuje, od razu rozpoczyna obserwowanie na wybranym poziomie, bez pytania. Poziom można później zmienić.",
+                "quick-follow-off": "Wyłączone (pytaj o typ obserwowania)"
             }
         },
         "forum": {
@@ -40,9 +40,9 @@
                 "change_button": "=> ianm-follow-users.lib.change_follow_type"
             },
             "quick_follow": {
-                "change_button": "",
-                "followed_follow_message": "",
-                "followed_lurk_message": ""
+                "change_button": "=> ianm-follow-users.lib.change_follow_type",
+                "followed_follow_message": "Obserwujesz teraz nowe dyskusje użytkownika {username}.",
+                "followed_lurk_message": "Obserwujesz teraz całą aktywność użytkownika {username}."
             },
             "settings": {
                 "notify_new_follower_label": "Ktoś zaczął mnie obserwować",

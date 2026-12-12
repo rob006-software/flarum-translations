@@ -2,15 +2,15 @@
     "fof-translate": {
         "admin": {
             "ai": {
-                "feature_description": "",
-                "feature_label": ""
+                "feature_description": "Tłumaczy posty, tytuły dyskusji i ankiety na prośbę czytelnika.",
+                "feature_label": "Tłumaczenie"
             },
             "detection": {
                 "cancel_button": "Anuluj",
                 "counts_failed_text": "Nie udało się wczytać stanu wykrywania.",
                 "detect_missing_button": "Wykryj brakujące języki",
                 "discussions_status_text": "{total, plural, one {# dyskusja} few {# dyskusje} many {# dyskusji} other {# dyskusji}} – rozpoznane: {detected}, nierozpoznane: {undetermined}, jeszcze niesprawdzone: {pending}.",
-                "heading": "Wykrywanie języka",
+                "heading": "Treści napisane przed instalacją",
                 "help": "Przycisk tłumaczenia ukrywa się przy treściach, które są już w języku czytelnika, a do tego potrzebna jest znajomość języka treści. Język nowych postów i dyskusji jest wykrywany automatycznie podczas zapisywania, a język ankiet – na bieżąco. Użyj tej opcji, aby wykryć język treści napisanych przed zainstalowaniem rozszerzenia. Wykrywanie działa lokalnie na Twoim serwerze: nie wysyła żadnych zapytań do dostawcy tłumaczeń i nic nie kosztuje. To samo można zrobić z wiersza poleceń za pomocą {command}.",
                 "posts_status_text": "{total, plural, one {# post} few {# posty} many {# postów} other {# posta}} – rozpoznane: {detected}, nierozpoznane: {undetermined}, jeszcze niesprawdzone: {pending}.",
                 "progress_discussions_text": "Wykrywanie języka dyskusji… {processed} z {expected}",
@@ -30,40 +30,40 @@
             },
             "sections": {
                 "detection": {
-                    "description": "",
-                    "label": ""
+                    "description": "Znajomość języka posta lub dyskusji pozwala ukryć przycisk tłumaczenia tam, gdzie treść jest już w języku czytelnika.",
+                    "label": "Wykrywanie języka"
                 },
                 "provider": {
-                    "description": "",
-                    "label": ""
+                    "description": "Usługa, która tłumaczy posty, tytuły dyskusji i ankiety.",
+                    "label": "Dostawca tłumaczeń"
                 },
                 "reading": {
-                    "description": "",
-                    "label": ""
+                    "description": "Na jakie języki czytelnicy mogą tłumaczyć treści i jak wyświetlane są tłumaczenia.",
+                    "label": "Czytanie"
                 },
                 "requests": {
-                    "description": "",
-                    "label": ""
+                    "description": "Co jest wyłączone z tłumaczenia i jak często czytelnicy mogą prosić o tłumaczenie.",
+                    "label": "Żądania tłumaczenia"
                 }
             },
             "tabs": {
-                "detection": "",
-                "translation": ""
+                "detection": "Wykrywanie języka",
+                "translation": "Tłumaczenie"
             },
             "settings": {
                 "ai": {
-                    "de_variant_help": "Odmiana języka niemieckiego używana przez sterowniki AI przy tłumaczeniu na niemiecki.",
+                    "de_variant_help": "Odmiana języka niemieckiego używana przez AI przy tłumaczeniu na niemiecki.",
                     "de_variant_label": "Odmiana języka niemieckiego",
                     "de_variant_options": {
                         "casual": "Niemiecki nieformalny (du)",
                         "swiss": "Szwajcarski standardowy niemiecki"
                     },
-                    "enable_extension_help": "",
-                    "en_variant_help": "Pisownia używana przez sterowniki AI przy tłumaczeniu na angielski.",
+                    "enable_extension_help": "Aby tłumaczyć za pomocą dostawcy AI, np. Anthropic, OpenAI, Gemini lub własnego modelu, włącz rozszerzenie AI.",
+                    "en_variant_help": "Pisownia używana przez AI przy tłumaczeniu na angielski.",
                     "en_variant_label": "Odmiana języka angielskiego",
-                    "extension_disabled_notice": "",
-                    "intro": "",
-                    "not_configured": ""
+                    "extension_disabled_notice": "Tłumaczenie jest wstrzymane, ponieważ korzysta z rozszerzenia AI, które jest wyłączone. Włącz rozszerzenie AI lub wybierz poniżej inny sterownik tłumaczeń.",
+                    "intro": "Tłumaczy za pomocą rozszerzenia AI. Połączenie, model i dzienny limit tokenów dla funkcji „Tłumaczenie” wybierz na karcie <features>Funkcje</features> tego rozszerzenia. Czytelnicy potrzebują też uprawnienia „Korzystanie z AI: Tłumaczenie” na karcie <permissions>Uprawnienia</permissions> tego rozszerzenia, a także uprawnienia do tłumaczenia ustawianego tutaj.",
+                    "not_configured": "Funkcja „Tłumaczenie” jest wyłączona lub nie ma przypisanego połączenia. Włącz ją i wybierz połączenie na karcie <a>Funkcje</a> rozszerzenia AI."
                 },
                 "api_key_help": "Można go też ustawić za pomocą zmiennej środowiskowej {env}, która ma pierwszeństwo przed tym polem.",
                 "deepl": {
@@ -122,7 +122,7 @@
                     "remove_button": "Usuń: {term}"
                 },
                 "google": {
-                    "intro": "Korzysta z darmowego internetowego punktu końcowego Google Translate, więc nie wymaga konta ani klucza API. Jest to rozwiązanie nieoficjalne, działające w miarę możliwości: Google może ograniczać lub blokować mocno obciążone serwery, a jakość jest niższa niż w przypadku sterowników AI. Formatowanie jest sprawdzane po każdym tłumaczeniu, a tłumaczenie, którego nie można zweryfikować, nie jest zapisywane. Zalecane do wypróbowania rozszerzenia lub dla małych forów."
+                    "intro": "Korzysta z darmowego internetowego punktu końcowego Google Translate, więc nie wymaga konta ani klucza API. Jest to rozwiązanie nieoficjalne, działające w miarę możliwości: Google może ograniczać lub blokować mocno obciążone serwery, a jakość jest niższa niż w przypadku sterownika AI. Formatowanie jest sprawdzane po każdym tłumaczeniu, a tłumaczenie, którego nie można zweryfikować, nie jest zapisywane. Zalecane do wypróbowania rozszerzenia lub dla małych forów."
                 },
                 "post_translation_display_help": "Miejsce, w którym pojawia się tłumaczenie po kliknięciu przez czytelnika przycisku „Przetłumacz”.",
                 "post_translation_display_label": "Wyświetlanie tłumaczenia posta",
@@ -233,7 +233,7 @@
         },
         "lib": {
             "drivers": {
-                "ai": "",
+                "ai": "AI",
                 "claude": "Claude",
                 "deepl": "DeepL",
                 "google": "Google Translate",
