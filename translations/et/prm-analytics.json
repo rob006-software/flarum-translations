@@ -4,56 +4,56 @@
             "title": "Analüütika",
             "subtitle": "",
             "refresh": "Värskenda",
-            "loading": "",
-            "error": "",
+            "loading": "Statistika laadimine…",
+            "error": "Statistika laadimine ebaõnnestus.",
             "range": {
                 "label": "Vahemik",
                 "7d": "7 päeva",
                 "30d": "30 päeva",
-                "90d": ""
+                "90d": "90 päeva"
             },
             "kpis": {
-                "users": "",
-                "discussions": "",
-                "posts": "",
-                "likes": "",
+                "users": "Liikmeid",
+                "discussions": "Vestlusi",
+                "posts": "Postitusi",
+                "likes": "Meeldimisi",
                 "reports": "",
-                "tickets": "",
-                "warnings": "",
+                "tickets": "Pileteid",
+                "warnings": "Hoiatusi",
                 "trade": "",
-                "pending_reports": "",
-                "open_tickets": "",
-                "vs_prev": "",
-                "now": ""
+                "pending_reports": "Ootel",
+                "open_tickets": "Avatud pileteid",
+                "vs_prev": "eelmine",
+                "now": "nüüd"
             },
             "charts": {
-                "growth": "",
+                "growth": "Kasv",
                 "engagement": "",
-                "moderation": "",
+                "moderation": "Moderaatori koormus",
                 "trade": "",
                 "reports_status": "",
                 "reports_reason": "",
                 "tickets_status": "",
-                "tickets_category": "",
+                "tickets_category": "Piletid kategooriate järgi",
                 "trade_mix": "",
-                "top_tags": "",
+                "top_tags": "Populaarsed sildid",
                 "activity": ""
             },
             "series": {
-                "users": "",
-                "discussions": "",
-                "posts": "",
-                "likes": "",
+                "users": "Uusi liikmeid",
+                "discussions": "Uusi vestlusi",
+                "posts": "Uusi postitusi",
+                "likes": "Meeldimisi",
                 "reports": "",
-                "tickets": "",
-                "warnings": "",
-                "trade": ""
+                "tickets": "Avatud pileteid",
+                "warnings": "Hoiatusi",
+                "trade": "Tagasiside"
             },
-            "empty": "",
+            "empty": "Selles vahemikus pole andmeid",
             "soft": {
                 "moderation_off": "",
                 "trade_off": "",
-                "likes_off": ""
+                "likes_off": "Meeldimise tabeleid ei leitud."
             }
         }
     }
