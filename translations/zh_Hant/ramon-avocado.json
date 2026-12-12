@@ -156,7 +156,8 @@
                 "custom_hero_enabled_help": "以您自訂的 HTML 取代預設橫幅內容（圖示、標題、描述、登入/註冊按鈕）。橫幅外框、背景圖和遮罩將保持不變。僅對訪客顯示 — 與預設橫幅相同。",
                 "custom_hero_html_label": "自訂橫幅 HTML",
                 "custom_hero_html_help": "注入至橫幅遮罩內部的 HTML（取代 .AvocadoHome-heroBannerContent）。支援行內行內樣式標籤（Inline style）。",
-                "custom_hero_html_placeholder": "<div class=\"AvocadoHome-heroBannerContent\">\n  <h1 class=\"AvocadoHome-heroBannerTitle\">歡迎！</h1>\n  <p class=\"AvocadoHome-heroBannerDesc\">自訂任何內容 — 連結、圖片或按鈕。</p>\n</div>",
+                "custom_hero_html_placeholder_title": "",
+                "custom_hero_html_placeholder_desc": "",
                 "search_v1_label": "啟用 V1 搜尋列樣式",
                 "search_v1_help": "顯示行內搜尋下拉選單，而非 V2 滿版視窗（Modal）。",
                 "bookmarks_enabled_label": "啟用書籤系統",
@@ -256,7 +257,8 @@
                 "changelog_title_placeholder": "更新日誌",
                 "changelog_description_label": "頁面描述",
                 "changelog_description_placeholder": "逐一查看每個版本的最新功能、修復項目與異動紀錄。",
-                "changelog_version_help": "每個發布版本在發文框中皆有「版本號」欄位（位於封面圖旁）— 可依喜好自訂輸入，例如 “v2.4.0”。封面可上傳圖片或自動產生標籤代表色的橫幅。未填寫版本號的發布紀錄將僅依日期排序列表。"
+                "changelog_version_help": "每個發布版本在發文框中皆有「版本號」欄位（位於封面圖旁）— 可依喜好自訂輸入，例如 “v2.4.0”。封面可上傳圖片或自動產生標籤代表色的橫幅。未填寫版本號的發布紀錄將僅依日期排序列表。",
+                "custom_hero_html_placeholder": "<div class=\"AvocadoHome-heroBannerContent\">\n  <h1 class=\"AvocadoHome-heroBannerTitle\">歡迎！</h1>\n  <p class=\"AvocadoHome-heroBannerDesc\">自訂任何內容 — 連結、圖片或按鈕。</p>\n</div>"
             },
             "edit_tag": {
                 "svg_label": "SVG 圖示",

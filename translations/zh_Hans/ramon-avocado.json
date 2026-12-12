@@ -156,7 +156,8 @@
                 "custom_hero_enabled_help": "使用自己的 HTML 替换默认横幅内容（图标、标题、描述、登录/注册按钮）。横幅容器、背景图片和遮罩层仍会保留。与默认横幅一样，仅向访客显示。",
                 "custom_hero_html_label": "自定义横幅 HTML",
                 "custom_hero_html_help": "注入到横幅遮罩层中的 HTML（替换 .AvocadoHome-heroBannerContent）。支持内联 style 标签。",
-                "custom_hero_html_placeholder": "<div class=\"AvocadoHome-heroBannerContent\">\n  <h1 class=\"AvocadoHome-heroBannerTitle\">欢迎！</h1>\n  <p class=\"AvocadoHome-heroBannerDesc\">你想放什么都可以——链接、图片、按钮。</p>\n</div>",
+                "custom_hero_html_placeholder_title": "",
+                "custom_hero_html_placeholder_desc": "",
                 "search_v1_label": "启用 V1 搜索栏样式",
                 "search_v1_help": "使用行内搜索下拉框，而不是 V2 搜索弹窗。",
                 "bookmarks_enabled_label": "启用收藏系统",
@@ -256,7 +257,8 @@
                 "changelog_title_placeholder": "更新日志",
                 "changelog_description_label": "页面描述",
                 "changelog_description_placeholder": "新增了什么、修复了什么、移除了什么——逐个版本记录。",
-                "changelog_version_help": "发布版本时，可在编辑器中的封面图片旁填写「版本」字段，例如「v2.4.0」。封面可以使用上传的图片，也可以使用标签颜色生成的横幅。未填写版本的发布则按日期列出。"
+                "changelog_version_help": "发布版本时，可在编辑器中的封面图片旁填写「版本」字段，例如「v2.4.0」。封面可以使用上传的图片，也可以使用标签颜色生成的横幅。未填写版本的发布则按日期列出。",
+                "custom_hero_html_placeholder": "<div class=\"AvocadoHome-heroBannerContent\">\n  <h1 class=\"AvocadoHome-heroBannerTitle\">欢迎！</h1>\n  <p class=\"AvocadoHome-heroBannerDesc\">你想放什么都可以——链接、图片、按钮。</p>\n</div>"
             },
             "edit_tag": {
                 "svg_label": "SVG 图标",

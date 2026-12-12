@@ -156,7 +156,8 @@
                 "custom_hero_enabled_help": "Замінює типовий вміст банера (піктограму, заголовок, опис і кнопки входу й реєстрації) вашим HTML. Обгортка банера, фонове зображення й накладка зберігаються. Як і типовий банер, показується лише гостям.",
                 "custom_hero_html_label": "Власний HTML банера",
                 "custom_hero_html_help": "HTML вставляється в накладку головного банера (замінює .AvocadoHome-heroBannerContent). Підтримуються вбудовані теги стилів.",
-                "custom_hero_html_placeholder": "<div class=\"AvocadoHome-heroBannerContent\">\n  <h1 class=\"AvocadoHome-heroBannerTitle\">Вітаємо!</h1>\n  <p class=\"AvocadoHome-heroBannerDesc\">Будь-що: посилання, зображення, кнопки.</p>\n</div>",
+                "custom_hero_html_placeholder_title": "",
+                "custom_hero_html_placeholder_desc": "",
                 "search_v1_label": "Увімкнути стиль рядка пошуку V1",
                 "search_v1_help": "Показує розкривний список у рядку пошуку замість модального вікна V2.",
                 "bookmarks_enabled_label": "Увімкнути закладки",
@@ -256,7 +257,8 @@
                 "changelog_title_placeholder": "Журнал змін",
                 "changelog_description_label": "Опис сторінки",
                 "changelog_description_placeholder": "Що нового, що виправлено й що вилучено в кожному випуску.",
-                "changelog_version_help": "Кожен випуск має в редакторі поле «Версія» поруч із зображенням обкладинки. Введіть версію так, як її слід показувати, наприклад «v2.4.0». Обкладинкою може бути завантажене зображення або банер кольору тега. Випуски без версії показуються лише за датою."
+                "changelog_version_help": "Кожен випуск має в редакторі поле «Версія» поруч із зображенням обкладинки. Введіть версію так, як її слід показувати, наприклад «v2.4.0». Обкладинкою може бути завантажене зображення або банер кольору тега. Випуски без версії показуються лише за датою.",
+                "custom_hero_html_placeholder": "<div class=\"AvocadoHome-heroBannerContent\">\n  <h1 class=\"AvocadoHome-heroBannerTitle\">Вітаємо!</h1>\n  <p class=\"AvocadoHome-heroBannerDesc\">Будь-що: посилання, зображення, кнопки.</p>\n</div>"
             },
             "edit_tag": {
                 "svg_label": "Піктограма SVG",

@@ -156,7 +156,8 @@
                 "custom_hero_enabled_help": "Ersetze den Standardinhalt des Hero-Bereichs (Symbol, Titel, Beschreibung, Schaltflächen „Anmelden“/„Registrieren“) durch deinen eigenen HTML-Code. Der Rahmen des Hero-Banners, das Hintergrundbild und die Überlagerung bleiben unverändert. Wird nur Gästen angezeigt – genau wie der Standard-Hero-Bereich.",
                 "custom_hero_html_label": "Benutzerdefiniertes Hero-HTML",
                 "custom_hero_html_help": "HTML, das in das Hero-Banner-Overlay eingefügt wird (ersetzt .AvocadoHome-heroBannerContent). Inline-Style-Tags werden unterstützt.",
-                "custom_hero_html_placeholder": "<div class=\"AvocadoHome-heroBannerContent\">\n  <h1 class=\"AvocadoHome-heroBannerTitle\">Willkommen!</h1>\n  <p class=\"AvocadoHome-heroBannerDesc\">Was immer du möchtest – Links, Bilder, Schaltflächen.</p>\n</div>",
+                "custom_hero_html_placeholder_title": "",
+                "custom_hero_html_placeholder_desc": "",
                 "search_v1_label": "Suchleistenstil „V1“ aktivieren",
                 "search_v1_help": "Zeige das Dropdown-Menü für die Inline-Suche anstelle des V2-Modals an.",
                 "bookmarks_enabled_label": "Lesezeichen-System aktivieren",
@@ -256,7 +257,8 @@
                 "changelog_title_placeholder": "Änderungsprotokoll",
                 "changelog_description_label": "Seitenbeschreibung",
                 "changelog_description_placeholder": "Was ist neu, was wurde behoben und was wurde entfernt – Version für Version.",
-                "changelog_version_help": "Jede Veröffentlichung verfügt im Composer neben dem Titelbild über ein Feld „Version“ – gib dort die gewünschte Bezeichnung ein, zum Beispiel „v2.4.0“. Als Titelbild dient entweder ein hochgeladenes Bild oder ein Banner in der Farbe des Tags. Veröffentlichungen ohne Versionsangabe werden ausschließlich nach Datum sortiert aufgelistet."
+                "changelog_version_help": "Jede Veröffentlichung verfügt im Composer neben dem Titelbild über ein Feld „Version“ – gib dort die gewünschte Bezeichnung ein, zum Beispiel „v2.4.0“. Als Titelbild dient entweder ein hochgeladenes Bild oder ein Banner in der Farbe des Tags. Veröffentlichungen ohne Versionsangabe werden ausschließlich nach Datum sortiert aufgelistet.",
+                "custom_hero_html_placeholder": "<div class=\"AvocadoHome-heroBannerContent\">\n  <h1 class=\"AvocadoHome-heroBannerTitle\">Willkommen!</h1>\n  <p class=\"AvocadoHome-heroBannerDesc\">Was immer du möchtest – Links, Bilder, Schaltflächen.</p>\n</div>"
             },
             "edit_tag": {
                 "svg_label": "SVG-Symbol",
