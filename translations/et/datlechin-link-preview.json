@@ -13,25 +13,25 @@
             },
             "settings": {
                 "open_links_in_new_tab_label": "Ava lingid uuel vahekaardil",
-                "open_links_in_new_tab_help": "Ava lingid alatu uuel veebilehtseja kaardil.",
+                "open_links_in_new_tab_help": "Rakendatakse linkidele teistel saitidel. Lingid sellele foorumile avatakse alati samal vahekaardil.",
                 "google_favicon_fallback_label": "",
                 "google_favicon_fallback_help": "",
                 "preview_internal_links_label": "",
                 "preview_internal_links_help": "",
-                "skip_media_links_label": "",
-                "skip_media_links_help": "",
-                "max_previews_per_post_label": "",
-                "max_previews_per_post_help": "",
-                "enable_batch_requests_label": "Luba hulgitöötlemine",
-                "enable_batch_requests_help": "Paranda kiirust töödeldes mitut lingi eelvaadet samaaegselt. Kui see on välja lülitatud, siis linke töödeldakse ükshaaval.",
+                "skip_media_links_label": "Jäta meediafailide lingid vahele",
+                "skip_media_links_help": "Ära näita eelvaateid linkidele, mis viitavad piltidele ning heli- ja audiofailidele.",
+                "max_previews_per_post_label": "Eelvaateid postituse kohta",
+                "max_previews_per_post_help": "Linke pärast seda numbrit näidatakse lihtsate linkidena.",
+                "enable_batch_requests_label": "Vaata eevaateid hulgi",
+                "enable_batch_requests_help": "Paranda kiirust töödeldes mitut lingi eelvaadet samaaegselt. Lülita see välja ainult siis, kui su foorumi vaheserver või tulemüür blokeerib need päringud.\n",
                 "cache_time_label": "Vahemälu pikkus (minutites)",
-                "cache_time_help": "Kui kaua lingi eelvaadet säilitatakse enne, kui seda värskendatakse. Vali 0, et vahemälu kasutamine välja lülitada. Vaikeväärtus: 60 minutit.",
-                "allowlist_label": "",
-                "allowlist_help": "",
-                "allowlist_placeholder": "",
-                "blocklist_label": "",
-                "blocklist_help": "",
-                "blocklist_placeholder": "",
+                "cache_time_help": "Kui kaua lingi eelvaadet säilitatakse enne, kui seda värskendatakse. Vali 0, et vahemälu kasutamine välja lülitada.",
+                "allowlist_label": "Lubatud saidid",
+                "allowlist_help": "Kui see on määratud, siis näidatakse ainult nende saitide linkide eelvaateid.",
+                "allowlist_placeholder": "docs.example.com, *.wikipedia.org",
+                "blocklist_label": "Blokeeritud saidid",
+                "blocklist_help": "Nende saitide kohta ei looda kunagi eelvaateid isegi, kui need on lubatud saitide hulgas.",
+                "blocklist_placeholder": "example.com, news.example.org/sponsored",
                 "blacklist_label": "Domeenide must nimekiri",
                 "blacklist_help": "Määra domeenid, millest sa ei soovi eelvaate linke luua. Kasuta komasid, et lisada mitu saiti.",
                 "blacklist_placeholder": "Näiteks: facebook.com, twitter.com/mingi-konkreetne-leht",
@@ -45,16 +45,16 @@
             }
         },
         "forum": {
-            "loading": "",
+            "loading": "Eelvaate laadimine",
             "meta": {
-                "replies": "",
-                "posts": "",
-                "discussions": ""
+                "replies": "{count, plural, one {# vastus} other {# vastust}}",
+                "posts": "{count, plural, one {# postitus} other {# postust}}",
+                "discussions": "{count, plural, one {# vestlus} other {# vestlust}}"
             },
-            "clicks": "",
+            "clicks": "{count, plural, one {# klikk} other {# klikki}}",
             "settings": {
-                "hide_link_previews_label": "",
-                "hide_link_previews_help": ""
+                "hide_link_previews_label": "Peida lingi eelvaated",
+                "hide_link_previews_help": "Näita linke eelvaate kaartide asemel lihtsate linkidena."
             },
             "site_cannot_be_reached": "Eelvaate laadimine ebaõnnestus. Palun kontrolli linki ja proovi siis uuesti."
         }

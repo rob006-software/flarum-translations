@@ -6,46 +6,46 @@
                 "general": "Üldine"
             },
             "thumbnails": "Loo pisipilt",
-            "thumbnails_help": "",
-            "thumbnail_width": "",
-            "thumbnail_width_help": "",
+            "thumbnails_help": "Loob väiksema suurusega kaanepildi versiooni mida kasutatakse kompaktsetes vaadetes nagu kasutajate kaardid ja nimekirjad. Kui see on välja lülitatud, siis kasutatakse täissuuruses kaanepilte",
+            "thumbnail_width": "Maksimaalne pisipildi laius (pikslites)",
+            "thumbnail_width_help": "Kaanepildi suuruse muutmisel säilitatakse selle proportsioonid, ning laius peaks võrduma selle väärtusega. Vaikeväärtus on 500",
             "recreate_thumbnails": "Loo pisipildid uuesti",
             "delete_thumbnails": "Kustuta pisipildid",
-            "recreate_thumbnails_confirm": "",
-            "delete_thumbnails_confirm": "",
-            "recreate_success": "",
-            "delete_success": "",
-            "recreate_error": "",
-            "delete_error": "",
-            "max_size": "",
+            "recreate_thumbnails_confirm": "Kas luua kõik pisipildid?",
+            "delete_thumbnails_confirm": "Kas kustutada kõik pisipildid?",
+            "recreate_success": "Pisipildid on uuesti loodud",
+            "delete_success": "Kõik pisipildid on kustutatud",
+            "recreate_error": "Pisipiltide loomine ebaõnnestus",
+            "delete_error": "Pisipiltide kustutamine ebaõnnestus",
+            "max_size": "Maksimaalne profiili kaanepildi suurus (KB)",
             "permission": {
-                "set_cover": ""
+                "set_cover": "Määra profiili kaanepilt"
             }
         },
         "forum": {
-            "cover": "",
-            "edit_cover": "",
-            "notice": "",
-            "crop_instructions": "",
-            "crop_area": "",
-            "crop_resize_nw": "",
-            "crop_resize_ne": "",
-            "crop_resize_sw": "",
-            "crop_resize_se": "",
-            "choose_image": "",
-            "choose_another": "",
-            "crop_existing": "",
-            "save_cover": "",
-            "cancel_crop": "",
-            "crop_error": "",
-            "file_too_large": "",
+            "cover": "Kaanepilt",
+            "edit_cover": "Muuda kaanepilti",
+            "notice": "Maksimaalne suurus: {size}. Soovitatud: 21:9 ja vähemalt 1600x400 pikslit",
+            "crop_instructions": "Raami muutmiseks lohista nurgast",
+            "crop_area": "Kärbi ala",
+            "crop_resize_nw": "Muuda raami suurust ülevalt vasakult nurgast",
+            "crop_resize_ne": "Muuda raami suurust ülevalt paremalt nurgast",
+            "crop_resize_sw": "Muuda raami suurust alt vasakult nurgast",
+            "crop_resize_se": "Muuda raami suurust alt paremalt nurgast",
+            "choose_image": "Vali pilt",
+            "choose_another": "Vali teine pilt",
+            "crop_existing": "Kärbi",
+            "save_cover": "Salvesta kaanepilt",
+            "cancel_crop": "Loobu",
+            "crop_error": "Pildi avamine ebaõnnestus",
+            "file_too_large": "Fail on liiga suur. Maksimaalne suurus: {size}",
             "added": {
-                "success": "",
-                "error": ""
+                "success": "Profiili kaanepilt on uuendatud",
+                "error": "Pildi üleslaadmine ebaõnnestus"
             },
             "removed": {
-                "success": "",
-                "error": ""
+                "success": "Profiili kaanepilt eemaldati",
+                "error": "Kaanepildi eemaldamine ebaõnnestus, proovi uuesti"
             }
         }
     }

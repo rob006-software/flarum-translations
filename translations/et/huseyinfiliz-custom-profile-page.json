@@ -3,49 +3,49 @@
         "admin": {
             "settings": {
                 "tab_title": "Profiili kaardi pealkiri",
-                "tab_icon": "",
-                "tab_icon_help": "",
+                "tab_icon": "Kaardi ikoon (FontAwesome klass)",
+                "tab_icon_help": "Näiteks: fas fa-file-alt, fas fa-user, fas fa-star",
                 "url_slug": "",
                 "url_slug_help": "",
-                "content_format": "",
+                "content_format": "Sisu vorming",
                 "format_markdown": "Markdown",
                 "format_html": "HTML",
                 "format_text": "Lihttekst",
-                "allowed_html_tags": "",
+                "allowed_html_tags": "Lubatud HTML sildid",
                 "allowed_html_tags_help": "",
-                "default_template": "",
+                "default_template": "Vaikimisi mall",
                 "default_template_help": "",
-                "enable_media_embeds": "",
+                "enable_media_embeds": "Luba meedia põimimine",
                 "enable_media_embeds_help": ""
             },
             "permissions": {
-                "edit_own": "",
-                "view": "",
-                "moderate": ""
+                "edit_own": "Oma profiili lehe muutmine",
+                "view": "Kohandatud profiililehe vaatamine",
+                "moderate": "Kohandatud profiili lehekülgede modereerimine (iga kasutaja lehe muutmine)"
             }
         },
         "forum": {
             "profile_tab": {
-                "loading": "",
-                "empty_own": "",
-                "empty_other": "",
-                "edit_button": "",
-                "save_button": "",
-                "cancel_button": ""
+                "loading": "Laadimine...",
+                "empty_own": "Näib, et sa pole veel oma kohandatud lehekügle loonud.",
+                "empty_other": "Näib, et siin pole sisu.",
+                "edit_button": "Muuda lehekülge",
+                "save_button": "Salvesta",
+                "cancel_button": "Loobu"
             },
             "edit_modal": {
-                "title": "",
-                "content_label": "",
-                "content_placeholder": "",
-                "submit_button": "",
-                "error": "",
+                "title": "Muuda kohandatud profiili lehekülge",
+                "content_label": "Sisu",
+                "content_placeholder": "Kirjuta oma sisu...",
+                "submit_button": "Salvesta muudatused",
+                "error": "Muudatuste salvestamine ebaõnnestus. Palun proovi uuesti.",
                 "markdown_help": "",
-                "html_help": "",
-                "text_help": ""
+                "html_help": "Võid kasutada neid HTML silte: {tags}",
+                "text_help": "Ainult lihttekst. HTML või Markdown pole lubatud."
             },
             "errors": {
-                "permission_denied": "",
-                "load_failed": ""
+                "permission_denied": "Sul pole õigusi selle lehekülje nägemiseks",
+                "load_failed": "Kohandatud lehe laadimine ebaõnnestus"
             }
         }
     }

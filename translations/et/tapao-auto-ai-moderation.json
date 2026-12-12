@@ -3,38 +3,38 @@
         "admin": {
             "settings": {
                 "title": "ModerationAI seaded",
-                "api_key_label": "",
+                "api_key_label": "OpenAI API võti",
                 "api_key_placeholder": "sk-...",
                 "model_label": "Modereerimise mudel",
                 "enabled_label": "",
-                "mode_label": "",
+                "mode_label": "Modereerimise režiim",
                 "mode_sync": "",
                 "mode_async": "",
-                "scan_images_label": "",
+                "scan_images_label": "Modereeri pilte (nõutud on omni-moderation-latest)",
                 "scan_private_messages_label": "",
                 "exempt_groups_label": "",
                 "thresholds_heading": "",
                 "trust_skip_threshold_label": "",
                 "trust_skip_threshold_help": "",
-                "webhook_url_label": "",
+                "webhook_url_label": "Webhooki URL (valikuline)",
                 "webhook_url_help": "",
-                "test_connection": "",
-                "connection_ok": "",
-                "connection_fail": ""
+                "test_connection": "Kontrolli API ühendust",
+                "connection_ok": "✓ API ühendus on loodud",
+                "connection_fail": "✗ API ühendus ebaõnnestus — kontrolli API võtit"
             },
             "log": {
-                "title": "",
-                "approve": "",
-                "reject": "",
-                "escalate": "",
-                "pending": "",
-                "decision_approved": "",
-                "decision_rejected": ""
+                "title": "Modereerimise logi",
+                "approve": "Kiida heaks",
+                "reject": "Lükka tagasi (taasta sisu)",
+                "escalate": "Kiirenda",
+                "pending": "Ootab ülevaatamist",
+                "decision_approved": "✓ Heaks kiidetud",
+                "decision_rejected": "✗ Tagasi lükatud (taastatud)"
             }
         },
         "forum": {
-            "post_under_review": "",
-            "upload_rejected": ""
+            "post_under_review": "Sinu postitus vaadatakse meie modereerimissüsteemi poolt üle ja see ilmub varsti.",
+            "upload_rejected": "See fail lükati sisu modereerimise süsteemi poolt tagasi."
         }
     }
 }

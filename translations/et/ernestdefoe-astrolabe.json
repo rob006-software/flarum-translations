@@ -3,52 +3,52 @@
         "lib": {
             "calendars": {
                 "gregory": "Gregooriani",
-                "persian": "",
-                "islamic-umalqura": "",
+                "persian": "Pärstia (Solar Hijri / Jalali)",
+                "islamic-umalqura": "Islami (Hijri, Umm al-Qura)",
                 "hebrew": "Heebrea",
-                "japanese": "",
-                "buddhist": ""
+                "japanese": "Jaapani (impeeriumi ajajärgud)",
+                "buddhist": "Buddist (Tai päke)"
             },
             "numerals": {
-                "latn": "",
+                "latn": "Lääne (0123456789)",
                 "arabext": "Pärsia (۰۱۲۳۴۵۶۷۸۹)",
-                "arab": "",
-                "beng": "",
+                "arab": "Araabia (٠١٢٣٤٥٦٧٨٩)",
+                "beng": "Bengali (০১২৩৪৫৬৭৮৯)",
                 "deva": ""
             },
             "picker": {
-                "empty": "",
-                "time": "",
-                "previous": "",
-                "next": "",
-                "clear": ""
+                "empty": "Vali kuupäev",
+                "time": "Kellaaeg",
+                "previous": "Eelmine kuu",
+                "next": "Järgmine kuu",
+                "clear": "Tühjenda"
             }
         },
         "forum": {
             "settings": {
-                "heading": "",
-                "calendar": "",
-                "numerals": "",
-                "forum_default": "",
-                "reload": ""
+                "heading": "Kuupäevad ja numbrid",
+                "calendar": "Kalender",
+                "numerals": "Arvud",
+                "forum_default": "Foorumi valik",
+                "reload": "Muudatuste rakendamiseks laadi lehekülg uuesti."
             }
         },
         "admin": {
-            "calendar": "",
+            "calendar": "Kalender",
             "calendar_help": "",
-            "numerals": "",
+            "numerals": "Arvud",
             "numerals_help": "",
-            "second_calendar": "",
-            "second_calendar_help": "",
-            "second_none": "",
-            "member_choice": "",
+            "second_calendar": "Teine kalender",
+            "second_calendar_help": "Valikuline. Lisab selle kalendri kuupäeva iga kuupäeva abiteksti.",
+            "second_none": "Pole",
+            "member_choice": "Luba kasutajatel enda oma valida",
             "member_choice_help": "",
-            "preview": "",
+            "preview": "Eelvaade",
             "fallback": "",
             "jalali_calendar_notice": ""
         },
         "api": {
-            "unknown_system": ""
+            "unknown_system": "Vali üks loetletud kalendritest või arvudest."
         }
     }
 }
