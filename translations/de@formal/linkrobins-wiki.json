@@ -38,11 +38,23 @@
                 "full_width_label": "Volle Seitenbreite ausnutzen",
                 "full_width_help": "Wenn aktiviert, entfällt bei Wiki-Seiten die Seitenleiste des Forums und der Inhalt erstreckt sich über die gesamte Seitenbreite. Der Bereich mit dem Artikelinhalt bleibt davon unberührt. Da sich der Kategorienfilter in dieser Seitenleiste befindet, durchstöbern die Leser die Kategorien stattdessen über die Wiki-Startseite."
             },
+            "article_page": {
+                "heading": "",
+                "intro": "",
+                "show_byline_label": "",
+                "show_byline_help": "",
+                "comments_enabled_label": "",
+                "comments_enabled_help": ""
+            },
             "toc": {
                 "heading": "Inhaltsverzeichnis",
                 "intro": "Zeige in jedem Artikel ein automatisches Inhaltsverzeichnis an, das aus den Überschriften des Artikels erstellt wird.",
                 "enabled_label": "Inhaltsverzeichnis neben Artikeln anzeigen",
                 "enabled_help": "Wenn aktiviert, wird bei jedem Artikel in einem feststehenden Seitenbalken ein Inhaltsverzeichnis angezeigt, das aus den Überschriften der Ebenen #, ## und ### zusammengestellt wird. Es bleibt sichtbar, während der Leser scrollt.",
+                "position_label": "",
+                "position_help": "",
+                "position_right": "",
+                "position_left": "",
                 "min_headings_label": "Minimalanzahl an Überschriften",
                 "min_headings_help": "Das Inhaltsverzeichnis wird nur angezeigt, wenn ein Artikel mindestens diese Anzahl an Überschriften enthält."
             },

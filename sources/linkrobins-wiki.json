@@ -38,11 +38,23 @@
                 "full_width_label": "Use the full page width",
                 "full_width_help": "When on, wiki pages drop the forum sidebar and run the full width of the page. The article contents panel is unaffected. Note that the category filter lives in that sidebar, so readers browse categories from the wiki home page instead."
             },
+            "article_page": {
+                "heading": "Article page",
+                "intro": "What the top of an article shows, and whether readers can comment.",
+                "show_byline_label": "Show the author and last edit on articles",
+                "show_byline_help": "When on, the header under the title shows who wrote the article, plus an icon with who last edited it and when. When off, it shows only the category.",
+                "comments_enabled_label": "Allow comments on articles",
+                "comments_enabled_help": "When off, articles have no comment thread, nobody can read or post comments, and the comment permission is hidden. Existing comments are kept and come back when you turn this on again. Reload the admin page after saving to update the permissions list."
+            },
             "toc": {
                 "heading": "Table of contents",
-                "intro": "Show an automatic table of contents beside each article, built from its headings.",
+                "intro": "Show an automatic table of contents on each article, built from its headings.",
                 "enabled_label": "Show a table of contents on articles",
                 "enabled_help": "When on, each article shows a contents list built from its #, ## and ### headings in a sticky side panel. It follows along as the reader scrolls.",
+                "position_label": "Position",
+                "position_help": "Right: beside the article. Left: in the sidebar on desktop.",
+                "position_right": "Right (default)",
+                "position_left": "Left",
                 "min_headings_label": "Minimum headings",
                 "min_headings_help": "Only show the contents panel when an article has at least this many headings."
             },

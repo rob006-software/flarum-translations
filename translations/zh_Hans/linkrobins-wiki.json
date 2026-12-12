@@ -38,11 +38,23 @@
                 "full_width_label": "使用全宽布局",
                 "full_width_help": "开启后，Wiki 页面会隐藏论坛侧边栏并占满页面宽度，文章目录面板不受影响。由于分类筛选位于侧边栏中，读者将改为从 Wiki 首页浏览分类。"
             },
+            "article_page": {
+                "heading": "",
+                "intro": "",
+                "show_byline_label": "",
+                "show_byline_help": "",
+                "comments_enabled_label": "",
+                "comments_enabled_help": ""
+            },
             "toc": {
                 "heading": "目录",
                 "intro": "根据文章标题自动生成目录，并显示在文章侧边。",
                 "enabled_label": "在文章中显示目录",
                 "enabled_help": "开启后，每篇文章会根据 #、## 和 ### 标题生成目录，并固定显示在侧边，阅读滚动时保持可见。",
+                "position_label": "",
+                "position_help": "",
+                "position_right": "",
+                "position_left": "",
                 "min_headings_label": "最少标题数",
                 "min_headings_help": "仅当文章至少包含此数量的标题时显示目录。"
             },
