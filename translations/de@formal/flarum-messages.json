@@ -9,10 +9,10 @@
                 "view_ips_label": "IP-Adressen von Nachrichten anzeigen",
                 "delete_messages_forever_label": "Nachrichten dauerhaft löschen",
                 "edit_own_messages_label": "Eigene Nachrichten bearbeiten",
-                "flag_messages_label": "",
+                "flag_messages_label": "Nachrichten melden",
                 "message_groups_label": "Konversationen in Gruppen starten",
-                "remove_members_label": "",
-                "view_message_flags_label": ""
+                "remove_members_label": "Mitglieder aus Gruppenunterhaltungen entfernen",
+                "view_message_flags_label": "Gemeldete Nachrichten anzeigen und verwerfen"
             },
             "sections": {
                 "groups": {
@@ -85,7 +85,7 @@
                 "delete_forever_button": "=> core.ref.delete_forever",
                 "delete_forever_confirmation": "Möchtest du diese Nachricht wirklich endgültig löschen? Diese Aktion kann nicht rückgängig gemacht werden.",
                 "edit_button": "=> core.ref.edit",
-                "report_button": "",
+                "report_button": "Melden",
                 "restore_button": "=> core.ref.restore"
             },
             "messages_page": {
@@ -112,7 +112,7 @@
                     "groups_removed_text": "{username} hat {groups} entfernt"
                 },
                 "title": "Nachrichten",
-                "no_dialog_text": ""
+                "no_dialog_text": "Wähle eine Unterhaltung, um sie zu lesen"
             },
             "recipient_selection_modal": {
                 "cannot_reply_text": "Kann nicht auf Nachrichten antworten",
@@ -143,8 +143,8 @@
             },
             "compose_link": {
                 "cannot_send_message_text": "",
-                "more_recipients_text": "",
-                "recipients_skipped_text": ""
+                "more_recipients_text": "{count, plural, one {# anderer} other {# andere}}",
+                "recipients_skipped_text": "{count, plural, one {Dieser Empfänger konnte nicht hinzugefügt werden} other {Diese Empfänger konnten nicht hinzugefügt werden}}: {recipients}"
             },
             "composer_edit": {
                 "discard_confirmation": "=> core.forum.composer_edit.discard_confirmation",
@@ -152,7 +152,7 @@
                 "title": "Nachricht bearbeiten"
             },
             "add_members_modal": {
-                "title": ""
+                "title": "Leute zu dieser Unterhaltung hinzufügen"
             },
             "message": {
                 "deleted_text": "Diese Nachricht wurde gelöscht.",
@@ -166,36 +166,36 @@
                 }
             },
             "message_flags": {
-                "empty_text": "",
-                "item_text": "",
-                "load_more_button": "",
-                "title": ""
+                "empty_text": "Keine gemeldeten Nachrichten",
+                "item_text": "{username} in einer privaten Unterhatung",
+                "load_more_button": "=> core.ref.load_more",
+                "title": "Gemeldete Nachrichten"
             },
             "message_flag_modal": {
                 "dismiss_button": "",
-                "edited_text": "",
+                "edited_text": "(bearbeitet)",
                 "privacy_text": "",
-                "reported_by_text": "",
-                "reported_by_with_reason_text": "",
-                "reported_label": "",
+                "reported_by_text": "Gemeldet von {username} {time}",
+                "reported_by_with_reason_text": "Gemeldet von {username} wegen {reason} {time}",
+                "reported_label": "Gemeldet",
                 "show_copy_button": "",
-                "title": ""
+                "title": "Gemeldete Nachricht"
             },
             "read_by_modal": {
                 "title": "Gelesen von"
             },
             "report_message": {
                 "confirmation_message": "",
-                "dismiss_button": "",
+                "dismiss_button": "=> core.ref.okay",
                 "include_context_help": "",
-                "include_context_label": "",
-                "message_only_help": "",
+                "include_context_label": "Auch benachbarte Nachrichten teilen",
+                "message_only_help": "Moderatoren sehen nur diese Nachricht. Sie können die Unterhaltung nicht öffnen.",
                 "reason_inappropriate_text": "",
                 "reason_inappropriate_text_no_guidelines": "",
                 "reason_other_placeholder": "",
-                "reason_spam_text": "",
-                "submit_button": "",
-                "title": ""
+                "reason_spam_text": "Diese Nachricht enthält Werbung.",
+                "submit_button": "Nachricht melden",
+                "title": "Nachricht melden"
             },
             "rename_dialog_modal": {
                 "help_text": "Jeder in der Unterhaltung sieht diesen Namen. Lasse das Feld leer, um stattdessen anzuzeigen, wer daran teilnimmt.",
@@ -260,8 +260,8 @@
                     "message_hidden": "Hat eine private Nachricht von {username} gelöscht",
                     "message_restored": "Hat eine private Nachricht von {username} wiederhergestellt",
                     "message_deleted": "Hat eine private Nachricht von {username} endgültig gelöscht",
-                    "member_added": "",
-                    "member_removed": "",
+                    "member_added": "Hat {username} zu einer privaten Unterhaltung hinzugefügt",
+                    "member_removed": "Hat {username} von einer privaten Unterhaltung entfernt",
                     "group_added": "",
                     "group_removed": "",
                     "message_flagged": "",
