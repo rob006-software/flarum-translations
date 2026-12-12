@@ -1284,6 +1284,10 @@ return [
 	'mrcaspan-flarum2-events-calendar' => [
 		'tag' => 'https://raw.githubusercontent.com/MrCaspan/flarum2-events-calendar/v1.4.0/resources/locale/en.yml',
 	],
+	'nuovacaptur-registration-roles' => [
+		'tag' => 'https://raw.githubusercontent.com/Dom-9494/registration-roles/v1.0.1/locale/en.yml',
+		'__builtInLanguages' => ['de', 'es', 'fr', 'it', 'pt'],
+	],
 	'nwnuyhs-for-you' => [
 		'tag' => 'https://raw.githubusercontent.com/nwnuyhs/flarum-for-you/v1.0.2/locale/en.yml',
 		'__builtInLanguages' => ['zh_Hans'],
