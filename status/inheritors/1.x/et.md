@@ -2,8 +2,8 @@
 
 Translations for Estonian (`et`) are inherited from Flarum 1.x, but they can be adjusted
 independently after inheritance. This page lists all strings which have the same source string on both
-sides, but do not match between them: **5** are translated differently and **718** are
-translated only in `et`. Altogether they cover **64** components.
+sides, but do not match between them: **5** are translated differently and **774** are
+translated only in `et`. Altogether they cover **67** components.
 
 <!-- {% raw %} -->
 
@@ -21,13 +21,16 @@ translated only in `et`. Altogether they cover **64** components.
 | `floxum-payments` | 0 | [3](#floxum-payments-missing) |
 | `fof-badges` | 0 | [155](#fof-badges-missing) |
 | `fof-best-answer` | 0 | [9](#fof-best-answer-missing) |
-| `fof-blog` | 0 | [5](#fof-blog-missing) |
+| `fof-blog` | 0 | [6](#fof-blog-missing) |
 | `fof-bookmarks` | 0 | [6](#fof-bookmarks-missing) |
 | `fof-categories` | 0 | [1](#fof-categories-missing) |
-| `fof-follow-tags` | 0 | [7](#fof-follow-tags-missing) |
+| `fof-follow-tags` | 0 | [10](#fof-follow-tags-missing) |
+| `fof-geoip` | 0 | [34](#fof-geoip-missing) |
 | `fof-horizon` | 0 | [5](#fof-horizon-missing) |
-| `fof-mailing` | 0 | [5](#fof-mailing-missing) |
-| `fof-move-posts` | 0 | [5](#fof-move-posts-missing) |
+| `fof-linguist` | 0 | [1](#fof-linguist-missing) |
+| `fof-mailing` | 0 | [19](#fof-mailing-missing) |
+| `fof-moderator-warnings` | 0 | [1](#fof-moderator-warnings-missing) |
+| `fof-move-posts` | 0 | [7](#fof-move-posts-missing) |
 | `fof-polls` | 0 | [30](#fof-polls-missing) |
 | `fof-rich-text` | 0 | [4](#fof-rich-text-missing) |
 | `fof-sentry` | 0 | [3](#fof-sentry-missing) |
@@ -2267,6 +2270,14 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 +Lisa alamkategooriatele vahed ja anna kategooriate nimekirjale hierarhia.
 ```
 
+#### [`fof-blog.forum.article.slug`](https://weblate.rob006.net/translate/flarum2/fof-blog/et/?q=context%3A%3D%22fof-blog.forum.article.slug%22)
+
+> Slug
+
+```diff
++Lehe tunnus
+```
+
 
 ### `fof-bookmarks` (missing)
 
@@ -2332,6 +2343,14 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 
 ### `fof-follow-tags` (missing)
 
+#### [`fof-follow-tags.admin.basics.following_label`](https://weblate.rob006.net/translate/flarum2/fof-follow-tags/et/?q=context%3A%3D%22fof-follow-tags.admin.basics.following_label%22)
+
+> =&gt; flarum-subscriptions.forum.index.following\_link
+
+```diff
++=> flarum-subscriptions.forum.index.following_link
+```
+
 #### [`fof-follow-tags.admin.settings.prompt_tag_ids_label`](https://weblate.rob006.net/translate/flarum2/fof-follow-tags/et/?q=context%3A%3D%22fof-follow-tags.admin.settings.prompt_tag_ids_label%22)
 
 > Tags to offer
@@ -2354,6 +2373,22 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 
 ```diff
 +All valitud sildid
+```
+
+#### [`fof-follow-tags.admin.settings.prompt_tag_strategy_options.primary`](https://weblate.rob006.net/translate/flarum2/fof-follow-tags/et/?q=context%3A%3D%22fof-follow-tags.admin.settings.prompt_tag_strategy_options.primary%22)
+
+> First-level primary tags
+
+```diff
++Esimese taseme peamised sildid
+```
+
+#### [`fof-follow-tags.admin.settings.prompt_tag_strategy_options.secondary`](https://weblate.rob006.net/translate/flarum2/fof-follow-tags/et/?q=context%3A%3D%22fof-follow-tags.admin.settings.prompt_tag_strategy_options.secondary%22)
+
+> Only secondary tags
+
+```diff
++Ainult teisejärgulised sildid
 ```
 
 #### [`fof-follow-tags.forum.prompt.choose_button`](https://weblate.rob006.net/translate/flarum2/fof-follow-tags/et/?q=context%3A%3D%22fof-follow-tags.forum.prompt.choose_button%22)
@@ -2386,6 +2421,281 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 
 ```diff
 +Vali sildid, mida jälgida
+```
+
+
+### `fof-geoip` (missing)
+
+#### [`fof-geoip.admin.settings.error_code_prefix`](https://weblate.rob006.net/translate/flarum2/fof-geoip/et/?q=context%3A%3D%22fof-geoip.admin.settings.error_code_prefix%22)
+
+> Code:
+
+```diff
++Kood:
+```
+
+#### [`fof-geoip.admin.settings.error_prefix`](https://weblate.rob006.net/translate/flarum2/fof-geoip/et/?q=context%3A%3D%22fof-geoip.admin.settings.error_prefix%22)
+
+> Error:
+
+```diff
++Viga:
+```
+
+#### [`fof-geoip.admin.settings.request_options_label`](https://weblate.rob006.net/translate/flarum2/fof-geoip/et/?q=context%3A%3D%22fof-geoip.admin.settings.request_options_label%22)
+
+> Request Options
+
+```diff
++Päringu valikud
+```
+
+#### [`fof-geoip.admin.settings.request_url_label`](https://weblate.rob006.net/translate/flarum2/fof-geoip/et/?q=context%3A%3D%22fof-geoip.admin.settings.request_url_label%22)
+
+> Request URL
+
+```diff
++Päringu URL
+```
+
+#### [`fof-geoip.admin.settings.response_headers_label`](https://weblate.rob006.net/translate/flarum2/fof-geoip/et/?q=context%3A%3D%22fof-geoip.admin.settings.response_headers_label%22)
+
+> Response Headers
+
+```diff
++Vastuse päised
+```
+
+#### [`fof-geoip.admin.settings.service_ipinfo-lite_label`](https://weblate.rob006.net/translate/flarum2/fof-geoip/et/?q=context%3A%3D%22fof-geoip.admin.settings.service_ipinfo-lite_label%22)
+
+> IPInfo Lite
+
+```diff
++IPinfo Lite
+```
+
+#### [`fof-geoip.admin.settings.status_error`](https://weblate.rob006.net/translate/flarum2/fof-geoip/et/?q=context%3A%3D%22fof-geoip.admin.settings.status_error%22)
+
+> ✗ Error
+
+```diff
++✗ Viga
+```
+
+#### [`fof-geoip.admin.settings.status_success`](https://weblate.rob006.net/translate/flarum2/fof-geoip/et/?q=context%3A%3D%22fof-geoip.admin.settings.status_success%22)
+
+> ✓ Success
+
+```diff
++✓ OK
+```
+
+#### [`fof-geoip.admin.settings.status_unknown`](https://weblate.rob006.net/translate/flarum2/fof-geoip/et/?q=context%3A%3D%22fof-geoip.admin.settings.status_unknown%22)
+
+> Unknown
+
+```diff
++Tundmatu
+```
+
+#### [`fof-geoip.admin.settings.test.heading`](https://weblate.rob006.net/translate/flarum2/fof-geoip/et/?q=context%3A%3D%22fof-geoip.admin.settings.test.heading%22)
+
+> Test Service Configuration
+
+```diff
++Testi teenuse seadistusi
+```
+
+#### [`fof-geoip.admin.settings.test_error_details_label`](https://weblate.rob006.net/translate/flarum2/fof-geoip/et/?q=context%3A%3D%22fof-geoip.admin.settings.test_error_details_label%22)
+
+> Error Details:
+
+```diff
++Veateate üksikasjad:
+```
+
+#### [`fof-geoip.admin.settings.test_http_status_code_label`](https://weblate.rob006.net/translate/flarum2/fof-geoip/et/?q=context%3A%3D%22fof-geoip.admin.settings.test_http_status_code_label%22)
+
+> HTTP Status Code:
+
+```diff
++HTTP staatuse kood:
+```
+
+#### [`fof-geoip.admin.settings.test_ip_required`](https://weblate.rob006.net/translate/flarum2/fof-geoip/et/?q=context%3A%3D%22fof-geoip.admin.settings.test_ip_required%22)
+
+> Please enter an IP address to test.
+
+```diff
++Testimiseks sisesta palun IP aadress.
+```
+
+#### [`fof-geoip.admin.settings.test_response_time_label`](https://weblate.rob006.net/translate/flarum2/fof-geoip/et/?q=context%3A%3D%22fof-geoip.admin.settings.test_response_time_label%22)
+
+> Response Time:
+
+```diff
++Vastuse aeg:
+```
+
+#### [`fof-geoip.admin.settings.test_result_title`](https://weblate.rob006.net/translate/flarum2/fof-geoip/et/?q=context%3A%3D%22fof-geoip.admin.settings.test_result_title%22)
+
+> Test Result
+
+```diff
++Testi tulemused
+```
+
+#### [`fof-geoip.admin.settings.test_service_label_result`](https://weblate.rob006.net/translate/flarum2/fof-geoip/et/?q=context%3A%3D%22fof-geoip.admin.settings.test_service_label_result%22)
+
+> Service:
+
+```diff
++Teenus:
+```
+
+#### [`fof-geoip.admin.settings.test_status_label`](https://weblate.rob006.net/translate/flarum2/fof-geoip/et/?q=context%3A%3D%22fof-geoip.admin.settings.test_status_label%22)
+
+> Status:
+
+```diff
++Staatus:
+```
+
+#### [`fof-geoip.admin.settings.test_timestamp_label`](https://weblate.rob006.net/translate/flarum2/fof-geoip/et/?q=context%3A%3D%22fof-geoip.admin.settings.test_timestamp_label%22)
+
+> Timestamp:
+
+```diff
++Ajatempel:
+```
+
+#### [`fof-geoip.admin.settings.testing`](https://weblate.rob006.net/translate/flarum2/fof-geoip/et/?q=context%3A%3D%22fof-geoip.admin.settings.testing%22)
+
+> Testing...
+
+```diff
++Testimine...
+```
+
+#### [`fof-geoip.forum.user.settings.custom_flag_label`](https://weblate.rob006.net/translate/flarum2/fof-geoip/et/?q=context%3A%3D%22fof-geoip.forum.user.settings.custom_flag_label%22)
+
+> Custom country flag
+
+```diff
++Kohandatud riigi lipp
+```
+
+#### [`fof-geoip.lib.alerts.ip_copied`](https://weblate.rob006.net/translate/flarum2/fof-geoip/et/?q=context%3A%3D%22fof-geoip.lib.alerts.ip_copied%22)
+
+> Copied IP Address
+
+```diff
++Kopeeritud IP aadress
+```
+
+#### [`fof-geoip.lib.custom_flag.none`](https://weblate.rob006.net/translate/flarum2/fof-geoip/et/?q=context%3A%3D%22fof-geoip.lib.custom_flag.none%22)
+
+> No custom flag
+
+```diff
++Kohandatud lipp puudub
+```
+
+#### [`fof-geoip.lib.map_button_label`](https://weblate.rob006.net/translate/flarum2/fof-geoip/et/?q=context%3A%3D%22fof-geoip.lib.map_button_label%22)
+
+> IP Info
+
+```diff
++IP info
+```
+
+#### [`fof-geoip.lib.map_modal.as`](https://weblate.rob006.net/translate/flarum2/fof-geoip/et/?q=context%3A%3D%22fof-geoip.lib.map_modal.as%22)
+
+> ASN
+
+```diff
++ASN
+```
+
+#### [`fof-geoip.lib.map_modal.error`](https://weblate.rob006.net/translate/flarum2/fof-geoip/et/?q=context%3A%3D%22fof-geoip.lib.map_modal.error%22)
+
+> Error
+
+```diff
++Viga
+```
+
+#### [`fof-geoip.lib.map_modal.ip_address`](https://weblate.rob006.net/translate/flarum2/fof-geoip/et/?q=context%3A%3D%22fof-geoip.lib.map_modal.ip_address%22)
+
+> IP Address
+
+```diff
++IP aadress
+```
+
+#### [`fof-geoip.lib.map_modal.isp`](https://weblate.rob006.net/translate/flarum2/fof-geoip/et/?q=context%3A%3D%22fof-geoip.lib.map_modal.isp%22)
+
+> ISP
+
+```diff
++ISP
+```
+
+#### [`fof-geoip.lib.map_modal.mobile`](https://weblate.rob006.net/translate/flarum2/fof-geoip/et/?q=context%3A%3D%22fof-geoip.lib.map_modal.mobile%22)
+
+> Cellular network
+
+```diff
++Mobiilivõrk
+```
+
+#### [`fof-geoip.lib.map_modal.not_enough_data`](https://weblate.rob006.net/translate/flarum2/fof-geoip/et/?q=context%3A%3D%22fof-geoip.lib.map_modal.not_enough_data%22)
+
+> Not enough data to draw a map
+
+```diff
++Pole piisavalt andmeid, et kaarti joonistada
+```
+
+#### [`fof-geoip.lib.map_modal.organization`](https://weblate.rob006.net/translate/flarum2/fof-geoip/et/?q=context%3A%3D%22fof-geoip.lib.map_modal.organization%22)
+
+> Organization
+
+```diff
++Organisatsioon
+```
+
+#### [`fof-geoip.lib.map_modal.threat_level`](https://weblate.rob006.net/translate/flarum2/fof-geoip/et/?q=context%3A%3D%22fof-geoip.lib.map_modal.threat_level%22)
+
+> Threat Level
+
+```diff
++Ohu tase
+```
+
+#### [`fof-geoip.lib.map_modal.threat_types`](https://weblate.rob006.net/translate/flarum2/fof-geoip/et/?q=context%3A%3D%22fof-geoip.lib.map_modal.threat_types%22)
+
+> Threat Types
+
+```diff
++Ohu liigid
+```
+
+#### [`fof-geoip.lib.map_modal.title`](https://weblate.rob006.net/translate/flarum2/fof-geoip/et/?q=context%3A%3D%22fof-geoip.lib.map_modal.title%22)
+
+> IP Information
+
+```diff
++IP informatsioon
+```
+
+#### [`fof-geoip.lib.map_modal.zip_code`](https://weblate.rob006.net/translate/flarum2/fof-geoip/et/?q=context%3A%3D%22fof-geoip.lib.map_modal.zip_code%22)
+
+> Zip Code
+
+```diff
++Postiindeks
 ```
 
 
@@ -2432,7 +2742,42 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 ```
 
 
+### `fof-linguist` (missing)
+
+#### [`fof-linguist.admin.export.locale-all`](https://weblate.rob006.net/translate/flarum2/fof-linguist/et/?q=context%3A%3D%22fof-linguist.admin.export.locale-all%22)
+
+> Pseudo-locale "All"
+
+```diff
++Liba tõlge "Kõik"
+```
+
+
 ### `fof-mailing` (missing)
+
+#### [`fof-mailing.admin.permissions.mail_all`](https://weblate.rob006.net/translate/flarum2/fof-mailing/et/?q=context%3A%3D%22fof-mailing.admin.permissions.mail_all%22)
+
+> Send emails to groups or all users
+
+```diff
++Saada kirju kasutajagruppidele või kõigile kasutajatele
+```
+
+#### [`fof-mailing.admin.permissions.mail_individual`](https://weblate.rob006.net/translate/flarum2/fof-mailing/et/?q=context%3A%3D%22fof-mailing.admin.permissions.mail_individual%22)
+
+> Send emails to individual users
+
+```diff
++Saada kirju üksikutele kasutajatele
+```
+
+#### [`fof-mailing.api.no_recipients`](https://weblate.rob006.net/translate/flarum2/fof-mailing/et/?q=context%3A%3D%22fof-mailing.api.no_recipients%22)
+
+> No recipient were matched
+
+```diff
++Ühtegi saajat ei leitud
+```
 
 #### [`fof-mailing.email.default_subject`](https://weblate.rob006.net/translate/flarum2/fof-mailing/et/?q=context%3A%3D%22fof-mailing.email.default_subject%22)
 
@@ -2466,12 +2811,111 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 +=> fof-mailing.ref.default_subject
 ```
 
+#### [`fof-mailing.forum.modal_mail.message_label`](https://weblate.rob006.net/translate/flarum2/fof-mailing/et/?q=context%3A%3D%22fof-mailing.forum.modal_mail.message_label%22)
+
+> Message
+
+```diff
++Sõnum
+```
+
+#### [`fof-mailing.forum.modal_mail.recipients_label`](https://weblate.rob006.net/translate/flarum2/fof-mailing/et/?q=context%3A%3D%22fof-mailing.forum.modal_mail.recipients_label%22)
+
+> Recipients
+
+```diff
++Saajad
+```
+
+#### [`fof-mailing.forum.modal_mail.recipients_placeholder`](https://weblate.rob006.net/translate/flarum2/fof-mailing/et/?q=context%3A%3D%22fof-mailing.forum.modal_mail.recipients_placeholder%22)
+
+> Add more recipients...
+
+```diff
++Lisa rohkem saajaid...
+```
+
 #### [`fof-mailing.forum.modal_mail.subject_label`](https://weblate.rob006.net/translate/flarum2/fof-mailing/et/?q=context%3A%3D%22fof-mailing.forum.modal_mail.subject_label%22)
 
 > Subject
 
 ```diff
 +Teema
+```
+
+#### [`fof-mailing.forum.modal_mail.submit_button`](https://weblate.rob006.net/translate/flarum2/fof-mailing/et/?q=context%3A%3D%22fof-mailing.forum.modal_mail.submit_button%22)
+
+> Send
+
+```diff
++Saada
+```
+
+#### [`fof-mailing.forum.modal_mail.title_text`](https://weblate.rob006.net/translate/flarum2/fof-mailing/et/?q=context%3A%3D%22fof-mailing.forum.modal_mail.title_text%22)
+
+> Compose Mail
+
+```diff
++Koosta kiri
+```
+
+#### [`fof-mailing.forum.modal_sent.on_its_way`](https://weblate.rob006.net/translate/flarum2/fof-mailing/et/?q=context%3A%3D%22fof-mailing.forum.modal_sent.on_its_way%22)
+
+> High Five! Your mail is on its way to {recipientsCount} recipients!
+
+```diff
++Super! Sinu kiri on teel {recipientsCount} saajani!
+```
+
+#### [`fof-mailing.forum.modal_sent.title_text`](https://weblate.rob006.net/translate/flarum2/fof-mailing/et/?q=context%3A%3D%22fof-mailing.forum.modal_sent.title_text%22)
+
+> Mail Sent!
+
+```diff
++Kiri on saadetud!
+```
+
+#### [`fof-mailing.forum.recipient_kinds.email`](https://weblate.rob006.net/translate/flarum2/fof-mailing/et/?q=context%3A%3D%22fof-mailing.forum.recipient_kinds.email%22)
+
+> Email
+
+```diff
++E-kiri
+```
+
+#### [`fof-mailing.forum.recipient_kinds.group`](https://weblate.rob006.net/translate/flarum2/fof-mailing/et/?q=context%3A%3D%22fof-mailing.forum.recipient_kinds.group%22)
+
+> Group
+
+```diff
++Grupp
+```
+
+#### [`fof-mailing.forum.recipient_kinds.user`](https://weblate.rob006.net/translate/flarum2/fof-mailing/et/?q=context%3A%3D%22fof-mailing.forum.recipient_kinds.user%22)
+
+> User
+
+```diff
++Kasutaja
+```
+
+#### [`fof-mailing.ref.default_subject`](https://weblate.rob006.net/translate/flarum2/fof-mailing/et/?q=context%3A%3D%22fof-mailing.ref.default_subject%22)
+
+> Message from forum administration
+
+```diff
++Sõnum foorumi haldurilt
+```
+
+
+### `fof-moderator-warnings` (missing)
+
+#### [`fof-moderator-warnings.forum.warning_modal.strikes_heading`](https://weblate.rob006.net/translate/flarum2/fof-moderator-warnings/et/?q=context%3A%3D%22fof-moderator-warnings.forum.warning_modal.strikes_heading%22)
+
+> How many strikes should be applied?
+
+```diff
++Kui palju hoiatusi peaks antama?
 ```
 
 
@@ -2485,12 +2929,28 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 +Liigutatud vestluse (esimene postitus) sisu
 ```
 
+#### [`fof-move-posts.forum.post.move`](https://weblate.rob006.net/translate/flarum2/fof-move-posts/et/?q=context%3A%3D%22fof-move-posts.forum.post.move%22)
+
+> Select to move
+
+```diff
++Vali, et liigutada
+```
+
 #### [`fof-move-posts.forum.post.moving`](https://weblate.rob006.net/translate/flarum2/fof-move-posts/et/?q=context%3A%3D%22fof-move-posts.forum.post.moving%22)
 
 > Moving Post
 
 ```diff
 +Postituse liigutamine
+```
+
+#### [`fof-move-posts.forum.post.unmove`](https://weblate.rob006.net/translate/flarum2/fof-move-posts/et/?q=context%3A%3D%22fof-move-posts.forum.post.unmove%22)
+
+> Unselect to move
+
+```diff
++Tühista valik, et mitte liigutada
 ```
 
 #### [`fof-move-posts.forum.post_stream.post_moved`](https://weblate.rob006.net/translate/flarum2/fof-move-posts/et/?q=context%3A%3D%22fof-move-posts.forum.post_stream.post_moved%22)
