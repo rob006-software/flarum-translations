@@ -39,22 +39,22 @@
                 "full_width_help": "Wenn aktiviert, entfällt bei Wiki-Seiten die Seitenleiste des Forums und der Inhalt erstreckt sich über die gesamte Seitenbreite. Der Bereich mit dem Artikelinhalt bleibt davon unberührt. Da sich der Kategorienfilter in dieser Seitenleiste befindet, durchstöbern die Leser die Kategorien stattdessen über die Wiki-Startseite."
             },
             "article_page": {
-                "heading": "",
-                "intro": "",
-                "show_byline_label": "",
-                "show_byline_help": "",
-                "comments_enabled_label": "",
-                "comments_enabled_help": ""
+                "heading": "Artikelseite",
+                "intro": "Was im oberen Bereich eines Artikels angezeigt wird und ob Leser Kommentare hinterlassen können.",
+                "show_byline_label": "Autor und Datum der letzten Bearbeitung bei Artikeln anzeigen",
+                "show_byline_help": "Wenn diese Option aktiviert ist, wird in der Kopfzeile unter dem Titel angezeigt, wer den Artikel verfasst hat, sowie ein Symbol, das angibt, wer ihn zuletzt bearbeitet hat und wann. Wenn diese Option deaktiviert ist, wird nur die Kategorie angezeigt.",
+                "comments_enabled_label": "Kommentare zu Artikeln zulassen",
+                "comments_enabled_help": "Wenn diese Funktion deaktiviert ist, haben Artikel keinen Kommentarbereich, niemand kann Kommentare lesen oder verfassen, und die Berechtigung zum Kommentieren ist ausgeblendet. Vorhandene Kommentare bleiben erhalten und werden wieder angezeigt, sobald Sie diese Funktion wieder aktivieren. Laden Sie die Admin-Seite nach dem Speichern neu, um die Berechtigungsliste zu aktualisieren."
             },
             "toc": {
                 "heading": "Inhaltsverzeichnis",
-                "intro": "Zeige in jedem Artikel ein automatisches Inhaltsverzeichnis an, das aus den Überschriften des Artikels erstellt wird.",
+                "intro": "Zeige bei jedem Artikel ein automatisches Inhaltsverzeichnis an, das aus den Überschriften des Artikels erstellt wird.",
                 "enabled_label": "Inhaltsverzeichnis neben Artikeln anzeigen",
                 "enabled_help": "Wenn aktiviert, wird bei jedem Artikel in einem feststehenden Seitenbalken ein Inhaltsverzeichnis angezeigt, das aus den Überschriften der Ebenen #, ## und ### zusammengestellt wird. Es bleibt sichtbar, während der Leser scrollt.",
-                "position_label": "",
-                "position_help": "",
-                "position_right": "",
-                "position_left": "",
+                "position_label": "Position",
+                "position_help": "Rechts: neben dem Artikel. Links: in der Seitenleiste auf dem Desktop.",
+                "position_right": "Rechts (Standard)",
+                "position_left": "Links",
                 "min_headings_label": "Minimalanzahl an Überschriften",
                 "min_headings_help": "Das Inhaltsverzeichnis wird nur angezeigt, wenn ein Artikel mindestens diese Anzahl an Überschriften enthält."
             },
