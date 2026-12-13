@@ -5,33 +5,33 @@
                 "anthropic": "Anthropic",
                 "gemini": "Google Gemini",
                 "openai": "OpenAI",
-                "openai-compatible": ""
+                "openai-compatible": "OpenAI-ga ühilduvad (OpenRouter, Groq, DeepSeek, Ollama, …)"
             },
             "fields": {
-                "anthropic_api_key_help": "",
-                "api_key_label": "",
-                "base_url_help": "",
+                "anthropic_api_key_help": "Loo endale Claude konsoolis API võtmete lehel.",
+                "api_key_label": "API võti",
+                "base_url_help": "Aadress, mis lõpeb tekstiga /v1, näiteks https://openrouter.ai/api/v1, https://api.groq.com/openai/v1 või http://localhost:11434/v1 kui kasutad Ollamat.",
                 "base_url_label": "Baas URL",
-                "gemini_api_key_help": "",
-                "model_help": "",
-                "model_label": "",
-                "openai_api_key_help": "",
-                "openai_compatible_api_key_help": ""
+                "gemini_api_key_help": "Loo Google AI Studios, API hankimise lehelt.",
+                "model_help": "Vali nimekirjast või sisesta sinu teenusepakkuja mudeli ID.",
+                "model_label": "Mudel",
+                "openai_api_key_help": "Loo endale OpenAI platformil API võtmete lehel.",
+                "openai_compatible_api_key_help": "Jäta tühjaks, kui server ei vaja seda, näiteks kohalik Ollama."
             },
             "page": {
-                "driver_label": "",
-                "models_error": "",
-                "not_configured_message": "",
-                "test_button": "",
-                "test_heading": "",
-                "test_success_message": "",
-                "test_text": ""
+                "driver_label": "Teenusepakkuja",
+                "models_error": "Mudelite nimekirja laadimine ebaõnnestus: {message}",
+                "not_configured_message": "AI on veel seadistamata. Lisaprogrammid, mis seda kasutavad, hoitakse väljalülitatuna seni kui võti on sisestatud ja mudel valitud.",
+                "test_button": "Saada testikäsk",
+                "test_heading": "Saada testimiseks käsk",
+                "test_success_message": "{model} vastas {seconds} sekundiga: {text}",
+                "test_text": "Palub mudelil öelda tere, et kontrollida, kas võti ja mudel töötavad. Salvesta esmalt oma muudatused."
             }
         },
         "api": {
-            "no_driver_message": "",
-            "not_configured_message": "",
-            "provider_error_message": ""
+            "no_driver_message": "Vali teenusepakkuja.",
+            "not_configured_message": "Vali teenusepakkuja, lisa selle võti ja vali mudel.",
+            "provider_error_message": "Teenusepakkuja väljastas veateate: {message}"
         }
     }
 }
