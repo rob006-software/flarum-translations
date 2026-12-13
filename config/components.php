@@ -638,6 +638,10 @@ return [
 	'ernestdefoe-who-said-it' => [
 		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/who-said-it/1.0.1/locale/en.yml',
 	],
+	'ernestdefoe-wintertide' => [
+		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/wintertide/1.0.0/locale/en.yml',
+		'__builtInLanguages' => ['de'],
+	],
 	'ffans-bbcode-studio' => [
 		'beta' => 'https://raw.githubusercontent.com/FFans/bbcode-studio/v2.0.0-beta.3/locale/en.yml',
 		'__builtInLanguages' => ['zh_Hans'],
