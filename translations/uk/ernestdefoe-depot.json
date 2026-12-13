@@ -389,7 +389,16 @@
                 "forge_token": "Токен Forgejo або Gitea (необов’язково)",
                 "forge_token_help": "Токен із дозволом читати випуски репозиторіїв.",
                 "accel_prefix": "Внутрішній шлях nginx (необов’язково)",
-                "accel_prefix_help": "Укажіть секцію location nginx із директивою internal, що вказує на storage/depot. Тоді файли надсилатиме nginx. Якщо поле порожнє, їх передаватиме PHP."
+                "accel_prefix_help": "Укажіть секцію location nginx із директивою internal, що вказує на storage/depot. Тоді файли надсилатиме nginx. Якщо поле порожнє, їх передаватиме PHP.",
+                "seo_title": "",
+                "seo_title_placeholder": "",
+                "seo_title_help": "",
+                "seo_description": "",
+                "seo_description_help": "",
+                "seo_category_title": "",
+                "seo_category_title_help": "",
+                "seo_file_title": "",
+                "seo_file_title_help": ""
             },
             "categories": {
                 "title": "Категорії",

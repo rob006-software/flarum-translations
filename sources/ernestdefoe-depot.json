@@ -389,7 +389,16 @@
                 "forge_token": "Forgejo or Gitea token (optional)",
                 "forge_token_help": "A token that can read the repositories' releases.",
                 "accel_prefix": "nginx internal location (optional)",
-                "accel_prefix_help": "Set this to an nginx location marked internal that points at storage/depot, and nginx sends files instead of PHP. Leave it empty and PHP streams them."
+                "accel_prefix_help": "Set this to an nginx location marked internal that points at storage/depot, and nginx sends files instead of PHP. Leave it empty and PHP streams them.",
+                "seo_title": "Downloads page title (search engines)",
+                "seo_title_placeholder": "Downloads",
+                "seo_title_help": "The title search results show for the downloads page, like Flarum 2 Extensions and Themes. Empty: Downloads.",
+                "seo_description": "Downloads page description (search engines)",
+                "seo_description_help": "One or two sentences for the search result snippet. Category pages use each category's own description.",
+                "seo_category_title": "Category page title pattern",
+                "seo_category_title_help": "{name} is the category's name, for example {name} for Flarum 2.",
+                "seo_file_title": "File page title pattern",
+                "seo_file_title_help": "{title} is the file's name and {category} its category, for example {title} for Flarum 2. Titles longer than 60 characters use the name alone."
             },
             "categories": {
                 "title": "Categories",
