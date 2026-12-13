@@ -1205,6 +1205,10 @@ return [
 		'tag' => 'https://raw.githubusercontent.com/Lcoy2004/Flarum-cipher/1.2.4/resources/locale/en.yml',
 		'__builtInLanguages' => ['zh_Hans'],
 	],
+	'leaflow-cloud' => [
+		'tag' => 'https://raw.githubusercontent.com/LeaflowNET/flarum-ext-leaflow-cloud/v1.0.1/locale/en.yml',
+		'__builtInLanguages' => ['zh_Hans'],
+	],
 	'linkrobins-auto-lock' => [
 		'tag' => 'https://raw.githubusercontent.com/linkrobins/auto-lock/v1.0.0/locale/en.yml',
 	],
