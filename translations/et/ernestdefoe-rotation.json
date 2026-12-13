@@ -36,7 +36,7 @@
                 "private": "{name} hoiab oma kuulamisi privaatsena.",
                 "now_playing": "Kuulan praegu",
                 "last_played": "Viimati esitati {ago}",
-                "recent": "",
+                "recent": "Hiljuti esitatud",
                 "credit": "",
                 "connect": {
                     "title": "",
@@ -49,7 +49,7 @@
                     "connected": "",
                     "taken": "",
                     "denied": "",
-                    "expired": "",
+                    "expired": "See ühenduse link aegus. Proovi uuesti.",
                     "failed": ""
                 },
                 "status": {
@@ -58,27 +58,27 @@
                     "missing": ""
                 },
                 "stats": {
-                    "total": "",
-                    "week": "",
-                    "plays": "",
-                    "level": "",
+                    "total": "Kuulamise aeg",
+                    "week": "See nädal",
+                    "plays": "Esitab",
+                    "level": "Tase",
                     "next": "",
                     "estimate": ""
                 },
                 "tops": {
                     "title": "",
-                    "month": "",
-                    "overall": "",
-                    "tracks": "",
-                    "artists": "",
-                    "empty": ""
+                    "month": "Viimased 30 päeva",
+                    "overall": "Kogu aeg",
+                    "tracks": "Lood",
+                    "artists": "Esitajad",
+                    "empty": "Midagi pole veel."
                 },
                 "settings": {
-                    "title": "",
-                    "visibility": "",
-                    "everyone": "",
-                    "members": "",
-                    "me": "",
+                    "title": "Sinu muusika seaded",
+                    "visibility": "Kes näevad sinu muusikat",
+                    "everyone": "Kõik",
+                    "members": "Sisseloginud kasutajad",
+                    "me": "Ainult mina",
                     "now_playing": "",
                     "leaderboards": "",
                     "leaderboards_help": "",
@@ -89,10 +89,10 @@
             },
             "charts": {
                 "title": "",
-                "tracks": "",
-                "artists": "",
-                "listeners": "",
-                "empty": "",
+                "tracks": "Lood",
+                "artists": "Esitajad",
+                "listeners": "Kuulajad",
+                "empty": "Siin pole veel midagi.",
                 "help": ""
             },
             "notifications": {
@@ -105,37 +105,37 @@
         },
         "admin": {
             "lastfm": {
-                "title": "",
+                "title": "Last.fm",
                 "help": "",
-                "key": "",
-                "secret": ""
+                "key": "API võti",
+                "secret": "Jagatus saladus"
             },
             "bands": {
-                "title": "",
+                "title": "Tasemed",
                 "help": "",
-                "row": "",
-                "drag": "",
-                "from": "",
-                "to": "",
-                "up": "",
-                "hours_level": "",
-                "level": "",
-                "name": "",
-                "remove": "",
-                "add": ""
+                "row": "tase",
+                "drag": "Järjekorra muutmiseks lohista",
+                "from": "Alates",
+                "to": "kuni",
+                "up": "ja ülespoole",
+                "hours_level": "tunnid = tase",
+                "level": "Taseme number",
+                "name": "Nimi (valikuline)",
+                "remove": "Eemalda see tase",
+                "add": "Lisa tase"
             },
             "settings": {
-                "average": "",
+                "average": "Keskmine loo pikkus (minutites)",
                 "average_help": "",
                 "cap": "",
                 "cap_help": "",
                 "retention": "",
                 "retention_help": "",
                 "default_visibility": "",
-                "everyone": "",
-                "members": "",
-                "me": "",
-                "post_levels": "",
+                "everyone": "Kõik",
+                "members": "Sisseloginud kasutajad",
+                "me": "Ainult see liige",
+                "post_levels": "Näita liikmete tasemeid neid nende postituste kõrval",
                 "sidebar": "",
                 "sidebar_help": "",
                 "rate": "",
@@ -146,15 +146,15 @@
             "embeds": {
                 "title": "",
                 "help": "",
-                "spotify": "",
-                "apple": "",
-                "youtube": "",
-                "soundcloud": "",
-                "deezer": "",
-                "tidal": "",
-                "bandcamp": "",
-                "audiomack": "",
-                "mixcloud": ""
+                "spotify": "Spotify",
+                "apple": "Apple Music",
+                "youtube": "YouTube ja YouTube Music",
+                "soundcloud": "SoundCloud",
+                "deezer": "Deezer",
+                "tidal": "TIDAL",
+                "bandcamp": "Bandcamp",
+                "audiomack": "Audiomack",
+                "mixcloud": "Mixcloud"
             },
             "permissions": {
                 "connect": "",
@@ -173,7 +173,7 @@
                 "body": "",
                 "top_artist": "",
                 "top_track": "",
-                "link": ""
+                "link": "Vaata oma muusikat"
             }
         }
     }
