@@ -12,14 +12,14 @@
                 "too_large": "",
                 "no_artwork": "",
                 "fetch_failed": "",
-                "not_a_url": "",
+                "not_a_url": "See pole veebiaadress.",
                 "bad_scheme": "",
                 "unresolvable": "",
                 "private_address": "",
                 "no_follow": "",
                 "bad_player_name": "",
                 "player_taken": "",
-                "code_expired": "",
+                "code_expired": "See kood on aegunud. Küsi uut.",
                 "code_wrong": "",
                 "code_too_soon": "",
                 "cannot_whisper": ""
@@ -78,14 +78,14 @@
             "settings": {
                 "notify_garrisonServerIncident_label": ""
             },
-            "title": "",
+            "title": "Mänguserverid",
             "state": {
-                "running": "",
-                "stopped": "",
-                "starting": "",
-                "stopping": "",
-                "crashed": "",
-                "unknown": ""
+                "running": "Käimas",
+                "stopped": "Peatatud",
+                "starting": "Alustatud",
+                "stopping": "Peatamine",
+                "crashed": "Kokku jooksnud",
+                "unknown": "Tundmatu"
             },
             "stale": "",
             "stale_short": "",
@@ -94,9 +94,9 @@
             "unreachable": "",
             "join_hidden": "",
             "widget_heading": "",
-            "see_all": "",
-            "join": "",
-            "join_address_placeholder": "",
+            "see_all": "Kõik serverid",
+            "join": "Kuidas liituda",
+            "join_address_placeholder": "serveri aadress",
             "join_no_details": "",
             "join_usual_port": "",
             "connect": {
@@ -119,104 +119,104 @@
             },
             "join_code": "",
             "action_failed": "",
-            "console": "",
+            "console": "Konsool",
             "console_empty": "",
             "console_placeholder": "",
-            "console_send": "",
+            "console_send": "Saada",
             "confirm_stop": "",
             "health": {
                 "unready": "",
-                "unready_short": "",
-                "attention": "",
+                "unready_short": "Ei saa liituda",
+                "attention": "Vajab tähelepanu",
                 "attention_detail": "",
-                "attention_short": "",
+                "attention_short": "Vajab sind",
                 "unchecked": ""
             },
             "action": {
-                "start": "",
-                "stop": "",
-                "restart": ""
+                "start": "Alusta",
+                "stop": "Peata",
+                "restart": "Taaskäivita"
             },
             "fact": {
-                "players": "",
-                "cpu": "",
-                "memory": "",
-                "uptime": "",
-                "driver": "",
-                "game": ""
+                "players": "Mängijad",
+                "cpu": "CPU",
+                "memory": "Mälu",
+                "uptime": "Alustatud",
+                "driver": "Käivitatud kui",
+                "game": "Mäng"
             },
             "driver": {
-                "docker": "",
-                "systemd": "",
+                "docker": "Docker",
+                "systemd": "systemd",
                 "process": "",
-                "unknown": ""
+                "unknown": "Tundmatu"
             },
             "block": {
-                "name": "",
-                "servers_label": "",
-                "servers_public": "",
-                "servers_running": "",
-                "show_players": "",
-                "show_join": "",
+                "name": "Mänguserverid",
+                "servers_label": "Millised serverid",
+                "servers_public": "Iga avalik server",
+                "servers_running": "Ainult serverid, mis töötavad",
+                "show_players": "Näita, kes on saidil",
+                "show_join": "Näita liitumise üksikasju",
                 "show_join_help": "",
-                "compact": ""
+                "compact": "Kompaktsed read"
             },
-            "back_to_all": "",
+            "back_to_all": "Kõik serverid",
             "server_not_here": "",
-            "join_address": "",
-            "join_password": "",
-            "join_code_label": "",
+            "join_address": "Aadress",
+            "join_password": "Parool",
+            "join_code_label": "Liitumise kood",
             "config": {
-                "title": "",
-                "load": "",
+                "title": "Serveri seaded",
+                "load": "Laadi seaded",
                 "none": "",
-                "file_empty": "",
+                "file_empty": "Selles failis pole midagi.",
                 "read_only": "",
                 "locked": "",
-                "save": ""
+                "save": "Salvesta"
             },
             "playing": {
                 "title": "",
-                "nobody": ""
+                "nobody": "Mitte keegi ei mängi praegu."
             },
             "duration": {
-                "minutes": "",
-                "hours": "",
-                "both": ""
+                "minutes": "{count, plural, one {# minut} other {# minutit}}",
+                "hours": "{count, plural, one {# tund} other {# tundi}}",
+                "both": "{hours}h {minutes}m"
             },
             "profile": {
-                "title": ""
+                "title": "Mängus"
             },
             "board": {
                 "title": "",
-                "online": ""
+                "online": "Mängib praegu"
             },
             "link": {
-                "title": "",
+                "title": "Sinu mängusisene konto",
                 "explain": "",
-                "name_placeholder": "",
-                "send_code": "",
+                "name_placeholder": "Sinu nimi mängus",
+                "send_code": "Saada mulle kood",
                 "check_the_game": "",
-                "code_placeholder": "",
-                "confirm": "",
-                "start_over": "",
+                "code_placeholder": "Sinu kood mängust",
+                "confirm": "See olen mina",
+                "start_over": "Kasuta teist nime",
                 "linked": "",
                 "unlink": ""
             },
             "backups": {
-                "title": "",
-                "create": "",
+                "title": "Varukoopiad",
+                "create": "Varunda kohe",
                 "none": "",
                 "safety": "",
-                "restore": "",
-                "delete": "",
-                "cancel": "",
+                "restore": "Taasta",
+                "delete": "Kustuta",
+                "cancel": "Loobu",
                 "confirm_restore": "",
                 "confirm_restore_stops": "",
-                "confirm_restore_do": "",
-                "confirm_restore_do_stopping": "",
+                "confirm_restore_do": "Jah, taasta see",
+                "confirm_restore_do_stopping": "Peata see ja taasta",
                 "confirm_delete": "",
-                "confirm_delete_do": "",
+                "confirm_delete_do": "Jah, kustuta see",
                 "offsite": {
                     "none": "",
                     "ok": "",
@@ -224,17 +224,17 @@
                     "failing": ""
                 },
                 "step": {
-                    "stopping": "",
-                    "restoring": ""
+                    "stopping": "Serveri peatamine…",
+                    "restoring": "Taastamine…"
                 },
                 "outcome": {
-                    "done_create": "",
+                    "done_create": "Varukoopia on loodud.",
                     "done_restore": "",
-                    "done_delete": "",
+                    "done_delete": "Varukoopia on kustutatud.",
                     "failed_create": "",
-                    "failed_restore": "",
-                    "failed_delete": "",
-                    "done_stop": "",
+                    "failed_restore": "Midagi ei taastatud.",
+                    "failed_delete": "Varukoopiat ei kustutatud.",
+                    "done_stop": "Server on peatatud.",
                     "failed_stop": "",
                     "waiting_stop": "",
                     "waiting_create": "",
@@ -244,19 +244,19 @@
             }
         },
         "admin": {
-            "title": "",
+            "title": "Garrison",
             "widgets": {
-                "servers": ""
+                "servers": "Mänguserverid"
             },
-            "alerts": "",
+            "alerts": "Hoiatused",
             "webhook": "",
             "webhook_help": "",
             "load_failed": "",
             "machinery": {
-                "last": "",
+                "last": "Viimati kinnitatud {when}",
                 "scheduler": {
                     "ok": "",
-                    "stalled": "",
+                    "stalled": "Garrison ei töötanud.",
                     "unknown": "",
                     "stalled_help": ""
                 },
@@ -268,59 +268,59 @@
                 }
             },
             "schedules": {
-                "title": "",
-                "add": "",
+                "title": "Ajastatud",
+                "add": "Lisa graafik",
                 "none": "",
-                "remove": "",
-                "remove_confirm": "",
+                "remove": "Eemalda graafik",
+                "remove_confirm": "Kas eemaldada graafik?",
                 "kind": {
-                    "restart": "",
-                    "backup": "",
-                    "console": ""
+                    "restart": "Taaskäivita",
+                    "backup": "Varunda",
+                    "console": "Saada konsooli"
                 },
                 "day": {
-                    "mon": "",
-                    "tue": "",
-                    "wed": "",
-                    "thu": "",
-                    "fri": "",
-                    "sat": "",
-                    "sun": ""
+                    "mon": "E",
+                    "tue": "T",
+                    "wed": "K",
+                    "thu": "N",
+                    "fri": "R",
+                    "sat": "L",
+                    "sun": "P"
                 },
                 "when": {
-                    "every_day": "",
-                    "weekdays": ""
+                    "every_day": "iga päev",
+                    "weekdays": "nädalapäevad"
                 },
-                "summary": "",
-                "line": "",
+                "summary": "{what}, {when} kell {time} ({zone})",
+                "line": "Käsk, mida saata",
                 "line_placeholder": "",
                 "warn": "",
-                "warn_line": "",
+                "warn_line": "Mida neile öelda",
                 "warn_line_placeholder": ""
             },
             "provision": {
-                "load": "",
+                "load": "Paigalda uus server",
                 "none": "",
-                "choose": "",
+                "choose": "Vali mida paigaldada",
                 "from_steam": "",
                 "id_placeholder": "",
                 "name_placeholder": "",
-                "install": "",
+                "install": "Paigalda",
                 "started": "",
-                "failed": "",
-                "no_answer": "",
+                "failed": "Paigaldamise käivitamine ebaõnnestus.",
+                "no_answer": "Host pole veel vastanud. See võib veel töötada.",
                 "needs_a_server": ""
             },
-            "identities": "",
+            "identities": "Seotud kontod",
             "no_identities": "",
-            "identity_pending": "",
+            "identity_pending": "Ootab nende koodi",
             "identity_unlink_confirm": "",
-            "identity_unlink": "",
-            "hosts": "",
+            "identity_unlink": "Eemalda seos",
+            "hosts": "Mängu hostid",
             "no_hosts": "",
-            "host_name_placeholder": "",
-            "pair": "",
-            "unpair": "",
+            "host_name_placeholder": "Hosti nimi",
+            "pair": "Seosta host",
+            "unpair": "Eemalda seos",
             "unpair_confirm": "",
             "host_seen": "",
             "host_late": "",
@@ -328,19 +328,19 @@
             "token_heading": "",
             "token_once": "",
             "token_next": "",
-            "token_copied": "",
-            "servers": "",
-            "field_name": "",
-            "field_join_address": "",
-            "field_join_password": "",
-            "field_join_code": "",
+            "token_copied": "Olen selle kopeeritud",
+            "servers": "Serverid",
+            "field_name": "Nimi",
+            "field_join_address": "Aadress",
+            "field_join_password": "Parool",
+            "field_join_code": "Liitumise kood",
             "public": "",
             "auto_remediate": "",
             "attention": "",
             "clear_attention": "",
             "backup_every": "",
             "backup_every_help": "",
-            "icon": "",
+            "icon": "Serveri pilt",
             "icon_help": "",
             "fetch_logo": "",
             "fetch_logo_help": "",
@@ -348,11 +348,11 @@
             "logo_url_help": "",
             "fetch": "",
             "incidents": "",
-            "no_incidents": "",
+            "no_incidents": "Midagi pole veel valesti läinud.",
             "permissions": {
                 "view": "",
                 "control": "",
-                "console": "",
+                "console": "Saada käsud mängukonsoolile",
                 "config": "",
                 "manage": ""
             }
