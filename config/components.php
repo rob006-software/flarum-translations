@@ -44,6 +44,10 @@ return [
 	'asyntai-chatbot' => [
 		'tag' => 'https://raw.githubusercontent.com/asyntai/flarum-chatbot/v1.0.1/locale/en.yml',
 	],
+	'aurorum-cloud-document-preview' => [
+		'tag' => 'https://raw.githubusercontent.com/Aurorum-Studio/flarum-cloud-document-preview/v0.1.3/resources/locale/en.yml',
+		'__builtInLanguages' => ['ar', 'bg', 'bn', 'ca', 'cs', 'da', 'de', 'el', 'es', 'fa', 'fi', 'fil', 'fr', 'gu', 'he', 'hi', 'hr', 'hu', 'id', 'it', 'ja', 'ko', 'mr', 'ms', 'nb', 'nl', 'pa', 'pl', 'pt', 'pt_BR', 'ro', 'ru', 'sk', 'sr', 'sr_Latn', 'sv', 'sw', 'ta', 'te', 'th', 'tr', 'uk', 'ur', 'vi', 'zh_Hans', 'zh_Hant'],
+	],
 	'captchala-flarum' => [
 		'tag' => 'https://raw.githubusercontent.com/Captcha-La/captchala-flarum/v1.1.1/resources/locale/en.yml',
 	],
