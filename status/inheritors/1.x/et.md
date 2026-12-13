@@ -2,7 +2,7 @@
 
 Translations for Estonian (`et`) are inherited from Flarum 1.x, but they can be adjusted
 independently after inheritance. This page lists all strings which have the same source string on both
-sides, but do not match between them: **5** are translated differently and **774** are
+sides, but do not match between them: **5** are translated differently and **814** are
 translated only in `et`. Altogether they cover **67** components.
 
 <!-- {% raw %} -->
@@ -46,7 +46,7 @@ translated only in `et`. Altogether they cover **67** components.
 | `huoxin-money-with-history` | 0 | [2](#huoxin-money-with-history-missing) |
 | `huseyinfiliz-awards` | 0 | [6](#huseyinfiliz-awards-missing) |
 | `huseyinfiliz-bump` | 0 | [1](#huseyinfiliz-bump-missing) |
-| `huseyinfiliz-custom-profile-page` | 0 | [4](#huseyinfiliz-custom-profile-page-missing) |
+| `huseyinfiliz-custom-profile-page` | 0 | [28](#huseyinfiliz-custom-profile-page-missing) |
 | `huseyinfiliz-diff` | 0 | [13](#huseyinfiliz-diff-missing) |
 | `huseyinfiliz-language-detection` | 0 | [6](#huseyinfiliz-language-detection-missing) |
 | `huseyinfiliz-leaderboard` | 0 | [5](#huseyinfiliz-leaderboard-missing) |
@@ -75,7 +75,7 @@ translated only in `et`. Altogether they cover **67** components.
 | `resofire-blog-cards` | 0 | [5](#resofire-blog-cards-missing) |
 | `resofire-digest-mail` | 0 | [2](#resofire-digest-mail-missing) |
 | `resofire-menu-control` | [1](#resofire-menu-control) | 0 |
-| `tapao-auto-ai-moderation` | 0 | [3](#tapao-auto-ai-moderation-missing) |
+| `tapao-auto-ai-moderation` | 0 | [19](#tapao-auto-ai-moderation-missing) |
 | `tapao-custom-landing-page` | [1](#tapao-custom-landing-page) | 0 |
 | `tapao-line-notification` | 0 | [4](#tapao-line-notification-missing) |
 | `vlssu-cravatar` | 0 | [2](#vlssu-cravatar-missing) |
@@ -4510,6 +4510,62 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 
 ### `huseyinfiliz-custom-profile-page` (missing)
 
+#### [`huseyinfiliz-custom-profile-page.admin.permissions.edit_own`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-custom-profile-page/et/?q=context%3A%3D%22huseyinfiliz-custom-profile-page.admin.permissions.edit_own%22)
+
+> Edit own custom profile page
+
+```diff
++Oma profiili lehe muutmine
+```
+
+#### [`huseyinfiliz-custom-profile-page.admin.permissions.moderate`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-custom-profile-page/et/?q=context%3A%3D%22huseyinfiliz-custom-profile-page.admin.permissions.moderate%22)
+
+> Moderate custom profile pages (edit any user's page)
+
+```diff
++Kohandatud profiili lehekülgede modereerimine (iga kasutaja lehe muutmine)
+```
+
+#### [`huseyinfiliz-custom-profile-page.admin.permissions.view`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-custom-profile-page/et/?q=context%3A%3D%22huseyinfiliz-custom-profile-page.admin.permissions.view%22)
+
+> View custom profile pages
+
+```diff
++Kohandatud profiililehe vaatamine
+```
+
+#### [`huseyinfiliz-custom-profile-page.admin.settings.allowed_html_tags`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-custom-profile-page/et/?q=context%3A%3D%22huseyinfiliz-custom-profile-page.admin.settings.allowed_html_tags%22)
+
+> Allowed HTML Tags
+
+```diff
++Lubatud HTML sildid
+```
+
+#### [`huseyinfiliz-custom-profile-page.admin.settings.content_format`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-custom-profile-page/et/?q=context%3A%3D%22huseyinfiliz-custom-profile-page.admin.settings.content_format%22)
+
+> Content Format
+
+```diff
++Sisu vorming
+```
+
+#### [`huseyinfiliz-custom-profile-page.admin.settings.default_template`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-custom-profile-page/et/?q=context%3A%3D%22huseyinfiliz-custom-profile-page.admin.settings.default_template%22)
+
+> Default Template
+
+```diff
++Vaikimisi mall
+```
+
+#### [`huseyinfiliz-custom-profile-page.admin.settings.enable_media_embeds`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-custom-profile-page/et/?q=context%3A%3D%22huseyinfiliz-custom-profile-page.admin.settings.enable_media_embeds%22)
+
+> Enable Media Embeds
+
+```diff
++Luba meedia põimimine
+```
+
 #### [`huseyinfiliz-custom-profile-page.admin.settings.format_html`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-custom-profile-page/et/?q=context%3A%3D%22huseyinfiliz-custom-profile-page.admin.settings.format_html%22)
 
 > HTML
@@ -4534,12 +4590,148 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 +Lihttekst
 ```
 
+#### [`huseyinfiliz-custom-profile-page.admin.settings.tab_icon`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-custom-profile-page/et/?q=context%3A%3D%22huseyinfiliz-custom-profile-page.admin.settings.tab_icon%22)
+
+> Tab Icon (FontAwesome class)
+
+```diff
++Kaardi ikoon (FontAwesome klass)
+```
+
+#### [`huseyinfiliz-custom-profile-page.admin.settings.tab_icon_help`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-custom-profile-page/et/?q=context%3A%3D%22huseyinfiliz-custom-profile-page.admin.settings.tab_icon_help%22)
+
+> Example: fas fa-file-alt, fas fa-user, fas fa-star
+
+```diff
++Näiteks: fas fa-file-alt, fas fa-user, fas fa-star
+```
+
 #### [`huseyinfiliz-custom-profile-page.admin.settings.tab_title`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-custom-profile-page/et/?q=context%3A%3D%22huseyinfiliz-custom-profile-page.admin.settings.tab_title%22)
 
 > Profile Tab Title
 
 ```diff
 +Profiili kaardi pealkiri
+```
+
+#### [`huseyinfiliz-custom-profile-page.forum.edit_modal.content_label`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-custom-profile-page/et/?q=context%3A%3D%22huseyinfiliz-custom-profile-page.forum.edit_modal.content_label%22)
+
+> Content
+
+```diff
++Sisu
+```
+
+#### [`huseyinfiliz-custom-profile-page.forum.edit_modal.content_placeholder`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-custom-profile-page/et/?q=context%3A%3D%22huseyinfiliz-custom-profile-page.forum.edit_modal.content_placeholder%22)
+
+> Write your content here...
+
+```diff
++Kirjuta oma sisu...
+```
+
+#### [`huseyinfiliz-custom-profile-page.forum.edit_modal.error`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-custom-profile-page/et/?q=context%3A%3D%22huseyinfiliz-custom-profile-page.forum.edit_modal.error%22)
+
+> Failed to save changes. Please try again.
+
+```diff
++Muudatuste salvestamine ebaõnnestus. Palun proovi uuesti.
+```
+
+#### [`huseyinfiliz-custom-profile-page.forum.edit_modal.html_help`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-custom-profile-page/et/?q=context%3A%3D%22huseyinfiliz-custom-profile-page.forum.edit_modal.html_help%22)
+
+> You can use the following HTML tags: {tags}
+
+```diff
++Võid kasutada neid HTML silte: {tags}
+```
+
+#### [`huseyinfiliz-custom-profile-page.forum.edit_modal.submit_button`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-custom-profile-page/et/?q=context%3A%3D%22huseyinfiliz-custom-profile-page.forum.edit_modal.submit_button%22)
+
+> Save Changes
+
+```diff
++Salvesta muudatused
+```
+
+#### [`huseyinfiliz-custom-profile-page.forum.edit_modal.text_help`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-custom-profile-page/et/?q=context%3A%3D%22huseyinfiliz-custom-profile-page.forum.edit_modal.text_help%22)
+
+> Plain text only. No HTML or Markdown formatting allowed.
+
+```diff
++Ainult lihttekst. HTML või Markdown pole lubatud.
+```
+
+#### [`huseyinfiliz-custom-profile-page.forum.edit_modal.title`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-custom-profile-page/et/?q=context%3A%3D%22huseyinfiliz-custom-profile-page.forum.edit_modal.title%22)
+
+> Edit Custom Profile Page
+
+```diff
++Muuda kohandatud profiili lehekülge
+```
+
+#### [`huseyinfiliz-custom-profile-page.forum.errors.load_failed`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-custom-profile-page/et/?q=context%3A%3D%22huseyinfiliz-custom-profile-page.forum.errors.load_failed%22)
+
+> Failed to load custom page
+
+```diff
++Kohandatud lehe laadimine ebaõnnestus
+```
+
+#### [`huseyinfiliz-custom-profile-page.forum.errors.permission_denied`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-custom-profile-page/et/?q=context%3A%3D%22huseyinfiliz-custom-profile-page.forum.errors.permission_denied%22)
+
+> You do not have permission to view this page
+
+```diff
++Sul pole õigusi selle lehekülje nägemiseks
+```
+
+#### [`huseyinfiliz-custom-profile-page.forum.profile_tab.cancel_button`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-custom-profile-page/et/?q=context%3A%3D%22huseyinfiliz-custom-profile-page.forum.profile_tab.cancel_button%22)
+
+> Cancel
+
+```diff
++Loobu
+```
+
+#### [`huseyinfiliz-custom-profile-page.forum.profile_tab.edit_button`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-custom-profile-page/et/?q=context%3A%3D%22huseyinfiliz-custom-profile-page.forum.profile_tab.edit_button%22)
+
+> Edit Page
+
+```diff
++Muuda lehekülge
+```
+
+#### [`huseyinfiliz-custom-profile-page.forum.profile_tab.empty_other`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-custom-profile-page/et/?q=context%3A%3D%22huseyinfiliz-custom-profile-page.forum.profile_tab.empty_other%22)
+
+> It looks like there is no content here.
+
+```diff
++Näib, et siin pole sisu.
+```
+
+#### [`huseyinfiliz-custom-profile-page.forum.profile_tab.empty_own`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-custom-profile-page/et/?q=context%3A%3D%22huseyinfiliz-custom-profile-page.forum.profile_tab.empty_own%22)
+
+> It looks like you haven't created your custom page yet.
+
+```diff
++Näib, et sa pole veel oma kohandatud lehekügle loonud.
+```
+
+#### [`huseyinfiliz-custom-profile-page.forum.profile_tab.loading`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-custom-profile-page/et/?q=context%3A%3D%22huseyinfiliz-custom-profile-page.forum.profile_tab.loading%22)
+
+> Loading...
+
+```diff
++Laadimine...
+```
+
+#### [`huseyinfiliz-custom-profile-page.forum.profile_tab.save_button`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-custom-profile-page/et/?q=context%3A%3D%22huseyinfiliz-custom-profile-page.forum.profile_tab.save_button%22)
+
+> Save
+
+```diff
++Salvesta
 ```
 
 
@@ -6463,12 +6655,100 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 
 ### `tapao-auto-ai-moderation` (missing)
 
+#### [`tapao-moderationai.admin.log.approve`](https://weblate.rob006.net/translate/flarum2/tapao-auto-ai-moderation/et/?q=context%3A%3D%22tapao-moderationai.admin.log.approve%22)
+
+> Approve
+
+```diff
++Kiida heaks
+```
+
+#### [`tapao-moderationai.admin.log.decision_approved`](https://weblate.rob006.net/translate/flarum2/tapao-auto-ai-moderation/et/?q=context%3A%3D%22tapao-moderationai.admin.log.decision_approved%22)
+
+> ✓ Approved
+
+```diff
++✓ Heaks kiidetud
+```
+
+#### [`tapao-moderationai.admin.log.decision_rejected`](https://weblate.rob006.net/translate/flarum2/tapao-auto-ai-moderation/et/?q=context%3A%3D%22tapao-moderationai.admin.log.decision_rejected%22)
+
+> ✗ Rejected (restored)
+
+```diff
++✗ Tagasi lükatud (taastatud)
+```
+
+#### [`tapao-moderationai.admin.log.escalate`](https://weblate.rob006.net/translate/flarum2/tapao-auto-ai-moderation/et/?q=context%3A%3D%22tapao-moderationai.admin.log.escalate%22)
+
+> Escalate
+
+```diff
++Kiirenda
+```
+
+#### [`tapao-moderationai.admin.log.pending`](https://weblate.rob006.net/translate/flarum2/tapao-auto-ai-moderation/et/?q=context%3A%3D%22tapao-moderationai.admin.log.pending%22)
+
+> Pending Review
+
+```diff
++Ootab ülevaatamist
+```
+
+#### [`tapao-moderationai.admin.log.reject`](https://weblate.rob006.net/translate/flarum2/tapao-auto-ai-moderation/et/?q=context%3A%3D%22tapao-moderationai.admin.log.reject%22)
+
+> Reject (Restore Content)
+
+```diff
++Lükka tagasi (taasta sisu)
+```
+
+#### [`tapao-moderationai.admin.log.title`](https://weblate.rob006.net/translate/flarum2/tapao-auto-ai-moderation/et/?q=context%3A%3D%22tapao-moderationai.admin.log.title%22)
+
+> Moderation Log
+
+```diff
++Modereerimise logi
+```
+
+#### [`tapao-moderationai.admin.settings.api_key_label`](https://weblate.rob006.net/translate/flarum2/tapao-auto-ai-moderation/et/?q=context%3A%3D%22tapao-moderationai.admin.settings.api_key_label%22)
+
+> OpenAI API Key
+
+```diff
++OpenAI API võti
+```
+
 #### [`tapao-moderationai.admin.settings.api_key_placeholder`](https://weblate.rob006.net/translate/flarum2/tapao-auto-ai-moderation/et/?q=context%3A%3D%22tapao-moderationai.admin.settings.api_key_placeholder%22)
 
 > sk-...
 
 ```diff
 +sk-...
+```
+
+#### [`tapao-moderationai.admin.settings.connection_fail`](https://weblate.rob006.net/translate/flarum2/tapao-auto-ai-moderation/et/?q=context%3A%3D%22tapao-moderationai.admin.settings.connection_fail%22)
+
+> ✗ API connection failed — check API key
+
+```diff
++✗ API ühendus ebaõnnestus — kontrolli API võtit
+```
+
+#### [`tapao-moderationai.admin.settings.connection_ok`](https://weblate.rob006.net/translate/flarum2/tapao-auto-ai-moderation/et/?q=context%3A%3D%22tapao-moderationai.admin.settings.connection_ok%22)
+
+> ✓ API connection successful
+
+```diff
++✓ API ühendus on loodud
+```
+
+#### [`tapao-moderationai.admin.settings.mode_label`](https://weblate.rob006.net/translate/flarum2/tapao-auto-ai-moderation/et/?q=context%3A%3D%22tapao-moderationai.admin.settings.mode_label%22)
+
+> Moderation Mode
+
+```diff
++Modereerimise režiim
 ```
 
 #### [`tapao-moderationai.admin.settings.model_label`](https://weblate.rob006.net/translate/flarum2/tapao-auto-ai-moderation/et/?q=context%3A%3D%22tapao-moderationai.admin.settings.model_label%22)
@@ -6479,12 +6759,52 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 +Modereerimise mudel
 ```
 
+#### [`tapao-moderationai.admin.settings.scan_images_label`](https://weblate.rob006.net/translate/flarum2/tapao-auto-ai-moderation/et/?q=context%3A%3D%22tapao-moderationai.admin.settings.scan_images_label%22)
+
+> Moderate Images (omni-moderation-latest required)
+
+```diff
++Modereeri pilte (nõutud on omni-moderation-latest)
+```
+
+#### [`tapao-moderationai.admin.settings.test_connection`](https://weblate.rob006.net/translate/flarum2/tapao-auto-ai-moderation/et/?q=context%3A%3D%22tapao-moderationai.admin.settings.test_connection%22)
+
+> Test API Connection
+
+```diff
++Kontrolli API ühendust
+```
+
 #### [`tapao-moderationai.admin.settings.title`](https://weblate.rob006.net/translate/flarum2/tapao-auto-ai-moderation/et/?q=context%3A%3D%22tapao-moderationai.admin.settings.title%22)
 
 > ModerationAI Settings
 
 ```diff
 +ModerationAI seaded
+```
+
+#### [`tapao-moderationai.admin.settings.webhook_url_label`](https://weblate.rob006.net/translate/flarum2/tapao-auto-ai-moderation/et/?q=context%3A%3D%22tapao-moderationai.admin.settings.webhook_url_label%22)
+
+> Webhook URL (optional)
+
+```diff
++Webhooki URL (valikuline)
+```
+
+#### [`tapao-moderationai.forum.post_under_review`](https://weblate.rob006.net/translate/flarum2/tapao-auto-ai-moderation/et/?q=context%3A%3D%22tapao-moderationai.forum.post_under_review%22)
+
+> Your post is being reviewed by our moderation system and will appear shortly.
+
+```diff
++Sinu postitus vaadatakse meie modereerimissüsteemi poolt üle ja see ilmub varsti.
+```
+
+#### [`tapao-moderationai.forum.upload_rejected`](https://weblate.rob006.net/translate/flarum2/tapao-auto-ai-moderation/et/?q=context%3A%3D%22tapao-moderationai.forum.upload_rejected%22)
+
+> This file was rejected by the content moderation system.
+
+```diff
++See fail lükati sisu modereerimise süsteemi poolt tagasi.
 ```
 
 

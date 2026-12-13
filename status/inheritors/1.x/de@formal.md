@@ -2,8 +2,8 @@
 
 Translations for German (formal) (`de@formal`) are inherited from Flarum 1.x, but they can be adjusted
 independently after inheritance. This page lists all strings which have the same source string on both
-sides, but do not match between them: **3** are translated differently and **7** are
-translated only in `de@formal`. Altogether they cover **3** components.
+sides, but do not match between them: **4** are translated differently and **7** are
+translated only in `de@formal`. Altogether they cover **4** components.
 
 <!-- {% raw %} -->
 
@@ -15,6 +15,7 @@ translated only in `de@formal`. Altogether they cover **3** components.
 | `flarum-extension-manager` | [1](#flarum-extension-manager) | 0 |
 | `fof-upload` | [2](#fof-upload) | 0 |
 | `forumfortress-flarum` | 0 | [7](#forumfortress-flarum-missing) |
+| `ianm-syndication` | [1](#ianm-syndication) | 0 |
 
 
 ## Different translations
@@ -59,6 +60,20 @@ Each entry contains the English source string, followed by a diff between the tr
 ```
 
 <del>Mach </del>„{fileName}“ öffentlich<ins> stellen</ins> (mit öffentlicher URL)
+
+
+### `ianm-syndication`
+
+#### [`ianm-syndication.admin.settings.forum-link-format.help`](https://weblate.rob006.net/translate/flarum2/ianm-syndication/de@formal/?q=context%3A%3D%22ianm-syndication.admin.settings.forum-link-format.help%22)
+
+> The format (Atom or RSS) of the feeds advertised to browsers and feed readers, and of the feed icons when they are shown.
+
+```diff
+-Wähle aus, welches Format (Atom oder RSS) für die im Forum angezeigten Links verwendet werden soll.
++Das Format (Atom oder RSS) der Feeds, die in Browsern und Feed-Readern angezeigt werden, sowie der Feed-Symbole, wenn diese eingeblendet werden.
+```
+
+<del>Wähle aus, welches</del><ins>Das</ins> Format (Atom oder RSS) <del>für</del><ins>der Feeds,</ins> die <del>im</del><ins>in</ins> <del>Forum</del><ins>Browsern</ins> <del>angezeigten</del><ins>und</ins> <del>Links</del><ins>Feed-Readern</ins> <del>verwendet</del><ins>angezeigt</ins> <del>werden</del><ins>werden,</ins> <del>soll.</del><ins>sowie der Feed-Symbole, wenn diese eingeblendet werden.</ins>
 
 
 ## Missing translations
