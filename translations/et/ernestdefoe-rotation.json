@@ -6,23 +6,23 @@
             "profile_tab": "Muusika",
             "charts_nav": "Muusika graafikud",
             "time": {
-                "hours_minutes": "",
-                "minutes": ""
+                "hours_minutes": "{hours} h {minutes} min",
+                "minutes": "{minutes} min"
             },
             "period": {
                 "week": "See nädal",
                 "month": "See kuu",
-                "year": "",
-                "all": ""
+                "year": "See aasta",
+                "all": "Kogu aeg"
             },
             "widget": {
-                "now_playing": "",
-                "top_tracks": "",
-                "top_artists": "",
+                "now_playing": "Praegu mängib",
+                "top_tracks": "Populaarseimad lood",
+                "top_artists": "Populaarseimad esitajad",
                 "top_listeners": "",
                 "see_all": "",
-                "period": "",
-                "count": ""
+                "period": "Ajaperiood",
+                "count": "Kui palju näidata"
             },
             "gdpr": {
                 "export": "",
@@ -31,11 +31,11 @@
         },
         "forum": {
             "profile": {
-                "title": "",
-                "not_connected": "",
-                "private": "",
-                "now_playing": "",
-                "last_played": "",
+                "title": "Muusika",
+                "not_connected": "{name} pole muusika kontot ühendanud.",
+                "private": "{name} hoiab oma kuulamisi privaatsena.",
+                "now_playing": "Kuulan praegu",
+                "last_played": "Viimati esitati {ago}",
                 "recent": "",
                 "credit": "",
                 "connect": {
