@@ -870,7 +870,7 @@ return [
 		'__builtInLanguages' => ['zh_Hans'],
 	],
 	'gbcl-userip' => [
-		'tag' => 'https://raw.githubusercontent.com/GBCLStudio/userip/1.1.0/resources/locale/en.yml',
+		'tag' => 'https://raw.githubusercontent.com/GBCLStudio/UserIP/1.1.0/resources/locale/en.yml',
 		'__builtInLanguages' => ['zh_Hans'],
 	],
 	'glowingblue-author-filter' => [
