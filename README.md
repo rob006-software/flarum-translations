@@ -1095,7 +1095,7 @@ Missing extension? Read [this](https://github.com/rob006-software/flarum-transla
 | [`ganuonglachanh-sonic`](https://weblate.rob006.net/projects/flarum/ganuonglachanh-sonic) | [`ganuonglachanh/sonic`](https://github.com/ganuonglachanh/flarum-sonic) |
 | [`gbcl-minecraft-oauth`](https://weblate.rob006.net/projects/flarum/gbcl-minecraft-oauth) | [`gbcl/minecraft-oauth`](https://github.com/GBCLStudio/Flarum-MinecraftAuth) |
 | [`gbcl-oauth-logto`](https://weblate.rob006.net/projects/flarum/gbcl-oauth-logto) | [`gbcl/oauth-logto`](https://github.com/GBCLStudio/flarum-oauth-logto) |
-| [`gbcl-userip`](https://weblate.rob006.net/projects/flarum/gbcl-userip) | [`gbcl/userip`](https://github.com/GBCLStudio/userip) |
+| [`gbcl-userip`](https://weblate.rob006.net/projects/flarum/gbcl-userip) | [`gbcl/userip`](https://github.com/GBCLStudio/UserIP) |
 | [`glowingblue-author-filter`](https://weblate.rob006.net/projects/flarum/glowingblue-author-filter) | [`glowingblue/author-filter`](https://github.com/glowingblue/flarum-ext-author-filter) |
 | [`glowingblue-date-filters`](https://weblate.rob006.net/projects/flarum/glowingblue-date-filters) | [`glowingblue/date-filters`](https://github.com/glowingblue/flarum-ext-date-filters) |
 | [`glowingblue-password-strength`](https://weblate.rob006.net/projects/flarum/glowingblue-password-strength) | [`glowingblue/password-strength`](https://github.com/glowingblue/flarum-ext-password-strength) |
