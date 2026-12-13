@@ -1,0 +1,134 @@
+{
+    "ernestdefoe-redline": {
+        "admin": {
+            "settings": {
+                "keep_originals": "Keep originals",
+                "keep_originals_help": "Pictures from before an edit go to private storage that only administrators can open, instead of being deleted. Members never see them again, including the member who edited them."
+            },
+            "originals": {
+                "heading": "Kept originals",
+                "help": "Pictures kept from before an edit, newest first. Deleting one removes the file.",
+                "picture": "Picture",
+                "member": "Member",
+                "post": "Post",
+                "kept": "Kept",
+                "post_deleted": "Post deleted",
+                "delete": "Delete",
+                "delete_confirmation": "Delete {name}? This can't be undone.",
+                "empty": "Nothing kept yet.",
+                "load_more": "Load more"
+            }
+        },
+        "forum": {
+            "composer": {
+                "edit_image": "Edit image",
+                "edit_image_hint": "Put the cursor in a picture's code to edit it"
+            },
+            "settings": {
+                "heading": "Pictures",
+                "before_insert": "Open pictures in the image editor before they are inserted"
+            },
+            "errors": {
+                "unreachable": "This picture can't be opened for editing.",
+                "type": "Only PNG, JPEG and WebP pictures can be edited.",
+                "too_big": "The edited picture is larger than the {size} kB upload limit. Try cropping it."
+            },
+            "editor": {
+                "title": "Edit image",
+                "update": "Update image in post",
+                "insert": "Insert image",
+                "done_short": "Done",
+                "cancel": "Cancel",
+                "discard_confirmation": "Discard your changes to this picture?",
+                "tools": "Tools",
+                "settings": "Settings",
+                "canvas": "The picture being edited",
+                "undo": "Undo",
+                "redo": "Redo",
+                "zoom_in": "Zoom in",
+                "zoom_out": "Zoom out",
+                "fit": "Fit",
+                "hint_pointer": "Hold Space and drag to pan · Ctrl + scroll to zoom",
+                "hint_touch": "Pinch to zoom · two fingers to pan",
+                "label_text": "Label text",
+                "privacy": "Saved as one new picture. Covered and blurred areas are gone from the file, and so is its location data.",
+                "tool": {
+                    "select": "Select",
+                    "crop": "Crop",
+                    "arrow": "Arrow",
+                    "frame": "Frame",
+                    "cover": "Cover",
+                    "blur": "Blur",
+                    "pen": "Draw",
+                    "highlighter": "Highlighter",
+                    "step": "Steps",
+                    "label": "Label"
+                },
+                "color": "Color",
+                "thickness": "Thickness",
+                "strength": "Strength",
+                "line": "Line",
+                "heads": "Heads",
+                "frame_style": "Style",
+                "effect": "Effect",
+                "pen_kind": "Tool",
+                "shape": "Shape",
+                "background": "Background",
+                "size": "Size",
+                "crop_shape": "Shape",
+                "turn": "Turn",
+                "crop_reset": "Undo the crop",
+                "use_cover": "Switch to Cover",
+                "colors": {
+                    "orange": "Orange",
+                    "red": "Red",
+                    "yellow": "Yellow",
+                    "green": "Green",
+                    "blue": "Blue",
+                    "black": "Black",
+                    "white": "White"
+                },
+                "options": {
+                    "solid": "Solid",
+                    "dashed": "Dashed",
+                    "dotted": "Dotted",
+                    "end": "End",
+                    "both": "Both",
+                    "none": "None",
+                    "outline": "Outline",
+                    "filled": "Filled",
+                    "blur": "Blur",
+                    "pixelate": "Pixelate",
+                    "pen": "Pen",
+                    "highlighter": "Highlighter",
+                    "circle": "Circle",
+                    "square": "Square",
+                    "free": "Free",
+                    "ratio_4_3": "4:3",
+                    "ratio_16_9": "16:9",
+                    "s": "S",
+                    "m": "M",
+                    "l": "L",
+                    "left": "Left",
+                    "right": "Right",
+                    "flip": "Flip"
+                },
+                "hints": {
+                    "select": "Click a mark to move it, drag its handles to change it, and press Delete to remove it.",
+                    "cover": "Paints over the area for good. Use it for passwords, codes, email addresses and names.",
+                    "blur": "Blurred text can sometimes be read back. For passwords, codes and email addresses, use Cover instead.",
+                    "step": "Click to place number {number}."
+                },
+                "finish": {
+                    "toggle": "Border, corners and background",
+                    "border": "Border",
+                    "border_color": "Border color",
+                    "radius": "Corners",
+                    "opacity": "Opacity",
+                    "background": "Background",
+                    "none": "None"
+                }
+            }
+        }
+    }
+}

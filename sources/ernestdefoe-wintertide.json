@@ -1,0 +1,131 @@
+{
+    "ernestdefoe-wintertide": {
+        "admin": {
+            "season": {
+                "starts": "First day (MM-DD)",
+                "ends": "Last day (MM-DD)",
+                "help": "The theme shows from the first day to the last, in the forum's time zone, and the forum looks as usual the rest of the year. The window may run over New Year.",
+                "timezone": "Time zone",
+                "timezone_help": "Leave empty to use Festoon's time zone, or the server's.",
+                "placeholder": "MM-DD",
+                "invalid_day": "Use a month and day like 11-24.",
+                "invalid_timezone": "That isn't a time zone PHP knows, like Europe/Berlin."
+            },
+            "looks": {
+                "post": "Night Post",
+                "globe": "Snowglobe",
+                "paper": "Papercut"
+            },
+            "look": {
+                "heading": "Default look",
+                "help": "What visitors see until they choose a look of their own with the switcher in the header.",
+                "preview": "Preview",
+                "invalid": "Choose one of the three looks."
+            },
+            "parts": {
+                "hero": "Welcome for guests, with the countdown and the newest discussions",
+                "band": "Band for members, with their unread discussions and alerts",
+                "advent": "Advent calendar",
+                "wall": "Festive forum list on the Tags page",
+                "switcher": "Let visitors choose their look"
+            },
+            "tips": {
+                "label": "Advent tips",
+                "help": "One a line. Every third door holds a tip instead of a discussion; leave this empty for the built-in tips."
+            }
+        },
+        "api": {
+            "not_open_yet": "This door opens later in December."
+        },
+        "theme": {
+            "looks": {
+                "post": "Night Post",
+                "globe": "Snowglobe",
+                "paper": "Papercut"
+            },
+            "switcher": {
+                "label": "Choose a look"
+            },
+            "settings": {
+                "heading": "Christmas look"
+            },
+            "hero": {
+                "kicker": "Season's greetings",
+                "title": "Season's greetings",
+                "text": "Read everything as a guest, and join to take part.",
+                "join": "Join the community",
+                "browse": "Browse discussions",
+                "stats": {
+                    "discussions": "{count, plural, one {discussion} other {discussions}}",
+                    "posts": "{count, plural, one {post} other {posts}}",
+                    "members": "{count, plural, one {member} other {members}}",
+                    "online": "online"
+                },
+                "countdown": "{count, plural, one {day to Christmas} other {days to Christmas}}",
+                "christmas": "Merry Christmas",
+                "after": "Happy holidays",
+                "by": "{name}, {time}",
+                "shake": "Give it a shake"
+            },
+            "band": {
+                "morning": "Good morning, {name}",
+                "afternoon": "Good afternoon, {name}",
+                "evening": "Good evening, {name}",
+                "unread": "{count, plural, =0 {Nothing unread} one {# unread discussion} other {# unread discussions}}",
+                "unread_many": "100+ unread discussions",
+                "alerts": "{count, plural, one {# new alert} other {# new alerts}}",
+                "start": "Start a discussion"
+            },
+            "advent": {
+                "title": "Advent calendar",
+                "door": "Door {day}",
+                "locked": "Opens on December {day}",
+                "thread": "Most read this month",
+                "tip": "A tip",
+                "closed": "Open a door to see what's behind it.",
+                "before": "The first door opens on December 1.",
+                "error": "That door wouldn't open. Try again in a moment."
+            },
+            "tips": {
+                "1": "Follow a discussion to hear about every reply.",
+                "2": "Mention someone with @ and their name, and they get an alert.",
+                "3": "Select part of a post and press Quote to reply to just that.",
+                "4": "Like a post to thank its author without writing a reply.",
+                "5": "Choose which alerts also reach you by email on your Settings page.",
+                "6": "The search at the top finds any discussion by its words.",
+                "7": "Mark all as read on the front page gives you a clean start.",
+                "8": "You can turn the snow and hats off for yourself in your Settings."
+            },
+            "post": {
+                "hero": {
+                    "kicker": "The post office is open all season",
+                    "title": "The mail is in for Christmas",
+                    "text": "Read every discussion as a guest. Join to write your own, follow the ones you like and get replies in your box."
+                },
+                "band": {
+                    "unread": "{count, plural, =0 {No letters waiting} one {# letter waiting} other {# letters waiting}}",
+                    "start": "Write a letter"
+                },
+                "advent": {
+                    "title": "P.O. boxes"
+                }
+            },
+            "globe": {
+                "hero": {
+                    "title": "A warm corner for a cold month"
+                },
+                "advent": {
+                    "title": "Advent baubles"
+                }
+            },
+            "paper": {
+                "hero": {
+                    "title": "Pull up a chair by the window"
+                },
+                "advent": {
+                    "title": "Advent envelopes"
+                }
+            }
+        }
+    }
+}
