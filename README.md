@@ -1091,6 +1091,7 @@ Missing extension? Read [this](https://github.com/rob006-software/flarum-transla
 | [`ernestdefoe-question-of-the-day`](https://weblate.rob006.net/projects/flarum2/ernestdefoe-question-of-the-day) | [`ernestdefoe/question-of-the-day`](https://github.com/ernestdefoe/question-of-the-day) |
 | [`ernestdefoe-quickdraw`](https://weblate.rob006.net/projects/flarum2/ernestdefoe-quickdraw) | [`ernestdefoe/quickdraw`](https://github.com/ernestdefoe/quickdraw) |
 | [`ernestdefoe-recipes`](https://weblate.rob006.net/projects/flarum2/ernestdefoe-recipes) | [`ernestdefoe/recipes`](https://github.com/ernestdefoe/recipes) |
+| [`ernestdefoe-redline`](https://weblate.rob006.net/projects/flarum2/ernestdefoe-redline) | [`ernestdefoe/redline`](https://github.com/ernestdefoe/redline) |
 | [`ernestdefoe-reel`](https://weblate.rob006.net/projects/flarum2/ernestdefoe-reel) | [`ernestdefoe/reel`](https://github.com/ernestdefoe/reel) |
 | [`ernestdefoe-renown`](https://weblate.rob006.net/projects/flarum2/ernestdefoe-renown) | [`ernestdefoe/renown`](https://github.com/ernestdefoe/renown) |
 | [`ernestdefoe-respawn`](https://weblate.rob006.net/projects/flarum2/ernestdefoe-respawn) | [`ernestdefoe/respawn`](https://github.com/ernestdefoe/respawn) |
@@ -1137,6 +1138,7 @@ Missing extension? Read [this](https://github.com/rob006-software/flarum-transla
 | [`ernestdefoe-warren`](https://weblate.rob006.net/projects/flarum2/ernestdefoe-warren) | [`ernestdefoe/warren`](https://github.com/ernestdefoe/warren) |
 | [`ernestdefoe-waymark`](https://weblate.rob006.net/projects/flarum2/ernestdefoe-waymark) | [`ernestdefoe/waymark`](https://github.com/ernestdefoe/waymark) |
 | [`ernestdefoe-who-said-it`](https://weblate.rob006.net/projects/flarum2/ernestdefoe-who-said-it) | [`ernestdefoe/who-said-it`](https://github.com/ernestdefoe/who-said-it) |
+| [`ernestdefoe-wintertide`](https://weblate.rob006.net/projects/flarum2/ernestdefoe-wintertide) | [`ernestdefoe/wintertide`](https://github.com/ernestdefoe/wintertide) |
 | [`ffans-bbcode-studio`](https://weblate.rob006.net/projects/flarum2/ffans-bbcode-studio) | [`ffans/bbcode-studio`](https://github.com/FFans/bbcode-studio) |
 | [`ffans-community-notes`](https://weblate.rob006.net/projects/flarum2/ffans-community-notes) | [`ffans/community-notes`](https://github.com/FFans/community-notes) |
 | [`ffans-creator-declarations`](https://weblate.rob006.net/projects/flarum2/ffans-creator-declarations) | [`ffans/creator-declarations`](https://github.com/FFans/creator-declarations) |
