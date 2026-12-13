@@ -1427,7 +1427,7 @@ return [
 		'__builtInLanguages' => ['pt_BR'],
 	],
 	'ramon-guest-cta' => [
-		'tag' => 'https://raw.githubusercontent.com/ram0ng1/guest-cta/2.0.3/locale/en.yml',
+		'tag' => 'https://raw.githubusercontent.com/ram0ng1/guest-cta/2.0.4/locale/en.yml',
 		'__builtInLanguages' => ['pt_BR'],
 	],
 	'ramon-mail-reply' => [
