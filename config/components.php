@@ -1411,7 +1411,7 @@ return [
 		'__builtInLanguages' => ['pt_BR'],
 	],
 	'ramon-backup' => [
-		'tag' => 'https://raw.githubusercontent.com/ram0ng1/backup/v2.1.1/locale/en.yml',
+		'tag' => 'https://raw.githubusercontent.com/ram0ng1/backup/v2.1.2/locale/en.yml',
 		'__builtInLanguages' => ['pt_BR'],
 	],
 	'ramon-canela' => [
