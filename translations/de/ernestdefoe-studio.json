@@ -1,11 +1,11 @@
 {
     "ernestdefoe-studio": {
         "admin": {
-            "accent_label": "",
+            "accent_label": "Akzentfarbe",
             "accent_help": "",
-            "ground_label": "",
+            "ground_label": "Seitenhintergrund (Heller Modus)",
             "ground_help": "",
-            "fonts_label": "",
+            "fonts_label": "Schriftarten von Studio verwenden",
             "fonts_help": "",
             "rail_label": "",
             "rail_help": "",
@@ -13,7 +13,7 @@
             "chips_help": "",
             "toggle_label": "",
             "toggle_help": "",
-            "counts_label": "",
+            "counts_label": "Antwortzähler auf Karten anzeigen",
             "counts_help": ""
         },
         "forum": {
@@ -23,45 +23,45 @@
                 "everything": ""
             },
             "mode": {
-                "gallery": "",
-                "light": ""
+                "gallery": "Galleriemodus",
+                "light": "Heller Modus"
             },
             "card": {
-                "replies": "",
-                "views": "",
-                "pictures": "",
-                "new": ""
+                "replies": "{count, plural, one {# Antwort} other {# Antworten}}",
+                "views": "{count, plural, one {# Aufruf} other {# Aufrufe}}",
+                "pictures": "{count, plural, one {# Bild} other {# Bilder}}",
+                "new": "Neu"
             },
             "stage": {
-                "thumbnails": "",
-                "show": "",
+                "thumbnails": "Bilder",
+                "show": "Bild {number} von {count} anzeigen",
                 "label": "",
-                "previous": "",
-                "next": ""
+                "previous": "Vorheriges Bild",
+                "next": "Nächstes Bild"
             },
             "creator": {
-                "label": "",
+                "label": "Über dieses Werk",
                 "works": "",
-                "followers": "",
-                "follow": "",
+                "followers": "{count, plural, one {# Follower} other {# Follower}}",
+                "follow": "{name} folgen",
                 "following": "",
                 "appreciate": "",
                 "appreciated": "",
-                "links_label": "",
+                "links_label": "Mehr von {name}",
                 "builds": "",
-                "projects": "",
-                "gallery": ""
+                "projects": "Projekte",
+                "gallery": "Gallerie"
             },
             "spec": {
-                "label": "",
+                "label": "Details",
                 "medium": "",
-                "pictures": "",
+                "pictures": "Bilder",
                 "posted": "",
-                "replies": "",
-                "views": ""
+                "replies": "Antworten",
+                "views": "Aufrufe"
             },
             "more": {
-                "title": ""
+                "title": "Mehr von {name}"
             },
             "work": {
                 "replies": ""
