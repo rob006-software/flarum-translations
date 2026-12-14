@@ -61,6 +61,10 @@
                 "verify_failed": "Не удалось подтвердить пользователя. Попробуйте снова.",
                 "revoke_failed": "Не удалось отозвать подтверждение. Попробуйте снова."
             },
+            "didit": {
+                "start_button": "",
+                "resume_button": ""
+            },
             "request_modal": {
                 "title": "Запрос подтверждения",
                 "intro": "Расскажите, почему ваш аккаунт должен быть подтверждён. Администратор рассмотрит ваш запрос.",
@@ -191,6 +195,28 @@
                 "self_revoke_label": "Отзывать свой значок подтверждения",
                 "auto_verified_label": "Получать значок подтверждения автоматически"
             },
+            "didit": {
+                "section_title": "",
+                "section_help": "",
+                "toggle_label": "",
+                "toggle_help": "",
+                "api_key_label": "",
+                "api_key_help": "",
+                "test_button": "",
+                "connection_ok": "",
+                "connection_invalid_key": "",
+                "connection_error": "",
+                "workflow_label": "",
+                "workflow_default": "",
+                "workflow_help": "",
+                "webhook_url_label": "",
+                "webhook_url_help": "",
+                "webhook_secret_label": "",
+                "webhook_secret_help": "",
+                "webhook_missing": "",
+                "copy": "",
+                "copied": ""
+            },
             "encryption": {
                 "section_title": "Шифрование документов",
                 "section_help": "Шифруйте загруженные документы при хранении. Закрытый ключ генерируется здесь, но его нужно вручную вставить в config.php — сервер его не хранит. Без закрытого ключа зашифрованные документы нельзя расшифровать.",
@@ -245,6 +271,7 @@
             },
             "requests": {
                 "title": "Запросы на подтверждение",
+                "didit_managed": "",
                 "description": "Просматривайте и обрабатывайте запросы на подтверждение, отправленные пользователями.",
                 "tab_pending": "Ожидающие",
                 "tab_approved": "Одобренные",
@@ -329,6 +356,16 @@
             "too_many_uploads": "",
             "revoke_not_approved": "",
             "revoke_not_latest": "",
+            "didit": {
+                "disabled": "",
+                "required": "",
+                "unavailable": "",
+                "managed": "",
+                "invalid_workflow": "",
+                "approved_note": "",
+                "closed_note": "",
+                "revoked_note": ""
+            },
             "encryption": {
                 "libsodium_missing": "libsodium недоступен в этой установке PHP.",
                 "acknowledge_loss_required": "Вы должны подтвердить, что все существующие зашифрованные документы будут удалены, прежде чем создавать новую пару ключей.",

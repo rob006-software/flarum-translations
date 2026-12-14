@@ -58,6 +58,10 @@
                 "verify_failed": "",
                 "revoke_failed": ""
             },
+            "didit": {
+                "start_button": "",
+                "resume_button": ""
+            },
             "request_modal": {
                 "title": "",
                 "intro": "",
@@ -178,6 +182,28 @@
                 "verify_users_label": "",
                 "self_revoke_label": ""
             },
+            "didit": {
+                "section_title": "",
+                "section_help": "",
+                "toggle_label": "",
+                "toggle_help": "",
+                "api_key_label": "",
+                "api_key_help": "",
+                "test_button": "",
+                "connection_ok": "",
+                "connection_invalid_key": "",
+                "connection_error": "",
+                "workflow_label": "",
+                "workflow_default": "",
+                "workflow_help": "",
+                "webhook_url_label": "",
+                "webhook_url_help": "",
+                "webhook_secret_label": "",
+                "webhook_secret_help": "",
+                "webhook_missing": "",
+                "copy": "",
+                "copied": ""
+            },
             "encryption": {
                 "section_title": "",
                 "section_help": "",
@@ -230,6 +256,7 @@
             },
             "requests": {
                 "title": "",
+                "didit_managed": "",
                 "description": "",
                 "tab_pending": "",
                 "tab_approved": "",
@@ -313,6 +340,16 @@
             "too_many_uploads": "",
             "revoke_not_approved": "",
             "revoke_not_latest": "",
+            "didit": {
+                "disabled": "",
+                "required": "",
+                "unavailable": "",
+                "managed": "",
+                "invalid_workflow": "",
+                "approved_note": "",
+                "closed_note": "",
+                "revoked_note": ""
+            },
             "encryption": {
                 "libsodium_missing": "",
                 "acknowledge_loss_required": "",

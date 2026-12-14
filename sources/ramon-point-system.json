@@ -338,7 +338,7 @@
                 "enabled": "Enable point system",
                 "enabled_help": "Master switch. When off, no points are awarded — not by the automatic rules, not by hand. Everything else keeps working: balances stay, the shop still sells, trades still open and equipped decorations still show. Users who open \"How do I get points?\" are told the forum isn't handing out points right now.",
                 "auto_group_enabled": "Enable auto-group tiers",
-                "auto_group_enabled_help": "Automatically promote users to groups when they reach a lifetime point threshold.",
+                "auto_group_enabled_help": "Automatically promote users to groups when they reach a lifetime point threshold. When off, offers that are only automatic leave the Rewards page, and offers that are also for sale can still be bought.",
                 "lifetime_enabled": "Track and show lifetime points",
                 "lifetime_enabled_help": "Lifetime points are a cumulative total of every point ever earned. Unlike balance, lifetime never decreases when points are spent or revoked — it represents the user's total contribution. When off, lifetime totals stay tracked internally (so auto-group tiers keep working) but are hidden from the Rewards page, profile and post header.",
                 "show_in_post_header": "Show points in post header",

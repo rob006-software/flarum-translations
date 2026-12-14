@@ -61,6 +61,10 @@
                 "verify_failed": "Không thể xác minh người dùng. Vui lòng thử lại.",
                 "revoke_failed": "Không thể thu hồi trạng thái xác minh. Vui lòng thử lại."
             },
+            "didit": {
+                "start_button": "",
+                "resume_button": ""
+            },
             "request_modal": {
                 "title": "Yêu cầu xác minh",
                 "intro": "Hãy cho chúng tôi biết vì sao tài khoản của bạn nên được xác minh. Quản trị viên sẽ xem xét yêu cầu.",
@@ -191,6 +195,28 @@
                 "self_revoke_label": "Tự thu hồi huy hiệu xác minh của mình",
                 "auto_verified_label": "Tự động nhận huy hiệu xác minh"
             },
+            "didit": {
+                "section_title": "",
+                "section_help": "",
+                "toggle_label": "",
+                "toggle_help": "",
+                "api_key_label": "",
+                "api_key_help": "",
+                "test_button": "",
+                "connection_ok": "",
+                "connection_invalid_key": "",
+                "connection_error": "",
+                "workflow_label": "",
+                "workflow_default": "",
+                "workflow_help": "",
+                "webhook_url_label": "",
+                "webhook_url_help": "",
+                "webhook_secret_label": "",
+                "webhook_secret_help": "",
+                "webhook_missing": "",
+                "copy": "",
+                "copied": ""
+            },
             "encryption": {
                 "section_title": "Mã hóa giấy tờ",
                 "section_help": "Mã hóa các giấy tờ tùy thân đã tải lên khi lưu trữ. Khóa riêng tư được tạo tại đây, nhưng bạn phải tự dán nó vào config.php, máy chủ không bao giờ lưu khóa này. Nếu khóa riêng tư không nằm đúng chỗ, các giấy tờ đã mã hóa sẽ không giải mã được.",
@@ -245,6 +271,7 @@
             },
             "requests": {
                 "title": "Yêu cầu xác minh",
+                "didit_managed": "",
                 "description": "Xem xét và xử lý các yêu cầu xác minh do người dùng gửi.",
                 "tab_pending": "Đang chờ",
                 "tab_approved": "Đã duyệt",
@@ -329,6 +356,16 @@
             "too_many_uploads": "",
             "revoke_not_approved": "",
             "revoke_not_latest": "",
+            "didit": {
+                "disabled": "",
+                "required": "",
+                "unavailable": "",
+                "managed": "",
+                "invalid_workflow": "",
+                "approved_note": "",
+                "closed_note": "",
+                "revoked_note": ""
+            },
             "encryption": {
                 "libsodium_missing": "libsodium không có trên bản cài PHP này.",
                 "acknowledge_loss_required": "Bạn phải xác nhận rằng mọi giấy tờ đã mã hóa hiện có sẽ bị xóa trước khi tạo cặp khóa mới.",

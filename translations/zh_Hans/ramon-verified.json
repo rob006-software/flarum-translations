@@ -64,6 +64,10 @@
                 "verify_failed": "无法认证此用户，请重试。",
                 "revoke_failed": "无法撤销认证，请重试。"
             },
+            "didit": {
+                "start_button": "",
+                "resume_button": ""
+            },
             "request_modal": {
                 "title": "申请认证",
                 "intro": "请说明申请认证的理由，管理员会审核你的申请。",
@@ -199,6 +203,28 @@
                 "self_revoke_label": "自行撤销认证",
                 "auto_verified_label": "自动获得认证徽章"
             },
+            "didit": {
+                "section_title": "",
+                "section_help": "",
+                "toggle_label": "",
+                "toggle_help": "",
+                "api_key_label": "",
+                "api_key_help": "",
+                "test_button": "",
+                "connection_ok": "",
+                "connection_invalid_key": "",
+                "connection_error": "",
+                "workflow_label": "",
+                "workflow_default": "",
+                "workflow_help": "",
+                "webhook_url_label": "",
+                "webhook_url_help": "",
+                "webhook_secret_label": "",
+                "webhook_secret_help": "",
+                "webhook_missing": "",
+                "copy": "",
+                "copied": ""
+            },
             "encryption": {
                 "section_title": "文件加密",
                 "section_help": "对已上传的身份证明文件进行存储加密。私钥会在此处生成，但必须由你手动写入 config.php。扩展不会将私钥保存到设置中。如果 config.php 中没有私钥，已加密文件将无法解密。",
@@ -253,6 +279,7 @@
             },
             "requests": {
                 "title": "认证申请",
+                "didit_managed": "",
                 "description": "审核并处理用户提交的认证申请。",
                 "tab_pending": "待审核",
                 "tab_approved": "已通过",
@@ -337,6 +364,16 @@
             "too_many_uploads": "",
             "revoke_not_approved": "",
             "revoke_not_latest": "",
+            "didit": {
+                "disabled": "",
+                "required": "",
+                "unavailable": "",
+                "managed": "",
+                "invalid_workflow": "",
+                "approved_note": "",
+                "closed_note": "",
+                "revoked_note": ""
+            },
             "encryption": {
                 "libsodium_missing": "当前 PHP 环境无法使用 libsodium。",
                 "acknowledge_loss_required": "生成新的密钥对前，必须确认现有的所有加密文件都会被删除。",

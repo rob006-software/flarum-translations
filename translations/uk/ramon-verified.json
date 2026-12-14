@@ -53,6 +53,10 @@
                 "verify_failed": "Не вдалося перевірити користувача. Спробуйте ще раз.",
                 "revoke_failed": "Не вдалося відкликати перевірку. Спробуйте ще раз."
             },
+            "didit": {
+                "start_button": "",
+                "resume_button": ""
+            },
             "request_modal": {
                 "title": "Запит на перевірку",
                 "intro": "Розкажіть, чому ваш обліковий запис варто перевірити. Адміністратор розгляне запит.",
@@ -173,6 +177,28 @@
                 "verify_users_label": "Перевіряти користувачів без запиту",
                 "self_revoke_label": "Відкликати власну позначку перевірки"
             },
+            "didit": {
+                "section_title": "",
+                "section_help": "",
+                "toggle_label": "",
+                "toggle_help": "",
+                "api_key_label": "",
+                "api_key_help": "",
+                "test_button": "",
+                "connection_ok": "",
+                "connection_invalid_key": "",
+                "connection_error": "",
+                "workflow_label": "",
+                "workflow_default": "",
+                "workflow_help": "",
+                "webhook_url_label": "",
+                "webhook_url_help": "",
+                "webhook_secret_label": "",
+                "webhook_secret_help": "",
+                "webhook_missing": "",
+                "copy": "",
+                "copied": ""
+            },
             "encryption": {
                 "section_title": "Шифрування документів",
                 "section_help": "Шифрує завантажені документи, що посвідчують особу, відкритим ключем перед записом на диск. Закритий ключ створюється тут, але ви самостійно вставляєте його до config.php. Згенерований ключ сервер не зберігає.",
@@ -225,6 +251,7 @@
             },
             "requests": {
                 "title": "Запити на перевірку",
+                "didit_managed": "",
                 "description": "Розглядайте запити на перевірку, подані користувачами, й ухвалюйте рішення.",
                 "tab_pending": "В очікуванні",
                 "tab_approved": "Схвалено",
@@ -308,6 +335,16 @@
             "too_many_uploads": "У вас уже є завантажені документи, не прикріплені до запиту. Подайте запит або зачекайте 30 хвилин перед повторним завантаженням.",
             "revoke_not_approved": "Відкликати можна лише схвалений запит.",
             "revoke_not_latest": "Відкликати можна лише чинне схвалення.",
+            "didit": {
+                "disabled": "",
+                "required": "",
+                "unavailable": "",
+                "managed": "",
+                "invalid_workflow": "",
+                "approved_note": "",
+                "closed_note": "",
+                "revoked_note": ""
+            },
             "encryption": {
                 "libsodium_missing": "У цій інсталяції PHP немає libsodium.",
                 "acknowledge_loss_required": "Щоб створити нову пару ключів, підтвердьте, що всі наявні зашифровані документи буде видалено.",
