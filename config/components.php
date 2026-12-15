@@ -1295,6 +1295,10 @@ return [
 		'tag' => 'https://raw.githubusercontent.com/Dom-9494/registration-roles/v1.0.1/locale/en.yml',
 		'__builtInLanguages' => ['de', 'es', 'fr', 'it', 'pt'],
 	],
+	'nuovacaptur-themoneytizer' => [
+		'tag' => 'https://raw.githubusercontent.com/Dom-9494/flarum-themoneytizer/v1.0.0/locale/en.yml',
+		'__builtInLanguages' => ['it'],
+	],
 	'nwnuyhs-for-you' => [
 		'tag' => 'https://raw.githubusercontent.com/nwnuyhs/flarum-for-you/v1.0.2/locale/en.yml',
 		'__builtInLanguages' => ['zh_Hans'],
