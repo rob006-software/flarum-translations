@@ -4768,6 +4768,7 @@
                 },
                 "export": {
                     "download": "d95af363c16cc789a6fb59f7387c4b5a d95af363c16cc789a6fb59f7387c4b5a",
+                    "include-all": "d41d8cd98f00b204e9800998ecf8427e 9457cfc0e59830c5ca6a2338c33cf655",
                     "include-originals": "c223428bf405225a2ebd68605de82a92 c223428bf405225a2ebd68605de82a92",
                     "locale": "4ef00a200b9361cd76bb7e612b171c41 4ef00a200b9361cd76bb7e612b171c41",
                     "locale-all": "d41d8cd98f00b204e9800998ecf8427e 7f4fba8cb78716218d65bdc99a4f7dac",
@@ -4785,6 +4786,7 @@
                     "frontend-all-except-admin": "10593625f65343fdccb1ef2609a9f026 10593625f65343fdccb1ef2609a9f026",
                     "mass-edit": "fb91f988d92b69db9fa22386ed867a4e fb91f988d92b69db9fa22386ed867a4e",
                     "missing": "701f3c457b6f1a635803a0b767179a0a 701f3c457b6f1a635803a0b767179a0a",
+                    "missing-middle-label": "d41d8cd98f00b204e9800998ecf8427e 0f0f98d58e7d1c8dff80a31ae1721cda",
                     "negation-options": {
                         "with": "6fa17a5da4e1443de65de4bdb33b1ada 6fa17a5da4e1443de65de4bdb33b1ada",
                         "without": "bd62baa9d90036aef0e766aac00bf31a bd62baa9d90036aef0e766aac00bf31a"
@@ -4806,6 +4808,7 @@
                     "input": "60b4b395d3b13ffd45f6599d25e3cf53 60b4b395d3b13ffd45f6599d25e3cf53",
                     "input-placeholder": "2945367a70d8b0b058941ff80bd2b4f5 2945367a70d8b0b058941ff80bd2b4f5",
                     "locale": "4ef00a200b9361cd76bb7e612b171c41 4ef00a200b9361cd76bb7e612b171c41",
+                    "locale-all": "d41d8cd98f00b204e9800998ecf8427e 050094477d9668665570b81cdc6d19ff",
                     "override-existing": "117539c0144d5a8035f49680f2a6b683 117539c0144d5a8035f49680f2a6b683",
                     "results": "25bd2d4922e2ae371847b98a9be1e461 25bd2d4922e2ae371847b98a9be1e461",
                     "results-with-ignore": "4f011ff590d90ff3a287a66469c04faf 4f011ff590d90ff3a287a66469c04faf",
@@ -5938,6 +5941,11 @@
     },
     "fof-rich-text.json": {
         "fof-rich-text": {
+            "admin": {
+                "settings": {
+                    "toggle_on_editor": "d41d8cd98f00b204e9800998ecf8427e 862f810a6a90d079c0ebe4a601e10884"
+                }
+            },
             "forum": {
                 "settings": {
                     "composer_heading": "d41d8cd98f00b204e9800998ecf8427e b8a19a45903c2b5e09145d4fae16b127",
@@ -5970,11 +5978,13 @@
                     "ordered_list_tooltip": "d41d8cd98f00b204e9800998ecf8427e 6d892544023e6555f333244e04b4dacd",
                     "paragraph_tooltip": "d41d8cd98f00b204e9800998ecf8427e 6ac561116c4f0dcabba0cd394154f02d",
                     "quote_tooltip": "d41d8cd98f00b204e9800998ecf8427e f43ada9b53ca89c76810e72fe01bf67a",
+                    "spoiler_block_tooltip": "d41d8cd98f00b204e9800998ecf8427e 60c23c25f093c0e2e63a2c3d46fe17d0",
                     "spoiler_inline_tooltip": "d41d8cd98f00b204e9800998ecf8427e 72efe069fe4a5fab58df90ac0860f466",
                     "strike_tooltip": "d41d8cd98f00b204e9800998ecf8427e 100a2522a3166d76a6da9c2b799b191d",
                     "sub_tooltip": "d41d8cd98f00b204e9800998ecf8427e cb5f5d3407f136a63d3c235a301b6a33",
                     "sup_tooltip": "d41d8cd98f00b204e9800998ecf8427e 0e7cb52655e332269466cce91ddded66",
                     "text_type_tooltip": "796fe28133bcc18eeba259736893ab60 796fe28133bcc18eeba259736893ab60",
+                    "toggle_button": "d41d8cd98f00b204e9800998ecf8427e 4e738d6ca7e6b5ce009e40d99a05d1fb",
                     "unordered_list_tooltip": "d41d8cd98f00b204e9800998ecf8427e 436718762971de7dcccd7261e3a3e7aa"
                 }
             }
@@ -8907,6 +8917,7 @@
                 "add_item": "d41d8cd98f00b204e9800998ecf8427e 420b8b4eae23627250b3ba41b3830200",
                 "background_image": "d41d8cd98f00b204e9800998ecf8427e 68b18212cfc78b99410545a2b2d16cb7",
                 "columns_label": "d41d8cd98f00b204e9800998ecf8427e 9ad88be28c6395cf4b2d800ddde02c39",
+                "delete_confirmation": "d41d8cd98f00b204e9800998ecf8427e e6eb62b4e5b5e7a381d9163a45929256",
                 "description": "d41d8cd98f00b204e9800998ecf8427e 388d500d33d60d6e73742d35e3f2fedc",
                 "edit_item": "d41d8cd98f00b204e9800998ecf8427e 8f3ddefb516e1dcc58cddde46d0d82cf",
                 "image_position": "d41d8cd98f00b204e9800998ecf8427e 3c433fb85be611480d5189f841993d11",
@@ -8919,7 +8930,9 @@
                 "position_label": "d41d8cd98f00b204e9800998ecf8427e d9d2cf10fa43484fd68c5fc4d3b191c0",
                 "position_left": "d41d8cd98f00b204e9800998ecf8427e 44dfc445a0b8b94dd69fb46437d310ea",
                 "position_top": "d41d8cd98f00b204e9800998ecf8427e 8c9ab0a54e90f1333f840dc82cfcd102",
+                "save_button": "d41d8cd98f00b204e9800998ecf8427e 768e105a67dde6deaafd88cef5af7d6f",
                 "save_settings": "d41d8cd98f00b204e9800998ecf8427e b6c4264f8ec2e6f34bcafbe0627b2e46",
+                "saved_message": "d41d8cd98f00b204e9800998ecf8427e ecc65b67895b654e25006c424502395e",
                 "scope_all": "d41d8cd98f00b204e9800998ecf8427e 14d11d6240f426015d27565fd8543d30",
                 "scope_homepage": "d41d8cd98f00b204e9800998ecf8427e f631de0d933ea757fae929d91c7be8a5",
                 "scope_label": "d41d8cd98f00b204e9800998ecf8427e 76594b36bfe00631bbd5cf5336e2b521",
