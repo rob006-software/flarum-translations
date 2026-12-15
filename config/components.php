@@ -177,7 +177,7 @@ return [
 		'tag' => 'https://raw.githubusercontent.com/ekumanov/flarum-ext-forum-stats-widget/v1.6.15/locale/en.yml',
 	],
 	'ekumanov-grouped-notifications' => [
-		'tag' => 'https://raw.githubusercontent.com/ekumanov/flarum-ext-grouped-notifications/v1.0.2/resources/locale/en.yml',
+		'tag' => 'https://raw.githubusercontent.com/ekumanov/flarum-ext-grouped-notifications/v1.1.0/resources/locale/en.yml',
 	],
 	'ekumanov-inline-audio' => [
 		'tag' => 'https://raw.githubusercontent.com/ekumanov/flarum-ext-inline-audio/v2.10.4/locale/en.yml',
