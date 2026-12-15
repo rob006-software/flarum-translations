@@ -8,17 +8,17 @@
                 },
                 "discussion_polls": {
                     "heading": "Vestluse küsitlused",
-                    "help": ""
+                    "help": "Need valikud reguleerivad postitustele lisatud küsitlusi."
                 },
                 "enable_discussion_polls": "Lülita küsitluste kasutamine sisse",
-                "enable_discussion_polls_help": "",
+                "enable_discussion_polls_help": "Kui see on sisse lülitatud, saavad kasutajad luua arutelupostituste sees küsitlusi. Keela see valik, kui soovid kasutada ainult üldiseid küsitlusi.",
                 "global_polls": {
                     "heading": "Üldised küsitlused",
                     "help": "Need seaded määravad üldised küsitluste funktsioonid."
                 },
                 "image": {
                     "heading": "Pildi seaded",
-                    "help": ""
+                    "help": "Seadista piltide üleslaadimise piirangud ja mõõtmed. Pildid teisendatakse automaatselt WebP-vormingusse ning neist luuakse kohanduvad variandid."
                 },
                 "enable_global_polls": "Lülita sisse üldiste küsitluste kasutamine",
                 "enable_global_polls_help": "Üldised küsitlused pole seotud ühegi konkreetse postitusega ja neid võib näha eraldi küsitluste leheküljelt.",
@@ -28,7 +28,7 @@
                 "options_color_blend": "Teksti värv küsitluste vastusevalikutes",
                 "options_color_blend_help": "Kasuta seda valikut, et teha küsitluse vastusevariandid paremini loetavaks. Lülita see valik välja, kui see põhjustab mingeid probleeme sinu foorumi välimusega.",
                 "max_image_upload_size": "Maksimaalne üleslaadimise suurus (KB)",
-                "max_image_upload_size_help": "",
+                "max_image_upload_size_help": "Üleslaaditavate piltide maksimaalne failimaht kilobaitides. Pildid teisendatakse pärast üleslaadimist automaatselt WebP-vormingusse ja nende suurust muudetakse, mistõttu on lõplik salvestatud maht tavaliselt tunduvalt väiksem. Vaikimisi on see 10240 KB (10 MB).",
                 "image_height": "Muuda pildi kõrgust (pikslites)",
                 "image_width": "Muuda pildi laiust (pikslites)",
                 "image_dimensions_help": "Salvestatud piltide baasmõõtmed. Kui lähtepilt on piisavalt suur, luuakse HiDPI-variandid (@2x, @3x) automaatselt."
