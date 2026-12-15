@@ -3,22 +3,22 @@
         "admin": {
             "settings": {
                 "configuration_title": "Seadistamise valikud",
-                "configuration_button_title": "",
-                "text_help": "",
+                "configuration_button_title": "Lisainfo link",
+                "text_help": "Külastajatele näidatav sõnastus asub selle lisaprogrammi keelefailides,\nseega saab seda tõlkida. Kirjuta see üle lisaprogrammiga FoF Linguist või keelepakiga.\n",
                 "learnMoreLinkUrl": "Link",
-                "learnMoreLinkUrl_help": "",
+                "learnMoreLinkUrl_help": "Lingi peitmiseks jäta see tühjaks.",
                 "appearance_title": "Välimus",
                 "layout": "Paigutus",
-                "layout_help": "",
+                "layout_help": "Määrab nõusolekubänneri kuju.",
                 "position": "Asukoht",
-                "equalWeightButtons": "",
-                "equalWeightButtons_help": "",
-                "colors_help": "",
-                "catchall_title": "",
-                "sweepUndeclared": "",
-                "sweepUndeclared_help": "",
-                "allowedCookies": "",
-                "allowedCookies_help": "",
+                "equalWeightButtons": "Anna mõlemale nupule võrdne kaal",
+                "equalWeightButtons_help": "Soovitatud. Nõustumise ja keeldumise nuppude ühesugune kujundus väldib külastajate suunamist nõustumise poole.",
+                "colors_help": "Bänner järgib sinu foorumi kujundust, sealhulgas tumedat režiimi.\nMäära värv ainult selle ülekirjutamiseks — kujunduse värvi kasutamiseks jäta väli tühjaks.\n",
+                "catchall_title": "Deklareerimata küpsised",
+                "sweepUndeclared": "Kustuta küpsised, mida ükski laiendus pole deklareerinud",
+                "sweepUndeclared_help": "Kui külastaja keeldub, kustutatakse ka küpsised, mida ükski lisaprogramm pole\nküpsiste nõusoleku lisaprogrammi kaudu deklareerinud. See püüab kinni jälgijad\nlisaprogrammidest, mis pole seda veel kasutusele võtnud — kuid kustutab ka küpsised,\nmida mõni lisaprogramm tegelikult vajab, mis võib selle töö rikkuda. Nende\nsäästmiseks kasuta allolevat lubatud küpsiste nimekirja.\n",
+                "allowedCookies": "Ära kustuta neid küpsiseid",
+                "allowedCookies_help": "Üks nimi rea kohta. Mustri määramiseks ümbritse see kaldkriipsudega, nt /^app_/.\nKüpsised, mille Flarum ise määrab, jäetakse alati alles.\n",
                 "theme_popup_title": "Hüpikakna värvid",
                 "backgroundColor": "Taust",
                 "textColor": "Tekst",
@@ -49,8 +49,8 @@
         },
         "forum": {
             "banner": {
-                "label": "",
-                "description": "",
+                "label": "Nõusolek küpsistega",
+                "description": "Sellel saidil kasutatakse küpsiseid. Saad hallata oma eelistusi või nõustuda kõigi küpsistega.",
                 "accept": "Nõus",
                 "decline": "Keeldu",
                 "preferences": "Halda eelistusi",
@@ -59,30 +59,30 @@
             "preferences": {
                 "title": "Küpsise eelistused",
                 "save": "Salvesta eelistused",
-                "description": "",
+                "description": "Küpsised on väikesed failid, mille see sait sinu veebisirvijas salvestab. Allpool on kirjas, mida ja miks salvestatakse. Saad oma valikut igal ajal muuta.",
                 "cookie_table": {
                     "name": "Küpsised",
                     "description": "Eesmärk"
                 }
             },
             "cookies": {
-                "flarum_session": "",
-                "flarum_remember": "",
-                "locale": "",
-                "cc_cookie": ""
+                "flarum_session": "Hoiab sind sirvimise ajal sisselogituna.",
+                "flarum_remember": "Logib sind järgmisel külastusel automaatselt uuesti sisse.",
+                "locale": "Peab meeles sinu valitud keelekoodi.",
+                "cc_cookie": "Peab sinu küpsise valikut meeles, et seda sinu käest uuesti ei küsitaks."
             },
             "categories": {
                 "necessary": {
                     "title": "Rangelt vajalik",
-                    "description": ""
+                    "description": "Vajalikud saidi toimimiseks — sisselogimiseks, sisselogituna püsimiseks ja sinu küpsisevaliku meeldejätmiseks. Neid ei saa välja lülitada."
                 },
                 "analytics": {
                     "title": "Analüütika",
-                    "description": ""
+                    "description": "Aita meil mõista, kuidas foorumit kasutatakse, et saaksime seda paremaks muuta. Ükski siinsetest küpsistest ei ole foorumi toimimiseks vajalik."
                 },
                 "marketing": {
                     "title": "Turundus",
-                    "description": ""
+                    "description": "Kasutatakse reklaamide tõhususe mõõtmiseks ja sulle reklaamide näitamiseks teistel saitidel."
                 }
             }
         }
