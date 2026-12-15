@@ -754,7 +754,7 @@ return [
 		'tag' => 'https://raw.githubusercontent.com/FriendsOfFlarum/rich-text/1.0.1/resources/locale/en.yml',
 	],
 	'fof-secure-https' => [
-		'tag' => 'https://raw.githubusercontent.com/FriendsOfFlarum/secure-https/1.1.3/resources/locale/en.yml',
+		'tag' => 'https://raw.githubusercontent.com/FriendsOfFlarum/secure-https/1.2.0/resources/locale/en.yml',
 	],
 	'fof-sentry' => [
 		'tag' => 'https://raw.githubusercontent.com/FriendsOfFlarum/sentry/1.5.0/resources/locale/en.yml',
