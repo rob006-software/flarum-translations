@@ -9,15 +9,15 @@
                 "base-url": {
                     "title": "URL miroir des Gravatars",
                     "helptext": "Laissez vide pour utiliser gravatar.com. Si gravatar.com est bloqué ou trop lent, saisissez l'URL de l'avatar d'un miroir compatible avec Gravatar, tel que https://gravatar.loli.net/avatar/. Les gravatars acheminés via un proxy sont également récupérés à partir de ce site.",
-                    "invalid": ""
+                    "invalid": "L'URL miroir des Gravatar doit être une URL https:// sans chaîne de requête, fragment ni identifiants de connexion."
                 },
                 "allow-uploads": {
-                    "title": "",
-                    "helptext": ""
+                    "title": "Autoriser le transfert d'avatars",
+                    "helptext": "Permettre aux utilisateurs de transférer un avatar sur le forum au lieu d'utiliser leur Gravatar. Les utilisateurs qui n'en ont pas transféré, ou qui suppriment le leur, voient s'afficher leur Gravatar."
                 },
                 "replace-flarum-custom": {
                     "title": "Remplacer les avatars personnalisés téléchargés sur le forum",
-                    "helptext": "Remplacer les avatars personnalisés déjà téléchargés sur le forum par un Gravatar"
+                    "helptext": "Remplacer les avatars personnalisés déjà téléchargés sur le forum par un Gravatar. N'a aucun effet tant que le transfert d'avatars est autorisé."
                 },
                 "defaults": {
                     "title": "Valeurs par défaut",
