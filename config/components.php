@@ -1174,6 +1174,9 @@ return [
 	'ianm-oauth-reddit' => [
 		'tag' => 'https://raw.githubusercontent.com/imorland/flarum-ext-oauth-reddit/2.0.0/locale/en.yml',
 	],
+	'ianm-oauth-twitch' => [
+		'tag' => 'https://raw.githubusercontent.com/imorland/flarum-ext-oauth-twitch/2.0.0/locale/en.yml',
+	],
 	'ianm-online-guests' => [
 		'tag' => 'https://raw.githubusercontent.com/imorland/flarum-ext-online-guests-widget/2.0.1/locale/en.yml',
 	],
