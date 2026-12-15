@@ -4,24 +4,24 @@
             "settings": {
                 "proxy": {
                     "title": "Proksi gravatarid",
-                    "helptext": ""
+                    "helptext": "Vaikimisi laaditakse Gravatari URL-id otse saidilt gravatar.com. Selle sisselülitamisel teenindab kõiki Gravatari päringuid foorum otse."
                 },
                 "base-url": {
-                    "title": "",
-                    "helptext": "",
-                    "invalid": ""
+                    "title": "Gravateri peeregserveri URL",
+                    "helptext": "Jäta tühjaks, et kasutada saiti gravatar.com. Kui gravatar.com on blokeeritud või aeglane, sisesta Gravatariga ühilduva peegelserveri avatari URL, näiteks [https://gravatar.loli.net/avatar/](https://gravatar.loli.net/avatar/). Ka vaheserveriga gravatarid laaditakse sealt.",
+                    "invalid": "Gravatari peegelserveri URL-i alguses peab olema https:// URL peab olema ilma päringustringi, fragmendi ja sisselogimisandmeteta."
                 },
                 "allow-uploads": {
-                    "title": "",
-                    "helptext": ""
+                    "title": "Luba avataride üleslaadimine",
+                    "helptext": "Luba kasutajatel Gravatari kasutamise asemel foorumisse oma avatar üles laadida. Kasutajatele, kes pole avatari üles laadinud või kes on enda oma eemaldanud, kuvatakse nende Gravatar."
                 },
                 "replace-flarum-custom": {
                     "title": "Asenda foorumis olevad kohandatud avatarid",
-                    "helptext": ""
+                    "helptext": "Asenda foorumisse juba üles laaditud kohandatud avatarid Gravatariga. Ei mõju seni, kuni avataride üleslaadimine on lubatud."
                 },
                 "defaults": {
                     "title": "Vaikeväärtused",
-                    "helptext": "",
+                    "helptext": "Mis juhtub, kui e-posti aadressil puudub vastav Gravatari pilt? Gravataril on mitu sisseehitatud valikut, mida saad vaikeväärtusena kasutada. Enamik neist võtab päritud e-posti räsi ja genereerib selle põhjal temaatilise pildi, mis on just sellele e-posti aadressile ainulaadne.",
                     "mp_label": "mp: (mystery-person) lihtne multika-stiilis inimese siluett a simple (ei muutu e-posti räsiga)",
                     "identicon_label": "identicon: geomeetrilised mustrid, mis põhinevad e-posti räsil",
                     "monsterid_label": "monsterid: genereeritud 'kollid' erinevate värvide, nägude jms.",
@@ -31,7 +31,7 @@
                 },
                 "rating": {
                     "title": "Hinnang",
-                    "helptext": "",
+                    "helptext": "Gravatar lubab kasutajatel oma pilte ise hinnata, et näidata, kas pilt sobib teatud vaatajaskonnale. Vaikimisi kuvatakse ainult hinnanguga „G“ pilte, kui sa ei määra, et soovid näha kõrgema hinnanguga pilte. Saad valida ühe järgmistest hinnangutest, et pärida pilte kuni selle hinnanguni (kaasa arvatud).",
                     "g_label": "g: sobivad näitamiseks kõigil veebisaitidel ja igasuguse sihtgrupi jaoks",
                     "pg_label": "pg: võib sisaldada ebaviisakaid žeste, provotseerivaid isikuid, kergemaid vandesõnu või vähest vägivalda",
                     "r_label": "r: võib sisaldada tõsiseid roppusi, tõsist vägivalda, alastust või narkootikumide kasutamist",
