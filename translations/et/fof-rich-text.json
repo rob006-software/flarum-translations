@@ -2,13 +2,13 @@
     "fof-rich-text": {
         "admin": {
             "settings": {
-                "toggle_on_editor": "",
+                "toggle_on_editor": "Näita redaktoris vormindatud teksti lülitit",
                 "force_compact_paragraphs": ""
             }
         },
         "lib": {
             "composer": {
-                "toggle_button": "",
+                "toggle_button": "Vormindatud teksti lüliti",
                 "insert_button": "Sisesta",
                 "insert_image": {
                     "src_placeholder": "Link",
@@ -32,7 +32,7 @@
                 "ordered_list_tooltip": "Nummerdatud loetelu({modifierKey}-shift-9)",
                 "paragraph_tooltip": "Muuda lõiguks ({modifierKey}-shift-0)",
                 "quote_tooltip": "Sisesta tsitaat ({modifierKey}-q)",
-                "spoiler_block_tooltip": "",
+                "spoiler_block_tooltip": "Bloeeri spoiler/Rippvalik",
                 "spoiler_inline_tooltip": "Spoiler ({modifierKey}-;)",
                 "strike_tooltip": "Maha tõmmatud (alt-shift-5)",
                 "sub_tooltip": "Alaindeks ({modifierKey}-,)",
