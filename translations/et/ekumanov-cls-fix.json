@@ -2,10 +2,10 @@
     "ekumanov-cls-fix": {
         "admin": {
             "settings": {
-                "unwrapped_images_label": "",
-                "unwrapped_images_help": "",
-                "gallery_hint_fancybox": "",
-                "gallery_hint_post_galleries": ""
+                "unwrapped_images_label": "Ümbriselemendita pildid (lightboxiga ühildumise režiim)",
+                "unwrapped_images_help": "Vaikimisi väljas. Lülita see sisse ainult siis, kui pildigalerii või lightbox-laiendus (näiteks Fancybox) ei tööta koos CLS Fixiga. Sel juhul kuvatakse pilte ilma ümbriselemendita, mille CLS Fix tavaliselt nende ümber lisab, kuid pildi jaoks reserveeritakse ruum siiski enne selle laadimist. Pärast muutmist käivita käsk php flarum cache:clear (ja tühjenda CDN-i vahemälu, kui sa seda kasutad), et juba vahemällu salvestatud lehed võtaksid uue märgistuse kasutusele.",
+                "gallery_hint_fancybox": "Lisaprogramm {extension} on sisse lülitatud. Lülita allpool sisse valik „Ümbriselemendita pildid“, et selle karussellid töötaksid.",
+                "gallery_hint_post_galleries": "Lisaprogramm {extension} on välja lülitatud. Lülita allpool sisse valik „Ümbriselemendita pildid“, et selle galeriid töötaksid."
             }
         }
     }

@@ -1,23 +1,23 @@
 {
     "nuovacaptur-registration-roles": {
         "admin": {
-            "allowed": "",
-            "help": "",
-            "multiple": "",
-            "required": ""
+            "allowed": "Lubatud rollid",
+            "help": "Vali ainult avalikke gruppe, millel pole lisaõiguseid.",
+            "multiple": "Luba mitu rolli",
+            "required": "Nõuab registreerumise ajal rolli"
         },
         "forum": {
-            "roles": "",
-            "required": "",
-            "optional": "",
-            "saved": "",
-            "save": ""
+            "roles": "Rollid",
+            "required": "Valik on nõutud",
+            "optional": "Valik pole kohustuslik",
+            "saved": "Rollid on salvestatud.",
+            "save": "Salvesta rollid"
         },
         "api": {
-            "invalid": "",
-            "forbidden": "",
-            "single": "",
-            "required": ""
+            "invalid": "Vigane valik.",
+            "forbidden": "Roll pole lubatud. Võta ühendust administraatoriga.",
+            "single": "Vali ainult üks roll.",
+            "required": "Vali vähemalt üks roll."
         }
     }
 }
