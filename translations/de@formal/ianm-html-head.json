@@ -2,24 +2,41 @@
     "ianm-html-head": {
         "admin": {
             "create_button": "Hinzufügen",
+            "tabs": {
+                "items": "",
+                "help": ""
+            },
+            "sections": {
+                "head": {
+                    "label": "",
+                    "description": ""
+                },
+                "foot": {
+                    "label": "",
+                    "description": ""
+                }
+            },
             "help": {
-                "intro": "Füge benutzerdefinierte Tags hinzu, die in den HTML-Code deines Forums eingebunden werden sollen. Die Elemente werden zwischengespeichert und effizient bereitgestellt – beim Laden der Seite sind keine Datenbankabfragen erforderlich.",
+                "preconnect_title": "",
                 "preconnect": "Für Link- und Script-Tags, die auf externe Quellen verweisen, werden automatisch „preconnect“- und „dns-prefetch“-Hinweise generiert, wodurch die Verbindung bereits aufgebaut wird, bevor der Browser sie benötigt.",
-                "cache": "Das gerenderte HTML wird beim Speichern zwischengespeichert. Änderungen werden sofort wirksam, ohne dass der gesamte Forum-Cache geleert werden muss.",
+                "pages_title": "",
                 "pages": "Jeder Eintrag kann sich auf das Forum-Frontend, das Admin-Panel oder beides beziehen.",
+                "cache_title": "",
+                "cache": "Das gerenderte HTML wird beim Speichern zwischengespeichert. Änderungen werden sofort wirksam, ohne dass der gesamte Forum-Cache geleert werden muss.",
+                "intro": "Füge benutzerdefinierte Tags hinzu, die in den HTML-Code deines Forums eingebunden werden sollen. Die Elemente werden zwischengespeichert und effizient bereitgestellt – beim Laden der Seite sind keine Datenbankabfragen erforderlich.",
                 "location": "Elemente können am Kopf oder am Ende des Seiten-Bodys eingefügt werden."
             },
             "table": {
                 "drag_handle": "Zum Neuanordnen ziehen",
                 "description_label": "Beschreibung",
                 "type_label": "Typ",
-                "location_label": "Standort",
                 "pages_label": "Seiten",
                 "active_label": "Aktiv",
                 "empty_text": "Noch keine Einträge. Klicke auf „Hinzufügen“, um deinen ersten Eintrag hinzuzufügen.",
                 "delete_button": "Entfernen",
                 "edit_button": "Bearbeiten",
                 "delete_confirm": "Möchtest du diesen Eintrag wirklich löschen?",
+                "location_label": "Standort",
                 "header_label": "Header-Element"
             },
             "modal": {

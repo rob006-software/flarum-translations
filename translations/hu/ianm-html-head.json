@@ -2,24 +2,41 @@
     "ianm-html-head": {
         "admin": {
             "create_button": "Létrehozás",
+            "tabs": {
+                "items": "",
+                "help": ""
+            },
+            "sections": {
+                "head": {
+                    "label": "",
+                    "description": ""
+                },
+                "foot": {
+                    "label": "",
+                    "description": ""
+                }
+            },
             "help": {
-                "intro": "Adjon hozzá egyéni címkéket, melyek be lesznek szúrva a fórum HTML-jébe. Az elemek gyorsítótárba kerülnek, és hatékonyan vannak kiszolgálva – nem igényel adatbázis-lekérdezést oldalbetöltéskor.",
+                "preconnect_title": "",
                 "preconnect": "A külső eredetre mutató hivatkozás- és parancsfájlcímkék automatikusan preconnect és dns-prefetch tippeket kapnak, még azelőtt felmelegítve a kapcsolatot, hogy a böngészőnek szüksége lenne rá.",
-                "cache": "Az előállított HTML mentéskor gyorsítótárazásra kerül. A változtatások az oldal teljes gyorsítótárának törlése nélkül, azonnal életbe lépnek.",
+                "pages_title": "",
                 "pages": "Minden elem a fórum felületét, az adminisztrátori panelt vagy mindkettőt célozhatja.",
+                "cache_title": "",
+                "cache": "Az előállított HTML mentéskor gyorsítótárazásra kerül. A változtatások az oldal teljes gyorsítótárának törlése nélkül, azonnal életbe lépnek.",
+                "intro": "Adjon hozzá egyéni címkéket, melyek be lesznek szúrva a fórum HTML-jébe. Az elemek gyorsítótárba kerülnek, és hatékonyan vannak kiszolgálva – nem igényel adatbázis-lekérdezést oldalbetöltéskor.",
                 "location": "Az elemek a fejlécbe, vagy a törzs végére szúrhatók be."
             },
             "table": {
                 "drag_handle": "Húzza az átrendezéshez",
                 "description_label": "Leírás",
                 "type_label": "Típus",
-                "location_label": "Hely",
                 "pages_label": "Oldalak",
                 "active_label": "Aktív",
                 "empty_text": "Még nincs elem. Kattintson a „Létrehozás” gombra az első fejlécelem létrehozásához.",
                 "delete_button": "Törlés",
                 "edit_button": "Szerkesztés",
                 "delete_confirm": "Biztos, hogy törli ezt a tételt?",
+                "location_label": "Hely",
                 "header_label": "Fejléc"
             },
             "modal": {

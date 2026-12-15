@@ -2,24 +2,41 @@
     "ianm-html-head": {
         "admin": {
             "create_button": "Tạo",
+            "tabs": {
+                "items": "",
+                "help": ""
+            },
+            "sections": {
+                "head": {
+                    "label": "",
+                    "description": ""
+                },
+                "foot": {
+                    "label": "",
+                    "description": ""
+                }
+            },
             "help": {
-                "intro": "Thêm các thẻ tùy chỉnh để chèn vào HTML của diễn đàn. Các mục được lưu đệm và phục vụ hiệu quả — không có truy vấn cơ sở dữ liệu nào khi tải trang.",
+                "preconnect_title": "",
                 "preconnect": "Các thẻ link và script trỏ tới nguồn bên ngoài sẽ tự động được tạo thêm gợi ý preconnect và dns-prefetch, làm nóng kết nối trước khi trình duyệt cần tới.",
-                "cache": "Phần HTML đã dựng được lưu đệm ngay khi lưu. Thay đổi có hiệu lực ngay mà không cần xóa toàn bộ bộ nhớ đệm của trang.",
+                "pages_title": "",
                 "pages": "Mỗi mục có thể nhắm tới giao diện diễn đàn, trang quản trị, hoặc cả hai.",
+                "cache_title": "",
+                "cache": "Phần HTML đã dựng được lưu đệm ngay khi lưu. Thay đổi có hiệu lực ngay mà không cần xóa toàn bộ bộ nhớ đệm của trang.",
+                "intro": "Thêm các thẻ tùy chỉnh để chèn vào HTML của diễn đàn. Các mục được lưu đệm và phục vụ hiệu quả — không có truy vấn cơ sở dữ liệu nào khi tải trang.",
                 "location": "Các mục có thể được chèn vào phần head hoặc ở cuối phần body."
             },
             "table": {
                 "drag_handle": "Kéo để sắp xếp lại",
                 "description_label": "Mô tả",
                 "type_label": "Loại",
-                "location_label": "Vị trí",
                 "pages_label": "Trang",
                 "active_label": "Hoạt động",
                 "empty_text": "Không có mục nào",
                 "delete_button": "Xóa",
                 "edit_button": "Sửa",
                 "delete_confirm": "Bạn có chắc muốn xóa mục này không?",
+                "location_label": "Vị trí",
                 "header_label": "Header"
             },
             "modal": {

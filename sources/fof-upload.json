@@ -43,7 +43,7 @@
                 "local_cdn": "Optional. If you serve <code>assets/files</code> through a CDN, enter its base URL and uploaded file links will use it.\nLeave blank to serve files directly from your forum.\n",
                 "s3_provider": "Choosing your provider sets the endpoint format, addressing style and ACL support below. Pick \"Other S3-compatible\"\nif yours is not listed.\n",
                 "s3_endpoint": "The provider's S3 API URL — not your bucket's public URL. Amazon S3 does not need one.\n",
-                "s3_acl": "Applied to each uploaded object. Leave blank for the provider default (usually private).\nUse <code>public-read</code> if files must be readable directly from the bucket.\n",
+                "s3_acl": "Sent with each uploaded object. Leave blank to send none: the provider's or bucket's default applies (usually private).\nKeep it blank for Amazon S3 buckets with ACLs disabled, the default since April 2023.\nUse <code>public-read</code> if files must be readable directly from the bucket.\n",
                 "s3_acl_unsupported": "{provider} does not support ACLs. Control public access in the provider's own dashboard instead.\n",
                 "s3_path_style": "Puts the bucket in the URL path rather than the hostname. Required by MinIO and Cloudflare R2;\nset automatically when you choose a provider.\n",
                 "custom_s3_url": "The public base URL your files are served from — a CDN or custom domain in front of the bucket.\nLeave blank to use the provider's default URL. Must include <code>https://</code>.\n",
@@ -281,7 +281,8 @@
                 "no_upload_tmp_folder": "No tmp folder for uploading files.",
                 "cannot_write_to_disk": "Cannot write to disk.",
                 "upload_blocked_by_php_extension": "A php extension blocked the upload.",
-                "no_files_made_it_to_upload": "Please upload files no larger than {max} kb."
+                "no_files_made_it_to_upload": "Please upload files no larger than {max} kb.",
+                "storage_failed": "The file could not be saved to storage. Please try again, and contact an administrator if it keeps happening."
             }
         },
         "lib": {

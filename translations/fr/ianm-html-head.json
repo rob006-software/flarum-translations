@@ -2,24 +2,41 @@
     "ianm-html-head": {
         "admin": {
             "create_button": "Créer",
+            "tabs": {
+                "items": "",
+                "help": ""
+            },
+            "sections": {
+                "head": {
+                    "label": "",
+                    "description": ""
+                },
+                "foot": {
+                    "label": "",
+                    "description": ""
+                }
+            },
             "help": {
-                "intro": "Ajoutez des balises personnalisées à insérer dans le code HTML de votre forum. Les éléments sont mis en cache et fournis de manière efficace — aucune requête de base de données n'est effectuée lors du chargement de la page.",
+                "preconnect_title": "",
                 "preconnect": "Les balises de lien et de script pointant vers des sources externes, génèrent automatiquement des indications « preconnect » et « dns-prefetch », ce qui permet d'établir la connexion avant même que le navigateur n'en ait besoin.",
-                "cache": "Le code HTML généré est mis en cache lors l'enregistrement. Les modifications prennent effet immédiatement sans qu'il soit nécessaire de vider l'intégralité du cache du site.",
+                "pages_title": "",
                 "pages": "Chaque élément peut concerner le frontend du forum, le panneau d'administration, ou les deux.",
+                "cache_title": "",
+                "cache": "Le code HTML généré est mis en cache lors l'enregistrement. Les modifications prennent effet immédiatement sans qu'il soit nécessaire de vider l'intégralité du cache du site.",
+                "intro": "Ajoutez des balises personnalisées à insérer dans le code HTML de votre forum. Les éléments sont mis en cache et fournis de manière efficace — aucune requête de base de données n'est effectuée lors du chargement de la page.",
                 "location": "Les éléments peuvent être injectés dans la balise head ou avant la balise de fermeture body."
             },
             "table": {
                 "drag_handle": "Glisser pour réorganiser",
                 "description_label": "Description",
                 "type_label": "Type",
-                "location_label": "Emplacement",
                 "pages_label": "Pages",
                 "active_label": "Actif",
                 "empty_text": "Aucun élément pour le moment. Cliquez sur « Créer » pour ajouter votre premier élément principal.",
                 "delete_button": "Supprimer",
                 "edit_button": "Modifier",
                 "delete_confirm": "Êtes-vous sûr de vouloir supprimer cet élément ?",
+                "location_label": "Emplacement",
                 "header_label": "En-tête"
             },
             "modal": {

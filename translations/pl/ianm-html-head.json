@@ -2,24 +2,41 @@
     "ianm-html-head": {
         "admin": {
             "create_button": "Utwórz",
+            "tabs": {
+                "items": "",
+                "help": ""
+            },
+            "sections": {
+                "head": {
+                    "label": "",
+                    "description": ""
+                },
+                "foot": {
+                    "label": "",
+                    "description": ""
+                }
+            },
             "help": {
-                "intro": "Dodaj własne znaczniki, które zostaną wstawione do kodu HTML forum. Elementy są zapisywane w pamięci podręcznej i wydajnie serwowane – bez zapytań do bazy danych przy wczytywaniu strony.",
+                "preconnect_title": "",
                 "preconnect": "Dla znaczników link i script wskazujących na zewnętrzne domeny automatycznie generowane są wskazówki preconnect i dns-prefetch, które nawiązują połączenie, zanim przeglądarka będzie go potrzebować.",
-                "cache": "Wygenerowany kod HTML jest zapisywany w pamięci podręcznej podczas zapisywania. Zmiany działają od razu, bez czyszczenia całej pamięci podręcznej strony.",
+                "pages_title": "",
                 "pages": "Każdy element może dotyczyć forum, panelu administracyjnego lub obu.",
+                "cache_title": "",
+                "cache": "Wygenerowany kod HTML jest zapisywany w pamięci podręcznej podczas zapisywania. Zmiany działają od razu, bez czyszczenia całej pamięci podręcznej strony.",
+                "intro": "Dodaj własne znaczniki, które zostaną wstawione do kodu HTML forum. Elementy są zapisywane w pamięci podręcznej i wydajnie serwowane – bez zapytań do bazy danych przy wczytywaniu strony.",
                 "location": "Elementy mogą być wstawiane do sekcji head lub na końcu sekcji body."
             },
             "table": {
                 "drag_handle": "Przeciągnij, aby zmienić kolejność",
                 "description_label": "Opis",
                 "type_label": "Typ",
-                "location_label": "Lokalizacja",
                 "pages_label": "Strony",
                 "active_label": "Aktywny",
                 "empty_text": "Brak elementów. Kliknij „Utwórz”, aby dodać pierwszy element sekcji head.",
                 "delete_button": "Usuń",
                 "edit_button": "Edytuj",
                 "delete_confirm": "Czy na pewno chcesz usunąć ten element?",
+                "location_label": "Lokalizacja",
                 "header_label": "Element w <code>head</code>"
             },
             "modal": {

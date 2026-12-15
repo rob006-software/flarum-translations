@@ -2,24 +2,41 @@
     "ianm-html-head": {
         "admin": {
             "create_button": "创建",
+            "tabs": {
+                "items": "",
+                "help": ""
+            },
+            "sections": {
+                "head": {
+                    "label": "",
+                    "description": ""
+                },
+                "foot": {
+                    "label": "",
+                    "description": ""
+                }
+            },
             "help": {
-                "intro": "向论坛 HTML 中注入自定义标签。添加的条目会被缓存以优化加载速度，页面加载时无需查询数据库。",
+                "preconnect_title": "",
                 "preconnect": "指向外部源的 link 和 script 标签会自动生成 preconnect 和 dns-prefetch 提示，让浏览器提前建立连接。",
-                "cache": "HTML 会在保存时完成渲染并缓存。更改会立即生效，无需清除整站缓存。",
+                "pages_title": "",
                 "pages": "每个条目都可以应用于论坛前台、管理后台或两者。",
+                "cache_title": "",
+                "cache": "HTML 会在保存时完成渲染并缓存。更改会立即生效，无需清除整站缓存。",
+                "intro": "向论坛 HTML 中注入自定义标签。添加的条目会被缓存以优化加载速度，页面加载时无需查询数据库。",
                 "location": "条目可以注入到 head 中或 body 末尾。"
             },
             "table": {
                 "drag_handle": "拖动调整顺序",
                 "description_label": "描述",
                 "type_label": "类型",
-                "location_label": "注入位置",
                 "pages_label": "应用页面",
                 "active_label": "启用",
                 "empty_text": "暂无条目，请创建",
                 "delete_button": "删除",
                 "edit_button": "编辑",
                 "delete_confirm": "确定要删除此条目吗？",
+                "location_label": "注入位置",
                 "header_label": "头部"
             },
             "modal": {

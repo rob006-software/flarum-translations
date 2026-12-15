@@ -2,18 +2,32 @@
     "ianm-html-head": {
         "admin": {
             "create_button": "Oluştur",
+            "tabs": {
+                "items": "",
+                "help": ""
+            },
+            "sections": {
+                "head": {
+                    "label": "",
+                    "description": ""
+                },
+                "foot": {
+                    "label": "",
+                    "description": ""
+                }
+            },
             "help": {
-                "intro": "",
+                "preconnect_title": "",
                 "preconnect": "",
-                "cache": "",
+                "pages_title": "",
                 "pages": "",
-                "location": ""
+                "cache_title": "",
+                "cache": ""
             },
             "table": {
                 "drag_handle": "",
                 "description_label": "Açıklama",
                 "type_label": "",
-                "location_label": "",
                 "pages_label": "",
                 "active_label": "Aktif",
                 "empty_text": "Girdi yok",
