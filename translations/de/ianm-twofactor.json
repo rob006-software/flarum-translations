@@ -135,7 +135,7 @@
                 "security_key_removed": ""
             },
             "body": {
-                "status_changed": "Hallo {recipient_display_name},\n\nDie Zwei-Faktor-Authentifizierung für dein Konto auf {forum_url} wurde {type}.\n\nWenn du diese Änderung vorgenommen hast, sind keine weiteren Schritte notwendig. Solltest du diese Umstellung nicht autorisiert haben, kontaktiere bitte umgehend die Forum-Administratoren.\n",
+                "status_changed": "Die Zwei-Faktor-Authentifizierung für dein Konto auf {forum_url} wurde {type}.\n\nWenn du diese Änderung vorgenommen hast, sind keine weiteren Schritte notwendig. Solltest du diese Umstellung nicht autorisiert haben, kontaktiere bitte umgehend die Forum-Administratoren.\n",
                 "backup_codes_regenerated": "",
                 "security_key_added": "",
                 "security_key_removed": ""
@@ -180,7 +180,7 @@
         "lib": {
             "data": {
                 "twofactordata": {
-                    "export_description": "Exportiert 2FA-Status und verschlüsselte Backup-Codes.",
+                    "export_description": "Exportiert 2FA-Status und die Namen der Sicherheitsschlüssel.",
                     "delete_description": "Löscht alle mit 2FA verbundenen Daten."
                 }
             }
