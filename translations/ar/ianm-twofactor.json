@@ -58,6 +58,14 @@
                 "confirm_disable_2fa_title": "تأكيد تعطيل المصادقة الثنائية",
                 "confirm_disable_2fa_text": "هل أنت متأكد أنك تريد تعطيل المصادقة الثنائية؟",
                 "confirm_disable_2fa_text_other_user": "هل أنت متأكد من رغبتك في تعطيل المصادقة الثنائية لحساب {username}؟ سيؤدي هذا إلى إزالة جميع رموز النسخ الاحتياطية وتعطيل المصادقة الثنائية لحسابه.",
+                "test_code_heading": "",
+                "test_code_title": "",
+                "test_code_description": "",
+                "test_code_button": "",
+                "test_code_message": "",
+                "test_code_passed": "",
+                "test_code_incomplete": "",
+                "test_code_failed": "",
                 "change_device_heading": "تغيير جهاز المصادقة",
                 "change_device_title": "تغيير الجهاز",
                 "change_device_description": "نقل المصادقة الثنائية إلى جهاز جديد",
@@ -69,6 +77,10 @@
                 "verify_new_device_message": "الآن أدخل الرمز من جهازك الجديد لإكمال التغيير.",
                 "enter_new_token": "أدخل الرمز من الجهاز الجديد",
                 "new_backup_codes": "رموز النسخ الاحتياطي الجديدة الخاصة بك",
+                "regenerate_backup_codes_heading": "",
+                "regenerate_backup_codes_message": "",
+                "regenerate_backup_codes_button": "",
+                "regenerate_backup_codes_invalid_token": "",
                 "device_changed_confirmation": "لقد تم تغيير جهاز المصادقة الخاص بك بنجاح.",
                 "continue_button": "استمرار",
                 "cannot_disable": "لا يمكنك تعطيل المصادقة الثنائية وفقًا للإعدادات الحالية.",
@@ -79,30 +91,68 @@
                 "scan_qr_instruction": "قم بمسح رمز الاستجابة السريعة (QR) أعلاه باستخدام تطبيق المصادقة الخاص بك، ثم أدخل الرمز المقدم لتمكين المصادقة الثنائية.",
                 "manual_entry_instruction": "أدخل الرمز المقدم في تطبيق المصادقة الخاص بك، ثم أدخل الرمز الذي تم إنشاؤه لتمكين المصادقة الثنائية."
             },
+            "security_keys": {
+                "heading": "",
+                "help": "",
+                "none": "",
+                "unsupported": "",
+                "add_button": "",
+                "remove_button": "",
+                "added_on": "",
+                "last_used": "",
+                "never_used": "",
+                "add_modal_title": "",
+                "name_label": "",
+                "name_placeholder": "",
+                "current_token_label": "",
+                "add_submit": "",
+                "added_confirmation": "",
+                "removed_confirmation": "",
+                "confirm_remove": "",
+                "use_key_button": "",
+                "cancelled": "",
+                "two_factor_required": "",
+                "too_many": "",
+                "name_invalid": "",
+                "invalid_credential": "",
+                "already_registered": "",
+                "no_keys": ""
+            },
             "log_in": {
                 "two_factor_placeholder": "رمز المصادقة، على سبيل المثال، 123456",
                 "two_factor_required_message": "يجب أن يكون لديك رمز مصادقة ثنائية صالح للمتابعة.",
-                "two_factor_incorrect_message": ""
+                "two_factor_incorrect_message": "",
+                "two_factor_restart_message": ""
             }
         },
         "email": {
             "subject": {
-                "status_changed": "المصادقة الثنائية {type} لحسابك"
+                "status_changed": "المصادقة الثنائية {type} لحسابك",
+                "backup_codes_regenerated": "",
+                "security_key_added": "",
+                "security_key_removed": ""
             },
             "body": {
-                "status_changed": "مرحباً {recipient_display_name}،\n\nتم تفعيل المصادقة الثنائية {type} لحسابك على {forum_url}.\n\nإذا كنتَ قد بدأتَ هذا الإجراء، فلا داعي لاتخاذ أي خطوات أخرى. إذا لم تُصرّح بهذا التغيير، يُرجى التواصل مع إدارة المنتدى فوراً."
+                "status_changed": "مرحباً {recipient_display_name}،\n\nتم تفعيل المصادقة الثنائية {type} لحسابك على {forum_url}.\n\nإذا كنتَ قد بدأتَ هذا الإجراء، فلا داعي لاتخاذ أي خطوات أخرى. إذا لم تُصرّح بهذا التغيير، يُرجى التواصل مع إدارة المنتدى فوراً.",
+                "backup_codes_regenerated": "",
+                "security_key_added": "",
+                "security_key_removed": ""
             },
             "status_type": {
                 "enabled": "ممكن",
                 "disabled": "معطل",
-                "device_changed": ""
+                "device_changed": "",
+                "security_key_added": "",
+                "security_key_removed": ""
             }
         },
         "views": {
             "log_in": {
                 "two_factor_token_placeholder": "",
                 "two_factor_required_message": "",
-                "two_factor_incorrect_message": ""
+                "two_factor_incorrect_message": "",
+                "use_security_key_button": "",
+                "security_key_failed": ""
             },
             "reset_password": {
                 "two_factor_token_label": "رمز المصادقة الثنائية"
@@ -141,7 +191,10 @@
                     "two_factor_enabled": "",
                     "two_factor_disabled": "",
                     "two_factor_device_changed": "",
-                    "two_factor_backup_code_used": ""
+                    "two_factor_backup_codes_regenerated": "",
+                    "two_factor_backup_code_used": "",
+                    "two_factor_security_key_added": "",
+                    "two_factor_security_key_removed": ""
                 },
                 "group": {
                     "two_factor_required": "",

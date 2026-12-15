@@ -60,6 +60,14 @@
                 "confirm_disable_2fa_title": "Xác nhận tắt xác thực hai yếu tố",
                 "confirm_disable_2fa_text": "Bạn có chắc chắn muốn tắt xác thực hai yếu tố không?",
                 "confirm_disable_2fa_text_other_user": "Bạn có chắc chắn muốn tắt xác thực hai yếu tố cho {username} không? Hành động này sẽ xóa tất cả mã sao lưu và tắt 2FA cho tài khoản của họ.",
+                "test_code_heading": "",
+                "test_code_title": "",
+                "test_code_description": "",
+                "test_code_button": "",
+                "test_code_message": "",
+                "test_code_passed": "",
+                "test_code_incomplete": "",
+                "test_code_failed": "",
                 "change_device_heading": "Thay đổi thiết bị xác thực",
                 "change_device_title": "Thay đổi thiết bị",
                 "change_device_description": "Chuyển 2FA sang thiết bị mới",
@@ -71,6 +79,10 @@
                 "verify_new_device_message": "Bây giờ hãy nhập mã token từ thiết bị mới của bạn để hoàn tất việc thay đổi.",
                 "enter_new_token": "Nhập mã token từ thiết bị mới",
                 "new_backup_codes": "Mã sao lưu mới của bạn",
+                "regenerate_backup_codes_heading": "",
+                "regenerate_backup_codes_message": "",
+                "regenerate_backup_codes_button": "",
+                "regenerate_backup_codes_invalid_token": "",
                 "device_changed_confirmation": "Thiết bị xác thực của bạn đã được thay đổi thành công.",
                 "continue_button": "Tiếp tục",
                 "cannot_disable": "Theo cấu hình hiện tại, bạn không thể tắt xác thực hai yếu tố.",
@@ -81,30 +93,68 @@
                 "scan_qr_instruction": "Quét mã QR ở trên bằng ứng dụng xác thực của bạn, sau đó nhập mã token được cung cấp để bật xác thực hai yếu tố.",
                 "manual_entry_instruction": "Nhập mã được cung cấp vào ứng dụng xác thực của bạn, sau đó nhập mã token được tạo để bật xác thực hai yếu tố."
             },
+            "security_keys": {
+                "heading": "",
+                "help": "",
+                "none": "",
+                "unsupported": "",
+                "add_button": "",
+                "remove_button": "",
+                "added_on": "",
+                "last_used": "",
+                "never_used": "",
+                "add_modal_title": "",
+                "name_label": "",
+                "name_placeholder": "",
+                "current_token_label": "",
+                "add_submit": "",
+                "added_confirmation": "",
+                "removed_confirmation": "",
+                "confirm_remove": "",
+                "use_key_button": "",
+                "cancelled": "",
+                "two_factor_required": "",
+                "too_many": "",
+                "name_invalid": "",
+                "invalid_credential": "",
+                "already_registered": "",
+                "no_keys": ""
+            },
             "log_in": {
                 "two_factor_placeholder": "Mã token 2FA, ví dụ: 123456",
                 "two_factor_required_message": "Bạn cần nhập một mã token 2FA hợp lệ để tiếp tục.",
-                "two_factor_incorrect_message": ""
+                "two_factor_incorrect_message": "",
+                "two_factor_restart_message": ""
             }
         },
         "email": {
             "subject": {
-                "status_changed": "Xác thực hai yếu tố {type} cho tài khoản của bạn"
+                "status_changed": "Xác thực hai yếu tố {type} cho tài khoản của bạn",
+                "backup_codes_regenerated": "",
+                "security_key_added": "",
+                "security_key_removed": ""
             },
             "body": {
-                "status_changed": "Xin chào {recipient_display_name},\n\nXác thực hai yếu tố đã được {type} cho tài khoản của bạn trên {forum_url}.\n\nNếu bạn là người thực hiện hành động này, bạn không cần làm gì thêm. Nếu bạn không cho phép thay đổi này, vui lòng liên hệ ngay với quản trị viên diễn đàn.\n"
+                "status_changed": "Xin chào {recipient_display_name},\n\nXác thực hai yếu tố đã được {type} cho tài khoản của bạn trên {forum_url}.\n\nNếu bạn là người thực hiện hành động này, bạn không cần làm gì thêm. Nếu bạn không cho phép thay đổi này, vui lòng liên hệ ngay với quản trị viên diễn đàn.\n",
+                "backup_codes_regenerated": "",
+                "security_key_added": "",
+                "security_key_removed": ""
             },
             "status_type": {
                 "enabled": "đã bật",
                 "disabled": "đã tắt",
-                "device_changed": "đã đổi thiết bị"
+                "device_changed": "đã đổi thiết bị",
+                "security_key_added": "",
+                "security_key_removed": ""
             }
         },
         "views": {
             "log_in": {
                 "two_factor_token_placeholder": "",
                 "two_factor_required_message": "",
-                "two_factor_incorrect_message": ""
+                "two_factor_incorrect_message": "",
+                "use_security_key_button": "",
+                "security_key_failed": ""
             },
             "reset_password": {
                 "two_factor_token_label": "Mã token 2FA"
@@ -143,7 +193,10 @@
                     "two_factor_enabled": "",
                     "two_factor_disabled": "",
                     "two_factor_device_changed": "",
-                    "two_factor_backup_code_used": ""
+                    "two_factor_backup_codes_regenerated": "",
+                    "two_factor_backup_code_used": "",
+                    "two_factor_security_key_added": "",
+                    "two_factor_security_key_removed": ""
                 },
                 "group": {
                     "two_factor_required": "",

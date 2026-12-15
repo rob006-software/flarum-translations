@@ -60,6 +60,14 @@
                 "confirm_disable_2fa_title": "Bestätige das Deaktivieren der Zwei-Faktor-Authentifizierung",
                 "confirm_disable_2fa_text": "Bist du sicher, dass du die Zwei-Faktor-Authentifizierung deaktivieren möchtest?",
                 "confirm_disable_2fa_text_other_user": "Bist du sicher, dass du die Zwei-Faktor-Authentifizierung für {username} deaktivieren möchtest? Das entfernt alle Backup-Codes und deaktiviert die 2FA für sein Konto.",
+                "test_code_heading": "",
+                "test_code_title": "",
+                "test_code_description": "",
+                "test_code_button": "",
+                "test_code_message": "",
+                "test_code_passed": "",
+                "test_code_incomplete": "",
+                "test_code_failed": "",
                 "change_device_heading": "Authentifizierungsgerät wechseln",
                 "change_device_title": "Gerät wechseln",
                 "change_device_description": "2FA auf ein neues Gerät umziehen",
@@ -71,6 +79,10 @@
                 "verify_new_device_message": "Gib jetzt einen Token von deinem neuen Gerät ein, um den Wechsel abzuschließen.",
                 "enter_new_token": "Token des neuen Geräts eingeben",
                 "new_backup_codes": "Deine neuen Backup-Codes",
+                "regenerate_backup_codes_heading": "",
+                "regenerate_backup_codes_message": "",
+                "regenerate_backup_codes_button": "",
+                "regenerate_backup_codes_invalid_token": "",
                 "device_changed_confirmation": "Dein Authentifizierungsgerät wurde erfolgreich gewechselt.",
                 "continue_button": "Fortsetzen",
                 "cannot_disable": "Die aktuelle Konfiguration sieht vor, dass du die Zwei-Faktor-Authentifizierung nicht deaktivieren kannst.",
@@ -81,30 +93,68 @@
                 "scan_qr_instruction": "Scanne den obigen QR-Code mit deiner Authentifizierungs-App und gib dann den generierten Sicherheitsschlüssel ein, um die Zwei-Faktor-Authentifizierung zu aktivieren.",
                 "manual_entry_instruction": "Gib den bereitgestellten Code in deiner Authentifizierungs-App ein und gib dann den dort generierten Sicherheitsschlüssel ein, um die Zwei-Faktor-Authentifizierung zu aktivieren."
             },
+            "security_keys": {
+                "heading": "",
+                "help": "",
+                "none": "",
+                "unsupported": "",
+                "add_button": "",
+                "remove_button": "",
+                "added_on": "",
+                "last_used": "",
+                "never_used": "",
+                "add_modal_title": "",
+                "name_label": "",
+                "name_placeholder": "",
+                "current_token_label": "",
+                "add_submit": "",
+                "added_confirmation": "",
+                "removed_confirmation": "",
+                "confirm_remove": "",
+                "use_key_button": "",
+                "cancelled": "",
+                "two_factor_required": "",
+                "too_many": "",
+                "name_invalid": "",
+                "invalid_credential": "",
+                "already_registered": "",
+                "no_keys": ""
+            },
             "log_in": {
                 "two_factor_placeholder": "2FA-Sicherheitsschlüssel, z.B. 123456",
                 "two_factor_required_message": "Ein gültiger 2FA Sicherheitsschlüssel wird benötigt um fortzufahren.",
-                "two_factor_incorrect_message": "Der 2FA-Token ist falsch. Bitte versuche es erneut."
+                "two_factor_incorrect_message": "Der 2FA-Token ist falsch. Bitte versuche es erneut.",
+                "two_factor_restart_message": ""
             }
         },
         "email": {
             "subject": {
-                "status_changed": "Zwei-Faktor-Authentifizierung für dein Konto {type}"
+                "status_changed": "Zwei-Faktor-Authentifizierung für dein Konto {type}",
+                "backup_codes_regenerated": "",
+                "security_key_added": "",
+                "security_key_removed": ""
             },
             "body": {
-                "status_changed": "Hallo {recipient_display_name},\n\nDie Zwei-Faktor-Authentifizierung für dein Konto auf {forum_url} wurde {type}.\n\nWenn du diese Änderung vorgenommen hast, sind keine weiteren Schritte notwendig. Solltest du diese Umstellung nicht autorisiert haben, kontaktiere bitte umgehend die Forum-Administratoren.\n"
+                "status_changed": "Hallo {recipient_display_name},\n\nDie Zwei-Faktor-Authentifizierung für dein Konto auf {forum_url} wurde {type}.\n\nWenn du diese Änderung vorgenommen hast, sind keine weiteren Schritte notwendig. Solltest du diese Umstellung nicht autorisiert haben, kontaktiere bitte umgehend die Forum-Administratoren.\n",
+                "backup_codes_regenerated": "",
+                "security_key_added": "",
+                "security_key_removed": ""
             },
             "status_type": {
                 "enabled": "aktiviert",
                 "disabled": "deaktiviert",
-                "device_changed": "Gerät geändert"
+                "device_changed": "Gerät geändert",
+                "security_key_added": "",
+                "security_key_removed": ""
             }
         },
         "views": {
             "log_in": {
                 "two_factor_token_placeholder": "2FA-Token (wenn für dein Konto aktiviert)",
                 "two_factor_required_message": "Für dieses Konto ist die Zwei-Faktor-Authentifizierung aktiviert. Gib das Token aus deiner Authentifizierungs-App oder einen Sicherungscode ein.",
-                "two_factor_incorrect_message": "Der 2FA-Token ist falsch. Bitte versuche es erneut."
+                "two_factor_incorrect_message": "Der 2FA-Token ist falsch. Bitte versuche es erneut.",
+                "use_security_key_button": "",
+                "security_key_failed": ""
             },
             "reset_password": {
                 "two_factor_token_label": "2FA Sicherheitsschlüssel"
@@ -143,7 +193,10 @@
                     "two_factor_enabled": "Zwei-Faktor-Authentifizierung für {username} aktiviert",
                     "two_factor_disabled": "Zwei-Faktor-Authentifizierung für {username} deaktiviert",
                     "two_factor_device_changed": "Gerät zur Zwei-Faktor-Authentifizierung für {username} geändert",
-                    "two_factor_backup_code_used": "Zwei-Faktor-Sicherungscode für {username} verwendet ({remaining} verbleibend)"
+                    "two_factor_backup_codes_regenerated": "",
+                    "two_factor_backup_code_used": "Zwei-Faktor-Sicherungscode für {username} verwendet ({remaining} verbleibend)",
+                    "two_factor_security_key_added": "",
+                    "two_factor_security_key_removed": ""
                 },
                 "group": {
                     "two_factor_required": "Zwei-Faktor-Authentifizierung für Gruppe {name} erforderlich",

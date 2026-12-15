@@ -60,6 +60,14 @@
                 "confirm_disable_2fa_title": "Confirmar la desactivación de la Autenticación de Dos Factores",
                 "confirm_disable_2fa_text": "¿Estás seguro de querer desactivar la Autenticación de Dos Factores?",
                 "confirm_disable_2fa_text_other_user": "¿Estás seguro de que deseas desactivar la Autenticación de Dos Factores para {username}? Esto eliminará todos los códigos de respaldo y desactivará la 2FA para su cuenta.",
+                "test_code_heading": "",
+                "test_code_title": "",
+                "test_code_description": "",
+                "test_code_button": "",
+                "test_code_message": "",
+                "test_code_passed": "",
+                "test_code_incomplete": "",
+                "test_code_failed": "",
                 "change_device_heading": "Cambiar dispositivo de autenticación",
                 "change_device_title": "Cambiar dispositivo",
                 "change_device_description": "Mover la 2FA a un nuevo dispositivo",
@@ -71,6 +79,10 @@
                 "verify_new_device_message": "Ahora introduce un token de tu nuevo dispositivo para completar el cambio.",
                 "enter_new_token": "Introduce el token del nuevo dispositivo",
                 "new_backup_codes": "Tus nuevos códigos de respaldo",
+                "regenerate_backup_codes_heading": "",
+                "regenerate_backup_codes_message": "",
+                "regenerate_backup_codes_button": "",
+                "regenerate_backup_codes_invalid_token": "",
                 "device_changed_confirmation": "Tu dispositivo de autenticación ha sido cambiado exitosamente.",
                 "continue_button": "Continuar",
                 "cannot_disable": "La configuración actual impide que puedas deshabilitar la Autenticación de Dos Factores.",
@@ -81,30 +93,68 @@
                 "scan_qr_instruction": "Escanea el código QR de arriba con su aplicación de autenticación, luego ingresa el token proporcionado para habilitar la Autenticación de Dos Factores.",
                 "manual_entry_instruction": "Ingresa el código proporcionado en su aplicación de autenticación, luego ingresa el token generado para habilitar la Autenticación de Dos Factores."
             },
+            "security_keys": {
+                "heading": "",
+                "help": "",
+                "none": "",
+                "unsupported": "",
+                "add_button": "",
+                "remove_button": "",
+                "added_on": "",
+                "last_used": "",
+                "never_used": "",
+                "add_modal_title": "",
+                "name_label": "",
+                "name_placeholder": "",
+                "current_token_label": "",
+                "add_submit": "",
+                "added_confirmation": "",
+                "removed_confirmation": "",
+                "confirm_remove": "",
+                "use_key_button": "",
+                "cancelled": "",
+                "two_factor_required": "",
+                "too_many": "",
+                "name_invalid": "",
+                "invalid_credential": "",
+                "already_registered": "",
+                "no_keys": ""
+            },
             "log_in": {
                 "two_factor_placeholder": "Token 2FA, por ejemplo, 123456",
                 "two_factor_required_message": "Se requiere un token 2FA válido para continuar.",
-                "two_factor_incorrect_message": ""
+                "two_factor_incorrect_message": "",
+                "two_factor_restart_message": ""
             }
         },
         "email": {
             "subject": {
-                "status_changed": "Autenticación de Dos Factores {type} para tu cuenta"
+                "status_changed": "Autenticación de Dos Factores {type} para tu cuenta",
+                "backup_codes_regenerated": "",
+                "security_key_added": "",
+                "security_key_removed": ""
             },
             "body": {
-                "status_changed": "Hola {recipient_display_name},\n\nSe ha {type} la Autenticación de Dos Factores en tu cuenta de {forum_url}.\n\nSi iniciaste esta acción, no es necesario realizar más pasos. Si no autorizaste este cambio, comunícate con los administradores del foro de inmediato.\n"
+                "status_changed": "Hola {recipient_display_name},\n\nSe ha {type} la Autenticación de Dos Factores en tu cuenta de {forum_url}.\n\nSi iniciaste esta acción, no es necesario realizar más pasos. Si no autorizaste este cambio, comunícate con los administradores del foro de inmediato.\n",
+                "backup_codes_regenerated": "",
+                "security_key_added": "",
+                "security_key_removed": ""
             },
             "status_type": {
                 "enabled": "activado",
                 "disabled": "desactivado",
-                "device_changed": "dispositivo cambiado"
+                "device_changed": "dispositivo cambiado",
+                "security_key_added": "",
+                "security_key_removed": ""
             }
         },
         "views": {
             "log_in": {
                 "two_factor_token_placeholder": "",
                 "two_factor_required_message": "",
-                "two_factor_incorrect_message": ""
+                "two_factor_incorrect_message": "",
+                "use_security_key_button": "",
+                "security_key_failed": ""
             },
             "reset_password": {
                 "two_factor_token_label": "Token 2FA"
@@ -143,7 +193,10 @@
                     "two_factor_enabled": "",
                     "two_factor_disabled": "",
                     "two_factor_device_changed": "",
-                    "two_factor_backup_code_used": ""
+                    "two_factor_backup_codes_regenerated": "",
+                    "two_factor_backup_code_used": "",
+                    "two_factor_security_key_added": "",
+                    "two_factor_security_key_removed": ""
                 },
                 "group": {
                     "two_factor_required": "",

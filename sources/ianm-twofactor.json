@@ -58,6 +58,14 @@
                 "confirm_disable_2fa_title": "Confirm Disabling Two-Factor Authentication",
                 "confirm_disable_2fa_text": "Are you sure you want to disable Two-Factor Authentication?",
                 "confirm_disable_2fa_text_other_user": "Are you sure you want to disable Two-Factor Authentication for {username}? This will remove all backup codes and disable 2FA for their account.",
+                "test_code_heading": "Test Your Authentication App",
+                "test_code_title": "Test Code",
+                "test_code_description": "Check your app's codes are accepted",
+                "test_code_button": "Test Code",
+                "test_code_message": "Enter a token from your authentication app to check that it works. Backup codes can't be tested here.",
+                "test_code_passed": "That token is correct. Your authentication app is working.",
+                "test_code_incomplete": "Enter the 6-digit token shown in your authentication app.",
+                "test_code_failed": "That token was not accepted. Check that your device's clock is set automatically, and that you are using the entry for this forum.",
                 "change_device_heading": "Change Authentication Device",
                 "change_device_title": "Change Device",
                 "change_device_description": "Move 2FA to a new device",
@@ -69,6 +77,10 @@
                 "verify_new_device_message": "Now enter a token from your new device to complete the change.",
                 "enter_new_token": "Enter token from new device",
                 "new_backup_codes": "Your New Backup Codes",
+                "regenerate_backup_codes_heading": "Regenerate Backup Codes",
+                "regenerate_backup_codes_message": "Enter a token from your authentication app to get a new set of backup codes. Your current backup codes will stop working.",
+                "regenerate_backup_codes_button": "Regenerate Codes",
+                "regenerate_backup_codes_invalid_token": "The token is incorrect. Enter a token from your authentication app; backup codes can't be used here.",
                 "device_changed_confirmation": "Your authentication device has been successfully changed.",
                 "continue_button": "Continue",
                 "cannot_disable": "The current configuration dictates that you cannot disable Two-Factor Authentication.",
@@ -79,30 +91,68 @@
                 "scan_qr_instruction": "Scan the QR code above with your authentication app, then enter the provided token to enable Two-Factor Authentication.",
                 "manual_entry_instruction": "Enter the provided code into your authentication app, then enter the generated token to enable Two-Factor Authentication."
             },
+            "security_keys": {
+                "heading": "Security Keys",
+                "help": "Use a hardware security key or a passkey instead of a code from your app. Your app and backup codes keep working, so keep them in case you lose your key.",
+                "none": "No security keys have been added yet.",
+                "unsupported": "This browser can't use security keys.",
+                "add_button": "Add Security Key",
+                "remove_button": "Remove",
+                "added_on": "Added {date}",
+                "last_used": "Last used {date}",
+                "never_used": "Never used",
+                "add_modal_title": "Add a Security Key",
+                "name_label": "Name",
+                "name_placeholder": "e.g. YubiKey on my keychain",
+                "current_token_label": "Token from your authentication app",
+                "add_submit": "Continue to your security key",
+                "added_confirmation": "Your security key has been added.",
+                "removed_confirmation": "Your security key has been removed.",
+                "confirm_remove": "Remove the security key \"{name}\"? You can still sign in with your authentication app.",
+                "use_key_button": "Use a security key",
+                "cancelled": "The security key wasn't used. Please try again.",
+                "two_factor_required": "Turn on 2FA with an authentication app before adding a security key.",
+                "too_many": "You can't add more than {count} security keys.",
+                "name_invalid": "Give the key a name of up to 50 characters.",
+                "invalid_credential": "The security key couldn't be added. Please try again.",
+                "already_registered": "This security key has already been added.",
+                "no_keys": "Your account has no security keys any more. Please use a code from your authentication app."
+            },
             "log_in": {
                 "two_factor_placeholder": "2FA Token, e.g., 123456",
                 "two_factor_required_message": "A valid 2FA token is required to continue.",
-                "two_factor_incorrect_message": "The 2FA token is incorrect. Please try again."
+                "two_factor_incorrect_message": "The 2FA token is incorrect. Please try again.",
+                "two_factor_restart_message": "Please log in again to continue."
             }
         },
         "email": {
             "subject": {
-                "status_changed": "Two-Factor Authentication {type} for your account"
+                "status_changed": "Two-Factor Authentication {type} for your account",
+                "backup_codes_regenerated": "New Two-Factor Authentication backup codes for your account",
+                "security_key_added": "A security key was added to your account",
+                "security_key_removed": "A security key was removed from your account"
             },
             "body": {
-                "status_changed": "Hello {recipient_display_name},\n\nTwo-Factor Authentication has been {type} for your account on {forum_url}.\n\nIf you initiated this action, no further steps are necessary. If you did not authorize this change, please contact the forum administrators immediately.\n"
+                "status_changed": "Two-Factor Authentication has been {type} for your account on {forum_url}.\n\nIf you initiated this action, no further steps are necessary. If you did not authorize this change, please contact the forum administrators immediately.\n",
+                "backup_codes_regenerated": "New Two-Factor Authentication backup codes have been generated for your account on {forum_url}. Your previous backup codes no longer work.\n\nIf you initiated this action, no further steps are necessary. If you did not authorize this change, please contact the forum administrators immediately.\n",
+                "security_key_added": "The security key \"{key_name}\" was added to your account on {forum_url}. It can now be used instead of a code from your authentication app.\n\nIf you added this key, no further steps are necessary. If you did not, please contact the forum administrators immediately.\n",
+                "security_key_removed": "The security key \"{key_name}\" was removed from your account on {forum_url}.\n\nIf you removed this key, no further steps are necessary. If you did not, please contact the forum administrators immediately.\n"
             },
             "status_type": {
                 "enabled": "enabled",
                 "disabled": "disabled",
-                "device_changed": "device changed"
+                "device_changed": "device changed",
+                "security_key_added": "security key added",
+                "security_key_removed": "security key removed"
             }
         },
         "views": {
             "log_in": {
                 "two_factor_token_placeholder": "2FA token (if enabled on your account)",
                 "two_factor_required_message": "Two-factor authentication is enabled on this account. Enter the token from your authenticator app, or a backup code.",
-                "two_factor_incorrect_message": "The 2FA token is incorrect. Please try again."
+                "two_factor_incorrect_message": "The 2FA token is incorrect. Please try again.",
+                "use_security_key_button": "Use a security key",
+                "security_key_failed": "The security key wasn't used. Please try again."
             },
             "reset_password": {
                 "two_factor_token_label": "2FA Token"
@@ -128,7 +178,7 @@
         "lib": {
             "data": {
                 "twofactordata": {
-                    "export_description": "Exports 2FA status and encrypted backup codes.",
+                    "export_description": "Exports 2FA status and the names of security keys.",
                     "delete_description": "Deletes all data related to 2FA."
                 }
             }
@@ -141,7 +191,10 @@
                     "two_factor_enabled": "Enabled two-factor authentication for {username}",
                     "two_factor_disabled": "Disabled two-factor authentication for {username}",
                     "two_factor_device_changed": "Changed the two-factor authentication device for {username}",
-                    "two_factor_backup_code_used": "Used a two-factor backup code for {username} ({remaining} remaining)"
+                    "two_factor_backup_codes_regenerated": "Regenerated the two-factor backup codes for {username}",
+                    "two_factor_backup_code_used": "Used a two-factor backup code for {username} ({remaining} remaining)",
+                    "two_factor_security_key_added": "Added the security key \"{name}\" for {username}",
+                    "two_factor_security_key_removed": "Removed the security key \"{name}\" for {username}"
                 },
                 "group": {
                     "two_factor_required": "Required two-factor authentication for group {name}",

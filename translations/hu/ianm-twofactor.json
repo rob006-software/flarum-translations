@@ -60,6 +60,14 @@
                 "confirm_disable_2fa_title": "Kétlépcsős hitelesítés kikapcsolásának megerősítése",
                 "confirm_disable_2fa_text": "Biztos, hogy kikapcsolja a kétlépcsős hitelesítést?",
                 "confirm_disable_2fa_text_other_user": "Biztos, hogy kikapcsolja a kétlépcsős hitelesítést {username} számára? Ez eltávolítja a biztonsági kódokat, és kikapcsolja a 2FA-t a fiókjához.",
+                "test_code_heading": "",
+                "test_code_title": "",
+                "test_code_description": "",
+                "test_code_button": "",
+                "test_code_message": "",
+                "test_code_passed": "",
+                "test_code_incomplete": "",
+                "test_code_failed": "",
                 "change_device_heading": "Hitelesítési eszköz módosítása",
                 "change_device_title": "Eszköz módosítása",
                 "change_device_description": "2FA áthelyezése új eszközre",
@@ -71,6 +79,10 @@
                 "verify_new_device_message": "Most adjon meg egy tokent az új eszközéről, hogy befejezze a módosítást.",
                 "enter_new_token": "Adjon meg egy tokent az új eszközéről",
                 "new_backup_codes": "Új tartalék biztonsági kódok",
+                "regenerate_backup_codes_heading": "",
+                "regenerate_backup_codes_message": "",
+                "regenerate_backup_codes_button": "",
+                "regenerate_backup_codes_invalid_token": "",
                 "device_changed_confirmation": "A hitelesítési eszköze sikeresen megváltozott.",
                 "continue_button": "Folytatás",
                 "cannot_disable": "A jelenlegi konfiguráció azt diktálja, hogy nem kapcsolhatja ki a kétlépcsős hitelesítést.",
@@ -81,30 +93,68 @@
                 "scan_qr_instruction": "Olvassa le a fenti QR-kódot a hitelesítő alkalmazásával, majd adja meg a kapott tokent a kétlépcsős hitelesítés bekapcsolásához.",
                 "manual_entry_instruction": "Írja be a kapott kódot a hitelesítő alkalmazásában, majd adja meg a kapott tokent a kétlépcsős hitelesítés bekapcsolásához."
             },
+            "security_keys": {
+                "heading": "",
+                "help": "",
+                "none": "",
+                "unsupported": "",
+                "add_button": "",
+                "remove_button": "",
+                "added_on": "",
+                "last_used": "",
+                "never_used": "",
+                "add_modal_title": "",
+                "name_label": "",
+                "name_placeholder": "",
+                "current_token_label": "",
+                "add_submit": "",
+                "added_confirmation": "",
+                "removed_confirmation": "",
+                "confirm_remove": "",
+                "use_key_button": "",
+                "cancelled": "",
+                "two_factor_required": "",
+                "too_many": "",
+                "name_invalid": "",
+                "invalid_credential": "",
+                "already_registered": "",
+                "no_keys": ""
+            },
             "log_in": {
                 "two_factor_placeholder": "2FA token, például 123456",
                 "two_factor_required_message": "A folytatáshoz érvényes 2FA token szükséges.",
-                "two_factor_incorrect_message": "A 2FA token érvénytelen. Próbálja újra."
+                "two_factor_incorrect_message": "A 2FA token érvénytelen. Próbálja újra.",
+                "two_factor_restart_message": ""
             }
         },
         "email": {
             "subject": {
-                "status_changed": "A fiókja kétlépcsős hitelesítése {type}"
+                "status_changed": "A fiókja kétlépcsős hitelesítése {type}",
+                "backup_codes_regenerated": "",
+                "security_key_added": "",
+                "security_key_removed": ""
             },
             "body": {
-                "status_changed": "Kedves {recipient_display_name}!\n\nA kétlépcsős hitelesítés {type} a fiókjához: {forum_url}.\n\nHa ezt kérte, akkor nincs további teendője. Ha nem járult hozzá ehhez a változáshoz, akkor azonnal lépjen kapcsolatba a fórum adminisztrátoraival.\n"
+                "status_changed": "Kedves {recipient_display_name}!\n\nA kétlépcsős hitelesítés {type} a fiókjához: {forum_url}.\n\nHa ezt kérte, akkor nincs további teendője. Ha nem járult hozzá ehhez a változáshoz, akkor azonnal lépjen kapcsolatba a fórum adminisztrátoraival.\n",
+                "backup_codes_regenerated": "",
+                "security_key_added": "",
+                "security_key_removed": ""
             },
             "status_type": {
                 "enabled": "be lett kapcsolva",
                 "disabled": "ki lett kapcsolva",
-                "device_changed": "az eszköz megváltozott"
+                "device_changed": "az eszköz megváltozott",
+                "security_key_added": "",
+                "security_key_removed": ""
             }
         },
         "views": {
             "log_in": {
                 "two_factor_token_placeholder": "2FA token (ha be van kapcsolva a fióknál)",
                 "two_factor_required_message": "A kétlépcsős hitelesítés be van kapcsolva ennél a fióknál. Adja meg a hitelesítő alkalmazásból származó kódot vagy egy tartalék kódot.",
-                "two_factor_incorrect_message": "A 2FA token helytelen. Próbálja újra."
+                "two_factor_incorrect_message": "A 2FA token helytelen. Próbálja újra.",
+                "use_security_key_button": "",
+                "security_key_failed": ""
             },
             "reset_password": {
                 "two_factor_token_label": "2FA token"
@@ -143,7 +193,10 @@
                     "two_factor_enabled": "A kétlépcsős hitelesítés bekapcsolva {username} számára",
                     "two_factor_disabled": "A kétlépcsős hitelesítés kikapcsolva {username} számára",
                     "two_factor_device_changed": "{username} kétlépcsős hitelesítési eszköze megváltoztatva",
-                    "two_factor_backup_code_used": "{username} felhasznált egy tartalék kétlépcsős kódot ({remaining} maradt)"
+                    "two_factor_backup_codes_regenerated": "",
+                    "two_factor_backup_code_used": "{username} felhasznált egy tartalék kétlépcsős kódot ({remaining} maradt)",
+                    "two_factor_security_key_added": "",
+                    "two_factor_security_key_removed": ""
                 },
                 "group": {
                     "two_factor_required": "Kétlépcsős hitelesítés előírva a(z) {name} csoport számára",

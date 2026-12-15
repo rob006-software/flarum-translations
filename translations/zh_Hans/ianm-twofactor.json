@@ -60,6 +60,14 @@
                 "confirm_disable_2fa_title": "关闭双重身份验证",
                 "confirm_disable_2fa_text": "确定要关闭双重身份验证吗？",
                 "confirm_disable_2fa_text_other_user": "确定要为 {username} 关闭双重身份验证吗？这将删除其所有救援代码，并关闭该账号的 2FA。",
+                "test_code_heading": "",
+                "test_code_title": "",
+                "test_code_description": "",
+                "test_code_button": "",
+                "test_code_message": "",
+                "test_code_passed": "",
+                "test_code_incomplete": "",
+                "test_code_failed": "",
                 "change_device_heading": "更换验证设备",
                 "change_device_title": "更换设备",
                 "change_device_description": "将 2FA 转移到新设备",
@@ -71,6 +79,10 @@
                 "verify_new_device_message": "输入新设备生成的验证码以完成更换。",
                 "enter_new_token": "输入新设备的验证码",
                 "new_backup_codes": "新的救援代码",
+                "regenerate_backup_codes_heading": "",
+                "regenerate_backup_codes_message": "",
+                "regenerate_backup_codes_button": "",
+                "regenerate_backup_codes_invalid_token": "",
                 "device_changed_confirmation": "验证设备已成功更换。",
                 "continue_button": "继续",
                 "cannot_disable": "系统当前要求保持 2FA 开启，无法关闭。",
@@ -81,30 +93,68 @@
                 "scan_qr_instruction": "使用验证器 App 扫描上方二维码，然后输入 App 生成的验证码以启用 2FA。",
                 "manual_entry_instruction": "将提供的密钥输入验证器，然后填写应用生成的验证码以启用 2FA。"
             },
+            "security_keys": {
+                "heading": "",
+                "help": "",
+                "none": "",
+                "unsupported": "",
+                "add_button": "",
+                "remove_button": "",
+                "added_on": "",
+                "last_used": "",
+                "never_used": "",
+                "add_modal_title": "",
+                "name_label": "",
+                "name_placeholder": "",
+                "current_token_label": "",
+                "add_submit": "",
+                "added_confirmation": "",
+                "removed_confirmation": "",
+                "confirm_remove": "",
+                "use_key_button": "",
+                "cancelled": "",
+                "two_factor_required": "",
+                "too_many": "",
+                "name_invalid": "",
+                "invalid_credential": "",
+                "already_registered": "",
+                "no_keys": ""
+            },
             "log_in": {
                 "two_factor_placeholder": "2FA 验证码，例如 123456",
                 "two_factor_required_message": "请输入正确的 2FA 验证码。",
-                "two_factor_incorrect_message": ""
+                "two_factor_incorrect_message": "",
+                "two_factor_restart_message": ""
             }
         },
         "email": {
             "subject": {
-                "status_changed": "你的账号双重身份验证已变更：{type}"
+                "status_changed": "你的账号双重身份验证已变更：{type}",
+                "backup_codes_regenerated": "",
+                "security_key_added": "",
+                "security_key_removed": ""
             },
             "body": {
-                "status_changed": "你好，{recipient_display_name}：\n\n你在 {forum_url} 的账号双重身份验证已变更：{type}。\n\n如非本人操作，请立即联系论坛管理员。\n"
+                "status_changed": "你好，{recipient_display_name}：\n\n你在 {forum_url} 的账号双重身份验证已变更：{type}。\n\n如非本人操作，请立即联系论坛管理员。\n",
+                "backup_codes_regenerated": "",
+                "security_key_added": "",
+                "security_key_removed": ""
             },
             "status_type": {
                 "enabled": "已启用",
                 "disabled": "已关闭",
-                "device_changed": "验证设备已更换"
+                "device_changed": "验证设备已更换",
+                "security_key_added": "",
+                "security_key_removed": ""
             }
         },
         "views": {
             "log_in": {
                 "two_factor_token_placeholder": "",
                 "two_factor_required_message": "",
-                "two_factor_incorrect_message": ""
+                "two_factor_incorrect_message": "",
+                "use_security_key_button": "",
+                "security_key_failed": ""
             },
             "reset_password": {
                 "two_factor_token_label": "2FA 验证码"
@@ -143,7 +193,10 @@
                     "two_factor_enabled": "",
                     "two_factor_disabled": "",
                     "two_factor_device_changed": "",
-                    "two_factor_backup_code_used": ""
+                    "two_factor_backup_codes_regenerated": "",
+                    "two_factor_backup_code_used": "",
+                    "two_factor_security_key_added": "",
+                    "two_factor_security_key_removed": ""
                 },
                 "group": {
                     "two_factor_required": "",

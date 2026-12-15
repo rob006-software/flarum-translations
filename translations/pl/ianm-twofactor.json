@@ -60,6 +60,14 @@
                 "confirm_disable_2fa_title": "Potwierdzenie wyłączenia uwierzytelniania dwuskładnikowego",
                 "confirm_disable_2fa_text": "Czy na pewno chcesz wyłączyć uwierzytelnianie dwuskładnikowe?",
                 "confirm_disable_2fa_text_other_user": "Czy na pewno chcesz wyłączyć uwierzytelnianie dwuskładnikowe dla {username}? Spowoduje to usunięcie wszystkich kodów zapasowych i wyłączenie 2FA dla konta użytkownika.",
+                "test_code_heading": "",
+                "test_code_title": "",
+                "test_code_description": "",
+                "test_code_button": "",
+                "test_code_message": "",
+                "test_code_passed": "",
+                "test_code_incomplete": "",
+                "test_code_failed": "",
                 "change_device_heading": "Zmień urządzenie uwierzytelniające",
                 "change_device_title": "Zmień urządzenie",
                 "change_device_description": "Przenieś 2FA na nowe urządzenie",
@@ -71,6 +79,10 @@
                 "verify_new_device_message": "Teraz wprowadź token z nowego urządzenia, aby zakończyć zmianę.",
                 "enter_new_token": "Wprowadź token z nowego urządzenia",
                 "new_backup_codes": "Twoje nowe kody zapasowe",
+                "regenerate_backup_codes_heading": "",
+                "regenerate_backup_codes_message": "",
+                "regenerate_backup_codes_button": "",
+                "regenerate_backup_codes_invalid_token": "",
                 "device_changed_confirmation": "Urządzenie uwierzytelniające zostało pomyślnie zmienione.",
                 "continue_button": "Kontynuuj",
                 "cannot_disable": "Bieżąca konfiguracja uniemożliwia wyłączenie uwierzytelniania dwuskładnikowego.",
@@ -81,30 +93,68 @@
                 "scan_qr_instruction": "Zeskanuj powyższy kod QR za pomocą aplikacji uwierzytelniającej, a następnie wprowadź dostarczony token, aby włączyć uwierzytelnianie dwuskładnikowe.",
                 "manual_entry_instruction": "Wprowadź podany kod do aplikacji uwierzytelniającej, a następnie wprowadź wygenerowany token, aby włączyć uwierzytelnianie dwuskładnikowe."
             },
+            "security_keys": {
+                "heading": "",
+                "help": "",
+                "none": "",
+                "unsupported": "",
+                "add_button": "",
+                "remove_button": "",
+                "added_on": "",
+                "last_used": "",
+                "never_used": "",
+                "add_modal_title": "",
+                "name_label": "",
+                "name_placeholder": "",
+                "current_token_label": "",
+                "add_submit": "",
+                "added_confirmation": "",
+                "removed_confirmation": "",
+                "confirm_remove": "",
+                "use_key_button": "",
+                "cancelled": "",
+                "two_factor_required": "",
+                "too_many": "",
+                "name_invalid": "",
+                "invalid_credential": "",
+                "already_registered": "",
+                "no_keys": ""
+            },
             "log_in": {
                 "two_factor_placeholder": "Token 2FA, np. 123456",
                 "two_factor_required_message": "Aby kontynuować, wymagany jest ważny token uwierzytelniania dwuskładnikowego.",
-                "two_factor_incorrect_message": "Nieprawidłowy kod 2FA. Spróbuj ponownie."
+                "two_factor_incorrect_message": "Nieprawidłowy kod 2FA. Spróbuj ponownie.",
+                "two_factor_restart_message": ""
             }
         },
         "email": {
             "subject": {
-                "status_changed": "Uwierzytelnianie dwuskładnikowe {type} dla Twojego konta"
+                "status_changed": "Uwierzytelnianie dwuskładnikowe {type} dla Twojego konta",
+                "backup_codes_regenerated": "",
+                "security_key_added": "",
+                "security_key_removed": ""
             },
             "body": {
-                "status_changed": "Witaj {recipient_display_name},\n\nUwierzytelnianie dwuskładnikowe zostało {type} dla Twojego konta na {forum_url}.\n\nJeśli zainicjowałeś tę akcję, dalsze kroki nie są konieczne. Jeśli nie autoryzowałeś tej zmiany, skontaktuj się natychmiast z administratorami forum.\n"
+                "status_changed": "Witaj {recipient_display_name},\n\nUwierzytelnianie dwuskładnikowe zostało {type} dla Twojego konta na {forum_url}.\n\nJeśli zainicjowałeś tę akcję, dalsze kroki nie są konieczne. Jeśli nie autoryzowałeś tej zmiany, skontaktuj się natychmiast z administratorami forum.\n",
+                "backup_codes_regenerated": "",
+                "security_key_added": "",
+                "security_key_removed": ""
             },
             "status_type": {
                 "enabled": "włączone",
                 "disabled": "wyłączone",
-                "device_changed": "przeniesione na nowe urządzenie"
+                "device_changed": "przeniesione na nowe urządzenie",
+                "security_key_added": "",
+                "security_key_removed": ""
             }
         },
         "views": {
             "log_in": {
                 "two_factor_token_placeholder": "Kod 2FA (jeśli jest włączony na Twoim koncie)",
                 "two_factor_required_message": "Na tym koncie włączono uwierzytelnianie dwuskładnikowe. Wprowadź kod z aplikacji uwierzytelniającej lub kod zapasowy.",
-                "two_factor_incorrect_message": "Nieprawidłowy kod 2FA. Spróbuj ponownie."
+                "two_factor_incorrect_message": "Nieprawidłowy kod 2FA. Spróbuj ponownie.",
+                "use_security_key_button": "",
+                "security_key_failed": ""
             },
             "reset_password": {
                 "two_factor_token_label": "Token uwierzytelniania dwuskładnikowego"
@@ -143,7 +193,10 @@
                     "two_factor_enabled": "Włączono uwierzytelnianie dwuskładnikowe dla użytkownika {username}",
                     "two_factor_disabled": "Wyłączono uwierzytelnianie dwuskładnikowe dla użytkownika {username}",
                     "two_factor_device_changed": "Zmieniono urządzenie uwierzytelniające użytkownika {username}",
-                    "two_factor_backup_code_used": "Użyto zapasowego kodu uwierzytelniania dwuskładnikowego użytkownika {username} (pozostało: {remaining})"
+                    "two_factor_backup_codes_regenerated": "",
+                    "two_factor_backup_code_used": "Użyto zapasowego kodu uwierzytelniania dwuskładnikowego użytkownika {username} (pozostało: {remaining})",
+                    "two_factor_security_key_added": "",
+                    "two_factor_security_key_removed": ""
                 },
                 "group": {
                     "two_factor_required": "Włączono wymóg uwierzytelniania dwuskładnikowego dla grupy {name}",
