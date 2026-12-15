@@ -13,13 +13,13 @@
                 "type_target_label": "Liida vestlusega",
                 "type_target_help_text": "Vali vestlus(ed), mis liita teemasse {title}.",
                 "type_from_label": "Liida see vestlus teisega",
-                "type_from_help_text": "",
+                "type_from_help_text": "Vali vestlus, millega see vestlus {title} ühendada.",
                 "load_preview_button": "Eelvaade",
-                "preview_truncated": "",
+                "preview_truncated": "Näidatakse postitusi {from} kuni {to}. Postitusi kokku: {total}.",
                 "submit_button": "Liida"
             },
             "notification": {
-                "discussion_merged": "",
+                "discussion_merged": "Sinu vestlus {oldTitle} liideti selle vestlusega, mille algatas kasutaja {username}.",
                 "preferences": {
                     "discussion_merged": "Kui keegi liidab minu vestluse teisega"
                 }
@@ -28,7 +28,7 @@
                 "merge": "=> fof-merge-discussions.ref.merge"
             },
             "post": {
-                "merged": ""
+                "merged": "{count, plural, one {Liideti 1 postitus vestlusest {titles}.} other {Liideti {count} postitust vestlusest {titles}.}}"
             }
         },
         "admin": {
@@ -56,7 +56,7 @@
         },
         "email": {
             "merged": {
-                "body": "",
+                "body": "{actor_display_name} ühendas sinu vestluse {merged_discussion_title} vestlusega {discussion_title}.\n\nVaata seda siit: {discussion_url}\n",
                 "subject": "Sinu vestlus \"{merged_discussion_title}\" liideti teise vestlusega"
             }
         }
@@ -65,8 +65,8 @@
         "lib": {
             "browser": {
                 "discussion": {
-                    "merged_away": "",
-                    "merged_into": ""
+                    "merged_away": "Vestlus {discussion} liideti vestlusega {new_discussion}",
+                    "merged_into": "Ühendati {post_count} postitust vestlusest {original_discussion_ids_count} vestlusega {discussion}"
                 }
             }
         }
