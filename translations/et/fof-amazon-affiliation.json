@@ -5,14 +5,14 @@
                 "title": {
                     "modal": "Amazon Affiliate seaded",
                     "tags": "Affiliate sildid",
-                    "tags-mediaembed": ""
+                    "tags-mediaembed": "Määra allpool igale turuplatsile partneritunnus. Seadistatud turuplatsile viivad tootelingid märgistatakse selle väärtusega; turuplatsi vahelejätmiseks jäta väli tühjaks."
                 },
                 "field": {
-                    "rich-card": "",
-                    "rich-card-help": "",
+                    "rich-card": "Näita Amazoni tootelinke põhjaliku tootekaardina",
+                    "rich-card-help": "Kui see on sisse lülitatud, siis kuvatakse Amazoni toote-URL-id (/dp/ ja /gp/product/) kompaktse kaardina, mis viib märgistatud tootelehele. Kui see on keelatud, jäävad need tavalisteks linkideks ja märgistatakse nagu kõik teised Amazoni lingid.",
                     "keep-existing-tag": "Säilita algsed Amazon Affiliate sildid linkides",
                     "keep-existing-tag-help": "Vaikimisi asendatakse sildid algses URL-is sildiga, mida saad määara allpool.",
-                    "help-mediaembed": "",
+                    "help-mediaembed": "Tootekaardid kasutavad alati sinu määratud tunnust, seega kehtib säte „säilita olemasolevad sildid“ ainult tavalistele linkidele.",
                     "remove-tag-if-unhandled": "Eemalda Amazon Affiliate sildid Amazoni linkidelt, mis pole kaetud",
                     "remove-tag-if-unhandled-help": "Lingid, mis pole kaetud, jäetakse vaikimisi nii nagu nad on, kaasa arvatud nende sildid, kui seal on mõningaid.",
                     "tag": "{name} (amazon.{domain})",
