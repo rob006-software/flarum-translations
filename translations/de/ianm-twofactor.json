@@ -117,7 +117,7 @@
                 "too_many": "Du kannst nicht mehr als {count} Sicherheitsschlüssel hinzufügen.",
                 "name_invalid": "",
                 "invalid_credential": "",
-                "already_registered": "",
+                "already_registered": "Dieser Sicherheitsschlüssel wurde bereits hinzugefügt.",
                 "no_keys": ""
             },
             "log_in": {
@@ -131,8 +131,8 @@
             "subject": {
                 "status_changed": "Zwei-Faktor-Authentifizierung für dein Konto {type}",
                 "backup_codes_regenerated": "",
-                "security_key_added": "",
-                "security_key_removed": ""
+                "security_key_added": "Ein Sicherheitsschlüssel würde zu deinem Konto hinzugefügt",
+                "security_key_removed": "Ein Sicherheitsschlüssel würde von deinem Konto entfernt"
             },
             "body": {
                 "status_changed": "Die Zwei-Faktor-Authentifizierung für dein Konto auf {forum_url} wurde {type}.\n\nWenn du diese Änderung vorgenommen hast, sind keine weiteren Schritte notwendig. Solltest du diese Umstellung nicht autorisiert haben, kontaktiere bitte umgehend die Forum-Administratoren.\n",
