@@ -2,12 +2,12 @@
     "fof-secure-https": {
         "admin": {
             "settings": {
-                "replace": ""
+                "replace": "โหลดรูปภาพผ่าน HTTPS (Proxy)"
             }
         },
         "forum": {
-            "removed": "",
-            "show": ""
+            "removed": "รูปภาพถูกระงับการแสดงผลชั่วคราวเนื่องจากลิงก์รูปภาพไม่รองรับโปรโตคอลความปลอดภัย HTTPS",
+            "show": "ยังคงแสดงรูปภาพต่อไป"
         }
     }
 }

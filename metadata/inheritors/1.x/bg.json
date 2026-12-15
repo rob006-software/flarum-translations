@@ -3411,6 +3411,19 @@
             "recaptcha": "d381acb815f46d8c576557da0a421c77 d381acb815f46d8c576557da0a421c77"
         }
     },
+    "fof-secure-https.json": {
+        "fof-secure-https": {
+            "admin": {
+                "settings": {
+                    "replace": "a103390eff17be07b60c0acd56e679d1 a103390eff17be07b60c0acd56e679d1"
+                }
+            },
+            "forum": {
+                "removed": "97edbe9b2c52fbca589055339a985fce 97edbe9b2c52fbca589055339a985fce",
+                "show": "bacf0b78fdfe7e69966d009d3bd32f8a bacf0b78fdfe7e69966d009d3bd32f8a"
+            }
+        }
+    },
     "fof-sentry.json": {
         "fof-sentry": {
             "admin": {
@@ -4183,6 +4196,29 @@
             }
         }
     },
+    "ianm-oauth-amazon.json": {
+        "fof-oauth": {
+            "admin": {
+                "settings": {
+                    "providers": {
+                        "amazon": {
+                            "client_id_label": "d47707256e40ecc534633dfeebd1259c d47707256e40ecc534633dfeebd1259c",
+                            "client_secret_label": "e99fee4473832f9c0d1990563fcf0bc1 e99fee4473832f9c0d1990563fcf0bc1",
+                            "description": "fcb684c9c5864e04aa96d6f692e1106a fcb684c9c5864e04aa96d6f692e1106a"
+                        }
+                    }
+                }
+            },
+            "forum": {
+                "log_in": {
+                    "with_amazon_button": "625db5950e116b42b8d60e995c02ab39 625db5950e116b42b8d60e995c02ab39"
+                },
+                "providers": {
+                    "amazon": "a2a1a18d1183d9f0d00b9143b0ec50a6 a2a1a18d1183d9f0d00b9143b0ec50a6"
+                }
+            }
+        }
+    },
     "ianm-oauth-reddit.json": {
         "fof-oauth": {
             "admin": {
@@ -4200,6 +4236,27 @@
                 },
                 "providers": {
                     "reddit": "bc4daa78912f7062fdde64e6d19d9c2d bc4daa78912f7062fdde64e6d19d9c2d"
+                }
+            }
+        }
+    },
+    "ianm-oauth-twitch.json": {
+        "fof-oauth": {
+            "admin": {
+                "settings": {
+                    "providers": {
+                        "twitch": {
+                            "description": "de37815a762b68d4cc03ef9c594c73af de37815a762b68d4cc03ef9c594c73af"
+                        }
+                    }
+                }
+            },
+            "forum": {
+                "log_in": {
+                    "with_twitch_button": "625db5950e116b42b8d60e995c02ab39 625db5950e116b42b8d60e995c02ab39"
+                },
+                "providers": {
+                    "twitch": "2dd29953b63c9c2ae7cf7f3964433fd7 2dd29953b63c9c2ae7cf7f3964433fd7"
                 }
             }
         }

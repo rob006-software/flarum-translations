@@ -6132,6 +6132,19 @@
             }
         }
     },
+    "fof-secure-https.json": {
+        "fof-secure-https": {
+            "admin": {
+                "settings": {
+                    "replace": "94d0a5fb310976b770d493026bad66ce 94d0a5fb310976b770d493026bad66ce"
+                }
+            },
+            "forum": {
+                "removed": "3a272c2e4526a68d971d9f78202b7be1 3a272c2e4526a68d971d9f78202b7be1",
+                "show": "2a175c27106b87befa6777bb1da6bf48 2a175c27106b87befa6777bb1da6bf48"
+            }
+        }
+    },
     "fof-sentry.json": {
         "fof-sentry": {
             "admin": {
@@ -9117,6 +9130,34 @@
                     "last_updated": "66c4c3e3bd281c020367e4afb1d8fdac 66c4c3e3bd281c020367e4afb1d8fdac",
                     "no_file_selected": "85d14c44ff9060783cb3a57c634d9135 85d14c44ff9060783cb3a57c634d9135",
                     "view_log": "636e9785b0166cec3cf3a50650a49364 636e9785b0166cec3cf3a50650a49364"
+                }
+            }
+        }
+    },
+    "ianm-oauth-amazon.json": {
+        "fof-oauth": {
+            "admin": {
+                "settings": {
+                    "providers": {
+                        "amazon": {
+                            "client_id_label": "d47707256e40ecc534633dfeebd1259c d47707256e40ecc534633dfeebd1259c",
+                            "client_secret_label": "e99fee4473832f9c0d1990563fcf0bc1 e99fee4473832f9c0d1990563fcf0bc1",
+                            "description": "674fa840adca69d04f184a18a1b7205a 674fa840adca69d04f184a18a1b7205a"
+                        }
+                    }
+                }
+            },
+            "forum": {
+                "log_in": {
+                    "with_amazon_button": "625db5950e116b42b8d60e995c02ab39 625db5950e116b42b8d60e995c02ab39"
+                },
+                "providers": {
+                    "amazon": "a2a1a18d1183d9f0d00b9143b0ec50a6 a2a1a18d1183d9f0d00b9143b0ec50a6"
+                }
+            },
+            "lib": {
+                "providers": {
+                    "amazon": "b3b3a6ac74ecbd56bcdbefa4799fb9df b3b3a6ac74ecbd56bcdbefa4799fb9df"
                 }
             }
         }

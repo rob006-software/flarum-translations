@@ -2,12 +2,12 @@
     "fof-secure-https": {
         "admin": {
             "settings": {
-                "replace": ""
+                "replace": "Получать все изображения через HTTPS"
             }
         },
         "forum": {
-            "removed": "",
-            "show": ""
+            "removed": "Изображение удалено из-за отсутствия поддержки HTTPS.",
+            "show": "Показать"
         }
     }
 }

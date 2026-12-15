@@ -3167,6 +3167,14 @@
             }
         }
     },
+    "fof-secure-https.json": {
+        "fof-secure-https": {
+            "forum": {
+                "removed": "cb6dd0288acd8ae84c4cbcbbe1a5d0d5 cb6dd0288acd8ae84c4cbcbbe1a5d0d5",
+                "show": "0b76932025e4ba836cdd4a956bf508ac 0b76932025e4ba836cdd4a956bf508ac"
+            }
+        }
+    },
     "fof-sentry.json": {
         "fof-sentry": {
             "admin": {
@@ -3783,6 +3791,20 @@
                 "table": {
                     "delete_button": "3b9854e1bb2b4b1f8b901248d9d16b3b 3b9854e1bb2b4b1f8b901248d9d16b3b",
                     "edit_button": "af929aa6353eba94e16c8c8ed799a354 af929aa6353eba94e16c8c8ed799a354"
+                }
+            }
+        }
+    },
+    "ianm-oauth-amazon.json": {
+        "fof-oauth": {
+            "admin": {
+                "settings": {
+                    "providers": {
+                        "amazon": {
+                            "client_id_label": "d47707256e40ecc534633dfeebd1259c d47707256e40ecc534633dfeebd1259c",
+                            "client_secret_label": "e99fee4473832f9c0d1990563fcf0bc1 e99fee4473832f9c0d1990563fcf0bc1"
+                        }
+                    }
                 }
             }
         }

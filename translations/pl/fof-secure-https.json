@@ -2,12 +2,12 @@
     "fof-secure-https": {
         "admin": {
             "settings": {
-                "replace": ""
+                "replace": "Użyj HTTPS proxy dla obrazów"
             }
         },
         "forum": {
-            "removed": "",
-            "show": ""
+            "removed": "Obraz został usunięty z powodu braku wsparcia dla HTTPS.",
+            "show": "Pokaż mimo wszystko"
         }
     }
 }

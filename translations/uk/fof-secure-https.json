@@ -2,12 +2,12 @@
     "fof-secure-https": {
         "admin": {
             "settings": {
-                "replace": ""
+                "replace": "Проксіювати зображення через HTTPS"
             }
         },
         "forum": {
-            "removed": "",
-            "show": ""
+            "removed": "Зображення видалено через відсутність підтримки HTTPS.",
+            "show": "Показати в будь-якому випадку"
         }
     }
 }

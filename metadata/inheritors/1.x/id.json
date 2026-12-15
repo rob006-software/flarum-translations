@@ -5607,6 +5607,19 @@
             }
         }
     },
+    "fof-secure-https.json": {
+        "fof-secure-https": {
+            "admin": {
+                "settings": {
+                    "replace": "0071ad4501ce10a697417668328af861 0071ad4501ce10a697417668328af861"
+                }
+            },
+            "forum": {
+                "removed": "f6343626e544e2db98a551c530ffaab4 f6343626e544e2db98a551c530ffaab4",
+                "show": "dc659a96aad2b00438d2360e8d8bf8d3 dc659a96aad2b00438d2360e8d8bf8d3"
+            }
+        }
+    },
     "fof-sentry.json": {
         "fof-sentry": {
             "admin": {
@@ -7712,6 +7725,34 @@
             }
         }
     },
+    "ianm-oauth-amazon.json": {
+        "fof-oauth": {
+            "admin": {
+                "settings": {
+                    "providers": {
+                        "amazon": {
+                            "client_id_label": "d47707256e40ecc534633dfeebd1259c d47707256e40ecc534633dfeebd1259c",
+                            "client_secret_label": "e99fee4473832f9c0d1990563fcf0bc1 e99fee4473832f9c0d1990563fcf0bc1",
+                            "description": "bb297078d2b29c051b4aaed78140e3ea bb297078d2b29c051b4aaed78140e3ea"
+                        }
+                    }
+                }
+            },
+            "forum": {
+                "log_in": {
+                    "with_amazon_button": "625db5950e116b42b8d60e995c02ab39 625db5950e116b42b8d60e995c02ab39"
+                },
+                "providers": {
+                    "amazon": "a2a1a18d1183d9f0d00b9143b0ec50a6 a2a1a18d1183d9f0d00b9143b0ec50a6"
+                }
+            },
+            "lib": {
+                "providers": {
+                    "amazon": "b3b3a6ac74ecbd56bcdbefa4799fb9df b3b3a6ac74ecbd56bcdbefa4799fb9df"
+                }
+            }
+        }
+    },
     "ianm-oauth-reddit.json": {
         "fof-oauth": {
             "admin": {
@@ -7736,6 +7777,34 @@
             "lib": {
                 "providers": {
                     "reddit": "b632c55a33530d1433e29ffc09ba1151 b632c55a33530d1433e29ffc09ba1151"
+                }
+            }
+        }
+    },
+    "ianm-oauth-twitch.json": {
+        "fof-oauth": {
+            "admin": {
+                "settings": {
+                    "providers": {
+                        "twitch": {
+                            "client_id_label": "6f3baeebf9a350015522ea8130ad8a39 6f3baeebf9a350015522ea8130ad8a39",
+                            "client_secret_label": "1b4739e491387ef5d8a546854308e5fe 1b4739e491387ef5d8a546854308e5fe",
+                            "description": "0848b322203b4d7fad5b7c19c4ed52e9 0848b322203b4d7fad5b7c19c4ed52e9"
+                        }
+                    }
+                }
+            },
+            "forum": {
+                "log_in": {
+                    "with_twitch_button": "625db5950e116b42b8d60e995c02ab39 625db5950e116b42b8d60e995c02ab39"
+                },
+                "providers": {
+                    "twitch": "2dd29953b63c9c2ae7cf7f3964433fd7 2dd29953b63c9c2ae7cf7f3964433fd7"
+                }
+            },
+            "lib": {
+                "providers": {
+                    "twitch": "6a057ee64a34177e388abe7304fd3d78 6a057ee64a34177e388abe7304fd3d78"
                 }
             }
         }

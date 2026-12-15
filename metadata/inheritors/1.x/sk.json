@@ -2270,6 +2270,15 @@
             "recaptcha": "586f0d378e2413103b7bccbe04ebed8a 586f0d378e2413103b7bccbe04ebed8a"
         }
     },
+    "fof-secure-https.json": {
+        "fof-secure-https": {
+            "admin": {
+                "settings": {
+                    "replace": "f6bac1337927edab02c112c1b4f480de f6bac1337927edab02c112c1b4f480de"
+                }
+            }
+        }
+    },
     "fof-sentry.json": {
         "fof-sentry": {
             "admin": {
@@ -2631,6 +2640,19 @@
         "ianm-html-head": {
             "admin": {
                 "create_button": "643f4727a663676d8099d189384b079d 643f4727a663676d8099d189384b079d"
+            }
+        }
+    },
+    "ianm-oauth-amazon.json": {
+        "fof-oauth": {
+            "admin": {
+                "settings": {
+                    "providers": {
+                        "amazon": {
+                            "description": "3dde3d02897093a4bcf047d59bc2fb78 3dde3d02897093a4bcf047d59bc2fb78"
+                        }
+                    }
+                }
             }
         }
     },
