@@ -32,12 +32,12 @@
                     "retention_help": ""
                 },
                 "content-filter": {
-                    "heading": "",
+                    "heading": "Sisu filter",
                     "introduction": "",
                     "enabled_label": "",
                     "enabled_help": "",
                     "user_targeting_heading": "",
-                    "monitor_all_users_label": "",
+                    "monitor_all_users_label": "Jälgi kõiki kasutajaid",
                     "monitor_all_users_help": "Kontrolli kõiki postitusi, mitte ainult uute kontode omi. Ilma selle sätteta kontrollitakse allpool määratud piirmäärad ületanud kontot uuesti ainult pärast pikka vaikuseperioodi või e-posti aadressi (või parooli, kui see on allpool sisse lülitatud) muutmist. See jätab kahe silma vahele kaaperdatud kontod, mille puhul ründaja ei muuda ühtegi neist andmetest, samuti kontod, mis teevad enne rämpsposti postitamist mõnda aega kahjutuid postitusi. Administraatoreid ja nende kasutajagruppide liikmeid, kellel on õigus arutelusid peita, ei jälgita kummalgi juhul. Arvesta, et püsikasutajate puhul esineb rohkem valepositiivseid tulemusi, seega vaata oma lävendid enne selle sisselülitamist üle.\n",
                     "monitor_post_count_label": "",
                     "monitor_post_count_help": "",
@@ -51,29 +51,29 @@
                     "held_email_domains_label": "",
                     "held_email_domains_help": "Iga uue konto postitus, mille e-posti aadress kuulub mõnele neist domeenidest, saadetakse olenemata sisust kinnitamisele. Sisesta üks domeen rea kohta; alamdomeenid on automaatselt kaasatud. Kontot peetakse uueks seni, kuni see jääb ülal määratud postituste arvu või konto vanuse piiridesse – seda ka juhul, kui jälgitakse kõiki kasutajaid –, ning kinnitamist ootavaid postitusi arvestatakse postituste hulka alles pärast nende heakskiitmist. Kinni peetakse ainult uued postitused: muudatuste kontrollimine jääb sisufiltri hooleks. See reegel kehtib ka siis, kui sisufilter on välja lülitatud. Administraatorite ja nende kasutajagruppide liikmete postitusi, kellel on õigus arutelusid peita, kinni ei peeta. Moderaatoritele, kes näevad teavitusi, kuvatakse ka domeen, mille alusel postitus kinni peeti.\n",
                     "monitor_window_held_only": "",
-                    "detectors_heading": "",
-                    "detect_phones_label": "",
+                    "detectors_heading": "Tuvastamise meetodid",
+                    "detect_phones_label": "Tuvasta telefoninumbreid",
                     "detect_phones_help": "",
                     "detect_local_phones_label": "",
                     "detect_local_phones_help": "",
-                    "detect_emails_label": "",
+                    "detect_emails_label": "Tuvasta e-posti aadresse",
                     "detect_emails_help": "",
-                    "detect_urls_label": "",
+                    "detect_urls_label": "Tuvasta URL-e",
                     "detect_urls_help": "",
-                    "detect_repeats_label": "",
+                    "detect_repeats_label": "Tuvasta korduvaid postitusi",
                     "detect_repeats_help": "",
                     "hold_after_catch_label": "",
                     "hold_after_catch_help": "",
-                    "posting_rate_heading": "",
-                    "burst_post_count_label": "",
+                    "posting_rate_heading": "Postitamise kiirus",
+                    "burst_post_count_label": "Lühikese aja jooksul lubatud postitusi",
                     "burst_post_count_help": "",
                     "burst_minutes_label": "",
-                    "ai_heading": "",
-                    "ai_introduction": "Tehisintellekti mudel saab hinnata jälgitavate kontode kirjutatut postitustes, arutelude pealkirjades ja profiiliväljadel ning lisada rämpspostiskoorile punkte, kui peab sisu rämpspostiks. Mudel ei langeta kunagi skoori ja sellelt küsitakse hinnangut ainult siis, kui lisapunktid võivad lõpptulemust mõjutada. Koos tekstiga edastatakse mudelile konto ligikaudne vanus ning see, mitu postitust on konto viimase tunni jooksul teinud ja mitu neist on varem rämpspostina kinni püütud. Privaatseid arutelusid, kasutajanimesid ega registreerumisel sisestatud andmeid ei saadeta kunagi. Postitust hinnatakse pärast selle salvestamist: järjekorratöötaja (queue worker) olemasolul taustal, vastasel juhul päringu lõpus, mil süsteem ootab mudeli vastuse ära. Kui päring ebaõnnestub või kasutuslimiit on täis, otsustavad teised kontrollid iseseisvalt. Lülita see funktsioon sisse ja vali sobiv mudel AI lehel. Määra seal ka päevane tokenite limiit: üks konto saab teha kuni 20 päringut tunnis, kuid paljude uute kontode puhul võib päringute koguarv olla suur.\n",
+                    "ai_heading": "AI kontroll",
+                    "ai_introduction": "Tehisintellekti mudel saab hinnata jälgitavate kontode kirjutatut postitustes, arutelude pealkirjades ja profiiliväljadel ning lisada rämpspostiskoorile punkte, kui peab sisu rämpspostiks. Mudel ei langeta kunagi skoori ja sellelt küsitakse hinnangut ainult siis, kui lisapunktid võivad lõpptulemust mõjutada. Koos tekstiga edastatakse mudelile konto ligikaudne vanus ning see, mitu postitust on konto viimase tunni jooksul teinud ja mitu neist on varem rämpspostina kinni püütud. Privaatseid arutelusid, kasutajanimesid ega registreerumisel sisestatud andmeid ei saadeta kunagi. Postitust hinnatakse pärast selle salvestamist: järjekorratöötaja (queue worker) olemasolul taustal, vastasel juhul päringu lõpus, mil süsteem ootab mudeli vastuse ära. Kui päring ebaõnnestub või kasutuslimiit on täis, otsustavad teised kontrollid iseseisvalt. Lülita see funktsioon sisse ja vali sobiv mudel <a>AI lehel</a>. Määra seal ka päevane tokenite limiit: üks konto saab teha kuni 20 päringut tunnis, kuid paljude uute kontode puhul võib päringute koguarv olla suur.\n",
                     "ai_score_label": "",
                     "ai_score_help": "Rämpsposti läve saavutamisel või ületamisel (nagu vaikimisi määratud) saadab tehisintellekt uue arutelu või autori enda arutelus tehtud vastuse üksinda kinnitamisele ning keeldub profiilivälja salvestamisest. Teise kasutaja arutelus tehtud vastus ja ümbernimetatud pealkiri annavad punkte kuni ühe punkti võrra alla rämpsposti läve, mistõttu tehisintellekt üksinda üksnes teavitab neist – osa tekstist, mida mudel loeb, on ju teise kasutaja kirjutatud. Allpool teavitamise lävi ei tee tehisintellekt üksinda midagi, välja arvatud juhul, kui ta on oma hinnangus piisavalt kindel (vt allpool). Kui sisestad 0, ei saadeta mudelile midagi.\n",
                     "ai_hide_confidence_label": "",
-                    "ai_hide_confidence_help": "",
+                    "ai_hide_confidence_help": "Rämpsposti hinnang, milles mudel on vähemalt nii kindel, annab uue arutelu või autori enda arutelus tehtud vastuse puhul vähemalt rämpsposti lävendiga võrdse punktisumma, saates postituse kinnitamisele isegi siis, kui ülal määratud punktiskoor on madalam. Väiksema kindlusega hinnangud ning hinnangud muudele vastustele, ümbernimetatud pealkirjadele ja profiiliväljadele lisavad ülal määratud punktiskoori. Juba avaldatud postitusest üksnes teavitatakse endiselt. Väärtuse 0 korral ei anna tehisintellekti hinnang kunagi rohkem punkte kui sellele määratud skoor.\n",
                     "ai_hold_label": "",
                     "ai_hold_help": "Uus postitus, mille skoori võib tehisintellekti hinnang tõsta rämpsposti lävendini (vaikeseadete korral jälgitava konto uued arutelud ja vastused tema enda aruteludes), jääb peidetuna ning moderaatoritele „kontrollimisel“ märkega ootele, kuni tehisintellekt on selle üle hinnanud: kui see pole rämpspost, siis postitus avaldatakse, kui on, saadetakse see kinnitamisele. Ilma selle sätteta avaldatakse selline postitus kohe ja peidetakse alles hiljem, kui tehisintellekt peab seda rämpspostiks – pärast seda, kui teavitused on juba välja saadetud. Postitus, mida tehisintellekt pole 10 minuti jooksul hinnanud, avaldatakse automaatselt; selle toimimiseks peab ajastaja töötama.\n",
                     "ai_summary": "",
@@ -82,7 +82,7 @@
                     "flag_threshold_help": "",
                     "spam_threshold_label": "",
                     "spam_threshold_help": "",
-                    "actions_heading": "",
+                    "actions_heading": "Automaatsed toimingud",
                     "auto_unapprove_label": "",
                     "auto_unapprove_help": "",
                     "auto_flag_label": "",
@@ -90,8 +90,8 @@
                     "flag_account_label": "",
                     "flag_account_help": "",
                     "flag_account_default": "",
-                    "flag_account_choose_button": "",
-                    "flag_account_default_button": "",
+                    "flag_account_choose_button": "Vali…",
+                    "flag_account_default_button": "Kasuta vaikeväärtust",
                     "flag_account_modal_title": "",
                     "flag_account_missing": "",
                     "flag_account_in_code": "",
@@ -114,7 +114,7 @@
                     "delete_posts_label": "Kustuta postitused",
                     "delete_posts_help": "See kustutab jäädavalt kõigi selle kasutaja poolt tehtud postitused. Kui see on välja lülitatud, siis pannakse postitused prügikasti.",
                     "heading": "Vaikimisi modereerimise tegevused",
-                    "introduction": "Kui kasutaja märgitakse spämmijaks, siis saavad moderaatorid valida erinevate tegevuste vahel vastavalt sellele, kuidas nad soovivad seda juhtumit käsitleda. Need seaded võimaldavad sul määratleda eelnevalt tegevused, mida sa tavapäraselt teed, et protsessi kiirendada, aga samas jätab see sulle vajaduse korral alles ka paindlikkuse.",
+                    "introduction": "Kui kasutaja märgitakse spämmijaks, siis saavad moderaatorid valida erinevate tegevuste vahel vastavalt sellele, kuidas nad soovivad seda juhtumit käsitleda. Need seaded võimaldavad sul määratleda eelnevalt tegevused, mida sa tavapäraselt teed, et protsessi kiirendada, aga samas jätab see sulle vajaduse korral alles ka paindlikkuse. Moderaatorile pakutakse kustutamist ainult siis, kui tema õigused lubavad tal seda teha ja moderaatorile ei pakuta vaikimisi kustutamise võimalust.",
                     "move_discussions_to_tags_label": "Liiguta vestlused siltide alla",
                     "move_discussions_to_tags_help": "See liigutab kõik selle kasutaja poolt tehtud postitused sinu valitud sildi (siltide) alla. Siltide valiku eemaldamine jätab vestluse selle alge sildi (või siltide) alla. Sellel pole mingit mõju, kui valik 'Kustuta vestlused' on sisse lülitatud."
                 },
@@ -157,8 +157,8 @@
             },
             "statistics": {
                 "heading": "",
-                "total_label": "",
-                "registrations_blocked": "",
+                "total_label": "Kokku",
+                "registrations_blocked": "Registreerumised on blokeeritud",
                 "users_marked": "",
                 "posts_flagged": "",
                 "awaiting_review": "",
@@ -169,7 +169,7 @@
                 "failed": "",
                 "posts_caught": "",
                 "caught_by_rules": "",
-                "caught_by_ai": "",
+                "caught_by_ai": "AI poolt: {count}",
                 "caught_by_members": "",
                 "overturned": "",
                 "ai_judged_clean": ""
@@ -209,14 +209,14 @@
                     }
                 },
                 "evidence": {
-                    "label": "",
+                    "label": "Miks see blokeeriti",
                     "none": "",
                     "lookup_failed": "",
-                    "blocked_by": "",
+                    "blocked_by": "Blokeeris",
                     "rule": {
-                        "confidence": "",
+                        "confidence": "Kindluse lävi",
                         "frequency": "",
-                        "blacklisted": "",
+                        "blacklisted": "Mustas nimekirjas",
                         "torExit": "",
                         "deniedAsn": "",
                         "honeypot": "",
@@ -225,17 +225,17 @@
                         "noForm": ""
                     },
                     "field": {
-                        "ip": "",
-                        "email": "",
-                        "username": ""
+                        "ip": "IP",
+                        "email": "E-post",
+                        "username": "Kasutajanimi"
                     },
                     "badge": {
-                        "blacklisted": "",
+                        "blacklisted": "Mustas nimekirjas",
                         "tor_exit": "",
-                        "not_listed": "",
-                        "confidence": "",
+                        "not_listed": "Pole nimekirjas",
+                        "confidence": "{value}% kindel",
                         "frequency": "",
-                        "last_seen": "",
+                        "last_seen": "viimati nähtud {when}",
                         "asn": "",
                         "normalized": ""
                     }
@@ -243,15 +243,15 @@
                 "raw_data": {
                     "button": "",
                     "title": "",
-                    "copy": "",
-                    "copied": "",
-                    "copy_failed": ""
+                    "copy": "Kopeeri",
+                    "copied": "Kopeeritud lõikelauale.",
+                    "copy_failed": "Ei saanud kopeerida lõikelauale."
                 }
             }
         },
         "forum": {
             "sign_up": {
-                "trap_label": ""
+                "trap_label": "Jäta see väli tühjaks"
             },
             "post": {
                 "flagged_as_spam_text": "",
@@ -263,7 +263,7 @@
                     "blocked": ""
                 },
                 "honeypot": {
-                    "refused": "",
+                    "refused": "Me ei saanud sinu registreerumist lõpetada.",
                     "reload": ""
                 },
                 "stopforumspam": {
@@ -279,9 +279,9 @@
                 "hard_delete_user_help": "See kustutab jäädavalt selle kasutaja. Kui see on välja lülitatud, siis kasutaja blokeeritakse.",
                 "intro": "Kui kasutaja märgitakse spämmijaks, siis sooritatakse mitmed toimingud, mis sõltuvad lisaprogrammidest, mis on saadaval sinu foorumis.",
                 "move_discussions_tag_label": "Liiguta vestlused karantiini sildi alla",
-                "move_discussions_tag_help": "See liigutab kõik selle kasutaja poolt alustatud vestlused sinu määratud sildi alla. Kui see on välja lülitatud, siis vestlused jäävad oma varasema sildi alla.",
+                "move_discussions_tag_help": "See liigutab kõik selle kasutaja poolt alustatud vestlused, mida ei kustutata, sinu määratud sildi alla. Kui see on välja lülitatud, siis vestlused jäävad oma varasema sildi alla.",
                 "process_button": "Töötle",
-                "success": "",
+                "success": "{username} on märgitud rämpspostitajaks.",
                 "title": "Märgi {username} spämmijaks",
                 "report_to_sfs_label": "Teavita StopForumSpam-i",
                 "report_to_sfs_help": "See saadab kasutaja põhiinfo (kasutajanimi, e-posti aadress, IP-aadress) StopForumSpamile. See aitab ennetada kasutajate registreerumist teistel saitidel, mis kasutavad StopForumSpam teenust."
