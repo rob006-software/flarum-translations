@@ -8,11 +8,11 @@
                     "options": {
                         "title": "Muud valikut",
                         "migrate_avatars_label": "Avataride migreerimine",
-                        "migrate_private_messages_label": "",
+                        "migrate_private_messages_label": "Tõsta ümber privaatsed sõnumid (nõuab lisaprogrammi flarum/messages)",
                         "migrate_soft_threads_label": "Migreeri prügikastis olevad vestlused",
                         "migrate_soft_posts_label": "Migreeri prügikastis olevad postitused",
                         "migrate_attachments_label": "Migreeri lisatud failid",
-                        "debug_mode_label": ""
+                        "debug_mode_label": "Lülita logimine sisse"
                     },
                     "mybb": {
                         "title": "MyBB seaded",
@@ -22,8 +22,8 @@
                         "db_label": "Andmebaasi nimi",
                         "prefix_label": "Tabeli eesliide",
                         "path": {
-                            "label": "",
-                            "help_text": ""
+                            "label": "MyBB täielik asukoht",
+                            "help_text": "MyBB saidi täielik asukoht, näiteks: /var/www/mybb."
                         }
                     },
                     "general": {
