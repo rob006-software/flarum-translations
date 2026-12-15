@@ -47,6 +47,10 @@ return [
 	'captchala-flarum' => [
 		'tag' => 'https://raw.githubusercontent.com/Captcha-La/captchala-flarum/v1.1.1/resources/locale/en.yml',
 	],
+	'cc2562-cap' => [
+		'tag' => 'https://raw.githubusercontent.com/cc2562/flarum-ext-cap/v1.0.0/locale/en.yml',
+		'__builtInLanguages' => ['zh_Hans'],
+	],
 	'cengizkemec-cloudflare' => [
 		'tag' => 'https://raw.githubusercontent.com/cengizkemec/flarum-cloudflare/v1.2.10/locale/en.yml',
 		'__builtInLanguages' => ['tr'],
