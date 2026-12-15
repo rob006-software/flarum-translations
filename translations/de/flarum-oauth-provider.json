@@ -53,8 +53,8 @@
             "settings": {
                 "allow_self_registered_clients_label": "Selbst registrierte Anwendungen erlauben",
                 "allow_self_registered_clients_help": "Ermöglicht Anwendungen wie MCP-Clients (Claude, ChatGPT), sich selbstständig anzumelden: Mithilfe der dynamischen Client-Registrierung (RFC 7591) registrieren sie sich unter /oauth/register und identifizieren sich mithilfe eines Client-ID-Metadaten-Dokuments über eine URL, die sie beschreibt. Es handelt sich dabei stets um öffentliche Clients, die PKCE verwenden müssen.",
-                "allow_admin_clients_label": "",
-                "allow_admin_clients_help": "",
+                "allow_admin_clients_label": "Von einem Admin hinzugefügte Anwendungen erlauben",
+                "allow_admin_clients_help": "Ermöglicht den Anwendungen auf der Registerkarte „Anwendungen“, Benutzer anzumelden. Wenn deaktiviert, ist auch die Schaltfläche „Client hinzufügen“ ausgeblendet.",
                 "source_metadata_document": "Metadata-Dokument",
                 "source_dynamic": "Selbst-registriert"
             },
@@ -64,16 +64,16 @@
                 "settings": "Einstellungen"
             },
             "permissions": {
-                "connect_label": ""
+                "connect_label": "Anwendungen mit ihrem Konto verbinden"
             },
             "secret_modal": {
                 "title": "Client erstellt",
-                "intro": "",
-                "rotated_title": "",
-                "rotated_intro": "",
+                "intro": "Speichere diese Anmeldedaten jetzt – das Secret wird nicht erneut angezeigt.",
+                "rotated_title": "Secret rotiert",
+                "rotated_intro": "Das Client-Secret wurde ersetzt. Passe die nutzende Anwendung an das neue Secret an – das alte funktioniert nicht mehr, und alle bestehenden Sitzungen wurden widerrufen.",
                 "client_id_label": "Client-ID",
                 "client_secret_label": "Client-Geheimnis",
-                "close_button": ""
+                "close_button": "Ich habe sie gespeichert"
             }
         },
         "lib": {
@@ -81,13 +81,13 @@
                 "users": {
                     "connected": {
                         "key": "verbunden",
-                        "hint": ""
+                        "hint": "Client-ID"
                     }
                 }
             }
         },
         "api": {
-            "scopes_empty_message": "",
+            "scopes_empty_message": "Zulässige Bereiche dürfen keine leere Liste sein. Lasse das Feld leer, um alle Bereiche zuzulassen, oder widerrufe die Berechtigung des Clients, um einen Bereich zu sperren.",
             "scope_unknown_message": "Unbekannter Geltungsbereich: {scope}."
         },
         "forum": {
@@ -100,7 +100,7 @@
                 "from_host": "von {host}",
                 "unverified": "nicht verifiziert, selbst registriert",
                 "redirect_host": "Nach deiner Entscheidung wirst du zu {host} geschickt.",
-                "details_changed": "",
+                "details_changed": "Die Angaben zu dieser Anwendung haben sich geändert, während du sie überprüft hast. Bitte überprüfe sie, bevor du fortfährst.",
                 "details_changed_to": ""
             },
             "authorize_error": {
