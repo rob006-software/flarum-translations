@@ -32,7 +32,7 @@
                 "search": "Otsi tõlgitavaid tekste...",
                 "with-own-translations": "Minu tõlked",
                 "missing": "Leia puuduvad tõlked",
-                "missing-middle-label": "",
+                "missing-middle-label": "tõlked",
                 "negation-options": {
                     "with": "Koos",
                     "without": "Ilma"
@@ -87,7 +87,7 @@
                 "namespace": "Nimeruum",
                 "namespace-all": "Kõik",
                 "include-originals": "Kaasa algsed tõlked",
-                "include-all": "",
+                "include-all": "Kaasa \"Kõigile\" keeltele määratud tõlked",
                 "output": "Väljund",
                 "output-loading": "Väljundi laadimine...",
                 "output-empty": "Tühi väljund",
@@ -98,7 +98,7 @@
                 "input": "Sisend",
                 "input-placeholder": "Kogudus oma Yaml failid siia",
                 "locale": "Keel",
-                "locale-all": "",
+                "locale-all": "Pseudokeel „Kõik“",
                 "override-existing": "Kirjuta minu olemas olevad kohandatud tõlked üle",
                 "submit": "Impordi",
                 "results": "Importimine on lõpetatud. {imported} teksti impodriti ja {identical} identset ja {empty} tühja teksti jäeti vahele. Lehekülge värskendatakse nüüd, et näidata uusi tõlkeid.\n",
@@ -117,7 +117,7 @@
             }
         },
         "api": {
-            "invalid_icu_syntax": "",
+            "invalid_icu_syntax": "Tõlge ei vasta kehtivale ICU-sõnumisüntaksile, näiteks seetõttu, et sulg on sulgemata.",
             "cannot_change_key_or_locale": "Salvestatud tõlke võtit ja keelekoodi ei saa muuta."
         }
     }
