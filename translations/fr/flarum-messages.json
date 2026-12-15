@@ -188,7 +188,7 @@
                 "confirmation_message": "Merci d'avoir signalé ce message. Nos modérateurs vont l’examiner.",
                 "dismiss_button": "=> core.ref.okay",
                 "include_context_help": "Les modérateurs pourront également voir jusqu'à {count} messages avant et après celui-ci, mais jamais le reste de la conversation.",
-                "include_context_label": "",
+                "include_context_label": "Partager les messages adjacents",
                 "message_only_help": "Les modérateurs ne verront que ce message. Ils ne peuvent pas ouvrir la conversation.",
                 "reason_inappropriate_text": "Ce message est offensant, injurieux ou enfreint nos <a>règles de la communauté</a>.",
                 "reason_inappropriate_text_no_guidelines": "Ce message est offensant ou injurieux.",
@@ -264,8 +264,8 @@
                     "member_removed": "A retiré {username} d'une conversation privée",
                     "group_added": "A ajouté le groupe {group_id} à une conversation privée",
                     "group_removed": "A supprimé le groupe {group_id} d'une conversation privée",
-                    "message_flagged": "",
-                    "message_flags_dismissed": ""
+                    "message_flagged": "A signalé un message privé de {username}",
+                    "message_flags_dismissed": "A rejeté les signalements d'un message privé de {username}"
                 }
             }
         }
