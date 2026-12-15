@@ -3,21 +3,21 @@
         "admin": {
             "sections": {
                 "appearance_label": "Välimus",
-                "appearance_description": "",
+                "appearance_description": "Kuidas eelvaate kaardid välja näevad ja kuidas nende lingid avanevad.",
                 "behaviour_label": "Käitumine",
-                "behaviour_description": "",
+                "behaviour_description": "Vali, millistele linkidele antakse postituses eelvaade.",
                 "performance_label": "Jõudlus",
-                "performance_description": "",
+                "performance_description": "Kuidas eelvaateid laaditakse ja kui kaua neid vahemälus hoitakse.",
                 "filtering_label": "Filtreerimine",
-                "filtering_description": ""
+                "filtering_description": "Vali, milliste saitide eelvaadet saab näidata. Sisesta üks sait rea kohta või eralda need komadega. Domeen hõlmab ka oma alamdomeene ning * vastab domeeninime ühele osale, näiteks *.example.com.\n"
             },
             "settings": {
                 "open_links_in_new_tab_label": "Ava lingid uuel vahekaardil",
                 "open_links_in_new_tab_help": "Rakendatakse linkidele teistel saitidel. Lingid sellele foorumile avatakse alati samal vahekaardil.",
-                "google_favicon_fallback_label": "",
-                "google_favicon_fallback_help": "",
-                "preview_internal_links_label": "",
-                "preview_internal_links_help": "",
+                "google_favicon_fallback_label": "Saidi ikoonid saadakse varuvariandina Google-ist",
+                "google_favicon_fallback_help": "Kui saidil puudub ikoon, siis kasutatakse Google'i saidiikoonide teenust. Google näeb sel juhul, millistele saitidele sinu kasutajad viitavad.\n",
+                "preview_internal_links_label": "Eelvaade linkidele selles foorumis",
+                "preview_internal_links_help": "Selle foorumi aruteludele, kasutajatele, siltidele ja teistele lehtedele viitavate linkide eelvaated kuvatakse andmebaasist. Kasutajad näevad ainult seda, mille nägemiseks neil on õigus.\n",
                 "skip_media_links_label": "Jäta meediafailide lingid vahele",
                 "skip_media_links_help": "Ära näita eelvaateid linkidele, mis viitavad piltidele ning heli- ja audiofailidele.",
                 "max_previews_per_post_label": "Eelvaateid postituse kohta",
