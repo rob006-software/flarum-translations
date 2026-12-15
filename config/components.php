@@ -1181,7 +1181,7 @@ return [
 		'tag' => 'https://raw.githubusercontent.com/imorland/syndication/2.0.0/resources/locale/en.yml',
 	],
 	'ianm-twofactor' => [
-		'tag' => 'https://raw.githubusercontent.com/imorland/flarum-ext-twofactor/2.1.0/locale/en.yml',
+		'tag' => 'https://raw.githubusercontent.com/imorland/flarum-ext-twofactor/2.1.1/locale/en.yml',
 	],
 	'import-ai-webhook-notification' => [
 		'tag' => 'https://raw.githubusercontent.com/import-ai/flarum-webhook-notification/v0.1.5/locale/en.yml',
