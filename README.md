@@ -910,6 +910,7 @@ Missing extension? Read [this](https://github.com/rob006-software/flarum-transla
 | [`fof-reactions`](https://weblate.rob006.net/projects/flarum2/fof-reactions) | [`fof/reactions`](https://github.com/FriendsOfFlarum/reactions) |
 | [`fof-recaptcha`](https://weblate.rob006.net/projects/flarum2/fof-recaptcha) | [`fof/recaptcha`](https://github.com/FriendsOfFlarum/recaptcha) |
 | [`fof-rich-text`](https://weblate.rob006.net/projects/flarum2/fof-rich-text) | [`fof/rich-text`](https://github.com/FriendsOfFlarum/rich-text) |
+| [`fof-secure-https`](https://weblate.rob006.net/projects/flarum2/fof-secure-https) | [`fof/secure-https`](https://github.com/FriendsOfFlarum/secure-https) |
 | [`fof-sentry`](https://weblate.rob006.net/projects/flarum2/fof-sentry) | [`fof/sentry`](https://github.com/FriendsOfFlarum/sentry) |
 | [`fof-seo`](https://weblate.rob006.net/projects/flarum2/fof-seo) | [`fof/seo`](https://github.com/FriendsOfFlarum/seo) |
 | [`fof-share-social`](https://weblate.rob006.net/projects/flarum2/fof-share-social) | [`fof/share-social`](https://github.com/FriendsOfFlarum/share-social) |
@@ -1192,7 +1193,9 @@ Missing extension? Read [this](https://github.com/rob006-software/flarum-transla
 | [`ianm-gravatar`](https://weblate.rob006.net/projects/flarum2/ianm-gravatar) | [`ianm/gravatar`](https://github.com/imorland/gravatar) |
 | [`ianm-html-head`](https://weblate.rob006.net/projects/flarum2/ianm-html-head) | [`ianm/html-head`](https://github.com/imorland/html-head) |
 | [`ianm-log-viewer`](https://weblate.rob006.net/projects/flarum2/ianm-log-viewer) | [`ianm/log-viewer`](https://github.com/imorland/flarum-ext-log-viewer) |
+| [`ianm-oauth-amazon`](https://weblate.rob006.net/projects/flarum2/ianm-oauth-amazon) | [`ianm/oauth-amazon`](https://github.com/imorland/flarum-ext-oauth-amazon) |
 | [`ianm-oauth-reddit`](https://weblate.rob006.net/projects/flarum2/ianm-oauth-reddit) | [`ianm/oauth-reddit`](https://github.com/imorland/flarum-ext-oauth-reddit) |
+| [`ianm-oauth-twitch`](https://weblate.rob006.net/projects/flarum2/ianm-oauth-twitch) | [`ianm/oauth-twitch`](https://github.com/imorland/flarum-ext-oauth-twitch) |
 | [`ianm-online-guests`](https://weblate.rob006.net/projects/flarum2/ianm-online-guests) | [`ianm/online-guests`](https://github.com/imorland/flarum-ext-online-guests-widget) |
 | [`ianm-syndication`](https://weblate.rob006.net/projects/flarum2/ianm-syndication) | [`ianm/syndication`](https://github.com/imorland/syndication) |
 | [`ianm-twofactor`](https://weblate.rob006.net/projects/flarum2/ianm-twofactor) | [`ianm/twofactor`](https://github.com/imorland/flarum-ext-twofactor) |
@@ -1229,6 +1232,7 @@ Missing extension? Read [this](https://github.com/rob006-software/flarum-transla
 | [`michaelbelgium-mybb-to-flarum`](https://weblate.rob006.net/projects/flarum2/michaelbelgium-mybb-to-flarum) | [`michaelbelgium/mybb-to-flarum`](https://github.com/MichaelBelgium/mybb_to_flarum) |
 | [`migratetoflarum-fake-data`](https://weblate.rob006.net/projects/flarum2/migratetoflarum-fake-data) | [`migratetoflarum/fake-data`](https://github.com/migratetoflarum/fake-data) |
 | [`mrcaspan-flarum2-events-calendar`](https://weblate.rob006.net/projects/flarum2/mrcaspan-flarum2-events-calendar) | [`mrcaspan/flarum2-events-calendar`](https://github.com/MrCaspan/flarum2-events-calendar) |
+| [`nuovacaptur-themoneytizer`](https://weblate.rob006.net/projects/flarum2/nuovacaptur-themoneytizer) | [`nuovacaptur/flarum-themoneytizer`](https://github.com/Dom-9494/flarum-themoneytizer) |
 | [`nuovacaptur-registration-roles`](https://weblate.rob006.net/projects/flarum2/nuovacaptur-registration-roles) | [`nuovacaptur/registration-roles`](https://github.com/Dom-9494/registration-roles) |
 | [`nwnuyhs-for-you`](https://weblate.rob006.net/projects/flarum2/nwnuyhs-for-you) | [`nwnuyhs/flarum-for-you`](https://github.com/nwnuyhs/flarum-for-you) |
 | [`nwnuyhs-history`](https://weblate.rob006.net/projects/flarum2/nwnuyhs-history) | [`nwnuyhs/flarum-history`](https://github.com/nwnuyhs/flarum-history) |
