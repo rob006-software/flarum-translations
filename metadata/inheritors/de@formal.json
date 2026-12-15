@@ -17635,9 +17635,16 @@
                     "scopes_help": "b7b83b1a25ab4e3eb746bdd57393df9b b7b83b1a25ab4e3eb746bdd57393df9b",
                     "scopes_label": "cb5ac2b9489d625c81348dced58f863b cb5ac2b9489d625c81348dced58f863b"
                 },
+                "permissions": {
+                    "connect_label": "827663c58d6d1e0633c3b31f36ce637a 827663c58d6d1e0633c3b31f36ce637a"
+                },
                 "secret_modal": {
                     "client_id_label": "eeb1efbd26704027efcf2f69b4db01db eeb1efbd26704027efcf2f69b4db01db",
                     "client_secret_label": "a254e59ef848309d714c9ee8d855a57e a254e59ef848309d714c9ee8d855a57e",
+                    "close_button": "0bf35cbbb9c546011bb2ed549d5fbd5c 0bf35cbbb9c546011bb2ed549d5fbd5c",
+                    "intro": "6045f3b5f9cceb80893ffb7a8d47d40c 6045f3b5f9cceb80893ffb7a8d47d40c",
+                    "rotated_intro": "da76f340ef8d95850e82e981428fa7ea da76f340ef8d95850e82e981428fa7ea",
+                    "rotated_title": "d324975dbfb75abbb622dc934238f03c d324975dbfb75abbb622dc934238f03c",
                     "title": "a696c49f9da7ddb60c103663371386d3 a696c49f9da7ddb60c103663371386d3"
                 },
                 "sections": {
@@ -17647,6 +17654,8 @@
                     }
                 },
                 "settings": {
+                    "allow_admin_clients_help": "b58aefe25abcaaa77bf803b8373c1614 b58aefe25abcaaa77bf803b8373c1614",
+                    "allow_admin_clients_label": "709a98cebd8fd6f4118c362f000f4154 709a98cebd8fd6f4118c362f000f4154",
                     "allow_self_registered_clients_help": "f61967ee66bf02e744cd410ee7971721 f61967ee66bf02e744cd410ee7971721",
                     "allow_self_registered_clients_label": "6bbc6ba939986b1ef0887af5108ae967 6bbc6ba939986b1ef0887af5108ae967",
                     "source_dynamic": "b2e531393e2053f235887c0204e0559d b2e531393e2053f235887c0204e0559d",
@@ -17659,7 +17668,8 @@
                 }
             },
             "api": {
-                "scope_unknown_message": "c1786a6d02dd3ed8cad9976aebdc41c7 c1786a6d02dd3ed8cad9976aebdc41c7"
+                "scope_unknown_message": "c1786a6d02dd3ed8cad9976aebdc41c7 c1786a6d02dd3ed8cad9976aebdc41c7",
+                "scopes_empty_message": "ae0c5d50d8f71d0605ea76d9d903a491 ae0c5d50d8f71d0605ea76d9d903a491"
             },
             "forum": {
                 "connected_apps": {
@@ -17678,6 +17688,7 @@
                 "consent": {
                     "approve_button": "bc0a4d936c666f68ea0b631701c25431 bc0a4d936c666f68ea0b631701c25431",
                     "deny_button": "4b97278b444c0203fc17d7b93a39f5c7 4b97278b444c0203fc17d7b93a39f5c7",
+                    "details_changed": "34fd41a34fe6ce9f3b8c652ba6cd0cfa 34fd41a34fe6ce9f3b8c652ba6cd0cfa",
                     "from_host": "9db3b37fbfee7dbc429d1fbea8a1cb5c 9db3b37fbfee7dbc429d1fbea8a1cb5c",
                     "intro": "754d14da84980f6a87153e301ed40a1f 754d14da84980f6a87153e301ed40a1f",
                     "redirect_host": "7602110310a07040c591928ad3136292 7602110310a07040c591928ad3136292",
@@ -17690,6 +17701,7 @@
                 "gambits": {
                     "users": {
                         "connected": {
+                            "hint": "eeb1efbd26704027efcf2f69b4db01db eeb1efbd26704027efcf2f69b4db01db",
                             "key": "07ffe13d74039aea50335bacea823f59 07ffe13d74039aea50335bacea823f59"
                         }
                     }
@@ -18197,7 +18209,7 @@
                     }
                 },
                 "tag_selection_modal": {
-                    "bypass_requirements": "c8632a4f3f0f6a8b5f6c6409ac3e3678 c8632a4f3f0f6a8b5f6c6409ac3e3678",
+                    "bypass_requirements": "a1f9978f5441dbdfd560ad59788136fa a1f9978f5441dbdfd560ad59788136fa",
                     "choose_primary_placeholder": "56e3084b0a9063075cb493f0f8915c2b ca980588681350a9870f35c225bdf774",
                     "choose_secondary_placeholder": "e51df5f5edb45eded5cff13786ea2dc4 e51df5f5edb45eded5cff13786ea2dc4",
                     "choose_tags_placeholder": "e51df5f5edb45eded5cff13786ea2dc4 e51df5f5edb45eded5cff13786ea2dc4",
