@@ -3,7 +3,7 @@
         "forum": {
             "discussion-removed": "See vestlus on kustutatud.",
             "push": {
-                "discussion-list-new-activity": "",
+                "discussion-list-new-activity": "{count, plural, one {Näitab # uuendatud vestlust} other {Näitab # uuendatud vestlust}}",
                 "discussion-list-new-activity-with-auto-release": ""
             },
             "typing-indicator": {
@@ -46,8 +46,8 @@
                 "typing-indicator": "Trükkimise indikaator",
                 "typing-indicator-help": "",
                 "index-typing-indicator": "Vestluste nimekiri trükkimise täpid",
-                "index-typing-indicator-help": "",
-                "index-typing-indicator-restricted": "",
+                "index-typing-indicator-help": "Kui see on sisse lülitatud, siis näidatakse vestluste nimekirjas tagasihoidlikku ikooni iga avalikult nähtava vestluse juures, kuhu keegi parasjagu kirjutab. Nimesid ei näidata.",
+                "index-typing-indicator-restricted": "Kirjutamise täpid vestluste nimekirjas piiratud ligipääsuga siltides",
                 "index-typing-indicator-restricted-help": ""
             },
             "sections": {
@@ -60,7 +60,7 @@
                     "label": "Teavitused"
                 },
                 "typing": {
-                    "description": "",
+                    "description": "Näita liikmetele, kui keegi teine kirjutab vastust.",
                     "label": "Kirjutamise indikaatorid"
                 }
             }

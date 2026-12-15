@@ -2,19 +2,19 @@
     "import-ai-webhook-notification": {
         "forum": {
             "settings": {
-                "notify_webhook_label": ""
+                "notify_webhook_label": "Veebihaak"
             }
         },
         "admin": {
             "settings": {
-                "webhook_url_label": "",
-                "webhook_url_help": "",
-                "webhook_token_label": "",
-                "webhook_token_help": "",
+                "webhook_url_label": "Veebihaagi URL",
+                "webhook_url_help": "URL, kuhu saadetakse teavituste veebihaagid. Keelamiseks jäta tühjaks.",
+                "webhook_token_label": "Kandjaluba",
+                "webhook_token_help": "Valikuline kandjaluba Authorization-päise jaoks.",
                 "timeout_label": "Aegumine (sekundites)",
                 "timeout_help": "Pärundy aegumine sekundites. Vaikeväärtus on 30.",
                 "retry_count_label": "Uuesti proovimiste arv",
-                "retry_count_help": "",
+                "retry_count_help": "Korduskatsete arv ebaõnnestumise korral. Vaikeväärtus on 3.",
                 "channel_icon_label": "Kanali ikoon",
                 "channel_icon_help": " ikooni klass (nt., fas fa-globe).",
                 "channel_label_label": "Kanali silt",
