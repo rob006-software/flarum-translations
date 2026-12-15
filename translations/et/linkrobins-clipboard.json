@@ -3,9 +3,9 @@
         "admin": {
             "settings": {
                 "copy_enable_label": "Kasuta koodiplokkides kopeerimise nuppu",
-                "copy_enable_help": "",
+                "copy_enable_help": "Kui see on sisse lülitatud, näidatakse postitustes iga koodiploki juures kopeerimisnuppu. Külastajad saavad sellel klikkides koodi lõikelauale kopeerida.",
                 "themes_label": "Kopeerimise nupu stiil",
-                "themes_help": "",
+                "themes_help": "Vali kopeerimisnupu visuaalne stiil. Iga kujundus kasutab erinevaid ikoone, värve ja paigutust.",
                 "themes": {
                     "default": "Vaikeväärtus",
                     "github": "GitHub",
@@ -16,7 +16,7 @@
                     "segmentfault": "SegmentFault"
                 },
                 "codeLang_label": "Näita koodiplokkidel keele koodi",
-                "codeLang_help": ""
+                "codeLang_help": "Näita iga koodiploki paremas ülanurgas tuvastatud programmeerimiskeelt (nt. python, bash, javascript). Nõuab süntaksi esiletõstjat, mis lisab koodielementidele klassi language-X."
             }
         },
         "forum": {
@@ -25,7 +25,7 @@
             "ok_btn": "Kopeeritud",
             "error_btn": "Viga",
             "no_support": "Pole toetatud",
-            "msg": ""
+            "msg": "Vajuta {actionKey}, et {action}"
         }
     }
 }

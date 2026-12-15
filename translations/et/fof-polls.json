@@ -8,17 +8,17 @@
                 },
                 "discussion_polls": {
                     "heading": "Vestluse küsitlused",
-                    "help": ""
+                    "help": "Need valikud reguleerivad postitustele lisatud küsitlusi."
                 },
                 "enable_discussion_polls": "Lülita küsitluste kasutamine sisse",
-                "enable_discussion_polls_help": "",
+                "enable_discussion_polls_help": "Kui see on sisse lülitatud, saavad kasutajad luua arutelupostituste sees küsitlusi. Keela see valik, kui soovid kasutada ainult üldiseid küsitlusi.",
                 "global_polls": {
                     "heading": "Üldised küsitlused",
                     "help": "Need seaded määravad üldised küsitluste funktsioonid."
                 },
                 "image": {
                     "heading": "Pildi seaded",
-                    "help": ""
+                    "help": "Seadista piltide üleslaadimise piirangud ja mõõtmed. Pildid teisendatakse automaatselt WebP-vormingusse ning neist luuakse kohanduvad variandid."
                 },
                 "enable_global_polls": "Lülita sisse üldiste küsitluste kasutamine",
                 "enable_global_polls_help": "Üldised küsitlused pole seotud ühegi konkreetse postitusega ja neid võib näha eraldi küsitluste leheküljelt.",
@@ -27,11 +27,11 @@
                 "max_options": "Maksimaalne vastusevariantide arv küsitluses",
                 "options_color_blend": "Teksti värv küsitluste vastusevalikutes",
                 "options_color_blend_help": "Kasuta seda valikut, et teha küsitluse vastusevariandid paremini loetavaks. Lülita see valik välja, kui see põhjustab mingeid probleeme sinu foorumi välimusega.",
-                "max_image_upload_size": "",
-                "max_image_upload_size_help": "",
-                "image_height": "",
-                "image_width": "",
-                "image_dimensions_help": ""
+                "max_image_upload_size": "Maksimaalne üleslaadimise suurus (KB)",
+                "max_image_upload_size_help": "Üleslaaditavate piltide maksimaalne failimaht kilobaitides. Pildid teisendatakse pärast üleslaadimist automaatselt WebP-vormingusse ja nende suurust muudetakse, mistõttu on lõplik salvestatud maht tavaliselt tunduvalt väiksem. Vaikimisi on see 10240 KB (10 MB).",
+                "image_height": "Muuda pildi kõrgust (pikslites)",
+                "image_width": "Muuda pildi laiust (pikslites)",
+                "image_dimensions_help": "Salvestatud piltide baasmõõtmed. Kui lähtepilt on piisavalt suur, luuakse HiDPI-variandid (@2x, @3x) automaatselt."
             },
             "permissions": {
                 "view_results_without_voting": "Vaata tulemusi ilma hääletamata",
@@ -65,10 +65,10 @@
                 "total_votes": "Anti {count, plural, one {# hääl} other {# häält}}",
                 "draft_label": "Mustand",
                 "scheduled_label": "Ajastatud {date}",
-                "scheduled_error_tooltip": ""
+                "scheduled_error_tooltip": "Ajastatud avaldamine ebaõnnestus. Ava küsitlus, et näha miks."
             },
             "poll_controls": {
-                "toggle_dropdown_accessible_label": "",
+                "toggle_dropdown_accessible_label": "Lülita küsitluse menüüd",
                 "edit_label": "Muuda",
                 "delete_label": "Kustuta",
                 "view_label": "Vaata",
@@ -174,7 +174,7 @@
                 "include_question": "Sa pead lisama ka küsimuse",
                 "max": "Sul võib olla maksimaalselt {max} vastusevarianti",
                 "min": "Sa pead lisama vähemalt 2 vastusevarianti",
-                "empty_answers": "",
+                "empty_answers": "{count, plural, one {# vastus on tühi — palun täida see või eemalda see.} other {# vastust on tühjad — palun täida need või eemalda need.}}",
                 "no_voters": "Vastuseid pole",
                 "option_placeholder": "Vastus",
                 "image_option_placeholder": "Link pildile (valikuline)",
@@ -197,7 +197,7 @@
                     "help": "Laadi üles pilt, mida näidatakse küsitluse kõrval (valikuline).",
                     "alt_label": "Pildi alt tekst",
                     "alt_help_text": "See tekst on nõutud, kui pilt on lisatud. Teksti näidatakse, kui pildi laadimine ebaõnnestub.",
-                    "url_deprecated": ""
+                    "url_deprecated": "See küsitlus kasutab välise pildi URL-i. Välised URL-id pole enam toetatud ja eemaldatakse tulevases versioonis. Palun laadi pilt üleslaadimisnupu abil uuesti üles."
                 },
                 "poll_option_image": {
                     "label": "Küsitluse vastuse pilt",
