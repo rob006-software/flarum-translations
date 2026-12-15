@@ -7,8 +7,8 @@
                     "helptext": "Par défaut, les URL des Gravatars sont récupérées directement depuis gravatar.com. Cela permet à toutes les demandes de Gravatars d'être traitées directement par le forum lui-même."
                 },
                 "base-url": {
-                    "title": "",
-                    "helptext": "",
+                    "title": "URL miroir des Gravatars",
+                    "helptext": "Laissez vide pour utiliser gravatar.com. Si gravatar.com est bloqué ou trop lent, saisissez l'URL de l'avatar d'un miroir compatible avec Gravatar, tel que https://gravatar.loli.net/avatar/. Les gravatars acheminés via un proxy sont également récupérés à partir de ce site.",
                     "invalid": ""
                 },
                 "allow-uploads": {
