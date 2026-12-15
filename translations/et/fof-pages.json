@@ -21,14 +21,14 @@
                 "url_placeholder": "URL"
             },
             "page_selection_modal": {
-                "empty_text": "",
-                "load_more_button": "",
-                "results_text": "",
-                "retry_button": "",
-                "search_error": "",
-                "search_label": "",
-                "search_placeholder": "",
-                "title": ""
+                "empty_text": "Lehekülgi ei leitud.",
+                "load_more_button": "=> core.ref.load_more",
+                "results_text": "{count, plural, one {# lehekülg laaditud} other {# lehekülge laaditud}}",
+                "retry_button": "=> fof-pages.ref.retry",
+                "search_error": "Lehekülgede laadimine ebaõnnestus.",
+                "search_label": "Otsi lehekülgi pealkirja järgi",
+                "search_placeholder": "Otsi pealkirja järgi",
+                "title": "Vali lehekülg"
             },
             "pages": {
                 "create_button": "Loo lehekülg"
@@ -41,12 +41,12 @@
                 "restricted": "Vaata piiratud lehekülgi"
             },
             "select_page_setting": {
-                "choose_button": "",
-                "clear_button": "",
-                "deleted_label": "",
-                "load_error": "",
-                "retry_button": "",
-                "unloaded_label": ""
+                "choose_button": "Vali lehekülg",
+                "clear_button": "Tühjenda",
+                "deleted_label": "(kustutatud lehekülg)",
+                "load_error": "Lehekülje laadimine ebaõnnestus.",
+                "retry_button": "=> fof-pages.ref.retry",
+                "unloaded_label": "Lehekülg {id}"
             },
             "badges": {
                 "hidden": "Mustand",
@@ -54,13 +54,13 @@
             }
         },
         "api": {
-            "search_too_long_message": ""
+            "search_too_long_message": "Otsing on liiga pikk."
         },
         "ref": {
             "content": "Sisu",
             "create_page": "Loo lehekülg",
             "pages": "Leheküljed",
-            "retry": "",
+            "retry": "Proovi uuesti",
             "slug": "Slug",
             "title": "Pealkiri",
             "url": "URL"
