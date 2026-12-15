@@ -2,12 +2,12 @@
     "fof-horizon": {
         "admin": {
             "settings": {
-                "locked_by_env": "",
-                "locked_by_code": "",
-                "mail_title": "",
-                "mail_help": "",
-                "email_concurrency": "",
-                "email_concurrency_help": "",
+                "locked_by_env": "Määratud keskkonnamuutujaga väärtusele {value} — muuda seda seal, mitte siin.",
+                "locked_by_code": "Määratud koodis (config.php või extend.php) väärtusele {value} — muuda seda seal, mitte siin.",
+                "mail_title": "E-kirjade kohaletoimetamine",
+                "mail_help": "Määra, mitu e-kirja saadetakse korraga. Iga töötaja saadab ühe e-kirja korraga,\nseega tähistab see samaaegselt väljuvate kirjade arvu. Sea see oma meiliteenuse\npakkuja samaaegsete ühenduste piirangule vastavaks, et sa seda ei ületaks.\nVaikeväärtuse (1) kasutamiseks jäta väli tühjaks.\n",
+                "email_concurrency": "Samaaegselt väljaminevad e-mailid",
+                "email_concurrency_help": "Korraga edastatavate e-kirjade maksimaalne arv. Kui keskkonnamuutuja\n(REDIS_HORIZON_EMAIL_CONCURRENCY) või faili config.php väärtus on määratud,\nkirjutab see siinse valiku üle.\n",
                 "trim_title": "Kärpimise seaded",
                 "trim_help": "Siin saad seadistada kui kaua (minutites) sa soovid Horizoni\ntöölaual viimaseid ja ebaõnnestunud täid hoida, tavaliselt hoitakse\nviimaseid töid üks tund ja ebaõnnestunud töid terve nädala.\n",
                 "trim_recent": "Kärbi viimaseid teid",
@@ -23,9 +23,9 @@
                 "trim_monitored": "Kärbi jälgitavaid töid",
                 "trim_monitored_help": "Seda tabelit kasutatakse Horizon töölaual jälgitud tööde näitamiseks.\n",
                 "supervisor_title": "Töötaja seaded",
-                "supervisor_help": "",
-                "memory_limit": "",
-                "memory_limit_help": ""
+                "supervisor_help": "Horizon käitab järjekorra töötajaid tasandatud profiilides (standard, fast,\nlong, emails). Töötajate arvu, mälu ja järjekordi seadistatakse igas paigalduses\neraldi keskkonnamuutujate REDIS_HORIZON_*, faili config.php (võtme \"horizon\" all)\nvõi failis extend.php oleva Horizoni laiendaja kaudu — täpsemat teavet vaata\nlisaprogrammi README-failist. Pärast töötajate seadistuse muutmist taaskäivita Horizon.\n",
+                "memory_limit": "Peaprotsessi mälulimiit (MB)",
+                "memory_limit_help": "Horizoni peamise järelevalveprotsessi mälulimiit: selle ületamisel\ntaaskäivitab peaprotsess end ise. Iga töötaja mälu määrab tema enda järelevalveprotsess.\n"
             },
             "stats": {
                 "queue_heading": "Järjekord",
@@ -34,8 +34,8 @@
                 "refresh": "Värskenda",
                 "error": {
                     "title": "Ühenduse viga",
-                    "fetch_failed": "",
-                    "setup_docs": ""
+                    "fetch_failed": "Horizoni statistika tõmbamine ebaõnnestus. Palun kontrolli oma Redise seadeid.",
+                    "setup_docs": "Vaata Redise seadistamise dokumentatsiooni"
                 },
                 "health": {
                     "excellent": "Suurepärane",
@@ -44,33 +44,33 @@
                     "critical": "Kriitiline",
                     "tooltip_heading": "Tervis: {score}/100",
                     "factor": {
-                        "status": "",
-                        "wait": "",
-                        "memory": ""
+                        "status": "Horizon on {value}",
+                        "wait": "Pikk järjekorra ooteaeg: {value}",
+                        "memory": "Redise mälukoormus: {value}"
                     }
                 },
                 "status": {
                     "running": "Käimas",
                     "paused": "Peatatud",
                     "inactive": "Mitteaktiivne",
-                    "paused_pending": ""
+                    "paused_pending": "Peatatud · {count} ootamas"
                 },
                 "period": {
-                    "minutes": "",
+                    "minutes": "viimased {count} minutit",
                     "hour": "viimane tund",
-                    "hours": "",
+                    "hours": "viimased {count} tundi",
                     "day": "viimane päev",
-                    "days": ""
+                    "days": "viimased {count} päeva"
                 },
                 "data": {
-                    "processes": "",
+                    "processes": "Tööprotsessid",
                     "jobs-per-minute": "Töid minutis",
                     "pending-jobs": "Ootel tööd",
                     "recent-jobs": "Tööd",
                     "failed-jobs": "Ebaõnnestunud tööd",
                     "max-wait": "Maksimaalne ootamine",
                     "slowest-queue": "Aeglaseimad järjekorrad",
-                    "highest-throughput-queue": "",
+                    "highest-throughput-queue": "Kõige hõivatum järjekord",
                     "redis-used-memory": "Kasutatud Redis mälu",
                     "redis-peak-memory": "Redis mälu kõrgeim kasutus",
                     "redis-max-memory": "Redis maks. mälu",
@@ -92,13 +92,13 @@
                     "max-throughput": "Maks. läbilaskevõime"
                 },
                 "tile": {
-                    "processes": "",
-                    "jobs_per_minute": "",
+                    "processes": "Töötaja protsessid",
+                    "jobs_per_minute": "Tööd /Min",
                     "max_wait": "Maks. ootamine",
                     "status": "Staatus"
                 },
                 "horizon_max_wait_none": "Pole",
-                "horizon_max_wait_value": "",
+                "horizon_max_wait_value": "{seconds}s järjekorras {queue}",
                 "heading": "Järjekorra ülevaade"
             }
         }
