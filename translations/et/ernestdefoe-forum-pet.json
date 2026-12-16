@@ -34,7 +34,7 @@
                 "happy": "õnnelik",
                 "eating": "söömine",
                 "sleepy": "unine",
-                "excited": "erutatud",
+                "excited": "elevil",
                 "celebrating": ""
             },
             "mood": {
@@ -71,7 +71,7 @@
             },
             "done": {
                 "feed": "Täna söödetud",
-                "play": ""
+                "play": "Täna mängitud"
             },
             "did": {
                 "feed": "",
@@ -82,7 +82,7 @@
                     "1": "",
                     "2": "",
                     "3": "",
-                    "4": ""
+                    "4": "{member}, see oli maitsev!"
                 },
                 "play": {
                     "1": "",
@@ -136,11 +136,11 @@
                 "play": "",
                 "not_allowed": "",
                 "offline": "",
-                "dismiss": ""
+                "dismiss": "Eira"
             },
             "corner": {
                 "open": "",
-                "close": ""
+                "close": "Sulge"
             },
             "visit": "",
             "art_label": ""
@@ -148,9 +148,9 @@
         "admin": {
             "settings": {
                 "name": "",
-                "name_help": "",
+                "name_help": "Kuni 40 märki.",
                 "species": "",
-                "skin": "",
+                "skin": "Nahk",
                 "look_help": "",
                 "growth": "",
                 "growth_hatch": "",
@@ -167,11 +167,11 @@
                 "corner": "",
                 "corner_help": "",
                 "nav": "",
-                "art": "",
+                "art": "Sinu enda kunst",
                 "art_help": "",
-                "art_upload": "",
-                "art_replace": "",
-                "art_remove": ""
+                "art_upload": "Üles laaditud",
+                "art_replace": "Asenda",
+                "art_remove": "Eemalda"
             },
             "errors": {
                 "forum_pet_upload_too_big": "",
@@ -182,35 +182,35 @@
             "species": {
                 "dumpling": "",
                 "sprout": "",
-                "comet": ""
+                "comet": "Komeet"
             },
             "skins": {
-                "peach": "",
-                "snow": "",
+                "peach": "Virsik",
+                "snow": "Lumi",
                 "cocoa": "",
                 "meadow": "",
                 "mint": "",
-                "autumn": "",
-                "sky": "",
+                "autumn": "Kevad",
+                "sky": "Taevas",
                 "ember": "",
                 "violet": ""
             },
             "states": {
                 "idle": "",
-                "happy": "",
-                "eating": "",
-                "sleepy": "",
-                "excited": "",
+                "happy": "Õnnelik",
+                "eating": "Sööb",
+                "sleepy": "Unine",
+                "excited": "Elevil",
                 "celebrating": ""
             },
             "permissions": {
-                "view": "",
-                "care": ""
+                "view": "See on foorumi lemmikloom",
+                "care": "Sööda ja mängi foorumi lemmikloomaga"
             }
         },
         "lib": {
             "gdpr": {
-                "export": "",
+                "export": "Päevad, mil toitsid või mängisid foorumi lemmikloomaga.",
                 "delete": ""
             }
         }
