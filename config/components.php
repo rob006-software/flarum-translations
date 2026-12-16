@@ -1099,7 +1099,7 @@ return [
 		'__builtInLanguages' => ['zh_Hans'],
 	],
 	'huoxin-money-reward' => [
-		'tag' => 'https://raw.githubusercontent.com/huoxin233/flarum-ext-money-reward/2.0.0/locale/en.yml',
+		'tag' => 'https://raw.githubusercontent.com/huoxin233/flarum-ext-money-reward/2.0.1/locale/en.yml',
 		'__builtInLanguages' => ['zh_Hans'],
 	],
 	'huoxin-money-with-history' => [
