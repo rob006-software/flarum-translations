@@ -3938,7 +3938,8 @@ Regeln werden von oben nach unten abgeglichen, und die erste Übereinstimmung ha
 
 #### [`fof-upload.admin.help_texts.s3_acl`](https://weblate.rob006.net/translate/flarum2/fof-upload/de@formal/?q=context%3A%3D%22fof-upload.admin.help_texts.s3_acl%22)
 
-> Applied to each uploaded object. Leave blank for the provider default (usually private).
+> Sent with each uploaded object. Leave blank to send none: the provider's or bucket's default applies (usually private).
+> Keep it blank for Amazon S3 buckets with ACLs disabled, the default since April 2023.
 > Use &lt;code&gt;public-read&lt;/code&gt; if files must be readable directly from the bucket.
 >
 

@@ -2,8 +2,8 @@
 
 Translations for Estonian (`et`) are inherited from Flarum 1.x, but they can be adjusted
 independently after inheritance. This page lists all strings which have the same source string on both
-sides, but do not match between them: **5** are translated differently and **814** are
-translated only in `et`. Altogether they cover **67** components.
+sides, but do not match between them: **7** are translated differently and **849** are
+translated only in `et`. Altogether they cover **72** components.
 
 <!-- {% raw %} -->
 
@@ -12,6 +12,7 @@ translated only in `et`. Altogether they cover **67** components.
 
 | Component | Different translations | Missing translations |
 | --- | --- | --- |
+| `antoinefr-money` | 0 | [2](#antoinefr-money-missing) |
 | `datlechin-passkey` | 0 | [14](#datlechin-passkey-missing) |
 | `el-choco-admin-console` | 0 | [2](#el-choco-admin-console-missing) |
 | `ernestdefoe-aurora` | 0 | [20](#ernestdefoe-aurora-missing) |
@@ -25,14 +26,14 @@ translated only in `et`. Altogether they cover **67** components.
 | `fof-bookmarks` | 0 | [6](#fof-bookmarks-missing) |
 | `fof-categories` | 0 | [1](#fof-categories-missing) |
 | `fof-follow-tags` | 0 | [10](#fof-follow-tags-missing) |
-| `fof-geoip` | 0 | [34](#fof-geoip-missing) |
-| `fof-horizon` | 0 | [5](#fof-horizon-missing) |
-| `fof-linguist` | 0 | [1](#fof-linguist-missing) |
+| `fof-geoip` | 0 | [46](#fof-geoip-missing) |
+| `fof-horizon` | 0 | [7](#fof-horizon-missing) |
+| `fof-linguist` | 0 | [4](#fof-linguist-missing) |
 | `fof-mailing` | 0 | [19](#fof-mailing-missing) |
 | `fof-moderator-warnings` | 0 | [1](#fof-moderator-warnings-missing) |
 | `fof-move-posts` | 0 | [7](#fof-move-posts-missing) |
-| `fof-polls` | 0 | [30](#fof-polls-missing) |
-| `fof-rich-text` | 0 | [4](#fof-rich-text-missing) |
+| `fof-polls` | 0 | [32](#fof-polls-missing) |
+| `fof-rich-text` | 0 | [6](#fof-rich-text-missing) |
 | `fof-sentry` | 0 | [3](#fof-sentry-missing) |
 | `fof-seo` | 0 | [44](#fof-seo-missing) |
 | `fof-signature` | 0 | [8](#fof-signature-missing) |
@@ -53,6 +54,9 @@ translated only in `et`. Altogether they cover **67** components.
 | `huseyinfiliz-notificationhub` | 0 | [1](#huseyinfiliz-notificationhub-missing) |
 | `huseyinfiliz-pickem` | 0 | [3](#huseyinfiliz-pickem-missing) |
 | `huseyinfiliz-sticky-title` | 0 | [1](#huseyinfiliz-sticky-title-missing) |
+| `ianm-gravatar` | 0 | [3](#ianm-gravatar-missing) |
+| `ianm-syndication` | [1](#ianm-syndication) | 0 |
+| `import-ai-webhook-notification` | 0 | [6](#import-ai-webhook-notification-missing) |
 | `linkrobins-birdseye` | 0 | [49](#linkrobins-birdseye-missing) |
 | `linkrobins-discussion-banners` | 0 | [4](#linkrobins-discussion-banners-missing) |
 | `michaelbelgium-ai-autoreply` | 0 | [3](#michaelbelgium-ai-autoreply-missing) |
@@ -64,7 +68,7 @@ translated only in `et`. Altogether they cover **67** components.
 | `prm-moderation` | 0 | [1](#prm-moderation-missing) |
 | `prm-rank-banner` | 0 | [21](#prm-rank-banner-missing) |
 | `prm-trade-feedback` | 0 | [1](#prm-trade-feedback-missing) |
-| `quasimo-carousel-grids` | 0 | [20](#quasimo-carousel-grids-missing) |
+| `quasimo-carousel-grids` | 0 | [23](#quasimo-carousel-grids-missing) |
 | `quasimo-tag-sidebar` | 0 | [5](#quasimo-tag-sidebar-missing) |
 | `ralkage-account-lockout` | 0 | [7](#ralkage-account-lockout-missing) |
 | `ralkage-ad-management` | 0 | [3](#ralkage-ad-management-missing) |
@@ -79,6 +83,7 @@ translated only in `et`. Altogether they cover **67** components.
 | `tapao-custom-landing-page` | [1](#tapao-custom-landing-page) | 0 |
 | `tapao-line-notification` | 0 | [4](#tapao-line-notification-missing) |
 | `vlssu-cravatar` | 0 | [2](#vlssu-cravatar-missing) |
+| `walsgit-recycle-bin` | [1](#walsgit-recycle-bin) | 0 |
 
 
 ## Different translations
@@ -110,6 +115,20 @@ See vormindamine ei sõltu postituse vormindamisest. Kui BB-koodi ja/või Markdo
 -Lehekülgedeks jagmine vestluse sees
 +Lisa navigeerimine kerimisriba alla
 ```
+
+
+### `ianm-syndication`
+
+#### [`ianm-syndication.admin.settings.forum-link-format.help`](https://weblate.rob006.net/translate/flarum2/ianm-syndication/et/?q=context%3A%3D%22ianm-syndication.admin.settings.forum-link-format.help%22)
+
+> The format (Atom or RSS) of the feeds advertised to browsers and feed readers, and of the feed icons when they are shown.
+
+```diff
+-Vali, mis vormingut (Atom või RSS) peaks foorumi linkidel kasutama.
++Vali, mis vormingut (Atom või RSS) peaks veebisirvijatele ja uudivoolugejatele ning uudisvoo ikoonidel, kui neid näidatakse.
+```
+
+Vali, mis vormingut (Atom või RSS) peaks <del>foorumi</del><ins>veebisirvijatele</ins> <del>linkidel</del><ins>ja</ins> <del>kasutama.</del><ins>uudivoolugejatele ning uudisvoo ikoonidel, kui neid näidatakse.</ins>
 
 
 ### `prm-hero-image`
@@ -154,9 +173,42 @@ Avalehe <del>pilt</del><ins>pildid</ins>
 Lülita <ins>sisse </ins>kohandatud avaleht<del> sisse</del>
 
 
+### `walsgit-recycle-bin`
+
+#### [`walsgit-recycle-bin.admin.mass_delete_modal.text_start`](https://weblate.rob006.net/translate/flarum2/walsgit-recycle-bin/et/?q=context%3A%3D%22walsgit-recycle-bin.admin.mass_delete_modal.text_start%22)
+
+> Are you sure you want to &lt;u&gt;forever delete&lt;/u&gt; these 
+
+```diff
+-Oled sa kindel, et soovid need 
++Oled sa kindel, et soovid need <u>jäädavalt kustutada</u> 
+```
+
+Oled sa kindel, et soovid need <ins>&lt;u&gt;jäädavalt kustutada&lt;/u&gt; </ins>
+
+
 ## Missing translations
 
 These strings are translated only in `et`, so there is nothing to inherit from Flarum 1.x - they could be used to fill the gaps there. Each entry contains the English source string, followed by the translation available only in `et`.
+
+
+### `antoinefr-money` (missing)
+
+#### [`antoinefr-money.admin.settings.cascaderemove`](https://weblate.rob006.net/translate/flarum2/antoinefr-money/et/?q=context%3A%3D%22antoinefr-money.admin.settings.cascaderemove%22)
+
+> Remove money for posts when a discussion is deleted
+
+```diff
++Eemalda postituste eest antud raha, kui vestlus kustutatakse
+```
+
+#### [`antoinefr-money.admin.settings.ignore_notifying_users`](https://weblate.rob006.net/translate/flarum2/antoinefr-money/et/?q=context%3A%3D%22antoinefr-money.admin.settings.ignore_notifying_users%22)
+
+> When checking the word count of replies, only focus on the content section
+
+```diff
++Kui kontrollitakse sõnade arvu vastustes, siis keskendu ainult sisu osale
+```
 
 
 ### `datlechin-passkey` (missing)
@@ -2426,6 +2478,22 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 
 ### `fof-geoip` (missing)
 
+#### [`fof-geoip.admin.settings.allow_custom_flag_help`](https://weblate.rob006.net/translate/flarum2/fof-geoip/et/?q=context%3A%3D%22fof-geoip.admin.settings.allow_custom_flag_help%22)
+
+> When enabled, users can pick a country flag to display on their posts via their profile settings. A user-selected flag is shown to everyone and takes precedence over the IP-based flag. Requires "Show country flag for each post" to be enabled.
+
+```diff
++Kui see on sisse lülitatud, saavad kasutajad valida oma profiili seadetes riigilipu, mida näidatakse nende postituste juures. Kasutaja valitud lippu näidatakse kõigile ja see on näidatakse IP-põhise lipu asemel. Eeldab, et valik „Näita iga postituse juures riigilipp“ on sisse lülitatud.
+```
+
+#### [`fof-geoip.admin.settings.allow_custom_flag_label`](https://weblate.rob006.net/translate/flarum2/fof-geoip/et/?q=context%3A%3D%22fof-geoip.admin.settings.allow_custom_flag_label%22)
+
+> Allow users to choose a custom country flag
+
+```diff
++Luba kasutajatel valida kohandatud riigi lipp
+```
+
 #### [`fof-geoip.admin.settings.error_code_prefix`](https://weblate.rob006.net/translate/flarum2/fof-geoip/et/?q=context%3A%3D%22fof-geoip.admin.settings.error_code_prefix%22)
 
 > Code:
@@ -2440,6 +2508,14 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 
 ```diff
 +Viga:
+```
+
+#### [`fof-geoip.admin.settings.raw_http_response_label`](https://weblate.rob006.net/translate/flarum2/fof-geoip/et/?q=context%3A%3D%22fof-geoip.admin.settings.raw_http_response_label%22)
+
+> Raw HTTP Response Body
+
+```diff
++Töötlemata HTTP-vastuse sisu
 ```
 
 #### [`fof-geoip.admin.settings.request_options_label`](https://weblate.rob006.net/translate/flarum2/fof-geoip/et/?q=context%3A%3D%22fof-geoip.admin.settings.request_options_label%22)
@@ -2464,6 +2540,14 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 
 ```diff
 +Vastuse päised
+```
+
+#### [`fof-geoip.admin.settings.service_ipinfo-lite_description`](https://weblate.rob006.net/translate/flarum2/fof-geoip/et/?q=context%3A%3D%22fof-geoip.admin.settings.service_ipinfo-lite_description%22)
+
+> Use &lt;b&gt;https://ipinfo.io&lt;/b&gt; to retrieve IP information without any rate limiting or restrictions. Requires registration for a free API key.
+
+```diff
++Kasuta teenust <b>https://ipinfo.io</b> IP-teabe hankimiseks ilma päringupiirangute või muude kitsendusteta. Nõuab tasuta API-võtme registreerimist.
 ```
 
 #### [`fof-geoip.admin.settings.service_ipinfo-lite_label`](https://weblate.rob006.net/translate/flarum2/fof-geoip/et/?q=context%3A%3D%22fof-geoip.admin.settings.service_ipinfo-lite_label%22)
@@ -2506,6 +2590,30 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 +Testi teenuse seadistusi
 ```
 
+#### [`fof-geoip.admin.settings.test.help`](https://weblate.rob006.net/translate/flarum2/fof-geoip/et/?q=context%3A%3D%22fof-geoip.admin.settings.test.help%22)
+
+> Test your IP lookup service configuration with a sample IP address. Make sure to save your settings first before testing.
+
+```diff
++Testi oma IP-otsinguteenuse seadistust näidis-IP-aadressiga. Enne testimist salvesta kindlasti oma seaded.
+```
+
+#### [`fof-geoip.admin.settings.test_button`](https://weblate.rob006.net/translate/flarum2/fof-geoip/et/?q=context%3A%3D%22fof-geoip.admin.settings.test_button%22)
+
+> Test Service
+
+```diff
++Testi teenust
+```
+
+#### [`fof-geoip.admin.settings.test_error`](https://weblate.rob006.net/translate/flarum2/fof-geoip/et/?q=context%3A%3D%22fof-geoip.admin.settings.test_error%22)
+
+> An error occurred while testing the service.
+
+```diff
++Teenuse testimisel tekkis tõrge.
+```
+
 #### [`fof-geoip.admin.settings.test_error_details_label`](https://weblate.rob006.net/translate/flarum2/fof-geoip/et/?q=context%3A%3D%22fof-geoip.admin.settings.test_error_details_label%22)
 
 > Error Details:
@@ -2530,6 +2638,14 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 +Testimiseks sisesta palun IP aadress.
 ```
 
+#### [`fof-geoip.admin.settings.test_processed_service_response_label`](https://weblate.rob006.net/translate/flarum2/fof-geoip/et/?q=context%3A%3D%22fof-geoip.admin.settings.test_processed_service_response_label%22)
+
+> Processed Service Response:
+
+```diff
++Töödeldud teenuse vastus:
+```
+
 #### [`fof-geoip.admin.settings.test_response_time_label`](https://weblate.rob006.net/translate/flarum2/fof-geoip/et/?q=context%3A%3D%22fof-geoip.admin.settings.test_response_time_label%22)
 
 > Response Time:
@@ -2544,6 +2660,22 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 
 ```diff
 +Testi tulemused
+```
+
+#### [`fof-geoip.admin.settings.test_service_help`](https://weblate.rob006.net/translate/flarum2/fof-geoip/et/?q=context%3A%3D%22fof-geoip.admin.settings.test_service_help%22)
+
+> Enter an IPv4 or IPv6 address to test your current service configuration.
+
+```diff
++Sisesta IPv4- või IPv6-aadress, et testida oma praegust teenuse seadistust.
+```
+
+#### [`fof-geoip.admin.settings.test_service_label`](https://weblate.rob006.net/translate/flarum2/fof-geoip/et/?q=context%3A%3D%22fof-geoip.admin.settings.test_service_label%22)
+
+> Test IP Lookup Service
+
+```diff
++Testi IP-otsinguteenust
 ```
 
 #### [`fof-geoip.admin.settings.test_service_label_result`](https://weblate.rob006.net/translate/flarum2/fof-geoip/et/?q=context%3A%3D%22fof-geoip.admin.settings.test_service_label_result%22)
@@ -2578,6 +2710,14 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 +Testimine...
 ```
 
+#### [`fof-geoip.forum.user.settings.custom_flag_help`](https://weblate.rob006.net/translate/flarum2/fof-geoip/et/?q=context%3A%3D%22fof-geoip.forum.user.settings.custom_flag_help%22)
+
+> Choose a country flag to display on your posts. This flag is visible to everyone and is shown instead of the flag based on your IP address.
+
+```diff
++Vali riigilipp, mida näidatakse sinu postituste juures. See lipp on nähtav kõigile ja seda näidatakse sinu IP-aadressil põhineva lipu asemel.
+```
+
 #### [`fof-geoip.forum.user.settings.custom_flag_label`](https://weblate.rob006.net/translate/flarum2/fof-geoip/et/?q=context%3A%3D%22fof-geoip.forum.user.settings.custom_flag_label%22)
 
 > Custom country flag
@@ -2592,6 +2732,14 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 
 ```diff
 +Kopeeritud IP aadress
+```
+
+#### [`fof-geoip.lib.copy_ip_label`](https://weblate.rob006.net/translate/flarum2/fof-geoip/et/?q=context%3A%3D%22fof-geoip.lib.copy_ip_label%22)
+
+> Copy IP to clipboard
+
+```diff
++Kopeeri IP lõikelauale
 ```
 
 #### [`fof-geoip.lib.custom_flag.none`](https://weblate.rob006.net/translate/flarum2/fof-geoip/et/?q=context%3A%3D%22fof-geoip.lib.custom_flag.none%22)
@@ -2701,6 +2849,22 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 
 ### `fof-horizon` (missing)
 
+#### [`fof-horizon.admin.stats.error.fetch_failed`](https://weblate.rob006.net/translate/flarum2/fof-horizon/et/?q=context%3A%3D%22fof-horizon.admin.stats.error.fetch_failed%22)
+
+> Unable to fetch Horizon statistics. Please check your Redis configuration.
+
+```diff
++Horizoni statistika tõmbamine ebaõnnestus. Palun kontrolli oma Redise seadeid.
+```
+
+#### [`fof-horizon.admin.stats.error.setup_docs`](https://weblate.rob006.net/translate/flarum2/fof-horizon/et/?q=context%3A%3D%22fof-horizon.admin.stats.error.setup_docs%22)
+
+> View Redis Setup Documentation
+
+```diff
++Vaata Redise seadistamise dokumentatsiooni
+```
+
 #### [`fof-horizon.admin.stats.error.title`](https://weblate.rob006.net/translate/flarum2/fof-horizon/et/?q=context%3A%3D%22fof-horizon.admin.stats.error.title%22)
 
 > Connection Error
@@ -2744,12 +2908,36 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 
 ### `fof-linguist` (missing)
 
+#### [`fof-linguist.admin.export.include-all`](https://weblate.rob006.net/translate/flarum2/fof-linguist/et/?q=context%3A%3D%22fof-linguist.admin.export.include-all%22)
+
+> Include translations defined for "All" languages
+
+```diff
++Kaasa "Kõigile" keeltele määratud tõlked
+```
+
 #### [`fof-linguist.admin.export.locale-all`](https://weblate.rob006.net/translate/flarum2/fof-linguist/et/?q=context%3A%3D%22fof-linguist.admin.export.locale-all%22)
 
 > Pseudo-locale "All"
 
 ```diff
 +Liba tõlge "Kõik"
+```
+
+#### [`fof-linguist.admin.filters.missing-middle-label`](https://weblate.rob006.net/translate/flarum2/fof-linguist/et/?q=context%3A%3D%22fof-linguist.admin.filters.missing-middle-label%22)
+
+> translations in
+
+```diff
++tõlked
+```
+
+#### [`fof-linguist.admin.import.locale-all`](https://weblate.rob006.net/translate/flarum2/fof-linguist/et/?q=context%3A%3D%22fof-linguist.admin.import.locale-all%22)
+
+> Pseudo-locale "All"
+
+```diff
++Pseudokeel „Kõik“
 ```
 
 
@@ -3060,12 +3248,28 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 +Uuenda mustandit
 ```
 
+#### [`fof-polls.forum.modal.empty_answers`](https://weblate.rob006.net/translate/flarum2/fof-polls/et/?q=context%3A%3D%22fof-polls.forum.modal.empty_answers%22)
+
+> {count, plural, one {# answer is empty — please fill it in or remove it.} other {# answers are empty — please fill them in or remove them.}}
+
+```diff
++{count, plural, one {# vastus on tühi — palun täida see või eemalda see.} other {# vastust on tühjad — palun täida need või eemalda need.}}
+```
+
 #### [`fof-polls.forum.poll.draft_label`](https://weblate.rob006.net/translate/flarum2/fof-polls/et/?q=context%3A%3D%22fof-polls.forum.poll.draft_label%22)
 
 > Draft
 
 ```diff
 +Mustand
+```
+
+#### [`fof-polls.forum.poll.scheduled_error_tooltip`](https://weblate.rob006.net/translate/flarum2/fof-polls/et/?q=context%3A%3D%22fof-polls.forum.poll.scheduled_error_tooltip%22)
+
+> This scheduled publication failed. Open the poll to see why.
+
+```diff
++Ajastatud avaldamine ebaõnnestus. Ava küsitlus, et näha miks.
 ```
 
 #### [`fof-polls.forum.poll.scheduled_label`](https://weblate.rob006.net/translate/flarum2/fof-polls/et/?q=context%3A%3D%22fof-polls.forum.poll.scheduled_label%22)
@@ -3253,6 +3457,22 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 
 ```diff
 +Lisa pilt
+```
+
+#### [`fof-rich-text.lib.composer.spoiler_block_tooltip`](https://weblate.rob006.net/translate/flarum2/fof-rich-text/et/?q=context%3A%3D%22fof-rich-text.lib.composer.spoiler_block_tooltip%22)
+
+> Block Spoiler/Dropdown
+
+```diff
++Blokeeri spoiler/Rippvalik
+```
+
+#### [`fof-rich-text.lib.composer.toggle_button`](https://weblate.rob006.net/translate/flarum2/fof-rich-text/et/?q=context%3A%3D%22fof-rich-text.lib.composer.toggle_button%22)
+
+> Toggle Rich Text Mode
+
+```diff
++Vormindatud teksti lüliti
 ```
 
 
@@ -4985,6 +5205,84 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 ```
 
 
+### `ianm-gravatar` (missing)
+
+#### [`ianm-gravatar.admin.settings.defaults.helptext`](https://weblate.rob006.net/translate/flarum2/ianm-gravatar/et/?q=context%3A%3D%22ianm-gravatar.admin.settings.defaults.helptext%22)
+
+> What happens when an email address has no matching Gravatar image? Gravatar has a number of built in options which you can use as defaults. Most of these work by taking the requested email hash and using it to generate a themed image that is unique to that email address.
+
+```diff
++Mis juhtub, kui e-posti aadressil puudub vastav Gravatari pilt? Gravataril on mitu sisseehitatud valikut, mida saad vaikeväärtusena kasutada. Enamik neist võtab päritud e-posti räsi ja genereerib selle põhjal temaatilise pildi, mis on just sellele e-posti aadressile ainulaadne.
+```
+
+#### [`ianm-gravatar.admin.settings.proxy.helptext`](https://weblate.rob006.net/translate/flarum2/ianm-gravatar/et/?q=context%3A%3D%22ianm-gravatar.admin.settings.proxy.helptext%22)
+
+> By default, gravatar URLs are fetched directly from gravatar.com. This enables all gravatar requests to be served directly by the forum itself.
+
+```diff
++Vaikimisi laaditakse Gravatari URL-id otse saidilt gravatar.com. Selle sisselülitamisel teenindab kõiki Gravatari päringuid foorum otse.
+```
+
+#### [`ianm-gravatar.admin.settings.rating.helptext`](https://weblate.rob006.net/translate/flarum2/ianm-gravatar/et/?q=context%3A%3D%22ianm-gravatar.admin.settings.rating.helptext%22)
+
+> Gravatar allows users to self-rate their images so that they can indicate if an image is appropriate for a certain audience. By default, only 'G' rated images are displayed unless you indicate that you would like to see higher ratings. You may specify one of the following ratings to request images up to and including that rating.
+
+```diff
++Gravatar lubab kasutajatel oma pilte ise hinnata, et näidata, kas pilt sobib teatud vaatajaskonnale. Vaikimisi kuvatakse ainult hinnanguga „G“ pilte, kui sa ei määra, et soovid näha kõrgema hinnanguga pilte. Saad valida ühe järgmistest hinnangutest, et pärida pilte kuni selle hinnanguni (kaasa arvatud).
+```
+
+
+### `import-ai-webhook-notification` (missing)
+
+#### [`import-ai-webhook-notification.admin.settings.retry_count_help`](https://weblate.rob006.net/translate/flarum2/import-ai-webhook-notification/et/?q=context%3A%3D%22import-ai-webhook-notification.admin.settings.retry_count_help%22)
+
+> Number of retry attempts on failure. Default is 3.
+
+```diff
++Korduskatsete arv ebaõnnestumise korral. Vaikeväärtus on 3.
+```
+
+#### [`import-ai-webhook-notification.admin.settings.webhook_token_help`](https://weblate.rob006.net/translate/flarum2/import-ai-webhook-notification/et/?q=context%3A%3D%22import-ai-webhook-notification.admin.settings.webhook_token_help%22)
+
+> Optional Bearer token for Authorization header.
+
+```diff
++Valikuline kandjaluba Authorization-päise jaoks.
+```
+
+#### [`import-ai-webhook-notification.admin.settings.webhook_token_label`](https://weblate.rob006.net/translate/flarum2/import-ai-webhook-notification/et/?q=context%3A%3D%22import-ai-webhook-notification.admin.settings.webhook_token_label%22)
+
+> Bearer Token
+
+```diff
++Kandjaluba
+```
+
+#### [`import-ai-webhook-notification.admin.settings.webhook_url_help`](https://weblate.rob006.net/translate/flarum2/import-ai-webhook-notification/et/?q=context%3A%3D%22import-ai-webhook-notification.admin.settings.webhook_url_help%22)
+
+> The URL to send notification webhooks to. Leave empty to disable.
+
+```diff
++URL, kuhu saadetakse teavituste veebihaagid. Keelamiseks jäta tühjaks.
+```
+
+#### [`import-ai-webhook-notification.admin.settings.webhook_url_label`](https://weblate.rob006.net/translate/flarum2/import-ai-webhook-notification/et/?q=context%3A%3D%22import-ai-webhook-notification.admin.settings.webhook_url_label%22)
+
+> Webhook URL
+
+```diff
++Veebihaagi URL
+```
+
+#### [`import-ai-webhook-notification.forum.settings.notify_webhook_label`](https://weblate.rob006.net/translate/flarum2/import-ai-webhook-notification/et/?q=context%3A%3D%22import-ai-webhook-notification.forum.settings.notify_webhook_label%22)
+
+> Webhook
+
+```diff
++Veebihaak
+```
+
+
 ### `linkrobins-birdseye` (missing)
 
 #### [`linkrobins-birdseye.admin.permissions.view_stats_label`](https://weblate.rob006.net/translate/flarum2/linkrobins-birdseye/et/?q=context%3A%3D%22linkrobins-birdseye.admin.permissions.view_stats_label%22)
@@ -6241,6 +6539,14 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 +Veerge rea kohta (töölaud)
 ```
 
+#### [`carousel-grids.admin.delete_confirmation`](https://weblate.rob006.net/translate/flarum2/quasimo-carousel-grids/et/?q=context%3A%3D%22carousel-grids.admin.delete_confirmation%22)
+
+> Are you sure you want to delete this item?
+
+```diff
++Oled sa kindel, et soovid selle kirje kustutada?
+```
+
 #### [`carousel-grids.admin.description`](https://weblate.rob006.net/translate/flarum2/quasimo-carousel-grids/et/?q=context%3A%3D%22carousel-grids.admin.description%22)
 
 > Description
@@ -6337,12 +6643,28 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 +Üleval
 ```
 
+#### [`carousel-grids.admin.save_button`](https://weblate.rob006.net/translate/flarum2/quasimo-carousel-grids/et/?q=context%3A%3D%22carousel-grids.admin.save_button%22)
+
+> Save
+
+```diff
++Salvesta
+```
+
 #### [`carousel-grids.admin.save_settings`](https://weblate.rob006.net/translate/flarum2/quasimo-carousel-grids/et/?q=context%3A%3D%22carousel-grids.admin.save_settings%22)
 
 > Save Settings
 
 ```diff
 +Salvesta seaded
+```
+
+#### [`carousel-grids.admin.saved_message`](https://weblate.rob006.net/translate/flarum2/quasimo-carousel-grids/et/?q=context%3A%3D%22carousel-grids.admin.saved_message%22)
+
+> Settings saved successfully
+
+```diff
++Seaded on salvestatud
 ```
 
 #### [`carousel-grids.admin.scope_all`](https://weblate.rob006.net/translate/flarum2/quasimo-carousel-grids/et/?q=context%3A%3D%22carousel-grids.admin.scope_all%22)
