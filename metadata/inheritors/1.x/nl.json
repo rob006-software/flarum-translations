@@ -628,6 +628,7 @@
                 "badge": {
                     "hidden_tooltip": "2d6c7b67391ae6bb5b5930e44791630e 2d6c7b67391ae6bb5b5930e44791630e"
                 },
+                "connection_restored_message": "d41d8cd98f00b204e9800998ecf8427e 48a65153cd738705e69005968faafa9e",
                 "data_segment": {
                     "label": "4005f6e781f147f712c9633fe0f95be2 4005f6e781f147f712c9633fe0f95be2"
                 },
@@ -661,7 +662,9 @@
                     "generic_cross_origin_message": "f09df99e3770a7720d43e114b7a59d1b f09df99e3770a7720d43e114b7a59d1b",
                     "generic_message": "fc9f4d3bfcd5378d591e6b963545b194 fc9f4d3bfcd5378d591e6b963545b194",
                     "missing_dependencies_message": "36cb0c459df9d5c57ecf4844b8fd8080 36cb0c459df9d5c57ecf4844b8fd8080",
+                    "network_message": "d41d8cd98f00b204e9800998ecf8427e 934b5f8bef54875741427198315d6d61",
                     "not_found_message": "20c74bca6c5035aeee31c00fd8c7d628 20c74bca6c5035aeee31c00fd8c7d628",
+                    "offline_message": "d41d8cd98f00b204e9800998ecf8427e a3ea4fd58cf7e4647c730c92e491aece",
                     "payload_too_large_message": "747a71d0e3513e80cc9b536a1bf3680b 747a71d0e3513e80cc9b536a1bf3680b",
                     "permission_denied_message": "3cd5dd25802bacba369788f9a7a1bfce 3cd5dd25802bacba369788f9a7a1bfce",
                     "rate_limit_exceeded_message": "2f994b374af04e2b4fa6b7b5fa494a78 2f994b374af04e2b4fa6b7b5fa494a78",
@@ -3212,6 +3215,103 @@
                     "suggestions": "774281c68f73e62bf09b8979461a515a 774281c68f73e62bf09b8979461a515a"
                 },
                 "title": "91f821b857105a39e7a14117d62493ad 91f821b857105a39e7a14117d62493ad"
+            }
+        }
+    },
+    "ianm-follow-users.json": {
+        "flarum-gdpr": {
+            "lib": {
+                "data": {
+                    "followuser": {
+                        "anonymize_description": "d41d8cd98f00b204e9800998ecf8427e 61f7566e492ef361cf0ae0e4ea774ed6",
+                        "delete_description": "d41d8cd98f00b204e9800998ecf8427e fc181cc13ad3d1b23256a1d9d0092f4e",
+                        "export_description": "d41d8cd98f00b204e9800998ecf8427e 65fc304b2557b98d677b7665f4efb0e8"
+                    }
+                }
+            }
+        },
+        "ianm-follow-users": {
+            "admin": {
+                "permissions": {
+                    "be_followed_label": "d41d8cd98f00b204e9800998ecf8427e d2fa27d7fb0ce0ebdfa0d5b52a8b787c"
+                },
+                "settings": {
+                    "button-on-profile-label": "d41d8cd98f00b204e9800998ecf8427e 9966958cdf7ce68a718d5b6620e442a3",
+                    "stats-on-profile-label": "d41d8cd98f00b204e9800998ecf8427e 3abadb11f738c68963797089a4f42e2d"
+                }
+            },
+            "forum": {
+                "badge": {
+                    "label": {
+                        "follow": "d41d8cd98f00b204e9800998ecf8427e ed58af12d3021a5a9170a8ca9413b3ec",
+                        "lurk": "d41d8cd98f00b204e9800998ecf8427e 96206cce226c0f8b8dcd1eb0c61fb1d3"
+                    }
+                },
+                "filter": {
+                    "following": "d41d8cd98f00b204e9800998ecf8427e ad61f11c2806aaecedba27ee6fb4d39d"
+                },
+                "followed": "d41d8cd98f00b204e9800998ecf8427e d2d767a112721b40b73e231656ba6b1f",
+                "followers": "d41d8cd98f00b204e9800998ecf8427e f43e37dc320cbe3d91374fe24e129ecc",
+                "followers_link": "d41d8cd98f00b204e9800998ecf8427e 8db52ad9a69288f06501f08eb516e342",
+                "index": {
+                    "follow_tag_button": "d41d8cd98f00b204e9800998ecf8427e b5b4999286c7a0b2bd349c1a1d3d7b3d",
+                    "unfollow_tag_button": "d41d8cd98f00b204e9800998ecf8427e 460243f2bb10be2ae5b9f488e4eb5825"
+                },
+                "modals": {
+                    "select_follow_level": {
+                        "cancel_btn": "d41d8cd98f00b204e9800998ecf8427e 8c12a7b0e53a6fa68084d6668ea0d322",
+                        "description": "d41d8cd98f00b204e9800998ecf8427e b2e184626685fdb6e5df2b0501a1ace1",
+                        "follow_levels_heading": "d41d8cd98f00b204e9800998ecf8427e 1246050804b51579917153cf72447fe1",
+                        "follow_select_label": "d41d8cd98f00b204e9800998ecf8427e c21efb9df92ab56c75661a43d85c9e3f",
+                        "no_user_attr_provided_err": "d41d8cd98f00b204e9800998ecf8427e b8645f2f6a4a53577924a8e4cf3d8ade",
+                        "no_user_attr_provided_err_debug": "d41d8cd98f00b204e9800998ecf8427e 2ce1d56a57607b63ba07672e49a50a66",
+                        "save_btn": "d41d8cd98f00b204e9800998ecf8427e b9f2dc439b43cd0f3b0a84dea1ed84ba",
+                        "title": "d41d8cd98f00b204e9800998ecf8427e 889b5dbaeb35d3a8b7c37a2cf394e748"
+                    }
+                },
+                "notifications": {
+                    "new_discussion_text": "d41d8cd98f00b204e9800998ecf8427e 6b29db898986e4e80b6d2714313a7311",
+                    "new_follower_text": "d41d8cd98f00b204e9800998ecf8427e 6720070778bc70278784af9f6c2fdede",
+                    "new_post_text": "d41d8cd98f00b204e9800998ecf8427e 94b0a94a6d0248744226d7e3ad0bf562",
+                    "new_unfollower_text": "d41d8cd98f00b204e9800998ecf8427e 4abdb0739f6fc613047f33f4758f783d"
+                },
+                "profile_link": "d41d8cd98f00b204e9800998ecf8427e 16a3715cde4d2a0b5f50275f12553308",
+                "profile_page": {
+                    "no_followers": "d41d8cd98f00b204e9800998ecf8427e af6b3f90dbeba3c9c6ee86a99d8cc3b8",
+                    "no_following": "d41d8cd98f00b204e9800998ecf8427e dc0b549bf3aa116a9d46e010467dbf32"
+                },
+                "settings": {
+                    "block_follow": "d41d8cd98f00b204e9800998ecf8427e 23e21cb56bb739c5b1edc07335314302",
+                    "notify_new_discussion_label": "d41d8cd98f00b204e9800998ecf8427e 73ac09ae3bdd72d86297e92721fd6d5f",
+                    "notify_new_follower_label": "d41d8cd98f00b204e9800998ecf8427e 41f42f2dde2a2ac6a5a6f04517bf6b8f",
+                    "notify_new_post_label": "d41d8cd98f00b204e9800998ecf8427e 531e69aa916dbafb2521efd00946ad35",
+                    "notify_new_unfollower_label": "d41d8cd98f00b204e9800998ecf8427e 6bc67a054d06469dc326d7d9cf795b9e"
+                },
+                "user_controls": {
+                    "change_button": "d41d8cd98f00b204e9800998ecf8427e 460243f2bb10be2ae5b9f488e4eb5825",
+                    "follow_button": "d41d8cd98f00b204e9800998ecf8427e b5b4999286c7a0b2bd349c1a1d3d7b3d",
+                    "unfollow_button": "d41d8cd98f00b204e9800998ecf8427e 90673b33a7add714221727c36ea15020"
+                }
+            },
+            "lib": {
+                "change_follow_type": "d41d8cd98f00b204e9800998ecf8427e aa6df5570860f4d55f5e43b22d1253d6",
+                "follow": "d41d8cd98f00b204e9800998ecf8427e 843ef905e88467ea127bfa00b6655811",
+                "follow_levels": {
+                    "follow": {
+                        "description": "d41d8cd98f00b204e9800998ecf8427e e500afe82bed72790092ff55adc9dd2e",
+                        "name": "d41d8cd98f00b204e9800998ecf8427e 3b08450e4d5e95dca6532dc507b70f56"
+                    },
+                    "lurk": {
+                        "description": "d41d8cd98f00b204e9800998ecf8427e 08492c18a867a5bb346478ccfe572178",
+                        "name": "d41d8cd98f00b204e9800998ecf8427e bd389bffe57fe3b6e420816e4eb594ca"
+                    },
+                    "unfollow": {
+                        "description": "d41d8cd98f00b204e9800998ecf8427e 36fd5eff1d05ac5da09f782a9206f778",
+                        "name": "d41d8cd98f00b204e9800998ecf8427e cdb3f0179afbbb2174d5b58e4d8d252c"
+                    }
+                },
+                "following_link": "d41d8cd98f00b204e9800998ecf8427e ad61f11c2806aaecedba27ee6fb4d39d",
+                "unfollow": "d41d8cd98f00b204e9800998ecf8427e 0e1132c198a166a018508a133c9ce89f"
             }
         }
     },
