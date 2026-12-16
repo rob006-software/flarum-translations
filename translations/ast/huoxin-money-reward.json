@@ -1,0 +1,96 @@
+{
+    "huoxin-money-reward": {
+        "lib": {
+            "modal": {
+                "title": "",
+                "amount": "",
+                "recipients": "",
+                "groups": "",
+                "users": "",
+                "recipientsPlaceholder": "",
+                "usersEmpty": "",
+                "noRecipients": "",
+                "useFilter": "",
+                "useRecipients": "",
+                "filterQuery": "",
+                "filterPlaceholder": "",
+                "filterHelp": "",
+                "notify": "",
+                "message": "",
+                "messagePlaceholder": "",
+                "messageHelp": "",
+                "suspended": "",
+                "lastActivity": "",
+                "preview": "",
+                "submit": "",
+                "success": ""
+            }
+        },
+        "admin": {
+            "settings": {
+                "send": "",
+                "preselection": "",
+                "min": "",
+                "max": "",
+                "decimals": "",
+                "createMoneyByDefault": "",
+                "rewardPrivatePosts": ""
+            },
+            "permissions": {
+                "seeMoneyRewardHistory": "",
+                "rewardWithMoney": "",
+                "customAmounts": "",
+                "createMoney": "",
+                "auditPrivateRewards": ""
+            }
+        },
+        "forum": {
+            "modal": {
+                "title": "",
+                "target": "",
+                "optionCustom": "",
+                "balance": "",
+                "label": {
+                    "custom": "",
+                    "create": "",
+                    "comment": ""
+                },
+                "submit": "",
+                "success": ""
+            },
+            "profile": {
+                "nav": "",
+                "title": "",
+                "empty": "",
+                "loadMore": ""
+            },
+            "money-history": {
+                "sent": "",
+                "received": "",
+                "money_received": ""
+            },
+            "post": {
+                "action": "",
+                "section": ""
+            },
+            "record": {
+                "from": "",
+                "to": "",
+                "post": "",
+                "privatePost": "",
+                "comment": ""
+            },
+            "notification": {
+                "moneyReceived": ""
+            }
+        },
+        "api": {
+            "error": {
+                "decimals": "",
+                "notEnoughFunds": "",
+                "invalidFilter": "",
+                "noRecipients": ""
+            }
+        }
+    }
+}
