@@ -1098,6 +1098,10 @@ return [
 		'tag' => 'https://raw.githubusercontent.com/huoxin233/flarum-ext-filter-rule-manager/2.0.0/locale/en.yml',
 		'__builtInLanguages' => ['zh_Hans'],
 	],
+	'huoxin-money-reward' => [
+		'tag' => 'https://raw.githubusercontent.com/huoxin233/flarum-ext-money-reward/2.0.0/locale/en.yml',
+		'__builtInLanguages' => ['zh_Hans'],
+	],
 	'huoxin-money-with-history' => [
 		'tag' => 'https://raw.githubusercontent.com/huoxin233/flarum-ext-money-with-history/2.0.0/locale/en.yml',
 		'__builtInLanguages' => ['zh_Hans'],
