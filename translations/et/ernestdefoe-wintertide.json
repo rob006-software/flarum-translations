@@ -2,30 +2,30 @@
     "ernestdefoe-wintertide": {
         "admin": {
             "season": {
-                "starts": "",
-                "ends": "",
+                "starts": "Esimene päev (MM-DD)",
+                "ends": "Viimane päev (MM-DD)",
                 "help": "",
-                "timezone": "",
+                "timezone": "Ajavöönd",
                 "timezone_help": "",
-                "placeholder": "",
+                "placeholder": "MM-DD",
                 "invalid_day": "",
                 "invalid_timezone": ""
             },
             "looks": {
                 "post": "",
-                "globe": "",
+                "globe": "Lumegloobus",
                 "paper": ""
             },
             "look": {
-                "heading": "",
+                "heading": "Vaikimisi välimus",
                 "help": "",
-                "preview": "",
-                "invalid": ""
+                "preview": "Eelvaade",
+                "invalid": "Vali üks neist kolmest välimusest."
             },
             "parts": {
                 "hero": "",
                 "band": "",
-                "advent": "",
+                "advent": "Advendikalender",
                 "wall": "",
                 "switcher": ""
             },
@@ -44,47 +44,47 @@
                 "paper": ""
             },
             "switcher": {
-                "label": ""
+                "label": "Vali välimus"
             },
             "settings": {
                 "heading": ""
             },
             "hero": {
-                "kicker": "",
-                "title": "",
+                "kicker": "Pühadetervitus",
+                "title": "Pühadetervitus",
                 "text": "",
-                "join": "",
-                "browse": "",
+                "join": "Liitu kogukonnaga",
+                "browse": "Sirvi vestluseid",
                 "stats": {
                     "discussions": "",
                     "posts": "",
                     "members": "",
-                    "online": ""
+                    "online": "veebis"
                 },
                 "countdown": "",
-                "christmas": "",
-                "after": "",
-                "by": "",
-                "shake": ""
+                "christmas": "Häid jõule",
+                "after": "Häid pühi",
+                "by": "{name}, {time}",
+                "shake": "Raputa seda"
             },
             "band": {
-                "morning": "",
-                "afternoon": "",
-                "evening": "",
-                "unread": "",
-                "unread_many": "",
+                "morning": "Tere hommikust, {name}",
+                "afternoon": "Tere õhtust, {name}",
+                "evening": "Tere õhtust, {name}",
+                "unread": "{count, plural, =0 {Midagi pole lugemata} one {# lugemata vestlus} other {# lugemata vestlust}}",
+                "unread_many": "100+ lugemata vestlust",
                 "alerts": "",
-                "start": ""
+                "start": "Alusta vestlust"
             },
             "advent": {
-                "title": "",
-                "door": "",
-                "locked": "",
+                "title": "Advendikalender",
+                "door": "Uks {day}",
+                "locked": "Avaneb detsembris {day}",
                 "thread": "",
                 "tip": "",
                 "closed": "",
-                "before": "",
-                "error": ""
+                "before": "Esimene uks avaneb 1. detsembril.",
+                "error": "See uks ei avane. Proovi hetke pärast uuesti."
             },
             "tips": {
                 "1": "",
@@ -98,13 +98,13 @@
             },
             "post": {
                 "hero": {
-                    "kicker": "",
+                    "kicker": "Postkontor on alati avatud",
                     "title": "",
                     "text": ""
                 },
                 "band": {
                     "unread": "",
-                    "start": ""
+                    "start": "Kirjuta kiri"
                 },
                 "advent": {
                     "title": ""
@@ -123,7 +123,7 @@
                     "title": ""
                 },
                 "advent": {
-                    "title": ""
+                    "title": "Advendi ümbrikud"
                 }
             }
         }
