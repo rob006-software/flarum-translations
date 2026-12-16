@@ -948,6 +948,7 @@ Missing extension? Read [this](https://github.com/rob006-software/flarum-transla
 | [`antoinefr-money`](https://weblate.rob006.net/projects/flarum2/antoinefr-money) | [`antoinefr/flarum-ext-money`](https://github.com/AntoineFr/flarum-ext-money) |
 | [`asyntai-chatbot`](https://weblate.rob006.net/projects/flarum2/asyntai-chatbot) | [`asyntai/flarum-chatbot`](https://github.com/asyntai/flarum-chatbot) |
 | [`captchala-flarum`](https://weblate.rob006.net/projects/flarum2/captchala-flarum) | [`captchala/flarum`](https://github.com/Captcha-La/captchala-flarum) |
+| [`cc2562-cap`](https://weblate.rob006.net/projects/flarum2/cc2562-cap) | [`cc2562/flarum-ext-cap`](https://github.com/cc2562/flarum-ext-cap) |
 | [`cengizkemec-cloudflare`](https://weblate.rob006.net/projects/flarum2/cengizkemec-cloudflare) | [`cengizkemec/cloudflare`](https://github.com/cengizkemec/flarum-cloudflare) |
 | [`cengizkemec-contact-page`](https://weblate.rob006.net/projects/flarum2/cengizkemec-contact-page) | [`cengizkemec/flarum-contact-page`](https://github.com/cengizkemec/flarum-contact-page) |
 | [`cengizkemec-social`](https://weblate.rob006.net/projects/flarum2/cengizkemec-social) | [`cengizkemec/flarum-social`](https://github.com/cengizkemec/flarum-social) |
