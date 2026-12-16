@@ -719,7 +719,7 @@
                 "minimize_tooltip": "Minimaliseren",
                 "preview_tooltip": "Voorvertoning",
                 "discard_button": "",
-                "keep_writing_button": "",
+                "keep_writing_button": "Blijf schrijven",
                 "restore_tooltip": ""
             },
             "composer_discussion": {
@@ -785,7 +785,7 @@
                 "session_dropdown_accessible_label": "Toggle sessie opties menu",
                 "settings_button": "=> core.ref.settings",
                 "sign_up_link": "=> core.ref.sign_up",
-                "theme_switcher_accessible_label": ""
+                "theme_switcher_accessible_label": "Verander thema"
             },
             "index": {
                 "all_discussions_link": "=> core.ref.all_discussions",
@@ -798,7 +798,7 @@
                 "skip_to_main_content": "Naar hoofdinhoud gaan",
                 "toggle_sidenav_dropdown_accessible_label": "Toggle navigatie dropdown menu",
                 "mark_all_as_read_button": "",
-                "mark_filtered_as_read_button": "",
+                "mark_filtered_as_read_button": "Markeer als gelezen",
                 "mark_filtered_as_read_confirmation": ""
             },
             "index_sort": {
@@ -832,7 +832,7 @@
                 "title": "=> core.ref.notifications",
                 "toggle_dropdown_accessible_label": "Bekijk meldingen",
                 "tooltip": "=> core.ref.notifications",
-                "delete_all_button": ""
+                "delete_all_button": "Alles verwijderen"
             },
             "post": {
                 "edited_text": "Bijgewerkt",
@@ -990,14 +990,14 @@
             }
         },
         "lib": {
-            "connection_restored_message": "",
+            "connection_restored_message": "Je connectie is hersteld.",
             "debug_button": "Debug",
             "alert": {
                 "dismiss_a11y_label": "Melding negeren"
             },
             "assets_updated": {
-                "message": "",
-                "reload_button": ""
+                "message": "Een nieuwere versie van deze pagina is beschikbaar.",
+                "reload_button": "Vernieuwen"
             },
             "badge": {
                 "hidden_tooltip": "Verborgen"
@@ -1032,9 +1032,9 @@
                 "generic_message": "Oeps! Er is iets misgegaan. Herlaad de pagina en probeer het opnieuw.",
                 "generic_cross_origin_message": "Oeps! Er is iets misgegaan tijdens een cross-origin verzoek. Laad de pagina opnieuw en probeer het opnieuw.",
                 "missing_dependencies_message": "Kan {extension} pas inschakelen als de volgende afhankelijke extensies zijn ingeschakeld: {extensions}",
-                "network_message": "",
+                "network_message": "Er lijkt iets fout te zijn met je internetconnectie. Controleer je netwerk en probeer het opnieuw.",
                 "not_found_message": "Het opgevraagde kon niet worden gevonden.",
-                "offline_message": "",
+                "offline_message": "Je lijkt offline. Controleer je internetconnectie en probeer het opnieuw.",
                 "payload_too_large_message": "De payload van het verzoek was te groot.",
                 "permission_denied_message": "Je hebt geen permissie om dat te doen.",
                 "rate_limit_exceeded_message": "Je gaat een beetje te snel. Probeer het over een paar seconden nog eens.",
@@ -1087,7 +1087,7 @@
                 }
             },
             "group_selector": {
-                "placeholder": ""
+                "placeholder": "Selecteer een groep"
             },
             "input": {
                 "clear_button": "Invoer wissen"
@@ -1187,13 +1187,13 @@
                 "userListJoinDate": "LLL"
             },
             "confirm_modal": {
-                "cancel_button": "",
-                "confirm_button": ""
+                "cancel_button": "Annuleren",
+                "confirm_button": "Bevestigen"
             },
             "icon_image_input": {
-                "remove_button": "",
-                "replace_button": "",
-                "upload_button": ""
+                "remove_button": "Verwijder",
+                "replace_button": "Afbeelding vervangen",
+                "upload_button": "Upload afbeelding"
             },
             "icon_picker": {
                 "count_text": "",
@@ -1265,14 +1265,14 @@
                 "not_found_return_link": "Terug naar {forum}",
                 "permission_denied": "U hebt geen toestemming om deze pagina te openen.",
                 "unknown": "Er is een fout opgetreden bij het laden van deze pagina.",
-                "not_found_actions_label": "",
-                "not_found_description": "",
-                "not_found_discussions_link": "",
-                "not_found_home_link": "",
-                "not_found_search_button": "",
-                "not_found_search_label": "",
-                "not_found_search_placeholder": "",
-                "not_found_title": ""
+                "not_found_actions_label": "Waar naartoe te gaan",
+                "not_found_description": "Deze pagina konden we niet vinden. Misschien is deze verplaatst, of moet je ingelogd zijn om deze te bekijken. Hier zijn enkele opties om terug te keren.",
+                "not_found_discussions_link": "Blader door alle discussies",
+                "not_found_home_link": "Terug naar de startpagina",
+                "not_found_search_button": "Zoeken",
+                "not_found_search_label": "Zoek het forum",
+                "not_found_search_placeholder": "Zoek discussies",
+                "not_found_title": "Pagina niet gevonden"
             },
             "index": {
                 "all_discussions_heading": "=> core.ref.all_discussions",
@@ -1294,7 +1294,7 @@
                 "remember_me_label": "=> core.ref.remember_me_label",
                 "submit_button": "=> core.ref.log_in",
                 "title": "=> core.ref.log_in",
-                "too_many_attempts_message": ""
+                "too_many_attempts_message": "=> core.ref.too_many_login_attempts_message"
             },
             "reset_password": {
                 "confirm_password_label": "Bevestig nieuw wachtwoord",
@@ -1312,8 +1312,8 @@
                 "invalid_message": "Deze afmeldlink is ongeldig of is al gebruikt. Raadpleeg voor wijzigingen in uw e-mailmeldingen van {forumTitle} [uw instellingen]({settingsLink})."
             },
             "offline": {
-                "text": "",
-                "title": ""
+                "text": "{forum} kan niet worden bereikt. Controleer je internetconnectie: de pagina zal geladen worden zodra de verbinding terug is.",
+                "title": "Geen connectie"
             }
         },
         "api": {
