@@ -13,11 +13,18 @@
             }
         },
         "api": {
-            "empty_draft_message": ""
+            "empty_draft_message": "",
+            "scheduled_in_past_error": ""
         },
         "console": {
             "scheduled_drafts_disabled": "",
-            "no_title_error": ""
+            "no_title_error": "",
+            "cannot_reply_error": "",
+            "cannot_start_discussion_error": "",
+            "cannot_schedule_error": "",
+            "permission_denied_error": "",
+            "not_found_error": "",
+            "publish_failed_error": ""
         },
         "ref": {
             "schedule_draft": ""
@@ -28,7 +35,8 @@
                 "saving": "",
                 "saved": "",
                 "exit_alert": "",
-                "discard_empty_draft_alert": ""
+                "discard_empty_draft_alert": "",
+                "keep_empty_draft_button": ""
             },
             "dropdown": {
                 "empty_text": "",
@@ -47,6 +55,7 @@
                 "text": "",
                 "scheduled_text": "",
                 "scheduled_error": "",
+                "reschedule_hint": "",
                 "unschedule_button": "",
                 "unschedule_warning": "",
                 "reschedule_button": "",
@@ -72,7 +81,9 @@
         "admin": {
             "settings": {
                 "draftAutosaveEnable": "",
-                "draftAutosaveInterval": ""
+                "draftAutosaveEnable-help": "",
+                "draftAutosaveInterval": "",
+                "draftAutosaveInterval-help": ""
             }
         }
     },

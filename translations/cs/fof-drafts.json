@@ -13,11 +13,18 @@
             }
         },
         "api": {
-            "empty_draft_message": ""
+            "empty_draft_message": "",
+            "scheduled_in_past_error": ""
         },
         "console": {
             "scheduled_drafts_disabled": "Plánování zveřejnění konceptů není aktuálně v nastavení povoleno.",
-            "no_title_error": ""
+            "no_title_error": "",
+            "cannot_reply_error": "",
+            "cannot_start_discussion_error": "",
+            "cannot_schedule_error": "",
+            "permission_denied_error": "",
+            "not_found_error": "",
+            "publish_failed_error": ""
         },
         "ref": {
             "schedule_draft": "Naplánovat zveřejnění"
@@ -28,7 +35,8 @@
                 "saving": "Ukládání…",
                 "saved": "Uloženo!",
                 "exit_alert": "Zahodit změny v konceptu?",
-                "discard_empty_draft_alert": "Zahodit prázdný koncept?"
+                "discard_empty_draft_alert": "Zahodit prázdný koncept?",
+                "keep_empty_draft_button": ""
             },
             "dropdown": {
                 "empty_text": "Neuložili jste žádné koncepty",
@@ -47,6 +55,7 @@
                 "text": "Naplánujte si automatické zveřejnění konceptu na pozdější dobu!",
                 "scheduled_text": "Aktuálně je zveřejnění naplánováno na {datetime}.",
                 "scheduled_error": "Nelze naplánovat koncept: {error}.",
+                "reschedule_hint": "",
                 "unschedule_button": "Zrušit naplánování",
                 "unschedule_warning": "Opravdu chcete zrušit naplánování tohoto konceptu?",
                 "reschedule_button": "Přeplánovat",
@@ -72,7 +81,9 @@
         "admin": {
             "settings": {
                 "draftAutosaveEnable": "",
-                "draftAutosaveInterval": ""
+                "draftAutosaveEnable-help": "",
+                "draftAutosaveInterval": "",
+                "draftAutosaveInterval-help": ""
             }
         }
     },

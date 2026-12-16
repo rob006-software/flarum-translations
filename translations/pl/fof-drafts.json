@@ -13,11 +13,18 @@
             }
         },
         "api": {
-            "empty_draft_message": "W tym szkicu nie ma jeszcze nic do zapisania."
+            "empty_draft_message": "W tym szkicu nie ma jeszcze nic do zapisania.",
+            "scheduled_in_past_error": ""
         },
         "console": {
             "scheduled_drafts_disabled": "Planowanie publikacji szkiców jest obecnie wyłączone.",
-            "no_title_error": "Pominięto szkic: brakuje tytułu dyskusji."
+            "no_title_error": "Pominięto szkic: brakuje tytułu dyskusji.",
+            "cannot_reply_error": "",
+            "cannot_start_discussion_error": "",
+            "cannot_schedule_error": "",
+            "permission_denied_error": "",
+            "not_found_error": "",
+            "publish_failed_error": ""
         },
         "ref": {
             "schedule_draft": "Zaplanuj publikację"
@@ -28,7 +35,8 @@
                 "saving": "Zapisywanie…",
                 "saved": "Zapisano!",
                 "exit_alert": "Porzucić zmiany w tym szkicu?",
-                "discard_empty_draft_alert": "Porzucić pusty szkic?"
+                "discard_empty_draft_alert": "Porzucić pusty szkic?",
+                "keep_empty_draft_button": ""
             },
             "dropdown": {
                 "empty_text": "Nie zapisałeś żadnych szkiców",
@@ -47,6 +55,7 @@
                 "text": "Zaplanuj automatyczną publikację szkicu w określonym czasie.",
                 "scheduled_text": "Zaplanowano publikację na {datetime}.",
                 "scheduled_error": "Zaplanowanie publikacji szkicu nie powiodło się: {error}.",
+                "reschedule_hint": "",
                 "unschedule_button": "Wyłącz zaplanowaną publikację",
                 "unschedule_warning": "Czy na pewno chcesz wyłączyć zaplanowaną publikację tego szkicu?",
                 "reschedule_button": "Zaktualizuj zaplanowaną publikację",
@@ -72,7 +81,9 @@
         "admin": {
             "settings": {
                 "draftAutosaveEnable": "Domyślnie włączaj automatyczny zapis szkiców",
-                "draftAutosaveInterval": "Domyślny interwał automatycznego zapisywania (w sekundach)"
+                "draftAutosaveEnable-help": "",
+                "draftAutosaveInterval": "Domyślny interwał automatycznego zapisywania (w sekundach)",
+                "draftAutosaveInterval-help": ""
             }
         }
     },

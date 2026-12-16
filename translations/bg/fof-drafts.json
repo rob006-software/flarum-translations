@@ -13,11 +13,18 @@
             }
         },
         "api": {
-            "empty_draft_message": ""
+            "empty_draft_message": "",
+            "scheduled_in_past_error": ""
         },
         "console": {
             "scheduled_drafts_disabled": "Планирани чернови в момента са деактивирани в настройките.",
-            "no_title_error": ""
+            "no_title_error": "",
+            "cannot_reply_error": "",
+            "cannot_start_discussion_error": "",
+            "cannot_schedule_error": "",
+            "permission_denied_error": "",
+            "not_found_error": "",
+            "publish_failed_error": ""
         },
         "ref": {
             "schedule_draft": "Планирай чернова"
@@ -28,7 +35,8 @@
                 "saving": "Запазва се...",
                 "saved": "Запазено!",
                 "exit_alert": "Да се отхвърлят ли промените в черновата?",
-                "discard_empty_draft_alert": "Да се отхвърли ли празна чернова?"
+                "discard_empty_draft_alert": "Да се отхвърли ли празна чернова?",
+                "keep_empty_draft_button": ""
             },
             "dropdown": {
                 "empty_text": "Не сте запазили никакви чернови",
@@ -47,6 +55,7 @@
                 "text": "Планирай драфта ти да бъде автоматично публикуван по-късно!",
                 "scheduled_text": "Към момента планиран да се публикува в {datetime}.",
                 "scheduled_error": "Невъзможно да се планира чернова: {error}.",
+                "reschedule_hint": "",
                 "unschedule_button": "Отмени планиране",
                 "unschedule_warning": "Сигурен ли си, че искаш да отмениш планирането на тази чернова?",
                 "reschedule_button": "Планирай отново",
@@ -72,7 +81,9 @@
         "admin": {
             "settings": {
                 "draftAutosaveEnable": "",
-                "draftAutosaveInterval": ""
+                "draftAutosaveEnable-help": "",
+                "draftAutosaveInterval": "",
+                "draftAutosaveInterval-help": ""
             }
         }
     },

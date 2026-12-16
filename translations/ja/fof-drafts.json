@@ -13,11 +13,18 @@
             }
         },
         "api": {
-            "empty_draft_message": ""
+            "empty_draft_message": "",
+            "scheduled_in_past_error": ""
         },
         "console": {
             "scheduled_drafts_disabled": "下書きの予約投稿は現在無効になっています。",
-            "no_title_error": ""
+            "no_title_error": "",
+            "cannot_reply_error": "",
+            "cannot_start_discussion_error": "",
+            "cannot_schedule_error": "",
+            "permission_denied_error": "",
+            "not_found_error": "",
+            "publish_failed_error": ""
         },
         "ref": {
             "schedule_draft": "下書きの予約投稿"
@@ -28,7 +35,8 @@
                 "saving": "保存中...",
                 "saved": "保存しました",
                 "exit_alert": "編集した下書きを破棄しますか？",
-                "discard_empty_draft_alert": "空の下書きを破棄しますか？"
+                "discard_empty_draft_alert": "空の下書きを破棄しますか？",
+                "keep_empty_draft_button": ""
             },
             "dropdown": {
                 "empty_text": "保存した下書きがありません",
@@ -47,6 +55,7 @@
                 "text": "下書きを後で自動的に投稿するよう予約する",
                 "scheduled_text": "現在予定されている投稿日 {datetime}.",
                 "scheduled_error": "下書きを予約出来ませんでした: {error}.",
+                "reschedule_hint": "",
                 "unschedule_button": "予約取り消し",
                 "unschedule_warning": "この下書きの予約投稿を取り消しますか？",
                 "reschedule_button": "予約変更",
@@ -72,7 +81,9 @@
         "admin": {
             "settings": {
                 "draftAutosaveEnable": "",
-                "draftAutosaveInterval": ""
+                "draftAutosaveEnable-help": "",
+                "draftAutosaveInterval": "",
+                "draftAutosaveInterval-help": ""
             }
         }
     },

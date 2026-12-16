@@ -13,11 +13,18 @@
             }
         },
         "api": {
-            "empty_draft_message": ""
+            "empty_draft_message": "",
+            "scheduled_in_past_error": ""
         },
         "console": {
             "scheduled_drafts_disabled": "尚未启用草稿定时发布功能。",
-            "no_title_error": "已跳过草稿：缺少讨论标题。"
+            "no_title_error": "已跳过草稿：缺少讨论标题。",
+            "cannot_reply_error": "",
+            "cannot_start_discussion_error": "",
+            "cannot_schedule_error": "",
+            "permission_denied_error": "",
+            "not_found_error": "",
+            "publish_failed_error": ""
         },
         "ref": {
             "schedule_draft": "定时发布"
@@ -28,7 +35,8 @@
                 "saving": "正在保存…",
                 "saved": "保存成功！",
                 "exit_alert": "放弃草稿更改？",
-                "discard_empty_draft_alert": "丢弃空白草稿？"
+                "discard_empty_draft_alert": "丢弃空白草稿？",
+                "keep_empty_draft_button": ""
             },
             "dropdown": {
                 "empty_text": "暂无保存的草稿",
@@ -47,6 +55,7 @@
                 "text": "在指定时间自动发布草稿。",
                 "scheduled_text": "当前定于 {datetime} 发布。",
                 "scheduled_error": "无法定时发布草稿：{error}。",
+                "reschedule_hint": "",
                 "unschedule_button": "取消定时发布",
                 "unschedule_warning": "确定要取消此草稿的定时发布吗？",
                 "reschedule_button": "重新定时",
@@ -72,7 +81,9 @@
         "admin": {
             "settings": {
                 "draftAutosaveEnable": "默认启用草稿自动保存",
-                "draftAutosaveInterval": "默认自动保存频率（秒）"
+                "draftAutosaveEnable-help": "",
+                "draftAutosaveInterval": "默认自动保存频率（秒）",
+                "draftAutosaveInterval-help": ""
             }
         }
     },

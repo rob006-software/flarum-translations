@@ -13,11 +13,18 @@
             }
         },
         "api": {
-            "empty_draft_message": ""
+            "empty_draft_message": "",
+            "scheduled_in_past_error": ""
         },
         "console": {
             "scheduled_drafts_disabled": "Os rascunhos agendados estão desativados nas configurações.",
-            "no_title_error": "Rascunho ignorado: falta o título da discussão."
+            "no_title_error": "Rascunho ignorado: falta o título da discussão.",
+            "cannot_reply_error": "",
+            "cannot_start_discussion_error": "",
+            "cannot_schedule_error": "",
+            "permission_denied_error": "",
+            "not_found_error": "",
+            "publish_failed_error": ""
         },
         "ref": {
             "schedule_draft": "Agendar rascunho"
@@ -28,7 +35,8 @@
                 "saving": "Salvando...",
                 "saved": "Salvo!",
                 "exit_alert": "Descartar alterações do rascunho?",
-                "discard_empty_draft_alert": "Descartar o rascunho vazio?"
+                "discard_empty_draft_alert": "Descartar o rascunho vazio?",
+                "keep_empty_draft_button": ""
             },
             "dropdown": {
                 "empty_text": "Você não salvou nenhum rascunho",
@@ -47,6 +55,7 @@
                 "text": "Agende seu rascunho para ser publicado automaticamente mais tarde!",
                 "scheduled_text": "Publicação agendada para {datetime}.",
                 "scheduled_error": "Não foi possível agendar o rascunho: {error}.",
+                "reschedule_hint": "",
                 "unschedule_button": "Desagendar",
                 "unschedule_warning": "Tem certeza de que deseja desagendar este rascunho?",
                 "reschedule_button": "Reagendar",
@@ -72,7 +81,9 @@
         "admin": {
             "settings": {
                 "draftAutosaveEnable": "Salvar Rascunhos Automaticamente por Padrão",
-                "draftAutosaveInterval": "Intervalo Padrão do Salvamento Automático (segundos)"
+                "draftAutosaveEnable-help": "",
+                "draftAutosaveInterval": "Intervalo Padrão do Salvamento Automático (segundos)",
+                "draftAutosaveInterval-help": ""
             }
         }
     },

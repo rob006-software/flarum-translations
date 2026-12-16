@@ -13,11 +13,18 @@
             }
         },
         "api": {
-            "empty_draft_message": ""
+            "empty_draft_message": "",
+            "scheduled_in_past_error": ""
         },
         "console": {
             "scheduled_drafts_disabled": "Lên lịch bản nháp hiện bị vô hiệu hóa trong cài đặt.",
-            "no_title_error": "Đã bỏ qua bản nháp: thiếu tiêu đề cuộc thảo luận."
+            "no_title_error": "Đã bỏ qua bản nháp: thiếu tiêu đề cuộc thảo luận.",
+            "cannot_reply_error": "",
+            "cannot_start_discussion_error": "",
+            "cannot_schedule_error": "",
+            "permission_denied_error": "",
+            "not_found_error": "",
+            "publish_failed_error": ""
         },
         "ref": {
             "schedule_draft": "Lên lịch bản nháp"
@@ -28,7 +35,8 @@
                 "saving": "Đang lưu...",
                 "saved": "Đã lưu!",
                 "exit_alert": "Hủy thay đổi bản nháp?",
-                "discard_empty_draft_alert": "Hủy bản nháp trống?"
+                "discard_empty_draft_alert": "Hủy bản nháp trống?",
+                "keep_empty_draft_button": ""
             },
             "dropdown": {
                 "empty_text": "Bạn chưa lưu bất kỳ bản nháp nào",
@@ -47,6 +55,7 @@
                 "text": "Lên lịch cho bản nháp của bạn để tự động đăng vào thời gian sau!",
                 "scheduled_text": "Hiện đã lên lịch để đăng vào lúc {datetime}.",
                 "scheduled_error": "Không thể lên lịch bản nháp: {error}.",
+                "reschedule_hint": "",
                 "unschedule_button": "Hủy lên lịch",
                 "unschedule_warning": "Bạn có chắc chắn muốn hủy lên lịch cho bản nháp này không?",
                 "reschedule_button": "Lên lịch lại",
@@ -72,7 +81,9 @@
         "admin": {
             "settings": {
                 "draftAutosaveEnable": "Mặc định bật tự động lưu bản nháp",
-                "draftAutosaveInterval": "Chu kỳ tự động lưu mặc định (giây)"
+                "draftAutosaveEnable-help": "",
+                "draftAutosaveInterval": "Chu kỳ tự động lưu mặc định (giây)",
+                "draftAutosaveInterval-help": ""
             }
         }
     },

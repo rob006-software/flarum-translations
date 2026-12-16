@@ -13,11 +13,18 @@
             }
         },
         "api": {
-            "empty_draft_message": ""
+            "empty_draft_message": "",
+            "scheduled_in_past_error": ""
         },
         "console": {
             "scheduled_drafts_disabled": "Ajastetut luonnokset on pois käytöstä.",
-            "no_title_error": "Luonnos ohitettu: keskustelun otsikko puuttuu."
+            "no_title_error": "Luonnos ohitettu: keskustelun otsikko puuttuu.",
+            "cannot_reply_error": "",
+            "cannot_start_discussion_error": "",
+            "cannot_schedule_error": "",
+            "permission_denied_error": "",
+            "not_found_error": "",
+            "publish_failed_error": ""
         },
         "ref": {
             "schedule_draft": "Ajastettu luonnos"
@@ -28,7 +35,8 @@
                 "saving": "Tallennetaan...",
                 "saved": "Tallennettu!",
                 "exit_alert": "Peruuta luonnokseen tehdyt muutokset?",
-                "discard_empty_draft_alert": "Peruuta tyhjä luonnos?"
+                "discard_empty_draft_alert": "Peruuta tyhjä luonnos?",
+                "keep_empty_draft_button": ""
             },
             "dropdown": {
                 "empty_text": "Et ole tallentanut luonnoksia",
@@ -47,6 +55,7 @@
                 "text": "Ajasta luonnoksesi julkaisu myöhemmäksi!",
                 "scheduled_text": "Tällä hetkellä julkaistaan {datetime}.",
                 "scheduled_error": "Luonnosta ei voi ajastaa: {error}.",
+                "reschedule_hint": "",
                 "unschedule_button": "Poista ajastus",
                 "unschedule_warning": "Haluatko varmasti poistaa tämän luonnoksen ajastuksen?",
                 "reschedule_button": "Määritä ajastus uudelleen",
@@ -72,7 +81,9 @@
         "admin": {
             "settings": {
                 "draftAutosaveEnable": "Ota käyttöön luonnoksen automaatti tallennus oletuksena",
-                "draftAutosaveInterval": "Automaattisen tallennuksen intervalli (sekuntia)"
+                "draftAutosaveEnable-help": "",
+                "draftAutosaveInterval": "Automaattisen tallennuksen intervalli (sekuntia)",
+                "draftAutosaveInterval-help": ""
             }
         }
     },

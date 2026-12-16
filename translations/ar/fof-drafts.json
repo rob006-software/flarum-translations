@@ -13,11 +13,18 @@
             }
         },
         "api": {
-            "empty_draft_message": ""
+            "empty_draft_message": "",
+            "scheduled_in_past_error": ""
         },
         "console": {
             "scheduled_drafts_disabled": "تم تعطيل المسودات المجدولة حاليًا في الإعدادات.",
-            "no_title_error": ""
+            "no_title_error": "",
+            "cannot_reply_error": "",
+            "cannot_start_discussion_error": "",
+            "cannot_schedule_error": "",
+            "permission_denied_error": "",
+            "not_found_error": "",
+            "publish_failed_error": ""
         },
         "ref": {
             "schedule_draft": "جدولة المسودة"
@@ -28,7 +35,8 @@
                 "saving": "حفظ...",
                 "saved": "تم الحفظ!",
                 "exit_alert": "تجاهل التغييرات في المسودة؟",
-                "discard_empty_draft_alert": "التخلص من المسودة الفارغة؟"
+                "discard_empty_draft_alert": "التخلص من المسودة الفارغة؟",
+                "keep_empty_draft_button": ""
             },
             "dropdown": {
                 "empty_text": "لم تقم بحفظ أي مسودات",
@@ -47,6 +55,7 @@
                 "text": "قم بجدولة مسودتك للنشر تلقائيًا في وقت لاحق!",
                 "scheduled_text": "مجدولة حاليًا للنشر في {datetime}.",
                 "scheduled_error": "غير قادر على جدولة المسودة: {error}.",
+                "reschedule_hint": "",
                 "unschedule_button": "إلغاء الجدولة",
                 "unschedule_warning": "هل أنت متأكد أنك تريد إلغاء جدولة هذه المسودة؟",
                 "reschedule_button": "إعادة الجدولة",
@@ -72,7 +81,9 @@
         "admin": {
             "settings": {
                 "draftAutosaveEnable": "",
-                "draftAutosaveInterval": ""
+                "draftAutosaveEnable-help": "",
+                "draftAutosaveInterval": "",
+                "draftAutosaveInterval-help": ""
             }
         }
     },

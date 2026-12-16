@@ -13,11 +13,18 @@
             }
         },
         "api": {
-            "empty_draft_message": ""
+            "empty_draft_message": "",
+            "scheduled_in_past_error": ""
         },
         "console": {
             "scheduled_drafts_disabled": "Los borradores programados están actualmente desactivados en los ajustes.",
-            "no_title_error": "Borrador omitido: falta el título de la discusión."
+            "no_title_error": "Borrador omitido: falta el título de la discusión.",
+            "cannot_reply_error": "",
+            "cannot_start_discussion_error": "",
+            "cannot_schedule_error": "",
+            "permission_denied_error": "",
+            "not_found_error": "",
+            "publish_failed_error": ""
         },
         "ref": {
             "schedule_draft": "Programar borrador"
@@ -28,7 +35,8 @@
                 "saving": "Guardando...",
                 "saved": "¡Guardado!",
                 "exit_alert": "¿Descartar cambios en el borrador?",
-                "discard_empty_draft_alert": "¿Descartar borrador vacío?"
+                "discard_empty_draft_alert": "¿Descartar borrador vacío?",
+                "keep_empty_draft_button": ""
             },
             "dropdown": {
                 "empty_text": "No has guardado ningún borrador",
@@ -47,6 +55,7 @@
                 "text": "¡Programe su borrador para publicarlo automáticamente más tarde!",
                 "scheduled_text": "Actualmente programado para publicar en {datetime}.",
                 "scheduled_error": "No se ha podido programar el borrador: {error}.",
+                "reschedule_hint": "",
                 "unschedule_button": "Desprogramar",
                 "unschedule_warning": "¿Estás seguro de que quieres desprogramar este borrador?",
                 "reschedule_button": "Reprogramar",
@@ -72,7 +81,9 @@
         "admin": {
             "settings": {
                 "draftAutosaveEnable": "Habilitar el autoguardado de borradores por defecto",
-                "draftAutosaveInterval": "Intervalo de autoguardado predeterminado (segundos)"
+                "draftAutosaveEnable-help": "",
+                "draftAutosaveInterval": "Intervalo de autoguardado predeterminado (segundos)",
+                "draftAutosaveInterval-help": ""
             }
         }
     },

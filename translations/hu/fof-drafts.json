@@ -13,11 +13,18 @@
             }
         },
         "api": {
-            "empty_draft_message": "Még nincs mit menteni ebben a vázlatban."
+            "empty_draft_message": "Még nincs mit menteni ebben a vázlatban.",
+            "scheduled_in_past_error": ""
         },
         "console": {
             "scheduled_drafts_disabled": "Jelenleg az időzítés ki van kapcsolva a beállításokban.",
-            "no_title_error": "Vázlat kihagyva: a téma címe hiányzik."
+            "no_title_error": "Vázlat kihagyva: a téma címe hiányzik.",
+            "cannot_reply_error": "",
+            "cannot_start_discussion_error": "",
+            "cannot_schedule_error": "",
+            "permission_denied_error": "",
+            "not_found_error": "",
+            "publish_failed_error": ""
         },
         "ref": {
             "schedule_draft": "Vázlat időzítése"
@@ -28,7 +35,8 @@
                 "saving": "Mentés…",
                 "saved": "Mentve!",
                 "exit_alert": "Eldobja a módosításokat?",
-                "discard_empty_draft_alert": "Elveti az üres vázlatot?"
+                "discard_empty_draft_alert": "Elveti az üres vázlatot?",
+                "keep_empty_draft_button": ""
             },
             "dropdown": {
                 "empty_text": "Nincs egyetlen vázlata sem",
@@ -47,6 +55,7 @@
                 "text": "Időzítse a vázlatot, hogy később automatikusan megjelenjen!",
                 "scheduled_text": "Jelenleg ekkora van időzítve a bejegyzés: {datetime}.",
                 "scheduled_error": "Nem lehet időzíteni a vázlatot: {error}.",
+                "reschedule_hint": "",
                 "unschedule_button": "Időzítés törlése",
                 "unschedule_warning": "Valóban törli az időzítést?",
                 "reschedule_button": "Időzítés módosítása",
@@ -72,7 +81,9 @@
         "admin": {
             "settings": {
                 "draftAutosaveEnable": "Vázlatok automatikus mentések engedélyezése alapértelmezés szerint",
-                "draftAutosaveInterval": "Alapértelmezett automatikus mentés időköze (másodpercben)"
+                "draftAutosaveEnable-help": "",
+                "draftAutosaveInterval": "Alapértelmezett automatikus mentés időköze (másodpercben)",
+                "draftAutosaveInterval-help": ""
             }
         }
     },

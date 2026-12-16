@@ -13,11 +13,18 @@
             }
         },
         "api": {
-            "empty_draft_message": ""
+            "empty_draft_message": "",
+            "scheduled_in_past_error": ""
         },
         "console": {
             "scheduled_drafts_disabled": "定時發佈功能已被禁用。",
-            "no_title_error": ""
+            "no_title_error": "",
+            "cannot_reply_error": "",
+            "cannot_start_discussion_error": "",
+            "cannot_schedule_error": "",
+            "permission_denied_error": "",
+            "not_found_error": "",
+            "publish_failed_error": ""
         },
         "ref": {
             "schedule_draft": "定時發佈"
@@ -28,7 +35,8 @@
                 "saving": "正在儲存…",
                 "saved": "儲存成功！",
                 "exit_alert": "確定放棄對草稿的更改嗎？",
-                "discard_empty_draft_alert": "刪除空的草稿？"
+                "discard_empty_draft_alert": "刪除空的草稿？",
+                "keep_empty_draft_button": ""
             },
             "dropdown": {
                 "empty_text": "您還沒有草稿",
@@ -47,6 +55,7 @@
                 "text": "選定一個稍後的時間自動發佈您的草稿！",
                 "scheduled_text": "定時發佈於 {datetime}。",
                 "scheduled_error": "定時發佈失敗：{error}。",
+                "reschedule_hint": "",
                 "unschedule_button": "取消定時",
                 "unschedule_warning": "確定要取消定時發佈這個草稿？",
                 "reschedule_button": "重新定時",
@@ -72,7 +81,9 @@
         "admin": {
             "settings": {
                 "draftAutosaveEnable": "",
-                "draftAutosaveInterval": ""
+                "draftAutosaveEnable-help": "",
+                "draftAutosaveInterval": "",
+                "draftAutosaveInterval-help": ""
             }
         }
     },

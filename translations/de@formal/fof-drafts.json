@@ -13,11 +13,18 @@
             }
         },
         "api": {
-            "empty_draft_message": "Dieser Entwurf ist leer und es gibt nichts zu speichern."
+            "empty_draft_message": "Dieser Entwurf ist leer und es gibt nichts zu speichern.",
+            "scheduled_in_past_error": ""
         },
         "console": {
             "scheduled_drafts_disabled": "Geplante Entwürfe sind derzeit in den Einstellungen deaktiviert.",
-            "no_title_error": "Entwurf übersprungen: Titel der Diskussion fehlt."
+            "no_title_error": "Entwurf übersprungen: Titel der Diskussion fehlt.",
+            "cannot_reply_error": "",
+            "cannot_start_discussion_error": "",
+            "cannot_schedule_error": "",
+            "permission_denied_error": "",
+            "not_found_error": "",
+            "publish_failed_error": ""
         },
         "ref": {
             "schedule_draft": "Entwurf planen"
@@ -28,7 +35,8 @@
                 "saving": "Wird gespeichert…",
                 "saved": "Gespeichert!",
                 "exit_alert": "Änderungen am Entwurf verwerfen?",
-                "discard_empty_draft_alert": "Leeren Entwurf verwerfen?"
+                "discard_empty_draft_alert": "Leeren Entwurf verwerfen?",
+                "keep_empty_draft_button": ""
             },
             "dropdown": {
                 "empty_text": "Sie haben keine Entwürfe gespeichert",
@@ -47,6 +55,7 @@
                 "text": "Plane die automatische Veröffentlichung deines Entwurfs!",
                 "scheduled_text": "Beitrag wird am {datetime} veröffentlicht.",
                 "scheduled_error": "Konnte Beitrag nicht veröffentlichen wegen: {error}.",
+                "reschedule_hint": "",
                 "unschedule_button": "Plan entfernen",
                 "unschedule_warning": "Bist du sicher, dass du die Planung dieses Entwurfes aufheben willst?",
                 "reschedule_button": "Plan aktualisieren",
@@ -72,7 +81,9 @@
         "admin": {
             "settings": {
                 "draftAutosaveEnable": "Automatisches Speichern von Entwürfen standardmäßig aktivieren",
-                "draftAutosaveInterval": "Standardmäßiges Intervall für automatisches Speichern (Sekunden)"
+                "draftAutosaveEnable-help": "",
+                "draftAutosaveInterval": "Standardmäßiges Intervall für automatisches Speichern (Sekunden)",
+                "draftAutosaveInterval-help": ""
             }
         }
     },

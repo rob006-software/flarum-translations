@@ -13,11 +13,18 @@
             }
         },
         "api": {
-            "empty_draft_message": ""
+            "empty_draft_message": "",
+            "scheduled_in_past_error": ""
         },
         "console": {
             "scheduled_drafts_disabled": "Τα προγραμματισμένα πρόχειρα είναι απενεργοποιημένα στις ρυθμίσεις.",
-            "no_title_error": ""
+            "no_title_error": "",
+            "cannot_reply_error": "",
+            "cannot_start_discussion_error": "",
+            "cannot_schedule_error": "",
+            "permission_denied_error": "",
+            "not_found_error": "",
+            "publish_failed_error": ""
         },
         "ref": {
             "schedule_draft": ""
@@ -28,7 +35,8 @@
                 "saving": "Αποθήκευση...",
                 "saved": "Αποθηκεύτηκε!",
                 "exit_alert": "Θέλετε να απορρίψετε τις αλλαγές της δημοσίευσής σας;",
-                "discard_empty_draft_alert": "Θέλετε να απορρίψετε την κενή δημοσίευσή σας;"
+                "discard_empty_draft_alert": "Θέλετε να απορρίψετε την κενή δημοσίευσή σας;",
+                "keep_empty_draft_button": ""
             },
             "dropdown": {
                 "empty_text": "Δεν έχετε αποθηκεύσει καμία δημοσίευση στα πρόχειρα",
@@ -47,6 +55,7 @@
                 "text": "Προγραμματίστε την δημοσίευση του πρόχειρού σας αργότερα!",
                 "scheduled_text": "Προγραμματισμένο να δημοσιευτεί στις {datetime}.",
                 "scheduled_error": "Αδύνατον να δημοσιευτεί επειδή: {error}.",
+                "reschedule_hint": "",
                 "unschedule_button": "Ακύρωση πργραμματισμένης δημοσίευσης",
                 "unschedule_warning": "",
                 "reschedule_button": "Επαναπρογραμματισμός",
@@ -72,7 +81,9 @@
         "admin": {
             "settings": {
                 "draftAutosaveEnable": "",
-                "draftAutosaveInterval": ""
+                "draftAutosaveEnable-help": "",
+                "draftAutosaveInterval": "",
+                "draftAutosaveInterval-help": ""
             }
         }
     },

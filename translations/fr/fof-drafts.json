@@ -13,11 +13,18 @@
             }
         },
         "api": {
-            "empty_draft_message": "Il n'y a encore rien à enregistrer dans ce brouillon."
+            "empty_draft_message": "Il n'y a encore rien à enregistrer dans ce brouillon.",
+            "scheduled_in_past_error": ""
         },
         "console": {
             "scheduled_drafts_disabled": "Les brouillons planifiés sont actuellement désactivés dans les paramètres.",
-            "no_title_error": "Brouillon non enregistré : le titre de la discussion est manquant."
+            "no_title_error": "Brouillon non enregistré : le titre de la discussion est manquant.",
+            "cannot_reply_error": "",
+            "cannot_start_discussion_error": "",
+            "cannot_schedule_error": "",
+            "permission_denied_error": "",
+            "not_found_error": "",
+            "publish_failed_error": ""
         },
         "ref": {
             "schedule_draft": "Planifier le brouillon"
@@ -28,7 +35,8 @@
                 "saving": "Enregistrement...",
                 "saved": "Enregistré !",
                 "exit_alert": "Ignorer les modifications apportées au brouillon ?",
-                "discard_empty_draft_alert": "Abandonner le brouillon vide ?"
+                "discard_empty_draft_alert": "Abandonner le brouillon vide ?",
+                "keep_empty_draft_button": ""
             },
             "dropdown": {
                 "empty_text": "Vous n'avez pas enregistré de brouillons",
@@ -47,6 +55,7 @@
                 "text": "Planifiez votre brouillon pour qu'il soit automatiquement publié à une date ultérieure !",
                 "scheduled_text": "Actuellement planifié pour être publié le {datetime}.",
                 "scheduled_error": "Impossible de programmer le brouillon : {error}.",
+                "reschedule_hint": "",
                 "unschedule_button": "Dé-planifier",
                 "unschedule_warning": "Êtes-vous sûr de vouloir dé-planifier ce brouillon ?",
                 "reschedule_button": "Re-planifier",
@@ -72,7 +81,9 @@
         "admin": {
             "settings": {
                 "draftAutosaveEnable": "Activer l'enregistrement automatique des brouillons par défaut",
-                "draftAutosaveInterval": "Intervalle de l'enregistrement automatique par défaut (en secondes)"
+                "draftAutosaveEnable-help": "",
+                "draftAutosaveInterval": "Intervalle de l'enregistrement automatique par défaut (en secondes)",
+                "draftAutosaveInterval-help": ""
             }
         }
     },

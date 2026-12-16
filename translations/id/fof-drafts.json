@@ -13,11 +13,18 @@
             }
         },
         "api": {
-            "empty_draft_message": ""
+            "empty_draft_message": "",
+            "scheduled_in_past_error": ""
         },
         "console": {
             "scheduled_drafts_disabled": "Konsep terjadwal saat ini dinonaktifkan di pengaturan.",
-            "no_title_error": ""
+            "no_title_error": "",
+            "cannot_reply_error": "",
+            "cannot_start_discussion_error": "",
+            "cannot_schedule_error": "",
+            "permission_denied_error": "",
+            "not_found_error": "",
+            "publish_failed_error": ""
         },
         "ref": {
             "schedule_draft": "Jadwalkan konsep"
@@ -28,7 +35,8 @@
                 "saving": "Menyimpan...",
                 "saved": "Berhasil Disimpan!",
                 "exit_alert": "Membuang perubahan pada konsep?",
-                "discard_empty_draft_alert": "Buang konsep kosong?"
+                "discard_empty_draft_alert": "Buang konsep kosong?",
+                "keep_empty_draft_button": ""
             },
             "dropdown": {
                 "empty_text": "Anda tidak memiliki konsep",
@@ -47,6 +55,7 @@
                 "text": "Jadwalkan konsep Anda untuk diposting secara otomatis di lain waktu!",
                 "scheduled_text": "Saat ini dijadwalkan untuk memposting pada {datetime}.",
                 "scheduled_error": "Tidak dapat menjadwalkan konsep: {error}.",
+                "reschedule_hint": "",
                 "unschedule_button": "Tidak dijadwalkan",
                 "unschedule_warning": "Apakah Anda yakin ingin membatalkan jadwal konsep ini?",
                 "reschedule_button": "Menjadwal ulang",
@@ -72,7 +81,9 @@
         "admin": {
             "settings": {
                 "draftAutosaveEnable": "",
-                "draftAutosaveInterval": ""
+                "draftAutosaveEnable-help": "",
+                "draftAutosaveInterval": "",
+                "draftAutosaveInterval-help": ""
             }
         }
     },

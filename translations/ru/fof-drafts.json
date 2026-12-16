@@ -13,11 +13,18 @@
             }
         },
         "api": {
-            "empty_draft_message": ""
+            "empty_draft_message": "",
+            "scheduled_in_past_error": ""
         },
         "console": {
             "scheduled_drafts_disabled": "Расписание черновиков отключено в настройках.",
-            "no_title_error": "Черновик пропущен — нет заголовка темы."
+            "no_title_error": "Черновик пропущен — нет заголовка темы.",
+            "cannot_reply_error": "",
+            "cannot_start_discussion_error": "",
+            "cannot_schedule_error": "",
+            "permission_denied_error": "",
+            "not_found_error": "",
+            "publish_failed_error": ""
         },
         "ref": {
             "schedule_draft": "Запланировать публикацию"
@@ -28,7 +35,8 @@
                 "saving": "Сохранение...",
                 "saved": "Сохранено!",
                 "exit_alert": "Отменить изменения в черновике?",
-                "discard_empty_draft_alert": "Отменить пустой черновик?"
+                "discard_empty_draft_alert": "Отменить пустой черновик?",
+                "keep_empty_draft_button": ""
             },
             "dropdown": {
                 "empty_text": "У вас нет сохранённых черновиков",
@@ -47,6 +55,7 @@
                 "text": "Запланируйте черновик для автоматической публикации в более позднее время!",
                 "scheduled_text": "Публикация запланирована на: {datetime}.",
                 "scheduled_error": "Невозможно опубликовать: {error}.",
+                "reschedule_hint": "",
                 "unschedule_button": "Отменить",
                 "unschedule_warning": "Вы уверены, что хотите отменить публикацию черновика?",
                 "reschedule_button": "Перенести",
@@ -72,7 +81,9 @@
         "admin": {
             "settings": {
                 "draftAutosaveEnable": "Включить автосохранение черновиков по умолчанию",
-                "draftAutosaveInterval": "Интервал автосохранения по умолчанию (в секундах)"
+                "draftAutosaveEnable-help": "",
+                "draftAutosaveInterval": "Интервал автосохранения по умолчанию (в секундах)",
+                "draftAutosaveInterval-help": ""
             }
         }
     },

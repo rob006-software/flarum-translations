@@ -13,11 +13,18 @@
             }
         },
         "api": {
-            "empty_draft_message": "У цій чернетці ще немає чого зберігати."
+            "empty_draft_message": "У цій чернетці ще немає чого зберігати.",
+            "scheduled_in_past_error": ""
         },
         "console": {
             "scheduled_drafts_disabled": "Наразі в налаштуваннях відключені планові чернетки.",
-            "no_title_error": "Чернетку пропущено: немає заголовка обговорення."
+            "no_title_error": "Чернетку пропущено: немає заголовка обговорення.",
+            "cannot_reply_error": "",
+            "cannot_start_discussion_error": "",
+            "cannot_schedule_error": "",
+            "permission_denied_error": "",
+            "not_found_error": "",
+            "publish_failed_error": ""
         },
         "ref": {
             "schedule_draft": "Розклад для чернеток"
@@ -28,7 +35,8 @@
                 "saving": "Збереження...",
                 "saved": "Збережено!",
                 "exit_alert": "Очистити зміни в чернетках?",
-                "discard_empty_draft_alert": "Очистити чернетки?"
+                "discard_empty_draft_alert": "Очистити чернетки?",
+                "keep_empty_draft_button": ""
             },
             "dropdown": {
                 "empty_text": "Ви не зберегли жодної чернетки",
@@ -47,6 +55,7 @@
                 "text": "Заплануйте автоматичну публікацію свого допису на більш пізній час!",
                 "scheduled_text": "Наразі заплановано публікацію на {datetime}.",
                 "scheduled_error": "Неможливо запланувати чорнетку: {error}.",
+                "reschedule_hint": "",
                 "unschedule_button": "Скасувати",
                 "unschedule_warning": "Ви впевнені, що хочете скасувати цю чернетку?",
                 "reschedule_button": "Перенесення",
@@ -72,7 +81,9 @@
         "admin": {
             "settings": {
                 "draftAutosaveEnable": "Типово вмикати автозбереження чернеток",
-                "draftAutosaveInterval": "Типовий інтервал автозбереження (секунди)"
+                "draftAutosaveEnable-help": "",
+                "draftAutosaveInterval": "Типовий інтервал автозбереження (секунди)",
+                "draftAutosaveInterval-help": ""
             }
         }
     },
