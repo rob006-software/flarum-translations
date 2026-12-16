@@ -209,6 +209,9 @@ return [
 	'ernestdefoe-astrolabe' => [
 		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/astrolabe/1.1.0/locale/en.yml',
 	],
+	'ekumanov-spam-alerts' => [
+		'tag' => 'https://raw.githubusercontent.com/ekumanov/flarum-ext-spam-alerts/v1.0.1/resources/locale/en.yml',
+	],
 	'ernestdefoe-aurora' => [
 		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/aurora/3.0.5/resources/locale/en.yml',
 	],
