@@ -3,27 +3,27 @@
         "forum": {
             "composer": {
                 "inactive_discussion_alert": {
-                    "title": "",
-                    "description": "",
-                    "cta": "",
-                    "cta_button": "",
-                    "confirmation": "",
-                    "confirmed": "",
-                    "undo": ""
+                    "title": "De laatste reactie in deze discussie is {time} geplaatst.",
+                    "description": "Bedenk of je reactie iets toevoegt, of dat het onderwerp al is afgerond.",
+                    "cta": "Heb je een nieuwe vraag of een andere kijk? Begin dan liever een nieuwe discussie.",
+                    "cta_button": "=> core.ref.start_a_discussion",
+                    "confirmation": "Ik weet dat deze discussie stil ligt, maar mijn reactie is relevant.",
+                    "confirmed": "Je reageert op een stilliggende discussie.",
+                    "undo": "Ongedaan maken"
                 },
-                "error": ""
+                "error": "Deze discussie is te oud om op te reageren."
             }
         },
         "admin": {
             "settings": {
-                "general_heading": "",
-                "days_label": "",
-                "days_help": "",
-                "show_discussion_cta_label": "",
-                "show_discussion_cta_help": "",
-                "tags_title": "",
-                "tags_help": "",
-                "tags_placeholder": ""
+                "general_heading": "Algemene instellingen",
+                "days_label": "Dagen tot een discussie als stilliggend geldt",
+                "days_help": "Markeer discussies als stilliggend na dit aantal dagen sinds het laatste bericht. Vul <code>0</code> in om dit standaard uit te zetten.",
+                "show_discussion_cta_label": "Toon de suggestie \"Nieuwe discussie starten\"",
+                "show_discussion_cta_help": "Stel voor om een nieuwe discussie te beginnen als iemand op een stilliggende discussie wil reageren.",
+                "tags_title": "Instellingen per tag",
+                "tags_help": "Wijk per tag af van de standaard termijn. Laat leeg om de standaard te gebruiken. Heeft een discussie tags met verschillende waarden, dan geldt de kortste.",
+                "tags_placeholder": "Standaard"
             }
         }
     }

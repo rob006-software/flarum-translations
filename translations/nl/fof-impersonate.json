@@ -2,33 +2,33 @@
     "fof-impersonate": {
         "admin": {
             "permissions": {
-                "login": ""
+                "login": "Inloggen als andere gebruikers"
             },
             "settings": {
-                "title": "",
-                "require_reason": "",
-                "require_reason_help": "",
-                "no_settings_available": ""
+                "title": "FoF Impersonate",
+                "require_reason": "Een reden verplicht stellen voordat je als een andere gebruiker inlogt.",
+                "require_reason_help": "De reden wordt vastgelegd in het auditlog (flarum/audit) en/of als moderatornotitie bij beide accounts (fof/moderator-notes), afhankelijk van wat is ingeschakeld.",
+                "no_settings_available": "Er zijn nu geen instellingen beschikbaar. Probeer fof/moderator-notes of flarum/audit te installeren."
             }
         },
         "lib": {
             "modal": {
-                "title": "",
-                "label": "",
-                "placeholder_optional": "",
-                "placeholder_required": "",
-                "impersonate_username": ""
+                "title": "Inloggen als een andere gebruiker",
+                "label": "Met grote macht komt grote verantwoordelijkheid. Als je doorgaat, ben je {username} totdat je terugschakelt.",
+                "placeholder_optional": "(Optioneel) Geef de reden waarom je naar deze gebruiker overschakelt",
+                "placeholder_required": "Je moet een reden opgeven om naar deze gebruiker over te schakelen voordat je doorgaat",
+                "impersonate_username": "Inloggen als {username}"
             },
             "user_controls": {
-                "impersonate_button": ""
+                "impersonate_button": "Inloggen als gebruiker"
             }
         },
         "forum": {
             "notice": {
-                "message": ""
+                "message": "Je bent nu ingelogd als {username}."
             },
             "return": {
-                "button": ""
+                "button": "Terug naar {username}"
             }
         }
     },

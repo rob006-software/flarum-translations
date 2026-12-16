@@ -35,9 +35,9 @@
                 "not_following_text": "Word op de hoogte gesteld alleen wanneer je @genoemd wordt.",
                 "notify_alert_tooltip": "Ontvang een forum notificatie wanneer er nieuwe berichten zijn geplaatst",
                 "notify_email_tooltip": "Ontvang een email wanneer er nieuwe berichten zijn geplaatst",
-                "following_option": "",
-                "ignoring_option": "",
-                "not_following_option": ""
+                "following_option": "=> flarum-subscriptions.ref.following",
+                "ignoring_option": "=> flarum-subscriptions.ref.ignoring",
+                "not_following_option": "=> flarum-subscriptions.forum.sub_controls.not_following_button"
             }
         },
         "email": {
@@ -71,7 +71,7 @@
         "email": {
             "notification": {
                 "types": {
-                    "newPost": ""
+                    "newPost": "Nieuwe berichten in discussies die je volgt"
                 }
             }
         }
