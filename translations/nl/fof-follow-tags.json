@@ -45,10 +45,10 @@
                 "new_discussion_tag_text": "{username} heeft de tag veranderd"
             },
             "prompt": {
-                "choose_button": "",
-                "modal_title": "",
-                "later_button": "",
-                "continue_button": ""
+                "choose_button": "Kies tags om te volgen",
+                "modal_title": "Kies tags om te volgen",
+                "later_button": "Herinner me later",
+                "continue_button": "Verder naar het forum"
             },
             "user": {
                 "settings": {
@@ -62,51 +62,51 @@
                 "following_page_default_label": "Standaard filtering op \"Volgen\" pagina",
                 "following_none_label": "=> fof-follow-tags.ref.filtering_options.none",
                 "following_tags_label": "=> fof-follow-tags.ref.filtering_options.tags",
-                "prompt_new_users_label": "",
-                "prompt_new_users_help": "",
-                "prompt_button_on_following_page_label": "",
-                "prompt_tag_strategy_label": "",
+                "prompt_new_users_label": "Nieuwe gebruikers vragen welke tags ze willen volgen",
+                "prompt_new_users_help": "Gebruikers die hun keuze nog niet hebben bevestigd, krijgen een venster te zien waarin ze tags kunnen volgen. Het venster komt bij elk bezoek terug tot ze op \"Verder naar het forum\" drukken.\n",
+                "prompt_button_on_following_page_label": "Toon een knop \"Kies tags om te volgen\" op de pagina Volgend",
+                "prompt_tag_strategy_label": "Tags die in het venster worden aangeboden",
                 "prompt_tag_strategy_options": {
-                    "primary": "",
-                    "primaryAndChildren": "",
-                    "primaryAndSecondary": "",
-                    "secondary": "",
-                    "all": "",
-                    "list": ""
+                    "primary": "Primaire tags van het eerste niveau",
+                    "primaryAndChildren": "Alle primaire tags van elk niveau",
+                    "primaryAndSecondary": "Primaire tags van het eerste niveau en secundaire tags",
+                    "secondary": "Alleen secundaire tags",
+                    "all": "Alle tags",
+                    "list": "Hieronder geselecteerde tags"
                 },
-                "prompt_tag_ids_label": "",
-                "all_discussions_on_following_page_for_guests_label": ""
+                "prompt_tag_ids_label": "Aan te bieden tags",
+                "all_discussions_on_following_page_for_guests_label": "Toon gasten alle discussies op de pagina Volgend"
             },
             "basics": {
-                "following_label": ""
+                "following_label": "=> flarum-subscriptions.forum.index.following_link"
             }
         },
         "email": {
             "newDiscussionInTag": {
-                "subject": "",
+                "subject": "[Tag | Nieuwe discussie] {title}",
                 "plain": {
-                    "body": ""
+                    "body": "{actor_display_name} heeft een discussie gestart in een tag die je volgt: {discussion_title}\n\nOm de nieuwe discussie te bekijken, ga je naar de volgende link:\n{discussion_url}\n\n---\n\n{content}\n"
                 },
                 "html": {
-                    "body": ""
+                    "body": "{actor_display_name} heeft een discussie gestart in een tag die je volgt: [{discussion_title}]({discussion_url})\n"
                 }
             },
             "newPostInTag": {
-                "subject": "",
+                "subject": "[Tag | Nieuw bericht] {title}",
                 "plain": {
-                    "body": ""
+                    "body": "{actor_display_name} heeft gereageerd in een discussie in een tag die je volgt: {discussion_title}\n\nOm de nieuwe activiteit te bekijken, ga je naar de volgende link:\n{post_url}\n\n---\n\n{content}\n"
                 },
                 "html": {
-                    "body": ""
+                    "body": "{actor_display_name} heeft gereageerd in een discussie in een tag die je volgt: [{discussion_title}]({post_url})\n"
                 }
             },
             "newDiscussionTag": {
-                "subject": "",
+                "subject": "[Tag | Tag gewijzigd] {title}",
                 "plain": {
-                    "body": ""
+                    "body": "{actor_display_name} heeft de tag van een discussie van {author_display_name} gewijzigd naar een tag die je volgt: {discussion_title}\n\nOm de discussie te bekijken, ga je naar de volgende link:\n{discussion_url}\n\n---\n\n{content}\n"
                 },
                 "html": {
-                    "body": ""
+                    "body": "{actor_display_name} heeft de tag van een discussie van {author_display_name} gewijzigd naar een tag die je volgt: [{discussion_title}]({discussion_url})\n"
                 }
             }
         },
