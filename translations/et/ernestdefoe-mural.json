@@ -2,8 +2,8 @@
     "ernestdefoe-mural": {
         "admin": {
             "permissions": {
-                "view": "",
-                "paint": "",
+                "view": "Vaata ühismaali",
+                "paint": "Joonista ühismaali",
                 "moderate": ""
             },
             "settings": {
@@ -12,16 +12,16 @@
                 "widget_help": "",
                 "allow_indexing": "",
                 "allow_indexing_help": "",
-                "cooldown": "",
+                "cooldown": "Sekundid pildiosade vahel",
                 "cooldown_help": "",
                 "group_cooldowns": "",
                 "group_cooldowns_help": "",
-                "group_cooldown_placeholder": "",
+                "group_cooldown_placeholder": "Sama kui üleval",
                 "next_season": "",
-                "width": "",
-                "height": "",
+                "width": "Lõuendi laius (ruudukesi)",
+                "height": "Lõuendi kõrgus (ruudukesi)",
                 "size_help": "",
-                "palette": "",
+                "palette": "Võrvid",
                 "palette_help": ""
             },
             "palettes": {
@@ -31,72 +31,72 @@
                 "custom": ""
             },
             "widgets": {
-                "live": ""
+                "live": "Reaalajas ühismaal"
             }
         },
         "forum": {
-            "nav": "",
+            "nav": "Ühismaal",
             "page": {
-                "title": "",
+                "title": "Ühismaal",
                 "description": "",
-                "live": "",
+                "live": "Reaalajas",
                 "active": ""
             },
             "season": {
-                "name": "",
-                "download": "",
+                "name": "Hooaeg {number}",
+                "download": "Laadi pilt alla",
                 "timelapse": "",
-                "play": "",
-                "pause": "",
+                "play": "Esita",
+                "pause": "Paus",
                 "scrub": "",
-                "speed": "",
+                "speed": "Esitamise kiirus",
                 "no_timelapse": ""
             },
             "stage": {
                 "label": "",
                 "error": "",
-                "zoom_in": "",
-                "zoom_out": "",
-                "fit": "",
-                "copy_link": "",
-                "link_copied": ""
+                "zoom_in": "Suumi sisse",
+                "zoom_out": "Suumi välja",
+                "fit": "Näita kogu ühismaali",
+                "copy_link": "Kopeeri link sellele punktile",
+                "link_copied": "Link sellele punktile on kopeeritud."
             },
             "dock": {
-                "guest": "",
-                "log_in": "",
+                "guest": "Logi sisse, et värvida punkt ühismaalil.",
+                "log_in": "Logi sisse",
                 "banned": "",
                 "banned_until": "",
                 "confirm_email": "",
                 "no_permission": "",
                 "hint": "",
                 "hint_tile": "",
-                "tile": "",
-                "by": "",
-                "repainted": "",
-                "palette": "",
-                "place": "",
-                "wait": "",
-                "ready": "",
-                "next_in": ""
+                "tile": "Ruuduke {x}, {y}",
+                "by": "autor",
+                "repainted": "{count, plural, one {värvis korra} other {värvis # korda}}",
+                "palette": "Värvid",
+                "place": "Aseta ruuduke",
+                "wait": "Ootan…",
+                "ready": "Valmis",
+                "next_in": "Järgmine ruuduke {time}"
             },
             "tile": {
-                "blank": "",
-                "deleted": ""
+                "blank": "Keegi pole siin veel maalinud",
+                "deleted": "Varasem liige"
             },
             "stats": {
-                "tiles": "",
-                "painters": "",
-                "last24": "",
+                "tiles": "ruudukest paigaldatud",
+                "painters": "maalijad",
+                "last24": "viimase 24 tunni jooksul",
                 "size": "",
                 "mine": "",
                 "top": "",
-                "activity": "",
+                "activity": "Viimased 24 tundi",
                 "hours_label": "",
-                "now": "",
-                "no_painters": ""
+                "now": "Nüüd",
+                "no_painters": "Keegi pole veel maalinud. Ole esimene!"
             },
             "how": {
-                "title": "",
+                "title": "Kuidas see töötab",
                 "pick": "",
                 "wait": "",
                 "a_while": "",
@@ -109,88 +109,88 @@
                 "hours": ""
             },
             "gallery": {
-                "title": "",
+                "title": "Ühismaalide galerii",
                 "subtitle": "",
-                "link": "",
-                "paint": "",
+                "link": "Galerii",
+                "paint": "Värvi nüüd",
                 "now_painting": "",
                 "counts": "",
                 "empty": "",
-                "more": ""
+                "more": "Näita varasemaid hooaegasid"
             },
             "alerts": {
                 "new_season": ""
             },
             "widget": {
-                "name": "",
-                "title": "",
-                "heading": "",
+                "name": "Reaalajas ühismaal",
+                "title": "Reaalajas ühismaal",
+                "heading": "Pealkiri (vaikuline)",
                 "alt": "",
-                "cta": ""
+                "cta": "Värvi ruuduke"
             },
             "palettes": {
-                "mural32": "",
-                "mural16": "",
-                "pastel16": ""
+                "mural32": "Ühismaal 32",
+                "mural16": "Ühismaal 16",
+                "pastel16": "Pastell 16"
             },
             "mod": {
-                "menu": "",
+                "menu": "Modereeri",
                 "rollback": "",
                 "rollback_short": "",
                 "rollback_help": "",
                 "area_help": "",
-                "cancel": "",
+                "cancel": "Loobu",
                 "area": "",
-                "member": "",
-                "member_placeholder": "",
+                "member": "Liige",
+                "member_placeholder": "Kasutajanimi",
                 "time_range": "",
                 "from": "",
                 "to": "",
-                "check": "",
+                "check": "Kontrolli",
                 "preview": "",
                 "preview_none": "",
                 "rollback_go": "",
                 "rollback_done": "",
                 "history": "",
                 "history_row": "",
-                "undo": "",
-                "undone": "",
+                "undo": "Võta tagasi",
+                "undone": "Tühistatud",
                 "undo_confirm": "",
                 "undo_done": "",
-                "bans": "",
+                "bans": "Maalimise keelud",
                 "bans_help": "",
-                "days": "",
+                "days": "Päeva",
                 "days_placeholder": "",
-                "reason": "",
+                "reason": "Põhjus (ainult moderaatorid näevad seda)",
                 "ban": "",
-                "ban_done": "",
+                "ban_done": "Liikmed ei saa enam maalida.",
                 "banned_now": "",
                 "no_bans": "",
-                "until": "",
+                "until": "kuni {date}",
                 "forever": "",
                 "lift": "",
-                "end_season": "",
+                "end_season": "Lõpeta see hooaeg",
                 "end_help": "",
-                "next_title": "",
-                "width": "",
-                "height": "",
-                "palette": "",
-                "from_settings": "",
-                "end_sure": "",
-                "end_go": "",
-                "end_done": ""
+                "next_title": "Järgmise hooaja nimi (valikuline)",
+                "width": "Laius",
+                "height": "Kõrgus",
+                "palette": "Värvid",
+                "from_settings": "Kuidas on seadetes",
+                "end_sure": "Jah, lõpeta see hooaeg nüüd",
+                "end_go": "Lõpeta hooaeg ja alusta uut",
+                "end_done": "Hooaeg {number} on alanud."
             },
             "errors": {
-                "banned": "",
-                "cooldown": "",
-                "slow_down": "",
-                "season_over": "",
-                "bad_tile": "",
-                "confirm_email": "",
-                "no_such_user": "",
+                "banned": "Moderaator on piiranud sul ühismaalile värvimist.",
+                "cooldown": "Mitte veel! Enne uue ruudukese paigaldamist pead veidi taimeri järgi ootama.",
+                "slow_down": "Üks hetk, sin u viimane ruuduke on veel tegemisel.",
+                "season_over": "See hooaeg on just lõppenud. Siin on uus lõuend.",
+                "bad_tile": "See ruuduke või värv pole sellel lõuendil.",
+                "confirm_email": "Kinnita oma e-posti aadress ja alusta maalimist.",
+                "no_such_user": "Sellise kasutajanimega liiget pole.",
                 "rollback_needs_filter": "",
                 "cannot_ban": "",
-                "not_found": ""
+                "not_found": "Seda ühismaali ei leitud."
             }
         },
         "lib": {
