@@ -2,26 +2,26 @@
     "tryhackx-thumb-sliders": {
         "admin": {
             "settings": {
-                "enabled_label": "",
-                "enabled_help": "",
-                "slider_width_label": "",
-                "slider_width_help": "",
-                "autoplay_speed_label": "",
-                "autoplay_speed_help": "",
-                "max_images_label": "",
-                "max_images_help": "",
-                "min_img_size_label": "",
-                "min_img_size_help": "",
+                "enabled_label": "Lülita pisipildi slaiderid sisse",
+                "enabled_help": "Näita pisipiltide slaidereid vestluste nimekirjas.",
+                "slider_width_label": "Slaideri laius (pikslites)",
+                "slider_width_help": "Pisipildi slaideri laius. Kõrgus on automaatne (küljesuhe on 2:3).",
+                "autoplay_speed_label": "Automaatse esitamise kiirus (ms)",
+                "autoplay_speed_help": "Aeg slaideri slaidide üleminekute vahel millisekundites.",
+                "max_images_label": "Maksimaalne piltide arv vestluse kohta",
+                "max_images_help": "Maksimaalne piltide arv, mida slaideris näidatakse (maks. 20).",
+                "min_img_size_label": "Min. pildi mõõt (pikslites)",
+                "min_img_size_help": "Jäta välja pildid, mille laius või kõrgus on väiksem kui see väärtus.",
                 "max_img_size_label": "Maks. pildi mõõdud (pikslites)",
-                "max_img_size_help": "",
+                "max_img_size_help": "Jäta välja pildid, mille laius või kõrgus on suurem kui see väärtus.",
                 "fallback_mode_label": "Varuvariant kui pilti pole saadaval",
-                "fallback_mode_help": "",
+                "fallback_mode_help": "Vali, mida näidatakse, kui vestlusel pole kasutatavat pilti või kui pildi laadimine ebaõnnestub.",
                 "fallback_mode_none": "Pisipilti pole (sisu liigub vasakule)",
                 "fallback_mode_default": "Sisseehitatud kohahoidja",
                 "fallback_mode_custom": "Kohandatud üleslaaditud pilt"
             },
             "fallback": {
-                "title": "",
+                "title": "Varupiltide kogu",
                 "upload_button": "Laadi pilt üles",
                 "uploading": "Üleslaadimine…",
                 "no_files": "Ühtegi pilti pole üles laaditud.",
@@ -30,50 +30,50 @@
                 "delete_modal_title": "Kustut varupilt",
                 "delete_modal_cancel": "Loobu",
                 "delete_modal_error": "Pildi kustutamine ebaõnnestus. Palun proovi uuesti.",
-                "clear_selection": "",
-                "not_active_mode": "",
+                "clear_selection": "Ära kasuta valikut",
+                "not_active_mode": "Neid pilte kasutatakse ainult siis kui varuvariandi režiimina on valitud \"kohandatud üleslaaditud pilt\".",
                 "request_failed": "Päring ebaõnnestus. Palun proovi uuesti."
             },
             "support": {
                 "button": "Toeta arendamist",
                 "title": "Toeta seda lisaprogrammi",
-                "description": "",
+                "description": "Kui see laiendus on sulle kasulik, kaalu palun selle arendamise toetamist väikese annetusega. Iga panus aitab projekti elus ja hooldatuna hoida.",
                 "copy": "Kopeeri aadress",
                 "thanks": "Täname sind toetuse eest!"
             }
         },
         "api": {
             "no_file": "Ühtegi faili ei laaditud üles.",
-            "upload_error": "",
+            "upload_error": "Üleslaadimine ebaõnnestus (PHP üleslaadimise veakood {code}).",
             "empty_file": "Üleslaaditud fail on tühi.",
             "too_large": "Fail on liiga suur (maks. 5 MB).",
-            "unsupported_extension": "",
-            "unsupported_type": "",
+            "unsupported_extension": "Toetamata faililaiend. Lubatud on: webp, jpg, jpeg, png, gif, bmp, avif.",
+            "unsupported_type": "Toetamata failitüüp ({mime}). Toetatud on ainult rasterpildid.",
             "invalid_image": "Fail pole korrektne pilt.",
-            "save_failed": "",
+            "save_failed": "Faili salvestamine ebaõnnestus. Vaata üksikasju serveri logist.",
             "invalid_filename": "Vigane failinimi.",
             "not_found": "Faili ei leitud.",
-            "delete_failed": "",
-            "list_failed": ""
+            "delete_failed": "Faili kustutamine ebaõnnestus. Vaata üksikasju serveri logist.",
+            "list_failed": "Üleslaaditud piltide loetlemine ebaõnnestus. Vaata üksikasju serveri logist."
         }
     },
     "tryhackx-avatars": {
         "admin": {
-            "title": "Avaratid vestluste nimekirjas",
-            "help": "",
-            "thumbs_inactive": "",
+            "title": "Avatarid vestluste nimekirjas",
+            "help": "Määra autori avatari käitumine vestluste loendis eraldi arvuti- ja mobiilivaates. Tegemist on jagatud sättega — siin tehtud muudatus rakendub automaatselt ka laienduses Thumb Sliders või Topic Rating, olenevalt sellest, kumb on paigaldatud.",
+            "thumbs_inactive": "Thumb Sliders pole sisse lülitatud, mistõttu puudub pisipilt, millega avatari asendada. Alljärgnevad asendamisvalikud käituvad nagu „Näita avatari“ — kui soovid avataridest loobuda (nt. mobiilivaate kergemaks muutmiseks), vali „Peida avatar“.",
             "save_error": "Avatari seadete salvestamine ebaõnnestus. Palun proovi uuesti.",
             "device_desktop": "Töölaud",
             "device_mobile": "Mobiil",
             "mode_show": "Näita avatari",
-            "mode_with_image": "",
-            "mode_always": "",
+            "mode_with_image": "Asendab pisipildiga, kui teemal on pilt",
+            "mode_always": "Asenda alati pisipildiga",
             "mode_hide": "Peida avatar",
             "hint_show": "Autori avatari näidatakse alati.",
-            "hint_hide": "",
+            "hint_hide": "Avatari ei näidata kunagi. Kui pisipilti pole saadaval, siis seda kasutatakse pisipildi asemel; vastasel juhul pole real avatari.",
             "hint_with_image": "Pisipilt asendab avatari ainult siis, kui teemas on tegelik pilt; vastasel juhul näidatakse avatari.",
-            "hint_always": "Pisipilt (või siis varupilt) asendab alati avatari; teemad ilma ühegi pisipildita hoiavad kõik avatarid alles.",
-            "hint_replace_no_thumbs": ""
+            "hint_always": "Pisipilt (või siis varupilt) asendab alati avatari; vestlused ilma ühegi pisipildita hoiavad kõik avatarid alles.",
+            "hint_replace_no_thumbs": "Thumb Sliders on välja lülitatud, mistõttu näidatakse avatari nagu tavaliselt. Kui soovid selle pisipildiga asendada, paigalda või lülita sisse Thumb Sliders, või vali „Peida avatar“."
         }
     }
 }
