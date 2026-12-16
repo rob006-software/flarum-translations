@@ -10,8 +10,8 @@
             },
             "sections": {
                 "format": {
-                    "description": "",
-                    "label": ""
+                    "description": "Welke schrijfwijze gebruikers kunnen typen om een ander te vermelden.",
+                    "label": "Vermeldingsformaat"
                 }
             }
         },
@@ -38,7 +38,7 @@
                 "quote_button": "Citeer",
                 "reply_link": "=> core.ref.reply",
                 "you_text": "=> core.ref.you",
-                "mentioned_by_self_only_text": ""
+                "mentioned_by_self_only_text": "{users} heeft hierop gereageerd."
             },
             "settings": {
                 "notify_post_mentioned_label": "Iemand reageert op mijn berichten",
@@ -99,9 +99,9 @@
         "email": {
             "notification": {
                 "types": {
-                    "groupMentioned": "",
-                    "postMentioned": "",
-                    "userMentioned": ""
+                    "groupMentioned": "Vermeldingen van je groepen",
+                    "postMentioned": "Reacties op je berichten",
+                    "userMentioned": "Vermeldingen van jou"
                 }
             }
         }

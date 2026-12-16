@@ -7,18 +7,18 @@
                     "help": "Deze instellingen bepalen de basisfunctionaliteit van de Peilingen extensie."
                 },
                 "discussion_polls": {
-                    "heading": "",
-                    "help": ""
+                    "heading": "Peilingen in discussies",
+                    "help": "Deze instellingen gelden voor peilingen die aan berichten in discussies hangen."
                 },
-                "enable_discussion_polls": "",
-                "enable_discussion_polls_help": "",
+                "enable_discussion_polls": "Peilingen in discussies inschakelen",
+                "enable_discussion_polls_help": "Als dit aan staat, kunnen gebruikers peilingen maken in berichten. Zet dit uit als je alleen globale peilingen wilt gebruiken.",
                 "global_polls": {
                     "heading": "Globale peilingen",
                     "help": "Deze instellingen bepalen de globale peiling functionaliteit."
                 },
                 "image": {
                     "heading": "Afbeelding instellingen",
-                    "help": ""
+                    "help": "Stel de limieten en afmetingen voor afbeeldingen in. Afbeeldingen worden automatisch naar WebP omgezet en er worden responsieve varianten gemaakt."
                 },
                 "enable_global_polls": "Globale peilingen inschakelen",
                 "enable_global_polls_help": "Globale peilingen zijn niet gebonden aan een specifieke post en kan worden bezocht op een specifieke peilingspagina.",
@@ -27,11 +27,11 @@
                 "max_options": "Maximale hoeveelheid opties per peiling",
                 "options_color_blend": "Tekst kleur mengen in peiling-opties",
                 "options_color_blend_help": "Gebruik deze functie om kleurmenging te gebruiken om de peiling-opties leesbaarder te maken. Schakel deze functie uit als deze problemen veroorzaakt met de weergave van je forum, waardoor de leesbaarheid afneemt.",
-                "max_image_upload_size": "",
-                "max_image_upload_size_help": "",
-                "image_height": "",
-                "image_width": "",
-                "image_dimensions_help": ""
+                "max_image_upload_size": "Maximale uploadgrootte van afbeeldingen (KB)",
+                "max_image_upload_size_help": "De maximale bestandsgrootte voor afbeeldingen in kilobytes. Afbeeldingen worden na het uploaden automatisch naar WebP omgezet en verkleind, dus de uiteindelijke grootte is meestal veel kleiner. Standaard is 10240 KB (10 MB).",
+                "image_height": "Hoogte na verkleinen (px)",
+                "image_width": "Breedte na verkleinen (px)",
+                "image_dimensions_help": "De basisafmetingen van opgeslagen afbeeldingen. HiDPI-varianten (@2x, @3x) worden automatisch gemaakt als de bronafbeelding groot genoeg is."
             },
             "permissions": {
                 "view_results_without_voting": "Bekijk resultaten zonder te stemmen",
@@ -63,28 +63,28 @@
                 "start_poll_button": "Start globale peiling",
                 "cannot_start_poll_button": "Kan geen peiling starten",
                 "total_votes": "{count, plural, one {# stem gegeven} other {# stemmen gegeven stemmen}}",
-                "draft_label": "",
-                "scheduled_label": "",
-                "scheduled_error_tooltip": ""
+                "draft_label": "Concept",
+                "scheduled_label": "Gepland voor {date}",
+                "scheduled_error_tooltip": "Deze geplande publicatie is mislukt. Open de peiling om te zien waarom."
             },
             "poll_controls": {
-                "toggle_dropdown_accessible_label": "",
+                "toggle_dropdown_accessible_label": "Menu met peilingopties in- of uitklappen",
                 "edit_label": "=> core.ref.edit",
                 "delete_label": "=> core.ref.delete",
                 "view_label": "=> core.ref.view",
                 "delete_confirmation": "Weet je zeker dat je deze peiling wilt verwijderen?",
                 "delete_success_message": "Peiling succesvol verwijderd.",
                 "delete_error_message": "Er ging iets mis tijdens het verwijderen van de peiling.",
-                "publish_label": "",
-                "publish_success": "",
-                "schedule_publish_label": "",
-                "edit_schedule_publish_label": "",
-                "cancel_schedule_label": "",
-                "cancel_schedule_success": "",
-                "unpublish_label": "",
-                "unpublish_confirmation": "",
-                "unpublish_success": "",
-                "unpublish_error_has_votes": ""
+                "publish_label": "Nu publiceren",
+                "publish_success": "Peiling gepubliceerd.",
+                "schedule_publish_label": "Publicatie plannen",
+                "edit_schedule_publish_label": "Geplande publicatie bewerken",
+                "cancel_schedule_label": "Geplande publicatie annuleren",
+                "cancel_schedule_success": "Geplande publicatie geannuleerd.",
+                "unpublish_label": "Terugzetten naar concept",
+                "unpublish_confirmation": "Deze peiling terugzetten naar concept? Hij verdwijnt dan uit de etalage.",
+                "unpublish_success": "Peiling teruggezet naar concept.",
+                "unpublish_error_has_votes": "Terugzetten kan niet, er zijn al stemmen uitgebracht. Verwijder de peiling in plaats daarvan."
             },
             "poll_form": {
                 "delete": "Peiling verwijderen",
@@ -96,9 +96,9 @@
                     "edit_title": "Peiling Bewerken",
                     "save_changes": "Wijzigingen Opslaan",
                     "delete": "Verwijderen",
-                    "name_label": "",
-                    "name_required": "",
-                    "error": "",
+                    "name_label": "Naam",
+                    "name_required": "Een peilinggroep heeft een naam nodig.",
+                    "error": "Het opslaan van de peilinggroep is mislukt, neem contact op met een beheerder.",
                     "groups_manager": "Peiling-groepen Beheerder",
                     "view_group": "Bekijk Peiling-groep",
                     "success": "Peiling-groep succesvol opgeslagen."
@@ -138,9 +138,9 @@
                     }
                 },
                 "status_filter": {
-                    "all": "",
-                    "published": "",
-                    "draft": ""
+                    "all": "Alle",
+                    "published": "Gepubliceerd",
+                    "draft": "Concepten"
                 }
             },
             "composer_discussion": {
@@ -155,16 +155,16 @@
                 "polls_preview": "Peiling bekijken",
                 "continue_editing": "Doorgaan met bewerken",
                 "success": "De peiling is succesvol opgeslagen.",
-                "submit": "",
-                "save_as_draft": "",
-                "update_draft": "",
-                "draft_saved": "",
-                "publish": "",
-                "schedule_publication": "",
-                "schedule_publication_edit": "",
-                "schedule_datetime_label": "",
-                "schedule_submit": "",
-                "schedule": ""
+                "submit": "Versturen",
+                "save_as_draft": "Opslaan als concept",
+                "update_draft": "Concept bijwerken",
+                "draft_saved": "Concept opgeslagen",
+                "publish": "Publiceren",
+                "schedule_publication": "Publicatie plannen",
+                "schedule_publication_edit": "Geplande publicatie bewerken",
+                "schedule_datetime_label": "Publiceren op",
+                "schedule_submit": "Plannen",
+                "schedule": "Plannen"
             },
             "modal": {
                 "add_title": "Peiling toevoegen",
@@ -174,12 +174,12 @@
                 "include_question": "Je moet een vraag toevoegen",
                 "max": "Je kan maximaal {max} antwoorden hebben",
                 "min": "Je moet minimaal 2 antwoorden toevoegen",
-                "empty_answers": "",
+                "empty_answers": "{count, plural, one {# antwoord is leeg, vul het in of verwijder het.} other {# antwoorden zijn leeg, vul ze in of verwijder ze.}}",
                 "no_voters": "Geen stemmen",
                 "option_placeholder": "Antwoord",
                 "image_option_placeholder": "Afbeelding URL (optioneel)",
                 "options_label": "Antwoorden",
-                "settings_label": "",
+                "settings_label": "Stemmen",
                 "public_poll_label": "Mensen laten zien wie er gestemd heeft",
                 "allow_multiple_votes_label": "Sta toe om op meerdere opties te stemmen",
                 "max_votes_label": "Maximale stemmen per gebruiker",
@@ -197,17 +197,17 @@
                     "help": "Upload een afbeelding om bij de peiling weer te geven (optioneel).",
                     "alt_label": "Afbeelding alternatieve tekst",
                     "alt_help_text": "Deze tekst is verplicht indien er een afbeelding is ingesteld, deze wordt namelijk weergegeven als de afbeelding niet kan worden geladen.",
-                    "url_deprecated": ""
+                    "url_deprecated": "Deze peiling gebruikt een externe afbeeldings-URL. Externe URL's worden binnenkort niet meer ondersteund. Upload de afbeelding opnieuw met de uploadknop."
                 },
                 "poll_option_image": {
                     "label": "Afbeelding peiling antwoord",
                     "help": "Upload een afbeelding om bij de peiling antwoord weer te geven (optioneel)."
                 },
-                "date_clear": "",
+                "date_clear": "Einddatum wissen",
                 "tooltip": {
                     "options": {
                         "add-button": "Antwoord toevoegen",
-                        "remove-button": ""
+                        "remove-button": "Antwoord verwijderen"
                     }
                 }
             },

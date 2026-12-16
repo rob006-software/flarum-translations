@@ -1,48 +1,48 @@
 {
     "core": {
         "ref": {
-            "most_viewed": "",
-            "least_viewed": ""
+            "most_viewed": "Meest bekeken",
+            "least_viewed": "Minst bekeken"
         },
         "forum": {
             "index_sort": {
-                "most_viewed_button": "",
-                "least_viewed_button": ""
+                "most_viewed_button": "=> core.ref.most_viewed",
+                "least_viewed_button": "=> core.ref.least_viewed"
             }
         },
         "lib": {
             "index_sort": {
-                "most_viewed_button": "",
-                "least_viewed_button": ""
+                "most_viewed_button": "=> core.ref.most_viewed",
+                "least_viewed_button": "=> core.ref.least_viewed"
             }
         }
     },
     "fof-discussion-views": {
         "forum": {
             "modal_resetviews": {
-                "title": "",
-                "submit": "",
-                "label": "",
-                "invalid": ""
+                "title": "Aantal weergaven instellen",
+                "submit": "Opslaan",
+                "label": "Aantal weergaven",
+                "invalid": "Vul een getal van 0 of hoger in"
             },
             "discussion_controls": {
-                "resetviews_button": ""
+                "resetviews_button": "Aantal weergaven instellen"
             }
         },
         "admin": {
             "permissions": {
-                "reset_views_label": ""
+                "reset_views_label": "Aantal weergaven instellen"
             },
             "settings": {
-                "ignore_crawlers": "",
-                "dedupe_ttl": "",
-                "dedupe_ttl_help": ""
+                "ignore_crawlers": "Bezoeken van zoekmachines en bots niet meetellen",
+                "dedupe_ttl": "Seconden voordat een bezoeker opnieuw telt",
+                "dedupe_ttl_help": "Zo lang wordt een bezoeker onthouden na het bekijken van een discussie, zodat herladen of terugkomen niet opnieuw telt. 0 telt elke weergave."
             }
         },
         "lib": {
             "gambits": {
                 "popular": {
-                    "key": ""
+                    "key": "popular"
                 }
             }
         }
