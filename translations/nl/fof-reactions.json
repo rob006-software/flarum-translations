@@ -1,89 +1,89 @@
 {
     "fof-reactions": {
         "forum": {
-            "disabled-reaction": "",
-            "warning": "",
-            "notification": "",
+            "disabled-reaction": "Je kunt deze emoji nu niet gebruiken, ververs de pagina",
+            "warning": "Je emoji is omgezet",
+            "notification": "{username} heeft met {reaction} op je bericht gereageerd",
             "settings": {
-                "notify_post_reacted_label": ""
+                "notify_post_reacted_label": "Iemand reageert met een emoji op een van mijn berichten"
             },
-            "reacting-own-post": "",
+            "reacting-own-post": "Je kunt niet op je eigen bericht reageren met een emoji",
             "modal": {
-                "title": "",
-                "anonymous_count": "",
-                "no_reactions": "",
-                "load_more": "",
-                "others_count": "",
-                "remove_all_reaction_type": "",
-                "remove_user_reaction": "",
-                "confirm_remove_all_reaction_type": "",
-                "confirm_remove_user_reaction": ""
+                "title": "Emoji's",
+                "anonymous_count": "{count, plural, one {# anonieme gebruiker} other {# anonieme gebruikers}}",
+                "no_reactions": "Nog geen emoji's",
+                "load_more": "Meer laden",
+                "others_count": "+ {count, plural, one {# andere} other {# anderen}}",
+                "remove_all_reaction_type": "Alle {reaction}-emoji's verwijderen",
+                "remove_user_reaction": "Emoji verwijderen",
+                "confirm_remove_all_reaction_type": "Weet je zeker dat je alle {reaction}-emoji's van dit bericht wilt verwijderen? Dit kan niet ongedaan worden gemaakt.",
+                "confirm_remove_user_reaction": "Weet je zeker dat je de {reaction}-emoji van {username} van dit bericht wilt verwijderen? Dit kan niet ongedaan worden gemaakt."
             },
-            "mod_item": "",
-            "react_button_label": "",
-            "unreact_button_label": "",
-            "reaction_button_label": "",
-            "reacted_with_label": ""
+            "mod_item": "Emoji's bekijken",
+            "react_button_label": "Emoji toevoegen",
+            "unreact_button_label": "Emoji verwijderen",
+            "reaction_button_label": "Reageer met {reaction}",
+            "reacted_with_label": "{count, plural, one {{reaction} (# keer)} other {{reaction} (# keer)}}"
         },
         "admin": {
             "permissions": {
-                "react_posts_label": "",
-                "see_reactions_label": "",
-                "delete_post_reactions_label": ""
+                "react_posts_label": "Emoji's geven op berichten",
+                "see_reactions_label": "Zien wie welke emoji's op berichten heeft gegeven",
+                "delete_post_reactions_label": "Emoji's van berichten verwijderen"
             },
             "page": {
                 "cdn": {
-                    "title": "",
-                    "help": "",
-                    "label": "",
-                    "default-url": ""
+                    "title": "CDN",
+                    "help": "Standaard komen de emojibestanden van het CDN van Cloudflare. Je kunt ook een ander CDN-adres opgeven.\n<code>[codepoint]</code> wordt vervangen door de codepoint van de emoji.\n\nVul bijvoorbeeld <code>https://cdn.jsdelivr.net/gh/googlefonts/noto-emoji@v2.040/svg/emoji_u[codepoint].svg</code> in om Noto Emoji via jsdelivr te gebruiken.\n\nJe CDN moet Emoji/Unicode {emojibase} of nieuwer ondersteunen. Gebruik [twemoji] om de Twemoji-versie in te vullen.\n",
+                    "label": "URL",
+                    "default-url": "Standaard: {url}"
                 },
                 "reactions": {
-                    "title": "",
-                    "reactions": "",
-                    "Helptext": "",
+                    "title": "Emoji's",
+                    "reactions": "Huidige emoji's",
+                    "Helptext": "Vul de naam (identifier) van de emoji of het Font Awesome-icoon in en kies het type.",
                     "help": {
-                        "display": "",
-                        "identifier": ""
+                        "display": "Weergave",
+                        "identifier": "Identifier"
                     },
-                    "delete_confirmation": "",
-                    "delete_reaction_button": "",
-                    "add_reaction_button": "",
-                    "add_reaction_label": "",
+                    "delete_confirmation": "Weet je zeker dat je deze emoji wilt verwijderen? Dit kan niet ongedaan worden gemaakt.",
+                    "delete_reaction_button": "Emoji verwijderen",
+                    "add_reaction_button": "Emoji toevoegen",
+                    "add_reaction_label": "Een nieuwe emoji toevoegen",
                     "header": {
-                        "display": "",
-                        "identifier": "",
-                        "type": "",
-                        "enabled": "",
-                        "action": "",
-                        "preview": ""
+                        "display": "Weergavetekst",
+                        "identifier": "Icoon/emoji-identifier",
+                        "type": "Type",
+                        "enabled": "Ingeschakeld",
+                        "action": "Actie",
+                        "preview": "Voorbeeld"
                     }
                 },
                 "convert": {
-                    "help": "",
-                    "button": "",
-                    "converting": "",
-                    "converted": ""
+                    "help": "Als je de extensie net hebt bijgewerkt, moeten je emoji's worden omgezet. Als je de extensie net hebt geïnstalleerd, kun je dit bericht negeren.",
+                    "button": "Oude emoji's omzetten",
+                    "converting": "Je emoji's worden nu omgezet. Ververs de site na een paar minuten om te zien of het klaar is. De duur hangt af van het aantal emoji's.",
+                    "converted": "Alle {number} likes zijn omgezet"
                 },
                 "settings": {
-                    "react_own_posts_help": "",
-                    "react_own_posts_label": "",
-                    "allow-anonymous": "",
-                    "allow-anonymous-help": "",
+                    "react_own_posts_help": "Als dit aan staat, mogen gebruikers met het juiste recht emoji's geven op hun eigen berichten. Zet dit uit om dat te voorkomen.",
+                    "react_own_posts_label": "Gebruikers mogen emoji's geven op hun eigen berichten",
+                    "allow-anonymous": "Anonieme emoji's van gasten toestaan",
+                    "allow-anonymous-help": "Als dit aan staat, kunnen gasten en anonieme gebruikers emoji's op berichten geven. Anonieme emoji's zijn niet gekoppeld aan een profiel en worden samengevoegd in de emojilijst.",
                     "integrations": {
-                        "legend": "",
-                        "warning": "",
+                        "legend": "Integraties",
+                        "warning": "Dezelfde emoji <strong>kan niet</strong> tegelijk een like <strong>en</strong> een upvote zijn",
                         "gamification": {
-                            "legend": "",
-                            "upvoteLabel": "",
-                            "upvoteHelptext": "",
-                            "downvoteLabel": "",
-                            "downvoteHelptext": ""
+                            "legend": "Gamification",
+                            "upvoteLabel": "Emoji's omzetten naar upvotes",
+                            "upvoteHelptext": "Vul de identifier in van de emoji die automatisch een upvote moet worden",
+                            "downvoteLabel": "Emoji's omzetten naar downvotes",
+                            "downvoteHelptext": "Vul de identifier in van de emoji die automatisch een downvote moet worden"
                         },
                         "likes": {
-                            "legend": "",
-                            "Label": "",
-                            "Helptext": ""
+                            "legend": "Likes",
+                            "Label": "Emoji's omzetten naar likes",
+                            "Helptext": "Vul de identifier in van de emoji die automatisch een like moet worden"
                         }
                     }
                 }
