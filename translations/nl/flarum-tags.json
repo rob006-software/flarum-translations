@@ -4,17 +4,17 @@
             "basics": {
                 "tags_label": "=> flarum-tags.ref.tags",
                 "slug_driver_options": {
-                    "default": "",
-                    "id_with_slug": ""
+                    "default": "Standaard",
+                    "id_with_slug": "ID met slug"
                 }
             },
             "edit_tag": {
                 "color_label": "=> core.ref.color",
                 "delete_tag_button": "Verwijder categorie",
-                "default_sort_label": "",
-                "default_sort_none": "",
-                "default_sort_text": "",
-                "default_sort_unavailable": "",
+                "default_sort_label": "Standaard sortering",
+                "default_sort_none": "Gebruik de standaard van het forum",
+                "default_sort_text": "Zo worden de discussies van deze tag gesorteerd als iemand zelf geen sortering kiest.",
+                "default_sort_unavailable": "{sort} (niet meer beschikbaar)",
                 "delete_tag_confirmation": "Weet je zeker dat je deze categorie wilt verwijderen? De bijbehorende discussies zullen NIET verwijderd worden.",
                 "description_label": "Beschrijving",
                 "hide_label": "Verbergen voor alle discussies",
@@ -25,9 +25,9 @@
                 "slug_label": "Link",
                 "submit_button": "=> core.ref.save_changes",
                 "title": "Categorie maken",
-                "icon_image_label": "",
-                "icon_image_animated_webp_text": "",
-                "icon_image_text": ""
+                "icon_image_label": "=> core.ref.icon_image",
+                "icon_image_animated_webp_text": "=> core.ref.icon_image_animated_webp_text",
+                "icon_image_text": "=> core.ref.icon_image_text"
             },
             "nav": {
                 "tags_button": "=> flarum-tags.ref.tags",
@@ -61,13 +61,13 @@
             },
             "sections": {
                 "requirements": {
-                    "label": "",
-                    "description": ""
+                    "label": "Tagvereisten",
+                    "description": "Hoeveel tags elke nieuwe discussie nodig heeft. Wie de rechten heeft om de tagvereisten te omzeilen, mag met elk aantal posten."
                 }
             },
             "tabs": {
-                "settings": "",
-                "tags": ""
+                "settings": "=> flarum-tags.admin.tags.settings_heading",
+                "tags": "=> flarum-tags.ref.tags"
             }
         },
         "forum": {
@@ -83,9 +83,9 @@
                 "choose_tags_link": "=> flarum-tags.ref.choose_tags"
             },
             "deck": {
-                "column_label": "",
-                "tag_label": "",
-                "tag_placeholder": ""
+                "column_label": "Tag",
+                "tag_label": "Tag",
+                "tag_placeholder": "Zoek een tag"
             },
             "discussion_controls": {
                 "edit_tags_button": "Categorieën bijwerken"
@@ -134,7 +134,7 @@
             "tags": "Categorieën"
         },
         "api": {
-            "cannot_change_is_primary_message": ""
+            "cannot_change_is_primary_message": "Een tag wordt primair of secundair door de volgorde van de tags aan te passen."
         }
     },
     "flarum-audit": {
