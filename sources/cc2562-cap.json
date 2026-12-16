@@ -1,0 +1,57 @@
+{
+    "cc2562-cap": {
+        "admin": {
+            "settings": {
+                "api_endpoint_label": "Cap API Endpoint (with Site Key)",
+                "api_endpoint_help": "Full Cap endpoint URL, e.g. https://cap.example.com/your-site-key/. Verification is skipped until both Endpoint and Secret Key are set.",
+                "secret_key_label": "Cap Secret Key",
+                "secret_key_help": "Stored server-side only for /siteverify validation; never exposed to the browser.",
+                "widget_script_url_label": "Cap Widget Script URL",
+                "widget_script_url_help": "Defaults to https://cdn.jsdelivr.net/npm/cap-widget (or point to your self-hosted Cap server).",
+                "floating_script_url_label": "Cap Floating Script URL",
+                "floating_script_url_help": "Floating mode script used for posting, editing, and searching (default https://cdn.jsdelivr.net/npm/cap-widget/cap-floating.min.js).",
+                "enable_login_label": "Enable Login Verification (Normal Mode)",
+                "enable_login_help": "Displays the Cap widget inside the login modal.",
+                "enable_register_label": "Enable Registration Verification (Normal Mode)",
+                "enable_register_help": "Displays the Cap widget inside the sign-up modal.",
+                "enable_post_label": "Enable Post / Reply / Edit Verification (Floating Mode)",
+                "enable_post_help": "Prompts floating Cap verification when creating or editing discussions and posts.",
+                "enable_search_label": "Enable Search Verification (Floating Mode)",
+                "enable_search_help": "Prompts floating Cap verification before searching discussions or posts.",
+                "bypass_admin_label": "Bypass for Admins (Post / Edit / Search)",
+                "bypass_admin_help": "When enabled, administrators skip floating Cap verification on posting, editing, and searching.",
+                "enable_account_protection_label": "Enable capd Account Protection",
+                "enable_account_protection_help": "Sends account event context on login/signup /siteverify and reports authentication outcomes to /report (requires capd Accounts support).",
+                "hash_account_identifier_label": "Hash account identifier with SHA-256 before reporting (Recommended)",
+                "hash_account_identifier_help": "Sends only a one-way SHA-256 hash instead of plaintext email/username to capd.",
+                "challenge_action_label": "Action when capd returns a challenge verdict",
+                "challenge_action_help": "Choose how to handle challenge/step_up verdicts: allow (observe), send a 6-digit email OTP (requires Flarum SMTP), or block directly.",
+                "challenge_action_allow": "Allow (observe mode)",
+                "challenge_action_email_otp": "Send 6-digit email OTP verification",
+                "challenge_action_block": "Block directly"
+            }
+        },
+        "forum": {
+            "please_verify": "Please complete the verification before submitting.",
+            "verify_failed": "Verification failed or expired. Please try again.",
+            "account_risk_blocked": "This login or registration was blocked due to unusual security risk. Please try again later.",
+            "otp_title": "Security Verification",
+            "otp_desc": "We detected unusual login activity and sent a 6-digit verification code to your registered email (valid for 10 minutes). Enter it below to continue:",
+            "otp_sent": "A 6-digit verification code has been sent to your email.",
+            "otp_submit": "Verify & Log In",
+            "otp_incomplete": "Please enter all 6 digits.",
+            "otp_invalid": "The verification code is invalid, expired, or has exceeded the maximum attempts.",
+            "floating_post_title": "Quick security check before posting",
+            "floating_search_title": "Quick security check before searching",
+            "cancel": "Cancel",
+            "widget_initial": "Verify you are human",
+            "widget_verifying": "Verifying…",
+            "widget_solved": "Verified",
+            "widget_error": "Verification failed, retry"
+        },
+        "email": {
+            "otp_subject": "[{forumTitle}] Login Verification Code",
+            "otp_body": "Hello,\n\nYour login verification code for {forumTitle} is: {code}\n\nThis code expires in {minutes} minutes. If you did not attempt to sign in, please change your password immediately."
+        }
+    }
+}

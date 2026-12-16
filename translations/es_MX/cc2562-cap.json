@@ -1,0 +1,57 @@
+{
+    "cc2562-cap": {
+        "admin": {
+            "settings": {
+                "api_endpoint_label": "",
+                "api_endpoint_help": "",
+                "secret_key_label": "",
+                "secret_key_help": "",
+                "widget_script_url_label": "",
+                "widget_script_url_help": "",
+                "floating_script_url_label": "",
+                "floating_script_url_help": "",
+                "enable_login_label": "",
+                "enable_login_help": "",
+                "enable_register_label": "",
+                "enable_register_help": "",
+                "enable_post_label": "",
+                "enable_post_help": "",
+                "enable_search_label": "",
+                "enable_search_help": "",
+                "bypass_admin_label": "",
+                "bypass_admin_help": "",
+                "enable_account_protection_label": "",
+                "enable_account_protection_help": "",
+                "hash_account_identifier_label": "",
+                "hash_account_identifier_help": "",
+                "challenge_action_label": "",
+                "challenge_action_help": "",
+                "challenge_action_allow": "",
+                "challenge_action_email_otp": "",
+                "challenge_action_block": ""
+            }
+        },
+        "forum": {
+            "please_verify": "",
+            "verify_failed": "",
+            "account_risk_blocked": "",
+            "otp_title": "",
+            "otp_desc": "",
+            "otp_sent": "",
+            "otp_submit": "",
+            "otp_incomplete": "",
+            "otp_invalid": "",
+            "floating_post_title": "",
+            "floating_search_title": "",
+            "cancel": "",
+            "widget_initial": "",
+            "widget_verifying": "",
+            "widget_solved": "",
+            "widget_error": ""
+        },
+        "email": {
+            "otp_subject": "",
+            "otp_body": ""
+        }
+    }
+}
