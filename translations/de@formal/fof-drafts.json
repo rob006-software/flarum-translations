@@ -14,13 +14,13 @@
         },
         "api": {
             "empty_draft_message": "Dieser Entwurf ist leer und es gibt nichts zu speichern.",
-            "scheduled_in_past_error": ""
+            "scheduled_in_past_error": "Ein Entwurf kann nicht für einen Zeitpunkt in der Vergangenheit geplant werden."
         },
         "console": {
             "scheduled_drafts_disabled": "Geplante Entwürfe sind derzeit in den Einstellungen deaktiviert.",
             "no_title_error": "Entwurf übersprungen: Titel der Diskussion fehlt.",
-            "cannot_reply_error": "",
-            "cannot_start_discussion_error": "",
+            "cannot_reply_error": "Entwurf übersprungen: Du kannst auf diese Diskussion nicht mehr antworten.",
+            "cannot_start_discussion_error": "Entwurf übersprungen: Du hast keine, Diskussionen zu starten.",
             "cannot_schedule_error": "",
             "permission_denied_error": "",
             "not_found_error": "",
