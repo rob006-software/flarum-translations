@@ -679,7 +679,7 @@ return [
 	],
 	'flarum-akismet' => [
 		'tag' => 'https://raw.githubusercontent.com/flarum/akismet/v2.0.1/locale/en.yml',
-		'beta' => 'https://raw.githubusercontent.com/flarum/akismet/v2.1.0-beta.4/locale/en.yml',
+		'beta' => 'https://raw.githubusercontent.com/flarum/akismet/v2.1.0-beta.5/locale/en.yml',
 	],
 	'flarum-approval' => [
 		'tag' => 'https://raw.githubusercontent.com/flarum/approval/v2.0.1/locale/en.yml',
