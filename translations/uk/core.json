@@ -916,7 +916,8 @@
                 "title": "=> core.ref.security",
                 "token_revoked": "Токен анульовано.",
                 "token_item_title": "{title} - {token}",
-                "token_title_placeholder": "/"
+                "token_title_placeholder": "/",
+                "unknown_device": ""
             },
             "settings": {
                 "account_heading": "Обліковий запис",
@@ -1314,6 +1315,9 @@
             "offline": {
                 "text": "Не вдалося підключитися до {forum}. Перевірте з’єднання. Сторінка завантажиться, щойно зв’язок відновиться.",
                 "title": "Немає з’єднання"
+            },
+            "unsubscribe_email_error": {
+                "title": ""
             }
         },
         "api": {

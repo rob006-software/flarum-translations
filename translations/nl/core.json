@@ -916,7 +916,8 @@
                 "title": "=> core.ref.security",
                 "token_revoked": "Token ingetrokken.",
                 "token_item_title": "{title} - {token}",
-                "token_title_placeholder": "/"
+                "token_title_placeholder": "/",
+                "unknown_device": ""
             },
             "settings": {
                 "account_heading": "Account",
@@ -1314,6 +1315,9 @@
             "offline": {
                 "text": "{forum} kan niet worden bereikt. Controleer je internetconnectie: de pagina zal geladen worden zodra de verbinding terug is.",
                 "title": "Geen connectie"
+            },
+            "unsubscribe_email_error": {
+                "title": ""
             }
         },
         "api": {

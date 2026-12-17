@@ -916,7 +916,8 @@
                 "title": "=> core.ref.security",
                 "token_revoked": "Token widerrufen.",
                 "token_item_title": "{title} - {token}",
-                "token_title_placeholder": "/"
+                "token_title_placeholder": "/",
+                "unknown_device": ""
             },
             "settings": {
                 "account_heading": "Konto",
@@ -1314,6 +1315,9 @@
             "offline": {
                 "text": "{forum} ist derzeit nicht erreichbar. Bitte überprüfe deine Internetverbindung: Die Seite wird automatisch neu geladen, sobald die Verbindung wiederhergestellt ist.",
                 "title": "Keine Verbindung"
+            },
+            "unsubscribe_email_error": {
+                "title": ""
             }
         },
         "api": {

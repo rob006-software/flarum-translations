@@ -916,7 +916,8 @@
                 "title": "=> core.ref.security",
                 "token_revoked": "Token revoked.",
                 "token_item_title": "{title} - {token}",
-                "token_title_placeholder": "/"
+                "token_title_placeholder": "/",
+                "unknown_device": "Unknown device"
             },
             "settings": {
                 "account_heading": "Account",
@@ -1314,6 +1315,9 @@
             "offline": {
                 "text": "{forum} can't be reached. Check your connection: the page will load again as soon as it's back.",
                 "title": "No connection"
+            },
+            "unsubscribe_email_error": {
+                "title": "Invalid Unsubscribe Link"
             }
         },
         "api": {

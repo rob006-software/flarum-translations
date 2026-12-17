@@ -916,7 +916,8 @@
                 "title": "Turvalisus",
                 "token_revoked": "Kontrollkood on eemaldatud.",
                 "token_item_title": "{title} - {token}",
-                "token_title_placeholder": "/"
+                "token_title_placeholder": "/",
+                "unknown_device": ""
             },
             "settings": {
                 "account_heading": "Konto",
@@ -1314,6 +1315,9 @@
             "offline": {
                 "text": "Foorumiga {forum} ei saa ühendust. Kontrolli oma ühendust: see lehekülg laadib ennast uuesti niipea, kui see taas töötab.",
                 "title": "Ühendust pole"
+            },
+            "unsubscribe_email_error": {
+                "title": ""
             }
         },
         "api": {

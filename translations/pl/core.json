@@ -916,7 +916,8 @@
                 "title": "=> core.ref.security",
                 "token_revoked": "Token został unieważniony.",
                 "token_item_title": "{title} – {token}",
-                "token_title_placeholder": "-"
+                "token_title_placeholder": "-",
+                "unknown_device": ""
             },
             "settings": {
                 "account_heading": "Konto",
@@ -1314,6 +1315,9 @@
             "offline": {
                 "text": "Nie można połączyć się z {forum}. Sprawdź swoje połączenie – strona wczyta się ponownie, gdy tylko będzie dostępne.",
                 "title": "Brak połączenia"
+            },
+            "unsubscribe_email_error": {
+                "title": ""
             }
         },
         "api": {

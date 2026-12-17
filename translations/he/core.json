@@ -916,7 +916,8 @@
                 "title": "=> core.ref.security",
                 "token_revoked": "Token נמשך.",
                 "token_item_title": "{title} - {token}",
-                "token_title_placeholder": "/"
+                "token_title_placeholder": "/",
+                "unknown_device": ""
             },
             "settings": {
                 "account_heading": "חשבון",
@@ -1314,6 +1315,9 @@
             "offline": {
                 "text": "לא ניתן להתחבר אל {forum}. בדוק את החיבור שלך: הדף ייטען מחדש ברגע שהחיבור יחזור.",
                 "title": "אין חיבור"
+            },
+            "unsubscribe_email_error": {
+                "title": ""
             }
         },
         "api": {
