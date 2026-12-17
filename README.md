@@ -947,6 +947,7 @@ Missing extension? Read [this](https://github.com/rob006-software/flarum-transla
 | [`anto0102-mailguard`](https://weblate.rob006.net/projects/flarum2/anto0102-mailguard) | [`anto0102/mailguard`](https://github.com/anto0102/MailGuard) |
 | [`antoinefr-money`](https://weblate.rob006.net/projects/flarum2/antoinefr-money) | [`antoinefr/flarum-ext-money`](https://github.com/AntoineFr/flarum-ext-money) |
 | [`asyntai-chatbot`](https://weblate.rob006.net/projects/flarum2/asyntai-chatbot) | [`asyntai/flarum-chatbot`](https://github.com/asyntai/flarum-chatbot) |
+| [`aurorum-cloud-document-preview`](https://weblate.rob006.net/projects/flarum2/aurorum-cloud-document-preview) | [`aurorum/flarum-cloud-document-preview`](https://github.com/Aurorum-Studio/flarum-cloud-document-preview) |
 | [`captchala-flarum`](https://weblate.rob006.net/projects/flarum2/captchala-flarum) | [`captchala/flarum`](https://github.com/Captcha-La/captchala-flarum) |
 | [`cc2562-cap`](https://weblate.rob006.net/projects/flarum2/cc2562-cap) | [`cc2562/flarum-ext-cap`](https://github.com/cc2562/flarum-ext-cap) |
 | [`cengizkemec-cloudflare`](https://weblate.rob006.net/projects/flarum2/cengizkemec-cloudflare) | [`cengizkemec/cloudflare`](https://github.com/cengizkemec/flarum-cloudflare) |
