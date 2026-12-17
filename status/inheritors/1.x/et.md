@@ -2,8 +2,8 @@
 
 Translations for Estonian (`et`) are inherited from Flarum 1.x, but they can be adjusted
 independently after inheritance. This page lists all strings which have the same source string on both
-sides, but do not match between them: **7** are translated differently and **849** are
-translated only in `et`. Altogether they cover **72** components.
+sides, but do not match between them: **7** are translated differently and **867** are
+translated only in `et`. Altogether they cover **74** components.
 
 <!-- {% raw %} -->
 
@@ -57,9 +57,11 @@ translated only in `et`. Altogether they cover **72** components.
 | `ianm-gravatar` | 0 | [3](#ianm-gravatar-missing) |
 | `ianm-syndication` | [1](#ianm-syndication) | 0 |
 | `import-ai-webhook-notification` | 0 | [6](#import-ai-webhook-notification-missing) |
+| `linkrobins-badge-labels` | 0 | [11](#linkrobins-badge-labels-missing) |
 | `linkrobins-birdseye` | 0 | [49](#linkrobins-birdseye-missing) |
 | `linkrobins-discussion-banners` | 0 | [4](#linkrobins-discussion-banners-missing) |
 | `michaelbelgium-ai-autoreply` | 0 | [3](#michaelbelgium-ai-autoreply-missing) |
+| `peopleinside-antiflood` | 0 | [7](#peopleinside-antiflood-missing) |
 | `peopleinside-fla-powcaptcha` | 0 | [2](#peopleinside-fla-powcaptcha-missing) |
 | `pianotell-flamoji` | 0 | [63](#pianotell-flamoji-missing) |
 | `prm-forum-activity` | 0 | [3](#prm-forum-activity-missing) |
@@ -5283,6 +5285,97 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 ```
 
 
+### `linkrobins-badge-labels` (missing)
+
+#### [`linkrobins-badge-labels.admin.settings.arrangement_centered`](https://weblate.rob006.net/translate/flarum2/linkrobins-badge-labels/et/?q=context%3A%3D%22linkrobins-badge-labels.admin.settings.arrangement_centered%22)
+
+> One per row, centered
+
+```diff
++Üks rea kohta, keskel
+```
+
+#### [`linkrobins-badge-labels.admin.settings.arrangement_rows`](https://weblate.rob006.net/translate/flarum2/linkrobins-badge-labels/et/?q=context%3A%3D%22linkrobins-badge-labels.admin.settings.arrangement_rows%22)
+
+> One per row
+
+```diff
++Üks rea kohta
+```
+
+#### [`linkrobins-badge-labels.admin.settings.header_position_after`](https://weblate.rob006.net/translate/flarum2/linkrobins-badge-labels/et/?q=context%3A%3D%22linkrobins-badge-labels.admin.settings.header_position_after%22)
+
+> After the time
+
+```diff
++Pärast kellaaega
+```
+
+#### [`linkrobins-badge-labels.admin.settings.header_position_before`](https://weblate.rob006.net/translate/flarum2/linkrobins-badge-labels/et/?q=context%3A%3D%22linkrobins-badge-labels.admin.settings.header_position_before%22)
+
+> Before the time, next to the username
+
+```diff
++Enne kellaaega, kasutajanime kõrval
+```
+
+#### [`linkrobins-badge-labels.admin.settings.layout_below`](https://weblate.rob006.net/translate/flarum2/linkrobins-badge-labels/et/?q=context%3A%3D%22linkrobins-badge-labels.admin.settings.layout_below%22)
+
+> Below the avatar
+
+```diff
++Avatari all
+```
+
+#### [`linkrobins-badge-labels.admin.settings.layout_beside`](https://weblate.rob006.net/translate/flarum2/linkrobins-badge-labels/et/?q=context%3A%3D%22linkrobins-badge-labels.admin.settings.layout_beside%22)
+
+> Beside the username
+
+```diff
++Kasutajanime kõrval
+```
+
+#### [`linkrobins-badge-labels.admin.settings.phone_label`](https://weblate.rob006.net/translate/flarum2/linkrobins-badge-labels/et/?q=context%3A%3D%22linkrobins-badge-labels.admin.settings.phone_label%22)
+
+> Apply on phones too
+
+```diff
++Rakenda ka telefonides
+```
+
+#### [`linkrobins-badge-labels.admin.settings.post_count_placement_below`](https://weblate.rob006.net/translate/flarum2/linkrobins-badge-labels/et/?q=context%3A%3D%22linkrobins-badge-labels.admin.settings.post_count_placement_below%22)
+
+> Below the avatar
+
+```diff
++Avatari all
+```
+
+#### [`linkrobins-badge-labels.admin.settings.post_count_placement_beside`](https://weblate.rob006.net/translate/flarum2/linkrobins-badge-labels/et/?q=context%3A%3D%22linkrobins-badge-labels.admin.settings.post_count_placement_beside%22)
+
+> Beside the username
+
+```diff
++Kasutajanime kõrval
+```
+
+#### [`linkrobins-badge-labels.admin.settings.post_count_placement_label`](https://weblate.rob006.net/translate/flarum2/linkrobins-badge-labels/et/?q=context%3A%3D%22linkrobins-badge-labels.admin.settings.post_count_placement_label%22)
+
+> Post count placement
+
+```diff
++Postituste arvu asendamine
+```
+
+#### [`linkrobins-badge-labels.forum.post_count`](https://weblate.rob006.net/translate/flarum2/linkrobins-badge-labels/et/?q=context%3A%3D%22linkrobins-badge-labels.forum.post_count%22)
+
+> {count, plural, one {# post} other {# posts}}
+
+```diff
++{count, plural, one {# postitus} other {# postitust}}
+```
+
+
 ### `linkrobins-birdseye` (missing)
 
 #### [`linkrobins-birdseye.admin.permissions.view_stats_label`](https://weblate.rob006.net/translate/flarum2/linkrobins-birdseye/et/?q=context%3A%3D%22linkrobins-birdseye.admin.permissions.view_stats_label%22)
@@ -5737,6 +5830,65 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 
 ```diff
 +Platform
+```
+
+
+### `peopleinside-antiflood` (missing)
+
+#### [`peopleinside-antiflood.admin.settings.flood_limit_help`](https://weblate.rob006.net/translate/flarum2/peopleinside-antiflood/et/?q=context%3A%3D%22peopleinside-antiflood.admin.settings.flood_limit_help%22)
+
+> Maximum number of new topics a user can create within the flood interval before being blocked. Default: 3. Note: Flarum already enforces a built-in 10-second cooldown between all posts and topics.
+
+```diff
++Maksimaalne uute vestluste arv, mille kasutaja saab tulvapiirangu intervalli jooksul enne blokeerimist luua. Vaikeväärtus: 3. Märkus: Flarum rakendab juba sisseehitatud 10-sekundilist ooteaega kõigi postituste ja vestluste vahel.
+```
+
+#### [`peopleinside-antiflood.admin.settings.flood_limit_message_label`](https://weblate.rob006.net/translate/flarum2/peopleinside-antiflood/et/?q=context%3A%3D%22peopleinside-antiflood.admin.settings.flood_limit_message_label%22)
+
+> Custom message: flood limit reached
+
+```diff
++Kohandatud sõnum: ülepostitamise limiit on täis
+```
+
+#### [`peopleinside-antiflood.admin.settings.flood_limit_message_suggestion`](https://weblate.rob006.net/translate/flarum2/peopleinside-antiflood/et/?q=context%3A%3D%22peopleinside-antiflood.admin.settings.flood_limit_message_suggestion%22)
+
+> You are posting too quickly. Please wait {minutes} minutes before posting again.
+
+```diff
++Sa postitad liiga kiiresti. Palun oota {minutes} minutit enne, kui sa uuesti postitad.
+```
+
+#### [`peopleinside-antiflood.admin.settings.pending_limit_message_label`](https://weblate.rob006.net/translate/flarum2/peopleinside-antiflood/et/?q=context%3A%3D%22peopleinside-antiflood.admin.settings.pending_limit_message_label%22)
+
+> Custom message: pending limit reached
+
+```diff
++Kohandatud sõnum: ootel olevate postituse limiit on täis
+```
+
+#### [`peopleinside-antiflood.admin.settings.pending_limit_message_suggestion`](https://weblate.rob006.net/translate/flarum2/peopleinside-antiflood/et/?q=context%3A%3D%22peopleinside-antiflood.admin.settings.pending_limit_message_suggestion%22)
+
+> You have too many posts or topics pending approval. Please wait until some are reviewed before creating new content.
+
+```diff
++Sul on liiga palju postitusi, mis ootavad heakskiitu. Enne uue sisu loomist palun oota kuni mõni neist on üle vaadatud.
+```
+
+#### [`peopleinside-antiflood.admin.settings.post_flood_limit_label`](https://weblate.rob006.net/translate/flarum2/peopleinside-antiflood/et/?q=context%3A%3D%22peopleinside-antiflood.admin.settings.post_flood_limit_label%22)
+
+> Reply flood limit
+
+```diff
++Vastuste tulva limiit
+```
+
+#### [`peopleinside-antiflood.admin.settings.reset_button`](https://weblate.rob006.net/translate/flarum2/peopleinside-antiflood/et/?q=context%3A%3D%22peopleinside-antiflood.admin.settings.reset_button%22)
+
+> Reset
+
+```diff
++Nulli
 ```
 
 

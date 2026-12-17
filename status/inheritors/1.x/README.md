@@ -2,7 +2,7 @@
 
 Translations for **87** languages are inherited from Flarum 1.x, but they can be adjusted
 independently after inheritance. Reports below list all strings which have the same source string on both
-sides, but do not match between them - **14** languages have such strings, the remaining ones
+sides, but do not match between them - **15** languages have such strings, the remaining ones
 are fully in sync and are not listed here.
 
 | Language | Different translations | Missing translations | Components |
@@ -10,7 +10,8 @@ are fully in sync and are not listed here.
 | [Chinese (Traditional)](zh_Hant.md) (`zh_Hant`) | 3 | 0 | 1 |
 | [Czech](cs.md) (`cs`) | 37 | 128 | 15 |
 | [Danish](da.md) (`da`) | 2 | 347 | 10 |
-| [Estonian](et.md) (`et`) | 7 | 849 | 72 |
+| [Dutch](nl.md) (`nl`) | 0 | 147 | 7 |
+| [Estonian](et.md) (`et`) | 7 | 867 | 74 |
 | [French](fr.md) (`fr`) | 1 | 0 | 1 |
 | [German](de.md) (`de`) | 5 | 7 | 5 |
 | [German (formal)](de@formal.md) (`de@formal`) | 4 | 7 | 4 |
