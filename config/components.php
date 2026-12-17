@@ -1195,7 +1195,7 @@ return [
 		'tag' => 'https://raw.githubusercontent.com/imorland/flarum-ext-online-guests-widget/2.0.1/locale/en.yml',
 	],
 	'ianm-syndication' => [
-		'tag' => 'https://raw.githubusercontent.com/imorland/syndication/2.0.0/resources/locale/en.yml',
+		'tag' => 'https://raw.githubusercontent.com/imorland/syndication/2.0.1/resources/locale/en.yml',
 	],
 	'ianm-twofactor' => [
 		'tag' => 'https://raw.githubusercontent.com/imorland/flarum-ext-twofactor/2.1.1/locale/en.yml',
