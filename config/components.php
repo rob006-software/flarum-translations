@@ -245,7 +245,7 @@ return [
 		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/calendar/v2.11.0/resources/locale/en.yml',
 	],
 	'ernestdefoe-callboard' => [
-		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/callboard/1.0.1/locale/en.yml',
+		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/callboard/1.0.2/locale/en.yml',
 	],
 	'ernestdefoe-cascade' => [
 		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/cascade/v0.3.11/locale/en.yml',
