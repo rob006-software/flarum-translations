@@ -5159,6 +5159,7 @@
         },
         "ernestdefoe-calendar": {
             "admin": {
+                "astrolabe_notice": "df0dcad3352292430f8bac77582e0011 df0dcad3352292430f8bac77582e0011",
                 "astrolabe_open": "4ea93fad99d10ef8e948c0968a3ff151 4ea93fad99d10ef8e948c0968a3ff151",
                 "badges": {
                     "category": "b182b04e05c80b780e1518a2a0e666c6 b182b04e05c80b780e1518a2a0e666c6",
@@ -5217,6 +5218,7 @@
                 "numerals_arabext": "688b5332b25c845006b2875111b5fe91 688b5332b25c845006b2875111b5fe91",
                 "numerals_beng": "035d2adec5d51243082359ed3ff448c3 035d2adec5d51243082359ed3ff448c3",
                 "numerals_deva": "db131ac19789c5fb064af112fc5e1e5c db131ac19789c5fb064af112fc5e1e5c",
+                "numerals_help": "bdb110edd304c217d8528185e8acdb76 bdb110edd304c217d8528185e8acdb76",
                 "numerals_latn": "2beeac891291536773dd8a0aa99bbe99 2beeac891291536773dd8a0aa99bbe99",
                 "onthisday_exclude_tags": "1a40d7ca26e48e7dbea41317b8a084f3 1a40d7ca26e48e7dbea41317b8a084f3",
                 "onthisday_exclude_tags_help": "442854dba03e6e076fddc1119ca61319 442854dba03e6e076fddc1119ca61319",
@@ -5227,6 +5229,8 @@
                 "pulse_exclude_users": "4ca5a2290d41b16af2c07a02a3e451ab 4ca5a2290d41b16af2c07a02a3e451ab",
                 "pulse_exclude_users_help": "096380b06018353e71a17b621145ecb6 096380b06018353e71a17b621145ecb6",
                 "second_calendar": "cf1a8fa86b95152042b17afc4ccfea5e cf1a8fa86b95152042b17afc4ccfea5e",
+                "second_calendar_help": "cc8cc3298ba29ba5bb8159eef13c87f6 cc8cc3298ba29ba5bb8159eef13c87f6",
+                "second_calendar_none": "7f23b460b899bdf2ddd102d975db6e07 7f23b460b899bdf2ddd102d975db6e07",
                 "settings_title": "5f6e141c52c1e8802746ecdaa883c9c9 5f6e141c52c1e8802746ecdaa883c9c9",
                 "show_celebrations_widget": "848d6ef13a0e81b34966c7ffd00f3b38 848d6ef13a0e81b34966c7ffd00f3b38",
                 "show_index_widget": "d9496ca596cba029a393482e66861858 d9496ca596cba029a393482e66861858",
@@ -17679,11 +17683,25 @@
         }
     },
     "flarum-oauth-provider.json": {
+        "flarum-audit": {
+            "lib": {
+                "browser": {
+                    "user": {
+                        "oauth_connected": "c7e36cb52c0335deb94e790b23f19db8 c7e36cb52c0335deb94e790b23f19db8",
+                        "oauth_disconnected": "e952c8fe9afc685e205a16096fd12a6d e952c8fe9afc685e205a16096fd12a6d",
+                        "oauth_disconnected_all": "8b9b1a013782719acaf83f7b48c329b6 8b9b1a013782719acaf83f7b48c329b6",
+                        "oauth_signed_in": "a4229d0756bdd7aa52410dcb8740770e a4229d0756bdd7aa52410dcb8740770e"
+                    }
+                }
+            }
+        },
         "flarum-gdpr": {
             "lib": {
                 "data": {
                     "connectedapplications": {
-                        "anonymize_description": "f47a9d96b12be4664ca5beba364a8f3a f47a9d96b12be4664ca5beba364a8f3a"
+                        "anonymize_description": "f47a9d96b12be4664ca5beba364a8f3a f47a9d96b12be4664ca5beba364a8f3a",
+                        "delete_description": "f760d742e53b48ac75b5e9978a3e16f4 f760d742e53b48ac75b5e9978a3e16f4",
+                        "export_description": "2a557bf2df2d8a8f556900cf05c323dd 2a557bf2df2d8a8f556900cf05c323dd"
                     }
                 }
             }
@@ -17771,6 +17789,10 @@
             },
             "forum": {
                 "authorize_error": {
+                    "error_code": "0aa2532e67c34b582d7582bdd00c60f2 0aa2532e67c34b582d7582bdd00c60f2",
+                    "intro": "11de5a048f7c99dfdd7ef025773b6d72 11de5a048f7c99dfdd7ef025773b6d72",
+                    "intro_unknown": "6286af57bf7d15979b8867a961796cce 6286af57bf7d15979b8867a961796cce",
+                    "not_redirected": "b45f1c14f527f321057c50a923184bde b45f1c14f527f321057c50a923184bde",
                     "title": "a12d9efa3df659bd2c18996a66d29a95 a12d9efa3df659bd2c18996a66d29a95"
                 },
                 "connected_apps": {
@@ -17782,9 +17804,11 @@
                     "last_used": "612c8f5c0540f7de310fbc2983fa7628 612c8f5c0540f7de310fbc2983fa7628",
                     "never_used": "b1af96d18e834d2f816197dd7bf6eaad b1af96d18e834d2f816197dd7bf6eaad",
                     "revoke_all_button": "8c158d2a4f1c47bd814410f55ab947e0 8c158d2a4f1c47bd814410f55ab947e0",
+                    "revoke_all_confirm": "ac317216423c3f644c9aea442bffe99f ac317216423c3f644c9aea442bffe99f",
                     "revoke_button": "4d2063b68ca825ec0b7405504ab3d9c1 4d2063b68ca825ec0b7405504ab3d9c1",
                     "revoke_confirm": "fd7fe6237ed1461f7138e0e5c8555336 fd7fe6237ed1461f7138e0e5c8555336",
-                    "revoked": "c57b91bd457f79e3c7590efd8f402bb4 c57b91bd457f79e3c7590efd8f402bb4"
+                    "revoked": "c57b91bd457f79e3c7590efd8f402bb4 c57b91bd457f79e3c7590efd8f402bb4",
+                    "revoked_all": "6f6febcb1ab44f0c625cb4a28eee21da 6f6febcb1ab44f0c625cb4a28eee21da"
                 },
                 "consent": {
                     "approve_button": "bc0a4d936c666f68ea0b631701c25431 bc0a4d936c666f68ea0b631701c25431",

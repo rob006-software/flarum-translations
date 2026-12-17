@@ -105,10 +105,10 @@
             },
             "authorize_error": {
                 "title": "Autorisierung fehlgeschlagen",
-                "intro": "",
-                "intro_unknown": "",
-                "not_redirected": "",
-                "error_code": ""
+                "intro": "{client} konnte nicht autorisiert werden.",
+                "intro_unknown": "Die Anwendung konnte nicht autorisiert werden.",
+                "not_redirected": "Zu deiner Sicherheit wurdest du nicht an {host} weitergeleitet.",
+                "error_code": "Fehler:"
             },
             "connected_apps": {
                 "heading": "Verbundene Anwendungen",
@@ -122,8 +122,8 @@
                 "revoke_confirm": "Zugriff für {client} widerrufen? Er wird abgemeldet und muss erneut um Erlaubnis bitten.",
                 "revoked": "{client} hat keinen Zugriff auf dein Konto mehr.",
                 "revoke_all_button": "Alle widerrufen",
-                "revoke_all_confirm": "",
-                "revoked_all": ""
+                "revoke_all_confirm": "Zugriff für alle verbundenen Anwendungen widerrufen? Jede Anwendung wird abgemeldet und muss erneut um Erlaubnis bitten.",
+                "revoked_all": "Keine Anwendung hat mehr Zugriff auf dein Konto."
             }
         }
     },
@@ -131,9 +131,9 @@
         "lib": {
             "data": {
                 "connectedapplications": {
-                    "export_description": "",
+                    "export_description": "Die Anwendungen, die du mit deinem Konto verknüpft hast, sowie welche Zugriffsrechte du ihnen gewährt hast und wann.",
                     "anonymize_description": "=> flarum-gdpr.lib.data.connectedapplications.delete_description",
-                    "delete_description": ""
+                    "delete_description": "Die von dir verbundenen Anwendungen wurden getrennt, und ihr Zugriff auf dein Konto wurde aufgehoben."
                 }
             }
         }
@@ -142,10 +142,10 @@
         "lib": {
             "browser": {
                 "user": {
-                    "oauth_connected": "",
-                    "oauth_signed_in": "",
-                    "oauth_disconnected": "",
-                    "oauth_disconnected_all": ""
+                    "oauth_connected": "{client} wurde mit dem Konto von {username} verbunden",
+                    "oauth_signed_in": "Bei {client} mit dem Konto von {username} angemeldet",
+                    "oauth_disconnected": "{client} von dem Konto von {username} getrennt",
+                    "oauth_disconnected_all": "Alle Anwendungen vom Konto von {username} getrennt{cause, select, logout_everywhere { durch Abmeldung an allen Orten} password_change { durch Ändern des Passworts} other {}}"
                 },
                 "oauth_client": {
                     "created": "",
