@@ -215,7 +215,7 @@ return [
 		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/anthology/1.3.2/locale/en.yml',
 	],
 	'ernestdefoe-astrolabe' => [
-		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/astrolabe/1.2.0/locale/en.yml',
+		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/astrolabe/1.2.1/locale/en.yml',
 	],
 	'ernestdefoe-aurora' => [
 		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/aurora/3.0.5/resources/locale/en.yml',
