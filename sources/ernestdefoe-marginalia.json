@@ -2,25 +2,99 @@
     "ernestdefoe-marginalia": {
         "admin": {
             "permissions": {
-                "highlight_label": "Highlight passages in posts",
+                "highlight_label": "Highlight passages, write notes and bookmark",
                 "moderate_label": "Remove other people's public highlights"
+            },
+            "settings": {
+                "public_marks_label": "Allow public highlights",
+                "public_marks_help": "Members can mark a passage in a post for everyone, and the passages many readers marked glow. Turn it off to keep every highlight private. Existing public highlights stay public."
             }
         },
         "forum": {
             "toolbar": {
-                "highlight": "Highlight",
-                "note": "Note"
+                "label": "Highlight this passage",
+                "color": "Highlight in {color}",
+                "note": "Note",
+                "public": "Mark for everyone"
+            },
+            "colors": {
+                "yellow": "Yellow",
+                "green": "Green",
+                "blue": "Blue",
+                "pink": "Pink",
+                "purple": "Purple"
             },
             "popup": {
+                "label": "Your highlight",
                 "marked_by": "{count, plural, one {# reader has} other {# readers have}} marked this",
-                "private_only": "Only you can see this mark",
-                "note_placeholder": "A note for yourself — nobody else can read this.",
+                "private_only": "Only you can see this highlight",
+                "color": "Color",
+                "note_placeholder": "A note for yourself. Nobody else can read it.",
                 "save": "Save",
                 "make_private": "Make private",
                 "make_public": "Make public",
-                "remove": "Remove"
+                "remove": "Remove",
+                "all": "All my highlights"
             },
-            "error": "That change to your highlight could not be saved. Please try again."
+            "bookmark": {
+                "add": "Bookmark",
+                "on": "Bookmarked",
+                "remove": "Remove bookmark"
+            },
+            "jump": {
+                "gone": "That passage was edited away, so it can't be shown. Your highlight and note are still saved."
+            },
+            "page": {
+                "nav": "My highlights",
+                "title": "My highlights",
+                "private": "Highlights, notes and bookmarks are private. Only their owner can see them.",
+                "tabs": {
+                    "highlights": "Highlights",
+                    "bookmarks": "Bookmarks"
+                },
+                "search": "Search your highlights and notes",
+                "color": "Filter by color",
+                "all": "All",
+                "source": "Filter by where",
+                "sources": {
+                    "all": "Everywhere",
+                    "post": "Posts",
+                    "syllabus-lesson": "Lessons"
+                },
+                "notes_only": "With notes only",
+                "empty": "Nothing highlighted yet. Select some text in a post to highlight it or write a note.",
+                "empty_filtered": "Nothing matches these filters.",
+                "bookmarks_empty": "No bookmarks yet. Use Bookmark in a post's menu, or on a lesson, to keep it here.",
+                "gone": "This {source} is no longer available",
+                "jump": "Go to it",
+                "note": "Note",
+                "add_note": "Add note",
+                "edit_note": "Edit note",
+                "cancel": "Cancel",
+                "public": "Public",
+                "more": "Load more",
+                "confirm_remove": "Remove this highlight and its note?",
+                "export": {
+                    "button": "Export",
+                    "markdown": "Markdown (.md)",
+                    "json": "JSON"
+                }
+            },
+            "error": "That change could not be saved. Please try again."
+        },
+        "api": {
+            "public_off": "Public highlights are turned off on this forum.",
+            "export": {
+                "title": "My highlights",
+                "bookmarks": "Bookmarks",
+                "unavailable": "No longer available",
+                "truncated": "This file holds your newest {count} highlights."
+            },
+            "gdpr": {
+                "export": "Your highlights, notes and bookmarks.",
+                "anonymize": "Your private highlights, notes and bookmarks are deleted. Public highlights stay, without their notes or colors.",
+                "delete": "Your highlights, notes and bookmarks are deleted."
+            }
         }
     }
 }

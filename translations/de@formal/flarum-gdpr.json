@@ -158,7 +158,8 @@
                 "title": "{username}s Konto löschen",
                 "text": "Sind Sie sicher, dass Sie {username}s Konto löschen möchten?\n\nDieser Vorgang kann nicht rückgängig gemacht werden.\n",
                 "modal_delete_button": "Mit Standardaktion löschen",
-                "delete_button": "Löschen"
+                "delete_button": "Löschen",
+                "no_method_enabled": ""
             },
             "erasure_requests": {
                 "empty_text": "Keine ausstehenden Anträge auf Kontolöschung",
@@ -185,14 +186,18 @@
                 "deletion_button": "Benutzer löschen",
                 "requested_at": "Angefordert: {date}",
                 "confirmed_at": "Bestätigt: {date}",
-                "eligible_at": "Für die automatische Verarbeitung geeignet: {date}"
+                "eligible_at": "Für die automatische Verarbeitung geeignet: {date}",
+                "kept_anonymization": "",
+                "kept_deletion": "",
+                "auto_processing_failed": ""
             },
             "request_erasure": {
                 "title": "Kontolöschung beantragen",
                 "reason": "Du gibst die folgende Begründung an: {reason}",
                 "status": {
                     "awaiting_user_confirmation": "Sie sollten eine E-Mail zur Bestätigung Ihrer Löschanfrage erhalten haben.\n",
-                    "user_confirmed": "Sie haben Ihren Antrag zur Löschung Ihres Kontos bestätigt. Wie in der DSGVO vorgeschrieben, werden innerhalb von 30 Tagen Maßnahmen ergriffen.\n"
+                    "user_confirmed": "Sie haben Ihren Antrag zur Löschung Ihres Kontos bestätigt. Wie in der DSGVO vorgeschrieben, werden innerhalb von 30 Tagen Maßnahmen ergriffen.\n",
+                    "processing": ""
                 },
                 "text": "Nach Erhalt und Bestätigung wird ein Administrator deine Anfrage innerhalb von 30 Tagen prüfen, wie in der DSGVO vorgeschrieben.",
                 "password_label": "Passwort bestätigen",

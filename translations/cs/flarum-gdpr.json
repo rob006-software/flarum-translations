@@ -157,7 +157,8 @@
                 "title": "Vymazat účet uživatele {username}",
                 "text": "Opravdu chcete vymazat účet uživatele {username}?\n\nTato akce je nevratná.\n",
                 "modal_delete_button": "Vymazat pomocí výchozí akce",
-                "delete_button": "Vymazat"
+                "delete_button": "Vymazat",
+                "no_method_enabled": ""
             },
             "erasure_requests": {
                 "empty_text": "Žádné čekající žádosti o výmaz účtu",
@@ -184,14 +185,18 @@
                 "deletion_button": "Smazat uživatele",
                 "requested_at": "",
                 "confirmed_at": "",
-                "eligible_at": ""
+                "eligible_at": "",
+                "kept_anonymization": "",
+                "kept_deletion": "",
+                "auto_processing_failed": ""
             },
             "request_erasure": {
                 "title": "Požádat o výmaz účtu",
                 "reason": "Uvedli jste následující důvod: {reason}",
                 "status": {
                     "awaiting_user_confirmation": "Měli byste obdržet e‑mail pro potvrzení žádosti o výmaz účtu.\n",
-                    "user_confirmed": "Potvrdili jste svou žádost o výmaz účtu. Akce bude provedena do 30 dnů, jak vyžaduje GDPR.\n"
+                    "user_confirmed": "Potvrdili jste svou žádost o výmaz účtu. Akce bude provedena do 30 dnů, jak vyžaduje GDPR.\n",
+                    "processing": ""
                 },
                 "text": "Po obdržení a potvrzení bude vaše žádost do 30 dnů posouzena administrátorem, jak vyžaduje GDPR.",
                 "password_label": "Potvrďte heslo",

@@ -157,7 +157,8 @@
                 "title": "Tyhjennä {username} tili",
                 "text": "Haluatko varmasti tyhjentää tunnuksen {username} tilin?\n\nTätä toimintoa ei voi peruuttaa.\n",
                 "modal_delete_button": "Tyhjennä käyttäen oletustoimintoa",
-                "delete_button": "Tyhjennä"
+                "delete_button": "Tyhjennä",
+                "no_method_enabled": ""
             },
             "erasure_requests": {
                 "empty_text": "Ei odottavia tilin tyhjennyspyyntöjä",
@@ -184,14 +185,18 @@
                 "deletion_button": "Poista käyttäjä",
                 "requested_at": "Pyydetty: {date}",
                 "confirmed_at": "Vahvistettu: {date}",
-                "eligible_at": "Oikeutettu automaattiseen käsittelyyn: {date}"
+                "eligible_at": "Oikeutettu automaattiseen käsittelyyn: {date}",
+                "kept_anonymization": "",
+                "kept_deletion": "",
+                "auto_processing_failed": ""
             },
             "request_erasure": {
                 "title": "Pyydä tilin poistoa",
                 "reason": "Sinä annoit seuraavan syyn: {reason}",
                 "status": {
                     "awaiting_user_confirmation": "Sinun pitäisi olla saanut sähköposti, jossa vahvista tilin poistopyynnön.\n",
-                    "user_confirmed": "Olet vahvistanut tilisi poistopyynnön. Toimenpide toteutetaan 30 päivän kuluessa, kuten GDPR vaatii.\n"
+                    "user_confirmed": "Olet vahvistanut tilisi poistopyynnön. Toimenpide toteutetaan 30 päivän kuluessa, kuten GDPR vaatii.\n",
+                    "processing": ""
                 },
                 "text": "Kun pyyntö on vastaanotettu ja vahvistettu, ylläpitäjä tarkistaa sen 30 päivän kuluessa, kuten GDPR vaatii.",
                 "password_label": "Vahvista salasana",

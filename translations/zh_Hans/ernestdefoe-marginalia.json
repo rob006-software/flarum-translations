@@ -4,23 +4,98 @@
             "permissions": {
                 "highlight_label": "划线帖子中的内容",
                 "moderate_label": "移除其他用户的公开划线标记"
+            },
+            "settings": {
+                "public_marks_label": "",
+                "public_marks_help": ""
             }
         },
         "forum": {
             "toolbar": {
-                "highlight": "划线",
-                "note": "批注"
+                "label": "",
+                "color": "",
+                "note": "批注",
+                "public": "",
+                "highlight": "划线"
+            },
+            "colors": {
+                "yellow": "",
+                "green": "",
+                "blue": "",
+                "pink": "",
+                "purple": ""
             },
             "popup": {
+                "label": "",
                 "marked_by": "{count} 位读者标记了这段内容",
                 "private_only": "此标记仅你可见",
+                "color": "",
                 "note_placeholder": "写给自己的批注，其他人看不到。",
                 "save": "保存",
                 "make_private": "设为私密",
                 "make_public": "设为公开",
-                "remove": "移除"
+                "remove": "移除",
+                "all": ""
+            },
+            "bookmark": {
+                "add": "",
+                "on": "",
+                "remove": ""
+            },
+            "jump": {
+                "gone": ""
+            },
+            "page": {
+                "nav": "",
+                "title": "",
+                "private": "",
+                "tabs": {
+                    "highlights": "",
+                    "bookmarks": ""
+                },
+                "search": "",
+                "color": "",
+                "all": "",
+                "source": "",
+                "sources": {
+                    "all": "",
+                    "post": "",
+                    "syllabus-lesson": ""
+                },
+                "notes_only": "",
+                "empty": "",
+                "empty_filtered": "",
+                "bookmarks_empty": "",
+                "gone": "",
+                "jump": "",
+                "note": "",
+                "add_note": "",
+                "edit_note": "",
+                "cancel": "",
+                "public": "",
+                "more": "",
+                "confirm_remove": "",
+                "export": {
+                    "button": "",
+                    "markdown": "",
+                    "json": ""
+                }
             },
             "error": "无法保存此标记。"
+        },
+        "api": {
+            "public_off": "",
+            "export": {
+                "title": "",
+                "bookmarks": "",
+                "unavailable": "",
+                "truncated": ""
+            },
+            "gdpr": {
+                "export": "",
+                "anonymize": "",
+                "delete": ""
+            }
         }
     }
 }

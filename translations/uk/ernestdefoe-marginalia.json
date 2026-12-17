@@ -4,23 +4,98 @@
             "permissions": {
                 "highlight_label": "Виділяти уривки в дописах",
                 "moderate_label": "Видаляти чужі публічні виділення"
+            },
+            "settings": {
+                "public_marks_label": "",
+                "public_marks_help": ""
             }
         },
         "forum": {
             "toolbar": {
-                "highlight": "Виділити",
-                "note": "Примітка"
+                "label": "",
+                "color": "",
+                "note": "Примітка",
+                "public": "",
+                "highlight": "Виділити"
+            },
+            "colors": {
+                "yellow": "",
+                "green": "",
+                "blue": "",
+                "pink": "",
+                "purple": ""
             },
             "popup": {
+                "label": "",
                 "marked_by": "{count, plural, one {Це позначив # читач} few {Це позначили # читачі} many {Це позначили # читачів} other {Кількість читачів, які це позначили: #}}",
                 "private_only": "Цю позначку бачите лише ви",
+                "color": "",
                 "note_placeholder": "Особиста примітка, яку бачите лише ви.",
                 "save": "Зберегти",
                 "make_private": "Зробити приватним",
                 "make_public": "Зробити загальнодоступним",
-                "remove": "Видалити"
+                "remove": "Видалити",
+                "all": ""
+            },
+            "bookmark": {
+                "add": "",
+                "on": "",
+                "remove": ""
+            },
+            "jump": {
+                "gone": ""
+            },
+            "page": {
+                "nav": "",
+                "title": "",
+                "private": "",
+                "tabs": {
+                    "highlights": "",
+                    "bookmarks": ""
+                },
+                "search": "",
+                "color": "",
+                "all": "",
+                "source": "",
+                "sources": {
+                    "all": "",
+                    "post": "",
+                    "syllabus-lesson": ""
+                },
+                "notes_only": "",
+                "empty": "",
+                "empty_filtered": "",
+                "bookmarks_empty": "",
+                "gone": "",
+                "jump": "",
+                "note": "",
+                "add_note": "",
+                "edit_note": "",
+                "cancel": "",
+                "public": "",
+                "more": "",
+                "confirm_remove": "",
+                "export": {
+                    "button": "",
+                    "markdown": "",
+                    "json": ""
+                }
             },
             "error": "Не вдалося зберегти зміни виділення. Спробуйте ще раз."
+        },
+        "api": {
+            "public_off": "",
+            "export": {
+                "title": "",
+                "bookmarks": "",
+                "unavailable": "",
+                "truncated": ""
+            },
+            "gdpr": {
+                "export": "",
+                "anonymize": "",
+                "delete": ""
+            }
         }
     }
 }

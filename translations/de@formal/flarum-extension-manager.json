@@ -410,6 +410,7 @@
                     "check_the_site": "Überprüfung der Website",
                     "work_out_what_changes": "Ermitteln, was sich ändern wird",
                     "check_file_permissions": "Dateiberechtigungen prüfen",
+                    "put_the_new_files_in_place": "",
                     "register": "Composer-Einträge aktualisieren",
                     "migrations": "Datenbank-Migration ausführen",
                     "assets": "Assets veröffentlichen",
@@ -432,7 +433,14 @@
                 "nothing_moved": "",
                 "cannot_drive": "",
                 "cannot_reach_short": "",
-                "cannot_reach": ""
+                "cannot_reach": "",
+                "poll_paused": "",
+                "keep_trying": "",
+                "swapping_now": "",
+                "stop": "",
+                "stop_confirm": "",
+                "stopping": "",
+                "stop_failed": ""
             },
             "trash": {
                 "title": "Rollback-Kopien",
@@ -562,7 +570,6 @@
                 "missing": "",
                 "needs_git": "",
                 "no_archive": "",
-                "not_in_plan": "{package} wurde nicht eingeplant.",
                 "nothing_changed_install": "Es hat sich nichts geändert – dieses Paket ist in dieser Version bereits installiert.",
                 "nothing_changed_remove": "",
                 "nothing_moved_pinned": "",
@@ -575,6 +582,8 @@
                 "pinned_to": "",
                 "plan_unwritable": "",
                 "registered": "",
+                "swapped": "",
+                "swap_copies": "",
                 "reread_done": "",
                 "resolve_failed": "",
                 "abandoned_blocked": "",
@@ -596,7 +605,8 @@
                 "wait_too_long": "Die Dateien wurden aktualisiert. Dieser Host liest sie erst {seconds, plural, one {in einer Sekunde} other { alle # Sekunden}} erneut ein, was hier zu lange dauert – starte PHP-FPM neu, damit die Aktualisierung sofort wirksam wird.",
                 "waiting_reread": "",
                 "web_cache_cleared": "",
-                "will_change": "{count, plural, one {# Paket} other {# Pakete}} werden geändert: {list}"
+                "will_change": "{count, plural, one {# Paket} other {# Pakete}} werden geändert: {list}",
+                "not_in_plan": "{package} wurde nicht eingeplant."
             },
             "config": {
                 "basic_needs_username": "https-basic benötigt einen Benutzernamen sowie ein Passwort.",
@@ -650,7 +660,9 @@
             },
             "fs": {
                 "create_failed": "{path} konnte nicht erstellt werden",
-                "read_failed": "{path} konnte nicht gelesen werden."
+                "read_failed": "{path} konnte nicht gelesen werden.",
+                "remove_failed": "",
+                "write_failed": ""
             },
             "git": {
                 "add_token": "",
@@ -755,13 +767,18 @@
                 "command_failed": "",
                 "composer_failed": "",
                 "migrations_queued": "",
-                "record_failed": "",
+                "record_from_copy": "",
                 "record_put_back": ""
             },
             "rollback": {
+                "already": "",
                 "busy": "",
+                "copies_gone": "",
+                "core_changed": "",
                 "move_aside_failed": "",
                 "nothing": "",
+                "newer_run": "",
+                "not_writable": "",
                 "nothing_changed": "",
                 "put_back_failed": "",
                 "remove_failed": "",
@@ -781,6 +798,17 @@
                 "no_worker": "In diesem Forum gibt es keinen Hintergrundprozess, lasse diese Seite daher bitte geöffnet, bis der Vorgang abgeschlossen ist. Solltest du die Seite dennoch schließen, wird der Vorgang an der Stelle fortgesetzt, an der er unterbrochen wurde.",
                 "nothing_to_undo": "",
                 "put_back": "",
+                "core_swap_put_back": "",
+                "repaired_by_hand": "",
+                "swap_kept_stopping": "",
+                "put_back_resumed": "",
+                "swap_finished_early": "",
+                "swap_other_run": "",
+                "stop_gone": "",
+                "stop_too_late": "",
+                "stop_too_late_started": "",
+                "stop_manifests_left": "",
+                "stopped_by": "",
                 "queue_worker": "Warteschlangenprozess",
                 "rolled_back": "Rückgängig gemacht: {undone}",
                 "starting": "Wird gestartet",
@@ -797,6 +825,8 @@
                 "abandoned_no_usable": "",
                 "in_progress": "Eine Aktualisierung wird bereits ausgeführt.",
                 "in_progress_stale": "Eine Aktualisierung ist bereits im Gange, auch wenn sich seit {minutes} Minuten nichts getan hat.",
+                "undo_unfinished": "",
+                "swap_unfinished": "",
                 "lock_unwritable": "",
                 "no_nightly": "",
                 "not_a_package": "",

@@ -157,7 +157,8 @@
                 "title": "",
                 "text": "",
                 "modal_delete_button": "",
-                "delete_button": ""
+                "delete_button": "",
+                "no_method_enabled": ""
             },
             "erasure_requests": {
                 "empty_text": "",
@@ -184,14 +185,18 @@
                 "deletion_button": "",
                 "requested_at": "",
                 "confirmed_at": "",
-                "eligible_at": ""
+                "eligible_at": "",
+                "kept_anonymization": "",
+                "kept_deletion": "",
+                "auto_processing_failed": ""
             },
             "request_erasure": {
                 "title": "",
                 "reason": "",
                 "status": {
                     "awaiting_user_confirmation": "",
-                    "user_confirmed": ""
+                    "user_confirmed": "",
+                    "processing": ""
                 },
                 "text": "",
                 "password_label": "",

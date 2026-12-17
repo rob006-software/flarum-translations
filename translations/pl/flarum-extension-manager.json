@@ -398,6 +398,7 @@
                     "check_the_site": "Sprawdzanie strony",
                     "work_out_what_changes": "Ustalanie zmian",
                     "check_file_permissions": "Sprawdzanie uprawnień plików",
+                    "put_the_new_files_in_place": "",
                     "register": "Aktualizowanie danych Composera",
                     "migrations": "Uruchamianie migracji bazy danych",
                     "assets": "Publikowanie zasobów",
@@ -420,7 +421,14 @@
                 "nothing_moved": "Od kilku minut nic się nie zmieniło. To normalne, gdy Composer coś ustala. Jeśli ten stan się utrzyma, sprawdź dziennik poniżej.",
                 "cannot_drive": "Ta strona nie może połączyć się z serwerem, aby sterować aktualizacją – zwykle z powodu sesji, która wygasła, gdy strona była otwarta. Nie ma to wpływu na samą aktualizację, która jest kontynuowana w tle. Odśwież stronę.{watching, select, yes { Postęp jest wyświetlany tylko do odczytu.} other {}}",
                 "cannot_reach_short": "Ta strona nie mogła połączyć się z forum. Nie ma to wpływu na samą aktualizację, a strona będzie ponawiać próby.",
-                "cannot_reach": "Ta strona nie mogła połączyć się z forum kolejny raz z rzędu (liczba prób: {count}). Nie ma to wpływu na samą aktualizację – jej stan jest zapisany na dysku – a strona będzie ponawiać próby.{watching, select, yes { Postęp jest wyświetlany tylko do odczytu.} other {}}"
+                "cannot_reach": "Ta strona nie mogła połączyć się z forum kolejny raz z rzędu (liczba prób: {count}). Nie ma to wpływu na samą aktualizację – jej stan jest zapisany na dysku – a strona będzie ponawiać próby.{watching, select, yes { Postęp jest wyświetlany tylko do odczytu.} other {}}",
+                "poll_paused": "",
+                "keep_trying": "",
+                "swapping_now": "",
+                "stop": "",
+                "stop_confirm": "",
+                "stopping": "",
+                "stop_failed": ""
             },
             "trash": {
                 "title": "Kopie do wycofywania aktualizacji",
@@ -550,7 +558,6 @@
                 "missing": "Nie znaleziono samego Composera. Jest dostarczany z menedżerem rozszerzeń, więc zwykle oznacza to niepełną instalację – ponowna instalacja rozszerzenia powinna go przywrócić.",
                 "needs_git": "Composer musiał uruchomić gita (dla repozytorium Git lub path), a ten serwer nie pozwala PHP uruchamiać innych programów. W przypadku repozytorium GitHub lub GitLab dodaj token dostępu w sekcji „Menedżer rozszerzeń → Źródła”, aby Composer korzystał z ich API zamiast z gita. W innym przypadku zainstaluj pakiet z repozytorium Composera (Packagist, Private Packagist lub Satis).",
                 "no_archive": "Brak archiwum do pobrania dla {package}. Pakiet jest prawdopodobnie zainstalowany ze źródeł lub z repozytorium path, czego menedżer rozszerzeń nie może pobrać.",
-                "not_in_plan": "Pakietu {package} nie ma w planie.",
                 "nothing_changed_install": "Nic się nie zmieniło – ten pakiet jest już zainstalowany w tej wersji.",
                 "nothing_changed_remove": "Nic się nie zmieniło – ten pakiet nie był bezpośrednim wymaganiem tej witryny.",
                 "nothing_moved_pinned": "Nic się nie zmieniło, ponieważ {pins}. Nie można zainstalować nowszej wersji, dopóki to wymaganie się nie zmieni.",
@@ -563,6 +570,8 @@
                 "pinned_to": "{package} jest przypięty do {constraint}",
                 "plan_unwritable": "Nie udało się zapisać planu w {path}. Sprawdź, czy dysk nie jest pełny i czy katalog jest zapisywalny. Nic nie zostało zmienione.",
                 "registered": "Composer ma już informację o zmianie",
+                "swapped": "",
+                "swap_copies": "",
                 "reread_done": "Serwer WWW wczytał nowe pliki.",
                 "resolve_failed": "Composer nie mógł ustalić aktualizacji:",
                 "abandoned_blocked": "Ustawienia Composera tego forum blokują porzucone pakiety, a {mode, select, install {instalacja} other {aktualizacja}} wymaga {packages}, {count, plural, one {który jest porzucony} other {które są porzucone}}. Aby na {count, plural, one {niego} other {nie}} zezwolić, dodaj {count, plural, one {go} other {je}} do „{setting}” w pliku composer.json. Komunikat Composera:",
@@ -584,7 +593,8 @@
                 "wait_too_long": "Pliki zostały zaktualizowane. Ten serwer wczytuje je ponownie tylko co {seconds, plural, one {# sekundę} few {# sekundy} many {# sekund} other {# sekundy}}, czyli zbyt rzadko, by tu czekać – zrestartuj PHP-FPM, aby aktualizacja zaczęła działać od razu.",
                 "waiting_reread": "Oczekiwanie jeszcze {seconds, plural, one {# sekundę} few {# sekundy} many {# sekund} other {# sekundy}}, aż serwer WWW wczyta nowe pliki.",
                 "web_cache_cleared": "Wyczyszczono pamięć podręczną skompilowanego kodu serwera WWW, więc używane są nowe pliki.",
-                "will_change": "{count, plural, one {Zmieni się # pakiet} few {Zmienią się # pakiety} many {Zmieni się # pakietów} other {Zmieni się # pakietu}}: {list}"
+                "will_change": "{count, plural, one {Zmieni się # pakiet} few {Zmienią się # pakiety} many {Zmieni się # pakietów} other {Zmieni się # pakietu}}: {list}",
+                "not_in_plan": "Pakietu {package} nie ma w planie."
             },
             "config": {
                 "basic_needs_username": "http-basic wymaga zarówno nazwy użytkownika, jak i hasła.",
@@ -638,7 +648,9 @@
             },
             "fs": {
                 "create_failed": "Nie udało się utworzyć {path}",
-                "read_failed": "Nie udało się odczytać {path}."
+                "read_failed": "Nie udało się odczytać {path}.",
+                "remove_failed": "",
+                "write_failed": ""
             },
             "git": {
                 "add_token": "Dodaj token GitHub w sekcji „Menedżer rozszerzeń → Źródła”, aby Composer odczytywał je przez API GitHuba: {urls}.",
@@ -743,13 +755,19 @@
                 "command_failed": "Pliki zostały przywrócone, ale polecenie `php flarum {command}` nie powiodło się, więc forum może nadal serwować zasoby nowszej wersji. Uruchom `php flarum assets:publish`, `php flarum cache:clear`, `php flarum extension-manager:repair-formatter` i `php flarum extension-manager:rebuild-assets`, aby dokończyć.",
                 "composer_failed": "Pliki zostały przywrócone, ale nie udało się tu uruchomić Composera ({error}). Uruchom `composer install`, aby dokończyć przywracanie.",
                 "migrations_queued": "zmiany w bazie danych zostały zaplanowane do cofnięcia przy następnym żądaniu",
-                "record_failed": "Pliki zostały przywrócone, ale Composer nie mógł zaktualizować własnego rejestru. Uruchom `composer install`, aby dokończyć przywracanie.",
-                "record_put_back": "Rejestr Composera przywrócony"
+                "record_from_copy": "",
+                "record_put_back": "Rejestr Composera przywrócony",
+                "record_failed": "Pliki zostały przywrócone, ale Composer nie mógł zaktualizować własnego rejestru. Uruchom `composer install`, aby dokończyć przywracanie."
             },
             "rollback": {
+                "already": "",
                 "busy": "Ta aktualizacja nadal wykonuje jeden z kroków, więc nie można jej jeszcze wycofać. Spróbuj ponownie za minutę.",
+                "copies_gone": "",
+                "core_changed": "",
                 "move_aside_failed": "Nie udało się przenieść {path} na bok podczas wycofywania",
                 "nothing": "Nie ma nic do wycofania.",
+                "newer_run": "",
+                "not_writable": "",
                 "nothing_changed": "Ta aktualizacja nie zdążyła niczego zmienić, więc nie ma czego cofać.",
                 "put_back_failed": "Nie udało się przywrócić {file} z {from}",
                 "remove_failed": "Nie udało się usunąć {path} podczas wycofywania",
@@ -769,6 +787,17 @@
                 "no_worker": "Na tym forum nie ma procesu w tle, więc nie zamykaj tej strony do zakończenia aktualizacji. Jeśli ją zamkniesz, aktualizacja zostanie wznowiona od miejsca, w którym została przerwana.",
                 "nothing_to_undo": "nic do cofnięcia",
                 "put_back": "Automatycznie przywrócono: {undone}",
+                "core_swap_put_back": "",
+                "repaired_by_hand": "",
+                "swap_kept_stopping": "",
+                "put_back_resumed": "",
+                "swap_finished_early": "",
+                "swap_other_run": "",
+                "stop_gone": "",
+                "stop_too_late": "",
+                "stop_too_late_started": "",
+                "stop_manifests_left": "",
+                "stopped_by": "",
                 "queue_worker": "proces obsługujący kolejkę",
                 "rolled_back": "Wycofano: {undone}",
                 "starting": "Uruchamianie",
@@ -785,6 +814,8 @@
                 "abandoned_no_usable": "Rozszerzenie {name} jest porzucone i nie jest już rozwijane, a żadnego z pakietów sugerowanych w jego miejsce również nie można zainstalować, więc nie zostało zainstalowane.",
                 "in_progress": "Aktualizacja jest już w toku.",
                 "in_progress_stale": "Aktualizacja jest już w toku, choć od {minutes} min nic się nie zmieniło.",
+                "undo_unfinished": "",
+                "swap_unfinished": "",
                 "lock_unwritable": "Nie udało się utworzyć blokady aktualizacji w {path}. Upewnij się, że serwer WWW może zapisywać w tym katalogu, a następnie spróbuj ponownie. Nic nie zostało rozpoczęte.",
                 "no_nightly": "Brak wersji nightly do przejścia: Packagist nie ma gałęzi rozwojowej dla tej wersji Flarum lub nie udało się z nim połączyć. Nic nie zostało rozpoczęte.",
                 "not_a_package": "To nie jest nazwa pakietu: {package}",

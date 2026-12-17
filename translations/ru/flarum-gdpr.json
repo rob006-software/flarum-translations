@@ -158,7 +158,8 @@
                 "title": "Удалить аккаунт пользователя {username}",
                 "text": "Удалить аккаунт пользователя {username}?\n\nЭто действие необратимо.\n",
                 "modal_delete_button": "Удалить стандартным способом",
-                "delete_button": "Удалить"
+                "delete_button": "Удалить",
+                "no_method_enabled": ""
             },
             "erasure_requests": {
                 "empty_text": "Нет ожидающих запросов на удаление аккаунта",
@@ -185,14 +186,18 @@
                 "deletion_button": "Удалить пользователя",
                 "requested_at": "Запрошено: {date}",
                 "confirmed_at": "Подтверждено: {date}",
-                "eligible_at": "Готово к автоматической обработке: {date}"
+                "eligible_at": "Готово к автоматической обработке: {date}",
+                "kept_anonymization": "",
+                "kept_deletion": "",
+                "auto_processing_failed": ""
             },
             "request_erasure": {
                 "title": "Запросить удаление аккаунта",
                 "reason": "Вы указали причину: {reason}",
                 "status": {
                     "awaiting_user_confirmation": "Вам должно прийти письмо для подтверждения удаления аккаунта.\n",
-                    "user_confirmed": "Вы подтвердили удаление аккаунта. Оно будет выполнено в течение 30 дней в соответствии с GDPR.\n"
+                    "user_confirmed": "Вы подтвердили удаление аккаунта. Оно будет выполнено в течение 30 дней в соответствии с GDPR.\n",
+                    "processing": ""
                 },
                 "text": "После подтверждения запрос будет рассмотрен в течение 30 дней в соответствии с GDPR.",
                 "password_label": "Подтвердите пароль",

@@ -157,7 +157,8 @@
                 "title": "{username} fiókjának törlése",
                 "text": "Biztos, hogy törli {username} fiókját?\n\nEz a művelet végleges.\n",
                 "modal_delete_button": "Törlés az alapértelmezett művelettel",
-                "delete_button": "Törlés"
+                "delete_button": "Törlés",
+                "no_method_enabled": ""
             },
             "erasure_requests": {
                 "empty_text": "Nincsenek függőben lévő fióktörlési kérések",
@@ -184,14 +185,18 @@
                 "deletion_button": "Felhasználó törlése",
                 "requested_at": "Kérve: {date}",
                 "confirmed_at": "Megerősítve: {date}",
-                "eligible_at": "Automatikus feldolgozásra jogosult: {date}"
+                "eligible_at": "Automatikus feldolgozásra jogosult: {date}",
+                "kept_anonymization": "",
+                "kept_deletion": "",
+                "auto_processing_failed": ""
             },
             "request_erasure": {
                 "title": "Fióktörlés kérése",
                 "reason": "A következő okot adta meg: {reason}",
                 "status": {
                     "awaiting_user_confirmation": "Kellett kapnia egy e-mailt a fióktörlési kérése megerősítéséről.\n",
-                    "user_confirmed": "Megerősítette a fióktörlési kérést. A művelet 30 napon belül fog megtörténni, ahogy azt a GDPR előírja.\n"
+                    "user_confirmed": "Megerősítette a fióktörlési kérést. A művelet 30 napon belül fog megtörténni, ahogy azt a GDPR előírja.\n",
+                    "processing": ""
                 },
                 "text": "A fogadás és megerősítés után egy adminisztrátor 30 napon belül áttekinti a kérését, ahogy azt a GDPR előírja.",
                 "password_label": "Jelszó megerősítése",

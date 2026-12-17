@@ -157,7 +157,8 @@
                 "title": "Radera {username}s konto",
                 "text": "Är du säker på att du vill radera {username}s konto?\n\nDenna åtgärd går inte att ångra.\n",
                 "modal_delete_button": "Radera med standardåtgärd",
-                "delete_button": "Radera"
+                "delete_button": "Radera",
+                "no_method_enabled": ""
             },
             "erasure_requests": {
                 "empty_text": "Inga väntande begäranden om radering av konto",
@@ -184,14 +185,18 @@
                 "deletion_button": "Ta bort användare",
                 "requested_at": "Begärd: {date}",
                 "confirmed_at": "Bekräftad: {date}",
-                "eligible_at": "Kvalificerad för automatisk behandling: {date}"
+                "eligible_at": "Kvalificerad för automatisk behandling: {date}",
+                "kept_anonymization": "",
+                "kept_deletion": "",
+                "auto_processing_failed": ""
             },
             "request_erasure": {
                 "title": "Begär radering av konto",
                 "reason": "Du angav följande orsak: {reason}",
                 "status": {
                     "awaiting_user_confirmation": "Du bör ha fått ett e-postmeddelande för att bekräfta din begäran om radering av konto.\n",
-                    "user_confirmed": "Du har bekräftat din begäran om radering av konto. Åtgärder kommer att vidtas inom 30 dagar, i enlighet med GDPR.\n"
+                    "user_confirmed": "Du har bekräftat din begäran om radering av konto. Åtgärder kommer att vidtas inom 30 dagar, i enlighet med GDPR.\n",
+                    "processing": ""
                 },
                 "text": "När din begäran har mottagits och bekräftats kommer en administratör att granska den inom 30 dagar, i enlighet med GDPR.",
                 "password_label": "Bekräfta lösenord",

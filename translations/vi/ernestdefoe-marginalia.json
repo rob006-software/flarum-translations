@@ -4,23 +4,98 @@
             "permissions": {
                 "highlight_label": "Tô sáng đoạn văn trong bài viết",
                 "moderate_label": "Gỡ phần tô sáng công khai của người khác"
+            },
+            "settings": {
+                "public_marks_label": "",
+                "public_marks_help": ""
             }
         },
         "forum": {
             "toolbar": {
-                "highlight": "Nổi bật",
-                "note": "Ghi chú"
+                "label": "",
+                "color": "",
+                "note": "Ghi chú",
+                "public": "",
+                "highlight": "Nổi bật"
+            },
+            "colors": {
+                "yellow": "",
+                "green": "",
+                "blue": "",
+                "pink": "",
+                "purple": ""
             },
             "popup": {
+                "label": "",
                 "marked_by": "{count, plural, one {# người đọc} other {# người đọc}} đã đánh dấu chỗ này",
                 "private_only": "Chỉ mình bạn thấy được dấu này",
+                "color": "",
                 "note_placeholder": "Một ghi chú cho riêng bạn — không ai khác đọc được.",
                 "save": "Lưu",
                 "make_private": "Chuyển thành riêng tư",
                 "make_public": "Chuyển thành công khai",
-                "remove": "Xóa"
+                "remove": "Xóa",
+                "all": ""
+            },
+            "bookmark": {
+                "add": "",
+                "on": "",
+                "remove": ""
+            },
+            "jump": {
+                "gone": ""
+            },
+            "page": {
+                "nav": "",
+                "title": "",
+                "private": "",
+                "tabs": {
+                    "highlights": "",
+                    "bookmarks": ""
+                },
+                "search": "",
+                "color": "",
+                "all": "",
+                "source": "",
+                "sources": {
+                    "all": "",
+                    "post": "",
+                    "syllabus-lesson": ""
+                },
+                "notes_only": "",
+                "empty": "",
+                "empty_filtered": "",
+                "bookmarks_empty": "",
+                "gone": "",
+                "jump": "",
+                "note": "",
+                "add_note": "",
+                "edit_note": "",
+                "cancel": "",
+                "public": "",
+                "more": "",
+                "confirm_remove": "",
+                "export": {
+                    "button": "",
+                    "markdown": "",
+                    "json": ""
+                }
             },
             "error": "Không lưu được dấu đó."
+        },
+        "api": {
+            "public_off": "",
+            "export": {
+                "title": "",
+                "bookmarks": "",
+                "unavailable": "",
+                "truncated": ""
+            },
+            "gdpr": {
+                "export": "",
+                "anonymize": "",
+                "delete": ""
+            }
         }
     }
 }

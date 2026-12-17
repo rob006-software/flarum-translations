@@ -157,7 +157,8 @@
                 "title": "Excluir a conta de {username}",
                 "text": "Tem certeza de que deseja excluir a conta de {username}?\n\nEsta ação é irreversível.\n",
                 "modal_delete_button": "Excluir usando a ação padrão",
-                "delete_button": "Excluir"
+                "delete_button": "Excluir",
+                "no_method_enabled": ""
             },
             "erasure_requests": {
                 "empty_text": "Nenhuma solicitação de exclusão de conta pendente",
@@ -184,14 +185,18 @@
                 "deletion_button": "Excluir usuário",
                 "requested_at": "Solicitada: {date}",
                 "confirmed_at": "Confirmada: {date}",
-                "eligible_at": "Elegível para processamento automático: {date}"
+                "eligible_at": "Elegível para processamento automático: {date}",
+                "kept_anonymization": "",
+                "kept_deletion": "",
+                "auto_processing_failed": ""
             },
             "request_erasure": {
                 "title": "Solicitar exclusão de conta",
                 "reason": "Você forneceu o seguinte motivo: {reason}",
                 "status": {
                     "awaiting_user_confirmation": "Você deve ter recebido um e-mail para confirmar sua solicitação de exclusão de conta.\n",
-                    "user_confirmed": "Você confirmou sua solicitação de exclusão de conta. A ação será tomada em até 30 dias, conforme exigido pelo GDPR.\n"
+                    "user_confirmed": "Você confirmou sua solicitação de exclusão de conta. A ação será tomada em até 30 dias, conforme exigido pelo GDPR.\n",
+                    "processing": ""
                 },
                 "text": "Após recebida e confirmada, um administrador revisará sua solicitação em até 30 dias, conforme exigido pelo GDPR.",
                 "password_label": "Confirmar Senha",

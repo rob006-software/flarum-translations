@@ -4,23 +4,98 @@
             "permissions": {
                 "highlight_label": "Passagen in Beiträgen hervorheben",
                 "moderate_label": "Öffentliche Hervorhebungen Anderer entfernen"
+            },
+            "settings": {
+                "public_marks_label": "",
+                "public_marks_help": ""
             }
         },
         "forum": {
             "toolbar": {
-                "highlight": "Hervorheben",
-                "note": "Anmerkung"
+                "label": "",
+                "color": "",
+                "note": "Anmerkung",
+                "public": "",
+                "highlight": "Hervorheben"
+            },
+            "colors": {
+                "yellow": "",
+                "green": "",
+                "blue": "",
+                "pink": "",
+                "purple": ""
             },
             "popup": {
+                "label": "",
                 "marked_by": "{count, plural, one {# Leser hat} other {# Leser haben}} dies markiert",
                 "private_only": "Nur du kannst diese Markierung sehen",
+                "color": "",
                 "note_placeholder": "Eine Anmerkung für dich - Niemand sonst kann sie lesen.",
                 "save": "Speichern",
                 "make_private": "Als privat markieren",
                 "make_public": "Als öffentlich markieren",
-                "remove": "Entfernen"
+                "remove": "Entfernen",
+                "all": ""
+            },
+            "bookmark": {
+                "add": "",
+                "on": "",
+                "remove": ""
+            },
+            "jump": {
+                "gone": ""
+            },
+            "page": {
+                "nav": "",
+                "title": "",
+                "private": "",
+                "tabs": {
+                    "highlights": "",
+                    "bookmarks": ""
+                },
+                "search": "",
+                "color": "",
+                "all": "",
+                "source": "",
+                "sources": {
+                    "all": "",
+                    "post": "",
+                    "syllabus-lesson": ""
+                },
+                "notes_only": "",
+                "empty": "",
+                "empty_filtered": "",
+                "bookmarks_empty": "",
+                "gone": "",
+                "jump": "",
+                "note": "",
+                "add_note": "",
+                "edit_note": "",
+                "cancel": "",
+                "public": "",
+                "more": "",
+                "confirm_remove": "",
+                "export": {
+                    "button": "",
+                    "markdown": "",
+                    "json": ""
+                }
             },
             "error": "Diese Änderung deiner Hervorhebung konnte nicht gespeichert werden. Bitte versuche es erneut."
+        },
+        "api": {
+            "public_off": "",
+            "export": {
+                "title": "",
+                "bookmarks": "",
+                "unavailable": "",
+                "truncated": ""
+            },
+            "gdpr": {
+                "export": "",
+                "anonymize": "",
+                "delete": ""
+            }
         }
     }
 }

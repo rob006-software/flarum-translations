@@ -157,7 +157,8 @@
                 "title": "Elimina account di {username}",
                 "text": "Sei sicuro di voler cancellare l'account di {username}?\n\nQuesta azione è irreversibile.\n",
                 "modal_delete_button": "Cancella utilizzando l'azione predefinita",
-                "delete_button": "Cancella"
+                "delete_button": "Cancella",
+                "no_method_enabled": ""
             },
             "erasure_requests": {
                 "empty_text": "Nessuna richiesta di eliminazione in pending",
@@ -184,14 +185,18 @@
                 "deletion_button": "Cancella utente",
                 "requested_at": "",
                 "confirmed_at": "",
-                "eligible_at": ""
+                "eligible_at": "",
+                "kept_anonymization": "",
+                "kept_deletion": "",
+                "auto_processing_failed": ""
             },
             "request_erasure": {
                 "title": "Richiedi cancellazione account",
                 "reason": "Hai espresso le seguenti motivazioni: {reason}",
                 "status": {
                     "awaiting_user_confirmation": "Dovresti aver ricevuto un'e-mail per confermare la richiesta di cancellazione dell'account.\n",
-                    "user_confirmed": "Hai confermato la tua richiesta di cancellazione dell'account. L’azione verrà intrapresa entro 30 giorni, come previsto dal GDPR.\n"
+                    "user_confirmed": "Hai confermato la tua richiesta di cancellazione dell'account. L’azione verrà intrapresa entro 30 giorni, come previsto dal GDPR.\n",
+                    "processing": ""
                 },
                 "text": "Una volta ricevuta e confermata, un amministratore esaminerà la tua richiesta entro 30 giorni, come richiesto dal GDPR.",
                 "password_label": "Conferma Password",

@@ -158,7 +158,8 @@
                 "title": "{username} adlı kullanıcının hesabını sil",
                 "text": "{username}'in hesabını silmek istediğinizden emin misiniz?\n\nBu eylem geri alınamaz.\n",
                 "modal_delete_button": "Varsayılan eylemi kullanarak sil",
-                "delete_button": "Sil"
+                "delete_button": "Sil",
+                "no_method_enabled": ""
             },
             "erasure_requests": {
                 "empty_text": "Bekleyen hesap silme talebi yok",
@@ -185,14 +186,18 @@
                 "deletion_button": "Kullanıcıyı sil",
                 "requested_at": "Talep: {date}",
                 "confirmed_at": "Onay: {date}",
-                "eligible_at": "Otomatik işleme uygunluk: {date}"
+                "eligible_at": "Otomatik işleme uygunluk: {date}",
+                "kept_anonymization": "",
+                "kept_deletion": "",
+                "auto_processing_failed": ""
             },
             "request_erasure": {
                 "title": "Hesap silme talebi",
                 "reason": "Aşağıdaki nedeni belirttiniz: {reason}",
                 "status": {
                     "awaiting_user_confirmation": "Hesabınızın silinmesi talebinizi onaylamak için bir e-posta almış olmalısınız.\n",
-                    "user_confirmed": "Hesap silme talebinizi onayladınız. GDPR'nin gerektirdiği şekilde 30 gün içinde işlem yapılacaktır.\n"
+                    "user_confirmed": "Hesap silme talebinizi onayladınız. GDPR'nin gerektirdiği şekilde 30 gün içinde işlem yapılacaktır.\n",
+                    "processing": ""
                 },
                 "text": "Talebiniz alındıktan ve onaylandıktan sonra, GDPR'nin gerektirdiği şekilde 30 gün içinde bir yönetici tarafından incelenecektir.",
                 "password_label": "Şifrenizi Doğrulayın",

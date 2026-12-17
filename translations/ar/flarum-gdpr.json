@@ -157,7 +157,8 @@
                 "title": "مسح حساب {username}",
                 "text": "هل أنت متأكد من رغبتك في حذف حساب {username}؟\n\nهذا الإجراء لا رجعة فيه.",
                 "modal_delete_button": "مسح باستخدام الإجراء الافتراضي",
-                "delete_button": "مسح"
+                "delete_button": "مسح",
+                "no_method_enabled": ""
             },
             "erasure_requests": {
                 "empty_text": "لا توجد طلبات معلقة لمسح الحساب",
@@ -184,14 +185,18 @@
                 "deletion_button": "حذف المستخدم",
                 "requested_at": "",
                 "confirmed_at": "",
-                "eligible_at": ""
+                "eligible_at": "",
+                "kept_anonymization": "",
+                "kept_deletion": "",
+                "auto_processing_failed": ""
             },
             "request_erasure": {
                 "title": "طلب مسح الحساب",
                 "reason": "لقد قدمت السبب التالي: {reason}",
                 "status": {
                     "awaiting_user_confirmation": "يجب أن تكون قد تلقيت بريدًا إلكترونيًا لتأكيد طلب مسح حسابك.",
-                    "user_confirmed": "لقد أكّدتَ طلب حذف حسابك. سيتم اتخاذ الإجراء خلال 30 يومًا."
+                    "user_confirmed": "لقد أكّدتَ طلب حذف حسابك. سيتم اتخاذ الإجراء خلال 30 يومًا.",
+                    "processing": ""
                 },
                 "text": "لقد أكّدتَ طلب حذف حسابك. سيتم اتخاذ الإجراء خلال 30 يومًا.",
                 "password_label": "تأكيد كلمة المرور",

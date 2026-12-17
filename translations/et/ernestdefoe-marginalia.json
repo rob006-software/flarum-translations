@@ -4,23 +4,98 @@
             "permissions": {
                 "highlight_label": "Tekstiosade esiletõstmine postitustes",
                 "moderate_label": "Teiste inimeste avalike esiletõstmiste eemaldamine"
+            },
+            "settings": {
+                "public_marks_label": "",
+                "public_marks_help": ""
             }
         },
         "forum": {
             "toolbar": {
-                "highlight": "Esiletõstmine",
-                "note": "Silt"
+                "label": "",
+                "color": "",
+                "note": "Silt",
+                "public": "",
+                "highlight": "Esiletõstmine"
+            },
+            "colors": {
+                "yellow": "",
+                "green": "",
+                "blue": "",
+                "pink": "",
+                "purple": ""
             },
             "popup": {
+                "label": "",
                 "marked_by": "{count, plural, one {# lugeja} other {# lugejat}} on selle märkinud esiletõstetuks",
                 "private_only": "Ainult sina näed seda märgistust",
+                "color": "",
                 "note_placeholder": "Märkus sinu enda jaoks. Keegi teine ei saa seda lugeda.",
                 "save": "Salvesta",
                 "make_private": "Tee privaatseks",
                 "make_public": "Tee avalikuks",
-                "remove": "Eemalda"
+                "remove": "Eemalda",
+                "all": ""
+            },
+            "bookmark": {
+                "add": "",
+                "on": "",
+                "remove": ""
+            },
+            "jump": {
+                "gone": ""
+            },
+            "page": {
+                "nav": "",
+                "title": "",
+                "private": "",
+                "tabs": {
+                    "highlights": "",
+                    "bookmarks": ""
+                },
+                "search": "",
+                "color": "",
+                "all": "",
+                "source": "",
+                "sources": {
+                    "all": "",
+                    "post": "",
+                    "syllabus-lesson": ""
+                },
+                "notes_only": "",
+                "empty": "",
+                "empty_filtered": "",
+                "bookmarks_empty": "",
+                "gone": "",
+                "jump": "",
+                "note": "",
+                "add_note": "",
+                "edit_note": "",
+                "cancel": "",
+                "public": "",
+                "more": "",
+                "confirm_remove": "",
+                "export": {
+                    "button": "",
+                    "markdown": "",
+                    "json": ""
+                }
             },
             "error": "Sinu esiletõstmise muudatuse salvestamine ebaõnnestus. Palun proovi uuesti."
+        },
+        "api": {
+            "public_off": "",
+            "export": {
+                "title": "",
+                "bookmarks": "",
+                "unavailable": "",
+                "truncated": ""
+            },
+            "gdpr": {
+                "export": "",
+                "anonymize": "",
+                "delete": ""
+            }
         }
     }
 }

@@ -157,7 +157,8 @@
                 "title": "Usuń konto {username}",
                 "text": "Czy na pewno chcesz usunąć konto {username}?\n\nTa akcja jest nieodwracalna.\n",
                 "modal_delete_button": "Usuń przy użyciu domyślnego działania",
-                "delete_button": "Usuń"
+                "delete_button": "Usuń",
+                "no_method_enabled": ""
             },
             "erasure_requests": {
                 "empty_text": "Brak oczekujących wniosków o usunięcie konta",
@@ -184,14 +185,18 @@
                 "deletion_button": "Usuń użytkownika",
                 "requested_at": "Złożono: {date}",
                 "confirmed_at": "Potwierdzono: {date}",
-                "eligible_at": "Automatyczne przetworzenie: {date}"
+                "eligible_at": "Automatyczne przetworzenie: {date}",
+                "kept_anonymization": "",
+                "kept_deletion": "",
+                "auto_processing_failed": ""
             },
             "request_erasure": {
                 "title": "Złóż wniosek o usunięcie konta",
                 "reason": "Podano następujący powód: {reason}",
                 "status": {
                     "awaiting_user_confirmation": "Powinieneś otrzymać e-mail, aby potwierdzić chęć usunięcia konta.\n",
-                    "user_confirmed": "Potwierdzono chęć usunięcia konta. Działanie zostanie podjęte w ciągu 30 dni, zgodnie z wymogami RODO.\n"
+                    "user_confirmed": "Potwierdzono chęć usunięcia konta. Działanie zostanie podjęte w ciągu 30 dni, zgodnie z wymogami RODO.\n",
+                    "processing": ""
                 },
                 "text": "Po otrzymaniu i potwierdzeniu administrator przejrzy Twój wniosek w ciągu 30 dni, zgodnie z wymogami RODO.",
                 "password_label": "Potwierdź hasło",

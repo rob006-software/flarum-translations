@@ -157,7 +157,8 @@
                 "title": "Wis {username}'s account",
                 "text": "Weet je zeker dat je {username}'s account wilt wissen?\n\nDeze actie kan niet ongedaan worden gemaakt.\n",
                 "modal_delete_button": "Wis met de standaard actie",
-                "delete_button": "Wissen"
+                "delete_button": "Wissen",
+                "no_method_enabled": ""
             },
             "erasure_requests": {
                 "empty_text": "Er zijn geen account wisverzoeken",
@@ -184,14 +185,18 @@
                 "deletion_button": "Verwijder gebruiker",
                 "requested_at": "Aangevraagd: {date}",
                 "confirmed_at": "Bevestigd: {date}",
-                "eligible_at": "Geschikt voor automatische verwerking: {date}"
+                "eligible_at": "Geschikt voor automatische verwerking: {date}",
+                "kept_anonymization": "",
+                "kept_deletion": "",
+                "auto_processing_failed": ""
             },
             "request_erasure": {
                 "title": "Wisverzoek indienen",
                 "reason": "Je hebt de volgende reden opgegeven: {reason}",
                 "status": {
                     "awaiting_user_confirmation": "Je hebt een email ontvangen om je verzoek tot het wissen van je account te bevestigen.\n",
-                    "user_confirmed": "Je hebt het verzoek tot wissen van je account bevestigd. Er zal actie worden ondernomen binnen 30 dagen zoals vereist door de GDPR.\n"
+                    "user_confirmed": "Je hebt het verzoek tot wissen van je account bevestigd. Er zal actie worden ondernomen binnen 30 dagen zoals vereist door de GDPR.\n",
+                    "processing": ""
                 },
                 "text": "Na ontvangst en bevestiging zal een beheerder je verzoek binnen 30 dagen beoordelen, zoals vereist door de GDPR.",
                 "password_label": "Bevestig wachtwoord",

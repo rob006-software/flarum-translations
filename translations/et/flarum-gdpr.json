@@ -157,7 +157,8 @@
                 "title": "Kustuta kasutajakonto {username}",
                 "text": "Oled sa kindel, et soovid kustutada kasutaja {username} konto?\n\nSee tegevus on pöördumatu.\n",
                 "modal_delete_button": "Kustuta kasutades vaikimisi tegevust",
-                "delete_button": "Kustuta"
+                "delete_button": "Kustuta",
+                "no_method_enabled": ""
             },
             "erasure_requests": {
                 "empty_text": "Ühtegi ootel olevat konto kustutamise nõuet pole",
@@ -184,14 +185,18 @@
                 "deletion_button": "Kustuta kasutaja",
                 "requested_at": "Päringu kuupäev: {date}",
                 "confirmed_at": "Kinnitatud: {date}",
-                "eligible_at": "Sobib automaatseks töötlemiseks: {date}"
+                "eligible_at": "Sobib automaatseks töötlemiseks: {date}",
+                "kept_anonymization": "",
+                "kept_deletion": "",
+                "auto_processing_failed": ""
             },
             "request_erasure": {
                 "title": "Nõua konto kustutamist",
                 "reason": "Sa sisestasid järgmise põhjuse: {reason}",
                 "status": {
                     "awaiting_user_confirmation": "Sa peaks olema saanud kirja, millega saad kinnitada oma konto kustutamise soovi.\n",
-                    "user_confirmed": "Oled kinnitanud oma konto kustutamise soovi. See toiming tehakse ära 30 päeva jooksul vastavalt GDPR nõuetele.\n"
+                    "user_confirmed": "Oled kinnitanud oma konto kustutamise soovi. See toiming tehakse ära 30 päeva jooksul vastavalt GDPR nõuetele.\n",
+                    "processing": ""
                 },
                 "text": "Kui su soov on kätte saadud ja kinnitanud siis admin vaatab sinu päringu 30 päeva jooksul üle vastavalt GDPR nõuetele.",
                 "password_label": "Kinnita parooli",

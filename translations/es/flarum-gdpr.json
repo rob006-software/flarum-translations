@@ -157,7 +157,8 @@
                 "title": "Borrar la cuenta de {username}",
                 "text": "¿Seguro que quieres borrar la cuenta {username}?\n\nEsta acción es irreversible.\n",
                 "modal_delete_button": "Borrar usando la acción predeterminada",
-                "delete_button": "Borrar"
+                "delete_button": "Borrar",
+                "no_method_enabled": ""
             },
             "erasure_requests": {
                 "empty_text": "No hay solicitudes de eliminación de cuenta pendientes",
@@ -184,14 +185,18 @@
                 "deletion_button": "Borrar usuario",
                 "requested_at": "Solicitado: {date}",
                 "confirmed_at": "Confirmado: {date}",
-                "eligible_at": "Apto para procesamiento automático: {date}"
+                "eligible_at": "Apto para procesamiento automático: {date}",
+                "kept_anonymization": "",
+                "kept_deletion": "",
+                "auto_processing_failed": ""
             },
             "request_erasure": {
                 "title": "Solicitar la eliminación de la cuenta",
                 "reason": "Usted proporcionó el siguiente motivo: {reason}",
                 "status": {
                     "awaiting_user_confirmation": "Te enviamos un email para confirmar tu solicitud de eliminación de cuenta.\n",
-                    "user_confirmed": "Has confirmado tu solicitud de eliminación de cuenta. Se tomarán medidas en un plazo de 30 días, tal como exige el GDPR.\n"
+                    "user_confirmed": "Has confirmado tu solicitud de eliminación de cuenta. Se tomarán medidas en un plazo de 30 días, tal como exige el GDPR.\n",
+                    "processing": ""
                 },
                 "text": "Una vez recibida y confirmada, un administrador revisará su solicitud en un plazo de 30 días, tal como exige el GDPR.",
                 "password_label": "Confirmar Contraseña",

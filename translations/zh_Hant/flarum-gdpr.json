@@ -157,7 +157,8 @@
                 "title": "擦除{username}的帳戶",
                 "text": "您確定要擦除嗎{username}的帳戶？\n\n此操作是不可逆的。\n",
                 "modal_delete_button": "使用預設操作擦除",
-                "delete_button": "擦 除"
+                "delete_button": "擦 除",
+                "no_method_enabled": ""
             },
             "erasure_requests": {
                 "empty_text": "沒有待處理的帳戶擦除請求",
@@ -184,14 +185,18 @@
                 "deletion_button": "刪除用戶",
                 "requested_at": "",
                 "confirmed_at": "",
-                "eligible_at": ""
+                "eligible_at": "",
+                "kept_anonymization": "",
+                "kept_deletion": "",
+                "auto_processing_failed": ""
             },
             "request_erasure": {
                 "title": "請求刪除帳戶",
                 "reason": "您提供了以下原因：{reason}",
                 "status": {
                     "awaiting_user_confirmation": "您應該已收到一封電子郵件來確認您的帳戶刪除請求。\n",
-                    "user_confirmed": "您已確認您的帳戶刪除請求。 根據 GDPR 的要求，我們將在 30 天內採取行動。\n"
+                    "user_confirmed": "您已確認您的帳戶刪除請求。 根據 GDPR 的要求，我們將在 30 天內採取行動。\n",
+                    "processing": ""
                 },
                 "text": "收到並確認後，管理員將按照 GDPR 的要求在 30 天內審核您的請求。",
                 "password_label": "確認密碼",

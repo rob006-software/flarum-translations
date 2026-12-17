@@ -157,7 +157,8 @@
                 "title": "Xóa tài khoản của {username}",
                 "text": "Bạn có chắc chắn muốn xóa tài khoản của {username}?\n\nHành động này không thể hoàn tác.\n",
                 "modal_delete_button": "Xóa bằng hành động mặc định",
-                "delete_button": "Xóa bỏ"
+                "delete_button": "Xóa bỏ",
+                "no_method_enabled": ""
             },
             "erasure_requests": {
                 "empty_text": "Không có yêu cầu xóa tài khoản đang chờ xử lý",
@@ -184,14 +185,18 @@
                 "deletion_button": "Xóa người dùng",
                 "requested_at": "Đã yêu cầu: {date}",
                 "confirmed_at": "Đã xác nhận: {date}",
-                "eligible_at": "Đủ điều kiện xử lý tự động: {date}"
+                "eligible_at": "Đủ điều kiện xử lý tự động: {date}",
+                "kept_anonymization": "",
+                "kept_deletion": "",
+                "auto_processing_failed": ""
             },
             "request_erasure": {
                 "title": "Yêu cầu xóa tài khoản",
                 "reason": "Bạn đã cung cấp lý do sau: {reason}",
                 "status": {
                     "awaiting_user_confirmation": "Chúng tôi đã gửi cho bạn một email để xác nhận yêu cầu xóa tài khoản.\n",
-                    "user_confirmed": "Bạn đã xác nhận yêu cầu xóa tài khoản của mình. Hành động sẽ được thực hiện trong vòng 30 ngày, theo yêu cầu của GDPR.\n"
+                    "user_confirmed": "Bạn đã xác nhận yêu cầu xóa tài khoản của mình. Hành động sẽ được thực hiện trong vòng 30 ngày, theo yêu cầu của GDPR.\n",
+                    "processing": ""
                 },
                 "text": "Sau khi nhận được và xác nhận, một quản trị viên sẽ xem xét yêu cầu của bạn trong vòng 30 ngày, theo yêu cầu của GDPR.",
                 "password_label": "Xác nhận mật khẩu",
