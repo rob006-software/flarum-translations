@@ -238,7 +238,7 @@ return [
 		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/cadence/1.3.2/locale/en.yml',
 	],
 	'ernestdefoe-calendar' => [
-		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/calendar/v2.10.1/resources/locale/en.yml',
+		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/calendar/v2.11.0/resources/locale/en.yml',
 	],
 	'ernestdefoe-callboard' => [
 		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/callboard/1.0.1/locale/en.yml',
