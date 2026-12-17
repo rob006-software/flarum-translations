@@ -308,6 +308,9 @@ return [
 	'ernestdefoe-encore' => [
 		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/encore/1.1.1/locale/en.yml',
 	],
+	'ernestdefoe-estuary' => [
+		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/estuary/1.0.0/locale/en.yml',
+	],
 	'ernestdefoe-facebook-post' => [
 		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/flarum-facebook-post/v2.1.11/locale/en.yml',
 	],
