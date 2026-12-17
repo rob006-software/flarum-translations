@@ -70,8 +70,20 @@
                 "md_code": "Mã nội dòng",
                 "loading_preview": ""
             },
+            "seo": {
+                "index_description": "",
+                "group_description": ""
+            },
+            "search": {
+                "tab": "",
+                "groups_heading": "",
+                "threads_heading": "",
+                "in_group": "",
+                "all_groups": ""
+            },
             "discussions": {
                 "title": "Thảo luận",
+                "heading_placeholder": "",
                 "search_placeholder": "Tìm bài viết…",
                 "sort_label": "",
                 "sort_latest": "",
@@ -330,7 +342,9 @@
         "admin": {
             "settings": {
                 "max_image_bytes_label": "Kích thước tối đa của ảnh nhóm / ảnh biểu ngữ (byte)",
-                "max_image_bytes_help": "Giới hạn dung lượng tải lên cho ảnh đại diện và ảnh biểu ngữ của nhóm, tính bằng byte. Để trống hoặc đặt 0 để dùng mặc định 5242880 (5 MB)."
+                "max_image_bytes_help": "Giới hạn dung lượng tải lên cho ảnh đại diện và ảnh biểu ngữ của nhóm, tính bằng byte. Để trống hoặc đặt 0 để dùng mặc định 5242880 (5 MB).",
+                "global_search_label": "",
+                "global_search_help": ""
             },
             "permissions": {
                 "create_groups": "Tạo nhóm cộng đồng",

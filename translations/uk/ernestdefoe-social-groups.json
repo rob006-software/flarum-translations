@@ -68,8 +68,20 @@
                 "md_code": "Код у рядку",
                 "loading_preview": "Завантаження попереднього перегляду…"
             },
+            "seo": {
+                "index_description": "",
+                "group_description": ""
+            },
+            "search": {
+                "tab": "",
+                "groups_heading": "",
+                "threads_heading": "",
+                "in_group": "",
+                "all_groups": ""
+            },
             "discussions": {
                 "title": "Обговорення",
+                "heading_placeholder": "",
                 "search_placeholder": "Шукати дописи…",
                 "sort_label": "Упорядкувати дописи за",
                 "sort_latest": "Останньою відповіддю",
@@ -296,7 +308,9 @@
         "admin": {
             "settings": {
                 "max_image_bytes_label": "Максимальний розмір зображення або банера групи (у байтах)",
-                "max_image_bytes_help": "Ліміт завантаження аватарів і банерів групи в байтах. Залиште поле порожнім або введіть 0, щоб використовувати типове значення 5242880 (5 МБ)."
+                "max_image_bytes_help": "Ліміт завантаження аватарів і банерів групи в байтах. Залиште поле порожнім або введіть 0, щоб використовувати типове значення 5242880 (5 МБ).",
+                "global_search_label": "",
+                "global_search_help": ""
             },
             "permissions": {
                 "create_groups": "Створювати групи спільноти",

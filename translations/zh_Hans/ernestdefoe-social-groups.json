@@ -70,8 +70,20 @@
                 "md_code": "行内代码",
                 "loading_preview": ""
             },
+            "seo": {
+                "index_description": "",
+                "group_description": ""
+            },
+            "search": {
+                "tab": "",
+                "groups_heading": "",
+                "threads_heading": "",
+                "in_group": "",
+                "all_groups": ""
+            },
             "discussions": {
                 "title": "讨论",
+                "heading_placeholder": "",
                 "search_placeholder": "搜索帖子…",
                 "sort_label": "",
                 "sort_latest": "",
@@ -330,7 +342,9 @@
         "admin": {
             "settings": {
                 "max_image_bytes_label": "社群头像/横幅大小上限（字节）",
-                "max_image_bytes_help": "设置社群头像和横幅的上传大小上限，单位为字节。留空或设为 0 则使用默认值 5242880（5 MB）。"
+                "max_image_bytes_help": "设置社群头像和横幅的上传大小上限，单位为字节。留空或设为 0 则使用默认值 5242880（5 MB）。",
+                "global_search_label": "",
+                "global_search_help": ""
             },
             "permissions": {
                 "create_groups": "创建社群",

@@ -70,8 +70,20 @@
                 "md_code": "Встроенный код",
                 "loading_preview": ""
             },
+            "seo": {
+                "index_description": "",
+                "group_description": ""
+            },
+            "search": {
+                "tab": "",
+                "groups_heading": "",
+                "threads_heading": "",
+                "in_group": "",
+                "all_groups": ""
+            },
             "discussions": {
                 "title": "Темы",
+                "heading_placeholder": "",
                 "search_placeholder": "Поиск сообщений…",
                 "sort_label": "",
                 "sort_latest": "",
@@ -320,7 +332,9 @@
         "admin": {
             "settings": {
                 "max_image_bytes_label": "Максимальный размер баннера группы (в байтах)",
-                "max_image_bytes_help": "Ограничение размера загружаемых аватаров и баннеров групп в байтах. Оставьте поле пустым или укажите 0, чтобы использовать значение по умолчанию — 5242880 (5 МБ)."
+                "max_image_bytes_help": "Ограничение размера загружаемых аватаров и баннеров групп в байтах. Оставьте поле пустым или укажите 0, чтобы использовать значение по умолчанию — 5242880 (5 МБ).",
+                "global_search_label": "",
+                "global_search_help": ""
             },
             "permissions": {
                 "create_groups": "Создавать социальные группы",

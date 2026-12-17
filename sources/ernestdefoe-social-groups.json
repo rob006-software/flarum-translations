@@ -68,8 +68,20 @@
                 "md_code": "Inline code",
                 "loading_preview": "Loading preview…"
             },
+            "seo": {
+                "index_description": "Find a group to join, or start your own.",
+                "group_description": "{name}, a group on this forum."
+            },
+            "search": {
+                "tab": "Groups",
+                "groups_heading": "Groups",
+                "threads_heading": "Group posts",
+                "in_group": "in {group}",
+                "all_groups": "Search all groups for \"{query}\""
+            },
             "discussions": {
                 "title": "Discussions",
+                "heading_placeholder": "Title (optional)",
                 "search_placeholder": "Search posts…",
                 "sort_label": "Order posts by",
                 "sort_latest": "Latest reply",
@@ -296,7 +308,9 @@
         "admin": {
             "settings": {
                 "max_image_bytes_label": "Maximum group image/banner size (bytes)",
-                "max_image_bytes_help": "Upload size limit for group avatars and banners, in bytes. Leave blank or 0 to use the default of 5242880 (5 MB)."
+                "max_image_bytes_help": "Upload size limit for group avatars and banners, in bytes. Leave blank or 0 to use the default of 5242880 (5 MB).",
+                "global_search_label": "Include groups in the forum search",
+                "global_search_help": "Adds a Groups tab to the search, with group names and the titles and posts of group threads. People only find groups they can see; a private group's content never shows to non-members."
             },
             "permissions": {
                 "create_groups": "Create social groups",

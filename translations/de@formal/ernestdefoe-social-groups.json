@@ -70,8 +70,20 @@
                 "md_code": "",
                 "loading_preview": ""
             },
+            "seo": {
+                "index_description": "",
+                "group_description": ""
+            },
+            "search": {
+                "tab": "",
+                "groups_heading": "",
+                "threads_heading": "",
+                "in_group": "",
+                "all_groups": ""
+            },
             "discussions": {
                 "title": "Diskussionen",
+                "heading_placeholder": "",
                 "search_placeholder": "",
                 "sort_label": "",
                 "sort_latest": "",
@@ -309,7 +321,9 @@
         "admin": {
             "settings": {
                 "max_image_bytes_label": "",
-                "max_image_bytes_help": ""
+                "max_image_bytes_help": "",
+                "global_search_label": "",
+                "global_search_help": ""
             },
             "permissions": {
                 "create_groups": "Soziale Gruppen erstellen",

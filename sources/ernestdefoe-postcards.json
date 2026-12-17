@@ -74,7 +74,13 @@
                 "foot_replies": "Show the reply count",
                 "foot_views": "Show the view count",
                 "foot_views_help": "Postcards counts views itself. If FoF Discussion Views or michaelbelgium's Discussion Views is enabled, cards show its count instead, and Postcards' counter stops.",
-                "foot_last": "Show who replied last"
+                "foot_last": "Show who replied last",
+                "play_badge": "Show a play button on video covers",
+                "play_badge_help": "Off hides the button. The cover still shows the video's picture and opens the discussion.",
+                "hover_lift": "Lift cards under the pointer",
+                "hover_lift_help": "Off keeps cards in place on hover; their shadow still changes.",
+                "link_previews": "Use link preview images as covers",
+                "link_previews_help": "Needs datlechin's Link Preview. A discussion whose first post has no picture or video shows the preview image of the first page it links to, fetched through Link Preview (its block and allow lists apply). Members who hide link previews see the usual cover. Turning this on rebuilds the covers once."
             },
             "covers": {
                 "default_heading": "Default cover",
