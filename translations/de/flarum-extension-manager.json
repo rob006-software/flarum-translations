@@ -325,7 +325,7 @@
                 },
                 "banner": {
                     "title": "{count, plural, one {# Paket hat} other {# Pakete haben}} eine neuere Version",
-                    "details": "",
+                    "details": "Das bedeutet jedoch nicht immer, dass du es installieren kannst – was sich sonst noch ändern muss und ob etwas die Installation verhindert, wird bei deiner Installationsanfrage geklärt.{checked, select, yes { Zuletzt geprüft {when}.} other {}}{uncheckable, plural, =0 {} one { # Paket konnte überhaupt nicht geprüft werden.} other { # Pakete konnten überhaupt nicht geprüft werden.}}",
                     "more": "und {count} weitere",
                     "open": "Näher ansehen",
                     "dismiss": "Nicht jetzt"
@@ -335,23 +335,23 @@
                     "running": "Dieses Forum verwendet Flarum {version}.",
                     "current": "Keine neuere Flarum-Version seit der letzten Überprüfung veröffentlicht.",
                     "update_to": "Flarum auf {version} aktualisieren",
-                    "confirm": "",
-                    "preflight": "",
-                    "failed": "",
-                    "blocked": "",
+                    "confirm": "Flarum von {from} auf {to} aktualisieren?{count, plural, =0 {} one { # unten aufgeführte Erweiterung wird dabei aktualisiert, da ihre aktuelle Version das neue Flarum nicht unterstützt.} other { # unten aufgeführten Erweiterungen werden dabei aktualisiert, da ihre aktuellen Versionen das neue Flarum nicht unterstützen.}} Sollte die Website danach nicht funktionieren, wird alles wieder zurückgesetzt.",
+                    "preflight": "Es wird geprüft, welche deiner Erweiterungen mit Flarum {version} kompatibel sind…",
+                    "failed": "Der Extension Manager konnte nicht ermitteln, was ein Upgrade von Flarum mit sich bringen würde. Es hat sich nichts geändert.",
+                    "blocked": "{count, plural, one {# Erweiterung hat} other {# Erweiterungen haben}} keine Version, die mit Flarum {version} kompatibel ist, sodass das Upgrade abgelehnt würde. Diese sind unten aufgeführt.",
                     "clear": "Für jede installierte Erweiterung gibt es eine Version, die mit Flarum {version} kompatibel ist.",
-                    "updating_too": "",
+                    "updating_too": "{count, plural, one {# Erweiterung} other {# Erweiterungen}} werden gleichzeitig aktualisiert, da ihre aktuelle Version das neue Flarum nicht unterstützt.",
                     "checking": "{count, plural, one {# weitere Erweiterung} other {# weitere Erweiterungen}} werden geprüft…",
-                    "overrides": "",
-                    "row_overrides": "",
-                    "row_blocked": "",
-                    "row_updating": "",
-                    "row_unknown": "",
+                    "overrides": "{count, plural, one {Diese Erweiterung ersetzt einen Teil von Flarum selbst, daher reicht es nicht aus, zu sagen, dass sie Flarum {version} unterstützt: Ihre Version ist auf die Flarum-Version eingefroren, für die sie geschrieben wurde.} other {Diese Erweiterungen ersetzen Teile von Flarum selbst, daher reicht es nicht aus, zu sagen, dass sie Flarum {version} unterstützen: Ihre Versionen sind auf die Flarum-Version eingefroren, für die sie geschrieben wurden.}} Sollte die Aktualisierung die Website lahmlegen, wird die ursprüngliche Version wiederhergestellt. Wende dich zunächst an {count, plural, one {den Autor} other {die Autoren}} oder entferne {count, plural, one {es} other {sie}} für die Aktualisierung; eine Deaktivierung reicht nicht aus, da Composer die Kopie weiterhin lädt.",
+                    "row_overrides": "ersetzt {classes}",
+                    "row_blocked": "keine Version für dieses Flarum — benötigt {requires}",
+                    "row_updating": "wird auf {version} aktualisieren",
+                    "row_unknown": "konnte nicht geprüft werden",
                     "nightly": {
-                        "title": "",
-                        "help": "",
-                        "button": "",
-                        "confirm": ""
+                        "title": "Nightly build.",
+                        "help": "Um zu testen, wie die nächste Version aussehen wird: Flarum und die darin enthaltenen Erweiterungen werden gemeinsam in den Entwicklungszweig verschoben. Nicht für ein Live-Forum geeignet.",
+                        "button": "Nightly Build ausprobieren",
+                        "confirm": "Flarum und die darin enthaltenen Erweiterungen in den nächtlichen Entwicklungs-Build verschieben? Die Datenbankänderungen werden protokolliert, und mit „Aktualisierung rückgängig machen“ wird das Forum auf die aktuelle Version zurückgesetzt."
                     }
                 }
             },
@@ -366,7 +366,7 @@
                 "save": "Speichern"
             },
             "page": {
-                "load_failed": "",
+                "load_failed": "Der Extension Manager konnte nicht geladen werden. Seine API hat nicht geantwortet – überprüfe die Browserkonsole und das Fehlerprotokoll deines Forums, um festzustellen, was schiefgelaufen ist.",
                 "load_timeout": "",
                 "try_again": "Erneut versuchen"
             },
