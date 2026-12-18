@@ -7,25 +7,25 @@
             "rules": {
                 "heading": "",
                 "intro": "",
-                "empty": "",
+                "empty": "Noch keine Limits.",
                 "add_button": "",
-                "tag_label": "",
-                "tag_placeholder": "",
+                "tag_label": "Tag",
+                "tag_placeholder": "Tag auswählen",
                 "include_children": "",
-                "max_label": "",
+                "max_label": "Diskussionen",
                 "period_label": "",
-                "unit_hours": "",
-                "unit_days": "",
+                "unit_hours": "Stunden",
+                "unit_days": "Tage",
                 "groups_heading": "",
                 "groups_help": "",
-                "group_placeholder": "",
-                "no_limit": "",
-                "add_group_button": "",
-                "remove_button": "",
-                "save_button": "",
-                "delete_button": "",
+                "group_placeholder": "Gruppe auswählen",
+                "no_limit": "Ohne Limit",
+                "add_group_button": "Gruppe hinzufügen",
+                "remove_button": "Entfernen",
+                "save_button": "Speichern",
+                "delete_button": "Limit löschen",
                 "delete_confirmation": "",
-                "saved": "",
+                "saved": "Gespeichert.",
                 "kiosk_note": ""
             }
         },
@@ -35,12 +35,12 @@
             "use_credit": "",
             "busy": "",
             "invalid_group_limits": "",
-            "unknown_group": ""
+            "unknown_group": "Es gibt keine Gruppe mit der ID {id}."
         },
         "lib": {
-            "in_minutes": "",
-            "in_hours": "",
-            "in_days": ""
+            "in_minutes": "{count, plural, one {in # Minute} other {in # Minuten}}",
+            "in_hours": "{count, plural, one {in # Stunde} other {in # Stunden}}",
+            "in_days": "{count, plural, one {in # Tag} other {in # Tagen}}"
         },
         "forum": {
             "composer": {
