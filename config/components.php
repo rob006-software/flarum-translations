@@ -951,6 +951,9 @@ return [
 	'fof-photoswipe' => [
 		'tag' => 'https://raw.githubusercontent.com/FriendsOfFlarum/photoswipe/v2.0.2/resources/locale/en.yml',
 	],
+	'fof-pinned-posts' => [
+		'tag' => 'https://raw.githubusercontent.com/FriendsOfFlarum/pinned-posts/1.0.2/resources/locale/en.yml',
+	],
 	'fof-polls' => [
 		'tag' => 'https://raw.githubusercontent.com/FriendsOfFlarum/polls/3.1.0/resources/locale/en.yml',
 	],
