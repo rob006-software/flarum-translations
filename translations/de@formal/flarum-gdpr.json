@@ -187,8 +187,8 @@
                 "requested_at": "Angefordert: {date}",
                 "confirmed_at": "Bestätigt: {date}",
                 "eligible_at": "Für die automatische Verarbeitung geeignet: {date}",
-                "kept_anonymization": "",
-                "kept_deletion": "",
+                "kept_anonymization": "{username} wollte den Nutzer anonymisieren, was jedoch fehlgeschlagen ist. Bei der automatischen Verarbeitung wird diese Methode erneut angewendet.",
+                "kept_deletion": "{username} wollte den Nutzer löschen, was jedoch fehlgeschlagen ist. Bei der automatischen Verarbeitung wird diese Methode erneut angewendet.",
                 "auto_processing_failed": "Die automatische Verarbeitung ist trotz wiederholter Versuche fehlgeschlagen und erfordert nun einen manuellen Eingriff."
             },
             "request_erasure": {
