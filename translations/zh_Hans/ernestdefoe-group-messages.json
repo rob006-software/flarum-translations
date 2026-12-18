@@ -14,11 +14,11 @@
             },
             "dialog": {
                 "participants": "{count} 位成员",
-                "participant_count": "{count, plural, other {# 人}}",
                 "group_fallback_title": "群聊",
                 "unread_count_text": "",
                 "seen_by": "{names} 已读",
-                "seen_by_count": "{count} 人已读"
+                "seen_by_count": "{count} 人已读",
+                "participant_count": "{count, plural, other {# 人}}"
             },
             "reactions": {
                 "add_label": "添加表情"

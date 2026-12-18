@@ -12,7 +12,7 @@
             },
             "palette": {
                 "heading": "Color every tag",
-                "intro": "Pick a starting color and a scheme. Nothing is saved until you press Apply, and Apply can be undone.",
+                "intro": "Pick a starting color and a scheme. Colors are saved only when you press Apply, and Apply can be undone. The padlock beside a tag locks or unlocks it at once: a locked tag keeps its colors.",
                 "base_label": "Start from",
                 "base_primary": "Forum primary color ({hex})",
                 "base_secondary": "Forum secondary color ({hex})",
@@ -40,7 +40,8 @@
                 "light": "Light",
                 "dark": "Dark",
                 "none": "none",
-                "locked": "Locked",
+                "lock": "Lock {name}: Color every tag keeps its colors",
+                "unlock": "Unlock {name}: Color every tag may recolor it",
                 "readable": "Readable (4.5:1 or more)",
                 "hard_to_read": "Hard to read (under 4.5:1)",
                 "summary": "{changed, plural, one {# tag changes} other {# tags change}}, {locked} locked.",

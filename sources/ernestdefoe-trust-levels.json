@@ -26,7 +26,10 @@
             "silenced": "Your account is on hold while a moderator looks at a reported post. You can't send messages until then.",
             "group_reserved": "A level can't use the Admin, Guest, Member or Mod group. Pick or create a group of its own.",
             "group_twice": "Each level needs its own group.",
-            "group_ladder": "That group is one of Ladder's ranks. Ladder moves members in and out of it, so a level can't use it too."
+            "group_ladder": "That group is one of Ladder's ranks. Ladder moves members in and out of it, so a level can't use it too.",
+            "watch": {
+                "profile_links": "{level} members can't put links in their profile yet. Remove it, or add it once you reach {unlocked}."
+            }
         },
         "email": {
             "reached": {
@@ -52,7 +55,8 @@
                 "dropped": "You're now {level}",
                 "dropped_quiet": "You haven't been around as much lately. Take part again to get it back.",
                 "dropped_flags": "Some of your posts were reported and a moderator agreed.",
-                "dropped_other": "A moderator changed your trust level."
+                "dropped_other": "A moderator changed your trust level.",
+                "dropped_review": "A moderator will look over your account before it moves up."
             },
             "silenced": {
                 "title": "Your account is on hold.",
@@ -128,6 +132,13 @@
                 "reason_quiet": " (less active lately)",
                 "reason_flags": " (reported posts)",
                 "reason_staff": " (set by staff)",
+                "reason_review": " (account under review)",
+                "reason_spam": " (rated likely spam)",
+                "reason_ham": " (rated a real person)",
+                "reason_unsure": " (no clear rating)",
+                "review": "Reviewed on reaching links{reason}",
+                "edit_held": "An edit that added a link went back for approval",
+                "silenced_review": "Put on hold while a moderator reviews the account",
                 "silenced": "Put on hold after a post was reported",
                 "unsilenced": "Hold lifted",
                 "locked": "Level locked",
@@ -200,7 +211,9 @@
                     "unsilenced": "Hold lifted",
                     "locked": "Locked",
                     "unlocked": "Unlocked",
-                    "gatehouse": "Back to Gatehouse"
+                    "gatehouse": "Back to Gatehouse",
+                    "edit_held": "Edit held",
+                    "review": "Review on reaching links"
                 }
             },
             "missing": {
@@ -290,6 +303,24 @@
                     "sfs_help": "Accounts from the last 30 days are looked up again each day, by email and sign-up address (sent the way FoF Anti Spam sends them). Other forums often report a spammer days after they signed up here.",
                     "sfs_confidence": "Clear at StopForumSpam confidence (%)",
                     "sfs_confidence_help": "Higher than the sign-up check on purpose: this removes an account that already exists. A blacklisted email counts as 100."
+                },
+                "watch": {
+                    "title": "Late-link watch",
+                    "intro": "Spam accounts often post something harmless, wait, and add links later. Members below the level you pick here are watched: an edit that adds a link goes back for approval, and their profile can't carry links. Reaching that level can get one AI review of what they wrote. Admins, moderators and exempt groups are never watched.",
+                    "below": "Watch members below",
+                    "below_help": "Member by default, so New and Basic members are watched. Pick the first level you trust with links.",
+                    "edits": "Send edits that add a link back for approval",
+                    "edits_help": "An approved post edited to add a link it didn't have (another site or an email address) is hidden again until a moderator approves it, like a new member's first posts. The member sees it as Awaiting approval. Links to this forum don't count.",
+                    "needs_approval": "Needs the Approval extension. Without it, edits aren't checked.",
+                    "profiles": "Refuse links in profiles",
+                    "profiles_help": "The bio (FoF User Bio), the nickname and profile fields (FoF Masquerade; a website field is refused outright) can't carry a link or an address like example.com. The member is told why. Staff editing someone's profile aren't checked.",
+                    "review": "Review the account with AI when it reaches {level}",
+                    "review_help": "One call rates their last 10 posts together, so filler written to earn trust shows up. Uses AI Helper's spam check: its model, its key, and only the posts' text. Runs once per account.",
+                    "review_needs_ai": "Needs AI Helper 0.18 or later with its spam check on and a key. Until then, nobody is reviewed.",
+                    "review_confidence": "Act on a spam rating from (%)",
+                    "review_confidence_help": "Lower ratings are only logged. A rating this sure flags their newest post for a moderator, as AI Helper's account.",
+                    "review_hold": "Keep them at their level, on hold",
+                    "review_hold_help": "With a spam rating, the promotion is undone and the account is put on hold (they can read, not post) until a moderator lifts it from their Trust level page. Turn this off to only flag while you see how the ratings look. Nothing is ever deleted."
                 }
             },
             "integrations": {

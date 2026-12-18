@@ -26,7 +26,10 @@
             "silenced": "Ваш обліковий запис тимчасово обмежено, поки модератор розглядає скаргу на допис. До того часу ви не можете надсилати повідомлення.",
             "group_reserved": "Для рівня не можна використовувати групи Admin, Guest, Member або Mod. Виберіть або створіть окрему групу.",
             "group_twice": "Кожному рівню потрібна окрема група.",
-            "group_ladder": "Ця група належить одному з рангів Ladder. Ladder додає учасників до неї та вилучає їх, тож рівень довіри не може її використовувати."
+            "group_ladder": "Ця група належить одному з рангів Ladder. Ladder додає учасників до неї та вилучає їх, тож рівень довіри не може її використовувати.",
+            "watch": {
+                "profile_links": ""
+            }
         },
         "email": {
             "reached": {
@@ -52,7 +55,8 @@
                 "dropped": "Ваш поточний рівень — «{level}»",
                 "dropped_quiet": "Останнім часом ви були менш активні. Долучайтеся знову, щоб повернути рівень.",
                 "dropped_flags": "На деякі ваші дописи надійшли скарги, і модератор їх підтвердив.",
-                "dropped_other": "Модератор змінив ваш рівень довіри."
+                "dropped_other": "Модератор змінив ваш рівень довіри.",
+                "dropped_review": ""
             },
             "silenced": {
                 "title": "Ваш обліковий запис тимчасово обмежено.",
@@ -128,6 +132,13 @@
                 "reason_quiet": " (менше активності останнім часом)",
                 "reason_flags": " (скарги на дописи)",
                 "reason_staff": " (установила команда форуму)",
+                "reason_review": "",
+                "reason_spam": "",
+                "reason_ham": "",
+                "reason_unsure": "",
+                "review": "",
+                "edit_held": "",
+                "silenced_review": "",
                 "silenced": "Накладено обмеження після скарги на допис",
                 "unsilenced": "Обмеження знято",
                 "locked": "Рівень зафіксовано",
@@ -200,7 +211,9 @@
                     "unsilenced": "Обмеження знято",
                     "locked": "Зафіксовано",
                     "unlocked": "Розблоковано",
-                    "gatehouse": "Повернуто до Gatehouse"
+                    "gatehouse": "Повернуто до Gatehouse",
+                    "edit_held": "",
+                    "review": ""
                 }
             },
             "missing": {
@@ -290,6 +303,24 @@
                     "sfs_help": "",
                     "sfs_confidence": "",
                     "sfs_confidence_help": ""
+                },
+                "watch": {
+                    "title": "",
+                    "intro": "",
+                    "below": "",
+                    "below_help": "",
+                    "edits": "",
+                    "edits_help": "",
+                    "needs_approval": "",
+                    "profiles": "",
+                    "profiles_help": "",
+                    "review": "",
+                    "review_help": "",
+                    "review_needs_ai": "",
+                    "review_confidence": "",
+                    "review_confidence_help": "",
+                    "review_hold": "",
+                    "review_hold_help": ""
                 }
             },
             "integrations": {

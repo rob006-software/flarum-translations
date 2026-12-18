@@ -14,11 +14,11 @@
             },
             "dialog": {
                 "participants": "Учасники ({count})",
-                "participant_count": "{count, plural, one {# учасник} few {# учасники} many {# учасників} other {# учасника}}",
                 "group_fallback_title": "Групове повідомлення",
                 "unread_count_text": "Непрочитаних: {count}",
                 "seen_by": "Переглянули: {names}",
-                "seen_by_count": "Переглянули: {count}"
+                "seen_by_count": "Переглянули: {count}",
+                "participant_count": "{count, plural, one {# учасник} few {# учасники} many {# учасників} other {# учасника}}"
             },
             "reactions": {
                 "add_label": "Додати реакцію"

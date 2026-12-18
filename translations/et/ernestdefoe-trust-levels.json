@@ -26,7 +26,10 @@
             "silenced": "",
             "group_reserved": "",
             "group_twice": "",
-            "group_ladder": ""
+            "group_ladder": "",
+            "watch": {
+                "profile_links": ""
+            }
         },
         "email": {
             "reached": {
@@ -52,7 +55,8 @@
                 "dropped": "",
                 "dropped_quiet": "",
                 "dropped_flags": "",
-                "dropped_other": ""
+                "dropped_other": "",
+                "dropped_review": ""
             },
             "silenced": {
                 "title": "",
@@ -128,6 +132,13 @@
                 "reason_quiet": "",
                 "reason_flags": "",
                 "reason_staff": "",
+                "reason_review": "",
+                "reason_spam": "",
+                "reason_ham": "",
+                "reason_unsure": "",
+                "review": "",
+                "edit_held": "",
+                "silenced_review": "",
                 "silenced": "",
                 "unsilenced": "",
                 "locked": "",
@@ -200,7 +211,9 @@
                     "unsilenced": "",
                     "locked": "",
                     "unlocked": "",
-                    "gatehouse": ""
+                    "gatehouse": "",
+                    "edit_held": "",
+                    "review": ""
                 }
             },
             "missing": {
@@ -290,6 +303,24 @@
                     "sfs_help": "",
                     "sfs_confidence": "",
                     "sfs_confidence_help": ""
+                },
+                "watch": {
+                    "title": "",
+                    "intro": "",
+                    "below": "",
+                    "below_help": "",
+                    "edits": "",
+                    "edits_help": "",
+                    "needs_approval": "",
+                    "profiles": "",
+                    "profiles_help": "",
+                    "review": "",
+                    "review_help": "",
+                    "review_needs_ai": "",
+                    "review_confidence": "",
+                    "review_confidence_help": "",
+                    "review_hold": "",
+                    "review_hold_help": ""
                 }
             },
             "integrations": {

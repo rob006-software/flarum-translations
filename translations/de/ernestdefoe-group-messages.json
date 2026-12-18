@@ -14,11 +14,11 @@
             },
             "dialog": {
                 "participants": "{count} Teilnehmer",
-                "participant_count": "{count, plural, one {# Person} other {# Personen}}",
                 "group_fallback_title": "Gruppennachricht",
                 "unread_count_text": "{count} ungelesen",
                 "seen_by": "Gesehen von {names}",
-                "seen_by_count": "Gesehen von {count}"
+                "seen_by_count": "Gesehen von {count}",
+                "participant_count": "{count, plural, one {# Person} other {# Personen}}"
             },
             "reactions": {
                 "add_label": "Reaktion hinzufügen"
