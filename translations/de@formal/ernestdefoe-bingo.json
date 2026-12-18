@@ -7,7 +7,7 @@
                 "allow_indexing_help": ""
             },
             "permissions": {
-                "view": "",
+                "view": "Bingospiele ansehen",
                 "play": "Bingo spielen",
                 "create": "Bingo-Spiele organisieren",
                 "moderate": ""
@@ -25,21 +25,21 @@
                 "title": "Bingo",
                 "lead": "",
                 "create": "Neues Spiel",
-                "load_error": "",
+                "load_error": "Bingo konnte nicht geladen werden. Bitte versuche es erneut.",
                 "empty": "",
-                "live": "",
-                "upcoming": "",
-                "past": "",
-                "more": "",
+                "live": "Jetzt live",
+                "upcoming": "Anstehend",
+                "past": "Abgeschlossen",
+                "more": "Mehr anzeigen",
                 "board": "Gewinner",
                 "board_medal": "{place} ×{count}",
                 "mine": "",
-                "mine_bingo": ""
+                "mine_bingo": "Du hast ein Bingo!"
             },
             "status": {
-                "upcoming": "",
-                "live": "",
-                "finished": ""
+                "upcoming": "Anstehend",
+                "live": "Live",
+                "finished": "Abgeschlossen"
             },
             "clock": {
                 "starts_in": "Beginnt in {time}",
@@ -59,73 +59,73 @@
             },
             "manage": {
                 "edit": "Bearbeiten",
-                "start": "",
-                "end": "",
+                "start": "Jetzt beginnen",
+                "end": "Jetzt aufhören",
                 "end_confirm": "",
-                "delete": "",
+                "delete": "Löschen",
                 "delete_confirm": ""
             },
             "join": {
-                "title": "",
+                "title": "Erhalte deine Karte",
                 "help": "",
-                "button": "",
-                "log_in": "",
+                "button": "Erhalte meine Karte",
+                "log_in": "Anmelden, um zu spielen",
                 "watch_only": "",
-                "over": "",
+                "over": "Das Spiel ist vorbei.",
                 "hosting_title": "",
                 "hosting": ""
             },
             "card": {
-                "label": "",
-                "free": "",
-                "bingo": "",
+                "label": "Deine Bingokarte",
+                "free": "Kostenlos",
+                "bingo": "Bingo!",
                 "call_it": "",
                 "refused": "",
                 "one_away": "",
                 "away": "",
                 "waiting": "",
-                "won": "",
+                "won": "Du wurdest {place}! 🎉",
                 "won_unplaced": "",
                 "not_started": "",
-                "over": "",
-                "open_page": ""
+                "over": "Das Spiel ist vorbei.",
+                "open_page": "Spielseite öffnen"
             },
             "place": {
-                "1": "",
-                "2": "",
-                "3": ""
+                "1": "1. Platz",
+                "2": "2. Platz",
+                "3": "3. Platz"
             },
             "line": {
-                "row": "",
-                "column": "",
-                "diagonal": ""
+                "row": "Zeile {n}",
+                "column": "die Spalte {letter}",
+                "diagonal": "eine Diagonale"
             },
             "calls": {
                 "title": "",
                 "none": "",
                 "called": "",
                 "show_line": "",
-                "pending": "",
-                "accepted": "",
-                "rejected": "",
+                "pending": "Warte auf den Spielleiter",
+                "accepted": "Zählt",
+                "rejected": "Abgewiesen",
                 "disputed": "",
-                "accept": "",
-                "reject": "",
-                "reject_title": "",
+                "accept": "Annehmen",
+                "reject": "Ablehnen",
+                "reject_title": "Dieses Bingo ablehnen",
                 "reject_help": "",
-                "uphold": "",
-                "dispute": "",
-                "dispute_title": "",
+                "uphold": "Behalten",
+                "dispute": "Anfechten",
+                "dispute_title": "Dieses Bingo anfechten",
                 "dispute_help": ""
             },
             "reason": {
-                "send": ""
+                "send": "Absenden"
             },
             "leaders": {
                 "title": "",
-                "one_away": "",
-                "away_one": "",
-                "away": ""
+                "one_away": "{count} Spieler sind einen davor!",
+                "away_one": "Einen davor",
+                "away": "{count} übrig"
             },
             "squares": {
                 "title": "",
