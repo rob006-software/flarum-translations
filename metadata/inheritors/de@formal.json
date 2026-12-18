@@ -16494,6 +16494,7 @@
                     "content": "28c1aee95a58acc9a5ad7bdba480fd2e 0383799557336a70e1bfe8ec1ce70847"
                 },
                 "page": {
+                    "load_failed": "852913ac1b39fa18cc6c9d6ada4390b5 852913ac1b39fa18cc6c9d6ada4390b5",
                     "try_again": "b1679143a137e2252d060a4d5f47cb98 b1679143a137e2252d060a4d5f47cb98"
                 },
                 "release_notes": {
@@ -16691,6 +16692,7 @@
                         "minutes": "20bfb820c0f421a21848af3c62887aa0 20bfb820c0f421a21848af3c62887aa0"
                     },
                     "banner": {
+                        "details": "ddea3004b6705362c008befef514d13a ddea3004b6705362c008befef514d13a",
                         "dismiss": "9fa773029c0537dd841eae8e80c46ad9 9fa773029c0537dd841eae8e80c46ad9",
                         "more": "abe8e96341ca38e3674381e0940bac22 abe8e96341ca38e3674381e0940bac22",
                         "open": "59bce1be047169a49c29a3fd937b638e 59bce1be047169a49c29a3fd937b638e",
@@ -16702,12 +16704,28 @@
                     "check_overdue": "b038127df25264cba16a2f8eba989572 b038127df25264cba16a2f8eba989572",
                     "checking": "1a6ff061731ee3b2c442a9257b30a911 1a6ff061731ee3b2c442a9257b30a911",
                     "core": {
+                        "blocked": "02cc62a50365550566873913fb4966b3 02cc62a50365550566873913fb4966b3",
                         "checking": "8317d018bcb3185dc7a85632fdf6955f 8317d018bcb3185dc7a85632fdf6955f",
                         "clear": "7a7969896688374f9f27999233e7ad62 7a7969896688374f9f27999233e7ad62",
+                        "confirm": "3daba76bf41701dce546ea513ff5b30f 3daba76bf41701dce546ea513ff5b30f",
                         "current": "cded0e726633807391085016be8a7b04 cded0e726633807391085016be8a7b04",
+                        "failed": "c6716d15a470f7cb88d3db25f62ddbad c6716d15a470f7cb88d3db25f62ddbad",
                         "loading": "ea1697e95039cbf61af03f24e2073cef ea1697e95039cbf61af03f24e2073cef",
+                        "nightly": {
+                            "button": "9a0da0950323762c1ab42d73c15ea784 9a0da0950323762c1ab42d73c15ea784",
+                            "confirm": "0025ac55e1e6dd5ed2dbe89fe211aaac 0025ac55e1e6dd5ed2dbe89fe211aaac",
+                            "help": "72ae26a1ee0db1bc9d1ff74a3ead197f 72ae26a1ee0db1bc9d1ff74a3ead197f",
+                            "title": "4d191e1556ad74bd7d6347d35a3def96 4d191e1556ad74bd7d6347d35a3def96"
+                        },
+                        "overrides": "ec147b12a4d87c6a2511d26baa9d2ba6 ec147b12a4d87c6a2511d26baa9d2ba6",
+                        "preflight": "0618a847d5701fe8438a5b4377005017 0618a847d5701fe8438a5b4377005017",
+                        "row_blocked": "a36444d27fdf0c15521891675d161d46 a36444d27fdf0c15521891675d161d46",
+                        "row_overrides": "4083c9be64b26aa74b4a73ec8a0583e2 4083c9be64b26aa74b4a73ec8a0583e2",
+                        "row_unknown": "0d4ee1f573c702cb314e04a590b7b165 0d4ee1f573c702cb314e04a590b7b165",
+                        "row_updating": "47c154d220cd6401f5632a48bd453170 47c154d220cd6401f5632a48bd453170",
                         "running": "237902e5c8be2be69bf2e4852505db0f 237902e5c8be2be69bf2e4852505db0f",
-                        "update_to": "930809dacab47bfc1ed522b6c3cf7be5 930809dacab47bfc1ed522b6c3cf7be5"
+                        "update_to": "930809dacab47bfc1ed522b6c3cf7be5 930809dacab47bfc1ed522b6c3cf7be5",
+                        "updating_too": "3ecfd5c5b6928410448ede78beb9f054 3ecfd5c5b6928410448ede78beb9f054"
                     },
                     "core_newer": "91bce3ea4e42137462308583c7128b78 91bce3ea4e42137462308583c7128b78",
                     "flarum": "f5a5b8270ff3087a967e817a6db87c90 f5a5b8270ff3087a967e817a6db87c90",
