@@ -483,7 +483,7 @@ return [
 		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/phrasebook/1.1.3/locale/en.yml',
 	],
 	'ernestdefoe-pigeonhole' => [
-		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/pigeonhole/v1.1.5/locale/en.yml',
+		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/pigeonhole/v1.2.0/locale/en.yml',
 	],
 	'ernestdefoe-postcards' => [
 		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/postcards/1.2.0/locale/en.yml',
