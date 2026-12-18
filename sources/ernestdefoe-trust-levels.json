@@ -175,6 +175,20 @@
                 "never_run": "Not checked yet.",
                 "run_now": "Run now",
                 "busy": "A check is already running. Its results will show here when it finishes.",
+                "waiting_title": "Waiting for approval",
+                "waiting_empty": "Nobody is waiting.",
+                "waiting_since": "{count, plural, one {# post} other {# posts}}, oldest {time}",
+                "cleared_title": "Cleared automatically",
+                "cleared_empty": "Nobody yet.",
+                "cleared_reason": {
+                    "held": "waited for approval too long",
+                    "sfs": "listed by StopForumSpam"
+                },
+                "cleared_status": {
+                    "clearing": "Clearing",
+                    "cleared": "Cleared",
+                    "failed": "Failed"
+                },
                 "reason": {
                     "placed": "placed from earlier activity",
                     "quiet": "less active",
@@ -265,7 +279,18 @@
                 "gatehouse_days": "Send back to Gatehouse within (days)",
                 "gatehouse_days_help": "A member put on hold this soon after joining goes back to Gatehouse's queue and is signed out. 0 turns it off.",
                 "drop_flags": "Upheld reports that drop a level",
-                "drop_flags_help": "When a moderator removes this many of a member's reported posts within 6 months, they drop one level. 0 turns it off."
+                "drop_flags_help": "When a moderator removes this many of a member's reported posts within 6 months, they drop one level. 0 turns it off.",
+                "sweep": {
+                    "title": "Clear out spam accounts",
+                    "intro": "Once a day, New members who have never had a post approved can be cleared with FoF Anti Spam's Mark as spammer, doing what its Spammer actions are set to (set them to delete the account, posts and discussions). Admins, moderators, exempt groups and anyone whose held post AI Helper rated as a real person are never cleared. Each account is logged on the dashboard before it is cleared. To see who would go without changing anything, run php flarum trust-levels:sweep --dry-run.",
+                    "needs_antispam": "Clearing needs FoF Anti Spam. Without it, nothing is cleared.",
+                    "held_days": "Clear accounts whose posts waited for approval (days)",
+                    "held_days_help": "A New member whose held posts are still waiting this many days later, with none of them approved, is cleared. Review the approval queue more often than this. 0 turns it off.",
+                    "sfs": "Recheck new accounts with StopForumSpam",
+                    "sfs_help": "Accounts from the last 30 days are looked up again each day, by email and sign-up address (sent the way FoF Anti Spam sends them). Other forums often report a spammer days after they signed up here.",
+                    "sfs_confidence": "Clear at StopForumSpam confidence (%)",
+                    "sfs_confidence_help": "Higher than the sign-up check on purpose: this removes an account that already exists. A blacklisted email counts as 100."
+                }
             },
             "integrations": {
                 "on": "on",

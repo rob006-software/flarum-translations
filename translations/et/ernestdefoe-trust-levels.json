@@ -175,6 +175,20 @@
                 "never_run": "",
                 "run_now": "",
                 "busy": "",
+                "waiting_title": "",
+                "waiting_empty": "",
+                "waiting_since": "",
+                "cleared_title": "",
+                "cleared_empty": "",
+                "cleared_reason": {
+                    "held": "",
+                    "sfs": ""
+                },
+                "cleared_status": {
+                    "clearing": "",
+                    "cleared": "",
+                    "failed": ""
+                },
                 "reason": {
                     "placed": "",
                     "quiet": "",
@@ -265,7 +279,18 @@
                 "gatehouse_days": "",
                 "gatehouse_days_help": "",
                 "drop_flags": "",
-                "drop_flags_help": ""
+                "drop_flags_help": "",
+                "sweep": {
+                    "title": "",
+                    "intro": "",
+                    "needs_antispam": "",
+                    "held_days": "",
+                    "held_days_help": "",
+                    "sfs": "",
+                    "sfs_help": "",
+                    "sfs_confidence": "",
+                    "sfs_confidence_help": ""
+                }
             },
             "integrations": {
                 "on": "",

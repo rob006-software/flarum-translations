@@ -14,6 +14,9 @@
                 "signup_help": "Require captcha when creating an account",
                 "signin": "Show on sign in",
                 "signin_help": "Require captcha when logging in",
+                "signup_invisible": "Invisible captcha on sign up",
+                "signin_invisible": "Invisible captcha on sign in",
+                "invisible_help": "No checkbox: the check runs when the form is submitted, and only suspicious visitors see a challenge. Yandex shows a small data-processing notice in the corner of the page instead",
                 "create_here": "Create a captcha {link} to get your keys",
                 "here": "here"
             }
@@ -21,7 +24,8 @@
         "forum": {
             "validation": {
                 "captcha_required": "Please verify that you are not a robot",
-                "captcha_invalid": "Please verify that you are not a robot"
+                "captcha_invalid": "Please verify that you are not a robot",
+                "captcha_failed": "The captcha could not be loaded. Please check your connection and try again"
             }
         }
     }

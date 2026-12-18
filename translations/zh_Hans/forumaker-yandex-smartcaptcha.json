@@ -14,6 +14,9 @@
                 "signup_help": "注册账号时要求完成人机验证",
                 "signin": "登录时启用",
                 "signin_help": "登录时要求完成人机验证",
+                "signup_invisible": "",
+                "signin_invisible": "",
+                "invisible_help": "",
                 "create_here": "前往 {link} 创建验证码并获取密钥",
                 "here": "这里"
             }
@@ -21,7 +24,8 @@
         "forum": {
             "validation": {
                 "captcha_required": "请完成人机验证",
-                "captcha_invalid": "请重新完成人机验证"
+                "captcha_invalid": "请重新完成人机验证",
+                "captcha_failed": ""
             }
         }
     }

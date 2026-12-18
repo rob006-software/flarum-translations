@@ -14,6 +14,9 @@
                 "signup_help": "Yêu cầu captcha khi tạo tài khoản",
                 "signin": "Hiện khi đăng nhập",
                 "signin_help": "Yêu cầu captcha khi đăng nhập",
+                "signup_invisible": "",
+                "signin_invisible": "",
+                "invisible_help": "",
                 "create_here": "Hãy tạo một captcha {link} để lấy khóa của bạn",
                 "here": "tại đây"
             }
@@ -21,7 +24,8 @@
         "forum": {
             "validation": {
                 "captcha_required": "Vui lòng xác minh rằng bạn không phải là robot",
-                "captcha_invalid": "Vui lòng xác minh rằng bạn không phải là robot"
+                "captcha_invalid": "Vui lòng xác minh rằng bạn không phải là robot",
+                "captcha_failed": ""
             }
         }
     }
