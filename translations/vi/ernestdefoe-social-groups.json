@@ -53,6 +53,22 @@
                 "submit": "Tạo nhóm",
                 "name_required": "Bắt buộc phải có tên nhóm."
             },
+            "transfer": {
+                "open": "",
+                "title": "",
+                "intro": "",
+                "search_label": "",
+                "search_placeholder": "",
+                "no_match": "",
+                "load_error": "",
+                "moderator": "",
+                "change": "",
+                "keeps": "",
+                "confirm_label": "",
+                "submit": "",
+                "done": "",
+                "failed": ""
+            },
             "edit_modal": {
                 "title": "Sửa nhóm",
                 "submit": "Lưu thay đổi",
@@ -393,16 +409,30 @@
             "notifications": {
                 "new_post": "đã đăng bài trong {discussionTitle}",
                 "new_reply": "đã trả lời bình luận của bạn trong {discussionTitle}",
-                "join_request": "muốn tham gia {groupName}"
+                "join_request": "muốn tham gia {groupName}",
+                "owner": ""
             },
             "settings": {
                 "notify_social_group_new_post_label": "Có bài mới trong những cuộc thảo luận nhóm tôi tham gia",
                 "notify_social_group_new_reply_label": "Có người trả lời bình luận của tôi trong nhóm",
                 "notify_social_group_join_request_label": "Yêu cầu tham gia những nhóm tôi quản lý",
-                "notify_social_group_new_article_label": ""
+                "notify_social_group_new_article_label": "",
+                "notify_social_group_owner_label": ""
+            }
+        },
+        "email": {
+            "owner": {
+                "subject": "",
+                "body": "",
+                "button": ""
             }
         },
         "lib": {
+            "gdpr": {
+                "export": "",
+                "anonymize": "",
+                "delete": ""
+            },
             "kiosk": {
                 "group": ""
             },
@@ -417,6 +447,9 @@
                 "unexpected": "Đã xảy ra lỗi không mong muốn.",
                 "request_not_pending": "Yêu cầu tham gia này đã được xử lý.",
                 "not_active_member": "Người dùng đó không phải là thành viên đang hoạt động của nhóm này.",
+                "already_owner": "",
+                "transfer_muted": "",
+                "transfer_suspended": "",
                 "cannot_promote_creator": "Người tạo nhóm vốn đã có toàn quyền.",
                 "cannot_demote_creator": "Không thể hạ quyền người tạo nhóm.",
                 "group_not_found": "Không tìm thấy nhóm.",

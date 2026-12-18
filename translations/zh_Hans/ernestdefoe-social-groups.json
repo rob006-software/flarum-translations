@@ -53,6 +53,22 @@
                 "submit": "创建社群",
                 "name_required": "必须填写社群名称。"
             },
+            "transfer": {
+                "open": "",
+                "title": "",
+                "intro": "",
+                "search_label": "",
+                "search_placeholder": "",
+                "no_match": "",
+                "load_error": "",
+                "moderator": "",
+                "change": "",
+                "keeps": "",
+                "confirm_label": "",
+                "submit": "",
+                "done": "",
+                "failed": ""
+            },
             "edit_modal": {
                 "title": "编辑社群",
                 "submit": "保存更改",
@@ -393,16 +409,30 @@
             "notifications": {
                 "new_post": "在 {discussionTitle} 中发布了新帖子",
                 "new_reply": "回复了你在 {discussionTitle} 中的评论",
-                "join_request": "申请加入 {groupName}"
+                "join_request": "申请加入 {groupName}",
+                "owner": ""
             },
             "settings": {
                 "notify_social_group_new_post_label": "我参与的社群讨论中有新帖子",
                 "notify_social_group_new_reply_label": "有人回复我在社群中的评论",
                 "notify_social_group_join_request_label": "我管理的社群有新的加入申请",
-                "notify_social_group_new_article_label": ""
+                "notify_social_group_new_article_label": "",
+                "notify_social_group_owner_label": ""
+            }
+        },
+        "email": {
+            "owner": {
+                "subject": "",
+                "body": "",
+                "button": ""
             }
         },
         "lib": {
+            "gdpr": {
+                "export": "",
+                "anonymize": "",
+                "delete": ""
+            },
             "kiosk": {
                 "group": ""
             },
@@ -417,6 +447,9 @@
                 "unexpected": "发生未知错误。",
                 "request_not_pending": "此加入申请已经处理。",
                 "not_active_member": "该用户当前不是此社群的成员。",
+                "already_owner": "",
+                "transfer_muted": "",
+                "transfer_suspended": "",
                 "cannot_promote_creator": "社群创建者已经拥有全部管理权限。",
                 "cannot_demote_creator": "不能降低社群创建者的权限。",
                 "group_not_found": "未找到社群。",

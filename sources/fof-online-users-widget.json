@@ -4,6 +4,7 @@
             "settings": {
                 "cache_ttl": "Time to cache the users list (in seconds)",
                 "last_seen_interval": "Last seen interval to consider a user online (in minutes)",
+                "last_seen_interval_help": "At least 4, which is also used if this is lower. Flarum saves when someone was last seen every 3 minutes at most, so with a shorter interval active people would come and go.",
                 "max_users": "Max shown users"
             },
             "permissions": {

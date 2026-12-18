@@ -53,6 +53,22 @@
                 "submit": "Gruppe erstellen",
                 "name_required": ""
             },
+            "transfer": {
+                "open": "",
+                "title": "",
+                "intro": "",
+                "search_label": "",
+                "search_placeholder": "",
+                "no_match": "",
+                "load_error": "",
+                "moderator": "",
+                "change": "",
+                "keeps": "",
+                "confirm_label": "",
+                "submit": "",
+                "done": "",
+                "failed": ""
+            },
             "edit_modal": {
                 "title": "Gruppe bearbeiten",
                 "submit": "Änderungen speichern",
@@ -382,16 +398,30 @@
             "notifications": {
                 "new_post": "",
                 "new_reply": "",
-                "join_request": ""
+                "join_request": "",
+                "owner": ""
             },
             "settings": {
                 "notify_social_group_new_post_label": "",
                 "notify_social_group_new_reply_label": "",
                 "notify_social_group_join_request_label": "",
-                "notify_social_group_new_article_label": ""
+                "notify_social_group_new_article_label": "",
+                "notify_social_group_owner_label": ""
+            }
+        },
+        "email": {
+            "owner": {
+                "subject": "",
+                "body": "",
+                "button": ""
             }
         },
         "lib": {
+            "gdpr": {
+                "export": "",
+                "anonymize": "",
+                "delete": ""
+            },
             "kiosk": {
                 "group": ""
             },
@@ -406,6 +436,9 @@
                 "unexpected": "",
                 "request_not_pending": "",
                 "not_active_member": "",
+                "already_owner": "",
+                "transfer_muted": "",
+                "transfer_suspended": "",
                 "cannot_promote_creator": "",
                 "cannot_demote_creator": "",
                 "group_not_found": "",

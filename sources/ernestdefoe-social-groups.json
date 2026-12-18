@@ -51,6 +51,22 @@
                 "submit": "Create Group",
                 "name_required": "Group name is required."
             },
+            "transfer": {
+                "open": "Transfer ownership",
+                "title": "Transfer ownership",
+                "intro": "Choose a member of {name} to become its owner.",
+                "search_label": "Member",
+                "search_placeholder": "Start typing a username",
+                "no_match": "No member matches. Only current members who aren't muted or suspended can become the owner.",
+                "load_error": "Members could not be loaded. Try again.",
+                "moderator": "Moderator",
+                "change": "Change",
+                "keeps": "{member} will own {name}. You'll stay on as a moderator: you can still post and moderate, but only the new owner can edit or delete it, appoint moderators or transfer it again.",
+                "confirm_label": "Type {name} to confirm",
+                "submit": "Transfer ownership",
+                "done": "{member} now owns {name}.",
+                "failed": "Ownership could not be transferred."
+            },
             "edit_modal": {
                 "title": "Edit Group",
                 "submit": "Save Changes",
@@ -369,16 +385,30 @@
             "notifications": {
                 "new_post": "posted in {discussionTitle}",
                 "new_reply": "replied to your comment in {discussionTitle}",
-                "join_request": "wants to join {groupName}"
+                "join_request": "wants to join {groupName}",
+                "owner": "You're now the owner of {groupName}"
             },
             "settings": {
                 "notify_social_group_new_post_label": "New posts in group discussions I participate in",
                 "notify_social_group_new_reply_label": "Replies to my group comments",
                 "notify_social_group_join_request_label": "Join requests for groups I manage",
-                "notify_social_group_new_article_label": "New articles on blogs I follow"
+                "notify_social_group_new_article_label": "New articles on blogs I follow",
+                "notify_social_group_owner_label": "A group or blog passes to me"
+            }
+        },
+        "email": {
+            "owner": {
+                "subject": "You're now the owner of {name}",
+                "body": "{name} has passed to you. As its owner you can edit it, choose its moderators and decide who joins.",
+                "button": "Open {name}"
             }
         },
         "lib": {
+            "gdpr": {
+                "export": "Social groups and blogs: the groups and blogs you created, your memberships and join requests, your threads, articles and posts, your reactions and poll votes.",
+                "anonymize": "Social groups and blogs: your threads, articles and posts stay under the anonymized name; open join requests are withdrawn.",
+                "delete": "Social groups and blogs: your articles, posts, reactions, poll votes, memberships and join requests are deleted; replies others wrote under your posts stay. Threads go once nothing is left in them; a group you created passes to its longest-serving moderator or member."
+            },
             "kiosk": {
                 "group": "Social group"
             },
@@ -393,6 +423,9 @@
                 "unexpected": "An unexpected error occurred.",
                 "request_not_pending": "This join request has already been handled.",
                 "not_active_member": "That user is not an active member of this group.",
+                "already_owner": "That member already owns this group.",
+                "transfer_muted": "A muted member can't become the owner. Unmute them first.",
+                "transfer_suspended": "A member who is suspended from the forum can't become the owner.",
                 "cannot_promote_creator": "The group creator already has full permissions.",
                 "cannot_demote_creator": "The group creator cannot be demoted.",
                 "group_not_found": "Group not found.",
