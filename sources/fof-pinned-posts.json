@@ -1,0 +1,49 @@
+{
+    "fof-pinned-posts": {
+        "admin": {
+            "permissions": {
+                "pin_posts_label": "Pin posts"
+            },
+            "settings": {
+                "max_per_discussion_label": "Maximum pinned posts per discussion",
+                "max_per_discussion_help": "Each pinned post is loaded with its discussion, so keep this small."
+            }
+        },
+        "api": {
+            "cannot_pin_post": "Only visible replies can be pinned; the first post and event posts can't be.",
+            "limit_reached": "This discussion already has {count, plural, one {# pinned post} other {# pinned posts}}, the most allowed."
+        },
+        "forum": {
+            "post_controls": {
+                "pin_button": "Pin to top",
+                "unpin_button": "Unpin"
+            },
+            "post": {
+                "pinned": "Pinned",
+                "pinned_by": "Pinned by {username}"
+            },
+            "pinned_posts": {
+                "heading": "{count, plural, one {Pinned post} other {Pinned posts}}",
+                "jump_button": "Jump to post",
+                "show_more_button": "Show {count} more",
+                "show_less_button": "Show less"
+            },
+            "notifications": {
+                "post_pinned_text": "{username} pinned your post"
+            },
+            "settings": {
+                "notify_post_pinned_label": "Someone pins one of my posts"
+            }
+        }
+    },
+    "flarum-audit": {
+        "lib": {
+            "browser": {
+                "post": {
+                    "pinned": "Pinned {postuser}'s {post} in {discussion}",
+                    "unpinned": "Unpinned {postuser}'s {post} in {discussion}"
+                }
+            }
+        }
+    }
+}

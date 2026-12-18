@@ -1,0 +1,49 @@
+{
+    "fof-pinned-posts": {
+        "admin": {
+            "permissions": {
+                "pin_posts_label": ""
+            },
+            "settings": {
+                "max_per_discussion_label": "",
+                "max_per_discussion_help": ""
+            }
+        },
+        "api": {
+            "cannot_pin_post": "",
+            "limit_reached": ""
+        },
+        "forum": {
+            "post_controls": {
+                "pin_button": "",
+                "unpin_button": ""
+            },
+            "post": {
+                "pinned": "",
+                "pinned_by": ""
+            },
+            "pinned_posts": {
+                "heading": "",
+                "jump_button": "",
+                "show_more_button": "",
+                "show_less_button": ""
+            },
+            "notifications": {
+                "post_pinned_text": ""
+            },
+            "settings": {
+                "notify_post_pinned_label": ""
+            }
+        }
+    },
+    "flarum-audit": {
+        "lib": {
+            "browser": {
+                "post": {
+                    "pinned": "",
+                    "unpinned": ""
+                }
+            }
+        }
+    }
+}
