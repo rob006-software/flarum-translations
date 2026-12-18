@@ -15,8 +15,8 @@
         },
         "forum": {
             "post_controls": {
-                "pin_button": "",
-                "unpin_button": ""
+                "pin_button": "Oben anheften",
+                "unpin_button": "Nicht mehr anheften"
             },
             "post": {
                 "pinned": "Angeheftet",
@@ -32,7 +32,7 @@
                 "post_pinned_text": "{username} hat deinen Beitrag angeheftet"
             },
             "settings": {
-                "notify_post_pinned_label": ""
+                "notify_post_pinned_label": "Jemand heftet einen meiner Beiträge an"
             }
         }
     },
@@ -40,8 +40,8 @@
         "lib": {
             "browser": {
                 "post": {
-                    "pinned": "",
-                    "unpinned": ""
+                    "pinned": "{post} von {postuser} in {discussion} angeheftet",
+                    "unpinned": "{post} von {postuser} in {discussion} nicht mehr angeheftet"
                 }
             }
         }
