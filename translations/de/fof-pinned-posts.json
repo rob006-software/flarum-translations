@@ -2,16 +2,16 @@
     "fof-pinned-posts": {
         "admin": {
             "permissions": {
-                "pin_posts_label": ""
+                "pin_posts_label": "Beiträge anheften"
             },
             "settings": {
-                "max_per_discussion_label": "",
-                "max_per_discussion_help": ""
+                "max_per_discussion_label": "Maximale Anzahl angehefteter Beiträge pro Diskussion",
+                "max_per_discussion_help": "Jeder angeheftete Beitrag wird zusammen mit der dazugehörigen Diskussion geladen; halte diesen Wert daher klein."
             }
         },
         "api": {
-            "cannot_pin_post": "",
-            "limit_reached": ""
+            "cannot_pin_post": "Nur sichtbare Antworten können angeheftet werden; der erste Beitrag und Ereignisbeiträge können nicht angeheftet werden.",
+            "limit_reached": "Diese Diskussion enthält bereits {count, plural, one {# angehefteten Beitrag} other {# angeheftete Beiträge}}, was der maximal zulässigen Anzahl entspricht."
         },
         "forum": {
             "post_controls": {
@@ -19,17 +19,17 @@
                 "unpin_button": ""
             },
             "post": {
-                "pinned": "",
-                "pinned_by": ""
+                "pinned": "Angeheftet",
+                "pinned_by": "Angeheftet von {username}"
             },
             "pinned_posts": {
-                "heading": "",
-                "jump_button": "",
-                "show_more_button": "",
-                "show_less_button": ""
+                "heading": "{count, plural, one {Angehefteter Beitrag} other {Angeheftete Beiträge}}",
+                "jump_button": "Zum Beitrag springen",
+                "show_more_button": "{count} weitere anzeigen",
+                "show_less_button": "Weniger anzeigen"
             },
             "notifications": {
-                "post_pinned_text": ""
+                "post_pinned_text": "{username} hat deinen Beitrag angeheftet"
             },
             "settings": {
                 "notify_post_pinned_label": ""
