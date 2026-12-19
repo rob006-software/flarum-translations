@@ -1030,6 +1030,7 @@ Missing extension? Read [this](https://github.com/rob006-software/flarum-transla
 | [`ernestdefoe-duskline`](https://weblate.rob006.net/projects/flarum2/ernestdefoe-duskline) | [`ernestdefoe/duskline`](https://github.com/ernestdefoe/duskline) |
 | [`ernestdefoe-earshot`](https://weblate.rob006.net/projects/flarum2/ernestdefoe-earshot) | [`ernestdefoe/earshot`](https://github.com/ernestdefoe/earshot) |
 | [`ernestdefoe-encore`](https://weblate.rob006.net/projects/flarum2/ernestdefoe-encore) | [`ernestdefoe/encore`](https://github.com/ernestdefoe/encore) |
+| [`ernestdefoe-estuary`](https://weblate.rob006.net/projects/flarum2/ernestdefoe-estuary) | [`ernestdefoe/estuary`](https://github.com/ernestdefoe/estuary) |
 | [`ernestdefoe-fanfare`](https://weblate.rob006.net/projects/flarum2/ernestdefoe-fanfare) | [`ernestdefoe/fanfare`](https://github.com/ernestdefoe/fanfare) |
 | [`ernestdefoe-federation`](https://weblate.rob006.net/projects/flarum2/ernestdefoe-federation) | [`ernestdefoe/federation`](https://github.com/ernestdefoe/federation) |
 | [`ernestdefoe-festoon`](https://weblate.rob006.net/projects/flarum2/ernestdefoe-festoon) | [`ernestdefoe/festoon`](https://github.com/ernestdefoe/festoon) |
@@ -1054,6 +1055,7 @@ Missing extension? Read [this](https://github.com/rob006-software/flarum-transla
 | [`ernestdefoe-herald`](https://weblate.rob006.net/projects/flarum2/ernestdefoe-herald) | [`ernestdefoe/herald`](https://github.com/ernestdefoe/herald) |
 | [`ernestdefoe-hero-builder`](https://weblate.rob006.net/projects/flarum2/ernestdefoe-hero-builder) | [`ernestdefoe/hero-builder`](https://github.com/ernestdefoe/hero-builder) |
 | [`ernestdefoe-homecoming`](https://weblate.rob006.net/projects/flarum2/ernestdefoe-homecoming) | [`ernestdefoe/homecoming`](https://github.com/ernestdefoe/homecoming) |
+| [`ernestdefoe-hot-seat`](https://weblate.rob006.net/projects/flarum2/ernestdefoe-hot-seat) | [`ernestdefoe/hot-seat`](https://github.com/ernestdefoe/hot-seat) |
 | [`ernestdefoe-hype-market`](https://weblate.rob006.net/projects/flarum2/ernestdefoe-hype-market) | [`ernestdefoe/hype-market`](https://github.com/ernestdefoe/hype-market) |
 | [`ernestdefoe-importer`](https://weblate.rob006.net/projects/flarum2/ernestdefoe-importer) | [`ernestdefoe/importer`](https://github.com/ernestdefoe/importer) |
 | [`ernestdefoe-insert-coin`](https://weblate.rob006.net/projects/flarum2/ernestdefoe-insert-coin) | [`ernestdefoe/insert-coin`](https://github.com/ernestdefoe/insert-coin) |
@@ -1094,6 +1096,7 @@ Missing extension? Read [this](https://github.com/rob006-software/flarum-transla
 | [`ernestdefoe-projects`](https://weblate.rob006.net/projects/flarum2/ernestdefoe-projects) | [`ernestdefoe/projects`](https://github.com/ernestdefoe/projects) |
 | [`ernestdefoe-question-of-the-day`](https://weblate.rob006.net/projects/flarum2/ernestdefoe-question-of-the-day) | [`ernestdefoe/question-of-the-day`](https://github.com/ernestdefoe/question-of-the-day) |
 | [`ernestdefoe-quickdraw`](https://weblate.rob006.net/projects/flarum2/ernestdefoe-quickdraw) | [`ernestdefoe/quickdraw`](https://github.com/ernestdefoe/quickdraw) |
+| [`ernestdefoe-quote-to-message`](https://weblate.rob006.net/projects/flarum2/ernestdefoe-quote-to-message) | [`ernestdefoe/quote-to-message`](https://github.com/ernestdefoe/quote-to-message) |
 | [`ernestdefoe-recipes`](https://weblate.rob006.net/projects/flarum2/ernestdefoe-recipes) | [`ernestdefoe/recipes`](https://github.com/ernestdefoe/recipes) |
 | [`ernestdefoe-redline`](https://weblate.rob006.net/projects/flarum2/ernestdefoe-redline) | [`ernestdefoe/redline`](https://github.com/ernestdefoe/redline) |
 | [`ernestdefoe-reel`](https://weblate.rob006.net/projects/flarum2/ernestdefoe-reel) | [`ernestdefoe/reel`](https://github.com/ernestdefoe/reel) |
