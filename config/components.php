@@ -209,7 +209,7 @@ return [
 		'__builtInLanguages' => ['de'],
 	],
 	'ernestdefoe-answers' => [
-		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/answers/1.2.0/locale/en.yml',
+		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/answers/1.2.1/locale/en.yml',
 	],
 	'ernestdefoe-anthology' => [
 		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/anthology/1.3.2/locale/en.yml',
