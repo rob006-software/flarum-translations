@@ -1,0 +1,77 @@
+{
+    "ernestdefoe-estuary": {
+        "forum": {
+            "nav": "Feed",
+            "feed": {
+                "title": "Feed",
+                "filters_label": "Show",
+                "all": "All",
+                "empty": "Nothing has been published yet.",
+                "empty_filtered": "Nothing matches these filters yet.",
+                "load_more": "Load more"
+            }
+        },
+        "admin": {
+            "home_page": "Feed",
+            "settings": {
+                "sources_heading": "Sources",
+                "sources_help": "Choose what the feed shows and the order of its filters. \"In the feed\" turns a source on; \"Selected first\" makes its filter start selected. A source from an extension you enable later starts on and selected, at the end.",
+                "source_on": "In the feed",
+                "source_chip": "Selected first",
+                "move_up": "Move up",
+                "move_down": "Move down",
+                "no_sources": "No sources are registered.",
+                "per_page": "Entries per page",
+                "per_page_help": "How many entries a page of the feed loads, from 1 to 50.",
+                "callboard_ended": "Keep ended Callboard calls in the feed",
+                "callboard_ended_help": "Off: only open and in-discussion calls that haven't ended show. On: filled, closed and ended calls stay, marked as such.",
+                "home_page_help": "To make the feed your home page, choose \"Feed\" under Basics, Home page. All Discussions stays at /all."
+            }
+        },
+        "lib": {
+            "sources": {
+                "discussions": "Discussions",
+                "garage": "Builds",
+                "syllabus": "Courses",
+                "callboard": "Calls",
+                "anthology_series": "Series",
+                "anthology_chapters": "Chapters"
+            },
+            "types": {
+                "discussion": "Discussion",
+                "build": "Build",
+                "course": "Course",
+                "call": "Call",
+                "call_looking": "Looking for collaborators",
+                "call_offering": "Offering to collaborate",
+                "call_specialist": "Looking for a specialist",
+                "call_project": "Project opportunity",
+                "series": "New series",
+                "chapter": "New chapter"
+            },
+            "chapter_of": "Chapter {number} of {series}",
+            "chapter_in": "In {series}",
+            "badges": {
+                "replies": "{count, plural, one {# reply} other {# replies}}",
+                "garage_planning": "Planning",
+                "garage_in_progress": "In progress",
+                "garage_complete": "Finished",
+                "garage_for_sale": "For sale",
+                "garage_retired": "Retired",
+                "course_beginner": "Beginner",
+                "course_intermediate": "Intermediate",
+                "course_advanced": "Advanced",
+                "call_open": "Open",
+                "call_discussing": "In discussion",
+                "call_filled": "Filled",
+                "call_closed": "Closed",
+                "call_ended": "Ended",
+                "call_paid": "Paid",
+                "call_volunteer": "Volunteer",
+                "call_until": "Until {date}",
+                "series_ongoing": "Ongoing",
+                "series_complete": "Complete"
+            }
+        }
+    }
+}

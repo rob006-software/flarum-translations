@@ -1,0 +1,276 @@
+{
+    "ernestdefoe-hot-seat": {
+        "admin": {
+            "permissions": {
+                "view": "",
+                "take_part": "",
+                "heckle": "",
+                "host": "",
+                "moderate": ""
+            },
+            "settings": {
+                "kill_switch": "",
+                "kill_switch_help": "",
+                "min_age_days": "",
+                "min_age_days_help": "",
+                "min_posts": "",
+                "min_posts_help": "",
+                "clean_days": "",
+                "clean_days_help": "",
+                "guest_cooldown_days": "",
+                "guest_cooldown_days_help": "",
+                "decline_cooldown_days": "",
+                "decline_cooldown_days_help": "",
+                "heckle_minutes": "",
+                "heckle_minutes_help": "",
+                "live_cap": "",
+                "live_cap_help": "",
+                "report_threshold": "",
+                "report_threshold_help": "",
+                "hold_words": "",
+                "hold_words_help": "",
+                "rules_text": "",
+                "rules_text_help": ""
+            }
+        },
+        "api": {
+            "agree": "",
+            "busy": "",
+            "cannot_burn": "",
+            "cannot_report": "",
+            "closed": "",
+            "empty": "",
+            "forum_full": "",
+            "host_busy": "",
+            "last_word_max": "",
+            "length": "",
+            "nogo_count": "",
+            "nogo_length": "",
+            "not_eligible": "",
+            "not_on_panel": "",
+            "one_set": "",
+            "panel_size": "",
+            "pick_guest": "",
+            "slow_down": "",
+            "starts_at": "",
+            "too_long": "",
+            "unavailable": ""
+        },
+        "email": {
+            "invite": {
+                "seat_subject": "",
+                "seat_body": "",
+                "panel_subject": "",
+                "panel_body": ""
+            }
+        },
+        "forum": {
+            "nav": {
+                "grill": ""
+            },
+            "grill": {
+                "title": "",
+                "intro": "",
+                "host_button": "",
+                "tab_live": "",
+                "tab_hottest": "",
+                "tab_newest": "",
+                "tab_closing": "",
+                "tab_wall": "",
+                "tab_mine": "",
+                "empty": "",
+                "load_more": ""
+            },
+            "wall": {
+                "title": "",
+                "intro": ""
+            },
+            "status": {
+                "invited": "",
+                "panel": "",
+                "live": "",
+                "last_word": "",
+                "paused": "",
+                "closed": "",
+                "ended": ""
+            },
+            "time": {
+                "hours_left": "",
+                "minutes_left": ""
+            },
+            "seat": {
+                "title": "",
+                "heat": "",
+                "meta": "",
+                "last_word_left": "",
+                "closed_on": "",
+                "starts_on": "",
+                "back": "",
+                "missing": "",
+                "banner_meta": "",
+                "tap_out": "",
+                "as_guest": "",
+                "as_host": "",
+                "as_panel": "",
+                "as_staff": "",
+                "waiting_guest": "",
+                "waiting_start": "",
+                "not_happening": "",
+                "tapped_out_note": "",
+                "ended_heading": "",
+                "off_limits": "",
+                "paused_note": "",
+                "heckles_heading": "",
+                "last_word_heading": ""
+            },
+            "invite": {
+                "heading": "",
+                "what": "",
+                "nogo_heading": "",
+                "nogo_help": "",
+                "nogo_placeholder": "",
+                "nogo_add": "",
+                "nogo_remove": "",
+                "heckles_heading": "",
+                "heckles_on": "",
+                "heckles_off": "",
+                "wall_heading": "",
+                "agree": "",
+                "accept": "",
+                "decline": ""
+            },
+            "wall_choice": {
+                "yes": "",
+                "ask": "",
+                "no": "",
+                "retire": ""
+            },
+            "panel_invite": {
+                "heading": "",
+                "agree": "",
+                "accept": "",
+                "decline": ""
+            },
+            "rules": {
+                "heading": "",
+                "habits": "",
+                "private": "",
+                "tomorrow": "",
+                "tap_out": ""
+            },
+            "composer": {
+                "set_placeholder": "",
+                "set_note": "",
+                "set_submit": "",
+                "set_sent": "",
+                "heckle_placeholder": "",
+                "heckle_note": "",
+                "heckle_submit": "",
+                "wait": "",
+                "last_word_placeholder": "",
+                "last_word_note": "",
+                "last_word_submit": ""
+            },
+            "remark": {
+                "panel": "",
+                "last_word": "",
+                "held": "",
+                "held_note": "",
+                "hidden": "",
+                "sent_back": "",
+                "burn": "",
+                "hide": "",
+                "hidden_alert": "",
+                "restore": "",
+                "report": "",
+                "reported": "",
+                "reported_alert": "",
+                "approve": "",
+                "send_back": ""
+            },
+            "controls": {
+                "heading": "",
+                "pause": "",
+                "resume": "",
+                "heckles_off": "",
+                "heckles_on": "",
+                "tap_out": "",
+                "accepted": "",
+                "waiting": "",
+                "remove": "",
+                "log": "",
+                "log_auto": ""
+            },
+            "log": {
+                "created": "",
+                "accepted": "",
+                "declined": "",
+                "panel_yes": "",
+                "panel_no": "",
+                "live": "",
+                "last_word": "",
+                "closed": "",
+                "cancelled": "",
+                "expired": "",
+                "tapped_out": "",
+                "paused": "",
+                "resumed": "",
+                "heckles_on": "",
+                "heckles_off": "",
+                "removed": "",
+                "held": "",
+                "approved": "",
+                "sent_back": "",
+                "hidden": "",
+                "restored": "",
+                "auto_hidden": "",
+                "on_wall": "",
+                "off_wall": ""
+            },
+            "awards": {
+                "tongs": "",
+                "thick_skin": "",
+                "best_heckle": ""
+            },
+            "tap_out": {
+                "title": "",
+                "body_guest": "",
+                "body_staff": "",
+                "keep": "",
+                "confirm": ""
+            },
+            "host": {
+                "title": "",
+                "intro": "",
+                "guest_label": "",
+                "panel_label": "",
+                "search_placeholder": "",
+                "no_one": "",
+                "remove_person": "",
+                "starts_label": "",
+                "length_label": "",
+                "hours": "",
+                "submit": ""
+            },
+            "settings": {
+                "never_label": ""
+            },
+            "notifications": {
+                "invite_preference": "",
+                "update_preference": "",
+                "seat_invite": "",
+                "panel_invite": "",
+                "declined": "",
+                "expired": "",
+                "live": "",
+                "cancelled": "",
+                "ended": "",
+                "closed": "",
+                "set_held": "",
+                "approved": "",
+                "sent_back": "",
+                "wall_ask": ""
+            }
+        }
+    }
+}

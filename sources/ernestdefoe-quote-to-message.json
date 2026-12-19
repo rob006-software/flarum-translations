@@ -1,0 +1,17 @@
+{
+    "ernestdefoe-quote-to-message": {
+        "admin": {
+            "permissions": {
+                "use": "Quote posts in a private message"
+            }
+        },
+        "forum": {
+            "post_controls": {
+                "quote_in_message": "Quote in a message"
+            },
+            "quote": {
+                "attribution": "{name} wrote this in {url}"
+            }
+        }
+    }
+}

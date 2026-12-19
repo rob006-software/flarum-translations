@@ -1,0 +1,276 @@
+{
+    "ernestdefoe-hot-seat": {
+        "admin": {
+            "permissions": {
+                "view": "See Hot Seats on the Grill and the Ember Wall",
+                "take_part": "Be invited to a Hot Seat (guest of honor or panel)",
+                "heckle": "Heckle and report in a Hot Seat",
+                "host": "Host a Hot Seat",
+                "moderate": "Moderate every Hot Seat (approve sets, pause, tap out)"
+            },
+            "settings": {
+                "kill_switch": "Pause Hot Seat everywhere",
+                "kill_switch_help": "Hides the Grill and the Ember Wall from members, stops all posting and stops new Hot Seats. Staff still see everything.",
+                "min_age_days": "Account age to take part (days)",
+                "min_age_days_help": "Applies to the guest of honor, the panel and hecklers. 7 is the lowest the forum allows.",
+                "min_posts": "Posts to take part",
+                "min_posts_help": "The member's number of posts. 5 is the lowest the forum allows.",
+                "clean_days": "No suspension in the last (days)",
+                "clean_days_help": "Members suspended within this many days can't take part. 30 is the lowest the forum allows.",
+                "guest_cooldown_days": "Days between Hot Seats for one member",
+                "guest_cooldown_days_help": "Counted from when their last Hot Seat closed. A tap out never counts. 14 is the lowest.",
+                "decline_cooldown_days": "Days a host waits after \"Not this time\"",
+                "decline_cooldown_days_help": "Before the same host can ask the same member again. 30 is the lowest.",
+                "heckle_minutes": "Minutes between heckles",
+                "heckle_minutes_help": "Per member, in each Hot Seat. 1 is the lowest.",
+                "live_cap": "Hot Seats at once",
+                "live_cap_help": "Invitations waiting and Hot Seats running, across the forum.",
+                "report_threshold": "Reports that hide a remark",
+                "report_threshold_help": "\"Crosses a line\" reports from members who pass the trust bar. The remark is hidden until staff look. 2 is the lowest.",
+                "hold_words": "Words that hold a heckle for review",
+                "hold_words_help": "Separated by commas. A heckle that contains one waits for the host or staff instead of posting.",
+                "rules_text": "House rules",
+                "rules_text_help": "One rule per line. Shown on every invitation and on every Hot Seat. Leave empty for the default rules."
+            }
+        },
+        "api": {
+            "agree": "Tick the box to confirm first.",
+            "busy": "That was a lot at once. Try again in a moment.",
+            "cannot_burn": "You can't burn this one.",
+            "cannot_report": "You can't report this one.",
+            "closed": "This Hot Seat isn't taking that right now.",
+            "empty": "Write something first.",
+            "forum_full": "The forum already has as many Hot Seats as it allows at once. Try again when one closes.",
+            "host_busy": "You already have a Hot Seat waiting or running.",
+            "last_word_max": "The guest of honor has had their last word.",
+            "length": "Pick how long it runs.",
+            "nogo_count": "Up to {max} topics.",
+            "nogo_length": "Each topic can be up to {max} characters.",
+            "not_eligible": "You can't take part in a Hot Seat right now.",
+            "not_on_panel": "That member isn't on this panel.",
+            "one_set": "You've already sent your set.",
+            "panel_size": "Pick {min} to {max} panelists (not the guest of honor or yourself).",
+            "pick_guest": "Pick a guest of honor.",
+            "slow_down": "Easy there: you can heckle again in {seconds} seconds.",
+            "starts_at": "Pick a start time from one hour to 30 days from now.",
+            "too_long": "Keep it under {max} characters.",
+            "unavailable": "{name} isn't available for a Hot Seat right now."
+        },
+        "email": {
+            "invite": {
+                "seat_subject": "You're invited to a Hot Seat",
+                "seat_body": "Someone wants to put you in the Hot Seat: a friendly roast where a small panel pokes fun at you and you get the last word.\n\nNothing happens unless you say yes. You can put topics off limits, and you can end it at any time.\n\nSee the invitation: {url}\n",
+                "panel_subject": "Join the panel for {name}'s Hot Seat",
+                "panel_body": "{name} said yes to a Hot Seat, and you're invited to roast them on the panel.\n\nSee the invitation and the house rules: {url}\n"
+            }
+        },
+        "forum": {
+            "nav": {
+                "grill": "Hot Seat"
+            },
+            "grill": {
+                "title": "The Grill",
+                "intro": "Friendly roasts. Every guest of honor said yes and can end it at any time.",
+                "host_button": "Host a Hot Seat",
+                "tab_live": "Live now",
+                "tab_hottest": "Hottest",
+                "tab_newest": "Newest",
+                "tab_closing": "Closing soon",
+                "tab_wall": "Ember Wall",
+                "tab_mine": "Mine",
+                "empty": "Nothing on the Grill right now.",
+                "load_more": "Load more"
+            },
+            "wall": {
+                "title": "Ember Wall",
+                "intro": "Hot Seats their guests of honor chose to keep."
+            },
+            "status": {
+                "invited": "Invited",
+                "panel": "Starts soon",
+                "live": "Live",
+                "last_word": "Last word",
+                "paused": "Paused",
+                "closed": "Closed",
+                "ended": "Ended"
+            },
+            "time": {
+                "hours_left": "{count, plural, one {# hour left} other {# hours left}}",
+                "minutes_left": "{count, plural, one {# minute left} other {# minutes left}}"
+            },
+            "seat": {
+                "title": "{name}'s Hot Seat",
+                "heat": "Heat",
+                "meta": "{when} · {count, plural, one {# panelist} other {# panelists}}",
+                "last_word_left": "Last word, {time}",
+                "closed_on": "Closed {date}",
+                "starts_on": "Starts {date}",
+                "back": "Back to the Grill",
+                "missing": "This Hot Seat isn't available.",
+                "banner_meta": "Hosted by {host} · panel {panel} · heat {heat}",
+                "tap_out": "Tap out",
+                "as_guest": "You're the guest of honor. You can hide any post here, or tap out at any time.",
+                "as_host": "You're the host.",
+                "as_panel": "You're on the panel.",
+                "as_staff": "You're seeing this as staff.",
+                "waiting_guest": "Waiting for the guest of honor's answer. Nobody else can see this yet.",
+                "waiting_start": "The guest of honor said yes. It starts {date}.",
+                "not_happening": "This Hot Seat isn't happening.",
+                "tapped_out_note": "This Hot Seat was ended early. Only you and staff can see what was said.",
+                "ended_heading": "This Hot Seat has ended.",
+                "off_limits": "Off limits:",
+                "paused_note": "Posting is paused for now.",
+                "heckles_heading": "Heckles",
+                "last_word_heading": "The last word"
+            },
+            "invite": {
+                "heading": "{name} invited you to a Hot Seat",
+                "what": "{hours} hours, starting {when}. Panel: {panel}. Nothing is shown to anyone until you press I'm in.",
+                "nogo_heading": "Your no-go list",
+                "nogo_help": "Topics nobody may touch. Shown above every composer in your Hot Seat.",
+                "nogo_placeholder": "Add a topic",
+                "nogo_add": "Add",
+                "nogo_remove": "Remove {topic}",
+                "heckles_heading": "Heckles from the crowd",
+                "heckles_on": "On",
+                "heckles_off": "Off, panel only",
+                "wall_heading": "Keep it on the Ember Wall afterward?",
+                "agree": "I want this, and I know I can tap out at any time.",
+                "accept": "I'm in",
+                "decline": "Not this time"
+            },
+            "wall_choice": {
+                "yes": "Yes",
+                "ask": "Ask me later",
+                "no": "No, keep it private",
+                "retire": "Take it down"
+            },
+            "panel_invite": {
+                "heading": "You're invited to roast {name}",
+                "agree": "I've read the house rules and the no-go list.",
+                "accept": "Join the panel",
+                "decline": "Not this time"
+            },
+            "rules": {
+                "heading": "House rules",
+                "habits": "Roast the habits, not the person: no looks, health, family, money or identity.",
+                "private": "Nothing from private messages or offline life.",
+                "tomorrow": "If it would still sting tomorrow, cut it.",
+                "tap_out": "The guest of honor can hide any post, or tap out, at any time."
+            },
+            "composer": {
+                "set_placeholder": "Your set",
+                "set_note": "Your set waits for the host or staff before anyone sees it. You can send one.",
+                "set_submit": "Send for approval",
+                "set_sent": "Sent. It shows once the host approves it.",
+                "heckle_placeholder": "Heckle ({max} characters, keep it friendly)",
+                "heckle_note": "{count, plural, one {One heckle a minute.} other {One heckle every # minutes.}}",
+                "heckle_submit": "Heckle",
+                "wait": "Next heckle in {seconds} s.",
+                "last_word_placeholder": "Your last word",
+                "last_word_note": "Only you can post now.",
+                "last_word_submit": "Post"
+            },
+            "remark": {
+                "panel": "Panel",
+                "last_word": "Last word",
+                "held": "Held for the host",
+                "held_note": "Only the host, staff and the author can see this until it's approved.",
+                "hidden": "Hidden",
+                "sent_back": "Sent back",
+                "burn": "Burn {count}",
+                "hide": "Hide",
+                "hidden_alert": "Hidden. Staff will take a look; the author isn't told.",
+                "restore": "Restore",
+                "report": "Crosses a line",
+                "reported": "Reported",
+                "reported_alert": "Thanks. Staff will take a look.",
+                "approve": "Approve",
+                "send_back": "Send back"
+            },
+            "controls": {
+                "heading": "Host controls",
+                "pause": "Pause posting",
+                "resume": "Resume posting",
+                "heckles_off": "Turn heckles off",
+                "heckles_on": "Turn heckles on",
+                "tap_out": "Tap out for the guest of honor",
+                "accepted": "on the panel",
+                "waiting": "no answer yet",
+                "remove": "Remove",
+                "log": "Log",
+                "log_auto": "the forum"
+            },
+            "log": {
+                "created": "invited the guest of honor",
+                "accepted": "said yes",
+                "declined": "said not this time",
+                "panel_yes": "joined the panel",
+                "panel_no": "declined the panel",
+                "live": "went live",
+                "last_word": "moved to the last word",
+                "closed": "closed",
+                "cancelled": "called it off (not enough panelists)",
+                "expired": "the invitation expired",
+                "tapped_out": "tapped out",
+                "paused": "paused posting",
+                "resumed": "resumed posting",
+                "heckles_on": "turned heckles on",
+                "heckles_off": "turned heckles off",
+                "removed": "removed a panelist",
+                "held": "sent a set for approval",
+                "approved": "approved a set",
+                "sent_back": "sent a set back",
+                "hidden": "hid a post",
+                "restored": "restored a post",
+                "auto_hidden": "hid a post after reports",
+                "on_wall": "put it on the Ember Wall",
+                "off_wall": "took it off the Ember Wall"
+            },
+            "awards": {
+                "tongs": "Golden Tongs",
+                "thick_skin": "Thick Skin",
+                "best_heckle": "Best Heckle"
+            },
+            "tap_out": {
+                "title": "Tap out?",
+                "body_guest": "It ends now for everyone. What was said is hidden from members, no awards go out, and the panel only hears that it ended. No reason needed, and it never counts against you.",
+                "body_staff": "It ends now for everyone. What was said is hidden from members and no awards go out.",
+                "keep": "Keep going",
+                "confirm": "Tap out now"
+            },
+            "host": {
+                "title": "Host a Hot Seat",
+                "intro": "The guest of honor gets a private invitation. Nothing is public until they say yes, and only members who could say yes are listed.",
+                "guest_label": "Guest of honor",
+                "panel_label": "Panel ({min} to {max})",
+                "search_placeholder": "Type a username",
+                "no_one": "No one available by that name.",
+                "remove_person": "Remove {name}",
+                "starts_label": "Starts",
+                "length_label": "Runs for",
+                "hours": "{count} hours",
+                "submit": "Send the invitation"
+            },
+            "settings": {
+                "never_label": "Never invite me to a Hot Seat"
+            },
+            "notifications": {
+                "invite_preference": "I'm invited to a Hot Seat",
+                "update_preference": "A Hot Seat I'm part of changes",
+                "seat_invite": "{name} invited you to a Hot Seat",
+                "panel_invite": "Join the panel for {name}'s Hot Seat",
+                "declined": "{name}'s Hot Seat isn't happening",
+                "expired": "Your invitation to {name} expired",
+                "live": "{name}'s Hot Seat is live",
+                "cancelled": "{name}'s Hot Seat was called off",
+                "ended": "This Hot Seat has ended",
+                "closed": "{name}'s Hot Seat has closed",
+                "set_held": "{name} sent a set for approval",
+                "approved": "Your set for {name} is live",
+                "sent_back": "Your set for {name} was sent back",
+                "wall_ask": "Keep your Hot Seat on the Ember Wall?"
+            }
+        }
+    }
+}
