@@ -3,26 +3,26 @@
         "admin": {
             "create_button": "Utwórz",
             "tabs": {
-                "items": "",
-                "help": ""
+                "items": "Elementy",
+                "help": "Jak to działa"
             },
             "sections": {
                 "head": {
-                    "label": "",
-                    "description": ""
+                    "label": "Head",
+                    "description": "Dodawane do sekcji head, przed wyrenderowaniem strony. Najlepsze dla znaczników meta, stylów i skryptów, które muszą zostać uruchomione wcześnie. Kod HTML, który wyświetla coś na stronie (np. div), należy umieścić w stopce."
                 },
                 "foot": {
-                    "label": "",
-                    "description": ""
+                    "label": "Stopka",
+                    "description": "Dodawane na końcu sekcji body, po treści strony. Najlepsze dla skryptów, które mogą poczekać, oraz kodu reklam lub widżetów zawierającego własny kod HTML."
                 }
             },
             "help": {
-                "preconnect_title": "",
-                "preconnect": "Dla znaczników link i script wskazujących na zewnętrzne domeny automatycznie generowane są wskazówki preconnect i dns-prefetch, które nawiązują połączenie, zanim przeglądarka będzie go potrzebować.",
-                "pages_title": "",
-                "pages": "Każdy element może dotyczyć forum, panelu administracyjnego lub obu.",
-                "cache_title": "",
-                "cache": "Wygenerowany kod HTML jest zapisywany w pamięci podręcznej podczas zapisywania. Zmiany działają od razu, bez czyszczenia całej pamięci podręcznej strony.",
+                "preconnect_title": "Wskazówki dotyczące zasobów",
+                "preconnect": "Linki i skrypty z innych domen automatycznie otrzymują wskazówki preconnect i dns-prefetch, dzięki czemu przeglądarka nawiązuje połączenie, zanim będzie go potrzebować. Każda domena otrzymuje jeden zestaw wskazówek w sekcji head, niezależnie od liczby korzystających z niej elementów. Aby samodzielnie kontrolować wskazówki dla danej domeny, dodaj dla niej własny znacznik preconnect lub dns-prefetch – automatyczne wskazówki zostaną wtedy pominięte.",
+                "pages_title": "Forum i panel administracyjny",
+                "pages": "Każdy element można dodać do forum, panelu administracyjnego lub obu.",
+                "cache_title": "Pamięć podręczna",
+                "cache": "Kod HTML jest przygotowywany i zapisywany w pamięci podręcznej podczas zapisywania, więc elementy nie dodają zapytań do bazy danych przy wczytywaniu stron. Zmiany działają od razu, bez czyszczenia pamięci podręcznej forum.",
                 "intro": "Dodaj własne znaczniki, które zostaną wstawione do kodu HTML forum. Elementy są zapisywane w pamięci podręcznej i wydajnie serwowane – bez zapytań do bazy danych przy wczytywaniu strony.",
                 "location": "Elementy mogą być wstawiane do sekcji head lub na końcu sekcji body."
             },
@@ -32,7 +32,7 @@
                 "type_label": "Typ",
                 "pages_label": "Strony",
                 "active_label": "Aktywny",
-                "empty_text": "Brak elementów. Kliknij „Utwórz”, aby dodać pierwszy element sekcji head.",
+                "empty_text": "Nie ma tu jeszcze żadnych elementów.",
                 "delete_button": "Usuń",
                 "edit_button": "Edytuj",
                 "delete_confirm": "Czy na pewno chcesz usunąć ten element?",
@@ -107,7 +107,7 @@
                 },
                 "raw": {
                     "content_label": "HTML",
-                    "help_text": "Wpisz surowy kod HTML. Wskazówki preconnect są automatycznie generowane dla wszystkich znaczników link i script wskazujących na inne domeny. Kolejność i przełącznik aktywności działają normalnie, ale funkcje specyficzne dla typów (fetchpriority, defer itp.) nie są dostępne – jeśli ich potrzebujesz, użyj typu strukturalnego."
+                    "help_text": "Wpisz surowy kod HTML. Linki i skrypty z innych domen automatycznie otrzymują wskazówki preconnect. Kolejność i przełącznik aktywności działają normalnie, ale funkcje specyficzne dla typów (fetchpriority, defer itp.) nie są dostępne – jeśli ich potrzebujesz, użyj typu strukturalnego."
                 },
                 "preview_label": "Podgląd",
                 "preview_empty": "Wypełnij powyższe pola, aby zobaczyć podgląd.",
