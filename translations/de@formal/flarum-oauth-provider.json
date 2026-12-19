@@ -148,10 +148,10 @@
                     "oauth_disconnected_all": "Alle Anwendungen vom Konto von {username} getrennt{cause, select, logout_everywhere { durch Abmeldung an allen Orten} password_change { durch Ändern des Passworts} other {}}"
                 },
                 "oauth_client": {
-                    "created": "",
-                    "updated": "",
-                    "deleted": "",
-                    "secret_rotated": ""
+                    "created": "OAuth-Client {client} hinzugefügt",
+                    "updated": "OAuth-Client {client} bearbeitet",
+                    "deleted": "OAuth-Client {client} gelöscht",
+                    "secret_rotated": "Secret des OAuth-Clients {client} wurde aktualisiert"
                 }
             }
         }

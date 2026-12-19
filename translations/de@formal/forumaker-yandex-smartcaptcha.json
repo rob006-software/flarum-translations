@@ -14,9 +14,9 @@
                 "signup_help": "Bei der Registrierung eines Kontos Captcha anfordern",
                 "signin": "Bei der Anmeldung anzeigen",
                 "signin_help": "Bei der Anmeldung Captcha anfordern",
-                "signup_invisible": "",
-                "signin_invisible": "",
-                "invisible_help": "",
+                "signup_invisible": "Unsichtbares Captcha bei der Registrierung",
+                "signin_invisible": "Unsichtbares Captcha bei der Anmeldung",
+                "invisible_help": "Kein Kontrollkästchen: Die Überprüfung erfolgt beim Absenden des Formulars, und nur verdächtige Besucher erhalten eine Sicherheitsabfrage. Stattdessen zeigt Yandex in der Ecke der Seite einen kleinen Hinweis zur Datenverarbeitung an.",
                 "create_here": "Erstelle ein Captcha {link}, um deine Schlüssel zu erhalten",
                 "here": "hier"
             }
@@ -25,7 +25,7 @@
             "validation": {
                 "captcha_required": "Bitte bestätige, dass du kein Roboter bist",
                 "captcha_invalid": "Bitte bestätige, dass du kein Roboter bist",
-                "captcha_failed": ""
+                "captcha_failed": "Das Captcha konnte nicht geladen werden. Bitte überprüfe deine Internetverbindung und versuche es erneut."
             }
         }
     }
