@@ -114,11 +114,11 @@
                 "private_discussion_added": "[Discussão Privada] {display_name} adicionou-o a uma discussão privada"
             },
             "body": {
-                "private_discussion_created": "{actor_display_name} iniciou uma nova discussão privada consigo como destinatário: {discussion_title}.\n\nVeja aqui:\n{discussion_url}\n\nTalvez seja necessário entrar antes de aceder a este ligação.\n",
-                "private_discussion_replied": "{actor_display_name} publicou numa discussão privada consigo como destinatário: {discussion_title}.\n\nVeja aqui:\n{post_url}\n\nTalvez seja necessário entrar antes de aceder a este ligação.\n",
+                "private_discussion_created": "{actor_display_name} iniciou uma nova discussão privada consigo como destinatário: {discussion_title}.\n\nVeja aqui:\n{discussion_url}\n\nTalvez seja necessário entrar antes de aceder a esta ligação.\n",
+                "private_discussion_replied": "{actor_display_name} publicou numa discussão privada consigo como destinatário: {discussion_title}.\n\nVeja aqui:\n{post_url}\n\nTalvez seja necessário entrar antes de aceder a esta ligação.\n",
                 "recipient_removed": "{actor_display_name} saiu da discussão privada {discussion_title} e deixou de poder ver o seu conteúdo.\n\nConsulte a discussão:\n{discussion_url}\n\nPoderá ser necessário iniciar sessão antes de abrir esta ligação.\n",
-                "private_discussion_added": "{actor_display_name} adicionou-o a uma discussão privada existente: {discussion_title}.\n\nVeja aqui:\n{discussion_url}\n\nTalvez seja necessário entrar antes de aceder a este ligação.\n",
-                "made_public": "{actor_display_name} removeu todos os destinatários e tornou a discussão pública: {discussion_title}.\n\nVeja aqui:\n{discussion_url}\n\nTalvez seja necessário entrar antes de aceder a este ligação.\n"
+                "private_discussion_added": "{actor_display_name} adicionou-o a uma discussão privada existente: {discussion_title}.\n\nVeja aqui:\n{discussion_url}\n\nTalvez seja necessário entrar antes de aceder a esta ligação.\n",
+                "made_public": "{actor_display_name} removeu todos os destinatários e tornou a discussão pública: {discussion_title}.\n\nVeja aqui:\n{discussion_url}\n\nTalvez seja necessário entrar antes de aceder a esta ligação.\n"
             }
         },
         "lib": {

@@ -10,7 +10,7 @@
                 "icon_text": "=> core.ref.icon_text",
                 "icon_additional_text": "Se quiser usar um ícone de marca, o prefixo é <code>fab fa-</code>.",
                 "type": {
-                    "heading": "O que este ligação faz",
+                    "heading": "O que esta ligação faz",
                     "internal": {
                         "label": "Leva a uma página deste fórum",
                         "help": "Abre sem recarregar a página."
@@ -21,7 +21,7 @@
                     },
                     "label": {
                         "label": "Não leva a lugar nenhum",
-                        "help": "Apresentado como um etiqueta. Use para dar nome a um grupo de ligações."
+                        "help": "Apresentada como etiqueta. Use-a para dar nome a um grupo de ligações."
                     }
                 },
                 "url_label": "=> fof-links.ref.url",
@@ -34,7 +34,7 @@
                     "external": "https://example.com"
                 },
                 "options_label": "Opções",
-                "open_newtab": "Abrir numa nova separador",
+                "open_newtab": "Abrir num novo separador",
                 "use_rel_me": "Adicionar um atributo <code>rel=\"me\"</code>",
                 "use_rel_me_help": "Permite que o sítio de destino da ligação verifique que este fórum é seu.",
                 "visibility": {
@@ -43,7 +43,7 @@
                     "help-disabled": "Guarde a ligação antes de escolher quem a pode ver.",
                     "guest-only": {
                         "label": "Mostrar apenas para {guest}",
-                        "help": "Utilizadores autenticados não verão este ligação. A permissão acima deve estar definida como {everyone}."
+                        "help": "Os utilizadores com sessão iniciada não verão esta ligação. A permissão acima deve estar definida como {everyone}."
                     }
                 },
                 "submit_button": "=> core.ref.save_changes",

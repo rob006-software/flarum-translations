@@ -42,7 +42,7 @@
                 "storage_not_installed": "Procurando Amazon S3, Cloudflare R2 ou Qiniu? Eles precisam de um pacote extra — veja <a>como instalar adaptadores de armazenamento</a>.",
                 "local_cdn": "Opcional. Se disponibiliza <code>assets/files</code> através de uma CDN, introduza o endereço URL de base para que as ligações dos ficheiros carregados o utilizem. Deixe em branco para disponibilizar os ficheiros diretamente a partir do fórum.\n",
                 "s3_provider": "Escolher o provedor define o formato do endpoint, o estilo de endereçamento e o suporte a ACL abaixo. Escolha \"Other S3-compatible\"\nse o seu não estiver na lista.\n",
-                "s3_endpoint": "O URL da API S3 do provedor — não o URL pública do seu bucket. O Amazon S3 não precisa de uma.\n",
+                "s3_endpoint": "O endereço URL da API S3 do fornecedor — não o endereço URL público do bucket. O Amazon S3 não precisa dele.\n",
                 "s3_acl": "Enviada com cada objeto carregado. Deixe em branco para não enviar nenhuma: aplica-se a predefinição do fornecedor ou do bucket (normalmente privada).\nDeixe em branco para buckets do Amazon S3 com as ACL desativadas, a predefinição desde abril de 2023.\nUtilize <code>public-read</code> se os ficheiros tiverem de estar acessíveis diretamente a partir do bucket.\n",
                 "s3_acl_unsupported": "{provider} não suporta listas de controlo de acesso (ACL). Defina o acesso público no painel do próprio fornecedor.\n",
                 "s3_path_style": "Coloca o bucket no caminho do endereço URL, em vez de no nome do servidor. O MinIO e o Cloudflare R2 exigem esta opção, que é configurada automaticamente ao escolher um fornecedor.\n",
@@ -316,11 +316,11 @@
                     "loading": "A ocultar o ficheiro..."
                 },
                 "hide_shared_file": {
-                    "btn_a11y_label_hide": "Tornar \"{fileName}\" privado (sem URL pública)",
-                    "btn_a11y_label_show": "Tornar \"{fileName}\" público (com URL pública)",
+                    "btn_a11y_label_hide": "Tornar \"{fileName}\" privado (sem endereço URL público)",
+                    "btn_a11y_label_show": "Tornar \"{fileName}\" público (com endereço URL público)",
                     "hide_confirmation": "Tem a certeza de que pretende tornar «{fileName}» privado? Isto remove o endereço URL público do ficheiro sem afetar as publicações existentes. O ficheiro também deixa de aparecer no gestor de multimédia para utilizadores sem autorização.",
                     "hide_success": "Ficheiro tornado privado",
-                    "show_confirmation": "Tem a certeza de que pretende tornar \"{fileName}\" público? Tornar um ficheiro público o deixa acessível a qualquer pessoa com o URL pública, e qualquer um poderá partilhá-lo pelo gestor de multimédia.",
+                    "show_confirmation": "Tem a certeza de que pretende tornar \"{fileName}\" público? Um ficheiro público fica acessível a qualquer pessoa com o endereço URL público e qualquer pessoa o poderá partilhar pelo gestor de multimédia.",
                     "show_success": "Ficheiro tornado público",
                     "hide_fail": "Não foi possível tornar o ficheiro \"{fileName}\" privado",
                     "show_fail": "Não foi possível tornar o ficheiro \"{fileName}\" público",

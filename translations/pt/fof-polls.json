@@ -28,7 +28,7 @@
                 "options_color_blend": "Cor do texto com mistura de cores nas opções da sondagem",
                 "options_color_blend_help": "Utilize esta opção para misturar cores e fazer com que as opções da sondagem sejam mais legíveis. Desativar se esta função causar problemas com a aparência do fórum, reduzindo a legibilidade.",
                 "max_image_upload_size": "Tamanho máximo de carregamento de imagem (KB)",
-                "max_image_upload_size_help": "O tamanho máximo de ficheiro para carregamento de imagens, em kilobytes. As imagens são convertidas automaticamente para WebP e redimensionadas após o carregamento, então o tamanho final armazenado costuma ser bem menor. O predefinição é 10240 KB (10 MB).",
+                "max_image_upload_size_help": "O tamanho máximo de ficheiro para carregamento de imagens, em kilobytes. As imagens são convertidas automaticamente para WebP e redimensionadas após o carregamento, pelo que o tamanho final armazenado costuma ser bastante menor. O valor predefinido é 10240 KB (10 MB).",
                 "image_height": "Redimensionar altura da imagem (px)",
                 "image_width": "Redimensionar largura da imagem (px)",
                 "image_dimensions_help": "As dimensões base das imagens armazenadas. Variantes HiDPI (@2x, @3x) são geradas automaticamente quando a imagem original é grande o bastante."
@@ -197,7 +197,7 @@
                     "help": "Envie uma imagem para ser exibida junto à sondagem (opcional).",
                     "alt_label": "Texto alternativo da imagem",
                     "alt_help_text": "O texto é necessário quando se deifne uma imagem, sendo exibido caso a imagem não possa ser carregada.",
-                    "url_deprecated": "Esta sondagem usa um endereço URL de imagem externa. Endereços URL externos estão obsoletas e serão removidas numa versão futura. Reenvie a imagem utilizando o botão de carregamento."
+                    "url_deprecated": "Esta sondagem usa um endereço URL de imagem externa. Os endereços URL externos estão obsoletos e serão removidos numa versão futura. Reenvie a imagem utilizando o botão de carregamento."
                 },
                 "poll_option_image": {
                     "label": "Imagem de uma resposta da sondagem",

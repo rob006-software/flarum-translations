@@ -22,19 +22,19 @@
                 },
                 "results": {
                     "title": "Pedido de Alteração de Alcunha",
-                    "approved": "O seu pedido de alteração de alcunha foi aprovada",
+                    "approved": "O seu pedido de alteração de alcunha foi aprovado",
                     "dismiss_button": "=> core.ref.okay",
                     "new_name": "Seu alcunha foi alterado com sucesso para: {name}",
-                    "rejected": "O seu pedido de alteração de alcunha foi rejeitada",
+                    "rejected": "O seu pedido de alteração de alcunha foi rejeitado",
                     "reason": "Motivo da rejeição: <i>\"{reason}\"</i>.",
-                    "resubmit": "Agora Pode enviar uma nova pedido de alteração de alcunha nas definições da conta, se quiser."
+                    "resubmit": "Agora pode enviar um novo pedido de alteração de alcunha nas definições da conta, se quiser."
                 },
                 "request": {
                     "title": "Pedir Alteração de Alcunha",
-                    "current_request": "Já pediu a alteração do seu alcunha para \"{name}\". Pode atualizar ou eliminar a pedido.",
+                    "current_request": "Já pediu a alteração da sua alcunha para \"{name}\". Pode atualizar ou eliminar o pedido.",
                     "submit_button": "Enviar Pedido",
                     "delete_button": "Eliminar Pedido",
-                    "confirmation_message": "O seu pedido de alteração de alcunha foi enviada e aguarda aprovação.",
+                    "confirmation_message": "O seu pedido de alteração de alcunha foi enviado e aguarda aprovação.",
                     "dismiss_button": "=> core.ref.okay",
                     "deleted": "Pedido de alcunha eliminada."
                 }
@@ -53,19 +53,19 @@
                 },
                 "results": {
                     "title": "Pedido de Alteração de Nome de Utilizador",
-                    "approved": "O seu pedido de alteração de nome de utilizador foi aprovada",
+                    "approved": "O seu pedido de alteração de nome de utilizador foi aprovado",
                     "dismiss_button": "=> core.ref.okay",
                     "new_name": "Seu nome de utilizador foi alterado com sucesso para: {name}",
-                    "rejected": "O seu pedido de alteração de nome de utilizador foi rejeitada",
+                    "rejected": "O seu pedido de alteração de nome de utilizador foi rejeitado",
                     "reason": "Motivo da rejeição: <i>\"{reason}\"</i>.",
-                    "resubmit": "Agora Pode enviar uma nova pedido de alteração de nome de utilizador nas definições da conta, se quiser."
+                    "resubmit": "Agora pode enviar um novo pedido de alteração de nome de utilizador nas definições da conta, se quiser."
                 },
                 "request": {
                     "title": "Pedir Alteração de Nome de Utilizador",
-                    "current_request": "Já pediu a alteração do seu nome de utilizador para \"{name}\". Pode atualizar ou eliminar a pedido.",
+                    "current_request": "Já pediu a alteração do seu nome de utilizador para \"{name}\". Pode atualizar ou eliminar o pedido.",
                     "submit_button": "Enviar Pedido",
                     "delete_button": "Eliminar Pedido",
-                    "confirmation_message": "O seu pedido de alteração de nome de utilizador foi enviada e aguarda aprovação.",
+                    "confirmation_message": "O seu pedido de alteração de nome de utilizador foi enviado e aguarda aprovação.",
                     "dismiss_button": "=> core.ref.okay",
                     "deleted": "Pedido de nome de utilizador eliminada."
                 }
@@ -99,8 +99,8 @@
         "email": {
             "body": {
                 "noReasonProvided": "Nenhum motivo informado.",
-                "approved": "O seu pedido para alterar seu nome de utilizador para \"{new_username}\" foi aprovada por {actor_display_name}.\n\nAgora Pode entrar com seu novo nome de utilizador: {login_url}\n",
-                "rejected": "O seu pedido para alterar seu nome de utilizador de \"{old_username}\" para \"{requested_username}\" foi rejeitada por {actor_display_name}.\n\nMotivo: {reason}\n"
+                "approved": "O seu pedido para alterar o seu nome de utilizador para \"{new_username}\" foi aprovado por {actor_display_name}.\n\nAgora pode entrar com o seu novo nome de utilizador: {login_url}\n",
+                "rejected": "O seu pedido para alterar o seu nome de utilizador de \"{old_username}\" para \"{requested_username}\" foi rejeitado por {actor_display_name}.\n\nMotivo: {reason}\n"
             },
             "subject": {
                 "approved": "{display_name} aprovou a alteração do seu nome de utilizador para {requested_username}",

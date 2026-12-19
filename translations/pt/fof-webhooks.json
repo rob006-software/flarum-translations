@@ -41,7 +41,7 @@
         "admin": {
             "errors": {
                 "service_not_found": "O serviço \"{service}\" não foi encontrado.",
-                "url_invalid": "O endereço URL não é válida para o serviço selecionado.",
+                "url_invalid": "O endereço URL não é válido para o serviço selecionado.",
                 "tag_invalid": "Este webhook está restrito a uma etiqueta inválida. A restrição não será aplicada. Confirme se é isto que pretende.",
                 "tag_disabled": "Este webhook estava restrito a uma etiqueta, mas a extensão Tags está desativada. A restrição não será aplicada. Confirme se é isto que pretende."
             },
@@ -61,7 +61,7 @@
                 },
                 "help": {
                     "disabled": "Este webhook está desativado porque não tem nenhum evento ativado.",
-                    "general": "Aqui Pode adicionar, editar e remover webhooks do seu fórum.",
+                    "general": "Aqui pode adicionar, editar e remover webhooks do seu fórum.",
                     "tags": "Pode restringir webhooks a etiquetas específicas. Se selecionar alguma etiqueta, o webhook só será disparado se o evento ocorrer num recurso que tenha alguma das etiquetas selecionadas.",
                     "url": "O endpoint do webhook a ser executado"
                 },
