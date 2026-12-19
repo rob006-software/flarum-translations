@@ -428,6 +428,9 @@ return [
 	'ernestdefoe-longshot' => [
 		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/longshot/1.0.1/locale/en.yml',
 	],
+	'ernestdefoe-lookout' => [
+		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/lookout/1.2.2/locale/en.yml',
+	],
 	'ernestdefoe-maintenance' => [
 		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/maintenance/1.1.8/resources/locale/en.yml',
 	],
