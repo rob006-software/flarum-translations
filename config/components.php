@@ -574,7 +574,7 @@ return [
 		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/slow-mail/1.0.2/locale/en.yml',
 	],
 	'ernestdefoe-social-groups' => [
-		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/social-groups/v2.16.0/locale/en.yml',
+		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/social-groups/v2.16.1/locale/en.yml',
 	],
 	'ernestdefoe-sonic' => [
 		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/sonic/0.1.2/locale/en.yml',
