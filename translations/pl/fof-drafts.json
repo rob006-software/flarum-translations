@@ -14,17 +14,17 @@
         },
         "api": {
             "empty_draft_message": "W tym szkicu nie ma jeszcze nic do zapisania.",
-            "scheduled_in_past_error": ""
+            "scheduled_in_past_error": "Nie można zaplanować publikacji szkicu w przeszłości."
         },
         "console": {
             "scheduled_drafts_disabled": "Planowanie publikacji szkiców jest obecnie wyłączone.",
             "no_title_error": "Pominięto szkic: brakuje tytułu dyskusji.",
-            "cannot_reply_error": "",
-            "cannot_start_discussion_error": "",
-            "cannot_schedule_error": "",
-            "permission_denied_error": "",
-            "not_found_error": "",
-            "publish_failed_error": ""
+            "cannot_reply_error": "Pominięto szkic: nie możesz już odpowiadać w tej dyskusji.",
+            "cannot_start_discussion_error": "Pominięto szkic: nie masz uprawnień do rozpoczynania dyskusji.",
+            "cannot_schedule_error": "Pominięto szkic: nie masz już uprawnień do planowania publikacji szkiców.",
+            "permission_denied_error": "Pominięto szkic: nie masz uprawnień do jego opublikowania.",
+            "not_found_error": "Pominięto szkic: coś, do czego się odwołuje (np. tag), już nie istnieje.",
+            "publish_failed_error": "Pominięto szkic: nie udało się go opublikować."
         },
         "ref": {
             "schedule_draft": "Zaplanuj publikację"
@@ -36,7 +36,7 @@
                 "saved": "Zapisano!",
                 "exit_alert": "Porzucić zmiany w tym szkicu?",
                 "discard_empty_draft_alert": "Porzucić pusty szkic?",
-                "keep_empty_draft_button": ""
+                "keep_empty_draft_button": "Zachowaj szkic"
             },
             "dropdown": {
                 "empty_text": "Nie zapisałeś żadnych szkiców",
@@ -51,17 +51,17 @@
                 "delete_all_alert": "Czy na pewno chcesz usunąć wszystkie swoje szkice?"
             },
             "reply_draft_preview": {
-                "title": "",
-                "content_label": "",
-                "cannot_reply": "",
-                "discussion_unavailable": ""
+                "title": "Zapisana odpowiedź",
+                "content_label": "Treść szkicu",
+                "cannot_reply": "Nie możesz już odpowiadać w tej dyskusji. Nadal możesz skopiować swój szkic poniżej.",
+                "discussion_unavailable": "Pierwotna dyskusja jest niedostępna. Nadal możesz skopiować swój szkic poniżej."
             },
             "schedule_draft_modal": {
                 "title": "=> fof-drafts.ref.schedule_draft",
                 "text": "Zaplanuj automatyczną publikację szkicu w określonym czasie.",
                 "scheduled_text": "Zaplanowano publikację na {datetime}.",
-                "scheduled_error": "Zaplanowanie publikacji szkicu nie powiodło się: {error}.",
-                "reschedule_hint": "",
+                "scheduled_error": "Zaplanowanie publikacji szkicu nie powiodło się: {error}",
+                "reschedule_hint": "Zaplanuj publikację ponownie, aby spróbować jeszcze raz.",
                 "unschedule_button": "Wyłącz zaplanowaną publikację",
                 "unschedule_warning": "Czy na pewno chcesz wyłączyć zaplanowaną publikację tego szkicu?",
                 "reschedule_button": "Zaktualizuj zaplanowaną publikację",
@@ -87,9 +87,9 @@
         "admin": {
             "settings": {
                 "draftAutosaveEnable": "Domyślnie włączaj automatyczny zapis szkiców",
-                "draftAutosaveEnable-help": "",
+                "draftAutosaveEnable-help": "Po włączeniu tej opcji szkice nowych użytkowników są automatycznie zapisywane podczas pisania. Użytkownicy mogą to zmienić w swoich ustawieniach.",
                 "draftAutosaveInterval": "Domyślny interwał automatycznego zapisywania (w sekundach)",
-                "draftAutosaveInterval-help": ""
+                "draftAutosaveInterval-help": "Jak często (w sekundach) szkic nowego użytkownika jest zapisywany, gdy automatyczny zapis jest włączony. Użytkownicy mogą to zmienić w swoich ustawieniach."
             }
         }
     },

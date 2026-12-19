@@ -2,37 +2,37 @@
     "fof-pinned-posts": {
         "admin": {
             "permissions": {
-                "pin_posts_label": ""
+                "pin_posts_label": "Przypinanie postów"
             },
             "settings": {
-                "max_per_discussion_label": "",
-                "max_per_discussion_help": ""
+                "max_per_discussion_label": "Maksymalna liczba przypiętych postów w dyskusji",
+                "max_per_discussion_help": "Każdy przypięty post jest wczytywany razem z dyskusją, więc ustaw niewielką wartość."
             }
         },
         "api": {
-            "cannot_pin_post": "",
-            "limit_reached": ""
+            "cannot_pin_post": "Przypinać można tylko widoczne odpowiedzi – nie można przypiąć pierwszego posta ani postów zdarzeń.",
+            "limit_reached": "Ta dyskusja ma już {count, plural, one {# przypięty post} few {# przypięte posty} many {# przypiętych postów} other {# przypiętego posta}} – to maksymalna dozwolona liczba."
         },
         "forum": {
             "post_controls": {
-                "pin_button": "",
-                "unpin_button": ""
+                "pin_button": "Przypnij na górze",
+                "unpin_button": "Odepnij"
             },
             "post": {
-                "pinned": "",
-                "pinned_by": ""
+                "pinned": "Przypięty",
+                "pinned_by": "Przypięty przez {username}"
             },
             "pinned_posts": {
-                "heading": "",
-                "jump_button": "",
-                "show_more_button": "",
-                "show_less_button": ""
+                "heading": "{count, plural, one {Przypięty post} few {Przypięte posty} many {Przypięte posty} other {Przypięte posty}}",
+                "jump_button": "Przejdź do posta",
+                "show_more_button": "Pokaż więcej ({count})",
+                "show_less_button": "Pokaż mniej"
             },
             "notifications": {
-                "post_pinned_text": ""
+                "post_pinned_text": "{username} przypiął Twój post"
             },
             "settings": {
-                "notify_post_pinned_label": ""
+                "notify_post_pinned_label": "Ktoś przypiął mój post"
             }
         }
     },
@@ -40,8 +40,8 @@
         "lib": {
             "browser": {
                 "post": {
-                    "pinned": "",
-                    "unpinned": ""
+                    "pinned": "Przypięto {post} użytkownika {postuser} w dyskusji {discussion}",
+                    "unpinned": "Odpięto {post} użytkownika {postuser} w dyskusji {discussion}"
                 }
             }
         }
