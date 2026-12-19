@@ -3944,14 +3944,15 @@ Regeln werden von oben nach unten abgeglichen, und die erste Übereinstimmung ha
 >
 
 ```diff
--Wird auf jedes hochgeladene Objekt angewendet. Lasse das Feld leer, um die Standardeinstellung des Anbieters zu verwenden (in der Regel „private“).
--Verwende <code>public-read</code>, wenn Dateien direkt aus dem Bucket gelesen werden können müssen.
+-Wird mit jedem hochgeladenen Objekt gesendet. Lasse das Feld leer, um nichts zu senden: Es gilt die Standardeinstellung des Anbieters oder des Buckets (in der Regel „privat“).
+-Lasse das Feld bei Amazon S3-Buckets mit deaktivierten ACLs leer; dies ist seit April 2023 die Standardeinstellung.
+-Verwende <code>public-read</code>, wenn Dateien direkt aus dem Bucket lesbar sein müssen.
 +Wird auf jedes hochgeladene Objekt angewendet. Lassen Sie das Feld leer, um die Standardeinstellung des Anbieters zu verwenden (in der Regel „private“).
 +Verwenden Sie <code>public-read</code>, wenn Dateien direkt aus dem Bucket gelesen werden können müssen.
 
 ```
 
-Wird auf jedes hochgeladene Objekt angewendet. <del>Lasse</del><ins>Lassen Sie</ins> das Feld leer, um die Standardeinstellung des Anbieters zu verwenden (in der Regel „private“).<br /><del>Verwende</del><ins>Verwenden Sie</ins> &lt;code&gt;public-read&lt;/code&gt;, wenn Dateien direkt aus dem Bucket gelesen werden können müssen.<br />
+Wird <del>mit</del><ins>auf</ins> <del>jedem</del><ins>jedes</ins> <del>hochgeladenen</del><ins>hochgeladene</ins> Objekt <del>gesendet.</del><ins>angewendet.</ins> <del>Lasse</del><ins>Lassen Sie</ins> das Feld leer, um<del> nichts zu senden: Es gilt</del> die Standardeinstellung des Anbieters<del> oder</del> <del>des</del><ins>zu</ins> <del>Buckets</del><ins>verwenden</ins> (in der Regel <del>„privat“).</del><ins>„private“).</ins><br /><del>Lasse das Feld bei Amazon S3-Buckets mit deaktivierten ACLs leer; dies ist seit April 2023 die</del><ins>Verwenden</ins> <del>Standardeinstellung.<br />Verwende</del><ins>Sie</ins> &lt;code&gt;public-read&lt;/code&gt;, wenn Dateien direkt aus dem Bucket <del>lesbar</del><ins>gelesen</ins> <del>sein</del><ins>werden können</ins> müssen.<br />
 
 #### [`fof-upload.admin.help_texts.s3_acl_unsupported`](https://weblate.rob006.net/translate/flarum2/fof-upload/de@formal/?q=context%3A%3D%22fof-upload.admin.help_texts.s3_acl_unsupported%22)
 
