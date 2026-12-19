@@ -523,7 +523,7 @@ return [
 		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/ridge/v1.2.2/locale/en.yml',
 	],
 	'ernestdefoe-roleplay' => [
-		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/roleplay/v1.1.12/resources/locale/en.yml',
+		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/roleplay/v1.1.13/resources/locale/en.yml',
 	],
 	'ernestdefoe-rotation' => [
 		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/rotation/1.0.1/locale/en.yml',
