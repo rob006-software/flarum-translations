@@ -2,12 +2,12 @@
     "fof-secure-https": {
         "admin": {
             "settings": {
-                "replace": "HTTPS 経由のプロキシイメージ"
+                "replace": "画像をHTTPSプロキシで表示する"
             }
         },
         "forum": {
             "removed": "HTTPS をサポートしていないため、画像は非表示になっています。",
-            "show": "まだ表示する"
+            "show": "無視して表示"
         }
     }
 }
