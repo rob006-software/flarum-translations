@@ -367,7 +367,7 @@
             },
             "page": {
                 "load_failed": "Der Extension Manager konnte nicht geladen werden. Seine API hat nicht geantwortet – überprüfe die Browserkonsole und das Fehlerprotokoll deines Forums, um festzustellen, was schiefgelaufen ist.",
-                "load_timeout": "",
+                "load_timeout": "Die Seite des Extension Managers wurde nicht vollständig geladen. An deiner Website oder deinen Erweiterungen liegt kein Fehler vor; irgendetwas verhindert, dass diese Seite mit dem Forum kommunizieren kann. In der Browserkonsole kannst du nachsehen, woran das liegt.",
                 "try_again": "Erneut versuchen"
             },
             "release_notes": {
@@ -375,15 +375,15 @@
                 "on_github": "Versionen auf GitHub anzeigen",
                 "none": "Für diese Versionen wurden auf GitHub keine Versionshinweise veröffentlicht.",
                 "empty_release": "Zu dieser Version wurden keine Anmerkungen verfasst.",
-                "failed": ""
+                "failed": "Die Versionshinweise konnten gerade nicht von GitHub geladen werden."
             },
             "run": {
                 "abandoned": {
-                    "intro": "",
+                    "intro": "{count, plural, one {Ein Paket} other {# Pakete}} in dieser {mode, select, install {Installation} other {Aktualisierung}} {count, plural, one {wurde} other {wurden}} verworfen.",
                     "intro_stopped": "",
                     "announce": "",
-                    "no_replacement": "",
-                    "replaced": ""
+                    "no_replacement": "{package}: Es wurde kein Ersatz angegeben",
+                    "replaced": "{package}: verwende stattdessen {replacement}"
                 },
                 "working": "Wird aktualisiert",
                 "done": "Aktualisierung abgeschlossen",
@@ -410,7 +410,7 @@
                     "check_the_site": "Überprüfung der Website",
                     "work_out_what_changes": "Ermitteln, was sich ändern wird",
                     "check_file_permissions": "Dateiberechtigungen prüfen",
-                    "put_the_new_files_in_place": "",
+                    "put_the_new_files_in_place": "Neue Dateien an ihren Platz verschieben",
                     "register": "Composer-Einträge aktualisieren",
                     "migrations": "Datenbank-Migration ausführen",
                     "assets": "Assets veröffentlichen",
@@ -428,16 +428,16 @@
                 "rollback_failed": "",
                 "dismiss": "Verwerfen",
                 "reload_page": "Seite neu laden",
-                "reload_page_why": "",
+                "reload_page_why": "Auf dieser Seite werden bis zum Neuladen weiterhin der Code und die Versionsnummern der vorherigen Versionen angezeigt.",
                 "another_driver": "Ein Hintergrundprozess führt gerade den nächsten Schritt aus, daher überwacht diese Seite lediglich.",
-                "nothing_moved": "",
+                "nothing_moved": "Seit ein paar Minuten hat sich nichts getan. Das ist normal, während Composer gerade etwas ausarbeitet; sollte es so bleiben, solltest du einen Blick auf das untenstehende Protokoll werfen.",
                 "cannot_drive": "",
                 "cannot_reach_short": "",
                 "cannot_reach": "",
                 "poll_paused": "",
                 "keep_trying": "",
                 "swapping_now": "",
-                "stop": "",
+                "stop": "Aktualisierung stoppen",
                 "stop_confirm": "",
                 "stopping": "",
                 "stop_failed": ""
@@ -582,10 +582,10 @@
                 "pinned_to": "",
                 "plan_unwritable": "Der Plan konnte nicht unter {path} gespeichert werden. Bitte überprüfe, ob der Speicherplatz nicht erschöpft ist und ob das Verzeichnis beschreibbar ist. Es wurden keine Änderungen vorgenommen.",
                 "registered": "Composer ist nun über die Änderung informiert",
-                "swapped": "",
+                "swapped": "{count, plural, one {# Paket wurde} other {# Pakete wurden}} eingerichtet",
                 "swap_copies": "",
-                "reread_done": "",
-                "resolve_failed": "",
+                "reread_done": "Der Webserver hat die neuen Dateien erneut eingelesen.",
+                "resolve_failed": "Composer konnte eine Aktualisierung nicht durchführen:",
                 "abandoned_blocked": "",
                 "resolve_gave_up": "",
                 "resolve_retrying": "",
