@@ -353,8 +353,8 @@
                 "top_posts": "Top Reacted Posts"
             },
             "primary_group": {
-                "title": "Profile Group Badge",
-                "help": "Choose which group displays on your profile card.",
+                "title": "Primary group",
+                "help": "The group shown as your badge. Pick None to show all your groups.",
                 "empty": "You haven't joined any groups yet.",
                 "none": "None",
                 "saving": "Saving…",
@@ -484,7 +484,14 @@
                 "home_feed_label": "Home feed with group posts",
                 "home_feed_help": "Adds a Home page at /home-feed that lists forum discussions and group posts together, newest activity first. Visitors see posts from public groups and from private groups they belong to. To make it the forum's front page, pick it under Basics → Home page.",
                 "global_search_label": "Include groups in the forum search",
-                "global_search_help": "Adds a Groups tab to the search, with group names and the titles and posts of group threads. People only find groups they can see; a private group's content never shows to non-members."
+                "global_search_help": "Adds a Groups tab to the search, with group names and the titles and posts of group threads. People only find groups they can see; a private group's content never shows to non-members.",
+                "card_badges_label": "Group badges on user cards",
+                "card_badges_help": "The row of a member's groups on their card. Hover cards open from a member's name on a post.",
+                "card_badges_everywhere": "Profile page and hover cards on posts",
+                "card_badges_profile": "Profile page only",
+                "card_badges_hidden": "Hidden",
+                "card_primary_picker_label": "Primary group picker on profile",
+                "card_primary_picker_help": "Also shows the picker on a member's own profile page. Members always pick their primary group in Settings → Primary group."
             },
             "home_page_option": "Home feed (Social Groups)",
             "permissions": {
