@@ -60,14 +60,14 @@
                 "confirm_disable_2fa_title": "Potwierdzenie wyłączenia uwierzytelniania dwuskładnikowego",
                 "confirm_disable_2fa_text": "Czy na pewno chcesz wyłączyć uwierzytelnianie dwuskładnikowe?",
                 "confirm_disable_2fa_text_other_user": "Czy na pewno chcesz wyłączyć uwierzytelnianie dwuskładnikowe dla {username}? Spowoduje to usunięcie wszystkich kodów zapasowych i wyłączenie 2FA dla konta użytkownika.",
-                "test_code_heading": "",
-                "test_code_title": "",
-                "test_code_description": "",
-                "test_code_button": "",
-                "test_code_message": "",
-                "test_code_passed": "",
-                "test_code_incomplete": "",
-                "test_code_failed": "",
+                "test_code_heading": "Przetestuj aplikację uwierzytelniającą",
+                "test_code_title": "Przetestuj kod",
+                "test_code_description": "Sprawdź, czy kody z aplikacji są akceptowane",
+                "test_code_button": "Przetestuj kod",
+                "test_code_message": "Wprowadź token z aplikacji uwierzytelniającej, aby sprawdzić, czy działa. Kodów zapasowych nie można tu przetestować.",
+                "test_code_passed": "Token jest prawidłowy. Twoja aplikacja uwierzytelniająca działa.",
+                "test_code_incomplete": "Wprowadź 6-cyfrowy token wyświetlany w aplikacji uwierzytelniającej.",
+                "test_code_failed": "Token nie został zaakceptowany. Sprawdź, czy zegar urządzenia jest ustawiany automatycznie i czy używasz wpisu dla tego forum.",
                 "change_device_heading": "Zmień urządzenie uwierzytelniające",
                 "change_device_title": "Zmień urządzenie",
                 "change_device_description": "Przenieś 2FA na nowe urządzenie",
@@ -79,10 +79,10 @@
                 "verify_new_device_message": "Teraz wprowadź token z nowego urządzenia, aby zakończyć zmianę.",
                 "enter_new_token": "Wprowadź token z nowego urządzenia",
                 "new_backup_codes": "Twoje nowe kody zapasowe",
-                "regenerate_backup_codes_heading": "",
-                "regenerate_backup_codes_message": "",
-                "regenerate_backup_codes_button": "",
-                "regenerate_backup_codes_invalid_token": "",
+                "regenerate_backup_codes_heading": "Wygeneruj nowe kody zapasowe",
+                "regenerate_backup_codes_message": "Wprowadź token z aplikacji uwierzytelniającej, aby otrzymać nowy zestaw kodów zapasowych. Obecne kody zapasowe przestaną działać.",
+                "regenerate_backup_codes_button": "Wygeneruj nowe kody",
+                "regenerate_backup_codes_invalid_token": "Token jest nieprawidłowy. Wprowadź token z aplikacji uwierzytelniającej – nie można tu użyć kodów zapasowych.",
                 "device_changed_confirmation": "Urządzenie uwierzytelniające zostało pomyślnie zmienione.",
                 "continue_button": "Kontynuuj",
                 "cannot_disable": "Bieżąca konfiguracja uniemożliwia wyłączenie uwierzytelniania dwuskładnikowego.",
@@ -94,58 +94,58 @@
                 "manual_entry_instruction": "Wprowadź podany kod do aplikacji uwierzytelniającej, a następnie wprowadź wygenerowany token, aby włączyć uwierzytelnianie dwuskładnikowe."
             },
             "security_keys": {
-                "heading": "",
-                "help": "",
-                "none": "",
-                "unsupported": "",
-                "add_button": "",
-                "remove_button": "",
-                "added_on": "",
-                "last_used": "",
-                "never_used": "",
-                "add_modal_title": "",
-                "name_label": "",
-                "name_placeholder": "",
-                "current_token_label": "",
-                "add_submit": "",
-                "added_confirmation": "",
-                "removed_confirmation": "",
-                "confirm_remove": "",
-                "use_key_button": "",
-                "cancelled": "",
-                "two_factor_required": "",
-                "too_many": "",
-                "name_invalid": "",
-                "invalid_credential": "",
-                "already_registered": "",
-                "no_keys": ""
+                "heading": "Klucze bezpieczeństwa",
+                "help": "Używaj sprzętowego klucza bezpieczeństwa lub klucza dostępu zamiast kodu z aplikacji. Aplikacja i kody zapasowe nadal działają, więc zachowaj je na wypadek utraty klucza.",
+                "none": "Nie dodano jeszcze żadnych kluczy bezpieczeństwa.",
+                "unsupported": "Ta przeglądarka nie obsługuje kluczy bezpieczeństwa.",
+                "add_button": "Dodaj klucz bezpieczeństwa",
+                "remove_button": "Usuń",
+                "added_on": "Dodano: {date}",
+                "last_used": "Ostatnie użycie: {date}",
+                "never_used": "Nigdy nie użyto",
+                "add_modal_title": "Dodaj klucz bezpieczeństwa",
+                "name_label": "Nazwa",
+                "name_placeholder": "np. YubiKey przy breloku",
+                "current_token_label": "Token z aplikacji uwierzytelniającej",
+                "add_submit": "Przejdź do klucza bezpieczeństwa",
+                "added_confirmation": "Klucz bezpieczeństwa został dodany.",
+                "removed_confirmation": "Klucz bezpieczeństwa został usunięty.",
+                "confirm_remove": "Czy na pewno chcesz usunąć klucz bezpieczeństwa „{name}”? Nadal możesz logować się za pomocą aplikacji uwierzytelniającej.",
+                "use_key_button": "Użyj klucza bezpieczeństwa",
+                "cancelled": "Klucz bezpieczeństwa nie został użyty. Spróbuj ponownie.",
+                "two_factor_required": "Przed dodaniem klucza bezpieczeństwa włącz uwierzytelnianie dwuskładnikowe z aplikacją uwierzytelniającą.",
+                "too_many": "Nie możesz dodać więcej kluczy bezpieczeństwa (limit: {count}).",
+                "name_invalid": "Nadaj kluczowi nazwę o długości do 50 znaków.",
+                "invalid_credential": "Nie udało się dodać klucza bezpieczeństwa. Spróbuj ponownie.",
+                "already_registered": "Ten klucz bezpieczeństwa został już dodany.",
+                "no_keys": "Twoje konto nie ma już żadnych kluczy bezpieczeństwa. Użyj kodu z aplikacji uwierzytelniającej."
             },
             "log_in": {
                 "two_factor_placeholder": "Token 2FA, np. 123456",
                 "two_factor_required_message": "Aby kontynuować, wymagany jest ważny token uwierzytelniania dwuskładnikowego.",
                 "two_factor_incorrect_message": "Nieprawidłowy kod 2FA. Spróbuj ponownie.",
-                "two_factor_restart_message": ""
+                "two_factor_restart_message": "Zaloguj się ponownie, aby kontynuować."
             }
         },
         "email": {
             "subject": {
                 "status_changed": "Uwierzytelnianie dwuskładnikowe {type} dla Twojego konta",
-                "backup_codes_regenerated": "",
-                "security_key_added": "",
-                "security_key_removed": ""
+                "backup_codes_regenerated": "Nowe kody zapasowe uwierzytelniania dwuskładnikowego dla Twojego konta",
+                "security_key_added": "Do Twojego konta dodano klucz bezpieczeństwa",
+                "security_key_removed": "Z Twojego konta usunięto klucz bezpieczeństwa"
             },
             "body": {
-                "status_changed": "Witaj {recipient_display_name},\n\nUwierzytelnianie dwuskładnikowe zostało {type} dla Twojego konta na {forum_url}.\n\nJeśli zainicjowałeś tę akcję, dalsze kroki nie są konieczne. Jeśli nie autoryzowałeś tej zmiany, skontaktuj się natychmiast z administratorami forum.\n",
-                "backup_codes_regenerated": "",
-                "security_key_added": "",
-                "security_key_removed": ""
+                "status_changed": "Uwierzytelnianie dwuskładnikowe zostało {type} dla Twojego konta na {forum_url}.\n\nJeśli zainicjowałeś tę akcję, dalsze kroki nie są konieczne. Jeśli nie autoryzowałeś tej zmiany, skontaktuj się natychmiast z administratorami forum.\n",
+                "backup_codes_regenerated": "Dla Twojego konta na {forum_url} wygenerowano nowe kody zapasowe uwierzytelniania dwuskładnikowego. Poprzednie kody zapasowe przestały działać.\n\nJeśli zainicjowałeś tę akcję, dalsze kroki nie są konieczne. Jeśli nie autoryzowałeś tej zmiany, skontaktuj się natychmiast z administratorami forum.\n",
+                "security_key_added": "Do Twojego konta na {forum_url} dodano klucz bezpieczeństwa „{key_name}”. Można go teraz używać zamiast kodu z aplikacji uwierzytelniającej.\n\nJeśli to Ty dodałeś ten klucz, dalsze kroki nie są konieczne. Jeśli nie, skontaktuj się natychmiast z administratorami forum.\n",
+                "security_key_removed": "Z Twojego konta na {forum_url} usunięto klucz bezpieczeństwa „{key_name}”.\n\nJeśli to Ty usunąłeś ten klucz, dalsze kroki nie są konieczne. Jeśli nie, skontaktuj się natychmiast z administratorami forum.\n"
             },
             "status_type": {
                 "enabled": "włączone",
                 "disabled": "wyłączone",
                 "device_changed": "przeniesione na nowe urządzenie",
-                "security_key_added": "",
-                "security_key_removed": ""
+                "security_key_added": "zmienione (dodano klucz bezpieczeństwa)",
+                "security_key_removed": "zmienione (usunięto klucz bezpieczeństwa)"
             }
         },
         "views": {
@@ -153,8 +153,8 @@
                 "two_factor_token_placeholder": "Kod 2FA (jeśli jest włączony na Twoim koncie)",
                 "two_factor_required_message": "Na tym koncie włączono uwierzytelnianie dwuskładnikowe. Wprowadź kod z aplikacji uwierzytelniającej lub kod zapasowy.",
                 "two_factor_incorrect_message": "Nieprawidłowy kod 2FA. Spróbuj ponownie.",
-                "use_security_key_button": "",
-                "security_key_failed": ""
+                "use_security_key_button": "Użyj klucza bezpieczeństwa",
+                "security_key_failed": "Klucz bezpieczeństwa nie został użyty. Spróbuj ponownie."
             },
             "reset_password": {
                 "two_factor_token_label": "Token uwierzytelniania dwuskładnikowego"
@@ -180,7 +180,7 @@
         "lib": {
             "data": {
                 "twofactordata": {
-                    "export_description": "Eksportuje status 2FA i zaszyfrowane kody zapasowe.",
+                    "export_description": "Eksportuje status 2FA i nazwy kluczy bezpieczeństwa.",
                     "delete_description": "Usuwa wszystkie dane związane z 2FA."
                 }
             }
@@ -193,10 +193,10 @@
                     "two_factor_enabled": "Włączono uwierzytelnianie dwuskładnikowe dla użytkownika {username}",
                     "two_factor_disabled": "Wyłączono uwierzytelnianie dwuskładnikowe dla użytkownika {username}",
                     "two_factor_device_changed": "Zmieniono urządzenie uwierzytelniające użytkownika {username}",
-                    "two_factor_backup_codes_regenerated": "",
+                    "two_factor_backup_codes_regenerated": "Wygenerowano nowe kody zapasowe uwierzytelniania dwuskładnikowego użytkownika {username}",
                     "two_factor_backup_code_used": "Użyto zapasowego kodu uwierzytelniania dwuskładnikowego użytkownika {username} (pozostało: {remaining})",
-                    "two_factor_security_key_added": "",
-                    "two_factor_security_key_removed": ""
+                    "two_factor_security_key_added": "Dodano klucz bezpieczeństwa „{name}” dla użytkownika {username}",
+                    "two_factor_security_key_removed": "Usunięto klucz bezpieczeństwa „{name}” użytkownika {username}"
                 },
                 "group": {
                     "two_factor_required": "Włączono wymóg uwierzytelniania dwuskładnikowego dla grupy {name}",
