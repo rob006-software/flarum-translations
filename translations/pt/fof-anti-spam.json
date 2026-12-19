@@ -84,9 +84,9 @@
                     "spam_threshold_help": "Conteúdo com pontuação de spam igual ou superior a este valor será desaprovado automaticamente (requer a extensão flarum/approval).",
                     "actions_heading": "Ações Automáticas",
                     "auto_unapprove_label": "Desaprovar spam automaticamente",
-                    "auto_unapprove_help": "Quando ativado, o conteúdo que atingir o limite de spam será enviado para a fila de aprovação (requer flarum/approval). Os moderadores precisarão aprovar o conteúdo antes que ele fique visível.",
+                    "auto_unapprove_help": "Quando ativado, o conteúdo que atingir o limite de spam será enviado para a fila de aprovação (requer flarum/approval). Os moderadores terão de aprovar o conteúdo antes de este ficar visível.",
                     "auto_flag_label": "Sinalizar spam automaticamente",
-                    "auto_flag_help": "Quando ativado, o conteúdo que atingir o limite de sinalização será sinalizado automaticamente para revisão dos moderadores (requer flarum/flags). O motivo da sinalização incluirá detalhes de por que o conteúdo foi detetado como spam.",
+                    "auto_flag_help": "Quando ativado, o conteúdo que atingir o limite de sinalização será sinalizado automaticamente para revisão dos moderadores (requer flarum/flags). O motivo da sinalização incluirá detalhes sobre o motivo pelo qual o conteúdo foi detetado como spam.",
                     "flag_account_label": "Conta que assinala denúncias de spam",
                     "flag_account_help": "Apresentada como autora das denúncias automáticas de spam na fila de moderação. Por predefinição, o primeiro administrador é o autor das denúncias.",
                     "flag_account_default": "Predefinição: o primeiro administrador",
@@ -160,7 +160,7 @@
                 "registrations_blocked": "Registos bloqueados",
                 "users_marked": "Utilizadores sinalizados por envio de spam",
                 "posts_flagged": "Publicações sinalizadas como spam",
-                "awaiting_review": "Sinalizações aguardando revisão",
+                "awaiting_review": "Sinalizações a aguardar revisão",
                 "this_week": "{count, plural, one {# nesta semana} other {# nesta semana}}",
                 "vs_last_week": "Comparado com os sete dias anteriores",
                 "top_reason": "Mais frequente: {reason} ({count, plural, one {# bloqueio} other {# bloqueios}})",
@@ -259,7 +259,7 @@
             },
             "message": {
                 "profile": {
-                    "blocked": "Isto parece spam, por isso não foi guardado. Remova quaisquer links ou dados de contato e tente novamente."
+                    "blocked": "Isto parece spam, por isso não foi guardado. Remova quaisquer links ou dados de contacto e tente novamente."
                 },
                 "honeypot": {
                     "refused": "Não foi possível concluir o seu registo.",

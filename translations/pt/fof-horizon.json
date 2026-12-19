@@ -8,7 +8,7 @@
                 "mail_help": "Define quantos e-mails podem ser enviados em simultâneo. Cada processo de trabalho envia um e-mail de cada vez, pelo que o valor corresponde ao número de mensagens que podem sair ao mesmo tempo. Utilize o limite de ligações simultâneas do serviço de e-mail para evitar excedê-lo. Para usar o valor predefinido (1), deixe em branco.\n",
                 "email_concurrency": "E-mails de saída simultâneos",
                 "email_concurrency_help": "O número máximo de e-mails entregues de uma só vez. Uma variável de ambiente\n(REDIS_HORIZON_EMAIL_CONCURRENCY) ou um valor no config.php, se definidos,\nsubstituem este valor.\n",
-                "trim_title": "Configurações de Limpeza",
+                "trim_title": "Definições de limpeza",
                 "trim_help": "Aqui pode configurar durante quanto tempo (em minutos) pretende que o Horizon\nmantenha os jobs recentes e os jobs com falha. Normalmente, os jobs recentes são mantidos\ndurante uma hora, enquanto todos os jobs com falha são guardados durante uma semana inteira.\n",
                 "trim_recent": "Limpar Jobs Recentes",
                 "trim_recent_help": "Esta tabela é utilizada para apresentar os jobs recentes no painel do Horizon.\n",
@@ -22,7 +22,7 @@
                 "trim_failed_help": "Esta tabela é utilizada para apresentar os jobs com falha no painel do Horizon.\n",
                 "trim_monitored": "Limpar Jobs Monitorizados",
                 "trim_monitored_help": "Esta tabela é utilizada para apresentar os jobs monitorizados no painel do Horizon.\n",
-                "supervisor_title": "Configurações de Workers",
+                "supervisor_title": "Definições dos workers",
                 "supervisor_help": "O Horizon executa os workers da fila em perfis por níveis (standard, fast,\nlong, emails). A quantidade de workers, a memória e as filas são configuradas por\nimplementação através das variáveis de ambiente REDIS_HORIZON_*, config.php (na\nchave \"horizon\") ou do extender Horizon no extend.php — consulte o README da\nextensão. Reinicie o Horizon após alterar a configuração dos workers.\n",
                 "memory_limit": "Limite de Memória do Processo Mestre (MB)",
                 "memory_limit_help": "Limite de memória do processo supervisor mestre do Horizon: ao ultrapassá-lo, o\nmestre reinicia-se automaticamente. A memória de cada worker é definida pelo seu supervisor.\n"

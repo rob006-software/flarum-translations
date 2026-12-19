@@ -16,11 +16,11 @@
             },
             "badge": {
                 "following_tag_tooltip": "A seguir",
-                "lurking_tag_tooltip": "Espiando"
+                "lurking_tag_tooltip": "A espreitar"
             },
             "sub_controls": {
                 "header": "Inscrição em {tagName}",
-                "subscription_label": "Selecione seu nível de inscrição em {tagName}",
+                "subscription_label": "Selecione o seu nível de inscrição em {tagName}",
                 "follow_button": "Seguir",
                 "following_button": "=> fof-follow-tags.ref.following",
                 "following_text": "Sê notificado de todas as novas discussões.",
@@ -63,7 +63,7 @@
                 "following_none_label": "=> fof-follow-tags.ref.filtering_options.none",
                 "following_tags_label": "=> fof-follow-tags.ref.filtering_options.tags",
                 "prompt_new_users_label": "Pedir aos novos utilizadores que escolham etiquetas para seguir",
-                "prompt_new_users_help": "Utilizadores que ainda não confirmaram a escolha verão um modal pedindo que sigam etiquetas. O modal voltará a cada visita até que pressionem \"Continuar para o fórum\".\n",
+                "prompt_new_users_help": "Utilizadores que ainda não confirmaram a escolha verão um modal a pedir que sigam etiquetas. O modal voltará a aparecer em cada visita até que cliquem em \"Continuar para o fórum\".\n",
                 "prompt_button_on_following_page_label": "Mostrar um botão \"Escolher etiquetas para seguir\" na página A seguir",
                 "prompt_tag_strategy_label": "Etiquetas a oferecer no modal",
                 "prompt_tag_strategy_options": {
@@ -115,7 +115,7 @@
             "following": "A seguir",
             "hiding": "Escondendo",
             "ignoring": "Ignorando",
-            "lurking": "Espiando",
+            "lurking": "A espreitar",
             "filtering_options": {
                 "none": "Discussões seguidas",
                 "tags": "Tags seguidas"

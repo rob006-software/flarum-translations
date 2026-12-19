@@ -35,11 +35,11 @@
                 "resize": "Escolha se pretende redimensionar as imagens antes de as carregar. Pode definir uma largura e uma altura máximas em píxeis. O redimensionamento mantém as proporções das imagens.\n",
                 "client_extension": "Por predefinição, a extensão Upload escolhe uma extensão de ficheiro segura com base no tipo MIME. Alguns ficheiros ZIP ou com dados binários podem receber uma extensão genérica em vez da esperada. Introduza, separadas por vírgulas, as extensões de ficheiro que pretende manter exatamente como estão.\n",
                 "thumbnails": "Gera uma miniatura reduzida das imagens durante o carregamento. A miniatura aparece na publicação e, ao clicar nela, o ficheiro original abre num novo separador, na resolução original. As miniaturas reduzem o consumo de largura de banda e o tamanho das páginas em fóruns com muitas imagens grandes.\n",
-                "thumbnail_quality": "Qualidade de codificação de 1 a 100, aplicada às miniaturas WebP e JPEG. Valores mais altos ficam mais nítidos,\nmas geram ficheiros maiores. Miniaturas GIF e PNG não têm perdas e ignoram esta configuração.\nAs miniaturas existentes mantêm a qualidade atual até serem regeneradas com o comando de backfill.\n",
+                "thumbnail_quality": "Qualidade de codificação de 1 a 100, aplicada às miniaturas WebP e JPEG. Valores mais altos ficam mais nítidos,\nmas geram ficheiros maiores. Miniaturas GIF e PNG não têm perdas e ignoram esta definição.\nAs miniaturas existentes mantêm a qualidade atual até serem regeneradas com o comando de backfill.\n",
                 "watermark": "Escolha se as imagens receberão uma marca de água durante o upload. As marcas de água são adicionadas a imagens que não sejam GIF, com base nas preferências abaixo.\n",
                 "storage_intro": "Aqui são apresentados os serviços que já configurou ou que estão associados a um tipo de ficheiro. Pode configurar um serviço antes de o associar a qualquer tipo. Quando estiver pronto, faça a associação no separador Ficheiros.\n",
                 "storage_configure_another": "Há outros serviços de armazenamento instalados que ainda não foram configurados. Configurar um serviço só muda o destino dos ficheiros depois de o associar a um tipo de ficheiro.\n",
-                "storage_not_installed": "Procurando Amazon S3, Cloudflare R2 ou Qiniu? Eles precisam de um pacote extra — veja <a>como instalar adaptadores de armazenamento</a>.",
+                "storage_not_installed": "Procura o Amazon S3, o Cloudflare R2 ou o Qiniu? Estes precisam de um pacote adicional — consulte <a>como instalar adaptadores de armazenamento</a>.",
                 "local_cdn": "Opcional. Se disponibiliza <code>assets/files</code> através de uma CDN, introduza o endereço URL de base para que as ligações dos ficheiros carregados o utilizem. Deixe em branco para disponibilizar os ficheiros diretamente a partir do fórum.\n",
                 "s3_provider": "Escolher o provedor define o formato do endpoint, o estilo de endereçamento e o suporte a ACL abaixo. Escolha \"Other S3-compatible\"\nse o seu não estiver na lista.\n",
                 "s3_endpoint": "O endereço URL da API S3 do fornecedor — não o endereço URL público do bucket. O Amazon S3 não precisa dele.\n",
@@ -86,17 +86,17 @@
                 },
                 "imgur": {
                     "client_id": "ID de cliente do Imgur",
-                    "deprecated": "O Imgur não emite mais IDs de cliente de API, então este adaptador está obsoleto e será removido em uma versão futura. Mova esses tipos de ficheiro para outro adaptador de armazenamento.",
-                    "title": "Configurações do armazenamento Imgur",
+                    "deprecated": "O Imgur já não emite IDs de cliente de API, pelo que este adaptador está obsoleto e será removido numa versão futura. Mova estes tipos de ficheiro para outro adaptador de armazenamento.",
+                    "title": "Definições do armazenamento Imgur",
                     "tos": "É sua responsabilidade garantir que os utilizadores do fórum cumpram os <a>Termos de serviço</a> do Imgur"
                 },
                 "local": {
                     "cdn_url": "URL de Entrega de Conteúdo (prefixo dos ficheiros)",
-                    "title": "Configurações de armazenamento local"
+                    "title": "Definições de armazenamento local"
                 },
-                "configured_by_environment": "Suas configurações de armazenamento foram pré-configuradas por variáveis de ambiente.",
+                "configured_by_environment": "As suas definições de armazenamento foram pré-configuradas através de variáveis de ambiente.",
                 "qiniu": {
-                    "title": "Configurações do armazenamento Qiniu",
+                    "title": "Definições do armazenamento Qiniu",
                     "key": "Chave",
                     "secret": "Segredo",
                     "bucket": "Bucket"
@@ -114,7 +114,7 @@
                     "mime_column_pattern_help": "Os tipos de ficheiro aos quais esta regra se aplica, comparados com o tipo MIME do ficheiro.",
                     "mime_column_storage": "Armazenado em",
                     "mime_column_storage_help": "Para qual serviço de armazenamento os ficheiros deste tipo são carregados.",
-                    "mime_column_display": "Exibido como",
+                    "mime_column_display": "Apresentado como",
                     "mime_column_display_help": "Define como o ficheiro aparece numa publicação, por exemplo, numa pré-visualização integrada ou com um botão para o descarregar.",
                     "mime_column_permission": "Rótulo da permissão",
                     "mime_column_permission_help": "Opcional. Dê um nome a um grupo de ficheiros para criar uma permissão e definir quem os pode carregar.",
@@ -157,7 +157,7 @@
                     "quality": "Qualidade da miniatura"
                 },
                 "watermark": {
-                    "file": "Envie sua imagem de marca de água",
+                    "file": "Carregue a sua imagem de marca de água",
                     "opacity": "Opacidade da marca de água (0–100)",
                     "padding": "Distância da borda (px)",
                     "position": "Posição da marca de água",
@@ -169,7 +169,7 @@
                     "title": "Sanitizador de SVG",
                     "allow_animate": "Permitir animações SVG",
                     "help": "Configure como os ficheiros SVG são processados e sanitizados no upload. ficheiros SVG podem conter scripts potencialmente perigosos e devem ser tratados com cuidado. Os SVGs carregados são sanitizados no upload, e scripts e tags perigosos são removidos.",
-                    "allow_animate_help": "Ativar animações SVG pode introduzir vulnerabilidades de segurança, pois SVGs animados podem conter código malicioso. Ative esta configuração por sua conta e risco e somente se confiar nos seus utilizadores."
+                    "allow_animate_help": "Ativar animações SVG pode introduzir vulnerabilidades de segurança, pois SVGs animados podem conter código malicioso. Ative esta definição por sua conta e risco e apenas se confiar nos seus utilizadores."
                 },
                 "composer_buttons": {
                     "title": "Botões do editor",
@@ -182,7 +182,7 @@
                 "inspect-mime": "Testar MIME do ficheiro"
             },
             "warnings": {
-                "fileinfo_missing": "A extensão <strong>fileinfo</strong> do PHP não está carregada neste servidor. O FoF Upload continuará funcionando, mas a validação cruzada de tipo MIME fica desativada, o que reduz a proteção contra tipos de ficheiro falsificados. Ative a extensão na configuração do PHP para maior segurança.\n",
+                "fileinfo_missing": "A extensão <strong>fileinfo</strong> do PHP não está carregada neste servidor. O FoF Upload continuará a funcionar, mas a validação cruzada de tipo MIME fica desativada, o que reduz a proteção contra tipos de ficheiro falsificados. Ative a extensão na configuração do PHP para maior segurança.\n",
                 "max_file_size_exceeds_php": "Isto excede o limite de carregamento efetivo do seu servidor de <strong>{limit}</strong> (<code>post_max_size={post}</code>, <code>upload_max_filesize={upload}</code>). Ficheiros maiores do que esse limite serão rejeitados pelo PHP independentemente desta definição. Reduza este valor ou aumente os limites no seu <code>php.ini</code> (e <code>client_max_body_size</code> se utilizar o Nginx)."
             },
             "permissions": {
@@ -237,7 +237,7 @@
             "display_name": {
                 "title": "Nomear este transferência",
                 "title_plural": "Nomear estes transferências",
-                "help": "Exibido no transferência no lugar do nome do ficheiro. Deixe como está para usar o nome do ficheiro.",
+                "help": "Apresentado na transferência em vez do nome do ficheiro. Deixe como está para usar o nome do ficheiro.",
                 "insert": "Inserir",
                 "use_file_name": "Usar nomes de ficheiro"
             },
@@ -265,7 +265,7 @@
                 "download": "Descarregar ficheiro",
                 "error": "Erro ao gerar a pré-visualização do ficheiro. Ele pode ter sido eliminado ou o ID de ficheiro informado é inválido.\n",
                 "no_snippet_preview": "<pré-visualização aparecerá aqui após publicar>",
-                "no_snippet": "<nenhum trecho de pré-visualização disponível>"
+                "no_snippet": "<nenhum excerto de pré-visualização disponível>"
             }
         },
         "api": {
@@ -279,7 +279,7 @@
                 "partial_upload": "Upload parcial.",
                 "no_file_uploaded": "Nenhum ficheiro carregado.",
                 "no_upload_tmp_folder": "Sem pasta tmp para o upload de ficheiros.",
-                "cannot_write_to_disk": "Falha ao gravar no disco.",
+                "cannot_write_to_disk": "Não foi possível escrever no disco.",
                 "upload_blocked_by_php_extension": "Uma extensão do PHP bloqueou o upload.",
                 "no_files_made_it_to_upload": "Envie ficheiros de no máximo {max} kb.",
                 "storage_failed": ""

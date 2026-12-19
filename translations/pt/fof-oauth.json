@@ -10,14 +10,14 @@
                 "advanced": {
                     "heading": "Avançado",
                     "log-oauth-errors-label": "Registar erros de OAuth",
-                    "log-oauth-errors-help": "Se ativado, os erros de OAuth serão registrados no registo do Flarum. Isso pode ajudar a depurar problemas de OAuth, mas também pode conter informações sensíveis."
+                    "log-oauth-errors-help": "Se ativado, os erros de OAuth serão escritos no registo do Flarum. Isto pode ajudar a depurar problemas de OAuth, mas também pode conter informações sensíveis."
                 },
                 "only_icons_label": "Mostrar apenas ícones dos botões de login (layout alternativo)",
                 "update_email_from_provider_label": "Atualizar o endereço de e-mail pelo fornecedor",
                 "update_email_from_provider_help": "Quando esta opção está ativa, se iniciar sessão com um fornecedor OAuth cujo e-mail verificado difira do e-mail da conta no fórum, é enviada uma ligação de confirmação para o novo endereço e um aviso para o endereço atual. O endereço é alterado após a confirmação. Os fornecedores que não conseguem verificar o endereço, incluindo os que ainda não suportam esta funcionalidade, não alteram o e-mail.",
                 "oauth_only_label": "Permitir login e registo apenas com fornecedores OAuth",
                 "oauth_only_help": "Quando está ativa, esta opção obriga os membros a usar os fornecedores configurados para iniciar sessão e registar-se. Também impede a reposição da palavra-passe. Os administradores continuam a poder iniciar sessão com palavra-passe através da ligação «Início de sessão de administrador» na janela de início de sessão. As contas existentes sem fornecedor associado são associadas no primeiro início de sessão através de um fornecedor que confirme o mesmo endereço de e-mail. Nos restantes casos, é necessária a ajuda de um administrador. A opção só tem efeito se houver um fornecedor ativo. Mantenha «Registar» definido como «Aberto» em Permissões para permitir registos através de um fornecedor.\n",
-                "oauth_only_sign_up_closed_warning": "O registo está definido como Fechado em <a>Permissões</a>. O Flarum também usa essa definição para registos por fornecedores, então ninguém pode se registar enquanto estiver fechado.",
+                "oauth_only_sign_up_closed_warning": "O registo está definido como Fechado em <a>Permissões</a>. O Flarum também usa essa definição para registos por fornecedores, pelo que ninguém se pode registar enquanto estiver fechado.",
                 "disable_avatars_label": "Desativar avatares do fornecedor",
                 "disable_avatars_help": "Se ativado, o avatar do utilizador não será em dia para o avatar do fornecedor no registo. Isso afeta apenas registos futuros e não altera o avatar de utilizadores existentes.\n",
                 "providers": {
@@ -74,7 +74,7 @@
         "forum": {
             "log_in": {
                 "unverified_email_in_use": "{provider} não confirmou este endereço de e-mail, pelo que não o podemos usar para iniciar sessão. Se já tem uma conta, inicie sessão abaixo e associe {provider} nas definições da conta.",
-                "unverified_email_in_use_oauth_only": "{provider} não confirmou este endereço de e-mail, então não podemos usá-lo para o seu login. Confirme o endereço com {provider} e tente novamente, ou peça ajuda a um administrador.",
+                "unverified_email_in_use_oauth_only": "{provider} não confirmou este endereço de e-mail, pelo que não o podemos usar para iniciar a sua sessão. Confirme o endereço com {provider} e tente novamente, ou peça ajuda a um administrador.",
                 "admin_log_in_link": "Iniciar sessão como administrador",
                 "with_button": "Entrar com {provider}",
                 "with_discord_button": "=> fof-oauth.forum.log_in.with_button",

@@ -20,7 +20,7 @@
                         "start_button": "Iniciar bissecção",
                         "stop_button": "Parar bissecção",
                         "steps_left": "Etapas restantes: {steps}",
-                        "total_steps": "Isso levará cerca de {steps} etapas.",
+                        "total_steps": "Isto levará cerca de {steps} etapas.",
                         "title": "Bissecção de Extensão",
                         "yes_button": "Sim"
                     },
@@ -36,7 +36,7 @@
                         "safe": "Modo seguro. Nenhuma extensão é carregada e só os administradores podem aceder ao fórum."
                     },
                     "safe_mode_extensions": "Extensões permitidas durante o modo seguro",
-                    "safe_mode_extensions_override_help": "Esta configuração é sobreposta pela chave <code>safe_mode_extensions</code> no seu ficheiro <code>config.php</code>. (<b>{extensions}</b>)",
+                    "safe_mode_extensions_override_help": "Esta definição é sobreposta pela chave <code>safe_mode_extensions</code> no seu ficheiro <code>config.php</code>. (<b>{extensions}</b>)",
                     "section_label": "Manutenção"
                 },
                 "fontawesome": {
@@ -51,15 +51,15 @@
                     "kit_url_label": "URL do Kit",
                     "kit_url_help": "URL do script do seu FontAwesome Kit (de kit.fontawesome.com)",
                     "forced_style_label": "Estilo de Ícone Forçado",
-                    "forced_style_help": "Force todos os ícones a utilizar um estilo específico do FontAwesome, ex.: \"fa-duotone fa-light\" ou \"fa-regular\". Substitui o estilo declarado pelo core e pelas extensões (ícones de marcas nunca são alterados). A sua fonte de ícones precisa fornecer o estilo: os ícones empacotados são do FontAwesome Free, que só cobre algumas centenas de ícones fora do estilo sólido, então forçar qualquer outro estilo deixa a maioria dos ícones em branco. Todos os estilos estão disponíveis com uma CDN ou um Kit do FontAwesome Pro. Deixe em branco para desativar.",
+                    "forced_style_help": "Force todos os ícones a utilizar um estilo específico do FontAwesome, ex.: \"fa-duotone fa-light\" ou \"fa-regular\". Substitui o estilo declarado pelo core e pelas extensões (ícones de marcas nunca são alterados). A fonte de ícones tem de conseguir fornecer o estilo: os ícones empacotados são do FontAwesome Free, que só cobre algumas centenas de ícones fora do estilo sólido, pelo que forçar qualquer outro estilo deixa a maioria dos ícones em branco. Todos os estilos estão disponíveis com uma CDN ou um Kit do FontAwesome Pro. Deixe em branco para desativar.",
                     "config_override": {
                         "label": "Substituição da configuração",
-                        "help": "As configurações do FontAwesome estão definidas atualmente no seu ficheiro config.php e não podem ser alteradas aqui."
+                        "help": "As definições do FontAwesome são atualmente controladas pelo seu ficheiro config.php e não podem ser alteradas aqui."
                     },
                     "preview": {
                         "button": "Visualizar Ícones",
                         "label": "Pré-visualização do ícone",
-                        "help": "Verifique sua configuração do FontAwesome. Um ícone renderizado indica que o nível está disponível; uma caixa quebrada indica que ele não foi carregado.",
+                        "help": "Verifique a configuração do FontAwesome. Um ícone apresentado corretamente indica que o nível está disponível; uma caixa vazia indica que não foi carregado.",
                         "fa5_fa6_label": "Aliases FA5/FA6",
                         "fa7_label": "Classes FA7",
                         "pro_label": "Apenas Pro"
@@ -80,11 +80,11 @@
                     "retries_label": "Tentativas de tarefa",
                     "retries_help": "Número máximo de tentativas antes de assinalar uma tarefa como falhada. O valor predefinido é 1.",
                     "memory_label": "Limite de Memória (MB)",
-                    "memory_help": "Memória máxima que o worker da fila pode utilizar antes de reiniciar. Padrão é 128 MB.",
+                    "memory_help": "Memória máxima que o worker da fila pode utilizar antes de reiniciar. O valor predefinido é 128 MB.",
                     "timeout_label": "Tempo limite da tarefa (segundos)",
-                    "timeout_help": "Tempo máximo que de execução de uma única tarefa antes de expirar. Padrão é 60 segundos.",
+                    "timeout_help": "Tempo máximo que de execução de uma única tarefa antes de expirar. O valor predefinido é 60 segundos.",
                     "rest_label": "Descanso (segundos)",
-                    "rest_help": "Tempo de espera entre o processamento de tarefas. Padrão é 0 segundos.",
+                    "rest_help": "Tempo de espera entre o processamento de tarefas. O valor predefinido é 0 segundos.",
                     "backoff_label": "Backoff (segundos)",
                     "backoff_help": "Tempo de espera antes de repetir uma tarefa que falhou. O valor predefinido é 0 segundos."
                 },
@@ -155,19 +155,19 @@
                 "edit_css_button": "Editar CSS personalizado",
                 "edit_footer_button": "=> core.ref.custom_footer_title",
                 "edit_header_button": "=> core.ref.custom_header_title",
-                "email_logo_heading": "Logotipo de e-mail",
+                "email_logo_heading": "Logótipo dos e-mails",
                 "email_logo_text": "Carregue uma imagem para ser exibida no topo dos e-mails. É guardada num formato suportado por todos os clientes de e-mail. Se não carregar nenhuma, os e-mails utilizam uma cópia do seu logótipo. Se os seus e-mails mostrarem o título do fórum em vez do logótipo, carregue o logótipo novamente.",
                 "enter_hex_message": "Digite um código de cor hexadecimal.",
                 "favicon_heading": "Favicon",
                 "favicon_text": "Envie a imagem a ser visualizada como ícone do fórum pelo navegador.",
                 "logo_heading": "Logótipo",
                 "logo_text": "Envie a imagem a ser visualizada no lugar do título do fórum.",
-                "logo_dark_mode_heading": "Logotipo do modo escuro",
-                "logo_dark_mode_text": "Envie um logotipo alternativo para ser exibido quando o modo escuro estiver ativado.",
+                "logo_dark_mode_heading": "Logótipo do modo escuro",
+                "logo_dark_mode_text": "Carregue um logótipo alternativo para ser apresentado quando o modo escuro estiver ativado.",
                 "show_theme_selector_help": "Permite aos utilizadores alternar entre os esquemas de cores disponíveis através de um seletor no cabeçalho.",
                 "show_theme_selector_label": "Mostrar seletor de tema",
                 "title": "Aparência",
-                "color_scheme_label": "Esquema de Cores (padrão)",
+                "color_scheme_label": "Esquema de cores (predefinido)",
                 "color_schemes": {
                     "auto_mode_label": "Preferência do sistema ou do utilizador",
                     "dark_hc_mode_label": "=> core.ref.dark_hc_mode_label",
@@ -211,10 +211,10 @@
                 "display_name_heading": "Nome de exibição do utilizador",
                 "display_name_text": "Selecione o driver que deve ser utilizado para os nomes de exibição dos utilizadores. Por omissão, é exibido o nome de utilizador.",
                 "avatar_driver_options": {
-                    "default": "Padrão"
+                    "default": "Predefinido"
                 },
                 "avatar_driver_heading": "Avatar do utilizador",
-                "avatar_driver_text": "Selecione um driver a ser usado para os avatares dos utilizadores quando nenhum avatar enviado pelo utilizador estiver disponível. Por padrão, nenhum avatar será exibido quando o utilizador não tiver enviado um.",
+                "avatar_driver_text": "Selecione o driver a utilizar para os avatares dos utilizadores quando não houver um avatar carregado pelo utilizador. Por predefinição, não é apresentado nenhum avatar quando o utilizador não carregou um.",
                 "forum_description_heading": "Descrição do fórum",
                 "forum_description_text": "Digite uma ou duas frases curtas que descrevam a comunidade. A descrição aparecerá na metatag e aparecerá nos mecanismos de pesquisa.",
                 "forum_title_heading": "Título do fórum",
@@ -229,7 +229,7 @@
                     "users": {
                         "default": "Nome de utilizador",
                         "id": "ID",
-                        "id_with_display_name": "ID com Nome de Exibição"
+                        "id_with_display_name": "ID com nome de exibição"
                     }
                 },
                 "slug_driver_heading": "Driver Slug: {model}",
@@ -238,7 +238,7 @@
                 "welcome_banner_heading": "Banner de boas-vindas",
                 "welcome_banner_text": "Configure o texto exibido no banner na página Todas as discussões. Use isso para receber convidados no seu fórum.",
                 "abandoned_extensions_heading": "Extensões Abandonadas",
-                "abandoned_extensions_text": "O Flarum mantém uma <a>lista comunitária de extensões abandonadas</a>. Quando uma extensão instalada aparece na lista, ela é sinalizada no painel admin.",
+                "abandoned_extensions_text": "O Flarum mantém uma <a>lista comunitária de extensões abandonadas</a>. Quando uma extensão instalada aparece na lista, é assinalada no painel de administração.",
                 "abandoned_extensions_sync_button": "Verificar Agora",
                 "abandoned_extensions_sync_success": "Lista de extensões abandonadas atualizada. Extensões instaladas na lista: {count}.",
                 "abandoned_extensions_sync_error": "Não foi possível obter a lista de extensões abandonadas. Tente novamente mais tarde.",
@@ -301,7 +301,7 @@
             "queue_widget": {
                 "title": "Fila",
                 "pending": "Pendentes",
-                "reserved": "Em andamento",
+                "reserved": "Em curso",
                 "failed": "Com falha",
                 "refresh": "Atualizar"
             },
@@ -320,8 +320,8 @@
                 "queue_paused_manage": "Gerir",
                 "clear_cache_button": "Limpar cache",
                 "clear_cache_modal": {
-                    "title": "Limpando o Cache",
-                    "working": "Reconstruindo os assets compilados. Isso pode demorar em fóruns maiores.",
+                    "title": "A limpar a cache",
+                    "working": "A reconstruir os assets compilados. Isto pode demorar algum tempo em fóruns maiores.",
                     "cleared": "Limpo: {name}",
                     "cleared_files": "Limpo: {name} ({count} ficheiros)",
                     "rebuilt": "Reconstruído: {bundle}",
@@ -334,7 +334,7 @@
                     "reload_button": "Recarregar"
                 },
                 "description": "Resumo do seu fórum.",
-                "info_button": "Info do Sistema",
+                "info_button": "Informações do sistema",
                 "info_modal": {
                     "title": "Informações do Sistema",
                     "copy_button": "Copiar",
@@ -368,11 +368,11 @@
                 "section_disabled_empty": "Todas as extensões estão ativadas.",
                 "title": "Saúde das Extensões",
                 "section_abandoned_heading": "Precisa de Atenção",
-                "section_abandoned_help": "Estas extensões não são mais mantidas ou podem ter problemas de compatibilidade. Considere atualizar, substituir ou removê-las.",
+                "section_abandoned_help": "Estas extensões já não são mantidas ou podem ter problemas de compatibilidade. Considere atualizá-las, substituí-las ou removê-las.",
                 "section_suggested_heading": "Sugeridas",
-                "section_suggested_help": "As extensões do Flarum podem adicionar recursos extras opcionais especificando outras extensões ou pacotes. Estes podem adicionar mais recursos ou integrações.",
+                "section_suggested_help": "As extensões do Flarum podem adicionar funcionalidades extra opcionais ao indicar outras extensões ou pacotes. Estes podem adicionar mais funcionalidades ou integrações.",
                 "section_disabled_heading": "Desativadas",
-                "section_disabled_help": "Estas extensões estão instaladas mas não ativadas no momento. Ative-as na página de configurações ou remova-as se não forem mais necessárias.",
+                "section_disabled_help": "Estas extensões estão instaladas, mas não estão ativadas. Ative-as na respetiva página de definições ou remova-as se já não forem necessárias.",
                 "suggested_by": "Sugerida por {extension}"
             },
             "database-driver-mismatch-warning": {
@@ -425,7 +425,7 @@
                 "driver_label": "Criptografia",
                 "format": {
                     "multipart_option": "Multipart (recomendado)",
-                    "plain_option": "Texto Puro",
+                    "plain_option": "Texto simples",
                     "html_option": "HTML"
                 },
                 "format_heading": "Formato de E-mail Enviado",
@@ -444,11 +444,11 @@
                 "mail_postmark_message_stream_label": "Fluxo de mensagens",
                 "mail_postmark_token_label": "Token do servidor",
                 "mail_smtp_verify_peer_label": "Verificar Certificado SSL",
-                "mail_smtp_verify_peer_help": "Verifica o certificado SSL do servidor ao utilizar criptografia TLS ou SSL. Desative apenas se seu servidor de e-mail usa um certificado autoassinado.",
+                "mail_smtp_verify_peer_help": "Verifica o certificado SSL do servidor ao utilizar criptografia TLS ou SSL. Desative apenas se o seu servidor de e-mail utilizar um certificado autoassinado.",
                 "mail_username_label": "=> core.ref.username",
                 "mailgun_heading": "Configurações de Mailgun",
-                "postmark_heading": "Configurações do Postmark",
-                "postmark_description": "Envia e-mails via API HTTP do Postmark. Opcionalmente, especifique um fluxo de mensagens para utilizar um fluxo não padrão.",
+                "postmark_heading": "Definições do Postmark",
+                "postmark_description": "Envia e-mails via API HTTP do Postmark. Opcionalmente, especifique um fluxo de mensagens para utilizar um fluxo diferente do predefinido.",
                 "not_sending_message": "Flarum atualmente não envia e-mails. Isso pode ocorrer devido ao driver selecionado ou a erros de configuração.",
                 "send_test_mail_button": "Enviar",
                 "send_test_mail_heading": "Enviar teste de e-mail",
@@ -482,7 +482,7 @@
                 "webhook_username_help": ""
             },
             "extension": {
-                "abandoned_no_replacement": "Esta extensão não é mais mantida pelo autor e pode não receber atualizações.",
+                "abandoned_no_replacement": "Esta extensão já não é mantida pelo autor e pode não receber atualizações.",
                 "abandoned_with_replacement": "Esta extensão foi substituída por {replacement}. Considere migrar para o pacote substituto.",
                 "configure_scopes": "Configurações",
                 "confirm_purge": "Limpar irá remover os dados da base de dados e ficheiros relacionados com a extensão. Não irá desinstalar a extensão; isso tem que ser efectuado usando o Composer. Tem a certeza que pretende continuar?",
@@ -511,14 +511,14 @@
                 },
                 "replaced": "Substituída",
                 "reset_settings": {
-                    "button": "Redefinir Configurações",
+                    "button": "Repor definições",
                     "cancel_button": "Cancelar",
-                    "confirm_button": "Redefinir",
+                    "confirm_button": "Repor",
                     "warning": "Esta ação não pode ser desfeita. As definições abaixo serão eliminadas permanentemente da base de dados e voltarão aos valores predefinidos. Os dados da extensão mantêm-se.",
-                    "title": "Redefinir Configurações",
-                    "title_extension": "Redefinir Configurações de {extensionTitle}"
+                    "title": "Repor definições",
+                    "title_extension": "Repor definições de {extensionTitle}"
                 },
-                "safe_mode_warning": "O modo seguro está ativado. As extensões não são carregadas e suas configurações estão inacessíveis.",
+                "safe_mode_warning": "O modo seguro está ativado. As extensões não são carregadas, pelo que as respetivas definições estão inacessíveis.",
                 "general_tab": "",
                 "no_settings_or_permissions": "",
                 "unsaved_changes": ""
@@ -1033,7 +1033,7 @@
                 "generic_message": "Opa! Algo deu errado. Por favor, recarregue a página e tente novamente.",
                 "generic_cross_origin_message": "Oops! Ocorreu um erro durante o pedido de origem cruzada. Por favor recarregue e página e tente de novo.",
                 "missing_dependencies_message": "Não é possível ativar {extension} até que as seguintes dependências sejam ativadas: {extensions}",
-                "network_message": "Parece haver algo errado com a sua ligação. Verifique sua rede e tente novamente.",
+                "network_message": "Parece haver algo errado com a sua ligação. Verifique a sua rede e tente novamente.",
                 "not_found_message": "O recurso solicitado não foi encontrado.",
                 "offline_message": "Parece estar sem ligação à Internet. Verifique a ligação e tente novamente.",
                 "payload_too_large_message": "A carga solicitada era demasiado elevada.",
@@ -1310,7 +1310,7 @@
                 "immediate_helptext": "Sua inscrição será cancelada imediatamente após a confirmação.",
                 "confirm_message": "Pediu para deixar de receber notificações por e-mail do tipo «{type}» de {forumTitle}.",
                 "success_message": "Deixou de receber notificações do tipo «{type}» de {forumTitle}. Para voltar a recebê-las, [altere as suas definições]({settingsLink}).",
-                "invalid_message": "Este link de cancelamento é inválido ou já foi usado. Para qualquer alteração nas suas notificações por e-mail de {forumTitle}, [verifique suas configurações]({settingsLink})."
+                "invalid_message": "Este link de cancelamento é inválido ou já foi usado. Para qualquer alteração nas suas notificações por e-mail de {forumTitle}, [verifique as suas definições]({settingsLink})."
             },
             "offline": {
                 "text": "",
