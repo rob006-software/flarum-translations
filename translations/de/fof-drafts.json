@@ -21,10 +21,10 @@
             "no_title_error": "Entwurf übersprungen: Titel der Diskussion fehlt.",
             "cannot_reply_error": "Entwurf übersprungen: Du kannst auf diese Diskussion nicht mehr antworten.",
             "cannot_start_discussion_error": "Entwurf übersprungen: Du hast keine, Diskussionen zu starten.",
-            "cannot_schedule_error": "",
-            "permission_denied_error": "",
-            "not_found_error": "",
-            "publish_failed_error": ""
+            "cannot_schedule_error": "Entwurf übersprungen: Du hast keine Berechtigung mehr, Entwürfe zu planen.",
+            "permission_denied_error": "Entwurf übersprungen: Du hast keine Berechtigung, ihn zu veröffentlichen.",
+            "not_found_error": "Entwurf übersprungen: Das, worauf er sich bezieht – beispielsweise ein Tag –, existiert nicht mehr.",
+            "publish_failed_error": "Entwurf übersprungen: er konnte nicht veröffentlicht werden."
         },
         "ref": {
             "schedule_draft": "Entwurf planen"
@@ -43,7 +43,7 @@
                 "title": "Entwürfe",
                 "delete_all_button": "Alle Entwürfe löschen",
                 "delete_button": "Entwurf löschen",
-                "schedule_button": "Entwurf planen",
+                "schedule_button": "=> fof-drafts.ref.schedule_draft",
                 "scheduled_icon_tooltip": "Geplant für {datetime}",
                 "scheduled_icon_tooltip_formatter": "L [at] LT",
                 "tooltip": "=> fof-drafts.forum.dropdown.title",
@@ -53,15 +53,15 @@
             "reply_draft_preview": {
                 "title": "Gespeicherte Antwort",
                 "content_label": "Entwurfstext",
-                "cannot_reply": "",
-                "discussion_unavailable": ""
+                "cannot_reply": "Du kannst auf diese Diskussion nicht mehr antworten. Du kannst deinen Entwurf unten jedoch weiterhin kopieren.",
+                "discussion_unavailable": "Die ursprüngliche Diskussion ist nicht mehr verfügbar. Du kannst deinen Entwurf jedoch weiterhin unten kopieren."
             },
             "schedule_draft_modal": {
-                "title": "Entwurf planen",
+                "title": "=> fof-drafts.ref.schedule_draft",
                 "text": "Plane die automatische Veröffentlichung deines Entwurfs!",
                 "scheduled_text": "Beitrag wird am {datetime} veröffentlicht.",
                 "scheduled_error": "Veröffentlichung des Beitrags konnte nicht geplant werden: {error}",
-                "reschedule_hint": "",
+                "reschedule_hint": "Neu planen, um es erneut zu versuchen.",
                 "unschedule_button": "Plan entfernen",
                 "unschedule_warning": "Bist du sicher, dass du die Planung dieses Entwurfes aufheben willst?",
                 "reschedule_button": "Plan aktualisieren",
@@ -87,9 +87,9 @@
         "admin": {
             "settings": {
                 "draftAutosaveEnable": "Automatisches Speichern von Entwürfen standardmäßig aktivieren",
-                "draftAutosaveEnable-help": "",
+                "draftAutosaveEnable-help": "Wenn aktiviert, werden die Entwürfe neuer Nutzer während des Schreibens automatisch gespeichert. Benutzer können dies in ihren Einstellungen ändern.",
                 "draftAutosaveInterval": "Standardmäßiges Intervall für automatisches Speichern (Sekunden)",
-                "draftAutosaveInterval-help": ""
+                "draftAutosaveInterval-help": "Wie oft (in Sekunden) der Entwurf eines neuen Nutzers gespeichert wird, wenn die automatische Speicherung aktiviert ist. Benutzer können dies in ihren Einstellungen ändern."
             }
         }
     },
