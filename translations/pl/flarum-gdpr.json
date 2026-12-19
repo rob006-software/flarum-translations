@@ -158,7 +158,7 @@
                 "text": "Czy na pewno chcesz usunąć konto {username}?\n\nTa akcja jest nieodwracalna.\n",
                 "modal_delete_button": "Usuń przy użyciu domyślnego działania",
                 "delete_button": "Usuń",
-                "no_method_enabled": ""
+                "no_method_enabled": "Nie włączono żadnej metody usuwania konta."
             },
             "erasure_requests": {
                 "empty_text": "Brak oczekujących wniosków o usunięcie konta",
@@ -186,9 +186,9 @@
                 "requested_at": "Złożono: {date}",
                 "confirmed_at": "Potwierdzono: {date}",
                 "eligible_at": "Automatyczne przetworzenie: {date}",
-                "kept_anonymization": "",
-                "kept_deletion": "",
-                "auto_processing_failed": ""
+                "kept_anonymization": "{username} wybrał anonimizację użytkownika, ale operacja się nie powiodła. Automatyczne przetwarzanie ponownie użyje tej metody.",
+                "kept_deletion": "{username} wybrał usunięcie użytkownika, ale operacja się nie powiodła. Automatyczne przetwarzanie ponownie użyje tej metody.",
+                "auto_processing_failed": "Automatyczne przetwarzanie nie powiodło się mimo wielu prób i wymaga ręcznej interwencji."
             },
             "request_erasure": {
                 "title": "Złóż wniosek o usunięcie konta",
@@ -196,7 +196,7 @@
                 "status": {
                     "awaiting_user_confirmation": "Powinieneś otrzymać e-mail, aby potwierdzić chęć usunięcia konta.\n",
                     "user_confirmed": "Potwierdzono chęć usunięcia konta. Działanie zostanie podjęte w ciągu 30 dni, zgodnie z wymogami RODO.\n",
-                    "processing": ""
+                    "processing": "Twój wniosek o usunięcie konta jest obecnie rozpatrywany.\n"
                 },
                 "text": "Po otrzymaniu i potwierdzeniu administrator przejrzy Twój wniosek w ciągu 30 dni, zgodnie z wymogami RODO.",
                 "password_label": "Potwierdź hasło",
