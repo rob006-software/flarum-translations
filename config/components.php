@@ -574,7 +574,7 @@ return [
 		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/spoiler-shield/1.1.2/locale/en.yml',
 	],
 	'ernestdefoe-stances' => [
-		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/stances/1.1.0/locale/en.yml',
+		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/stances/1.1.1/locale/en.yml',
 	],
 	'ernestdefoe-stepwise' => [
 		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/stepwise/1.1.1/locale/en.yml',
