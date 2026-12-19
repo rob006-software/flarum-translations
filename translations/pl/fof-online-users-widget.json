@@ -4,7 +4,7 @@
             "settings": {
                 "cache_ttl": "Czas przechowywania listy użytkowników w pamięci podręcznej (w sekundach)",
                 "last_seen_interval": "Czas od ostatniej aktywności, w którym użytkownik jest uznawany za online (w minutach)",
-                "last_seen_interval_help": "",
+                "last_seen_interval_help": "Co najmniej 4 – ta wartość jest używana również wtedy, gdy podano mniejszą. Flarum zapisuje czas ostatniej aktywności użytkownika najwyżej co 3 minuty, więc przy krótszym czasie aktywne osoby pojawiałyby się i znikały.",
                 "max_users": "Maksymalna liczba użytkowników do pokazania"
             },
             "permissions": {
