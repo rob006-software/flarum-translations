@@ -133,7 +133,7 @@
                 "security_key_removed": ""
             },
             "body": {
-                "status_changed": "Olá, {recipient_display_name},\n\nAutenticação de dois fatores na sua conta em {forum_url}: {type}.\n\nSe iniciou esta ação, não precisa de fazer mais nada. Se não autorizou esta alteração, contacte imediatamente a administração do fórum.\n",
+                "status_changed": "Autenticação de dois fatores na sua conta em {forum_url}: {type}.\n\nSe iniciou esta ação, não precisa de fazer mais nada. Se não autorizou esta alteração, contacte imediatamente a administração do fórum.\n",
                 "backup_codes_regenerated": "",
                 "security_key_added": "",
                 "security_key_removed": ""
@@ -178,7 +178,7 @@
         "lib": {
             "data": {
                 "twofactordata": {
-                    "export_description": "Exporta o estado da 2FA e os códigos de recuperação cifrados.",
+                    "export_description": "Exporta o estado da 2FA e os nomes das chaves de segurança.",
                     "delete_description": "Elimina todos os dados relacionados com a 2FA."
                 }
             }

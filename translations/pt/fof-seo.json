@@ -83,7 +83,7 @@
                 },
                 "nofollow": {
                     "heading": "Ligações nofollow",
-                    "help": "Todas as ligações para domínios externos receberão um atributo '<i>nofollow</i>' por predefinição. Isto garante que as pessoas não façam spam no seu fórum com ligações para outros domínios para obter mais referências.",
+                    "help": "Todas as ligações para domínios externos receberão um atributo «<i>nofollow</i>» por predefinição. Isto garante que as pessoas não façam spam no seu fórum com ligações para outros domínios para obter mais referências.",
                     "help_dofollow": "Com esta configuração pode adicionar domínios à lista 'do-follow'. Por exemplo, pode adicionar <i>flarum.org</i> para garantir que as ligações para este site não recebam o atributo 'nofollow'.",
                     "button": "Configurar lista do-follow"
                 },
@@ -139,7 +139,7 @@
                     "how_heading": "Como configurar o SSL?",
                     "how_body": "Para quem utiliza um alojamento web, o caminho mais comum é entrar no painel do alojamento, ir às configurações de alojamento do seu site e clicar em SSL. Pode seguir os passos para adicionar SSL ao seu site. Hoje em dia, a maioria das empresas de alojamento suporta o popular emissor de certificados {link}.",
                     "added_heading": "SSL configurado?",
-                    "added_body": "Ótimo! Agora edite o seu <b>config.php</b> e altere a <b>'url'</b> para <b>https</b>!",
+                    "added_body": "Ótimo! Agora edite o seu <b>config.php</b> e altere o valor de <b>«url»</b> para <b>https</b>!",
                     "no_ssl_heading": "E se eu não quiser adicionar SSL?",
                     "no_ssl_body": "Nesse caso, pode desinstalar esta extensão. Por razões de segurança, os motores de pesquisa <b>podem deixar de indexar o fórum</b> ou colocá-lo muito abaixo de outros sítios nos resultados."
                 },

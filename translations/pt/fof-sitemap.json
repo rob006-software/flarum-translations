@@ -25,9 +25,9 @@
                 "risky_performance_improvements": "Activar melhorias de performance arriscadas",
                 "risky_performance_improvements_help": "Estas melhorias fazem a tarefa do CRON correr mais depressa para dados na ordem de milhões de linhas mas pode quebrar compatibilidade com agumas extensões.",
                 "include_priority": "Incluir valores de prioridade no mapa do sítio",
-                "include_priority_help": "Os valores de prioridade são ignorados pelo Google, mas podem ser usados por outros motores de pesquisa, como Bing e Yandex",
+                "include_priority_help": "Sugestão opcional, desativada por predefinição. O Google ignora os valores de prioridade.",
                 "include_changefreq": "Incluir valores de frequência de alteração no mapa do sítio",
-                "include_changefreq_help": "Os valores de frequência de alteração são ignorados pelo Google, mas podem ser usados por outros motores de pesquisa para agendar o rastreamento",
+                "include_changefreq_help": "Sugestão opcional, desativada por predefinição. O Google ignora os valores de frequência de alteração.",
                 "modes": {
                     "runtime": "Tempo de execução",
                     "multi_file": "Múltiplos ficheiros"

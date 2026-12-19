@@ -18,11 +18,11 @@
             },
             "help": {
                 "preconnect_title": "",
-                "preconnect": "As etiquetas link e script que apontam para origens externas recebem automaticamente sugestões preconnect e dns-prefetch, preparando a ligação antes de o navegador precisar dela.",
+                "preconnect": "As ligações e os scripts de outros domínios recebem automaticamente sugestões preconnect e dns-prefetch, para que o navegador estabeleça a ligação antes de precisar dela. Cada domínio recebe um único conjunto de sugestões, no head, independentemente do número de itens que o utilizem. Para controlar as sugestões de um domínio, adicione a sua própria etiqueta preconnect ou dns-prefetch para esse domínio: as sugestões automáticas deixam então de ser adicionadas.",
                 "pages_title": "",
-                "pages": "Cada item pode direcionar a interface do fórum, o painel de administração ou ambos.",
+                "pages": "Cada item pode ser adicionado ao fórum, ao painel de administração ou a ambos.",
                 "cache_title": "",
-                "cache": "O HTML renderizado é guardado em cache ao guardar. As alterações entram em vigor de imediato sem limpar toda a cache do site."
+                "cache": "O HTML é preparado e guardado em cache ao guardar, pelo que os itens não acrescentam consultas à base de dados ao carregamento das páginas. As alterações entram em vigor de imediato, sem limpar a cache do fórum."
             },
             "table": {
                 "drag_handle": "Arraste para reordenar",
@@ -30,7 +30,7 @@
                 "type_label": "Tipo",
                 "pages_label": "Páginas",
                 "active_label": "Ativo",
-                "empty_text": "Ainda não existem itens. Clique em Criar para adicionar o primeiro item ao head.",
+                "empty_text": "Ainda não existem itens aqui.",
                 "delete_button": "Eliminar",
                 "edit_button": "Editar",
                 "delete_confirm": "Tem a certeza de que pretende eliminar este item?"
@@ -103,7 +103,7 @@
                 },
                 "raw": {
                     "content_label": "HTML",
-                    "help_text": "Introduza HTML bruto. As sugestões preconnect são geradas automaticamente para quaisquer etiquetas link ou script de origem cruzada encontradas aqui. A ordem de ordenação e o estado ativo funcionam normalmente, mas as funcionalidades específicas do tipo (fetchpriority, defer, etc.) não estão disponíveis — utilize um tipo estruturado se precisar delas."
+                    "help_text": "Introduza HTML bruto. As ligações e os scripts de outros domínios recebem automaticamente sugestões preconnect. A ordenação e o estado ativo funcionam normalmente, mas as funcionalidades específicas do tipo (fetchpriority, defer, etc.) não estão disponíveis — utilize um tipo estruturado se precisar delas."
                 },
                 "preview_label": "Pré-visualização",
                 "preview_empty": "Preencha os campos acima para ver uma pré-visualização."
