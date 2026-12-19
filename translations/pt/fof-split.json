@@ -8,7 +8,7 @@
         "forum": {
             "post": {
                 "was_split_to": "{count, plural, one {{count} publicação foi separada para {target}.} other {{count} publicações foram separadas para {target}.}}",
-                "was_split_from": ""
+                "was_split_from": "{count, plural, one {# publicação foi separada de {target}.} other {# publicações foram separadas de {target}.}}"
             },
             "split": {
                 "from": "Separar a partir daqui",
@@ -23,8 +23,8 @@
         },
         "api": {
             "errors": {
-                "first_post": "",
-                "end_before_start": ""
+                "first_post": "A publicação inicial de uma discussão não pode ser separada.",
+                "end_before_start": "A separação tem de terminar na publicação inicial da seleção ou numa publicação posterior."
             }
         }
     },
@@ -32,8 +32,8 @@
         "lib": {
             "browser": {
                 "discussion": {
-                    "split_away": "",
-                    "split_into": ""
+                    "split_away": "Dividiu {post_count} publicações de {discussion} para {new_discussion}",
+                    "split_into": "Dividiu {post_count} publicações para a nova discussão {discussion}"
                 }
             }
         }
