@@ -12,15 +12,15 @@
                 "meili_host_label": "Meilisearchi host",
                 "meili_host_help": "Vajalik enne testimist või indekseerimist. Näiteks: http://127.0.0.1:7700",
                 "meili_key_label": "Meilisearch API võti",
-                "meili_key_help": "",
+                "meili_key_help": "Sisesta oma Meilisearch API võiti ainult siis, kui sinu Meilisearch seda küsib.",
                 "meili_index_label": "Meilisearch registri nimi",
-                "meili_index_help": ""
+                "meili_index_help": "Meilisearchi regisrit kasutatakse vestluste otsimiseks."
             },
             "buttons": {
                 "title": "Meilisearch toimingud",
                 "reindex": "Ehita register uuesti",
                 "test_connection": "Testi ühendust",
-                "help": "",
+                "help": "Kasuta neid funktsioone, et kinnitada ja uuesti indekseerida Meilisearch vestluste register.",
                 "status_label": "Ühenduse staatus",
                 "status_last_checked": "Viimati kontrollitud: {time}",
                 "status_connected": "Ühendatud",
