@@ -3,35 +3,35 @@
         "forum": {
             "open": "Ava kiirtoimingud",
             "close": "Sulge kiirtoimingud",
-            "menu_label": "",
-            "where_left_off": "",
+            "menu_label": "Selle vestluse kiirtegevused",
+            "where_left_off": "Kuhu ma pooleli jäin",
             "copy_link": "Kopeeri link",
-            "link_copied": "",
-            "copy_failed": "",
+            "link_copied": "Link on kopeeritud.",
+            "copy_failed": "Sin brauser blokeerid kopeerimise. Siin on link: {url}",
             "share": "Jaga",
-            "first_post": "",
-            "last_post": "",
-            "flagged_posts": "",
-            "moderate": "",
-            "more": "",
-            "replies": ""
+            "first_post": "Esimene postitus",
+            "last_post": "Viimane postitus",
+            "flagged_posts": "Sobimatuks märgistatud postitused",
+            "moderate": "Modereeri",
+            "more": "Veel",
+            "replies": "{count, plural, one {# vastus} other {# vastust}}"
         },
         "admin": {
-            "layout_label": "",
-            "layout_help": "",
+            "layout_label": "Paigutus",
+            "layout_help": "Lehvik näitab nuppe ühest nurgast. Paneel avab kaardi sildistatud tegevustega.",
             "layout": {
-                "fan": "",
-                "panel": ""
+                "fan": "Lehvik",
+                "panel": "Paneel"
             },
-            "screens_label": "",
+            "screens_label": "Näita seadmes",
             "screens": {
-                "all": "",
-                "phone": ""
+                "all": "Telefonid ja arvutid",
+                "phone": "Ainult telefonid"
             },
-            "side_label": "",
+            "side_label": "Nurk",
             "side": {
-                "right": "",
-                "left": ""
+                "right": "All paremal",
+                "left": "All vasakul"
             }
         }
     }
