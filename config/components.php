@@ -351,7 +351,7 @@ return [
 		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/glimpse/1.0.11/locale/en.yml',
 	],
 	'ernestdefoe-google-fonts' => [
-		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/google-fonts/0.2.7/locale/en.yml',
+		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/google-fonts/0.2.8/locale/en.yml',
 	],
 	'ernestdefoe-greeter' => [
 		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/greeter/1.0.4/locale/en.yml',
