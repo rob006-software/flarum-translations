@@ -159,7 +159,7 @@
                 "text": "Êtes-vous sûr de vouloir effacer le compte de {username} ?\n\nCette action est irréversible.\n",
                 "modal_delete_button": "Effacer en utilisant l'action par défaut",
                 "delete_button": "Effacer",
-                "no_method_enabled": ""
+                "no_method_enabled": "Aucune méthode d'effacement n'est activée."
             },
             "erasure_requests": {
                 "empty_text": "Aucune demande d'effacement de compte en attente",
@@ -187,9 +187,9 @@
                 "requested_at": "Demandé : {date}",
                 "confirmed_at": "Confirmé : {date}",
                 "eligible_at": "Éligible au traitement automatique : {date}",
-                "kept_anonymization": "",
-                "kept_deletion": "",
-                "auto_processing_failed": ""
+                "kept_anonymization": "{username} a choisi d'anonymiser l'utilisateur, mais l'opération a échoué. Le traitement automatique utilisera à nouveau cette méthode.",
+                "kept_deletion": "{username} a choisi de supprimer l'utilisateur, mais l'opération a échoué. Le traitement automatique utilisera à nouveau cette méthode.",
+                "auto_processing_failed": "Le traitement automatique a échoué après plusieurs tentatives et nécessite une intervention manuelle."
             },
             "request_erasure": {
                 "title": "Demander l'effacement du compte",
@@ -197,7 +197,7 @@
                 "status": {
                     "awaiting_user_confirmation": "Vous devriez recevoir un courriel confirmant votre demande d'effacement du compte.\n",
                     "user_confirmed": "Vous avez confirmé votre demande d'effacement du compte. Une action sera entreprise dans les 30 jours comme l'exige le RGPD.\n",
-                    "processing": ""
+                    "processing": "Votre demande d'effacement de compte est en cours de traitement.\n"
                 },
                 "text": "Une fois la demande reçue et confirmée, un administrateur l'examinera dans les 30 jours comme l'exige le RGPD.",
                 "password_label": "Confirmer le mot de passe",
