@@ -414,7 +414,7 @@ return [
 		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/latest-replies/1.0.4/locale/en.yml',
 	],
 	'ernestdefoe-lectern' => [
-		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/lectern/1.2.3/locale/en.yml',
+		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/lectern/1.2.4/locale/en.yml',
 	],
 	'ernestdefoe-livery' => [
 		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/livery/1.1.0/locale/en.yml',
