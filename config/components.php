@@ -1276,6 +1276,9 @@ return [
 	'kbexit-op' => [
 		'tag' => 'https://linkrobins.com/Karl/flarum-op/raw/v2.0.0/locale/en.yml',
 	],
+	'kbexit-referral' => [
+		'tag' => 'https://linkrobins.com/Karl/flarum-referral/raw/v2.0.0/locale/en.yml',
+	],
 	'kuma-develop-level' => [
 		'tag' => 'https://raw.githubusercontent.com/kuma-develop/Level/1.1.0/locale/en.yml',
 		'__builtInLanguages' => ['vi'],
@@ -1283,9 +1286,6 @@ return [
 	'lcoy-cipher' => [
 		'tag' => 'https://raw.githubusercontent.com/Lcoy2004/Flarum-cipher/1.2.4/resources/locale/en.yml',
 		'__builtInLanguages' => ['zh_Hans'],
-	],
-	'linkrobins-referral' => [
-		'tag' => 'https://raw.githubusercontent.com/linkrobins/referral/v1.4.5/locale/en.yml',
 	],
 	'linkrobins-shoutbox' => [
 		'tag' => 'https://raw.githubusercontent.com/linkrobins/shoutbox/v1.8.0/locale/en.yml',
