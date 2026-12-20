@@ -43,7 +43,7 @@
                 "local_cdn": "Facultatif. Si vous mettez à disposition <code>assets/files</code> via un CDN, saisissez son URL de base et les liens vers les fichiers téléchargés l'utiliseront.\nLaissez ce champ vide pour mettre à disposition les fichiers directement depuis votre forum.\n",
                 "s3_provider": "Le choix de votre fournisseur détermine le format du point d'accès, le style d'adressage et la prise en charge des listes de contrôle d'accès (ACL) décrits ci-dessous. Sélectionnez « Autre compatible S3 »\nsi le vôtre ne figure pas dans la liste.\n",
                 "s3_endpoint": "L'URL de l'API S3 du fournisseur — et non l'URL publique de votre seau (bucket). Amazon S3 n'en a pas besoin.\n",
-                "s3_acl": "S'applique à chaque objet transféré. Laissez ce champ vide pour utiliser la valeur par défaut du fournisseur (généralement « privé »).\nUtilisez <code>public-read</code> si les fichiers doivent être lisibles directement depuis le seau (bucket).\n",
+                "s3_acl": "Envoyé avec chaque objet téléversé. Laissez vide pour ne rien envoyer : la valeur par défaut du fournisseur ou de l'espace de stockage mémoire s'applique (généralement privé).\nLaissez ce champ vide pour l'espace de stockage mémoire Amazon S3 dont les listes de contrôle d'accès (ACL) sont désactivées, ce qui est le paramètre par défaut depuis avril 2023.\nUtilisez <code>public-read</code> si les fichiers doivent être lisibles directement depuis l'espace de stockage mémoire.\n",
                 "s3_acl_unsupported": "{provider} ne prend pas en charge les listes de contrôle d'accès (ACL). Contrôlez plutôt l'accès public depuis le tableau de bord du fournisseur.\n",
                 "s3_path_style": "Place le seau (bucket) dans l'URL plutôt que dans le nom d'hôte. Requis par MinIO et Cloudflare R2 ;\ndéfini automatiquement lorsque vous choisissez un fournisseur.\n",
                 "custom_s3_url": "L'URL de base publique à partir de laquelle vos fichiers sont mis à disposition — un CDN ou un domaine personnalisé en amont du seau (bucket).\nLaissez ce champ vide pour utiliser l'URL par défaut du fournisseur. Doit inclure <code>https://</code>.\n",
@@ -285,7 +285,7 @@
                 "cannot_write_to_disk": "Impossible d'écrire sur le disque.",
                 "upload_blocked_by_php_extension": "Une extension PHP a bloqué le transfert.",
                 "no_files_made_it_to_upload": "Veillez à ne transférer que des fichiers ne dépassant pas {max} Ko.",
-                "storage_failed": ""
+                "storage_failed": "Le fichier n'a pas pu être enregistré dans l'espace de stockage. Veuillez réessayer et contacter un administrateur si le problème persiste."
             }
         },
         "lib": {
