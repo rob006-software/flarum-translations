@@ -420,7 +420,7 @@ return [
 		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/livery/1.1.0/locale/en.yml',
 	],
 	'ernestdefoe-lobby' => [
-		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/lobby/1.0.5/locale/en.yml',
+		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/lobby/1.0.6/locale/en.yml',
 	],
 	'ernestdefoe-logo-manager' => [
 		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/logo-manager/1.2.1/locale/en.yml',
