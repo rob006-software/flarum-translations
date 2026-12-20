@@ -405,7 +405,7 @@ return [
 		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/kiosk/1.7.2/locale/en.yml',
 	],
 	'ernestdefoe-kudos' => [
-		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/kudos/1.0.0/locale/en.yml',
+		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/kudos/1.0.1/locale/en.yml',
 	],
 	'ernestdefoe-ladder' => [
 		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/ladder/1.6.4/locale/en.yml',
