@@ -14,17 +14,17 @@
         },
         "api": {
             "empty_draft_message": "Il n'y a encore rien à enregistrer dans ce brouillon.",
-            "scheduled_in_past_error": ""
+            "scheduled_in_past_error": "Un brouillon ne peut pas être programmé dans le passé."
         },
         "console": {
             "scheduled_drafts_disabled": "Les brouillons planifiés sont actuellement désactivés dans les paramètres.",
             "no_title_error": "Brouillon non enregistré : le titre de la discussion est manquant.",
-            "cannot_reply_error": "",
-            "cannot_start_discussion_error": "",
-            "cannot_schedule_error": "",
-            "permission_denied_error": "",
-            "not_found_error": "",
-            "publish_failed_error": ""
+            "cannot_reply_error": "Brouillon ignoré : vous ne pouvez plus répondre à cette discussion.",
+            "cannot_start_discussion_error": "Brouillon ignoré : vous n'avez pas l'autorisation de démarrer des discussions.",
+            "cannot_schedule_error": "Brouillon ignoré : vous n'avez plus l'autorisation de programmer des brouillons.",
+            "permission_denied_error": "Brouillon ignoré : vous n'avez pas l'autorisation de le publier.",
+            "not_found_error": "Brouillon ignoré : un élément auquel il fait référence, comme une étiquette, n'existe plus.",
+            "publish_failed_error": "Brouillon ignoré : il n'a pas pu être publié."
         },
         "ref": {
             "schedule_draft": "Planifier le brouillon"
@@ -36,7 +36,7 @@
                 "saved": "Enregistré !",
                 "exit_alert": "Ignorer les modifications apportées au brouillon ?",
                 "discard_empty_draft_alert": "Abandonner le brouillon vide ?",
-                "keep_empty_draft_button": ""
+                "keep_empty_draft_button": "Conserver le brouillon"
             },
             "dropdown": {
                 "empty_text": "Vous n'avez pas enregistré de brouillons",
@@ -51,17 +51,17 @@
                 "delete_all_alert": "Êtes-vous sûr de vouloir supprimer tous vos brouillons ?"
             },
             "reply_draft_preview": {
-                "title": "",
-                "content_label": "",
-                "cannot_reply": "",
-                "discussion_unavailable": ""
+                "title": "Réponse enregistrée",
+                "content_label": "Texte du brouillon",
+                "cannot_reply": "Vous ne pouvez plus répondre à cette discussion. Vous pouvez toujours copier votre brouillon ci-dessous.",
+                "discussion_unavailable": "La discussion d'origine est indisponible. Vous pouvez toujours copier votre brouillon ci-dessous."
             },
             "schedule_draft_modal": {
                 "title": "=> fof-drafts.ref.schedule_draft",
                 "text": "Planifiez votre brouillon pour qu'il soit automatiquement publié à une date ultérieure !",
                 "scheduled_text": "Actuellement planifié pour être publié le {datetime}.",
-                "scheduled_error": "Impossible de programmer le brouillon : {error}.",
-                "reschedule_hint": "",
+                "scheduled_error": "Impossible de programmer le brouillon : {error}",
+                "reschedule_hint": "Reprogrammez-le pour réessayer.",
                 "unschedule_button": "Dé-planifier",
                 "unschedule_warning": "Êtes-vous sûr de vouloir dé-planifier ce brouillon ?",
                 "reschedule_button": "Re-planifier",
@@ -87,9 +87,9 @@
         "admin": {
             "settings": {
                 "draftAutosaveEnable": "Activer l'enregistrement automatique des brouillons par défaut",
-                "draftAutosaveEnable-help": "",
+                "draftAutosaveEnable-help": "Lorsque cette option est activée, les brouillons des nouveaux utilisateurs sont enregistrés automatiquement pendant qu'ils écrivent. Les utilisateurs peuvent modifier ce paramètre dans leurs paramètres.",
                 "draftAutosaveInterval": "Intervalle de l'enregistrement automatique par défaut (en secondes)",
-                "draftAutosaveInterval-help": ""
+                "draftAutosaveInterval-help": "Fréquence, en secondes, à laquelle le brouillon d'un nouvel utilisateur est enregistré lorsque l'enregistrement automatique est activé. Les utilisateurs peuvent modifier cela dans leurs paramètres."
             }
         }
     },
