@@ -510,7 +510,7 @@ return [
 		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/quote-to-message/1.0.0/locale/en.yml',
 	],
 	'ernestdefoe-recipes' => [
-		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/recipes/1.3.2/locale/en.yml',
+		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/recipes/1.3.3/locale/en.yml',
 	],
 	'ernestdefoe-redline' => [
 		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/redline/1.0.1/locale/en.yml',
