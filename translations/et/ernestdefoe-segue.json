@@ -1,22 +1,22 @@
 {
     "ernestdefoe-segue": {
         "admin": {
-            "loader_label": "",
+            "loader_label": "Näita laadimise lehte",
             "loader_help": "",
             "size_label": "Ikooni suurus",
             "size": {
                 "small": "Väike",
-                "medium": "",
-                "large": ""
+                "medium": "Keskmine",
+                "large": "Suur"
             },
             "color_label": "Ikooni värv",
             "color_help": "",
-            "transitions_label": "",
+            "transitions_label": "Lehekülje üleminekud",
             "transitions_help": "",
             "transitions": {
                 "glide": "",
-                "fade": "",
-                "off": ""
+                "fade": "Hajumine",
+                "off": "Väljas"
             },
             "duration_label": "",
             "duration_help": "",
@@ -29,22 +29,22 @@
             "full_page_label": "",
             "full_page_help": "",
             "icons": {
-                "label": "",
+                "label": "Laadimise ikoon",
                 "help": "",
                 "ring": "",
-                "dots": "",
-                "bars": "",
-                "pulse": "",
-                "orbit": "",
-                "logo": "",
-                "custom": "",
-                "remove": "",
-                "upload": "",
+                "dots": "Punktid",
+                "bars": "Ribad",
+                "pulse": "Pulss",
+                "orbit": "Orbiit",
+                "logo": "Sinu logo",
+                "custom": "Sinu ikoon {number}",
+                "remove": "Eemalda see ikoon",
+                "upload": "Lisa enda oma",
                 "upload_help": ""
             }
         },
         "api": {
-            "missing": "",
+            "missing": "Vali pilt, mida üles laadida.",
             "too_big": "",
             "too_many": "",
             "not_an_image": ""
