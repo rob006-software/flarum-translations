@@ -390,7 +390,7 @@ return [
 		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/hype-market/1.0.2/locale/en.yml',
 	],
 	'ernestdefoe-importer' => [
-		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/importer/v0.10.0/resources/locale/en.yml',
+		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/importer/v0.10.1/resources/locale/en.yml',
 	],
 	'ernestdefoe-insert-coin' => [
 		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/insert-coin/1.0.6/locale/en.yml',
