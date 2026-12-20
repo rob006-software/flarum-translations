@@ -40,8 +40,8 @@
                     "add": "Lisa domeen",
                     "banner": "Domeen {index} - [{isEnabled}]",
                     "is_enabled": {
-                        "enabled": "",
-                        "disabled": ""
+                        "enabled": "Lülita sisse",
+                        "disabled": "Välja lülitatud"
                     },
                     "header": {
                         "server": "LDAP serveri seaded",
@@ -68,7 +68,7 @@
                         "admin_dn": "",
                         "admin_dn_help": "Anonüümseks sidumiseks jäta tühjaks",
                         "admin_password": "Parool",
-                        "admin_password_help": "",
+                        "admin_password_help": "Jäta tühjaks kui soovid kasutada anonüümseid sidumisi",
                         "search_user_fields": "Otsinguväljad",
                         "search_user_fields_help": "",
                         "user_username": "Määra kasutajanime väli",
@@ -76,13 +76,13 @@
                         "user_mail_help": "Jäta tühjaks, et lubada kasutajal liitumisel omaenda e-posti aadressi määrata",
                         "user_nickname_fields": "Määra hüüdnime väli",
                         "user_nickname_fields_help": "",
-                        "permission_groups": "",
-                        "permission_groups_help": "",
-                        "is_enabled": ""
+                        "permission_groups": "Määra konkreetsed õigused",
+                        "permission_groups_help": "Seda rakendatakse liitumisel",
+                        "is_enabled": "Lülita LDAP server sisse"
                     }
                 },
                 "onlyUse": "Peida tavapärane Flarumi sisselogimise viis",
-                "display_detailed_error": ""
+                "display_detailed_error": "Näita üksikasjalikke LDAP veateateid ebaõnnestunud sisselogimiskatsete kohta"
             }
         }
     }
