@@ -5,31 +5,31 @@
             "unreadReplies": "Lugemata vastused: {count}",
             "show_all_participants": "Näita kõiki osalejaid",
             "more_participants": "{count}+",
-            "modal_title": "",
-            "load_more": ""
+            "modal_title": "{count} osalejad",
+            "load_more": "Laadi rohkem"
         },
         "admin": {
             "settings": {
                 "onIndexPage_label": "Kasuta vestluste nimekirjas",
-                "onIndexPage_help": "",
-                "tagIds_label": "",
-                "tagIds_help": "",
-                "fullWidth_label": "",
-                "fullWidth_help": "",
-                "showParticipants_label": "",
-                "showParticipants_help": ""
+                "onIndexPage_help": "Kui see on sisse lülitatud, siis vestluste nimekirjas näidatakse kaarte.",
+                "tagIds_label": "Piira siltidele",
+                "tagIds_help": "Vali sildid, millel kaarte näidata. Kui midagi pole valitud, siis näidatakse kaarte kõigil siltide lehekülgedel.",
+                "fullWidth_label": "Täis laiuses kaardid",
+                "fullWidth_help": "Kui see on sisse lülitatud, siis iga kaarti näidatakse täislaiuses selle asemel, et näidata kahte rea kohta.",
+                "showParticipants_label": "Näita osalejate avatare",
+                "showParticipants_help": "Kui see on sisse lülitatus, siis iga kaart näitab all riba vestluses osalejate avataridest."
             },
-            "tools_heading": "",
-            "recalculate_help": "",
-            "recalculate_button": "",
-            "recalculating_button": "",
-            "recalculate_success": "",
-            "recalculate_error": "",
-            "recalculate_modal_title": "",
-            "recalculate_modal_warning": "",
-            "recalculate_modal_progress": "",
-            "recalculate_modal_complete": "",
-            "recalculate_modal_close": ""
+            "tools_heading": "Tööriistad",
+            "recalculate_help": "Arvutab kõigis vestlustes osalejate avatarid. Käivita see pärast esmast lisaprogrammi paigaldamist olemasolevas foorumis või ükskõik millal, kui sa kahtlustad, et sinu eelvaate andmed pole sünkroonis.",
+            "recalculate_button": "Arvuta osalejad ümber",
+            "recalculating_button": "Uuesti arvutamine…",
+            "recalculate_success": "Valmis. {count} vestlust arvutati uuesti üle {duration} sekundiga.",
+            "recalculate_error": "Tekkis tõrge. Palun proovi uuesti või kasuta käsurea käsku.",
+            "recalculate_modal_title": "Osalejate uuesti arvutamine",
+            "recalculate_modal_warning": "Ära sulge seda akent või liigu mujale enne, kui tegevus on lõpetatud.",
+            "recalculate_modal_progress": "{processed} kokku {total} vestlust",
+            "recalculate_modal_complete": "Valmis! {total} vestlust arvutati uuesti.",
+            "recalculate_modal_close": "Sulge"
         }
     }
 }
