@@ -32,7 +32,7 @@
                 "post_pinned_text": "{username} kinnitas sinu postituse"
             },
             "settings": {
-                "notify_post_pinned_label": ""
+                "notify_post_pinned_label": "Keegi kinnitas ühe minu postituse"
             }
         }
     },
@@ -40,8 +40,8 @@
         "lib": {
             "browser": {
                 "post": {
-                    "pinned": "",
-                    "unpinned": ""
+                    "pinned": "Kinnitas kasutaja {postuser} postituse {post} vestluses {discussion}",
+                    "unpinned": "Eemaldas kinnituse kasutaja {postuser} postituse {post} vestluses {discussion}"
                 }
             }
         }
