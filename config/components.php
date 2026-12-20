@@ -384,7 +384,7 @@ return [
 		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/homecoming/1.1.6/locale/en.yml',
 	],
 	'ernestdefoe-hot-seat' => [
-		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/hot-seat/1.0.0/locale/en.yml',
+		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/hot-seat/1.0.1/locale/en.yml',
 	],
 	'ernestdefoe-hype-market' => [
 		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/hype-market/1.0.2/locale/en.yml',
