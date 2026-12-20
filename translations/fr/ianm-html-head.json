@@ -17,12 +17,12 @@
                 }
             },
             "help": {
-                "preconnect_title": "",
-                "preconnect": "Les balises de lien et de script pointant vers des sources externes, génèrent automatiquement des indications « preconnect » et « dns-prefetch », ce qui permet d'établir la connexion avant même que le navigateur n'en ait besoin.",
+                "preconnect_title": "Indications sur les ressources",
+                "preconnect": "Les liens et les scripts provenant d'autres domaines reçoivent automatiquement des indications « preconnect » et « dns-prefetch », ce qui permet au navigateur de s'y connecter avant d'en avoir besoin. Chaque domaine reçoit un ensemble d'indications, placé dans le corps de la page, quel que soit le nombre d'éléments qui l'utilisent. Pour contrôler vous-même les indications d'un domaine, ajoutez votre propre balise « preconnect » ou « dns-prefetch » pour celui-ci : les indications automatiques seront alors ignorées.",
                 "pages_title": "Forum et panneau d'administration",
-                "pages": "Chaque élément peut concerner le frontend du forum, le panneau d'administration, ou les deux.",
+                "pages": "Chaque élément peut être ajouté au forum, le panneau d'administration, ou les deux.",
                 "cache_title": "Mise en cache",
-                "cache": "Le code HTML généré est mis en cache lors l'enregistrement. Les modifications prennent effet immédiatement sans qu'il soit nécessaire de vider l'intégralité du cache du site.",
+                "cache": "Le code HTML est généré et mis en cache lorsque vous enregistrez ; ainsi, les modifications n'entraînent aucune requête supplémentaire à la base de données lors du chargement des pages. Les modifications s'appliquent immédiatement, sans qu'il soit nécessaire de vider le cache du forum.",
                 "intro": "Ajoutez des balises personnalisées à insérer dans le code HTML de votre forum. Les éléments sont mis en cache et fournis de manière efficace — aucune requête de base de données n'est effectuée lors du chargement de la page.",
                 "location": "Les éléments peuvent être injectés dans la balise head ou avant la balise de fermeture body."
             },
@@ -32,7 +32,7 @@
                 "type_label": "Type",
                 "pages_label": "Pages",
                 "active_label": "Actif",
-                "empty_text": "Aucun élément pour le moment. Cliquez sur « Créer » pour ajouter votre premier élément principal.",
+                "empty_text": "Aucun élément ici pour le moment.",
                 "delete_button": "Supprimer",
                 "edit_button": "Modifier",
                 "delete_confirm": "Êtes-vous sûr de vouloir supprimer cet élément ?",
@@ -107,7 +107,7 @@
                 },
                 "raw": {
                     "content_label": "HTML",
-                    "help_text": "Saisissez du code HTML brut. Des indications « preconnect » sont générées automatiquement pour tous les liens inter-origines ou balises de script détectés ici. L'ordre de tri et l'activation/désactivation fonctionnent normalement, mais les fonctionnalités spécifiques à certains types (fetchpriority, defer, etc.) ne sont pas disponibles — utilisez un type structuré si vous en avez besoin."
+                    "help_text": "Saisissez du code HTML brut. Les liens et scripts provenant d'autres domaines reçoivent automatiquement des indications de préconnexion. L'ordre de tri et l'activation/désactivation fonctionnent normalement, mais les fonctionnalités spécifiques à certains types (fetchpriority, defer, etc.) ne sont pas disponibles — utilisez un type structuré si vous en avez besoin."
                 },
                 "preview_label": "Prévisualiser",
                 "preview_empty": "Remplissez les champs ci-dessus pour obtenir un aperçu.",
