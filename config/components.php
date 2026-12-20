@@ -1258,6 +1258,9 @@ return [
 	'kbexit-discussion-banners' => [
 		'tag' => 'https://linkrobins.com/Karl/flarum-discussion-banners/raw/v3.0.0/locale/en.yml',
 	],
+	'kbexit-font-sizer' => [
+		'tag' => 'https://linkrobins.com/Karl/flarum-font-sizer/raw/v2.0.0/locale/en.yml',
+	],
 	'kuma-develop-level' => [
 		'tag' => 'https://raw.githubusercontent.com/kuma-develop/Level/1.1.0/locale/en.yml',
 		'__builtInLanguages' => ['vi'],
@@ -1265,9 +1268,6 @@ return [
 	'lcoy-cipher' => [
 		'tag' => 'https://raw.githubusercontent.com/Lcoy2004/Flarum-cipher/1.2.4/resources/locale/en.yml',
 		'__builtInLanguages' => ['zh_Hans'],
-	],
-	'linkrobins-font-sizer' => [
-		'tag' => 'https://raw.githubusercontent.com/linkrobins/font-sizer/v1.7.0/locale/en.yml',
 	],
 	'linkrobins-html-widget' => [
 		'tag' => 'https://raw.githubusercontent.com/linkrobins/html-widget/v1.3.6/locale/en.yml',
