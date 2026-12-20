@@ -1226,6 +1226,9 @@ return [
 	'kbexit-badge-labels' => [
 		'tag' => 'https://linkrobins.com/Karl/flarum-badge-labels/raw/v1.4.0/locale/en.yml',
 	],
+	'kbexit-birdseye' => [
+		'tag' => 'https://linkrobins.com/Karl/flarum-birdseye/raw/v1.7.1/locale/en.yml',
+	],
 	'kilowhat-audit-pro' => [
 		'tag' => 'https://raw.githubusercontent.com/flarum-com/premium-translations/84b06a54d8679050557844666ca9436064cb016b/kilowhat-audit-pro.yml',
 	],
@@ -1251,9 +1254,6 @@ return [
 	],
 	'krombox-oauth-wordpress' => [
 		'tag' => 'https://raw.githubusercontent.com/krombox/flarum-ext-oauth-wordpress/0.0.1/locale/en.yml',
-	],
-	'linkrobins-birdseye' => [
-		'tag' => 'https://raw.githubusercontent.com/linkrobins/birdseye/v1.7.1/locale/en.yml',
 	],
 	'linkrobins-discussion-banners' => [
 		'tag' => 'https://raw.githubusercontent.com/linkrobins/flarum-discussion-banners/v1.1.2/locale/en.yml',
