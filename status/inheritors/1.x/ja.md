@@ -2,8 +2,8 @@
 
 Translations for Japanese (`ja`) are inherited from Flarum 1.x, but they can be adjusted
 independently after inheritance. This page lists all strings which have the same source string on both
-sides, but do not match between them: **20** are translated differently and **0** are
-translated only in `ja`. Altogether they cover **1** components.
+sides, but do not match between them: **22** are translated differently and **0** are
+translated only in `ja`. Altogether they cover **2** components.
 
 <!-- {% raw %} -->
 
@@ -13,6 +13,7 @@ translated only in `ja`. Altogether they cover **1** components.
 | Component | Different translations |
 | --- | --- |
 | `clarkwinkelmann-who-read` | [20](#clarkwinkelmann-who-read) |
+| `fof-secure-https` | [2](#fof-secure-https) |
 
 
 ## Different translations
@@ -205,5 +206,26 @@ Each entry contains the English source string, followed by a diff between the tr
 ```
 
 {username} は {ago} <del>に最新の返信をチェックしました</del><ins>に最新の返信を閲覧しました</ins>
+
+
+### `fof-secure-https`
+
+#### [`fof-secure-https.admin.settings.replace`](https://weblate.rob006.net/translate/flarum2/fof-secure-https/ja/?q=context%3A%3D%22fof-secure-https.admin.settings.replace%22)
+
+> Proxy images through HTTPS
+
+```diff
+-HTTPS 経由のプロキシイメージ
++画像をHTTPSプロキシで表示する
+```
+
+#### [`fof-secure-https.forum.show`](https://weblate.rob006.net/translate/flarum2/fof-secure-https/ja/?q=context%3A%3D%22fof-secure-https.forum.show%22)
+
+> Show Anyway
+
+```diff
+-まだ表示する
++無視して表示
+```
 
 <!-- {% endraw %} -->

@@ -2,8 +2,8 @@
 
 Translations for German (`de`) are inherited from Flarum 1.x, but they can be adjusted
 independently after inheritance. This page lists all strings which have the same source string on both
-sides, but do not match between them: **5** are translated differently and **7** are
-translated only in `de`. Altogether they cover **5** components.
+sides, but do not match between them: **7** are translated differently and **7** are
+translated only in `de`. Altogether they cover **6** components.
 
 <!-- {% raw %} -->
 
@@ -14,6 +14,7 @@ translated only in `de`. Altogether they cover **5** components.
 | --- | --- | --- |
 | `core` | [1](#core) | 0 |
 | `flarum-extension-manager` | [1](#flarum-extension-manager) | 0 |
+| `fof-drafts` | [2](#fof-drafts) | 0 |
 | `fof-upload` | [2](#fof-upload) | 0 |
 | `forumfortress-flarum` | 0 | [7](#forumfortress-flarum-missing) |
 | `ianm-syndication` | [1](#ianm-syndication) | 0 |
@@ -50,6 +51,27 @@ Wähle den Treiber, welcher die Foren-URLs mit einem <del>"Slug"</del><ins>„Sl
 ```
 
 <del>Installiere eine neue</del><ins>Neue</ins> Erweiterung<ins> installieren</ins>
+
+
+### `fof-drafts`
+
+#### [`fof-drafts.forum.dropdown.schedule_button`](https://weblate.rob006.net/translate/flarum2/fof-drafts/de/?q=context%3A%3D%22fof-drafts.forum.dropdown.schedule_button%22)
+
+> =&gt; fof-drafts.ref.schedule\_draft
+
+```diff
+-Entwurf planen
++=> fof-drafts.ref.schedule_draft
+```
+
+#### [`fof-drafts.forum.schedule_draft_modal.title`](https://weblate.rob006.net/translate/flarum2/fof-drafts/de/?q=context%3A%3D%22fof-drafts.forum.schedule_draft_modal.title%22)
+
+> =&gt; fof-drafts.ref.schedule\_draft
+
+```diff
+-Entwurf planen
++=> fof-drafts.ref.schedule_draft
+```
 
 
 ### `fof-upload`
