@@ -601,7 +601,7 @@ return [
 		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/studio/1.0.2/locale/en.yml',
 	],
 	'ernestdefoe-surveyor' => [
-		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/surveyor/1.0.2/locale/en.yml',
+		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/surveyor/1.0.3/locale/en.yml',
 	],
 	'ernestdefoe-syllabus' => [
 		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/syllabus/1.7.1/locale/en.yml',
