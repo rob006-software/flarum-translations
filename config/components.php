@@ -559,7 +559,7 @@ return [
 		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/sheaf/1.0.3/locale/en.yml',
 	],
 	'ernestdefoe-shelf' => [
-		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/shelf/v1.1.4/locale/en.yml',
+		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/shelf/v1.1.5/locale/en.yml',
 	],
 	'ernestdefoe-shutter' => [
 		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/shutter/1.1.3/locale/en.yml',
