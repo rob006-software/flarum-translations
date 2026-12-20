@@ -2,7 +2,7 @@
     "fof-pinned-posts": {
         "admin": {
             "permissions": {
-                "pin_posts_label": ""
+                "pin_posts_label": "Kinnita postitused"
             },
             "settings": {
                 "max_per_discussion_label": "",
@@ -15,21 +15,21 @@
         },
         "forum": {
             "post_controls": {
-                "pin_button": "",
-                "unpin_button": ""
+                "pin_button": "Kinnita üles",
+                "unpin_button": "Eemalda kinnitamine"
             },
             "post": {
-                "pinned": "",
-                "pinned_by": ""
+                "pinned": "Kinnitatud",
+                "pinned_by": "Kinnitas {username}"
             },
             "pinned_posts": {
-                "heading": "",
-                "jump_button": "",
-                "show_more_button": "",
-                "show_less_button": ""
+                "heading": "{count, plural, one {Kinnitatud postitus} other {Kinnitatud postitust}}",
+                "jump_button": "Mine postituse juurde",
+                "show_more_button": "Näita veel {count}",
+                "show_less_button": "Näita vähem"
             },
             "notifications": {
-                "post_pinned_text": ""
+                "post_pinned_text": "{username} kinnitas sinu postituse"
             },
             "settings": {
                 "notify_post_pinned_label": ""
