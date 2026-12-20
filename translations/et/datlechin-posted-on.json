@@ -3,11 +3,11 @@
         "admin": {
             "settings": {
                 "display_mode_label": "Mida näidata postituse kõrval",
-                "display_mode_help": "",
-                "display_mode_os_only": "",
-                "display_mode_os_browser": "",
-                "skip_guests_label": "",
-                "skip_guests_help": ""
+                "display_mode_help": "Postitusepõhised üksikasjad. Täielik info on alati näha hiirekursoriga info kohale minnes.",
+                "display_mode_os_only": "Ainult OS (nt. Windows 11)",
+                "display_mode_os_browser": "OS ja brauser (nt. Windows 11 · Chrome 121)",
+                "skip_guests_label": "Ära säilita külaliste jaoks",
+                "skip_guests_help": "Kui see on sisse lülitatud, siis külaliste kontode kohta ei näidata platformi infot."
             }
         },
         "forum": {
@@ -15,28 +15,28 @@
                 "posted_on_text": "Postitatud süsteemilt {posted_on}",
                 "tooltip": {
                     "os": "Operatsioonisüsteem",
-                    "client": "",
-                    "device": ""
+                    "client": "Brauser",
+                    "device": "Seade"
                 }
             },
             "settings": {
                 "privacy_disclose_posted_on_label": "Luba teistel näha, mis seadmetelt ma postitan"
             },
             "device_types": {
-                "desktop": "",
-                "smartphone": "",
-                "tablet": "",
-                "feature phone": "",
-                "console": "",
-                "tv": "",
-                "car browser": "",
-                "smart display": "",
-                "camera": "",
-                "portable media player": "",
-                "phablet": "",
-                "smart speaker": "",
-                "wearable": "",
-                "peripheral": ""
+                "desktop": "Arvuti",
+                "smartphone": "Telefon",
+                "tablet": "Tahvel",
+                "feature phone": "Telefon",
+                "console": "Konsool",
+                "tv": "TV",
+                "car browser": "Auto",
+                "smart display": "Nutiekraan",
+                "camera": "Kaamera",
+                "portable media player": "Meediapleier",
+                "phablet": "Suur nutitelefon",
+                "smart speaker": "Nutikõlar",
+                "wearable": "Kantav tehnika",
+                "peripheral": "Lisaseade"
             }
         }
     }
