@@ -501,7 +501,7 @@ return [
 		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/projects/v1.6.3/resources/locale/en.yml',
 	],
 	'ernestdefoe-question-of-the-day' => [
-		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/question-of-the-day/1.0.2/locale/en.yml',
+		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/question-of-the-day/1.0.3/locale/en.yml',
 	],
 	'ernestdefoe-quickdraw' => [
 		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/quickdraw/1.0.9/locale/en.yml',
