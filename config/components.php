@@ -435,7 +435,7 @@ return [
 		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/manticore/0.1.4/locale/en.yml',
 	],
 	'ernestdefoe-marginalia' => [
-		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/marginalia/v1.1.1/locale/en.yml',
+		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/marginalia/v1.1.2/locale/en.yml',
 	],
 	'ernestdefoe-marquee' => [
 		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/marquee/v1.27.1/locale/en.yml',
