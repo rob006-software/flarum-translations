@@ -480,7 +480,7 @@ return [
 		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/pacer/1.0.5/locale/en.yml',
 	],
 	'ernestdefoe-panels' => [
-		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/panels/1.0.1/locale/en.yml',
+		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/panels/1.0.2/locale/en.yml',
 	],
 	'ernestdefoe-parley' => [
 		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/parley/1.11.4/locale/en.yml',
