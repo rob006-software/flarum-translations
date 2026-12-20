@@ -1195,12 +1195,12 @@ Missing extension? Read [this](https://github.com/rob006-software/flarum-transla
 | [`justoverclock-users-map-location`](https://weblate.rob006.net/projects/flarum/justoverclock-users-map-location) | [`justoverclock/users-map-location`](https://github.com/justoverclockl/users-map-location) |
 | [`justoverclock-youtube-video-feed`](https://weblate.rob006.net/projects/flarum/justoverclock-youtube-video-feed) | [`justoverclock/youtube-video-feed`](https://github.com/justoverclockl/youtube-video-feed) |
 | [`katosdev-signature`](https://weblate.rob006.net/projects/flarum/katosdev-signature) | [`katosdev/signature`](https://github.com/katosdev/signature) |
+| [`kbexit-badge-labels`](https://weblate.rob006.net/projects/flarum/kbexit-badge-labels) | [`kbexit/badge-labels`](https://linkrobins.com/Karl/flarum-badge-labels.git) |
+| [`kbexit-birdseye`](https://weblate.rob006.net/projects/flarum/kbexit-birdseye) | [`kbexit/birdseye`](https://linkrobins.com/Karl/flarum-birdseye.git) |
+| [`kbexit-discussion-banners`](https://weblate.rob006.net/projects/flarum/kbexit-discussion-banners) | [`kbexit/discussion-banners`](https://linkrobins.com/Karl/flarum-discussion-banners.git) |
+| [`kbexit-link-gate`](https://weblate.rob006.net/projects/flarum/kbexit-link-gate) | [`kbexit/link-gate`](https://linkrobins.com/Karl/flarum-link-gate.git) |
 | [`klxf-maintenance`](https://weblate.rob006.net/projects/flarum/klxf-maintenance) | [`klxf/flarum-maintenance`](https://github.com/klxf/flarum-maintenance) |
 | [`krombox-oauth-wordpress`](https://weblate.rob006.net/projects/flarum/krombox-oauth-wordpress) | [`krombox/flarum-ext-oauth-wordpress`](https://github.com/krombox/flarum-ext-oauth-wordpress) |
-| [`linkrobins-badge-labels`](https://weblate.rob006.net/projects/flarum/linkrobins-badge-labels) | [`linkrobins/badge-labels`](https://github.com/linkrobins/flarum-badge-labels) |
-| [`linkrobins-birdseye`](https://weblate.rob006.net/projects/flarum/linkrobins-birdseye) | [`linkrobins/birdseye`](https://github.com/linkrobins/birdseye) |
-| [`linkrobins-discussion-banners`](https://weblate.rob006.net/projects/flarum/linkrobins-discussion-banners) | [`linkrobins/discussion-banners`](https://github.com/linkrobins/flarum-discussion-banners) |
-| [`linkrobins-link-gate`](https://weblate.rob006.net/projects/flarum/linkrobins-link-gate) | [`linkrobins/link-gate`](https://github.com/linkrobins/flarum-link-gate) |
 | [`litalino-adblock`](https://weblate.rob006.net/projects/flarum/litalino-adblock) | [`litalino/flarum-adblock`](https://github.com/Litalino/flarum-adblock) |
 | [`litalino-auto-post-count-badge`](https://weblate.rob006.net/projects/flarum/litalino-auto-post-count-badge) | [`litalino/flarum-auto-post-count-badge`](https://github.com/Litalino/flarum-auto-post-count-badge) |
 | [`litalino-blog-article-series`](https://weblate.rob006.net/projects/flarum/litalino-blog-article-series) | [`litalino/flarum-blog-article-series`](https://github.com/Litalino/flarum-blog-article-series) |
