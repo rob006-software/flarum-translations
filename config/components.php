@@ -294,7 +294,7 @@ return [
 		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/discussion-participants/v1.0.8/locale/en.yml',
 	],
 	'ernestdefoe-docket' => [
-		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/docket/1.5.0/locale/en.yml',
+		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/docket/1.5.1/locale/en.yml',
 	],
 	'ernestdefoe-dossier' => [
 		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/dossier/2.0.0/locale/en.yml',
