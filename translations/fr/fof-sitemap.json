@@ -25,9 +25,9 @@
                 "risky_performance_improvements": "Activer l'amélioration des performances à risque",
                 "risky_performance_improvements_help": "Ces améliorations accélèrent l'exécution de la tâche CRON sur des ensembles de données de plusieurs millions de lignes, mais peuvent nuire à la compatibilité avec certaines extensions.",
                 "include_priority": "Inclure les valeurs de priorité dans le plan du site",
-                "include_priority_help": "Les valeurs de priorité sont ignorées par Google, mais peuvent être utilisées par d'autres moteurs de recherche tels que Bing et Yandex",
+                "include_priority_help": "Indication facultative, désactivée par défaut. Google ignore les valeurs de priorité.",
                 "include_changefreq": "Inclure les valeurs de fréquence de modification dans le plan du site",
-                "include_changefreq_help": "Les valeurs de fréquence de modification sont ignorées par Google, mais peuvent être utilisées par d'autres moteurs de recherche pour planifier l'indexation",
+                "include_changefreq_help": "Indication facultative, désactivée par défaut. Google ignore les valeurs de fréquence de modification.",
                 "modes": {
                     "runtime": "Durée d'exécution",
                     "multi_file": "Fichiers multiples"
