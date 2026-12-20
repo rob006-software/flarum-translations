@@ -516,7 +516,7 @@ return [
 		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/redline/1.0.1/locale/en.yml',
 	],
 	'ernestdefoe-reel' => [
-		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/reel/1.0.1/locale/en.yml',
+		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/reel/1.0.2/locale/en.yml',
 	],
 	'ernestdefoe-renown' => [
 		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/renown/1.6.1/locale/en.yml',
