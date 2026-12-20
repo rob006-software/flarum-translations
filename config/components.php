@@ -1223,6 +1223,18 @@ return [
 	'katosdev-signature' => [
 		'tag' => 'https://raw.githubusercontent.com/katosdev/signature/1.6/locale/en.yml',
 	],
+	'kbexit-badge-labels' => [
+		'tag' => 'https://linkrobins.com/Karl/flarum-badge-labels/raw/v1.4.0/locale/en.yml',
+	],
+	'kbexit-birdseye' => [
+		'tag' => 'https://linkrobins.com/Karl/flarum-birdseye/raw/v1.7.1/locale/en.yml',
+	],
+	'kbexit-discussion-banners' => [
+		'tag' => 'https://linkrobins.com/Karl/flarum-discussion-banners/raw/v1.1.2/locale/en.yml',
+	],
+	'kbexit-link-gate' => [
+		'tag' => 'https://linkrobins.com/Karl/flarum-link-gate/raw/v1.0.0/locale/en.yml',
+	],
 	'kilowhat-audit-pro' => [
 		'tag' => 'https://raw.githubusercontent.com/flarum-com/premium-translations/84b06a54d8679050557844666ca9436064cb016b/kilowhat-audit-pro.yml',
 	],
@@ -1248,18 +1260,6 @@ return [
 	],
 	'krombox-oauth-wordpress' => [
 		'tag' => 'https://raw.githubusercontent.com/krombox/flarum-ext-oauth-wordpress/0.0.1/locale/en.yml',
-	],
-	'linkrobins-badge-labels' => [
-		'tag' => 'https://raw.githubusercontent.com/linkrobins/flarum-badge-labels/v1.4.0/locale/en.yml',
-	],
-	'linkrobins-birdseye' => [
-		'tag' => 'https://raw.githubusercontent.com/linkrobins/birdseye/v1.7.1/locale/en.yml',
-	],
-	'linkrobins-discussion-banners' => [
-		'tag' => 'https://raw.githubusercontent.com/linkrobins/flarum-discussion-banners/v1.1.2/locale/en.yml',
-	],
-	'linkrobins-link-gate' => [
-		'tag' => 'https://raw.githubusercontent.com/linkrobins/flarum-link-gate/v1.0.0/locale/en.yml',
 	],
 	'litalino-adblock' => [
 		'tag' => 'https://raw.githubusercontent.com/Litalino/flarum-adblock/1.2.1/locale/en.yml',
