@@ -1,40 +1,40 @@
 {
     "cnsearch": {
         "meili": {
-            "host": "",
+            "host": "Meilisearchi host",
             "key": "Meilisearch API võti",
-            "index": ""
+            "index": "Meilisearchi registri nimi"
         }
     },
     "gitzaai-cnsearch": {
         "admin": {
             "settings": {
-                "meili_host_label": "",
-                "meili_host_help": "",
-                "meili_key_label": "",
+                "meili_host_label": "Meilisearchi host",
+                "meili_host_help": "Vajalik enne testimist või indekseerimist. Näiteks: http://127.0.0.1:7700",
+                "meili_key_label": "Meilisearch API võti",
                 "meili_key_help": "",
-                "meili_index_label": "",
+                "meili_index_label": "Meilisearch registri nimi",
                 "meili_index_help": ""
             },
             "buttons": {
-                "title": "",
-                "reindex": "",
-                "test_connection": "",
+                "title": "Meilisearch toimingud",
+                "reindex": "Ehita register uuesti",
+                "test_connection": "Testi ühendust",
                 "help": "",
-                "status_label": "",
-                "status_last_checked": "",
-                "status_connected": "",
-                "status_disconnected": "",
-                "status_unknown": "",
-                "indexed_count": "",
-                "source_discussions": "",
-                "source_posts": "",
-                "last_sync": "",
-                "not_synced": "",
-                "reindex_success": "",
-                "reindex_failed": "",
-                "test_connection_success": "",
-                "test_connection_failed": ""
+                "status_label": "Ühenduse staatus",
+                "status_last_checked": "Viimati kontrollitud: {time}",
+                "status_connected": "Ühendatud",
+                "status_disconnected": "Pole ühendatud",
+                "status_unknown": "Ühendust pole veel kontrollitud",
+                "indexed_count": "Meilisearch dokumente: {count}",
+                "source_discussions": "Lähtevestlusi: {count}",
+                "source_posts": "Indekseeritud lähtepostitusi: {count}",
+                "last_sync": "Viimane indekseerimine: {time}",
+                "not_synced": "Pole kunagi sünkroonitud",
+                "reindex_success": "Registri taasloomise päring on edastatud.",
+                "reindex_failed": "Registri taasloomine ebaõnnestus. Palun vaata logisid.",
+                "test_connection_success": "Meilisearchiga on ühendus loodud.",
+                "test_connection_failed": "Meilisearchiga ühenduse loomine ebaõnnestus."
             }
         }
     }
