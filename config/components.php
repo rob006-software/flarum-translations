@@ -1249,6 +1249,9 @@ return [
 	'kbexit-birdseye' => [
 		'tag' => 'https://linkrobins.com/Karl/flarum-birdseye/raw/v3.0.0/locale/en.yml',
 	],
+	'kbexit-clipboard' => [
+		'tag' => 'https://linkrobins.com/Karl/flarum-clipboard/raw/v2.0.0/locale/en.yml',
+	],
 	'kuma-develop-level' => [
 		'tag' => 'https://raw.githubusercontent.com/kuma-develop/Level/1.1.0/locale/en.yml',
 		'__builtInLanguages' => ['vi'],
@@ -1256,9 +1259,6 @@ return [
 	'lcoy-cipher' => [
 		'tag' => 'https://raw.githubusercontent.com/Lcoy2004/Flarum-cipher/1.2.4/resources/locale/en.yml',
 		'__builtInLanguages' => ['zh_Hans'],
-	],
-	'linkrobins-clipboard' => [
-		'tag' => 'https://raw.githubusercontent.com/linkrobins/clipboard/v1.1.4/locale/en.yml',
 	],
 	'linkrobins-countdown-widget' => [
 		'tag' => 'https://raw.githubusercontent.com/linkrobins/countdown-widget/v1.2.2/locale/en.yml',
