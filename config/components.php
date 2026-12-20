@@ -535,7 +535,7 @@ return [
 		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/roleplay/v1.1.14/resources/locale/en.yml',
 	],
 	'ernestdefoe-rotation' => [
-		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/rotation/1.0.1/locale/en.yml',
+		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/rotation/1.0.2/locale/en.yml',
 	],
 	'ernestdefoe-rubric' => [
 		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/rubric/1.0.4/locale/en.yml',
