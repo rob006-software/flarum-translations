@@ -1279,6 +1279,7 @@ Missing extension? Read [this](https://github.com/rob006-software/flarum-transla
 | [`ramon-classifieds`](https://weblate.rob006.net/projects/flarum2/ramon-classifieds) | [`ramon/classifieds`](https://github.com/ram0ng1/classifieds) |
 | [`ramon-guest-cta`](https://weblate.rob006.net/projects/flarum2/ramon-guest-cta) | [`ramon/guest-cta`](https://github.com/ram0ng1/guest-cta) |
 | [`ramon-mail-reply`](https://weblate.rob006.net/projects/flarum2/ramon-mail-reply) | [`ramon/mail-reply`](https://github.com/ram0ng1/mail-reply) |
+| [`ramon-marketplace`](https://weblate.rob006.net/projects/flarum2/ramon-marketplace) | [`ramon/marketplace`](https://github.com/ram0ng1/marketplace) |
 | [`ramon-point-system`](https://weblate.rob006.net/projects/flarum2/ramon-point-system) | [`ramon/point-system`](https://github.com/ram0ng1/point-system) |
 | [`ramon-stickers`](https://weblate.rob006.net/projects/flarum2/ramon-stickers) | [`ramon/stickers`](https://github.com/ram0ng1/stickers) |
 | [`ramon-verified`](https://weblate.rob006.net/projects/flarum2/ramon-verified) | [`ramon/verified`](https://github.com/ram0ng1/verified) |
