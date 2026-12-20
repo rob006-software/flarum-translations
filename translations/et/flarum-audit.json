@@ -3,7 +3,7 @@
         "admin": {
             "permissions": {
                 "view": "Vaata auditi logi",
-                "viewLimited": ""
+                "viewLimited": "Piiratud logi vaatamine"
             },
             "header": {
                 "title": "Audit"
@@ -11,8 +11,8 @@
             "limitedSettings": {
                 "configure": "Seadista",
                 "title": "Piiratud ligipääsuseaded",
-                "introduction": "",
-                "requiresExtension": ""
+                "introduction": "Seadista, mida piiratud õigustega kasutajad näevad",
+                "requiresExtension": "Nõuab lisaprogrammi {extension}"
             },
             "settings": {
                 "limitedIpAddress": "Vaata IP aadressi"
@@ -30,7 +30,7 @@
             },
             "modal": {
                 "all-title": "Auditi logi",
-                "discussion-title": "",
+                "discussion-title": "Vestluse logi",
                 "user-title": "Kasutaja auditi logi",
                 "actor-title": ""
             }
@@ -51,7 +51,7 @@
                     "discussion": ""
                 },
                 "help": {
-                    "toggle": "",
+                    "toggle": "Otsingu abi",
                     "multiple": "",
                     "negate": ""
                 },
@@ -93,13 +93,13 @@
                     "filterClient": "Näita selle kliendi liigi logisid",
                     "filterAction": "",
                     "filterUser": "",
-                    "filterDiscussion": ""
+                    "filterDiscussion": "Näita logisid, mis mõjutavad sama vestlust"
                 },
                 "audit_log_cleared": "",
-                "cache_cleared": "",
+                "cache_cleared": "Tühjendas käsitsi vahemälu",
                 "developer_token_created": "",
                 "discussion": {
-                    "created": "",
+                    "created": "Alusti vestlust {discussion}",
                     "deleted": "Kustutatud vestlused {discussion}",
                     "hidden": "Peida vestlus {discussion}",
                     "renamed": "",
@@ -108,7 +108,7 @@
                 "extension": {
                     "disabled": "Lisaprogrammi {package} lülitati välja",
                     "enabled": "Lisaprogramm {package} lülitati sisse",
-                    "uninstalled": ""
+                    "uninstalled": "Eemaldati lisaprogramm {package}"
                 },
                 "queue": {
                     "paused": "",
@@ -117,11 +117,11 @@
                 "group": {
                     "created": "Loodi grupp {name}",
                     "deleted": "Grupp {name} kustutati",
-                    "renamed": ""
+                    "renamed": "Muutis grupi nime. Vana nimi {old_name}. Uus nimi {new_name}"
                 },
                 "permission_changed": "",
                 "post": {
-                    "created": "",
+                    "created": "Lõi postituse {post} vestlusesse {discussion}",
                     "deleted": "",
                     "hidden": "",
                     "restored": "",
@@ -131,33 +131,33 @@
                 "setting_changed_with_values": "",
                 "settings_reset": "",
                 "user": {
-                    "activated": "",
-                    "activated_with_email": "",
-                    "avatar_changed": "",
+                    "activated": "Aktiveeris kasutaja {username} konto käsitsi",
+                    "activated_with_email": "Aktiveeris kasutaja {username} konto kinnituslingiga",
+                    "avatar_changed": "Muutis kasutaja {username} avatari",
                     "avatar_removed": "Kasutaja {username} avatar eemaldati",
                     "created": "Loodi kasutaja {username} konto",
                     "deleted": "Kustutati {username}",
                     "email_changed": "",
                     "email_change_requested": "",
                     "groups_changed": "",
-                    "logged_in": "",
+                    "logged_in": "Logis sisse kasutaja {username} konto",
                     "logged_in_with_provider": "",
-                    "logged_out": "",
+                    "logged_out": "Logis välja kasutaja {username} konto",
                     "password_changed": "Muutis kasutaja {username} parooli",
                     "password_change_requested": "",
                     "password_reset_attempted": "",
                     "password_reset_attempted_unmatched": "",
                     "provider_connected": "",
                     "username_changed": "",
-                    "email_bounced": "",
+                    "email_bounced": "Kiri kasutajale {username} põrkas tagasi: {reason}",
                     "email_bounced_unmatched": "",
-                    "email_complained": "",
+                    "email_complained": "{username} märkis meili foorumist rämpspostiks",
                     "email_complained_unmatched": "",
-                    "logged_out_everywhere": "",
-                    "login_failed": "",
-                    "login_failed_unmatched": ""
+                    "logged_out_everywhere": "Kasutaja {username} konto logiti kõikjalt välja",
+                    "login_failed": "Kasutaja {username} kontoga sisselogimine ebaõnnestus",
+                    "login_failed_unmatched": "Tundmatu kasutajanime või e-posti aadressiga sisselogimine ebaõnnestus"
                 },
-                "unknownPostUser": ""
+                "unknownPostUser": "tundmatu kasutaja"
             }
         }
     }
