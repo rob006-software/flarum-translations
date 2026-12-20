@@ -1196,7 +1196,7 @@ return [
 		'tag' => 'https://raw.githubusercontent.com/imorland/html-head/2.1.0/resources/locale/en.yml',
 	],
 	'ianm-log-viewer' => [
-		'tag' => 'https://raw.githubusercontent.com/imorland/flarum-ext-log-viewer/2.1.0/locale/en.yml',
+		'tag' => 'https://raw.githubusercontent.com/imorland/flarum-ext-log-viewer/2.1.1/locale/en.yml',
 	],
 	'ianm-oauth-amazon' => [
 		'tag' => 'https://raw.githubusercontent.com/imorland/flarum-ext-oauth-amazon/2.0.0/locale/en.yml',
