@@ -556,7 +556,7 @@ return [
 		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/segue/1.1.1/locale/en.yml',
 	],
 	'ernestdefoe-sheaf' => [
-		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/sheaf/1.0.2/locale/en.yml',
+		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/sheaf/1.0.3/locale/en.yml',
 	],
 	'ernestdefoe-shelf' => [
 		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/shelf/v1.1.4/locale/en.yml',
