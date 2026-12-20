@@ -266,7 +266,7 @@ return [
 		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/concourse/1.1.5/locale/en.yml',
 	],
 	'ernestdefoe-connect' => [
-		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/connect/v1.1.1/locale/en.yml',
+		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/connect/v1.1.2/locale/en.yml',
 	],
 	'ernestdefoe-corkboard' => [
 		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/corkboard/1.1.2/locale/en.yml',
