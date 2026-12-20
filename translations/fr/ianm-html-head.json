@@ -3,25 +3,25 @@
         "admin": {
             "create_button": "Créer",
             "tabs": {
-                "items": "",
-                "help": ""
+                "items": "Objets",
+                "help": "Comment cela fonctionne"
             },
             "sections": {
                 "head": {
-                    "label": "",
-                    "description": ""
+                    "label": "En-tête",
+                    "description": "Ajouté dans le corps de la page, avant l'affichage de la page. Idéal pour les balises méta, les styles et les scripts qui doivent s'exécuter dès le début. Le code HTML qui affiche un élément sur la page, comme un <div>, doit figurer dans le pied de page."
                 },
                 "foot": {
-                    "label": "",
-                    "description": ""
+                    "label": "Pied de page",
+                    "description": "Ajouté à la fin dans le corps de la page, après le contenu de la page. Idéal pour les scripts qui peuvent attendre, ainsi que pour le code de publicités ou de widgets qui inclut son propre code HTML."
                 }
             },
             "help": {
                 "preconnect_title": "",
                 "preconnect": "Les balises de lien et de script pointant vers des sources externes, génèrent automatiquement des indications « preconnect » et « dns-prefetch », ce qui permet d'établir la connexion avant même que le navigateur n'en ait besoin.",
-                "pages_title": "",
+                "pages_title": "Forum et panneau d'administration",
                 "pages": "Chaque élément peut concerner le frontend du forum, le panneau d'administration, ou les deux.",
-                "cache_title": "",
+                "cache_title": "Mise en cache",
                 "cache": "Le code HTML généré est mis en cache lors l'enregistrement. Les modifications prennent effet immédiatement sans qu'il soit nécessaire de vider l'intégralité du cache du site.",
                 "intro": "Ajoutez des balises personnalisées à insérer dans le code HTML de votre forum. Les éléments sont mis en cache et fournis de manière efficace — aucune requête de base de données n'est effectuée lors du chargement de la page.",
                 "location": "Les éléments peuvent être injectés dans la balise head ou avant la balise de fermeture body."
