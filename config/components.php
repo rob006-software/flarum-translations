@@ -1471,6 +1471,10 @@ return [
 		'tag' => 'https://raw.githubusercontent.com/ram0ng1/mail-reply/2.1.0/locale/en.yml',
 		'__builtInLanguages' => ['pt_BR'],
 	],
+	'ramon-marketplace' => [
+		'tag' => 'https://raw.githubusercontent.com/ram0ng1/marketplace/v0.6.4/locale/en.yml',
+		'__builtInLanguages' => ['pt_BR'],
+	],
 	'ramon-point-system' => [
 		'tag' => 'https://raw.githubusercontent.com/ram0ng1/point-system/v2.1.17/locale/en.yml',
 		'__builtInLanguages' => ['pt_BR'],
