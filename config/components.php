@@ -170,6 +170,9 @@ return [
 	'datlechin-title-length' => [
 		'beta' => 'https://raw.githubusercontent.com/datlechin/flarum-title-length/v1.0.0-beta.1/locale/en.yml',
 	],
+	'dlbb-user-list-status' => [
+		'tag' => 'https://raw.githubusercontent.com/thedlbbteam/user-list-status/v1.0.0/locale/en.yml',
+	],
 	'edgeinfinity-dice' => [
 		'tag' => 'https://raw.githubusercontent.com/edgeinfinity1/flarum-dice/v0.1.1/locale/en.yml',
 		'__builtInLanguages' => ['zh_Hans'],
