@@ -453,7 +453,7 @@ return [
 		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/member-map/1.2.2/locale/en.yml',
 	],
 	'ernestdefoe-menu-control' => [
-		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/menu-control/v1.3.1/locale/en.yml',
+		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/menu-control/v1.3.2/locale/en.yml',
 	],
 	'ernestdefoe-mobile-tab' => [
 		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/mobiletab/2.1.1/resources/locale/en.yml',
