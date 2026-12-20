@@ -1237,6 +1237,63 @@ return [
 	'justoverclock-welcomebox' => [
 		'tag' => 'https://raw.githubusercontent.com/justoverclockl/flarum-ext-welcomebox/3.0.0/locale/en.yml',
 	],
+	'kbexit-auto-lock' => [
+		'tag' => 'https://linkrobins.com/Karl/flarum-auto-lock/raw/v2.0.0/locale/en.yml',
+	],
+	'kbexit-auto-verify' => [
+		'tag' => 'https://linkrobins.com/Karl/flarum-auto-verify/raw/v2.0.0/locale/en.yml',
+	],
+	'kbexit-badge-labels' => [
+		'tag' => 'https://linkrobins.com/Karl/flarum-badge-labels/raw/v3.0.0/locale/en.yml',
+	],
+	'kbexit-birdseye' => [
+		'tag' => 'https://linkrobins.com/Karl/flarum-birdseye/raw/v3.0.0/locale/en.yml',
+	],
+	'kbexit-clipboard' => [
+		'tag' => 'https://linkrobins.com/Karl/flarum-clipboard/raw/v2.0.0/locale/en.yml',
+	],
+	'kbexit-countdown-widget' => [
+		'tag' => 'https://linkrobins.com/Karl/flarum-countdown-widget/raw/v2.0.0/locale/en.yml',
+	],
+	'kbexit-discussion-banners' => [
+		'tag' => 'https://linkrobins.com/Karl/flarum-discussion-banners/raw/v3.0.0/locale/en.yml',
+	],
+	'kbexit-font-sizer' => [
+		'tag' => 'https://linkrobins.com/Karl/flarum-font-sizer/raw/v2.0.0/locale/en.yml',
+	],
+	'kbexit-html-widget' => [
+		'tag' => 'https://linkrobins.com/Karl/flarum-html-widget/raw/v2.0.0/locale/en.yml',
+	],
+	'kbexit-link-gate' => [
+		'tag' => 'https://linkrobins.com/Karl/flarum-link-gate/raw/v3.0.0/locale/en.yml',
+	],
+	'kbexit-markdown-widget' => [
+		'tag' => 'https://linkrobins.com/Karl/flarum-markdown-widget/raw/v2.0.0/locale/en.yml',
+	],
+	'kbexit-mobile-logo' => [
+		'tag' => 'https://linkrobins.com/Karl/flarum-mobile-logo/raw/v2.0.0/locale/en.yml',
+	],
+	'kbexit-op' => [
+		'tag' => 'https://linkrobins.com/Karl/flarum-op/raw/v2.0.0/locale/en.yml',
+	],
+	'kbexit-referral' => [
+		'tag' => 'https://linkrobins.com/Karl/flarum-referral/raw/v2.0.0/locale/en.yml',
+	],
+	'kbexit-shoutbox' => [
+		'tag' => 'https://linkrobins.com/Karl/flarum-shoutbox/raw/v2.0.0/locale/en.yml',
+	],
+	'kbexit-support' => [
+		'tag' => 'https://linkrobins.com/Karl/flarum-support/raw/v2.0.0/locale/en.yml',
+	],
+	'kbexit-toc' => [
+		'tag' => 'https://linkrobins.com/Karl/flarum-toc/raw/v2.0.0/locale/en.yml',
+	],
+	'kbexit-warble' => [
+		'tag' => 'https://linkrobins.com/Karl/flarum-warble/raw/v2.0.0/locale/en.yml',
+	],
+	'kbexit-wiki' => [
+		'tag' => 'https://linkrobins.com/Karl/flarum-wiki/raw/v2.0.0/locale/en.yml',
+	],
 	'kuma-develop-level' => [
 		'tag' => 'https://raw.githubusercontent.com/kuma-develop/Level/1.1.0/locale/en.yml',
 		'__builtInLanguages' => ['vi'],
@@ -1244,63 +1301,6 @@ return [
 	'lcoy-cipher' => [
 		'tag' => 'https://raw.githubusercontent.com/Lcoy2004/Flarum-cipher/1.2.4/resources/locale/en.yml',
 		'__builtInLanguages' => ['zh_Hans'],
-	],
-	'linkrobins-auto-lock' => [
-		'tag' => 'https://raw.githubusercontent.com/linkrobins/auto-lock/v1.0.0/locale/en.yml',
-	],
-	'linkrobins-auto-verify' => [
-		'tag' => 'https://raw.githubusercontent.com/linkrobins/auto-verify/v1.1.2/locale/en.yml',
-	],
-	'linkrobins-badge-labels' => [
-		'tag' => 'https://raw.githubusercontent.com/linkrobins/flarum-badge-labels/v2.3.0/locale/en.yml',
-	],
-	'linkrobins-birdseye' => [
-		'tag' => 'https://raw.githubusercontent.com/linkrobins/birdseye/v2.8.0/locale/en.yml',
-	],
-	'linkrobins-clipboard' => [
-		'tag' => 'https://raw.githubusercontent.com/linkrobins/clipboard/v1.1.4/locale/en.yml',
-	],
-	'linkrobins-countdown-widget' => [
-		'tag' => 'https://raw.githubusercontent.com/linkrobins/countdown-widget/v1.2.2/locale/en.yml',
-	],
-	'linkrobins-discussion-banners' => [
-		'tag' => 'https://raw.githubusercontent.com/linkrobins/flarum-discussion-banners/v2.2.1/locale/en.yml',
-	],
-	'linkrobins-font-sizer' => [
-		'tag' => 'https://raw.githubusercontent.com/linkrobins/font-sizer/v1.7.0/locale/en.yml',
-	],
-	'linkrobins-html-widget' => [
-		'tag' => 'https://raw.githubusercontent.com/linkrobins/html-widget/v1.3.6/locale/en.yml',
-	],
-	'linkrobins-link-gate' => [
-		'tag' => 'https://raw.githubusercontent.com/linkrobins/flarum-link-gate/v2.0.2/locale/en.yml',
-	],
-	'linkrobins-markdown-widget' => [
-		'tag' => 'https://raw.githubusercontent.com/linkrobins/markdown-widget/v1.2.7/locale/en.yml',
-	],
-	'linkrobins-mobile-logo' => [
-		'tag' => 'https://raw.githubusercontent.com/linkrobins/mobile-logo/v1.0.4/locale/en.yml',
-	],
-	'linkrobins-op' => [
-		'tag' => 'https://raw.githubusercontent.com/linkrobins/OP/v1.1.4/locale/en.yml',
-	],
-	'linkrobins-referral' => [
-		'tag' => 'https://raw.githubusercontent.com/linkrobins/referral/v1.4.5/locale/en.yml',
-	],
-	'linkrobins-shoutbox' => [
-		'tag' => 'https://raw.githubusercontent.com/linkrobins/shoutbox/v1.8.0/locale/en.yml',
-	],
-	'linkrobins-support' => [
-		'tag' => 'https://raw.githubusercontent.com/linkrobins/support/v1.16.0/locale/en.yml',
-	],
-	'linkrobins-toc' => [
-		'tag' => 'https://raw.githubusercontent.com/linkrobins/toc/v1.2.2/locale/en.yml',
-	],
-	'linkrobins-warble' => [
-		'tag' => 'https://raw.githubusercontent.com/linkrobins/warble/v1.3.1/locale/en.yml',
-	],
-	'linkrobins-wiki' => [
-		'tag' => 'https://raw.githubusercontent.com/linkrobins/flarum-wiki/v1.13.1/locale/en.yml',
 	],
 	'maicol07-sso' => [
 		'tag' => 'https://raw.githubusercontent.com/maicol07/flarum-ext-sso/2.0.1/locale/en.yml',
