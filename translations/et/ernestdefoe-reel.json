@@ -4,33 +4,33 @@
             "button": "Lisa GIF",
             "title": "Lisa GIF",
             "search_placeholder": "Otsi GIF-e",
-            "trending": "",
-            "results_for": "",
-            "no_results": "",
+            "trending": "Hetkel kuum",
+            "results_for": "Tulemused päringule \"{query}\"",
+            "no_results": "Ühtegi GIF-i ei leitud. Proovi mõnda teist sõna.",
             "untitled": "GIF",
             "powered_by": "Kasutatud tarkvara {provider}",
-            "failed": "",
-            "slow_down": ""
+            "failed": "GIF-i laadimine ebaõnnestus. Palun proovi uuesti.",
+            "slow_down": "Otsid väga kiiresti. Oota hetk ja proovi uuesti."
         },
         "admin": {
-            "permission": "",
-            "provider": "",
-            "provider_help": "",
-            "giphy_key": "",
-            "giphy_key_help": "",
-            "klipy_key": "",
-            "klipy_key_help": "",
-            "rating": "",
-            "rating_help": "",
-            "rating_g": "",
-            "rating_pg": "",
-            "rating_pg13": "",
-            "rating_r": ""
+            "permission": "Otsi GIF-i",
+            "provider": "GIF-i teenusepakkuja",
+            "provider_help": "Kust GIF-id tulevad. Kõigi jaoks on vaja tasuta API võtit.",
+            "giphy_key": "GIPHY API võti",
+            "giphy_key_help": "Loo rakendus (vali API, mitte SDK) ja kopeeri selle võti siia",
+            "klipy_key": "KLIPY API võti",
+            "klipy_key_help": "Liitu, loo rakendus ja kopeeri selle võti",
+            "rating": "Sisu sobivus",
+            "rating_help": "Millisele vanuserühmale sobivaid tulemusi näidatakse.",
+            "rating_g": "G, sobib kõigile",
+            "rating_pg": "PG",
+            "rating_pg13": "PG-13",
+            "rating_r": "R, ainult täiskasvanutele"
         },
         "lib": {
             "errors": {
-                "not_configured": "",
-                "unavailable": ""
+                "not_configured": "GIF-ide otsing pole selles foorumis veel seadistatud.",
+                "unavailable": "GIF-i teenus ei vastanud. Palun proovi hetke pärast uuesti."
             }
         }
     }
