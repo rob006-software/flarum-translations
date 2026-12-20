@@ -417,7 +417,7 @@ return [
 		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/lectern/1.2.4/locale/en.yml',
 	],
 	'ernestdefoe-livery' => [
-		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/livery/1.1.0/locale/en.yml',
+		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/livery/1.1.1/locale/en.yml',
 	],
 	'ernestdefoe-lobby' => [
 		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/lobby/1.0.6/locale/en.yml',
