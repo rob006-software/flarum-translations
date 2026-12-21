@@ -2,27 +2,27 @@
     "huoxin-money-reward": {
         "lib": {
             "modal": {
-                "title": "",
-                "amount": "",
-                "recipients": "",
-                "groups": "",
-                "users": "",
+                "title": "Saada kasutajatele raha",
+                "amount": "Summa",
+                "recipients": "Saajad",
+                "groups": "Kasutajagrupid",
+                "users": "Kasutajad",
                 "recipientsPlaceholder": "",
                 "usersEmpty": "",
-                "noRecipients": "",
+                "noRecipients": "Vali vähemalt üks grupp või kasutaja.",
                 "useFilter": "",
-                "useRecipients": "",
+                "useRecipients": "Vali grupid ja kasutajad",
                 "filterQuery": "",
-                "filterPlaceholder": "",
+                "filterPlaceholder": "nt. group:admin -is:suspended",
                 "filterHelp": "",
-                "notify": "",
-                "message": "",
-                "messagePlaceholder": "",
+                "notify": "Saada kasutajatele veebis teavitus",
+                "message": "Sõnum",
+                "messagePlaceholder": "Luba teavitusele sõnumi lisamine",
                 "messageHelp": "",
                 "suspended": "",
                 "lastActivity": "",
                 "preview": "",
-                "submit": "",
+                "submit": "Saada",
                 "success": ""
             }
         },
@@ -48,21 +48,21 @@
             "modal": {
                 "title": "",
                 "target": "",
-                "optionCustom": "",
-                "balance": "",
+                "optionCustom": "Kohandatud",
+                "balance": "Sinu saldo: {amount}",
                 "label": {
-                    "custom": "",
+                    "custom": "Kohandatud summa",
                     "create": "",
-                    "comment": ""
+                    "comment": "Kommentaar (avalik)"
                 },
-                "submit": "",
+                "submit": "Saada",
                 "success": ""
             },
             "profile": {
                 "nav": "",
                 "title": "",
                 "empty": "",
-                "loadMore": ""
+                "loadMore": "Laadi rohkem"
             },
             "money-history": {
                 "sent": "",
@@ -77,19 +77,19 @@
                 "from": "",
                 "to": "",
                 "post": "",
-                "privatePost": "",
-                "comment": ""
+                "privatePost": "privaatne või peidetud postitus",
+                "comment": "Kommentaar:"
             },
             "notification": {
-                "moneyReceived": ""
+                "moneyReceived": "Said just {amount}"
             }
         },
         "api": {
             "error": {
-                "decimals": "",
-                "notEnoughFunds": "",
-                "invalidFilter": "",
-                "noRecipients": ""
+                "decimals": "Summa on piiratud {decimals} komakohaga.",
+                "notEnoughFunds": "Pole piisavalt raha.",
+                "invalidFilter": "Kasutaja otsingu filter on tühi või toetamata.",
+                "noRecipients": "Vali vähemalt üks grupp või kasutaja."
             }
         }
     }

@@ -5,13 +5,13 @@
                 "pin_posts_label": "Kinnita postitused"
             },
             "settings": {
-                "max_per_discussion_label": "",
-                "max_per_discussion_help": ""
+                "max_per_discussion_label": "Maksimaalne kinnitatud postituste arv vestluse kohta",
+                "max_per_discussion_help": "Iga kinnitatud postitus laaditakse selle vestlusega, seega hoia enda tagasi."
             }
         },
         "api": {
-            "cannot_pin_post": "",
-            "limit_reached": ""
+            "cannot_pin_post": "Kinnitada saab ainult nähtavaid vastuseid. Esimest postitust ja sündmuse postitust ei saa kinnitada.",
+            "limit_reached": "Vestluses on juba {count, plural, one {# kinnitatud postitus} other {# kinnitatud postitus}}. See on maksimaalne lubatud arv."
         },
         "forum": {
             "post_controls": {
