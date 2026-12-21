@@ -20,7 +20,7 @@
                 },
                 "user_table_data": {
                     "title": "Dane tabeli użytkowników",
-                    "help_text": "W większości przypadków każda kolumna dodana do tabeli <code>user</code> będzie obsługiwana automatycznie, zarówno pod kątem eksportowania danych, jak i usuwania.\nIstnieją jednak pewne specjalne przypadki, które są wymienione poniżej.\n",
+                    "help_text": "Kolumny dodane do tabeli <code>user</code> są automatycznie eksportowane, a kolumny dopuszczające wartość null są automatycznie czyszczone podczas anonimizacji użytkownika.\nKolumny, które nie dopuszczają wartości null, zachowują podczas anonimizacji swoją wartość, dlatego rozszerzenie przechowujące w takiej kolumnie dane osobowe musi je anonimizować za pomocą własnego typu danych.\nIstnieją jednak pewne specjalne przypadki, które są wymienione poniżej.\n",
                     "column": "Kolumna",
                     "type": "Typ",
                     "nullable": "Dopuszcza null",
@@ -114,7 +114,7 @@
                     "export_description": "Eksportuje wszystkie tokeny stworzone przez użytkownika. Dane ograniczone do daty utworzenia i typu tokenu."
                 },
                 "user": {
-                    "anonymize_description": "Ustawia wszystkie kolumny w tabeli użytkownika na null. Kolumny, które nie mogą być puste, są ustawiane na ich domyślne wartości lub specjalne wartości. Hasło jest zmieniane, preferencje są resetowane, a wszystkie grupy są usuwane.",
+                    "anonymize_description": "Ustawia wszystkie kolumny dopuszczające wartość null w tabeli użytkownika na null. Nazwa użytkownika i adres e-mail są zastępowane, hasło jest zmieniane, preferencje, data dołączenia i flagi awatara są resetowane, a wszystkie grupy są usuwane. Pozostałe kolumny, które nie dopuszczają wartości null, np. liczniki postów i kolumny dodane przez rozszerzenia, zachowują swoją wartość.",
                     "delete_description": "Usuwa użytkownika z bazy danych.",
                     "export_description": "Eksportuje dane z tabeli użytkownika. Wszystkie kolumny oprócz id, hasła."
                 }
