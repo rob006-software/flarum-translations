@@ -217,6 +217,9 @@ return [
 	'ernestdefoe-astrolabe' => [
 		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/astrolabe/1.2.1/locale/en.yml',
 	],
+	'ernestdefoe-advanced-cookie-consent' => [
+		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/advanced-cookie-consent/1.1.2/resources/locale/en.yml',
+	],
 	'ernestdefoe-aurora' => [
 		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/aurora/3.0.6/resources/locale/en.yml',
 	],
