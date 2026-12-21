@@ -2,18 +2,18 @@
     "fof-upgrade-advisor": {
         "admin": {
             "latest": {
-                "title": "",
+                "title": "Pole ühtegi tulevast Flarumi versiooni, mis vajaks kontrollimist",
                 "description": ""
             },
             "overall": {
-                "ready": "",
-                "blocked": "",
+                "ready": "Valmis Flarumi versiooniks {target}",
+                "blocked": "Blokeeritud: {reasons}",
                 "tasks": "",
-                "unchecked_only": "",
+                "unchecked_only": "Peaaegu valmis: {count, plural, one {# lisaprogrammi} other {# lisaprogrammi}} ei saanud kontrollida",
                 "reasons": {
                     "no_path": "",
                     "check": "{title} vajab parandamist",
-                    "unchecked": ""
+                    "unchecked": "{count, plural, one {# lisaprogrammi} other {# lisaprogrammi}} ei saanud kontrollida"
                 }
             },
             "checks": {
@@ -22,12 +22,12 @@
                     "chip": "PHP {current}",
                     "pass": "Töötav PHP {current}.",
                     "warning": "PHP versiooni tuvastamine ebaõnnestus.",
-                    "fail": ""
+                    "fail": "PHP {current} on paigaldatud, aga nõutud on versioon {required} või uuem."
                 },
                 "database-version": {
                     "title": "Andmebaasi versioon",
-                    "pass": "",
-                    "warning_unknown": "",
+                    "pass": "Praegune {current}.",
+                    "warning_unknown": "Andmebaasi serveri versiooni tuvastamine ebaõnnestus.",
                     "warning_below_recommended": "",
                     "fail": ""
                 },
@@ -43,17 +43,17 @@
                 }
             },
             "summary": {
-                "progress": "",
-                "ready": "",
+                "progress": "{percent}% lisaprogrammi on valmis praegusel kujul",
+                "ready": "{count} valmis praegusel kujul",
                 "tasks": "",
-                "blocked": "",
-                "unknown": "",
-                "checked": "",
-                "data_as_of": "",
+                "blocked": "{count} blokeeritud",
+                "unknown": "{count} ei saanud kontrollida",
+                "checked": "Kontrollitud {time}",
+                "data_as_of": "Paki andmed ajast {time}",
                 "data_as_of_help": "",
                 "recommended": "Soovitatud versioon {version}",
                 "refresh": "Värskenda",
-                "refresh_cooldown": "",
+                "refresh_cooldown": "Värskenda ({seconds}s)",
                 "export": "Ekspordi CSV"
             },
             "list": {
@@ -61,11 +61,11 @@
                 "after": "Pärast uuendamist",
                 "copy": "Kopeeri",
                 "copied": "Kopeeritud",
-                "configure": "",
+                "configure": "Seadista ligipääsu hoidlale",
                 "groups": {
                     "environment": {
                         "title": "Serveri keskond",
-                        "description": ""
+                        "description": "Paranda need enne uuendamist."
                     },
                     "decision": {
                         "title": "Vajab otsust",
@@ -89,24 +89,24 @@
                     "none_unversioned": "",
                     "remove": "Tuuma sisse ehitatud",
                     "replacement": "→ {replacement}",
-                    "replacement_unverified": "",
+                    "replacement_unverified": "→ {replacement} (kontrolli {target} tuge)",
                     "abandoned": "Hüljatud, asendust pole",
-                    "replacement_not_ready": "",
-                    "latest": "",
-                    "no_release": "",
+                    "replacement_not_ready": "Hüljatud → {replacement} (pole {target}-toega)",
+                    "latest": "Viimane versioon {version} ei toeta versiooni {target}",
+                    "no_release": "{target} väljaannet pole",
                     "unknown": "Ei leitud"
                 }
             },
             "hints": {
-                "none": "",
-                "none_unversioned": "",
+                "none": "Valmis: {version} toetab Flarumi versiooni {target}.",
+                "none_unversioned": "Valmis: märgitud vestluses {target}-ühilduvaks.",
                 "remove": "",
-                "swap_after_upgrade": "",
+                "swap_after_upgrade": "Eemalda enne uuendamist ja seejärel pärast uuendamist paigalda {replacement}.",
                 "switch_replacement": "",
                 "switch_replacement_unverified": "",
                 "no_path": "",
                 "no_path_unversioned": "",
-                "no_path_abandoned": "",
+                "no_path_abandoned": "Hüljatud ja asendust pole. Võta plaani selle eemaldamine või alternatiivi leidmine.",
                 "no_path_replacement_not_ready": "",
                 "unknown": ""
             },
@@ -116,23 +116,23 @@
             },
             "repositories": {
                 "help": "",
-                "empty": "",
+                "empty": "Lisahoidlaid pole seadistatud.",
                 "add_floxum": "Lisa Floxum",
                 "add_composer": "Lisa hoidla",
                 "type_floxum": "Floxum",
-                "type_composer": "",
+                "type_composer": "Privaatne Packagist / Kohandatud",
                 "url": "Hoidla URL",
                 "username": "Kasutajanimi",
                 "token": "Kontrollkood",
                 "remove": "Eemalda hoidla",
                 "test": "Testi ühendust",
                 "test_ok": "Ühendatud",
-                "test_fail_auth": "",
+                "test_fail_auth": "Autentimine ebaõnnestus - kontrolli kinnituskoodi",
                 "test_fail_unreachable": "Koguga ühenduse loomine ebaõnnestus",
-                "test_fail_invalid": ""
+                "test_fail_invalid": "Vigane vastus - kontrolli URL-i"
             },
             "errors": {
-                "load_failed": ""
+                "load_failed": "Valmisoleku kontrollide käivitamine ebaõnnestus. Palun proovi uuesti."
             }
         }
     }
