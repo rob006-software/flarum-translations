@@ -45,8 +45,8 @@
                     "help": "Cochez cette case pour conserver le HTML dans les flux générés. Si désactivée, les flux seront en texte brut."
                 },
                 "entry-images": {
-                    "label": "",
-                    "help": ""
+                    "label": "Images d'entrée",
+                    "help": "Ajoute la première image de chaque message au flux sous forme de champ distinct (Media RSS, et un lien d'enclosure dans Atom), pour les lecteurs de flux et les outils d'automatisation tels que Zapier ou IFTTT qui affichent ou publient une image avec chaque élément."
                 },
                 "entries-count": "Combien d'entrées par flux ?",
                 "forum-icons": {
