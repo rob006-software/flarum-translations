@@ -37,7 +37,7 @@ return [
 		'__builtInLanguages' => ['fr'],
 	],
 	'archlinux-de-click-image' => [
-		'tag' => 'https://raw.githubusercontent.com/archlinux-de/flarum-click-image/2.0.0/locale/en.yml',
+		'tag' => 'https://raw.githubusercontent.com/archlinux-de/flarum-click-image/2.0.1/locale/en.yml',
 		'__builtInLanguages' => ['de'],
 	],
 	'asyntai-chatbot' => [
