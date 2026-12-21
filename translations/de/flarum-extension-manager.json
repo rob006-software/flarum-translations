@@ -281,12 +281,12 @@
                 "stop_failed": ""
             },
             "composer": {
-                "title": "Composer",
+                "title": "Quellen",
                 "config_failed": "Der Extension Manager konnte die Datei „composer.json“ nicht lesen. Es wurden keine Änderungen vorgenommen.",
                 "add_repository_label": "Repository hinzufügen",
                 "remove_repository_label": "{name} entfernen",
                 "repositories": {
-                    "label": "Repositories",
+                    "label": "Wo Composer nachschaut",
                     "help": "Erweiterungen, die nicht auf Packagist zu finden sind – also in deinen eigenen privaten Repositorys oder auf einem kostenpflichtigen Marktplatz –, müssen hier aufgeführt werden, damit Composer sie finden kann.",
                     "none": "Nur Packagist. Es können keine privaten oder kostenpflichtigen Pakete installiert werden.",
                     "stat": "{count, plural, one {Repository} other {Repositorys}}",
@@ -297,8 +297,8 @@
                     "duplicate": "Dieses Repository wurde bereits eingetragen.",
                     "will_add": "Fügt {name} von {where} hinzu.",
                     "types": {
-                        "vcs": "vcs",
-                        "composer": "composer",
+                        "vcs": "Git-Repository",
+                        "composer": "Composer-Repository",
                         "path": "pfad",
                         "artifact": "Ordner mit Paketarchiven"
                     },
