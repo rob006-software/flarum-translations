@@ -2,11 +2,11 @@
     "fof-username-request": {
         "admin": {
             "permissions": {
-                "clear_history": "",
+                "clear_history": "Namensverlauf löschen",
                 "moderate_requests": "Benutzernamen/Spitznamen Änderungen bewilligen",
                 "request_nickname": "Änderung des Spitznamens anfordern",
                 "request_username": "Änderung des Benutzernamens anfordern",
-                "view_history": ""
+                "view_history": "Namensverlauf ansehen"
             }
         },
         "forum": {
@@ -39,7 +39,7 @@
                     "confirmation_message": "Ihr Antrag auf Änderung des Spitznamens wurde übermittelt und wartet auf seine Genehmigung.",
                     "dismiss_button": "=> core.ref.okay",
                     "deleted": "Anfrage zum Spitznamen gelöscht.",
-                    "unchanged_message": ""
+                    "unchanged_message": "Das ist bereits dein Spitzname. Gib einen neuen ein, um eine Änderung zu beantragen."
                 }
             },
             "username_modals": {
@@ -71,7 +71,7 @@
                     "confirmation_message": "Ihr Antrag auf Änderung des Benutzernamens wurde übermittelt und wartet auf Genehmigung.",
                     "dismiss_button": "=> core.ref.okay",
                     "deleted": "Anfrage auf Änderung des Benutzernamens wurde gelöscht.",
-                    "unchanged_message": ""
+                    "unchanged_message": "Das ist bereits dein Benutzername. Gib einen neuen ein, um eine Änderung zu beantragen."
                 }
             },
             "pending_requests": {
@@ -90,8 +90,8 @@
             },
             "user": {
                 "name_history_link": "Alte Namen",
-                "clear_history_button": "",
-                "clear_history_confirmation": ""
+                "clear_history_button": "Verlauf löschen",
+                "clear_history_confirmation": "Den Namensverlauf von {username} löschen? Dieser Vorgang kann nicht rückgängig gemacht werden."
             }
         },
         "ref": {
@@ -123,7 +123,7 @@
                     "nickname_request_rejected": "Hat die Änderung des Spitznamens von {username} abgelehnt",
                     "username_requested": "Hat neuen Benutzernamen {new_username} für Benutzer {username} beantragt",
                     "username_request_approved": "Hat die Änderung des Benutzernamens für {username} von {old_username} zu {new_username} genehmigt",
-                    "username_history_cleared": "",
+                    "username_history_cleared": "Namensverlauf von {username} gelöscht",
                     "username_request_rejected": "Hat die Änderung des Benutzernamens für {username} abgelehnt"
                 }
             }
