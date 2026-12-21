@@ -47,7 +47,7 @@
                     "user": "Użytkownik, którego dotyczyło działanie, według nazwy użytkownika.",
                     "action": "Typ działania, np. action:post.created.",
                     "client": "Sposób wykonania żądania.",
-                    "ip": "Adres IP, z którego wykonano działanie.",
+                    "ip": "Adres IP, z którego wykonano działanie. Akceptuje również fragmenty adresów i zakresy, np. ip:192.168, ip:10.0.0.0/8 lub ip:2a02:390:9e5c:beef::/64.",
                     "discussion": "Działania dotyczące konkretnej dyskusji, według ID."
                 },
                 "help": {
