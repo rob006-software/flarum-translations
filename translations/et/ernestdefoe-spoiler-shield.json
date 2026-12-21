@@ -20,9 +20,9 @@
         "forum": {
             "veil": {
                 "spoiler_for": "",
-                "spoiler": "",
-                "tap": "",
-                "revealing": "",
+                "spoiler": "Spoiler",
+                "tap": "Näitamiseks vajuta",
+                "revealing": "Näitamine…",
                 "reveal_label": "",
                 "guest": "",
                 "set_progress": "",
@@ -31,57 +31,57 @@
             },
             "mark": {
                 "title": "",
-                "revealed": "",
+                "revealed": "{label} (nähtavaks tehtud)",
                 "discussion_title": "",
                 "discussion_help": "",
                 "reply_title": "",
                 "reply_help": "",
-                "search": "",
-                "none_found": "",
-                "other_work": "",
-                "use": "",
+                "search": "Leia raamat, seriaal või mäng",
+                "none_found": "Selle nimega ei leitud midagi.",
+                "other_work": "Vali teine",
+                "use": "Kasuta seda",
                 "no_mark": "",
-                "nothing_past": "",
-                "automatic": "",
-                "define": ""
+                "nothing_past": "Mitte midagi pärast {label}",
+                "automatic": "Kasut minu kohta (automaatne)",
+                "define": "Lisa raamat, seriaal või mäng"
             },
             "composer": {
-                "mark": "",
+                "mark": "Spoilerid?",
                 "from_marquee": "",
-                "reply_mark": "",
+                "reply_mark": "Spoilerid",
                 "reply_at": "",
                 "reply_nothing_past": ""
             },
             "ladder": {
-                "choose": "",
-                "season_choose": "",
-                "season": "",
-                "episode": "",
-                "chapter": "",
-                "whole_season": "",
+                "choose": "Vali…",
+                "season_choose": "Hooaeg…",
+                "season": "Hooaeg {number}",
+                "episode": "Osa {number}",
+                "chapter": "Peatükk {number}",
+                "whole_season": "Kogu hooaeg",
                 "whole_thing": "",
-                "finished": "",
+                "finished": "Lõpetatud",
                 "no_point": "",
                 "chapters_auto": "",
                 "chapters_auto_finished": "",
                 "finished_only": ""
             },
             "progress": {
-                "loading": "",
-                "title": "",
+                "loading": "Laadimine…",
+                "title": "Kas sa oled {work}?",
                 "help": "",
                 "offer": "",
-                "save": "",
+                "save": "Salvesta",
                 "finished": "",
                 "finished_now": "",
-                "forget": ""
+                "forget": "Unusta minu koht"
             },
             "sidebar": {
-                "you_are_at": "",
+                "you_are_at": "Oled {label}",
                 "not_set": "",
                 "not_started": "",
-                "set": "",
-                "change": ""
+                "set": "Määra minu koht",
+                "change": "Vali"
             },
             "nav": {
                 "progress": ""
@@ -90,66 +90,66 @@
                 "title": "",
                 "intro": "",
                 "guest": "",
-                "mine": "",
+                "mine": "Kus sa oled",
                 "mine_empty": "",
                 "at": "",
-                "change": "",
+                "change": "Muuda",
                 "works": "",
-                "works_empty": "",
-                "search": "",
-                "define": "",
-                "where": "",
-                "edit": "",
+                "works_empty": "Siin pole veel midagi.",
+                "search": "Otsi",
+                "define": "Lisa üks",
+                "where": "Kus ma olen?",
+                "edit": "Muuda",
                 "cannot_edit": ""
             },
             "work": {
-                "new_title": "",
-                "edit_title": "",
-                "title": "",
-                "kind": "",
+                "new_title": "Lisa raamat, seriaal või mäng",
+                "edit_title": "Muuda",
+                "title": "Pealkiri",
+                "kind": "Liik",
                 "steps": "",
                 "steps_help": "",
-                "steps_placeholder": "",
+                "steps_placeholder": "Peatükk 1\nPeatükk 2\nPeatükk 3",
                 "catalog": "",
                 "catalog_help": "",
-                "tags": "",
+                "tags": "Sildid",
                 "tags_help": "",
-                "save": "",
-                "delete": "",
+                "save": "Salvesta",
+                "delete": "Kustuta",
                 "delete_confirm": "",
                 "error": {
-                    "invalid_title": "",
+                    "invalid_title": "Anna sellele pealkiri.",
                     "invalid_steps": "",
                     "invalid_catalog": "",
                     "steps_in_use": "",
                     "steps_reordered": "",
                     "work_in_use": "",
-                    "permission_denied": "",
-                    "unknown": ""
+                    "permission_denied": "Sa ei saa seda muuta.",
+                    "unknown": "Seda ei salvestatud. Proovi uuesti."
                 }
             },
             "kind": {
-                "book": "",
-                "show": "",
-                "movie": "",
-                "game": "",
-                "other": "",
-                "music": ""
+                "book": "Raamat",
+                "show": "Seriaal",
+                "movie": "Film",
+                "game": "Mäng",
+                "other": "Muu",
+                "music": "Muusika"
             }
         },
         "admin": {
             "settings": {
                 "blur": "",
-                "show": "",
+                "show": "Näita kõiki",
                 "members": "",
                 "members_help": "",
-                "guests": "",
+                "guests": "Külalised",
                 "guests_help": "",
                 "stamp_replies": "",
                 "stamp_replies_help": ""
             },
             "permissions": {
-                "create_works": "",
+                "create_works": "Lisa raamatuid, seriaale ja mänge",
                 "manage_works": ""
             }
         }
