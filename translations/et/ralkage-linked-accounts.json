@@ -6,70 +6,70 @@
                 "logs": "Tegevuste logi"
             },
             "settings": {
-                "max_accounts": "",
-                "max_accounts_help": "",
-                "log_retention_days": "",
-                "log_retention_days_help": ""
+                "max_accounts": "Seotud kontosid maksimaalselt",
+                "max_accounts_help": "Maksimaalne kontode arv, mida kasutaja saab seostada. Piiramatu jaoks sisesta 0.",
+                "log_retention_days": "Logi säilitamine (päevades)",
+                "log_retention_days_help": "Mitu päeva hoida tegevuste logid alles. Sisesta 0, et säilitada igaveseks."
             },
             "permissions": {
                 "use": "Kasuta seotud kontosid",
-                "create": "",
-                "view_any": ""
+                "create": "Uute seotud kontode loomine",
+                "view_any": "Kõigi kasutajate seotud kontode vaatamine"
             },
             "logs": {
-                "title": "",
-                "clear": "",
-                "clear_confirm": "",
-                "empty": "",
-                "parent": "",
-                "child": "",
-                "action": "",
-                "ip": "",
-                "date": "",
-                "load_more": ""
+                "title": "Lingitud kontode tegevuste logi",
+                "clear": "Tühjenda kõik logid",
+                "clear_confirm": "Oled sa kindel, et soovid eemaldada kõigi seotud kontode logid? Seda ei saa tühistada.",
+                "empty": "Mingeid tegevusi pole veel logitud.",
+                "parent": "Peamine konto",
+                "child": "Seotud konto",
+                "action": "Tegevus",
+                "ip": "IP aadress",
+                "date": "Kuupäev",
+                "load_more": "Laadi rohkem"
             }
         },
         "forum": {
             "nav": {
-                "linked_accounts": ""
+                "linked_accounts": "Seotud konto"
             },
-            "revert_to": "",
+            "revert_to": "Tagasi kontole {name}",
             "composer": {
-                "post_as": ""
+                "post_as": "Postita kui:"
             },
             "page": {
-                "title": "",
-                "switched_notice": "",
-                "revert": "",
-                "no_accounts": "",
-                "linked_on": "",
-                "switch": "",
-                "current": "",
-                "unlink": "",
-                "unlink_confirm": "",
-                "max_reached": "",
-                "create_new": "",
-                "link_existing": "",
-                "create_title": "",
-                "create_description": "",
-                "link_title": "",
-                "link_description": "",
-                "username": "",
-                "username_placeholder": "",
-                "email": "",
-                "email_placeholder": "",
-                "password": "",
-                "password_placeholder": "",
-                "link_password_placeholder": "",
-                "identification": "",
-                "identification_placeholder": "",
-                "create_submit": "",
-                "link_submit": "",
-                "create_success": "",
-                "link_success": "",
-                "unlink_success": "",
-                "switch_to_parent": "",
-                "child_info": ""
+                "title": "Seotud kontod",
+                "switched_notice": "Kasutad praegu seotud kontot. Sinu peamine konto on {name}.",
+                "revert": "Tagasi peamisele",
+                "no_accounts": "Sul pole veel ühte seotud kontot. Alustamiseks loo uus konto või seo olemasolevaga.",
+                "linked_on": "Seotud {date}",
+                "switch": "Lülita",
+                "current": "Praegune",
+                "unlink": "Eemalda seos",
+                "unlink_confirm": "Oled sa kindel, et soovid selle konto sidumise eemaldada? Konto jääb ikka alles, aga need kontod pole omavahel enam seotud.",
+                "max_reached": "Sul on maksimaalne arv ühendusi {max} juba olemas.",
+                "create_new": "Loo uus konto",
+                "link_existing": "Seosta olemasolev konto",
+                "create_title": "Loo uus seotud konto",
+                "create_description": "Loo täitsa uus konto, mis seostatakse sinu praeguse kontoga.",
+                "link_title": "Ühenda olemasolev konto",
+                "link_description": "Seosta konto juba olemasoleva kontoga. Pead sisestama konto parooli kinnitamaks, et tegu on sinu kontoga.",
+                "username": "Kasutajanimi",
+                "username_placeholder": "Sisesta uue konto kasutajanimi",
+                "email": "E-post",
+                "email_placeholder": "Sisesta uue konto e-posti aadress",
+                "password": "Parool",
+                "password_placeholder": "Sisesta uue konto parool (valikuline)",
+                "link_password_placeholder": "Sisesta kinnitamiseks konto parool",
+                "identification": "Kasutajanimi või e-post",
+                "identification_placeholder": "Sisesta olemasoleva konto kasutajanimi või e-posti aadress",
+                "create_submit": "Loo konto",
+                "link_submit": "Seosta konto",
+                "create_success": "Uus seotud konto on loodud!",
+                "link_success": "Konto on seotud!",
+                "unlink_success": "Konto seos on eemaldatud.",
+                "switch_to_parent": "Lülita peamisele kontole",
+                "child_info": "See on seotud konto. Seotud kontode haldamiseks, uute kontode loomiseks või olemasolevate kontode sidumiseks lülita tagasi peamisele kontole."
             }
         }
     }
