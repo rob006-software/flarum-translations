@@ -2,11 +2,11 @@
     "fof-username-request": {
         "admin": {
             "permissions": {
-                "clear_history": "",
+                "clear_history": "Czyszczenie historii nazwy",
                 "moderate_requests": "Zatwierdzanie próśb o zmianę nazwy użytkownika lub pseudonimu",
                 "request_nickname": "Wysyłanie próśb o zmianę pseudonimu",
                 "request_username": "Wysyłanie próśb o zmianę nazwy użytkownika",
-                "view_history": ""
+                "view_history": "Przeglądanie historii nazwy"
             }
         },
         "forum": {
@@ -39,7 +39,7 @@
                     "confirmation_message": "Twoja prośba o zmianę pseudonimu została wysłana i oczekuje na zatwierdzenie przez moderatora.",
                     "dismiss_button": "=> core.ref.okay",
                     "deleted": "Prośba o zmianę pseudonimu została usunięta.",
-                    "unchanged_message": ""
+                    "unchanged_message": "To już jest Twój pseudonim. Wpisz nowy, aby poprosić o zmianę."
                 }
             },
             "username_modals": {
@@ -71,7 +71,7 @@
                     "confirmation_message": "Twoja prośba o zmianę nazwy użytkownika została wysłana i oczekuje na zatwierdzenie przez moderatora.",
                     "dismiss_button": "=> core.ref.okay",
                     "deleted": "Prośba o zmianę nazwy użytkownika została usunięta.",
-                    "unchanged_message": ""
+                    "unchanged_message": "To już jest Twoja nazwa użytkownika. Wpisz nową, aby poprosić o zmianę."
                 }
             },
             "pending_requests": {
@@ -90,8 +90,8 @@
             },
             "user": {
                 "name_history_link": "Historia nazwy",
-                "clear_history_button": "",
-                "clear_history_confirmation": ""
+                "clear_history_button": "Wyczyść historię",
+                "clear_history_confirmation": "Czy na pewno chcesz wyczyścić historię nazwy użytkownika {username}? Tej operacji nie można cofnąć."
             }
         },
         "ref": {
@@ -123,7 +123,7 @@
                     "nickname_request_rejected": "Odrzucono prośbę o zmianę pseudonimu użytkownika {username}",
                     "username_requested": "Zgłoszono prośbę o zmianę nazwy użytkownika {username} na „{new_username}”",
                     "username_request_approved": "Zatwierdzono zmianę nazwy użytkownika {username} z „{old_username}” na „{new_username}”",
-                    "username_history_cleared": "",
+                    "username_history_cleared": "Wyczyszczono historię nazwy użytkownika {username}",
                     "username_request_rejected": "Odrzucono prośbę o zmianę nazwy użytkownika {username}"
                 }
             }
