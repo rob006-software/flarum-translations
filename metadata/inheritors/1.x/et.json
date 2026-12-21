@@ -9437,8 +9437,63 @@
     "ralkage-civility-filter.json": {
         "ralkage-civility-filter": {
             "admin": {
+                "log": {
+                    "action": "d41d8cd98f00b204e9800998ecf8427e 3f32b25d339c02f854ffd02347d0291f",
+                    "actions_col": "d41d8cd98f00b204e9800998ecf8427e 37b2ffabdc71345ffc09eebbfc7111dc",
+                    "all_actions": "d41d8cd98f00b204e9800998ecf8427e 86c4333228370df3c165a95a49f668ad",
+                    "allowed": "d41d8cd98f00b204e9800998ecf8427e 97de7433e14aebb1126d24e53cba8962",
+                    "approve": "d41d8cd98f00b204e9800998ecf8427e c3fc68d46023b3c87248a2c768c69efe",
+                    "approved": "d41d8cd98f00b204e9800998ecf8427e f59f74724db699331a6eb86591cd3387",
+                    "blocked": "d41d8cd98f00b204e9800998ecf8427e 49fae5f0ef90edcd2978c91b20603d8b",
+                    "categories": "d41d8cd98f00b204e9800998ecf8427e 6d52e491b806433f1993f45b06a8e9f8",
+                    "clear": "d41d8cd98f00b204e9800998ecf8427e f750b08d1190e8220aa13375c061019e",
+                    "date": "d41d8cd98f00b204e9800998ecf8427e 14b58617f501304d25ba38eabb23ee3d",
+                    "delete": "d41d8cd98f00b204e9800998ecf8427e d5c28b1c857d9e7a5bde5963ef154813",
+                    "deleted": "d41d8cd98f00b204e9800998ecf8427e 4e39419bd52b668b50134d9a10966101",
+                    "discussion": "d41d8cd98f00b204e9800998ecf8427e 753d7db62e31e216bbfa8ed6c5dfe479",
+                    "excerpt": "d41d8cd98f00b204e9800998ecf8427e 5e3337780643a39aa60d084dbc80ec9b",
+                    "export": "d41d8cd98f00b204e9800998ecf8427e 844118e8da5b9ff4d6d0dd806a73ea54",
+                    "filter_action": "d41d8cd98f00b204e9800998ecf8427e 20b9ccb849f9e3f540e0d3d35b088fed",
+                    "moderated": "d41d8cd98f00b204e9800998ecf8427e 202cbe53b5a3fd60766e06c6953dba81",
+                    "score": "d41d8cd98f00b204e9800998ecf8427e 5ba1df5ea796da4e358c9056559a5dc9",
+                    "username": "d41d8cd98f00b204e9800998ecf8427e cffb228076d425d42aa083b77832ae25",
+                    "warned": "d41d8cd98f00b204e9800998ecf8427e 30684da99750d6b8911b68c3b6aa1d5f"
+                },
+                "nav": {
+                    "stats": "d41d8cd98f00b204e9800998ecf8427e be9be2e4dcaee49fc2527cb5f325934c"
+                },
                 "settings": {
-                    "openai_api_key_label": "d41d8cd98f00b204e9800998ecf8427e 351d4caf3dab90ab74f20d00c850b2e0"
+                    "api_key_label": "d41d8cd98f00b204e9800998ecf8427e 40530d6d570a8c4d0dc7bda11cdd3413",
+                    "block_threshold_label": "d41d8cd98f00b204e9800998ecf8427e d34225b9f2da84ce1bae3b3a14c013e8",
+                    "monitored_tags_label": "d41d8cd98f00b204e9800998ecf8427e 8c5f37e26054bc0f5b8d1887b3d15cb1",
+                    "openai_api_key_label": "d41d8cd98f00b204e9800998ecf8427e 351d4caf3dab90ab74f20d00c850b2e0",
+                    "openrouter_api_key_label": "d41d8cd98f00b204e9800998ecf8427e 348ab8a45efcb79157a5fbd4300d6c6a",
+                    "warn_threshold_label": "d41d8cd98f00b204e9800998ecf8427e fa209cbf0e68a0a40f17adaf6a9c2e3d"
+                },
+                "stats": {
+                    "average_score": "d41d8cd98f00b204e9800998ecf8427e 1a2fb8f12dec99802b39986d4160d820",
+                    "avg_score": "d41d8cd98f00b204e9800998ecf8427e e651b2c085b0636319b4231ba86716f1",
+                    "date": "d41d8cd98f00b204e9800998ecf8427e 14b58617f501304d25ba38eabb23ee3d",
+                    "total": "d41d8cd98f00b204e9800998ecf8427e 79da3428251575da668cba74763b0fc7",
+                    "total_checks": "d41d8cd98f00b204e9800998ecf8427e 99c1e728f21bbb45bec7c01f81eb1338",
+                    "user": "d41d8cd98f00b204e9800998ecf8427e d4ecb267c792f3647fe2545e50234b13",
+                    "violations": "d41d8cd98f00b204e9800998ecf8427e ead70c971e6fa9f5ed01a1a311822609"
+                },
+                "test": {
+                    "message_label": "d41d8cd98f00b204e9800998ecf8427e 9124e5fa6207605f79dcfe1d77349684",
+                    "message_placeholder": "d41d8cd98f00b204e9800998ecf8427e 80e389dd1341143157713f5ec35c934d",
+                    "result_action": "d41d8cd98f00b204e9800998ecf8427e 3f32b25d339c02f854ffd02347d0291f",
+                    "result_categories": "d41d8cd98f00b204e9800998ecf8427e 6d52e491b806433f1993f45b06a8e9f8",
+                    "result_reason": "d41d8cd98f00b204e9800998ecf8427e 3b3900d200dc3b51bd3b801a969ef3f6",
+                    "submit": "d41d8cd98f00b204e9800998ecf8427e 02dfac2779f99bcb3af5158b0fd426e2",
+                    "title": "d41d8cd98f00b204e9800998ecf8427e 8127413102deb377d794bbcff397c94b"
+                }
+            },
+            "forum": {
+                "user_profile": {
+                    "average_score": "d41d8cd98f00b204e9800998ecf8427e 1a2fb8f12dec99802b39986d4160d820",
+                    "total_checks": "d41d8cd98f00b204e9800998ecf8427e 99c1e728f21bbb45bec7c01f81eb1338",
+                    "violations": "d41d8cd98f00b204e9800998ecf8427e ead70c971e6fa9f5ed01a1a311822609"
                 }
             }
         }
