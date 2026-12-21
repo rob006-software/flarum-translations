@@ -15,14 +15,14 @@
         "admin": {
             "queue_heading": "Ootab heakskiitu",
             "permission_decide": "",
-            "rules_heading": "",
+            "rules_heading": "Reeglid",
             "enabled": "",
             "enabled_help": "",
-            "allow": "",
+            "allow": "Lase need automaatselt sisse",
             "allow_help": "",
             "deny": "",
             "deny_help": "",
-            "usernames_heading": "",
+            "usernames_heading": "Kasutajanimed",
             "reserved_usernames": "",
             "reserved_usernames_help": "",
             "reserved_usernames_placeholder": "",
@@ -32,7 +32,7 @@
             "question_placeholder": "",
             "question_required": "",
             "question_required_help": "",
-            "messages_heading": "",
+            "messages_heading": "E-postid",
             "held_message": "",
             "held_message_help": "",
             "declined_message": "",
@@ -40,29 +40,29 @@
         },
         "lib": {
             "queue": {
-                "tab_pending": "",
-                "tab_declined": "",
-                "tab_approved": "",
-                "empty_pending": "",
-                "empty_declined": "",
+                "tab_pending": "Ootamas",
+                "tab_declined": "Tagasi lükatud",
+                "tab_approved": "Heaks kiidetud",
+                "empty_pending": "Keegi ei oota.",
+                "empty_declined": "Edagi pole tagasi lükatud.",
                 "empty_approved": "",
-                "signed_up": "",
+                "signed_up": "Liitunud",
                 "approved_by": "",
                 "declined_by": "",
-                "answer": "",
-                "approve": "",
-                "decline": "",
-                "load_more": ""
+                "answer": "Nende vastus",
+                "approve": "Kiida heaks",
+                "decline": "Lükka tagasi",
+                "load_more": "Laadi rohkem"
             },
             "refused": "",
-            "username_reserved": "",
-            "signin_pending": "",
-            "reason_required": "",
-            "signin_declined": ""
+            "username_reserved": "Kasutajanimi pole saadaval. Palun vali mõni teine.",
+            "signin_pending": "Sinu konto ootab heaks kiitmist. Saadame sulle e-kirja kui see on valmis.",
+            "reason_required": "Palun vasta küsimusele, et sinu konto saaks heaks kiita.",
+            "signin_declined": "See konto pole heaks kiidetud ning seega ei saa seda siin foorumis kasutada."
         },
         "email": {
             "held": {
-                "subject": "",
+                "subject": "Sinu foorumi {forum} konto ootab heaks kiitmist",
                 "body": ""
             },
             "approved_activate": {
@@ -74,15 +74,15 @@
                 "body": ""
             },
             "declined": {
-                "subject": "",
+                "subject": "Sinu foorumi {forum} konto",
                 "body": ""
             },
             "admin_new": {
                 "subject": "",
                 "body": "",
-                "answer_to": "",
-                "answer": "",
-                "button": ""
+                "answer_to": "Nende vastus küsimusele \"{question}\":",
+                "answer": "Nad kirjutasid:",
+                "button": "Kiida need heaks või lükka tagasi"
             }
         }
     }
