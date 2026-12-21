@@ -47,7 +47,7 @@
                     "user": "Der von der Aktion betroffene Benutzer, nach Benutzername.",
                     "action": "Die Art der Aktion, z. B. action:post.created.",
                     "client": "Wie die Anfrage gestellt wurde.",
-                    "ip": "Die IP-Adresse, von der die Aktion ausging.",
+                    "ip": "Die IP-Adresse, von der die Aktion ausging. Es werden auch Teiladressen und Adressbereiche akzeptiert, z. B. ip:192.168, ip:10.0.0.0/8 oder ip:2a02:390:9e5c:beef::/64.",
                     "discussion": "Aktionen, die eine bestimmte Diskussion betreffen, nach ID."
                 },
                 "help": {

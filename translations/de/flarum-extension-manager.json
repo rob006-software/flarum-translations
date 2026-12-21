@@ -14,15 +14,15 @@
             },
             "sections": {
                 "discover": {
-                    "title": "Erweiterungen",
-                    "search": "Suchen",
+                    "title": "Erweiterungen suchen",
+                    "search": "Packagist nach Flarum-Erweiterungen durchsuchen",
                     "search_button": "Suchen",
                     "searching": "Wird gesucht…",
                     "hint": "Auf Packagist veröffentlichte Flarum-Erweiterungen, sortiert nach der häufigsten Nutzung. Nicht mehr gepflegte Erweiterungen werden nur bei der Suche angezeigt.",
                     "against": "Mit der Flarum-Version {version} abgeglichen, auf der dieses Forum läuft.",
                     "no_match": "Auf Packagist gibt es keine Treffer für „{query}“.",
-                    "empty_results": "Es sieht so aus, als wären keine Erweiterungen verfügbar.",
-                    "server_error": "Der Dienst ist derzeit nicht verfügbar. Bitte versuche es später erneut.",
+                    "empty_results": "Packagist hat keine Ergebnisse geliefert. Das ist ungewöhnlich – vielleicht macht es gerade eine kleine Pause.",
+                    "server_error": "Die Suche konnte nicht durchgeführt werden. Möglicherweise ist Packagist von diesem Server aus nicht erreichbar.",
                     "show_more": "Mehr anzeigen",
                     "loading_more": "Wird geladen…",
                     "open_packagist": "{name} auf Packagist",
@@ -38,7 +38,7 @@
                     "extension": {
                         "downloads": "{count, plural, one {{formattedCount} Download} other {{formattedCount} Downloads}}",
                         "badges": {
-                            "abandoned": "Aufgegeben",
+                            "abandoned": "aufgegeben",
                             "fof": "Friends Of Flarum",
                             "flarum": "Flarum",
                             "compatible": "Kompatibel",
@@ -80,13 +80,13 @@
                     "title": "Installiert ({count})"
                 },
                 "queue": {
-                    "title": "Warteschlange",
+                    "title": "Kürzliche Aktualisierungen",
                     "flarum": "Flarum",
-                    "none": "Es gibt noch keine Aufgaben.",
+                    "none": "Bislang wurde in diesem Forum noch nichts über den Extension Manager aktualisiert, installiert oder entfernt.",
                     "operations": {
-                        "extension_install": "Erweiterung installieren",
-                        "extension_remove": "Erweiterung entfernen",
-                        "extension_update": "Erweiterung aktualisieren",
+                        "extension_install": "Installiert",
+                        "extension_remove": "Entfernt",
+                        "extension_update": "Aktualisiert",
                         "update_check": "Nach Updates suchen",
                         "update_global": "Alle Softwarepakete aktualisieren",
                         "update_major": "Großes Update",
@@ -94,7 +94,7 @@
                         "why_not": "Analysieren, warum ein Paket nicht aktualisiert werden kann"
                     },
                     "statuses": {
-                        "failure": "Fehlgeschlagen",
+                        "failure": "Gestoppt",
                         "rolled_back": "Rückgängig gemacht",
                         "success": "Erfolgreich",
                         "pending": "Ausstehend",
@@ -127,8 +127,8 @@
                 }
             },
             "extensions": {
-                "install": "Neue Erweiterung installieren",
-                "already_installed": "Diese Erweiterung ist bereits installiert",
+                "install": "Installieren",
+                "already_installed": "installiert",
                 "update": "Aktualisieren",
                 "update_one": "{name} aktualisieren",
                 "repin_confirm": "Dieses Forum erfordert eine bestimmte Version {count, plural, one {einer Erweiterung} other {von # Erweiterungen}}; daher kann eine neuere Version erst installiert werden, wenn diese Anforderung geändert wird. Wenn du fortfährst, wird die Datei „composer.json“ aktualisiert, sodass die neue Version vorausgesetzt wird, bevor etwas heruntergeladen wird. Durch ein Rollback wird die Anforderung wieder auf den ursprünglichen Stand zurückgesetzt.",
@@ -154,7 +154,7 @@
                 "update_hard_label": "Hard-Aktualisierung"
             },
             "updater": {
-                "up_to_date": "Keine ausstehenden Aktualisierungen.",
+                "up_to_date": "Alles, was überprüft werden kann, ist auf dem neuesten Stand.",
                 "some_newer": "{count, plural, one {# Erweiterung hat} other {# Erweiterungen haben}} eine neuere Version.",
                 "core_newer": "Von Flarum selbst gibt es eine neuere Version.",
                 "some_newer_and_core": "{count, plural, one {# Erweiterung hat} other {# Erweiterungen haben}} eine neuere Version und von Flarum auch.",
@@ -177,7 +177,7 @@
                     "open": "Näher ansehen",
                     "dismiss": "Nicht jetzt"
                 },
-                "flarum": "Flarum Core",
+                "flarum": "Flarum selbst",
                 "core": {
                     "loading": "Flarum wird geprüft…",
                     "running": "Dieses Forum verwendet Flarum {version}.",
@@ -281,13 +281,13 @@
                 "stop_failed": ""
             },
             "composer": {
-                "title": "Composer",
+                "title": "Quellen",
                 "config_failed": "Der Extension Manager konnte die Datei „composer.json“ nicht lesen. Es wurden keine Änderungen vorgenommen.",
                 "add_repository_label": "Repository hinzufügen",
                 "remove_repository_label": "{name} entfernen",
                 "repositories": {
-                    "label": "Repositories",
-                    "help": "Füge zusätzliche Repositories hinzu, um Pakete daraus zu installieren. Das ist eine fortgeschrittene Funktion, füge keine Repositories hinzu, denen du nicht vertraust, da sie genutzt werden können, um schädlichen Code auf deinem Server auszuführen.\n",
+                    "label": "Wo Composer nachschaut",
+                    "help": "Erweiterungen, die nicht auf Packagist zu finden sind – also in deinen eigenen privaten Repositorys oder auf einem kostenpflichtigen Marktplatz –, müssen hier aufgeführt werden, damit Composer sie finden kann.",
                     "none": "Nur Packagist. Es können keine privaten oder kostenpflichtigen Pakete installiert werden.",
                     "stat": "{count, plural, one {Repository} other {Repositorys}}",
                     "filter": "Repositorys filtern",
@@ -297,8 +297,8 @@
                     "duplicate": "Dieses Repository wurde bereits eingetragen.",
                     "will_add": "Fügt {name} von {where} hinzu.",
                     "types": {
-                        "vcs": "vcs",
-                        "composer": "composer",
+                        "vcs": "Git-Repository",
+                        "composer": "Composer-Repository",
                         "path": "pfad",
                         "artifact": "Ordner mit Paketarchiven"
                     },
@@ -764,7 +764,7 @@
             },
             "restore": {
                 "assets_rebuilt": "",
-                "command_failed": "",
+                "command_failed": "Die Dateien sind wieder da, aber der Befehl `php flarum {command}` ist fehlgeschlagen, sodass das Forum möglicherweise weiterhin die Assets der neueren Version bereitstellt. Führe zum Abschluss die Befehle `php flarum assets:publish`, `php flarum cache:clear`, `php flarum extension-manager:repair-formatter` und `php flarum extension-manager:rebuild-assets` aus.",
                 "composer_failed": "",
                 "migrations_queued": "",
                 "record_from_copy": "",
@@ -788,7 +788,7 @@
             "run": {
                 "dir_failed": "",
                 "failed_database": "",
-                "failed_during": "",
+                "failed_during": "Fehlgeschlagen während {step}: {error}",
                 "failed_internal": "",
                 "failed_network": "",
                 "finished": "Abgeschlossen",
