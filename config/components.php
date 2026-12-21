@@ -951,8 +951,7 @@ return [
 		'tag' => 'https://raw.githubusercontent.com/FriendsOfFlarum/profile-image-crop/2.0.1/resources/locale/en.yml',
 	],
 	'fof-pwa' => [
-		'tag' => 'https://raw.githubusercontent.com/FriendsOfFlarum/pwa/2.0.1/resources/locale/en.yml',
-		'beta' => 'https://raw.githubusercontent.com/FriendsOfFlarum/pwa/2.1.0-beta.2/resources/locale/en.yml',
+		'tag' => 'https://raw.githubusercontent.com/FriendsOfFlarum/pwa/2.1.0/resources/locale/en.yml',
 	],
 	'fof-pwned-passwords' => [
 		'tag' => 'https://raw.githubusercontent.com/FriendsOfFlarum/pwned-passwords/2.0.0/locale/en.yml',
