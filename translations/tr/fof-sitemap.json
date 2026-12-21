@@ -1,27 +1,39 @@
 {
     "fof-sitemap": {
         "admin": {
+            "tabs": {
+                "advanced": ""
+            },
+            "sections": {
+                "profiles": "",
+                "tags": "",
+                "build": "",
+                "hints": "",
+                "performance": ""
+            },
             "settings": {
-                "exclude_users": "Tüm kullanıcı profillerini site haritasından hariç tut",
-                "exclude_users_help": "Varsayılan olarak, misafirler tarafından görülebilen herhangi bir kullanıcı dizine eklenecektir",
-                "exclude_tags": "Tüm etiket sayfalarını site haritasından hariç tut",
-                "exclude_tags_help": "Varsayılan olarak, misafirlere görünen herhangi bir etiket indekslenecektir",
-                "build_button": "Site Haritalarını Şimdi Yeniden Oluşturun",
-                "build_button_help": "Tüm site haritası dosyalarının hemen yeniden oluşturulmasını tetikler. İş, yapılandırılmışsa kuyruğa gönderilir, aksi takdirde hemen çalıştırılır.",
+                "listed": {
+                    "heading": "",
+                    "exclude_users": "",
+                    "exclude_users_help": "",
+                    "user_minimum": "",
+                    "user_minimum_help": "",
+                    "exclude_tags": "",
+                    "exclude_tags_help": "",
+                    "tag_minimum": "",
+                    "tag_minimum_help": ""
+                },
+                "build": {
+                    "heading": "",
+                    "mode_label": "",
+                    "mode_help": "",
+                    "frequency_label": "",
+                    "last_build_time": "",
+                    "button": "",
+                    "button_help": ""
+                },
                 "build_success": "Site haritası yeniden oluşturma işlemi başarıyla sıraya alındı. İlerlemeyi izlemek için günlüklerinizi kontrol edin.",
                 "build_error": "Site haritası yeniden oluşturma işlemi kuyruğa alınamadı. Lütfen log kayıtlarını ve kuyruk yapılandırmanızı kontrol edin.",
-                "last_build_time": "Son Oluşturma Zamanı",
-                "mode_label": "Çalışma modu",
-                "mode_help": "Forum hacmine bağlı olarak doğru modu seçmek hayati derecede önemlidir.",
-                "mode_help_runtime_label": "Anlık Mod",
-                "mode_help_runtime": "Küçük forumlar için, çoğunlukla paylaşımlı sunucularda barınırlar, tartışmalar, gönderiler ve üyelerle beraber sayfa sayısı 10.000'den azdır. Site haritası her istekte yeniden oluşturulur.",
-                "mode_help_schedule": "Aşağıdaki modlar, işlemleri Flarum takvimine ekler.",
-                "mode_help_schedule_setup": "Flarum zamanlayıcısını doğru kurmadığınızda aşağıdaki modlar çalışmayacaktır. Daha fazla bilgi için <a>buraya</a> göz atın.",
-                "mode_help_large": "50.000 site haritası dosyaları için teknik sınırdır. Saklanacak daha fazla girişiniz varsa, aşağıdaki seçeneği kullanın!",
-                "mode_help_multi_label": "Çoklu Dosya Modu",
-                "mode_help_multi": "10.000 öğeden başlayan daha büyük forumlar için en iyisi. Çok parçalı, sıkıştırılmış site haritası dosyaları oluşturulacak ve /public klasöründe saklanacaktır",
-                "advanced_options_label": "Gelişmiş seçenekler",
-                "frequency_label": "Zamanlayıcı, önbelleğe alınmış site haritasını ne sıklıkla yeniden oluşturmalıdır?",
                 "risky_performance_improvements": "Riskli performans iyileştirmelerini etkinleştirin",
                 "risky_performance_improvements_help": "Bu iyileştirmeler, CRON işinin milyon satırlık veri kümelerinde daha hızlı çalışmasını sağlar ancak bazı uzantılarla uyumluluğu bozabilir.",
                 "include_priority": "Site haritasına öncelik değerlerini dahil et",
@@ -37,6 +49,24 @@
                     "twice_daily": "Günde iki kez",
                     "daily": "Günlük"
                 },
+                "exclude_users": "Tüm kullanıcı profillerini site haritasından hariç tut",
+                "exclude_users_help": "Varsayılan olarak, misafirler tarafından görülebilen herhangi bir kullanıcı dizine eklenecektir",
+                "exclude_tags": "Tüm etiket sayfalarını site haritasından hariç tut",
+                "exclude_tags_help": "Varsayılan olarak, misafirlere görünen herhangi bir etiket indekslenecektir",
+                "build_button": "Site Haritalarını Şimdi Yeniden Oluşturun",
+                "build_button_help": "Tüm site haritası dosyalarının hemen yeniden oluşturulmasını tetikler. İş, yapılandırılmışsa kuyruğa gönderilir, aksi takdirde hemen çalıştırılır.",
+                "last_build_time": "Son Oluşturma Zamanı",
+                "mode_label": "Çalışma modu",
+                "mode_help": "Forum hacmine bağlı olarak doğru modu seçmek hayati derecede önemlidir.",
+                "mode_help_runtime_label": "Anlık Mod",
+                "mode_help_runtime": "Küçük forumlar için, çoğunlukla paylaşımlı sunucularda barınırlar, tartışmalar, gönderiler ve üyelerle beraber sayfa sayısı 10.000'den azdır. Site haritası her istekte yeniden oluşturulur.",
+                "mode_help_schedule": "Aşağıdaki modlar, işlemleri Flarum takvimine ekler.",
+                "mode_help_schedule_setup": "Flarum zamanlayıcısını doğru kurmadığınızda aşağıdaki modlar çalışmayacaktır. Daha fazla bilgi için <a>buraya</a> göz atın.",
+                "mode_help_large": "50.000 site haritası dosyaları için teknik sınırdır. Saklanacak daha fazla girişiniz varsa, aşağıdaki seçeneği kullanın!",
+                "mode_help_multi_label": "Çoklu Dosya Modu",
+                "mode_help_multi": "10.000 öğeden başlayan daha büyük forumlar için en iyisi. Çok parçalı, sıkıştırılmış site haritası dosyaları oluşturulacak ve /public klasöründe saklanacaktır",
+                "advanced_options_label": "Gelişmiş seçenekler",
+                "frequency_label": "Zamanlayıcı, önbelleğe alınmış site haritasını ne sıklıkla yeniden oluşturmalıdır?",
                 "soft_404": {
                     "heading": "Yumuşak 404 önleme",
                     "help": "Bir tartışma sayfasında alakalı içerik yoksa veya çok az varsa, Google ve diğer tarayıcılar bunları \"soft 404\" sayfaları olarak işaretleyebilir. Bunu ortadan kaldırmak için, burada her nitelikli öğe için gereken minimum öğe sayısını belirleyin.",

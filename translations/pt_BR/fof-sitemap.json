@@ -1,27 +1,39 @@
 {
     "fof-sitemap": {
         "admin": {
+            "tabs": {
+                "advanced": ""
+            },
+            "sections": {
+                "profiles": "",
+                "tags": "",
+                "build": "",
+                "hints": "",
+                "performance": ""
+            },
             "settings": {
-                "exclude_users": "Excluir todos os perfis de usuário do sitemap",
-                "exclude_users_help": "Por padrão, qualquer usuário visível para convidados será indexado",
-                "exclude_tags": "Excluir todas as páginas de tags do sitemap",
-                "exclude_tags_help": "Por padrão, qualquer tag visível para convidados será indexada",
-                "build_button": "Reconstruir Sitemaps Agora",
-                "build_button_help": "Dispara a reconstrução imediata de todos os arquivos de sitemap. O job será enviado à fila, se ela estiver configurada; caso contrário, será executado imediatamente.",
+                "listed": {
+                    "heading": "",
+                    "exclude_users": "",
+                    "exclude_users_help": "",
+                    "user_minimum": "",
+                    "user_minimum_help": "",
+                    "exclude_tags": "",
+                    "exclude_tags_help": "",
+                    "tag_minimum": "",
+                    "tag_minimum_help": ""
+                },
+                "build": {
+                    "heading": "",
+                    "mode_label": "",
+                    "mode_help": "",
+                    "frequency_label": "",
+                    "last_build_time": "",
+                    "button": "",
+                    "button_help": ""
+                },
                 "build_success": "A reconstrução do sitemap foi colocada na fila com sucesso. Verifique seus logs para acompanhar o progresso.",
                 "build_error": "Falha ao colocar a reconstrução do sitemap na fila. Verifique seus logs e a configuração da fila.",
-                "last_build_time": "Horário da Última Geração",
-                "mode_label": "Modo de operação",
-                "mode_help": "Selecionar o modo correto para o tamanho do fórum é de vital importância.",
-                "mode_help_runtime_label": "Modo Runtime",
-                "mode_help_runtime": "Para fóruns pequenos, provavelmente em hospedagem compartilhada, com discussões, usuários, tags e páginas somando menos de 10.000 itens. O sitemap é gerado em tempo real a cada requisição.",
-                "mode_help_schedule": "Os modos a seguir adicionam suas tarefas ao agendador do Flarum.",
-                "mode_help_schedule_setup": "Sem o agendador do Flarum configurado corretamente, os modos a seguir não serão executados. Consulte aqui <a>para mais informações</a>.",
-                "mode_help_large": "50.000 é o limite técnico para arquivos de sitemap. Se você tiver mais entradas para armazenar, use a opção a seguir!",
-                "mode_help_multi_label": "Modo Multiarquivo",
-                "mode_help_multi": "Melhor para fóruns maiores, a partir de 10.000 itens. Arquivos de sitemap compactados, em várias partes, serão gerados e armazenados na pasta /public",
-                "advanced_options_label": "Opções avançadas",
-                "frequency_label": "Com que frequência o agendador deve reconstruir o sitemap em cache?",
                 "risky_performance_improvements": "Ativar melhorias de desempenho arriscadas",
                 "risky_performance_improvements_help": "Essas melhorias tornam o job CRON mais rápido em conjuntos de dados com milhões de linhas, mas podem quebrar a compatibilidade com algumas extensões.",
                 "include_priority": "Incluir valores de prioridade no sitemap",
@@ -37,6 +49,24 @@
                     "twice_daily": "Duas vezes por dia",
                     "daily": "Diariamente"
                 },
+                "exclude_users": "Excluir todos os perfis de usuário do sitemap",
+                "exclude_users_help": "Por padrão, qualquer usuário visível para convidados será indexado",
+                "exclude_tags": "Excluir todas as páginas de tags do sitemap",
+                "exclude_tags_help": "Por padrão, qualquer tag visível para convidados será indexada",
+                "build_button": "Reconstruir Sitemaps Agora",
+                "build_button_help": "Dispara a reconstrução imediata de todos os arquivos de sitemap. O job será enviado à fila, se ela estiver configurada; caso contrário, será executado imediatamente.",
+                "last_build_time": "Horário da Última Geração",
+                "mode_label": "Modo de operação",
+                "mode_help": "Selecionar o modo correto para o tamanho do fórum é de vital importância.",
+                "mode_help_runtime_label": "Modo Runtime",
+                "mode_help_runtime": "Para fóruns pequenos, provavelmente em hospedagem compartilhada, com discussões, usuários, tags e páginas somando menos de 10.000 itens. O sitemap é gerado em tempo real a cada requisição.",
+                "mode_help_schedule": "Os modos a seguir adicionam suas tarefas ao agendador do Flarum.",
+                "mode_help_schedule_setup": "Sem o agendador do Flarum configurado corretamente, os modos a seguir não serão executados. Consulte aqui <a>para mais informações</a>.",
+                "mode_help_large": "50.000 é o limite técnico para arquivos de sitemap. Se você tiver mais entradas para armazenar, use a opção a seguir!",
+                "mode_help_multi_label": "Modo Multiarquivo",
+                "mode_help_multi": "Melhor para fóruns maiores, a partir de 10.000 itens. Arquivos de sitemap compactados, em várias partes, serão gerados e armazenados na pasta /public",
+                "advanced_options_label": "Opções avançadas",
+                "frequency_label": "Com que frequência o agendador deve reconstruir o sitemap em cache?",
                 "soft_404": {
                     "heading": "Prevenção de soft 404",
                     "help": "Quando um modelo tem pouco ou nenhum conteúdo relevante, o Google e outros rastreadores podem sinalizar essas páginas como \"soft 404\". Para evitar isso, defina aqui um número mínimo de itens exigido para cada item qualificável.",

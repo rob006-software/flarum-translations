@@ -1,27 +1,39 @@
 {
     "fof-sitemap": {
         "admin": {
+            "tabs": {
+                "advanced": ""
+            },
+            "sections": {
+                "profiles": "",
+                "tags": "",
+                "build": "",
+                "hints": "",
+                "performance": ""
+            },
             "settings": {
-                "exclude_users": "Sitemap 去除所有用戶頁面",
-                "exclude_users_help": "預設情況下，任何訪客可見的用戶都將被索引",
-                "exclude_tags": "將所有標籤頁從網站地圖中排除",
-                "exclude_tags_help": "默認情況下，任何對訪客可見的標籤都會被索引",
-                "build_button": "",
-                "build_button_help": "",
+                "listed": {
+                    "heading": "",
+                    "exclude_users": "",
+                    "exclude_users_help": "",
+                    "user_minimum": "",
+                    "user_minimum_help": "",
+                    "exclude_tags": "",
+                    "exclude_tags_help": "",
+                    "tag_minimum": "",
+                    "tag_minimum_help": ""
+                },
+                "build": {
+                    "heading": "",
+                    "mode_label": "",
+                    "mode_help": "",
+                    "frequency_label": "",
+                    "last_build_time": "",
+                    "button": "",
+                    "button_help": ""
+                },
                 "build_success": "",
                 "build_error": "",
-                "last_build_time": "",
-                "mode_label": "運行模式",
-                "mode_help": "根據您的論壇規模選擇正確的模式極為重要。",
-                "mode_help_runtime_label": "運行時模式",
-                "mode_help_runtime": "適用於小型論壇，比如在共享主機環境下，主題數、用戶數、標籤數和頁面數的總和小於 1 萬（最終生成的對應連結數小於 1 萬）。此模式下，網站地圖是在每次請求時即時生成的。",
-                "mode_help_schedule": "以下模式會將相應的計劃任務增加到 Flarum 調度器。",
-                "mode_help_schedule_setup": "如果沒有正確設置 Flarum Scheduler，以下模式將無法運行。 <a>點擊這裡</a>了解更多資訊。",
-                "mode_help_large": "技術限制，一個網站地圖檔案最多含有 5 萬條連結。如果您有更多條目儲存的需求，請使用以下選項！",
-                "mode_help_multi_label": "多個檔案模式",
-                "mode_help_multi": "適用於大型論壇，最低有 1 萬條目。生成的多個壓縮網站地圖檔案將會儲存在 /public 資料夾中",
-                "advanced_options_label": "進階選項",
-                "frequency_label": "Scheduler 多久重構一次緩存或磁盤網站地圖？",
                 "risky_performance_improvements": "改善性能(風險)",
                 "risky_performance_improvements_help": "改善定時任務在數據量達到百萬行時的運行速度，可能不兼容某些擴充套件。",
                 "include_priority": "",
@@ -37,6 +49,21 @@
                     "twice_daily": "每天兩次",
                     "daily": "每天一次"
                 },
+                "exclude_users": "Sitemap 去除所有用戶頁面",
+                "exclude_users_help": "預設情況下，任何訪客可見的用戶都將被索引",
+                "exclude_tags": "將所有標籤頁從網站地圖中排除",
+                "exclude_tags_help": "默認情況下，任何對訪客可見的標籤都會被索引",
+                "mode_label": "運行模式",
+                "mode_help": "根據您的論壇規模選擇正確的模式極為重要。",
+                "mode_help_runtime_label": "運行時模式",
+                "mode_help_runtime": "適用於小型論壇，比如在共享主機環境下，主題數、用戶數、標籤數和頁面數的總和小於 1 萬（最終生成的對應連結數小於 1 萬）。此模式下，網站地圖是在每次請求時即時生成的。",
+                "mode_help_schedule": "以下模式會將相應的計劃任務增加到 Flarum 調度器。",
+                "mode_help_schedule_setup": "如果沒有正確設置 Flarum Scheduler，以下模式將無法運行。 <a>點擊這裡</a>了解更多資訊。",
+                "mode_help_large": "技術限制，一個網站地圖檔案最多含有 5 萬條連結。如果您有更多條目儲存的需求，請使用以下選項！",
+                "mode_help_multi_label": "多個檔案模式",
+                "mode_help_multi": "適用於大型論壇，最低有 1 萬條目。生成的多個壓縮網站地圖檔案將會儲存在 /public 資料夾中",
+                "advanced_options_label": "進階選項",
+                "frequency_label": "Scheduler 多久重構一次緩存或磁盤網站地圖？",
                 "soft_404": {
                     "heading": "軟 404 預防",
                     "help": "當模型沒有相關內容或相關內容很少時，Google 和其他抓取工具可能會將這些標記為“軟 404”頁面。 要消除這種情況，請在此處設置每個符合條件的項目所需的最少項目數。",

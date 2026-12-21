@@ -1,27 +1,39 @@
 {
     "fof-sitemap": {
         "admin": {
+            "tabs": {
+                "advanced": ""
+            },
+            "sections": {
+                "profiles": "",
+                "tags": "",
+                "build": "",
+                "hints": "",
+                "performance": ""
+            },
             "settings": {
-                "exclude_users": "",
-                "exclude_users_help": "",
-                "exclude_tags": "",
-                "exclude_tags_help": "",
-                "build_button": "",
-                "build_button_help": "",
+                "listed": {
+                    "heading": "",
+                    "exclude_users": "",
+                    "exclude_users_help": "",
+                    "user_minimum": "",
+                    "user_minimum_help": "",
+                    "exclude_tags": "",
+                    "exclude_tags_help": "",
+                    "tag_minimum": "",
+                    "tag_minimum_help": ""
+                },
+                "build": {
+                    "heading": "",
+                    "mode_label": "",
+                    "mode_help": "",
+                    "frequency_label": "",
+                    "last_build_time": "",
+                    "button": "",
+                    "button_help": ""
+                },
                 "build_success": "",
                 "build_error": "",
-                "last_build_time": "",
-                "mode_label": "Operazio modua",
-                "mode_help": "Selecting the correct mode for your size of forum is vitally important. Modu zuzena aukeratzea zure foruaren tamainarako oso importantea da.",
-                "mode_help_runtime_label": "Exekuzio modua",
-                "mode_help_runtime": "",
-                "mode_help_schedule": "Modu hauek haien lanak gehitu behar dira Flarum Schedulera.",
-                "mode_help_schedule_setup": "",
-                "mode_help_large": "50.000 limite teknikoa da sitemapetarako. Post gehio badituzu erabili beheko aukera!",
-                "mode_help_multi_label": "Multi-fitxategi Modua",
-                "mode_help_multi": "Best for larger forums, starting at 50.000 items. Mult part, compressed sitemap files will be generated and stored in the /public folder",
-                "advanced_options_label": "",
-                "frequency_label": "",
                 "risky_performance_improvements": "",
                 "risky_performance_improvements_help": "",
                 "include_priority": "",
@@ -37,22 +49,13 @@
                     "twice_daily": "Egunean bitan",
                     "daily": "Egunero"
                 },
-                "soft_404": {
-                    "heading": "",
-                    "help": "",
-                    "user": {
-                        "comments": {
-                            "minimum_item_threshold_label": "",
-                            "minimum_item_threshold_help": ""
-                        }
-                    },
-                    "tags": {
-                        "discussion": {
-                            "minimum_item_threshold_label": "",
-                            "minimum_item_threshold_help": ""
-                        }
-                    }
-                }
+                "mode_label": "Operazio modua",
+                "mode_help": "Selecting the correct mode for your size of forum is vitally important. Modu zuzena aukeratzea zure foruaren tamainarako oso importantea da.",
+                "mode_help_runtime_label": "Exekuzio modua",
+                "mode_help_schedule": "Modu hauek haien lanak gehitu behar dira Flarum Schedulera.",
+                "mode_help_large": "50.000 limite teknikoa da sitemapetarako. Post gehio badituzu erabili beheko aukera!",
+                "mode_help_multi_label": "Multi-fitxategi Modua",
+                "mode_help_multi": "Best for larger forums, starting at 50.000 items. Mult part, compressed sitemap files will be generated and stored in the /public folder"
             }
         }
     }

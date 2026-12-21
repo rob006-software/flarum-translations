@@ -1,27 +1,39 @@
 {
     "fof-sitemap": {
         "admin": {
+            "tabs": {
+                "advanced": ""
+            },
+            "sections": {
+                "profiles": "",
+                "tags": "",
+                "build": "",
+                "hints": "",
+                "performance": ""
+            },
             "settings": {
-                "exclude_users": "Apagar os perfis de utilizador do mapa do site",
-                "exclude_users_help": "Por defeito qualquer utilizador visível a convidados será indexado",
-                "exclude_tags": "Eliminar todas as páginas de etiquetas do mapa do sítio",
-                "exclude_tags_help": "Por omissão, qualquer etiqueta visível para convidados será indexada",
-                "build_button": "Reconstruir Sitemaps Agora",
-                "build_button_help": "Dispara a reconstrução imediata de todos os ficheiros de mapa do sítio. O job será enviado à fila, se ela estiver configurada; caso contrário, será executado imediatamente.",
+                "listed": {
+                    "heading": "",
+                    "exclude_users": "",
+                    "exclude_users_help": "",
+                    "user_minimum": "",
+                    "user_minimum_help": "",
+                    "exclude_tags": "",
+                    "exclude_tags_help": "",
+                    "tag_minimum": "",
+                    "tag_minimum_help": ""
+                },
+                "build": {
+                    "heading": "",
+                    "mode_label": "",
+                    "mode_help": "",
+                    "frequency_label": "",
+                    "last_build_time": "",
+                    "button": "",
+                    "button_help": ""
+                },
                 "build_success": "A reconstrução do mapa do sítio foi colocada na fila com sucesso. Verifique os registos para acompanhar o progresso.",
                 "build_error": "Falha ao colocar a reconstrução do mapa do sítio na fila. Verifique os registos e a definição da fila.",
-                "last_build_time": "Horário da Última Geração",
-                "mode_label": "Modo de operação",
-                "mode_help": "Selecionar o modo correcto para o tamanho do Forum é muito importante.",
-                "mode_help_runtime_label": "Modo em tempo de execução",
-                "mode_help_runtime": "Para fóruns pequenos, provavelmente em alojamento partilhado, com discussões, utilizadores, tags e páginas em numero inferior a 10.000 items. O Sitemap é gerado em tempo real a cada pedido.",
-                "mode_help_schedule": "Os seguintes modos adicionam as suas tarefas ao cronograma do Flarum.",
-                "mode_help_schedule_setup": "Sem o cronograma do Flarum correctamente configurado, os seguintes modos não vão correr. Veja aqui <a>mais informações</a>.",
-                "mode_help_large": "50.000 é o limite técnico para os ficheiros sitemap. Se tiver mais entradas para guardar, use esta opção!",
-                "mode_help_multi_label": "Modo multi-ficheiro",
-                "mode_help_multi": "Melhor opção para forums grandes, com mais de 10.000 items. Serão gerados ficheiros sitemap múltiplos comprimidos guardados na pasta /public",
-                "advanced_options_label": "Opções avançadas",
-                "frequency_label": "Com que periodicidade deve o cronograma reconstruir a cache do sitemap?",
                 "risky_performance_improvements": "Activar melhorias de performance arriscadas",
                 "risky_performance_improvements_help": "Estas melhorias fazem a tarefa do CRON correr mais depressa para dados na ordem de milhões de linhas mas pode quebrar compatibilidade com agumas extensões.",
                 "include_priority": "Incluir valores de prioridade no mapa do sítio",
@@ -37,6 +49,24 @@
                     "twice_daily": "Duas vezes ao dia",
                     "daily": "Diariamente"
                 },
+                "exclude_users": "Apagar os perfis de utilizador do mapa do site",
+                "exclude_users_help": "Por defeito qualquer utilizador visível a convidados será indexado",
+                "exclude_tags": "Eliminar todas as páginas de etiquetas do mapa do sítio",
+                "exclude_tags_help": "Por omissão, qualquer etiqueta visível para convidados será indexada",
+                "build_button": "Reconstruir Sitemaps Agora",
+                "build_button_help": "Dispara a reconstrução imediata de todos os ficheiros de mapa do sítio. O job será enviado à fila, se ela estiver configurada; caso contrário, será executado imediatamente.",
+                "last_build_time": "Horário da Última Geração",
+                "mode_label": "Modo de operação",
+                "mode_help": "Selecionar o modo correcto para o tamanho do Forum é muito importante.",
+                "mode_help_runtime_label": "Modo em tempo de execução",
+                "mode_help_runtime": "Para fóruns pequenos, provavelmente em alojamento partilhado, com discussões, utilizadores, tags e páginas em numero inferior a 10.000 items. O Sitemap é gerado em tempo real a cada pedido.",
+                "mode_help_schedule": "Os seguintes modos adicionam as suas tarefas ao cronograma do Flarum.",
+                "mode_help_schedule_setup": "Sem o cronograma do Flarum correctamente configurado, os seguintes modos não vão correr. Veja aqui <a>mais informações</a>.",
+                "mode_help_large": "50.000 é o limite técnico para os ficheiros sitemap. Se tiver mais entradas para guardar, use esta opção!",
+                "mode_help_multi_label": "Modo multi-ficheiro",
+                "mode_help_multi": "Melhor opção para forums grandes, com mais de 10.000 items. Serão gerados ficheiros sitemap múltiplos comprimidos guardados na pasta /public",
+                "advanced_options_label": "Opções avançadas",
+                "frequency_label": "Com que periodicidade deve o cronograma reconstruir a cache do sitemap?",
                 "soft_404": {
                     "heading": "Prevenção de soft 404",
                     "help": "Quando uma página tem pouco ou nenhum conteúdo relevante, o Google e outros motores de pesquisa podem classificá-la como «soft 404». Para evitar isso, defina o número mínimo de itens que cada página tem de incluir.",

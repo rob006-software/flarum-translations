@@ -1,27 +1,39 @@
 {
     "fof-sitemap": {
         "admin": {
+            "tabs": {
+                "advanced": ""
+            },
+            "sections": {
+                "profiles": "",
+                "tags": "",
+                "build": "",
+                "hints": "",
+                "performance": ""
+            },
             "settings": {
-                "exclude_users": "Excloure tots els perfils d'usuari del sitemap",
-                "exclude_users_help": "Per defecte, qualsevol usuari visible per als usuaris convidats serà indexat",
-                "exclude_tags": "",
-                "exclude_tags_help": "",
-                "build_button": "",
-                "build_button_help": "",
+                "listed": {
+                    "heading": "",
+                    "exclude_users": "",
+                    "exclude_users_help": "",
+                    "user_minimum": "",
+                    "user_minimum_help": "",
+                    "exclude_tags": "",
+                    "exclude_tags_help": "",
+                    "tag_minimum": "",
+                    "tag_minimum_help": ""
+                },
+                "build": {
+                    "heading": "",
+                    "mode_label": "",
+                    "mode_help": "",
+                    "frequency_label": "",
+                    "last_build_time": "",
+                    "button": "",
+                    "button_help": ""
+                },
                 "build_success": "",
                 "build_error": "",
-                "last_build_time": "",
-                "mode_label": "Mode de funcionament",
-                "mode_help": "Triar el mode més adequat a la mida del teu fòrum té una importància cabdal.",
-                "mode_help_runtime_label": "Mode en temps d'execució",
-                "mode_help_runtime": "Per fòrums petits, probablement en entorns d'hostatjament compartit, on la suma de debats, usuaris, etiquetes i pàgines sigui de menys de 10.000 elements. El sitemap es genera dinàmicament en temps d'execució cada cop que es produeix una petició.",
-                "mode_help_schedule": "Els següents modes afegeixen les seves tasques al scheduler del fòrum.",
-                "mode_help_schedule_setup": "Sense una configuració correcta del scheduler del fòrum, els modes següents no funcionaran. Clica aquí <a>per a més informació</a>.",
-                "mode_help_large": "50.000 és el límit tècnic per als fitxers sitemap. Si tens més entrades, utilitza l'opció següent!",
-                "mode_help_multi_label": "Mode de múltiples fitxers",
-                "mode_help_multi": "Millor opció per a fòrums grans, a partir de 10.000 elements. Es generaran múltiples fitxers sitemap comprimits, els quals s'emmagatzemaran a la carpeta /public",
-                "advanced_options_label": "Opcions avançades",
-                "frequency_label": "Amb quina freqüència cal que el scheduler reconstrueixi el sitemap?",
                 "risky_performance_improvements": "Activa millores de rendiment arriscades",
                 "risky_performance_improvements_help": "Aquestes millores fan que la tasca CRON corri més ràpid en conjunts de dades amb milions de fileres, però poden trencar la compatibilitat amb algunes extensions.",
                 "include_priority": "",
@@ -37,6 +49,19 @@
                     "twice_daily": "Dos cops al dia",
                     "daily": "Cada dia"
                 },
+                "exclude_users": "Excloure tots els perfils d'usuari del sitemap",
+                "exclude_users_help": "Per defecte, qualsevol usuari visible per als usuaris convidats serà indexat",
+                "mode_label": "Mode de funcionament",
+                "mode_help": "Triar el mode més adequat a la mida del teu fòrum té una importància cabdal.",
+                "mode_help_runtime_label": "Mode en temps d'execució",
+                "mode_help_runtime": "Per fòrums petits, probablement en entorns d'hostatjament compartit, on la suma de debats, usuaris, etiquetes i pàgines sigui de menys de 10.000 elements. El sitemap es genera dinàmicament en temps d'execució cada cop que es produeix una petició.",
+                "mode_help_schedule": "Els següents modes afegeixen les seves tasques al scheduler del fòrum.",
+                "mode_help_schedule_setup": "Sense una configuració correcta del scheduler del fòrum, els modes següents no funcionaran. Clica aquí <a>per a més informació</a>.",
+                "mode_help_large": "50.000 és el límit tècnic per als fitxers sitemap. Si tens més entrades, utilitza l'opció següent!",
+                "mode_help_multi_label": "Mode de múltiples fitxers",
+                "mode_help_multi": "Millor opció per a fòrums grans, a partir de 10.000 elements. Es generaran múltiples fitxers sitemap comprimits, els quals s'emmagatzemaran a la carpeta /public",
+                "advanced_options_label": "Opcions avançades",
+                "frequency_label": "Amb quina freqüència cal que el scheduler reconstrueixi el sitemap?",
                 "soft_404": {
                     "heading": "Prevenció d'errors Soft 404",
                     "help": "Quan un model té poc o cap contingut rellevant, el rastrejador de Google i altres, poden marcar-los com a pàgines \"soft 404\" (és a dir, pàgines que retornen un codi 200 de pàgina correcta existent, però sense dades d'interès). Per evitar-ho, marca aquí un nombre mínim d'elements necessaris per a cada element rellevant.",

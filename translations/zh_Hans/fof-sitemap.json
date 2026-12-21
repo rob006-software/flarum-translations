@@ -1,27 +1,39 @@
 {
     "fof-sitemap": {
         "admin": {
+            "tabs": {
+                "advanced": ""
+            },
+            "sections": {
+                "profiles": "",
+                "tags": "",
+                "build": "",
+                "hints": "",
+                "performance": ""
+            },
             "settings": {
-                "exclude_users": "不将用户主页加入站点地图",
-                "exclude_users_help": "默认情况下，所有游客可见的用户主页都会加入站点地图",
-                "exclude_tags": "不将标签页面加入站点地图",
-                "exclude_tags_help": "默认情况下，所有游客可见的标签页面都会加入站点地图",
-                "build_button": "立即重建站点地图",
-                "build_button_help": "立即重新生成所有站点地图文件。如果已配置队列，任务将发送至队列执行，否则会立即运行。",
+                "listed": {
+                    "heading": "",
+                    "exclude_users": "",
+                    "exclude_users_help": "",
+                    "user_minimum": "",
+                    "user_minimum_help": "",
+                    "exclude_tags": "",
+                    "exclude_tags_help": "",
+                    "tag_minimum": "",
+                    "tag_minimum_help": ""
+                },
+                "build": {
+                    "heading": "",
+                    "mode_label": "",
+                    "mode_help": "",
+                    "frequency_label": "",
+                    "last_build_time": "",
+                    "button": "",
+                    "button_help": ""
+                },
                 "build_success": "站点地图重建任务已成功加入队列。请查看日志了解进度。",
                 "build_error": "站点地图重建任务加入队列失败。请检查日志和队列配置。",
-                "last_build_time": "上次生成时间",
-                "mode_label": "运行模式",
-                "mode_help": "根据论坛规模选择合适的运行模式非常重要。",
-                "mode_help_runtime_label": "实时生成模式",
-                "mode_help_runtime": "适合小型论坛，通常用于共享主机环境。讨论、用户、标签和页面总数应少于 1 万条。每次请求站点地图时都会实时生成。",
-                "mode_help_schedule": "以下模式会将任务加入 Flarum 计划任务。",
-                "mode_help_schedule_setup": "以下模式需要正确配置 Flarum 计划任务才能运行。<a>点击这里了解更多</a>。",
-                "mode_help_large": "单个站点地图文件最多可包含 5 万条记录。如果需要收录更多内容，请使用以下模式。",
-                "mode_help_multi_label": "多文件模式",
-                "mode_help_multi": "适合条目数超过 1 万的大型论坛。系统会生成多个压缩的站点地图文件，并保存到 /public 目录",
-                "advanced_options_label": "高级选项",
-                "frequency_label": "计划任务多久重新生成一次站点地图缓存？",
                 "risky_performance_improvements": "启用高风险性能优化",
                 "risky_performance_improvements_help": "加快百万级数据量下的 CRON 任务执行速度，但可能与部分扩展不兼容。",
                 "include_priority": "在站点地图中包含优先级",
@@ -37,6 +49,24 @@
                     "twice_daily": "每天两次",
                     "daily": "每天"
                 },
+                "exclude_users": "不将用户主页加入站点地图",
+                "exclude_users_help": "默认情况下，所有游客可见的用户主页都会加入站点地图",
+                "exclude_tags": "不将标签页面加入站点地图",
+                "exclude_tags_help": "默认情况下，所有游客可见的标签页面都会加入站点地图",
+                "build_button": "立即重建站点地图",
+                "build_button_help": "立即重新生成所有站点地图文件。如果已配置队列，任务将发送至队列执行，否则会立即运行。",
+                "last_build_time": "上次生成时间",
+                "mode_label": "运行模式",
+                "mode_help": "根据论坛规模选择合适的运行模式非常重要。",
+                "mode_help_runtime_label": "实时生成模式",
+                "mode_help_runtime": "适合小型论坛，通常用于共享主机环境。讨论、用户、标签和页面总数应少于 1 万条。每次请求站点地图时都会实时生成。",
+                "mode_help_schedule": "以下模式会将任务加入 Flarum 计划任务。",
+                "mode_help_schedule_setup": "以下模式需要正确配置 Flarum 计划任务才能运行。<a>点击这里了解更多</a>。",
+                "mode_help_large": "单个站点地图文件最多可包含 5 万条记录。如果需要收录更多内容，请使用以下模式。",
+                "mode_help_multi_label": "多文件模式",
+                "mode_help_multi": "适合条目数超过 1 万的大型论坛。系统会生成多个压缩的站点地图文件，并保存到 /public 目录",
+                "advanced_options_label": "高级选项",
+                "frequency_label": "计划任务多久重新生成一次站点地图缓存？",
                 "soft_404": {
                     "heading": "软 404 防护",
                     "help": "当页面缺少足够的有效内容时，Google 等搜索引擎可能会将其判断为「软 404」页面。你可以在此设置各类页面被加入站点地图所需的最低内容数量，以减少这类情况。",

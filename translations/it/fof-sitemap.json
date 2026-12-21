@@ -1,27 +1,39 @@
 {
     "fof-sitemap": {
         "admin": {
+            "tabs": {
+                "advanced": ""
+            },
+            "sections": {
+                "profiles": "",
+                "tags": "",
+                "build": "",
+                "hints": "",
+                "performance": ""
+            },
             "settings": {
-                "exclude_users": "Escludi tutti i profili utente dalla mappa del sito",
-                "exclude_users_help": "Per impostazione predefinita, tutti gli utenti visibili agli ospiti verranno indicizzati",
-                "exclude_tags": "",
-                "exclude_tags_help": "",
-                "build_button": "",
-                "build_button_help": "",
+                "listed": {
+                    "heading": "",
+                    "exclude_users": "",
+                    "exclude_users_help": "",
+                    "user_minimum": "",
+                    "user_minimum_help": "",
+                    "exclude_tags": "",
+                    "exclude_tags_help": "",
+                    "tag_minimum": "",
+                    "tag_minimum_help": ""
+                },
+                "build": {
+                    "heading": "",
+                    "mode_label": "",
+                    "mode_help": "",
+                    "frequency_label": "",
+                    "last_build_time": "",
+                    "button": "",
+                    "button_help": ""
+                },
                 "build_success": "",
                 "build_error": "",
-                "last_build_time": "",
-                "mode_label": "Modalità di operazione",
-                "mode_help": "Scegliere la corretta modalità per la dimensione del tuo forum è di vitale importanza.",
-                "mode_help_runtime_label": "Modalità Runtime",
-                "mode_help_runtime": "Per piccoli forum, soprattutto quelli in ambienti di hosting condiviso, con un numero di discussioni, utenti, categorie e pagine che in totale è inferiore a 10.000 oggetti. La sitemap viene generata al volo ad ogni richiesta.",
-                "mode_help_schedule": "Le seguenti modalità aggiungono i loro task alla pianificazione di Flarum.",
-                "mode_help_schedule_setup": "Senza una pianificazione di Flarum correttamente impostata, le seguenti modalità non funzioneranno. Visita qui <a>per maggiori informazioni</a>.",
-                "mode_help_large": "50.000 è il limite tecnico per i file delle sitemap. Se hai un numero di istanze maggiori, usa la seguente opzione!",
-                "mode_help_multi_label": "Modalità Multi-file",
-                "mode_help_multi": "Ideale per forum più grandi, a partire da 10.000 elementi. In più parti, i file compressi della mappa del sito verranno generati e archiviati nella cartella /public",
-                "advanced_options_label": "Opzioni avanzate",
-                "frequency_label": "Con quale frequenza lo scheduler dovrebbe ricostruire la mappa del sito memorizzata nella cache?",
                 "risky_performance_improvements": "Consenti miglioramenti rischiosi delle prestazioni",
                 "risky_performance_improvements_help": "Questi miglioramenti rendono più veloce l'esecuzione del processo CRON su set di dati di milioni di righe, ma potrebbero interrompere la compatibilità con alcune estensioni.",
                 "include_priority": "",
@@ -37,22 +49,19 @@
                     "twice_daily": "Due volte al giorno",
                     "daily": "Giornalmente"
                 },
-                "soft_404": {
-                    "heading": "",
-                    "help": "",
-                    "user": {
-                        "comments": {
-                            "minimum_item_threshold_label": "",
-                            "minimum_item_threshold_help": ""
-                        }
-                    },
-                    "tags": {
-                        "discussion": {
-                            "minimum_item_threshold_label": "",
-                            "minimum_item_threshold_help": ""
-                        }
-                    }
-                }
+                "exclude_users": "Escludi tutti i profili utente dalla mappa del sito",
+                "exclude_users_help": "Per impostazione predefinita, tutti gli utenti visibili agli ospiti verranno indicizzati",
+                "mode_label": "Modalità di operazione",
+                "mode_help": "Scegliere la corretta modalità per la dimensione del tuo forum è di vitale importanza.",
+                "mode_help_runtime_label": "Modalità Runtime",
+                "mode_help_runtime": "Per piccoli forum, soprattutto quelli in ambienti di hosting condiviso, con un numero di discussioni, utenti, categorie e pagine che in totale è inferiore a 10.000 oggetti. La sitemap viene generata al volo ad ogni richiesta.",
+                "mode_help_schedule": "Le seguenti modalità aggiungono i loro task alla pianificazione di Flarum.",
+                "mode_help_schedule_setup": "Senza una pianificazione di Flarum correttamente impostata, le seguenti modalità non funzioneranno. Visita qui <a>per maggiori informazioni</a>.",
+                "mode_help_large": "50.000 è il limite tecnico per i file delle sitemap. Se hai un numero di istanze maggiori, usa la seguente opzione!",
+                "mode_help_multi_label": "Modalità Multi-file",
+                "mode_help_multi": "Ideale per forum più grandi, a partire da 10.000 elementi. In più parti, i file compressi della mappa del sito verranno generati e archiviati nella cartella /public",
+                "advanced_options_label": "Opzioni avanzate",
+                "frequency_label": "Con quale frequenza lo scheduler dovrebbe ricostruire la mappa del sito memorizzata nella cache?"
             }
         }
     }
