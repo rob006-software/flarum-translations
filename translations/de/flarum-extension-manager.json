@@ -242,7 +242,7 @@
                     "apply": "Dateien werden ausgetauscht",
                     "finalise": "Wird abgeschlossen"
                 },
-                "working_out": "",
+                "working_out": "Composer wird gefragt, was das genau bedeutet. Das kann etwas dauern.",
                 "working_on": "{item} — {index} von {total}",
                 "steps": {
                     "check_the_site": "Überprüfung der Website",
@@ -261,9 +261,9 @@
                 "failed_at_step": "Abgebrochen während: {phase} → {step}",
                 "roll_back": "Diese Aktualisierung rückgängig machen",
                 "rolling_back": "Wird rückgängig gemacht…",
-                "roll_back_confirm": "",
+                "roll_back_confirm": "Sollen die durch dieses Aktualisierung geänderten Erweiterungen wieder auf die vorherigen Versionen zurückgesetzt werden, ebenso wie „composer.json“ und „composer.lock“?",
                 "roll_back_confirm_db": "",
-                "rollback_failed": "",
+                "rollback_failed": "Die Antwort des Rückgängig-Vorgangs blieb aus. Falls die Verbindung unterbrochen wurde, schließt das Forum den Beitrag automatisch ab: Lade die Seite in einem Moment neu, um zu sehen, wie es ausgegangen ist.",
                 "dismiss": "Verwerfen",
                 "reload_page": "Seite neu laden",
                 "reload_page_why": "Auf dieser Seite werden bis zum Neuladen weiterhin der Code und die Versionsnummern der vorherigen Versionen angezeigt.",
@@ -299,7 +299,7 @@
                     "types": {
                         "vcs": "Git-Repository",
                         "composer": "Composer-Repository",
-                        "path": "pfad",
+                        "path": "Ordner auf diesem Server",
                         "artifact": "Ordner mit Paketarchiven"
                     },
                     "type_help": {
@@ -320,15 +320,15 @@
                     }
                 },
                 "minimum_stability": {
-                    "label": "Minimale Stabilität",
-                    "help": "Die Art von Paketen, die installiert werden dürfen. Ändere dies nur, wenn du weißt, was du tust.",
+                    "label": "Wie ausgereift eine Version sein muss",
+                    "help": "Composer akzeptiert nichts, was weniger fertiggestellt ist als dies. Die Fehlermeldung, die bei einer zu strengen Einstellung angezeigt wird, besagt, dass das Paket „in keiner Version gefunden werden konnte“ – was eher darauf hindeutet, dass das Paket fehlt, als dass eine Einstellung falsch ist.",
                     "stat": "niedrigste akzeptierte Version",
                     "recommended": "empfohlen",
                     "prefer_stable": "Stabile Version bevorzugen, sofern eine verfügbar ist",
                     "prefer_stable_help": "Wenn für eine Erweiterung sowohl eine Beta- als auch eine fertige Version verfügbar ist, die funktionieren würde, solltest du die fertige Version wählen.",
                     "options": {
-                        "stable": "Stabil (Empfohlen)",
-                        "rc": "Release-Kandidat",
+                        "stable": "Stabil",
+                        "rc": "RC",
                         "beta": "Beta",
                         "alpha": "Alpha",
                         "dev": "Dev"
@@ -352,12 +352,12 @@
                 "edit_repository_label": "Repository bearbeiten"
             },
             "auth_config": {
-                "title": "Authentifizierungsmethoden",
+                "title": "Anmeldedaten",
                 "help": "Für private Repositorys und kostenpflichtige Marktplätze. Die Daten werden in der Datei „auth.json“ gespeichert, die von Composer gelesen wird und sich außerhalb des Web-Stammverzeichnisses befindet.",
-                "no_auth_methods_configured": "Keine Authentifizierungsmethoden konfiguriert. Dies ist eine optionale fortgeschrittene Funktion, um die Installation aus privaten Repositories zu ermöglichen.",
+                "no_auth_methods_configured": "Es sind keine gespeichert. Der Download aus privaten und kostenpflichtigen Repositories wird fehlschlagen.",
                 "stat": "{count, plural, one {Host kann sich anmelden} other {Hosts können sich anmelden}}",
-                "add_label": "Neue Authentifizierungsmethode",
-                "edit_label": "Authentifizierungsmethode bearbeiten",
+                "add_label": "Anmeldedaten hinzufügen",
+                "edit_label": "Ersetzen",
                 "remove_host_label": "{name} entfernen",
                 "remove_q": "Entfernen?",
                 "submit_button": "Anmeldedaten speichern",
@@ -372,7 +372,7 @@
                     "token": "Token"
                 },
                 "add_modal": {
-                    "host_placeholder": "Beispiel: bearer.flarum.org",
+                    "host_placeholder": "github.com",
                     "username_placeholder": "Benutzername",
                     "secret_placeholder": "Token oder Passwort",
                     "host_label": "Host",
@@ -382,9 +382,9 @@
                     "unchanged_token_placeholder": "(unverändert)"
                 },
                 "types": {
-                    "github-oauth": "GitHub OAuth",
-                    "gitlab-token": "GitLab Token",
-                    "bearer": "HTTP-Bearer",
+                    "github-oauth": "GitHub-Token",
+                    "gitlab-token": "GitLab-Token",
+                    "bearer": "Bearer-Token",
                     "http-basic": "Benutzername & Passwort",
                     "gitlab-oauth": "GitLab OAuth"
                 },
