@@ -3,7 +3,7 @@
         "admin": {
             "widget": "Kes seda ütles? (tänane viktoriin)",
             "settings": {
-                "nav": "",
+                "nav": "Näita foorumi külgribal \"Kes seda ütles?\"",
                 "timezone": "",
                 "timezone_help": "",
                 "min_age": "",
@@ -21,7 +21,7 @@
                 "tags_help": ""
             },
             "status": {
-                "title": "",
+                "title": "Täna",
                 "made": "",
                 "not_made": "",
                 "eligible": "",
@@ -44,15 +44,15 @@
             }
         },
         "forum": {
-            "nav": "",
+            "nav": "Kes seda ütles?",
             "page": {
-                "title": "",
+                "title": "Kes seda ütles?",
                 "lead": "",
                 "players": "",
                 "streak": ""
             },
             "card": {
-                "title": "",
+                "title": "Kes seda ütles?",
                 "lead": "",
                 "play": "",
                 "continue": "",
@@ -62,84 +62,84 @@
                 "streak": ""
             },
             "stage": {
-                "none_title": "",
+                "none_title": "Täna viktoriini pole",
                 "none_text": "",
                 "guest_title": "",
                 "guest_text": "",
-                "log_in": "",
+                "log_in": "Mängimiseks logi sisse",
                 "no_permission": "",
                 "intro_title": "",
                 "continue_title": "",
                 "rule_quotes": "",
                 "rule_speed": "",
                 "rule_streak": "",
-                "start": "",
-                "continue": "",
+                "start": "Alusta",
+                "continue": "Jätka ({done}/{count})",
                 "of": "",
-                "speed": "",
-                "no_speed": "",
+                "speed": "Kiiruse boonus",
+                "no_speed": "Kiiruse boonust pole järgi",
                 "speed_hint": "",
-                "ask": "",
-                "deleted": "",
-                "left": "",
+                "ask": "Kes seda ütles?",
+                "deleted": "[kustutatud]",
+                "left": "Liige, kes lahkus mängust",
                 "right": "",
                 "wrong": "",
-                "points": "",
-                "bonus": "",
-                "source": "",
-                "next": "",
-                "see_result": ""
+                "points": "+{points} punkti",
+                "bonus": "(+{bonus} kiiruse eest)",
+                "source": "Loe seda vestlusest \"{title}\"",
+                "next": "Järgmine tsitaat",
+                "see_result": "Vaata oma tulemust"
             },
             "done": {
-                "points": "",
+                "points": "punkte täna",
                 "summary": "",
                 "rank": "",
-                "grid_label": "",
+                "grid_label": "Sinu tulemus",
                 "streak": "",
-                "copy": "",
-                "copied": "",
-                "next": "",
-                "answers": ""
+                "copy": "Kopeeri minu tulemus",
+                "copied": "Kopeeritud! Aseta see kuhuiganes.",
+                "next": "Järgmine viktoriin toimub {time}",
+                "answers": "Tänased vastused"
             },
             "recap": {
                 "withdrawn": "",
                 "missed": "",
-                "percent": "",
-                "read": ""
+                "percent": "{percent}% vastasid õigesti",
+                "read": "Loe postitust"
             },
             "boards": {
-                "title": "",
-                "today": "",
-                "all": "",
-                "today_sub": "",
+                "title": "Edetabel",
+                "today": "Täna",
+                "all": "Kõigi aegade",
+                "today_sub": "{correct}/{count} õige",
                 "all_sub": "",
                 "today_empty": "",
-                "all_empty": ""
+                "all_empty": "Punkte pole veel."
             },
             "yesterday": {
-                "title": "",
-                "empty": ""
+                "title": "Eilsed vastused",
+                "empty": "Eile polnud viktoriini."
             },
             "share": {
-                "title": "",
-                "streak": ""
+                "title": "Kes seda ütles? · {forum} · {date}",
+                "streak": "🔥 {count}-päeva järjest"
             },
             "settings": {
-                "quotable": "",
-                "remind": ""
+                "quotable": "Mäng Kes seda ütles? võib tsiteerida minu postitusi (ja näita mind kui ühte valikutest)",
+                "remind": "Tuleta mulle meelde, kui viktoriin Kes seda ütles? on üleval"
             },
             "notification": {
-                "reminder": ""
+                "reminder": "Tänane \"Kes seda ütles\" on valmis: {count} uut tsitaati. Kes neid ütlesid?"
             },
             "errors": {
-                "generic": "",
-                "load": "",
-                "wsi_closed": "",
-                "wsi_withdrawn": "",
-                "wsi_no_quiz": "",
-                "wsi_making": "",
-                "wsi_bad_choice": "",
-                "wsi_not_shown": ""
+                "generic": "Midagi läks valesti. Palun proovi uuesti.",
+                "load": "\"Kes seda ütles?\" laadimine ebaõnnestus. Palun proovi uuesti.",
+                "wsi_closed": "See viktoriin on läbi. Siin on tänane.",
+                "wsi_withdrawn": "Viktoriin just suleti. Edasi järgmise juurde!",
+                "wsi_no_quiz": "Täna pole viktoriini.",
+                "wsi_making": "Tänane viktoriin on tulemas. Proovi hetke pärast uuesti.",
+                "wsi_bad_choice": "See pole üks valikutest.",
+                "wsi_not_shown": "See tsitaat pole veel avatud."
             }
         }
     }
