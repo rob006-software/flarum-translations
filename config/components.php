@@ -768,7 +768,7 @@ return [
 		'tag' => 'https://gitlab.com/floxum/extensions/flarum-ext-payments/raw/2.0.3/resources/locale/en.yml',
 	],
 	'fof-amazon-affiliation' => [
-		'tag' => 'https://raw.githubusercontent.com/FriendsOfFlarum/amazon-affiliation/2.0.0/resources/locale/en.yml',
+		'tag' => 'https://raw.githubusercontent.com/FriendsOfFlarum/amazon-affiliation/2.0.1/resources/locale/en.yml',
 	],
 	'fof-analytics' => [
 		'tag' => 'https://raw.githubusercontent.com/FriendsOfFlarum/analytics/2.0.1/resources/locale/en.yml',
