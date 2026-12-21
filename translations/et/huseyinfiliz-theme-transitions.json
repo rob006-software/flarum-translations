@@ -40,8 +40,8 @@
             "preview": {
                 "title": "",
                 "help": "",
-                "button": "",
-                "card_button": ""
+                "button": "Ülemineku eelvaade",
+                "card_button": "{effect} eelvaade"
             },
             "categories": {
                 "radial": "",
@@ -50,8 +50,8 @@
             },
             "sections": {
                 "timing": "",
-                "effect_options": "",
-                "behavior": ""
+                "effect_options": "Efekti kohandamine",
+                "behavior": "Käitumine ja ühilduvus"
             },
             "validation": {
                 "valid_easing": "",
@@ -63,35 +63,35 @@
                     "description": ""
                 },
                 "circle-shrink": {
-                    "name": "",
+                    "name": "Ringi kahanemine",
                     "description": ""
                 },
                 "circle-blur": {
-                    "name": "",
+                    "name": "Ringi hägustamine",
                     "description": ""
                 },
                 "wipe": {
-                    "name": "",
+                    "name": "Suunaga pühkimine",
                     "description": ""
                 },
                 "diagonal": {
-                    "name": "",
+                    "name": "Diogonaalne pühkimine",
                     "description": ""
                 },
                 "split": {
-                    "name": "",
+                    "name": "Kardinate lahutamine",
                     "description": ""
                 },
                 "diamond": {
-                    "name": "",
+                    "name": "Teemanti plahvatamine",
                     "description": ""
                 },
                 "iris": {
-                    "name": "",
+                    "name": "Kaamera iiris",
                     "description": ""
                 },
                 "blinds": {
-                    "name": "",
+                    "name": "Veneetsia kardinad",
                     "description": ""
                 },
                 "fade": {
@@ -103,26 +103,26 @@
                     "description": ""
                 },
                 "zoom": {
-                    "name": "",
+                    "name": "Fookus suum",
                     "description": ""
                 },
                 "slide": {
-                    "name": "",
+                    "name": "Parallaks slaid",
                     "description": ""
                 },
                 "flip": {
-                    "name": "",
+                    "name": "3D kaardi pööramine",
                     "description": ""
                 }
             },
             "options": {
                 "easing": {
                     "telegram": "",
-                    "smooth": "",
+                    "smooth": "Material sujuv",
                     "ease-out": "",
                     "ease-in-out": "",
                     "spring": "",
-                    "linear": "",
+                    "linear": "Lineaarne",
                     "custom": ""
                 },
                 "origin": {
@@ -134,13 +134,13 @@
                     "bottom-right": ""
                 },
                 "direction": {
-                    "left-to-right": "",
-                    "right-to-left": "",
-                    "top-to-bottom": "",
-                    "bottom-to-top": ""
+                    "left-to-right": "Vasakult paremale",
+                    "right-to-left": "Paremalt vasakule",
+                    "top-to-bottom": "Ülevalt alla",
+                    "bottom-to-top": "Alt üles"
                 },
                 "reverse_mode": {
-                    "none": "",
+                    "none": "Ära kunagi pööra",
                     "on-light": "",
                     "on-dark": "",
                     "alternate": ""
@@ -149,9 +149,9 @@
             "settings": {
                 "enabled_label": "",
                 "enabled_help": "",
-                "effect_label": "",
+                "effect_label": "Üleminekuefekt",
                 "effect_help": "",
-                "duration_label": "",
+                "duration_label": "Kestus (ms)",
                 "duration_help": "",
                 "easing_label": "",
                 "easing_help": "",
