@@ -2,11 +2,11 @@
     "fof-username-request": {
         "admin": {
             "permissions": {
-                "clear_history": "",
+                "clear_history": "Effacer l'historique des noms",
                 "moderate_requests": "Approuver les demandes de changement de nom d'utilisateur/pseudonyme",
                 "request_nickname": "Demander une modification de pseudonyme",
                 "request_username": "Demander une modification de nom d'utilisateur",
-                "view_history": ""
+                "view_history": "Afficher l'historique des noms"
             }
         },
         "forum": {
@@ -39,7 +39,7 @@
                     "confirmation_message": "Votre demande de modification de pseudonyme a été envoyée et est en attente d'approbation.",
                     "dismiss_button": "=> core.ref.okay",
                     "deleted": "Demande de pseudonyme supprimée.",
-                    "unchanged_message": ""
+                    "unchanged_message": "C'est déjà votre pseudonyme. Saisissez-en un nouveau pour demander une modification."
                 }
             },
             "username_modals": {
@@ -71,7 +71,7 @@
                     "confirmation_message": "Votre demande de modification de nom d'utilisateur a été envoyée et est en attente d'approbation.",
                     "dismiss_button": "=> core.ref.okay",
                     "deleted": "Demande de nom d'utilisateur supprimée.",
-                    "unchanged_message": ""
+                    "unchanged_message": "C’est déjà votre nom d’utilisateur. Saisissez-en un nouveau pour demander une modification."
                 }
             },
             "pending_requests": {
@@ -90,8 +90,8 @@
             },
             "user": {
                 "name_history_link": "Historique des noms",
-                "clear_history_button": "",
-                "clear_history_confirmation": ""
+                "clear_history_button": "Effacer l'historique",
+                "clear_history_confirmation": "Effacer l'historique des noms de {username} ? Cette action est irréversible."
             }
         },
         "ref": {
@@ -123,7 +123,7 @@
                     "nickname_request_rejected": "A refusé la demande de modification de pseudonyme de {username}",
                     "username_requested": "A demandé un nouveau nom d'utilisateur {new_username} pour l'utilisateur {username}",
                     "username_request_approved": "A approuvé la demande de modification du nom d'utilisateur de {username} de {old_username} en {new_username}",
-                    "username_history_cleared": "",
+                    "username_history_cleared": "A effacé l'historique des noms de {username}",
                     "username_request_rejected": "A refusé la demande de modification du nom d'utilisateur de {username}"
                 }
             }
