@@ -2,20 +2,20 @@
     "fof-default-user-preferences": {
         "admin": {
             "settings": {
-                "discloseOnline": "",
-                "discloseOnline-help": "",
-                "indexProfile": "",
-                "indexProfile-help": "",
+                "discloseOnline": "Näita staatust",
+                "discloseOnline-help": "Kui see on sisse lülitatud, siis uued kasutajad lubavad teistel näha, kas nad on foorumis. Adminid ja teised kasutajad, kellel on vastavad õigused näevad veebis olevaid kasutajaid sõltumata sellest sättest.",
+                "indexProfile": "Profiili indekseerimine",
+                "indexProfile-help": "Kui see on sisse lülitatud, siis uued kasutajad lubavad otsingumootoritel oma profiili indekseerida, kui see pole just mõne muu saidi või lisaprogrammi seadete poolt blokeeritud.",
                 "followAfterReply": "Jälgi pärast vastamist",
                 "followAfterReply-help": "Kui see on sisse lülitatud, siis uued kasutajad jälgivad automaatselt vestlusi, milles nad osalevad.",
-                "followAfterCreate": "",
-                "followAfterCreate-help": "",
+                "followAfterCreate": "Jälgi pärast loomist",
+                "followAfterCreate-help": "Kui see on sisse lülitatud, siis uued kasutajad jälgivad automaatselt vestlusi, mida nad ise loovad.",
                 "postMentioned": "Kiri, kui postituses tsiteeriti kasutaja postitust",
                 "postMentioned-help": "Kui see on sisse lülitatud, siis saavad uued kasutajad automaatselt teavituse e-postiga selle kohta, kui tsiteeritakse nende postitust.",
                 "userMentioned": "Kiri, kui kasutajat mainiti",
                 "userMentioned-help": "Kui see on sisse lülitatud, siis saavad uued kasutajad automaatselt teavituse e-postiga selle kohta, kui neid @mainitakse.",
                 "groupMentioned": "Kiri, kui gruppi mainiti",
-                "groupMentioned-help": ""
+                "groupMentioned-help": "Kui see on sisse lülitatud, siis uued kasutajad automaatselt keelduvad automaatselt teavitustest e-posti peale, kui gruppi, millesse nad kuuluvad, mainitakse."
             }
         }
     }
