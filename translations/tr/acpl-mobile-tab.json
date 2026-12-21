@@ -4,6 +4,7 @@
             "available_items": "Kullanılabilir öğeler",
             "available_items_help": "Mobil sekmeye eklemek istediğiniz öğeleri bu listeden sürükleyerek herhangi bir görünüme bırakın.",
             "create_new_item_button": "Öğe oluştur",
+            "retry_loading": "",
             "edit_item": {
                 "modal_title": "Öğeyi düzenle",
                 "help": "Bir bağlantıdan daha fazlasına mı ihtiyacınız var? Özel öğeler eklemek ve davranışlarını özelleştirmek için <a>geliştirici belgelerine</a> göz atın.",
@@ -16,7 +17,6 @@
                     "external": "<code>https://</code> dahil olmak üzere tam adres."
                 },
                 "icon": "Simge",
-                "icon_help": "<code>fas fa-</code> öneki dahil olmak üzere herhangi bir <a>FontAwesome</a> simge sınıfı adını girin.",
                 "type": {
                     "heading": "Bu bağlantının işlevi",
                     "internal": {
@@ -32,6 +32,7 @@
                 "submit_button": "Kaydet",
                 "delete_button": "Sil",
                 "delete_item_confirmation": "Bu öğeyi silmek istediğinizden emin misiniz?",
+                "icon_help": "<code>fas fa-</code> öneki dahil olmak üzere herhangi bir <a>FontAwesome</a> simge sınıfı adını girin.",
                 "is_internal_checkbox": "Bu bir dahili bağlantı mı?"
             },
             "variants": {
@@ -47,6 +48,7 @@
                 "create": "Düzenl oluştur"
             },
             "scroll_settings": {
+                "heading": "",
                 "toggle_label": "Kaydırmada görünürlüğü değiştir",
                 "threshold_label": "Kaydırma eşiği (px)",
                 "threshold_help": "Görünürlüğü değiştirmek için mevcut konumdan kaydırılması gereken mesafe."

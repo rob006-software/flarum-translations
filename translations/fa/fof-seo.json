@@ -1,11 +1,6 @@
 {
     "fof-seo": {
         "admin": {
-            "common": {
-                "close": "",
-                "save_changes": "ذخیره تغییرات",
-                "learn_more": ""
-            },
             "permissions": {
                 "configure_seo": "",
                 "category_label": ""
@@ -14,10 +9,7 @@
                 "title": "",
                 "tools": "",
                 "health_check": "",
-                "seo_settings": "",
-                "sitemap_info": "",
-                "search_engines_info": "",
-                "setup_ssl": ""
+                "search_engines_info": ""
             },
             "dashboard": {
                 "widget": {
@@ -25,37 +17,32 @@
                     "cta": ""
                 }
             },
-            "modals": {
-                "crawl_post": {
-                    "title": "",
-                    "intro": "",
-                    "mode_main_title": "",
-                    "mode_main_help": "",
-                    "mode_all_title": "",
-                    "mode_all_help": "",
-                    "question": "",
-                    "switch_label": ""
+            "tabs": {
+                "search": "",
+                "indexing": "",
+                "links": ""
+            },
+            "sections": {
+                "search_results": {
+                    "label": ""
                 },
-                "dofollow": {
-                    "title": "",
-                    "intro": "",
-                    "default_note": "",
-                    "learn_more_line": "",
-                    "add_placeholder": "",
-                    "duplicate_error": ""
+                "social": {
+                    "label": ""
+                },
+                "structured_data": {
+                    "label": "",
+                    "description": ""
+                },
+                "links": {
+                    "label": ""
                 }
             },
+            "sitemap_settings": {
+                "profiles_noindexed": ""
+            },
             "settings": {
-                "keywords": {
-                    "heading": "",
-                    "help": "",
-                    "placeholder": "",
-                    "comma_note": "",
-                    "example": ""
-                },
                 "info": {
-                    "overview": "",
-                    "maintain": ""
+                    "overview": ""
                 },
                 "twitter_card": {
                     "heading": "",
@@ -68,84 +55,43 @@
                     "help_size": "",
                     "help_usage": ""
                 },
-                "crawl": {
-                    "heading": "",
-                    "help": "",
-                    "button": ""
+                "structured_data": {
+                    "replies_label": "",
+                    "replies_help": ""
                 },
                 "indexing": {
                     "heading": "",
                     "profiles_label": "",
                     "profiles_help": "",
+                    "tags_label": "",
                     "tags_help": "",
                     "tags_button": "",
                     "tags_none_selected": ""
                 },
-                "nofollow": {
-                    "heading": "",
+                "dofollow": {
+                    "label": "",
                     "help": "",
-                    "help_dofollow": "",
-                    "button": ""
-                },
-                "new_tab": {
-                    "heading": "",
-                    "help": ""
-                },
-                "updated": {
-                    "heading": "",
-                    "help": "",
-                    "button": ""
+                    "forum_label": "",
+                    "domain_label": "",
+                    "add_placeholder": "",
+                    "add": "",
+                    "remove": ""
                 }
             },
             "pages": {
                 "search_engines": {
                     "heading": "",
                     "intro": "",
-                    "sitemap_tip": "",
-                    "google_heading": "",
-                    "google_visit": "",
-                    "google_www": "",
-                    "google_sitemap": "",
-                    "bing_heading": "",
-                    "bing_visit": "",
-                    "bing_sitemap": "",
-                    "yandex_heading": "",
-                    "yandex_visit": "",
-                    "yandex_sitemap": "",
-                    "yahoo_heading": "",
-                    "yahoo_body": "",
+                    "sitemap_url": "",
+                    "sitemap_missing": "",
+                    "sitemap_disabled": "",
+                    "google": "",
+                    "bing": "",
+                    "yandex": "",
                     "confirm_button": ""
-                },
-                "sitemap": {
-                    "why_heading": "",
-                    "why_body": "",
-                    "generated_note": "",
-                    "which_extension_heading": "",
-                    "which_extension_body": "",
-                    "which_extension_details": "",
-                    "robots_heading": "",
-                    "robots_body": "",
-                    "just_installed_heading": "",
-                    "just_installed_body": ""
-                },
-                "ssl": {
-                    "intro_heading": "",
-                    "intro_body": "",
-                    "rankings_heading": "",
-                    "rankings_body": "",
-                    "rankings_body_ssl": "",
-                    "what_heading": "",
-                    "what_body": "",
-                    "how_heading": "",
-                    "how_body": "",
-                    "added_heading": "",
-                    "added_body": "",
-                    "no_ssl_heading": "",
-                    "no_ssl_body": ""
                 },
                 "health": {
                     "legend": "",
-                    "default_button": "",
                     "table": {
                         "technique": "",
                         "status": ""
@@ -162,20 +108,9 @@
                             "reason_too_short": "",
                             "button": ""
                         },
-                        "keywords": {
-                            "label": "",
-                            "reason": "",
-                            "button": ""
-                        },
                         "ssl": {
                             "label": "",
-                            "reason": "",
-                            "button": ""
-                        },
-                        "crawl": {
-                            "label": "",
-                            "reason": "",
-                            "button": ""
+                            "reason": ""
                         },
                         "social_media": {
                             "label": "",
@@ -184,16 +119,9 @@
                         },
                         "sitemap": {
                             "label": "",
-                            "reason": "",
-                            "button": ""
-                        },
-                        "robots": {
-                            "label": "",
-                            "reason": "",
-                            "button": ""
-                        },
-                        "meta_tags": {
-                            "label": ""
+                            "reason_missing": "",
+                            "reason_disabled": "",
+                            "button_enable": ""
                         },
                         "search_engines": {
                             "label": "",
@@ -207,7 +135,13 @@
                         }
                     }
                 }
+            },
+            "common": {
+                "save_changes": "ذخیره تغییرات"
             }
+        },
+        "lib": {
+            "unknown_author": ""
         },
         "forum": {
             "profile_title": "",

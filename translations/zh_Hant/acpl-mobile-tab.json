@@ -4,6 +4,7 @@
             "available_items": "可用項目",
             "available_items_help": "",
             "create_new_item_button": "建立新項目",
+            "retry_loading": "",
             "edit_item": {
                 "modal_title": "編輯項目",
                 "help": "",
@@ -16,7 +17,6 @@
                     "external": ""
                 },
                 "icon": "圖示",
-                "icon_help": "輸入任何 <a>FontAwesome</a> 圖示類別名稱，包含 <code>fas fa-</code> 前綴。",
                 "type": {
                     "heading": "",
                     "internal": {
@@ -32,6 +32,7 @@
                 "submit_button": "儲存",
                 "delete_button": "刪除",
                 "delete_item_confirmation": "您確定要刪除此項目嗎？",
+                "icon_help": "輸入任何 <a>FontAwesome</a> 圖示類別名稱，包含 <code>fas fa-</code> 前綴。",
                 "is_internal_checkbox": "是否為內部連結？"
             },
             "variants": {
@@ -47,6 +48,7 @@
                 "create": ""
             },
             "scroll_settings": {
+                "heading": "",
                 "toggle_label": "捲動時切換顯示狀態",
                 "threshold_label": "捲動閾值 (px)",
                 "threshold_help": "從目前位置捲動超過此距離後，將切換顯示狀態。"

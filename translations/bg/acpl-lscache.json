@@ -1,6 +1,16 @@
 {
     "acpl-lscache": {
         "admin": {
+            "tabs": {
+                "caching": "",
+                "rules": ""
+            },
+            "sections": {
+                "public_cache": "",
+                "automatic_purging": "",
+                "paths_and_qs": "",
+                "status_codes": ""
+            },
             "cache_enabled_label": "Активирайте LSCache",
             "cache_enabled_help": "Вижте <a>страницата с информация</a> за това как да тествате кеша. ЗАБЕЛЕЖКА: Когато деактивирате кеша, всички кеширани записи за този сайт ще бъдат изчистени.",
             "public_cache_ttl_label": "Публичен кеш по подразбиране TTL",

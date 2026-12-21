@@ -4,6 +4,7 @@
             "available_items": "Éléments disponibles",
             "available_items_help": "Faites glisser les éléments de cette liste vers n'importe quelle variante pour les ajouter à l'onglet « Mobile ».",
             "create_new_item_button": "Créer un élément",
+            "retry_loading": "",
             "edit_item": {
                 "modal_title": "Modifier un élément",
                 "help": "Besoin de plus qu'un simple lien ? Consultez la <a>documentation destinée aux développeurs</a> pour en savoir plus sur les éléments et comportements personnalisés.",
@@ -16,7 +17,6 @@
                     "external": "L'adresse complète, incluant <code>https://</code>."
                 },
                 "icon": "Icône",
-                "icon_help": "Saisissez le nom de n'importe quelle classe d'icônes de <a>Font Awesome</a>, en incluant le préfixe <code>fas fa-</code>.",
                 "type": {
                     "heading": "Ce que fait ce lien",
                     "internal": {
@@ -32,6 +32,7 @@
                 "submit_button": "Enregistrer",
                 "delete_button": "Supprimer",
                 "delete_item_confirmation": "Êtes-vous sûr de vouloir supprimer cet élément ?",
+                "icon_help": "Saisissez le nom de n'importe quelle classe d'icônes de <a>Font Awesome</a>, en incluant le préfixe <code>fas fa-</code>.",
                 "is_internal_checkbox": "Est-ce un lien interne ?"
             },
             "variants": {
@@ -47,6 +48,7 @@
                 "create": "Créer une variante"
             },
             "scroll_settings": {
+                "heading": "",
                 "toggle_label": "Activer l'affichage lors du défilement",
                 "threshold_label": "Seuil de défilement (px)",
                 "threshold_help": "Distance à parcourir à partir de la position actuelle pour basculer la visibilité."

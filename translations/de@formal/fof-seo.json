@@ -1,11 +1,6 @@
 {
     "fof-seo": {
         "admin": {
-            "common": {
-                "close": "Schließen",
-                "save_changes": "Änderungen speichern",
-                "learn_more": "Mehr erfahren"
-            },
             "permissions": {
                 "configure_seo": "SEO-Einstellungen bearbeiten",
                 "category_label": "SEO"
@@ -14,9 +9,9 @@
                 "title": "Suchmaschinenoptimierung",
                 "tools": "Werkzeuge",
                 "health_check": "Check-up",
+                "search_engines_info": "Informationen zu Suchmaschinen",
                 "seo_settings": "SEO-Einstellungen",
                 "sitemap_info": "Informationen zur Sitemap",
-                "search_engines_info": "Informationen zu Suchmaschinen",
                 "setup_ssl": "SSL einrichten"
             },
             "dashboard": {
@@ -25,34 +20,30 @@
                     "cta": "Check-up durchführen"
                 }
             },
-            "modals": {
-                "crawl_post": {
-                    "title": "Einstellungen für das Beitrags-Crawling",
-                    "intro": "<b>Lies diesen Dialog sorgfältig durch.</b> Diese Funktion wird nur bei einer Seitenaktualisierung in einer Diskussion ausgeführt. Du kannst diese Option später jederzeit ändern.",
-                    "mode_main_title": "Nur den Hauptbeitrag indizieren (Standard)",
-                    "mode_main_help": "Die Suchmaschine zeigt in den Suchergebnissen nur den Hauptbeitrag an. Die Ladegeschwindigkeit wird nicht beeinträchtigt, wenn du über Forenlinks dorthin navigierst.",
-                    "mode_all_title": "Alle Beiträge in einer Diskussion indizieren (Einstellung aktiviert)",
-                    "mode_all_help": "Suchmaschinen verstehen die Diskussionen und können sogar einzelne relevante Beiträge unterhalb der Suchergebnisse anzeigen. Wenn du die Erweiterung „<a>best answer</a>“ in deinem Forum installiert und aktiviert hast, wird die Diskussion in den Suchergebnissen als „beantwortet“ gekennzeichnet und der Nutzer zu diesem bestimmten Beitrag weitergeleitet. Jede Antwort wird zudem mit der Anzahl der Likes und Upvotes angezeigt, sodass Suchmaschinen auch ohne die Erweiterung „best answer“ die hilfreichsten Antworten identifizieren können. <b>Je nach deinen Server-Einstellungen kann dies jedoch eine höhere Belastung darstellen</b>. Es kann zu Leistungseinbußen kommen, daher hängt es von der Geschwindigkeit deines Servers ab, ob du diese Funktion aktivieren sollten.",
-                    "question": "Möchtest du diese Funktion aktivieren?",
-                    "switch_label": "Alle Beiträge crawlen (die Seitenaktualisierung dauert zwar länger, aber die Suchergebnisse sind besser)"
+            "tabs": {
+                "search": "",
+                "indexing": "",
+                "links": ""
+            },
+            "sections": {
+                "search_results": {
+                    "label": ""
                 },
-                "dofollow": {
-                    "title": "Do-Follow-Liste",
-                    "intro": "Gib die <b>Hostnamen</b> der Domänen ein, die du zur Do-Follow-Liste hinzufügen möchten.",
-                    "default_note": "Die Domain, die Sie für Ihre Flarum-Instanz verwenden, wird standardmäßig zur Liste hinzugefügt.",
-                    "learn_more_line": "<a>Erfahre mehr</a> über die Do-Follow-Liste.",
-                    "add_placeholder": "Eine Domain erlauben",
-                    "duplicate_error": "Diese Domain ist bereits in deiner Do-Follow-Liste."
+                "social": {
+                    "label": ""
+                },
+                "structured_data": {
+                    "label": "",
+                    "description": ""
+                },
+                "links": {
+                    "label": ""
                 }
             },
+            "sitemap_settings": {
+                "profiles_noindexed": ""
+            },
             "settings": {
-                "keywords": {
-                    "heading": "Forum-Stichwörter",
-                    "help": "Gib ein oder mehrere Stichwörter ein, die dein Forum beschreiben.",
-                    "placeholder": "Ein paar Stichwörter hinzufügen",
-                    "comma_note": "Hinweis: Trenne die Stichwörter durch Kommas.",
-                    "example": "Beispiele: flarum, webentwicklung, forum, obst, sicherheit"
-                },
                 "info": {
                     "overview": "Diese Seite enthält einige weitere Einstellungen aus dem Admin-Bereich. Es ist jedoch ratsam, sich einen guten Überblick über diese Einstellungen zu verschaffen. Vergiss nicht, die SEO-Prüfung durchzuführen.",
                     "maintain": "Überprüfen Sie bei der Ersteinrichtung dieser Erweiterung alle Ihre Einstellungen. Passen Sie diese an, um die besten Suchergebnisse zu erhalten."
@@ -68,18 +59,39 @@
                     "help_size": "Es wird ein quadratisches Bild erwartet. Die empfohlene Größe beträgt 1200 x 1200 Pixel. Andernfalls verwende bitte ein Bild im Querformat; die empfohlene Größe hierbei beträgt 1200 x 630 Pixel.",
                     "help_usage": "Dieses Bild wird in den sozialen Medien verwendet, wenn ein Nutzer eine Seite deiner Website teilt (Facebook, 𝕏 (ehemals Twitter), Reddit)."
                 },
-                "crawl": {
-                    "heading": "Einstellungen für das Crawling von Diskussionsbeiträgen",
-                    "help": "Dies ist eine wichtige Einstellung, die sich darauf bezieht, wie Diskussionsbeiträge gecrawlt und in den Suchergebnissen dargestellt werden.",
-                    "button": "Einstellungen für das Beitrags-Crawling vornehmen"
+                "structured_data": {
+                    "replies_label": "",
+                    "replies_help": ""
                 },
                 "indexing": {
                     "heading": "Steuerelemente für die Indizierung",
                     "profiles_label": "Profilseiten aus dem Index entfernen",
                     "profiles_help": "Wenn diese Option aktiviert ist, enthalten die Benutzerprofilseiten einen „noindex“-Meta-Tag, sodass sie aus den Suchergebnissen ausgeschlossen werden. Die Links auf der Seite werden weiterhin verfolgt, sodass Crawler die Inhalte, auf die sie verweisen, nach wie vor erreichen können.",
+                    "tags_label": "",
                     "tags_help": "Beiträge in den ausgewählten Tags (sowie auf den jeweiligen Tag-Seiten) werden mithilfe eines „noindex“-Meta-Tags aus den Suchergebnissen ausgeschlossen. Links werden weiterhin verfolgt. Die Auswahl eines übergeordneten Tags umfasst auch dessen untergeordnete Tags.",
                     "tags_button": "Tags auswählen",
                     "tags_none_selected": "Es werden keine Tags von der Indizierung ausgeschlossen."
+                },
+                "dofollow": {
+                    "label": "",
+                    "help": "",
+                    "forum_label": "",
+                    "domain_label": "",
+                    "add_placeholder": "",
+                    "add": "",
+                    "remove": ""
+                },
+                "keywords": {
+                    "heading": "Forum-Stichwörter",
+                    "help": "Gib ein oder mehrere Stichwörter ein, die dein Forum beschreiben.",
+                    "placeholder": "Ein paar Stichwörter hinzufügen",
+                    "comma_note": "Hinweis: Trenne die Stichwörter durch Kommas.",
+                    "example": "Beispiele: flarum, webentwicklung, forum, obst, sicherheit"
+                },
+                "crawl": {
+                    "heading": "Einstellungen für das Crawling von Diskussionsbeiträgen",
+                    "help": "Dies ist eine wichtige Einstellung, die sich darauf bezieht, wie Diskussionsbeiträge gecrawlt und in den Suchergebnissen dargestellt werden.",
+                    "button": "Einstellungen für das Beitrags-Crawling vornehmen"
                 },
                 "nofollow": {
                     "heading": "No-Follow-Links",
@@ -101,6 +113,13 @@
                 "search_engines": {
                     "heading": "Ihre Website bei Suchmaschinen einreichen",
                     "intro": "Es empfiehlt sich, Suchmaschinen darüber zu informieren, dass Ihre Website existiert. Auf dieser Seite erfahren Sie, wie Sie dies erfolgreich umsetzen können.",
+                    "sitemap_url": "",
+                    "sitemap_missing": "",
+                    "sitemap_disabled": "",
+                    "google": "",
+                    "bing": "",
+                    "yandex": "",
+                    "confirm_button": "Ich habe das gelesen",
                     "sitemap_tip": "Es wird empfohlen, vor der Durchführung dieser Anleitung eine Sitemap bereitzuhalten. Falls du noch keine Sitemap hast, <a>klicke hier, um mehr darüber zu erfahren</a>.",
                     "google_heading": "Fügen Sie Ihre Website zu den Google-Suchergebnissen hinzu",
                     "google_visit": "Wenn Sie Ihre Website in die Google-Suchergebnisse aufnehmen möchten, besuchen Sie {link}. Sie müssen Ihre Website hinzufügen und bestätigen, dass Sie der Inhaber der zugehörigen Domain sind.",
@@ -113,8 +132,74 @@
                     "yandex_visit": "Wenn Sie Ihre Website zu den Yandex-Suchergebnissen hinzufügen möchten, rufen Sie {link} auf und führen Sie die angegebenen Schritte aus.",
                     "yandex_sitemap": "Vergiss nicht, die Sitemap in Yandex.Webmaster zu konfigurieren.",
                     "yahoo_heading": "Fügen Sie Ihre Website zu den Yahoo-Suchergebnissen hinzu",
-                    "yahoo_body": "Wenn Sie Ihre Website zu den Yahoo-Suchergebnissen hinzufügen möchten, schließen Sie bitte die Registrierung für die Bing-Suchergebnisse ab. Yahoo wird diese Daten verwenden.",
-                    "confirm_button": "Ich habe das gelesen"
+                    "yahoo_body": "Wenn Sie Ihre Website zu den Yahoo-Suchergebnissen hinzufügen möchten, schließen Sie bitte die Registrierung für die Bing-Suchergebnisse ab. Yahoo wird diese Daten verwenden."
+                },
+                "health": {
+                    "legend": "Um optimale Suchmaschinenergebnisse zu erzielen, stelle sicher, dass alle Häkchen grün sind.",
+                    "table": {
+                        "technique": "Technik / Funktion",
+                        "status": "Status"
+                    },
+                    "status": {
+                        "warning": "Warnung!",
+                        "passed": "Alles OK!"
+                    },
+                    "checks": {
+                        "description": {
+                            "label": "Prüft, ob dein Forum eine Beschreibung hat",
+                            "reason_missing": "Du hast noch keine Forumbeschreibung erstellt!",
+                            "reason_default": "Du hast die Standardbeschreibung des Forums nach der Installation nicht geändert!",
+                            "reason_too_short": "Die Beschreibung deines Forums ist kürzer als 20 Zeichen. Bitte erweitere sie, um bessere Suchergebnisse zu erzielen.",
+                            "button": "Beschreibung aktualisieren"
+                        },
+                        "ssl": {
+                            "label": "Prüft, ob Ihre Website über eine sichere Verbindung (SSL/TLS) verfügt",
+                            "reason": "Ihr Forum erzwingt keine SSL/TLS-Verbindung (eine sichere Verbindung zu Ihrer Website). Die meisten Suchmaschinen indexieren Ihre Website nicht oder stufen ihr Ranking herab, wenn keine sichere Verbindung verfügbar ist.",
+                            "button": "So richtest du SSL ein"
+                        },
+                        "social_media": {
+                            "label": "Ein Social-Media-Bild einrichten",
+                            "reason": "Du hast noch kein Social-Media-Bild für dein Forum festgelegt. Es wird empfohlen, eines festzulegen. Dein Favicon wird nun als Vorschaubild in den sozialen Medien verwendet.",
+                            "button": "Bild aktualisieren"
+                        },
+                        "sitemap": {
+                            "label": "Prüft, ob für dein Forum eine Sitemap zur Verfügung steht",
+                            "reason_missing": "",
+                            "reason_disabled": "",
+                            "button_enable": "",
+                            "reason": "Es wird dringend empfohlen, die Erweiterung „Sitemap“ von FriendsOfFlarum zu installieren!",
+                            "button": "Erfahre mehr über das Hinzufügen einer Sitemap"
+                        },
+                        "search_engines": {
+                            "label": "Registriere dein Forum bei Suchmaschinen",
+                            "reason": "Du musst das durchgehen, um fortzufahren.",
+                            "button": "Weitere Informationen"
+                        },
+                        "review": {
+                            "label": "Überprüfen Sie Ihre SEO-Einstellungen alle zwei Monate. Die nächste Überprüfung ist am {date} fällig.",
+                            "reason": "Es ist an der Zeit, Ihre SEO-Einstellungen noch einmal zu überprüfen.",
+                            "button": "Okay! Ich habe sie durchgesehen!"
+                        },
+                        "keywords": {
+                            "label": "Prüft, ob in deinem Forum Stichwörter eingerichtet sind",
+                            "reason": "Du hast noch keine Stichwörter für das Forum festgelegt!",
+                            "button": "Stichwörter aktualisieren"
+                        },
+                        "crawl": {
+                            "label": "Einstellungen für das Crawlen von Diskussionsbeiträgen überprüfen",
+                            "reason": "Du musst diese Einstellung durchgehen, um fortzufahren.",
+                            "button": "Beitragseinstellungen überprüfen"
+                        },
+                        "robots": {
+                            "label": "Prüft, ob dein Forum über eine robots.txt-Datei verfügt",
+                            "reason": "Ihre robots.txt-Datei wird von der Sitemap-Erweiterung von FriendsOfFlarum bereitgestellt. Installieren und aktivieren Sie sie, um Suchmaschinen eine robots.txt-Datei zur Verfügung zu stellen.",
+                            "button": "Erfahre mehr über das Hinzufügen einer robots.txt"
+                        },
+                        "meta_tags": {
+                            "label": "Prüft, ob dein Forum über Meta-Tags (die von diesem Plugin generiert werden) verfügt"
+                        }
+                    },
+                    "default_button": "Einstellungen aktualisieren"
                 },
                 "sitemap": {
                     "why_heading": "Warum sollte man eine Sitemap verwenden?",
@@ -142,72 +227,36 @@
                     "added_body": "Super! Ändern Sie nun Ihre <b>config.php</b> und setzen Sie den Wert von <b>„url“</b> auf <b>https</b>!",
                     "no_ssl_heading": "Was ist, wenn ich kein SSL hinzufügen möchte?",
                     "no_ssl_body": "In diesem Fall kannst du diese Erweiterung deinstallieren, da Suchmaschinen <b>dein Forum nicht indizieren</b> oder es aus Sicherheitsgründen weit hinter anderen Websites platzieren."
+                }
+            },
+            "common": {
+                "close": "Schließen",
+                "save_changes": "Änderungen speichern",
+                "learn_more": "Mehr erfahren"
+            },
+            "modals": {
+                "crawl_post": {
+                    "title": "Einstellungen für das Beitrags-Crawling",
+                    "intro": "<b>Lies diesen Dialog sorgfältig durch.</b> Diese Funktion wird nur bei einer Seitenaktualisierung in einer Diskussion ausgeführt. Du kannst diese Option später jederzeit ändern.",
+                    "mode_main_title": "Nur den Hauptbeitrag indizieren (Standard)",
+                    "mode_main_help": "Die Suchmaschine zeigt in den Suchergebnissen nur den Hauptbeitrag an. Die Ladegeschwindigkeit wird nicht beeinträchtigt, wenn du über Forenlinks dorthin navigierst.",
+                    "mode_all_title": "Alle Beiträge in einer Diskussion indizieren (Einstellung aktiviert)",
+                    "mode_all_help": "Suchmaschinen verstehen die Diskussionen und können sogar einzelne relevante Beiträge unterhalb der Suchergebnisse anzeigen. Wenn du die Erweiterung „<a>best answer</a>“ in deinem Forum installiert und aktiviert hast, wird die Diskussion in den Suchergebnissen als „beantwortet“ gekennzeichnet und der Nutzer zu diesem bestimmten Beitrag weitergeleitet. Jede Antwort wird zudem mit der Anzahl der Likes und Upvotes angezeigt, sodass Suchmaschinen auch ohne die Erweiterung „best answer“ die hilfreichsten Antworten identifizieren können. <b>Je nach deinen Server-Einstellungen kann dies jedoch eine höhere Belastung darstellen</b>. Es kann zu Leistungseinbußen kommen, daher hängt es von der Geschwindigkeit deines Servers ab, ob du diese Funktion aktivieren sollten.",
+                    "question": "Möchtest du diese Funktion aktivieren?",
+                    "switch_label": "Alle Beiträge crawlen (die Seitenaktualisierung dauert zwar länger, aber die Suchergebnisse sind besser)"
                 },
-                "health": {
-                    "legend": "Um optimale Suchmaschinenergebnisse zu erzielen, stelle sicher, dass alle Häkchen grün sind.",
-                    "default_button": "Einstellungen aktualisieren",
-                    "table": {
-                        "technique": "Technik / Funktion",
-                        "status": "Status"
-                    },
-                    "status": {
-                        "warning": "Warnung!",
-                        "passed": "Alles OK!"
-                    },
-                    "checks": {
-                        "description": {
-                            "label": "Prüft, ob dein Forum eine Beschreibung hat",
-                            "reason_missing": "Du hast noch keine Forumbeschreibung erstellt!",
-                            "reason_default": "Du hast die Standardbeschreibung des Forums nach der Installation nicht geändert!",
-                            "reason_too_short": "Die Beschreibung deines Forums ist kürzer als 20 Zeichen. Bitte erweitere sie, um bessere Suchergebnisse zu erzielen.",
-                            "button": "Beschreibung aktualisieren"
-                        },
-                        "keywords": {
-                            "label": "Prüft, ob in deinem Forum Stichwörter eingerichtet sind",
-                            "reason": "Du hast noch keine Stichwörter für das Forum festgelegt!",
-                            "button": "Stichwörter aktualisieren"
-                        },
-                        "ssl": {
-                            "label": "Prüft, ob Ihre Website über eine sichere Verbindung (SSL/TLS) verfügt",
-                            "reason": "Ihr Forum erzwingt keine SSL/TLS-Verbindung (eine sichere Verbindung zu Ihrer Website). Die meisten Suchmaschinen indexieren Ihre Website nicht oder stufen ihr Ranking herab, wenn keine sichere Verbindung verfügbar ist.",
-                            "button": "So richtest du SSL ein"
-                        },
-                        "crawl": {
-                            "label": "Einstellungen für das Crawlen von Diskussionsbeiträgen überprüfen",
-                            "reason": "Du musst diese Einstellung durchgehen, um fortzufahren.",
-                            "button": "Beitragseinstellungen überprüfen"
-                        },
-                        "social_media": {
-                            "label": "Ein Social-Media-Bild einrichten",
-                            "reason": "Du hast noch kein Social-Media-Bild für dein Forum festgelegt. Es wird empfohlen, eines festzulegen. Dein Favicon wird nun als Vorschaubild in den sozialen Medien verwendet.",
-                            "button": "Bild aktualisieren"
-                        },
-                        "sitemap": {
-                            "label": "Prüft, ob für dein Forum eine Sitemap zur Verfügung steht",
-                            "reason": "Es wird dringend empfohlen, die Erweiterung „Sitemap“ von FriendsOfFlarum zu installieren!",
-                            "button": "Erfahre mehr über das Hinzufügen einer Sitemap"
-                        },
-                        "robots": {
-                            "label": "Prüft, ob dein Forum über eine robots.txt-Datei verfügt",
-                            "reason": "Ihre robots.txt-Datei wird von der Sitemap-Erweiterung von FriendsOfFlarum bereitgestellt. Installieren und aktivieren Sie sie, um Suchmaschinen eine robots.txt-Datei zur Verfügung zu stellen.",
-                            "button": "Erfahre mehr über das Hinzufügen einer robots.txt"
-                        },
-                        "meta_tags": {
-                            "label": "Prüft, ob dein Forum über Meta-Tags (die von diesem Plugin generiert werden) verfügt"
-                        },
-                        "search_engines": {
-                            "label": "Registriere dein Forum bei Suchmaschinen",
-                            "reason": "Du musst das durchgehen, um fortzufahren.",
-                            "button": "Weitere Informationen"
-                        },
-                        "review": {
-                            "label": "Überprüfen Sie Ihre SEO-Einstellungen alle zwei Monate. Die nächste Überprüfung ist am {date} fällig.",
-                            "reason": "Es ist an der Zeit, Ihre SEO-Einstellungen noch einmal zu überprüfen.",
-                            "button": "Okay! Ich habe sie durchgesehen!"
-                        }
-                    }
+                "dofollow": {
+                    "title": "Do-Follow-Liste",
+                    "intro": "Gib die <b>Hostnamen</b> der Domänen ein, die du zur Do-Follow-Liste hinzufügen möchten.",
+                    "default_note": "Die Domain, die Sie für Ihre Flarum-Instanz verwenden, wird standardmäßig zur Liste hinzugefügt.",
+                    "learn_more_line": "<a>Erfahre mehr</a> über die Do-Follow-Liste.",
+                    "add_placeholder": "Eine Domain erlauben",
+                    "duplicate_error": "Diese Domain ist bereits in deiner Do-Follow-Liste."
                 }
             }
+        },
+        "lib": {
+            "unknown_author": ""
         },
         "forum": {
             "profile_title": "Profil von {username}",

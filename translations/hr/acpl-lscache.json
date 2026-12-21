@@ -1,6 +1,16 @@
 {
     "acpl-lscache": {
         "admin": {
+            "tabs": {
+                "caching": "",
+                "rules": ""
+            },
+            "sections": {
+                "public_cache": "",
+                "automatic_purging": "",
+                "paths_and_qs": "",
+                "status_codes": ""
+            },
             "cache_enabled_label": "Omogući LSCache",
             "cache_enabled_help": "Pogledajte <a>stranicu s informacijama</a> o tome kako testirati predmemoriju. NAPOMENA: Kada onemogućite predmemoriju, svi predmemorirani zapisi za ovu stranicu bit će izbrisani.",
             "public_cache_ttl_label": "Zadano TTL vrijeme javne predmemorije",

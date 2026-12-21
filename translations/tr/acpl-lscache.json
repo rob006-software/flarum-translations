@@ -1,6 +1,16 @@
 {
     "acpl-lscache": {
         "admin": {
+            "tabs": {
+                "caching": "",
+                "rules": ""
+            },
+            "sections": {
+                "public_cache": "",
+                "automatic_purging": "",
+                "paths_and_qs": "",
+                "status_codes": ""
+            },
             "cache_enabled_label": "LSCache'yi etkinleştir",
             "cache_enabled_help": "Önbelleğin nasıl test edileceğine ilişkin <a>Bilgi sayfasına</a> bakın. NOT: Önbelleği devre dışı bırakırken, bu site için önbelleğe alınmış tüm girişler temizlenecektir.",
             "public_cache_ttl_label": "Varsayılan Genel Önbellek TTL",

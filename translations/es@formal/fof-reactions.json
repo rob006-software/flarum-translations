@@ -4,8 +4,10 @@
             "disabled-reaction": "No es posible ocupar esta reacción ahora, por favor refresca la página",
             "warning": "La reacción fue convertida",
             "notification": "{username} reaccionó a tu mensaje con {reaction}",
+            "message_notification": "",
             "settings": {
-                "notify_post_reacted_label": "Cuando alguien reaccione a uno de mis mensajes"
+                "notify_post_reacted_label": "Cuando alguien reaccione a uno de mis mensajes",
+                "notify_message_reacted_label": ""
             },
             "reacting-own-post": "No puedes reaccionar a tu propio mensaje",
             "modal": {
@@ -29,7 +31,8 @@
             "permissions": {
                 "react_posts_label": "Reaccionar a mensajes",
                 "see_reactions_label": "Ver quién ha reaccionado a los mensajes",
-                "delete_post_reactions_label": "Borrar reacciones en los mensajes"
+                "delete_post_reactions_label": "Borrar reacciones en los mensajes",
+                "react_messages_label": ""
             },
             "page": {
                 "cdn": {

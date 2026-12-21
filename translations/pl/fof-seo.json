@@ -1,11 +1,6 @@
 {
     "fof-seo": {
         "admin": {
-            "common": {
-                "close": "Zamknij",
-                "save_changes": "Zapisz zmiany",
-                "learn_more": "Dowiedz się więcej"
-            },
             "permissions": {
                 "configure_seo": "Konfigurowanie SEO",
                 "category_label": "SEO"
@@ -14,9 +9,9 @@
                 "title": "Optymalizacja dla wyszukiwarek",
                 "tools": "Narzędzia",
                 "health_check": "Kontrola SEO",
+                "search_engines_info": "Informacje o wyszukiwarkach",
                 "seo_settings": "Ustawienia SEO",
                 "sitemap_info": "Informacje o mapie witryny",
-                "search_engines_info": "Informacje o wyszukiwarkach",
                 "setup_ssl": "Skonfiguruj SSL"
             },
             "dashboard": {
@@ -25,34 +20,30 @@
                     "cta": "Uruchom kontrolę SEO!"
                 }
             },
-            "modals": {
-                "crawl_post": {
-                    "title": "Ustawienia indeksowania postów",
-                    "intro": "<b>Przeczytaj uważnie tę informację.</b> Ta funkcja zostanie wykonana dopiero przy odświeżeniu strony dyskusji. Zawsze możesz później zmienić tę opcję.",
-                    "mode_main_title": "Indeksuj tylko pierwszy post (domyślnie)",
-                    "mode_main_help": "Wyszukiwarki będą pokazywać w wynikach tylko pierwszy post dyskusji. Nie wpłynie to na szybkość wczytywania, gdy przejdziesz do dyskusji z linków na forum.",
-                    "mode_all_title": "Indeksuj wszystkie posty w dyskusji (opcja włączona)",
-                    "mode_all_help": "Wyszukiwarki będą lepiej rozpoznawać zawartość dyskusji i mogą wyświetlać trafne posty bezpośrednio pod wynikami wyszukiwania. Jeśli na forum masz zainstalowane i włączone rozszerzenie „<a>Best Answer</a>”, dyskusja będzie oznaczona w wynikach wyszukiwania jako „z odpowiedzią”, a użytkownik zostanie przekierowany do odpowiedniego posta. Przy każdej odpowiedzi udostępniana jest również liczba polubień i głosów pozytywnych, dzięki czemu wyszukiwarki mogą rozpoznawać najbardziej pomocne odpowiedzi nawet bez rozszerzenia Best Answer. <b>Może to jednak bardziej obciążać serwer, zależnie od jego konfiguracji</b>. Włączenie tej funkcji może wpłynąć na wydajność, dlatego warto uwzględnić szybkość działania serwera.",
-                    "question": "Czy chcesz włączyć tę funkcję?",
-                    "switch_label": "Indeksuj wszystkie posty (wolniejsze przy odświeżaniu strony, ale lepsze wyniki wyszukiwania)"
+            "tabs": {
+                "search": "",
+                "indexing": "",
+                "links": ""
+            },
+            "sections": {
+                "search_results": {
+                    "label": ""
                 },
-                "dofollow": {
-                    "title": "Lista do-follow",
-                    "intro": "Wpisz <b>nazwy hostów</b> domen, które chcesz dodać do listy do-follow.",
-                    "default_note": "Domena używana przez Twoją instancję Flarum jest domyślnie dodana do listy.",
-                    "learn_more_line": "<a>Dowiedz się więcej</a> o liście do-follow.",
-                    "add_placeholder": "Zezwól na domenę",
-                    "duplicate_error": "Ta domena jest już na liście do-follow."
+                "social": {
+                    "label": ""
+                },
+                "structured_data": {
+                    "label": "",
+                    "description": ""
+                },
+                "links": {
+                    "label": ""
                 }
             },
+            "sitemap_settings": {
+                "profiles_noindexed": ""
+            },
             "settings": {
-                "keywords": {
-                    "heading": "Słowa kluczowe forum",
-                    "help": "Wpisz jedno lub więcej słów kluczowych opisujących Twoje forum.",
-                    "placeholder": "Dodaj kilka słów kluczowych",
-                    "comma_note": "Uwaga: oddzielaj słowa kluczowe przecinkami.",
-                    "example": "Przykład: flarum, web development, forum, jabłka, bezpieczeństwo"
-                },
                 "info": {
                     "overview": "Ta strona zbiera kilka ustawień z różnych miejsc panelu administracyjnego. Dzięki temu masz lepszy przegląd konfiguracji. Nie zapomnij wykonać kontroli SEO.",
                     "maintain": "Sprawdź wszystkie ustawienia przy pierwszej konfiguracji tego rozszerzenia. Regularnie je aktualizuj, aby uzyskać jak najlepsze wyniki w wyszukiwarkach."
@@ -68,18 +59,39 @@
                     "help_size": "Oczekiwany jest obraz kwadratowy. Zalecany rozmiar to 1200×1200 pikseli. Możesz też użyć obrazu poziomego – zalecany rozmiar to 1200×630.",
                     "help_usage": "Ten obraz będzie używany przez media społecznościowe, gdy użytkownik udostępni stronę Twojej witryny (Facebook, X – dawniej Twitter, Reddit)."
                 },
-                "crawl": {
-                    "heading": "Ustawienia indeksowania postów w dyskusjach",
-                    "help": "To ważne ustawienie dotyczące indeksowania postów z dyskusji w wynikach wyszukiwania.",
-                    "button": "Skonfiguruj indeksowanie postów"
+                "structured_data": {
+                    "replies_label": "",
+                    "replies_help": ""
                 },
                 "indexing": {
                     "heading": "Kontrola indeksowania",
                     "profiles_label": "Wyklucz strony profili z indeksowania",
                     "profiles_help": "Po włączeniu strony profili użytkowników będą zawierały meta tag „noindex”, dzięki czemu nie trafią do wyników wyszukiwania. Linki na stronie nadal będą śledzone, więc roboty nadal dotrą do wskazywanych treści.",
+                    "tags_label": "",
                     "tags_help": "Dyskusje w wybranych tagach oraz strony list tych tagów będą wykluczone z wyników wyszukiwania za pomocą meta tagu „noindex”. Linki nadal będą śledzone. Wybranie tagu nadrzędnego obejmuje również jego tagi podrzędne.",
                     "tags_button": "Wybierz tagi",
                     "tags_none_selected": "Żadne tagi nie są wykluczone z indeksowania."
+                },
+                "dofollow": {
+                    "label": "",
+                    "help": "",
+                    "forum_label": "",
+                    "domain_label": "",
+                    "add_placeholder": "",
+                    "add": "",
+                    "remove": ""
+                },
+                "keywords": {
+                    "heading": "Słowa kluczowe forum",
+                    "help": "Wpisz jedno lub więcej słów kluczowych opisujących Twoje forum.",
+                    "placeholder": "Dodaj kilka słów kluczowych",
+                    "comma_note": "Uwaga: oddzielaj słowa kluczowe przecinkami.",
+                    "example": "Przykład: flarum, web development, forum, jabłka, bezpieczeństwo"
+                },
+                "crawl": {
+                    "heading": "Ustawienia indeksowania postów w dyskusjach",
+                    "help": "To ważne ustawienie dotyczące indeksowania postów z dyskusji w wynikach wyszukiwania.",
+                    "button": "Skonfiguruj indeksowanie postów"
                 },
                 "nofollow": {
                     "heading": "Linki no-follow",
@@ -101,6 +113,13 @@
                 "search_engines": {
                     "heading": "Zgłoś swoją witrynę do wyszukiwarek",
                     "intro": "Dobrą praktyką jest poinformowanie wyszukiwarek o istnieniu Twojej strony. Ten przewodnik przeprowadzi Cię przez ten proces.",
+                    "sitemap_url": "",
+                    "sitemap_missing": "",
+                    "sitemap_disabled": "",
+                    "google": "",
+                    "bing": "",
+                    "yandex": "",
+                    "confirm_button": "Przeczytałem",
                     "sitemap_tip": "Zalecamy przygotowanie mapy witryny przed wykonaniem tych kroków. Jeśli nie masz jeszcze mapy witryny, <a>kliknij tutaj, aby dowiedzieć się więcej</a>.",
                     "google_heading": "Dodaj swoją witrynę do wyników wyszukiwania Google",
                     "google_visit": "Jeśli chcesz dodać swoją witrynę do wyników wyszukiwania Google, odwiedź {link}. Musisz dodać witrynę i potwierdzić, że jesteś właścicielem powiązanej domeny.",
@@ -113,8 +132,74 @@
                     "yandex_visit": "Jeśli chcesz dodać swoją witrynę do wyników wyszukiwania Yandex, odwiedź {link} i wykonaj podane kroki.",
                     "yandex_sitemap": "Nie zapomnij skonfigurować mapy witryny w Yandex.Webmaster.",
                     "yahoo_heading": "Dodaj swoją witrynę do wyników wyszukiwania Yahoo",
-                    "yahoo_body": "Jeśli chcesz dodać swoją witrynę do wyników wyszukiwania Yahoo, dokończ rejestrację w Bing. Yahoo korzysta z tych danych.",
-                    "confirm_button": "Przeczytałem"
+                    "yahoo_body": "Jeśli chcesz dodać swoją witrynę do wyników wyszukiwania Yahoo, dokończ rejestrację w Bing. Yahoo korzysta z tych danych."
+                },
+                "health": {
+                    "legend": "Aby uzyskać najlepsze wyniki w wyszukiwarkach, upewnij się, że wszystkie testy są zielone.",
+                    "table": {
+                        "technique": "Technika",
+                        "status": "Status"
+                    },
+                    "status": {
+                        "warning": "Ostrzeżenie!",
+                        "passed": "Wszystko gotowe!"
+                    },
+                    "checks": {
+                        "description": {
+                            "label": "Sprawdza, czy forum ma opis",
+                            "reason_missing": "Nie ustawiono jeszcze opisu forum!",
+                            "reason_default": "Nie zmieniono domyślnego opisu forum po instalacji!",
+                            "reason_too_short": "Opis forum ma mniej niż 20 znaków. Rozszerz go, aby poprawić wyniki w wyszukiwarkach.",
+                            "button": "Zaktualizuj opis"
+                        },
+                        "ssl": {
+                            "label": "Sprawdza, czy witryna ma dostępne bezpieczne połączenie (SSL/TLS)",
+                            "reason": "Twoje forum nie wymusza połączenia SSL/TLS, czyli bezpiecznego połączenia z witryną. Większość wyszukiwarek nie zaindeksuje witryny bez bezpiecznego połączenia albo obniży jej pozycję.",
+                            "button": "Jak skonfigurować SSL"
+                        },
+                        "social_media": {
+                            "label": "Ustaw obraz dla mediów społecznościowych",
+                            "reason": "Nie ustawiono obrazu dla mediów społecznościowych dla Twojego forum. Zalecamy jego dodanie. Obecnie jako podgląd w mediach społecznościowych zostanie użyty favicon.",
+                            "button": "Zaktualizuj obraz"
+                        },
+                        "sitemap": {
+                            "label": "Sprawdza, czy forum ma dostępną mapę witryny",
+                            "reason_missing": "",
+                            "reason_disabled": "",
+                            "button_enable": "",
+                            "reason": "Zdecydowanie zalecamy instalację rozszerzenia FriendsOfFlarum Sitemap!",
+                            "button": "Dowiedz się więcej o dodawaniu mapy witryny"
+                        },
+                        "search_engines": {
+                            "label": "Zarejestruj forum w wyszukiwarkach",
+                            "reason": "Musisz przejrzeć tę sekcję, aby test został zaliczony.",
+                            "button": "Więcej informacji"
+                        },
+                        "review": {
+                            "label": "Przeglądaj ustawienia SEO co dwa miesiące. Następny przegląd: {date}",
+                            "reason": "Czas ponownie przejrzeć ustawienia SEO.",
+                            "button": "OK, przejrzałem!"
+                        },
+                        "keywords": {
+                            "label": "Sprawdza, czy forum ma ustawione słowa kluczowe",
+                            "reason": "Nie ustawiono jeszcze słów kluczowych forum!",
+                            "button": "Zaktualizuj słowa kluczowe"
+                        },
+                        "crawl": {
+                            "label": "Przejrzyj ustawienia indeksowania postów w dyskusjach",
+                            "reason": "Musisz przejrzeć to ustawienie, aby test został zaliczony.",
+                            "button": "Przejrzyj ustawienia postów"
+                        },
+                        "robots": {
+                            "label": "Sprawdza, czy forum ma dostępny plik robots.txt",
+                            "reason": "Plik robots.txt jest dostarczany przez rozszerzenie FriendsOfFlarum Sitemap. Zainstaluj je i włącz, aby udostępnić robots.txt wyszukiwarkom.",
+                            "button": "Dowiedz się więcej o dodawaniu robots.txt"
+                        },
+                        "meta_tags": {
+                            "label": "Sprawdza, czy forum ma dostępne meta tagi (generowane przez to rozszerzenie)"
+                        }
+                    },
+                    "default_button": "Zaktualizuj ustawienie"
                 },
                 "sitemap": {
                     "why_heading": "Dlaczego warto używać mapy witryny?",
@@ -142,72 +227,36 @@
                     "added_body": "Świetnie! Teraz otwórz plik <b>config.php</b> i zmień wartość <b>„url”</b> tak, aby adres zaczynał się od <b>https</b>!",
                     "no_ssl_heading": "A jeśli nie chcę dodawać SSL?",
                     "no_ssl_body": "W takim przypadku możesz odinstalować to rozszerzenie, ponieważ wyszukiwarki ze względów bezpieczeństwa <b>nie będą indeksować Twojego forum</b> albo umieszczą je znacznie niżej niż inne strony."
+                }
+            },
+            "common": {
+                "close": "Zamknij",
+                "save_changes": "Zapisz zmiany",
+                "learn_more": "Dowiedz się więcej"
+            },
+            "modals": {
+                "crawl_post": {
+                    "title": "Ustawienia indeksowania postów",
+                    "intro": "<b>Przeczytaj uważnie tę informację.</b> Ta funkcja zostanie wykonana dopiero przy odświeżeniu strony dyskusji. Zawsze możesz później zmienić tę opcję.",
+                    "mode_main_title": "Indeksuj tylko pierwszy post (domyślnie)",
+                    "mode_main_help": "Wyszukiwarki będą pokazywać w wynikach tylko pierwszy post dyskusji. Nie wpłynie to na szybkość wczytywania, gdy przejdziesz do dyskusji z linków na forum.",
+                    "mode_all_title": "Indeksuj wszystkie posty w dyskusji (opcja włączona)",
+                    "mode_all_help": "Wyszukiwarki będą lepiej rozpoznawać zawartość dyskusji i mogą wyświetlać trafne posty bezpośrednio pod wynikami wyszukiwania. Jeśli na forum masz zainstalowane i włączone rozszerzenie „<a>Best Answer</a>”, dyskusja będzie oznaczona w wynikach wyszukiwania jako „z odpowiedzią”, a użytkownik zostanie przekierowany do odpowiedniego posta. Przy każdej odpowiedzi udostępniana jest również liczba polubień i głosów pozytywnych, dzięki czemu wyszukiwarki mogą rozpoznawać najbardziej pomocne odpowiedzi nawet bez rozszerzenia Best Answer. <b>Może to jednak bardziej obciążać serwer, zależnie od jego konfiguracji</b>. Włączenie tej funkcji może wpłynąć na wydajność, dlatego warto uwzględnić szybkość działania serwera.",
+                    "question": "Czy chcesz włączyć tę funkcję?",
+                    "switch_label": "Indeksuj wszystkie posty (wolniejsze przy odświeżaniu strony, ale lepsze wyniki wyszukiwania)"
                 },
-                "health": {
-                    "legend": "Aby uzyskać najlepsze wyniki w wyszukiwarkach, upewnij się, że wszystkie testy są zielone.",
-                    "default_button": "Zaktualizuj ustawienie",
-                    "table": {
-                        "technique": "Technika",
-                        "status": "Status"
-                    },
-                    "status": {
-                        "warning": "Ostrzeżenie!",
-                        "passed": "Wszystko gotowe!"
-                    },
-                    "checks": {
-                        "description": {
-                            "label": "Sprawdza, czy forum ma opis",
-                            "reason_missing": "Nie ustawiono jeszcze opisu forum!",
-                            "reason_default": "Nie zmieniono domyślnego opisu forum po instalacji!",
-                            "reason_too_short": "Opis forum ma mniej niż 20 znaków. Rozszerz go, aby poprawić wyniki w wyszukiwarkach.",
-                            "button": "Zaktualizuj opis"
-                        },
-                        "keywords": {
-                            "label": "Sprawdza, czy forum ma ustawione słowa kluczowe",
-                            "reason": "Nie ustawiono jeszcze słów kluczowych forum!",
-                            "button": "Zaktualizuj słowa kluczowe"
-                        },
-                        "ssl": {
-                            "label": "Sprawdza, czy witryna ma dostępne bezpieczne połączenie (SSL/TLS)",
-                            "reason": "Twoje forum nie wymusza połączenia SSL/TLS, czyli bezpiecznego połączenia z witryną. Większość wyszukiwarek nie zaindeksuje witryny bez bezpiecznego połączenia albo obniży jej pozycję.",
-                            "button": "Jak skonfigurować SSL"
-                        },
-                        "crawl": {
-                            "label": "Przejrzyj ustawienia indeksowania postów w dyskusjach",
-                            "reason": "Musisz przejrzeć to ustawienie, aby test został zaliczony.",
-                            "button": "Przejrzyj ustawienia postów"
-                        },
-                        "social_media": {
-                            "label": "Ustaw obraz dla mediów społecznościowych",
-                            "reason": "Nie ustawiono obrazu dla mediów społecznościowych dla Twojego forum. Zalecamy jego dodanie. Obecnie jako podgląd w mediach społecznościowych zostanie użyty favicon.",
-                            "button": "Zaktualizuj obraz"
-                        },
-                        "sitemap": {
-                            "label": "Sprawdza, czy forum ma dostępną mapę witryny",
-                            "reason": "Zdecydowanie zalecamy instalację rozszerzenia FriendsOfFlarum Sitemap!",
-                            "button": "Dowiedz się więcej o dodawaniu mapy witryny"
-                        },
-                        "robots": {
-                            "label": "Sprawdza, czy forum ma dostępny plik robots.txt",
-                            "reason": "Plik robots.txt jest dostarczany przez rozszerzenie FriendsOfFlarum Sitemap. Zainstaluj je i włącz, aby udostępnić robots.txt wyszukiwarkom.",
-                            "button": "Dowiedz się więcej o dodawaniu robots.txt"
-                        },
-                        "meta_tags": {
-                            "label": "Sprawdza, czy forum ma dostępne meta tagi (generowane przez to rozszerzenie)"
-                        },
-                        "search_engines": {
-                            "label": "Zarejestruj forum w wyszukiwarkach",
-                            "reason": "Musisz przejrzeć tę sekcję, aby test został zaliczony.",
-                            "button": "Więcej informacji"
-                        },
-                        "review": {
-                            "label": "Przeglądaj ustawienia SEO co dwa miesiące. Następny przegląd: {date}",
-                            "reason": "Czas ponownie przejrzeć ustawienia SEO.",
-                            "button": "OK, przejrzałem!"
-                        }
-                    }
+                "dofollow": {
+                    "title": "Lista do-follow",
+                    "intro": "Wpisz <b>nazwy hostów</b> domen, które chcesz dodać do listy do-follow.",
+                    "default_note": "Domena używana przez Twoją instancję Flarum jest domyślnie dodana do listy.",
+                    "learn_more_line": "<a>Dowiedz się więcej</a> o liście do-follow.",
+                    "add_placeholder": "Zezwól na domenę",
+                    "duplicate_error": "Ta domena jest już na liście do-follow."
                 }
             }
+        },
+        "lib": {
+            "unknown_author": ""
         },
         "forum": {
             "profile_title": "Profil użytkownika {username}",

@@ -4,8 +4,10 @@
             "disabled-reaction": "Je kunt deze emoji nu niet gebruiken, ververs de pagina",
             "warning": "Je emoji is omgezet",
             "notification": "{username} heeft met {reaction} op je bericht gereageerd",
+            "message_notification": "",
             "settings": {
-                "notify_post_reacted_label": "Iemand reageert met een emoji op een van mijn berichten"
+                "notify_post_reacted_label": "Iemand reageert met een emoji op een van mijn berichten",
+                "notify_message_reacted_label": ""
             },
             "reacting-own-post": "Je kunt niet op je eigen bericht reageren met een emoji",
             "modal": {
@@ -29,7 +31,8 @@
             "permissions": {
                 "react_posts_label": "Emoji's geven op berichten",
                 "see_reactions_label": "Zien wie welke emoji's op berichten heeft gegeven",
-                "delete_post_reactions_label": "Emoji's van berichten verwijderen"
+                "delete_post_reactions_label": "Emoji's van berichten verwijderen",
+                "react_messages_label": ""
             },
             "page": {
                 "cdn": {

@@ -4,6 +4,7 @@
             "available_items": "Itens disponíveis",
             "available_items_help": "Arraste itens desta lista para uma variante para os adicionar à barra de navegação móvel.",
             "create_new_item_button": "Criar item",
+            "retry_loading": "",
             "edit_item": {
                 "modal_title": "Editar item",
                 "help": "Precisa de mais do que uma ligação? Consulte a <a>documentação para programadores</a> sobre itens e comportamentos personalizados.",
@@ -16,7 +17,6 @@
                     "external": "O endereço completo, incluindo <code>https://</code>."
                 },
                 "icon": "Ícone",
-                "icon_help": "Introduza o nome de uma classe de ícone <a>FontAwesome</a>, incluindo o prefixo <code>fas fa-</code>.",
                 "type": {
                     "heading": "O que faz esta ligação",
                     "internal": {
@@ -31,7 +31,8 @@
                 "open_new_tab_checkbox": "Abrir a ligação num novo separador",
                 "submit_button": "Guardar",
                 "delete_button": "Eliminar",
-                "delete_item_confirmation": "Tem a certeza de que pretende eliminar este item?"
+                "delete_item_confirmation": "Tem a certeza de que pretende eliminar este item?",
+                "icon_help": "Introduza o nome de uma classe de ícone <a>FontAwesome</a>, incluindo o prefixo <code>fas fa-</code>."
             },
             "variants": {
                 "heading": "Variantes da barra de navegação móvel",
@@ -46,6 +47,7 @@
                 "create": "Criar variante"
             },
             "scroll_settings": {
+                "heading": "",
                 "toggle_label": "Alternar a visibilidade ao deslocar a página",
                 "threshold_label": "Limiar de deslocamento (px)",
                 "threshold_help": "Distância a percorrer a partir da posição atual para alternar a visibilidade."

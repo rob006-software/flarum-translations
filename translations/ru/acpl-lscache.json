@@ -1,6 +1,16 @@
 {
     "acpl-lscache": {
         "admin": {
+            "tabs": {
+                "caching": "",
+                "rules": ""
+            },
+            "sections": {
+                "public_cache": "",
+                "automatic_purging": "",
+                "paths_and_qs": "",
+                "status_codes": ""
+            },
             "cache_enabled_label": "Включить LSCache",
             "cache_enabled_help": "Посетите <a>страницу информации</a>, чтобы узнать, как проверить кэш. При отключении все данные кэша для этого сайта будут очищены.",
             "public_cache_ttl_label": "TTL общедоступного кеша по умолчанию",

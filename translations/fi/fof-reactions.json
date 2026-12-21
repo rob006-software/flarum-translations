@@ -4,8 +4,10 @@
             "disabled-reaction": "Reaktioita ei voi käyttää juuri nyt, ole hyvä ja päivitä sivu",
             "warning": "Reaktiosi muunnettiin",
             "notification": "{username} reagoi {reaction} viestiisi",
+            "message_notification": "",
             "settings": {
-                "notify_post_reacted_label": "Joku reagoi viestiini"
+                "notify_post_reacted_label": "Joku reagoi viestiini",
+                "notify_message_reacted_label": ""
             },
             "reacting-own-post": "Et voi reagoida omaan viestiin",
             "modal": {
@@ -29,7 +31,8 @@
             "permissions": {
                 "react_posts_label": "Reagoida viesteihin",
                 "see_reactions_label": "Nähdä kuka reagoi viesteihin",
-                "delete_post_reactions_label": "Poista viestin reaktiot"
+                "delete_post_reactions_label": "Poista viestin reaktiot",
+                "react_messages_label": ""
             },
             "page": {
                 "cdn": {

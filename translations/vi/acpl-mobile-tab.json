@@ -4,6 +4,7 @@
             "available_items": "Mục có sẵn",
             "available_items_help": "",
             "create_new_item_button": "Tạo mục mới",
+            "retry_loading": "",
             "edit_item": {
                 "modal_title": "Chỉnh sửa mục",
                 "help": "",
@@ -16,7 +17,6 @@
                     "external": ""
                 },
                 "icon": "Biểu tượng",
-                "icon_help": "Hãy nhập tên của bất kỳ lớp biểu tượng <a>FontAwesome</a> nào, gồm cả tiền tố <code>fas fa-</code>.",
                 "type": {
                     "heading": "",
                     "internal": {
@@ -32,6 +32,7 @@
                 "submit_button": "Lưu",
                 "delete_button": "Xóa",
                 "delete_item_confirmation": "Bạn có chắc muốn xóa mục này không?",
+                "icon_help": "Hãy nhập tên của bất kỳ lớp biểu tượng <a>FontAwesome</a> nào, gồm cả tiền tố <code>fas fa-</code>.",
                 "is_internal_checkbox": "Đây có phải là liên kết nội bộ?"
             },
             "variants": {
@@ -47,6 +48,7 @@
                 "create": ""
             },
             "scroll_settings": {
+                "heading": "",
                 "toggle_label": "Ẩn hiện khi cuộn trang",
                 "threshold_label": "Ngưỡng cuộn (px)",
                 "threshold_help": "Khoảng cách cần cuộn từ vị trí hiện tại để ẩn hoặc hiện."

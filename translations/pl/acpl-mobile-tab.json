@@ -4,6 +4,7 @@
             "available_items": "Dostępne elementy",
             "available_items_help": "Przeciągnij elementy z tej listy do dowolnego wariantu, aby dodać je do mobilnego paska.",
             "create_new_item_button": "Utwórz element",
+            "retry_loading": "",
             "edit_item": {
                 "modal_title": "Edytuj element",
                 "help": "Potrzebujesz czegoś więcej niż zwykłego linku? Zobacz <a>dokumentację dla programistów</a>, aby dowiedzieć się, jak tworzyć własne elementy i ich zachowanie.",
@@ -16,7 +17,6 @@
                     "external": "Pełny adres, razem z <code>https://</code>."
                 },
                 "icon": "Ikona",
-                "icon_help": "Podaj nazwę klasy dowolnej ikony <a>Font Awesome</a>, razem z prefiksem <code>fas fa-</code>.",
                 "type": {
                     "heading": "Dokąd prowadzi ten link",
                     "internal": {
@@ -32,6 +32,7 @@
                 "submit_button": "Zapisz",
                 "delete_button": "Usuń",
                 "delete_item_confirmation": "Czy na pewno chcesz usunąć ten element?",
+                "icon_help": "Podaj nazwę klasy dowolnej ikony <a>Font Awesome</a>, razem z prefiksem <code>fas fa-</code>.",
                 "is_internal_checkbox": "Czy to wewnętrzny link?"
             },
             "variants": {
@@ -47,6 +48,7 @@
                 "create": "Utwórz wariant"
             },
             "scroll_settings": {
+                "heading": "",
                 "toggle_label": "Przełączaj widoczność podczas przewijania",
                 "threshold_label": "Próg przewijania (px)",
                 "threshold_help": "Odległość przewinięcia od bieżącej pozycji, po której widoczność zostanie przełączona."

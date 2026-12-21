@@ -1,12 +1,22 @@
 {
     "acpl-lscache": {
         "admin": {
+            "tabs": {
+                "caching": "Caching",
+                "rules": "Rules"
+            },
+            "sections": {
+                "public_cache": "Public Cache",
+                "automatic_purging": "Automatic Purging",
+                "paths_and_qs": "Paths & Query Strings",
+                "status_codes": "Status Codes"
+            },
             "cache_enabled_label": "Enable LSCache",
             "cache_enabled_help": "Check out the <a>Information page</a> on how to test the cache. NOTE: When disabling the cache, all cached entries for this site will be purged.",
             "public_cache_ttl_label": "Default Public Cache TTL",
             "public_cache_ttl_help": "Define how long, in seconds, public pages should be cached. The default value is 604800 seconds (one week).",
             "clearing_cache_listener_label": "Purge LSCache When Flarum Cache is Cleared",
-            "clearing_cache_listener_help": "Disabling this avoids rebuilding the page cache after minor asset changes. Cached pages can load rebuilt assets from the same URLs, while a CDN such as Cloudflare may continue serving older versions from its cache. Page settings and extension data may also remain outdated. With this option disabled, purge LSCache manually after major updates or extension changes.",
+            "clearing_cache_listener_help": "Also purges LSCache when extensions are enabled or disabled. Disabling this avoids rebuilding the page cache after minor changes, but cached pages may keep outdated settings, extension data, or asset chunk manifests until purged manually.",
             "serve_stale_label": "Serve Stale Content",
             "serve_stale_help": "When cached content is purged, allow LiteSpeed to serve the previous cached version while generating a fresh copy. This reduces server load, but visitors may temporarily see outdated content. If disabled, visitors must wait for a fresh page.",
             "purge_on_discussion_update_label": "Purge URLs or cache Tags on Discussion Update",

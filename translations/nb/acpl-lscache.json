@@ -1,6 +1,16 @@
 {
     "acpl-lscache": {
         "admin": {
+            "tabs": {
+                "caching": "",
+                "rules": ""
+            },
+            "sections": {
+                "public_cache": "",
+                "automatic_purging": "",
+                "paths_and_qs": "",
+                "status_codes": ""
+            },
             "cache_enabled_label": "Aktiver LSCache",
             "cache_enabled_help": "Ta en titt på <a>Informasjonssiden</a> om hvordan du tester hurtigbufferen. MERK: Når du deaktiverer hurtigbufferen, vil alle bufrede oppføringer for dette nettstedet bli slettet.",
             "public_cache_ttl_label": "Standard offentlig hurtigbuffer TTL",

@@ -4,8 +4,10 @@
             "disabled-reaction": "当前无法戳这个表情，请刷新页面",
             "warning": "你的表情已被转换",
             "notification": "{username} 给你的帖子戳了 {reaction}",
+            "message_notification": "",
             "settings": {
-                "notify_post_reacted_label": "有人给我的帖子戳表情"
+                "notify_post_reacted_label": "有人给我的帖子戳表情",
+                "notify_message_reacted_label": ""
             },
             "reacting-own-post": "不能给自己的帖子戳表情",
             "modal": {
@@ -29,7 +31,8 @@
             "permissions": {
                 "react_posts_label": "给帖子戳表情",
                 "see_reactions_label": "查看谁给帖子戳了表情",
-                "delete_post_reactions_label": "删除帖子表情"
+                "delete_post_reactions_label": "删除帖子表情",
+                "react_messages_label": ""
             },
             "page": {
                 "cdn": {

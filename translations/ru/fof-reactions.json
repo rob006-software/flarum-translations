@@ -4,8 +4,10 @@
             "disabled-reaction": "Сейчас Вы не можете использовать реакцию, пожалуйста, обновите страницу",
             "warning": "Ваша реакция была конвертирована",
             "notification": "{username} поставил(а) {reaction} Вашему сообщению",
+            "message_notification": "",
             "settings": {
-                "notify_post_reacted_label": "Реакция на одно из моих сообщений"
+                "notify_post_reacted_label": "Реакция на одно из моих сообщений",
+                "notify_message_reacted_label": ""
             },
             "reacting-own-post": "Вы не можете реагировать на собственное сообщение",
             "modal": {
@@ -29,7 +31,8 @@
             "permissions": {
                 "react_posts_label": "Реагировать на сообщения",
                 "see_reactions_label": "Смотреть, кто реагировал на сообщения",
-                "delete_post_reactions_label": "Удалять реакции на сообщения"
+                "delete_post_reactions_label": "Удалять реакции на сообщения",
+                "react_messages_label": ""
             },
             "page": {
                 "cdn": {

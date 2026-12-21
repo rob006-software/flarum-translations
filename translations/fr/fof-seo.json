@@ -1,11 +1,6 @@
 {
     "fof-seo": {
         "admin": {
-            "common": {
-                "close": "Fermer",
-                "save_changes": "Enregistrer les modifications",
-                "learn_more": "En savoir plus"
-            },
             "permissions": {
                 "configure_seo": "Autoriser la configuration du SEO",
                 "category_label": "SEO"
@@ -14,9 +9,9 @@
                 "title": "Optimisation pour les moteurs de recherche (SEO)",
                 "tools": "Outils",
                 "health_check": "Bilan de santé",
+                "search_engines_info": "Informations sur les moteurs de recherche",
                 "seo_settings": "Paramètres SEO",
                 "sitemap_info": "Informations sur le plan du site",
-                "search_engines_info": "Informations sur les moteurs de recherche",
                 "setup_ssl": "Configurer SSL"
             },
             "dashboard": {
@@ -25,34 +20,30 @@
                     "cta": "Faites le bilan de santé !"
                 }
             },
-            "modals": {
-                "crawl_post": {
-                    "title": "Paramètres d'exploration des messages",
-                    "intro": "<b>Lisez attentivement cette boîte de dialogue.</b> Cette fonction ne s'exécutera qu'au moment de l'actualisation de la page d'une discussion. Vous pourrez toujours modifier cette option ultérieurement.",
-                    "mode_main_title": "Indexer uniquement le message principal (par défaut)",
-                    "mode_main_help": "Le moteur de recherche affichera seulement le message principal dans les résultats de recherche. Cela n'aura aucune incidence sur la vitesse de chargement lorsque vous y accéderez via les liens du forum.",
-                    "mode_all_title": "Indexer tous les messages d'une discussion (option activée)",
-                    "mode_all_help": "Les moteurs de recherche comprennent les discussions et sont même capables d'afficher certains messages pertinents sous les résultats de recherche. Lorsque l'extension « <a>meilleure réponse</a> » est installée et activée sur votre forum, elle marquera la discussion comme « résolue » dans les résultats de recherche et redirigera l'utilisateur vers ce message spécifique. Chaque réponse est également affichée avec le nombre de « J'aime » et de votes positifs, ce qui permet aux moteurs de recherche d'identifier les réponses les plus utiles, même sans l'extension « meilleure réponse ». <b>Cependant, selon les paramètres de votre serveur, cela peut alourdir le système</b>. Cela peut nuire aux performances, donc l'activation de cette fonctionnalité dépend de la vitesse de votre serveur.",
-                    "question": "Voulez-vous activer cette fonctionnalité ?",
-                    "switch_label": "Explorer tous les messages (le rafraîchissement de la page est plus lent, mais les résultats de recherche seront meilleurs)"
+            "tabs": {
+                "search": "",
+                "indexing": "",
+                "links": ""
+            },
+            "sections": {
+                "search_results": {
+                    "label": ""
                 },
-                "dofollow": {
-                    "title": "Liste des liens « do-follow »",
-                    "intro": "Saisissez les <b>noms d'hôte</b> des domaines que vous souhaitez ajouter à la liste des liens « do-follow ».",
-                    "default_note": "Le domaine que vous utilisez pour votre instance Flarum est ajouté à la liste par défaut.",
-                    "learn_more_line": "<a>En savoir plus</a> sur la liste des liens « do-follow ».",
-                    "add_placeholder": "Autoriser un domaine",
-                    "duplicate_error": "Ce domaine figure déjà dans votre liste des liens « do-follow »."
+                "social": {
+                    "label": ""
+                },
+                "structured_data": {
+                    "label": "",
+                    "description": ""
+                },
+                "links": {
+                    "label": ""
                 }
             },
+            "sitemap_settings": {
+                "profiles_noindexed": ""
+            },
             "settings": {
-                "keywords": {
-                    "heading": "Mots-clés du forum",
-                    "help": "Saisissez un ou plusieurs mots-clés qui décrivent votre forum.",
-                    "placeholder": "Ajouter quelques mots-clés",
-                    "comma_note": "Remarque : les mots-clés doivent être séparés par une virgule.",
-                    "example": "Exemple : flarum, développement web, forum, pommes, sécurité"
-                },
                 "info": {
                     "overview": "Cette page contient d'autres paramètres issus de l'espace d'administration. Il est toutefois utile d'avoir une bonne vue d'ensemble de ces paramètres. N'oubliez pas d'effectuer la vérification SEO.",
                     "maintain": "Vérifiez tous vos paramètres lors de la première configuration de cette extension. Maintenez-les à jour pour obtenir les meilleurs résultats de recherche."
@@ -68,18 +59,39 @@
                     "help_size": "Une image carrée est attendue. La taille recommandée est de 1200 × 1200 pixels. Sinon, veuillez utiliser une image en format paysage ; la taille recommandée est de 1200 × 630 pixels.",
                     "help_usage": "Cette image sera utilisée sur les réseaux sociaux lorsqu'un utilisateur partagera une page de votre site web (Facebook, X (anciennement Twitter), Reddit)."
                 },
-                "crawl": {
-                    "heading": "Paramètres d’indexation des messages de discussion",
-                    "help": "Il s'agit d'un paramètre important concernant l'exploration de vos messages de discussion dans les résultats de recherche.",
-                    "button": "Configurer les paramètres d'indexation des messages"
+                "structured_data": {
+                    "replies_label": "",
+                    "replies_help": ""
                 },
                 "indexing": {
                     "heading": "Contrôles de l'indexation",
                     "profiles_label": "Désindexer les pages de profil",
                     "profiles_help": "Lorsque cette option est activée, les pages de profil utilisateur émettent une balise meta « noindex » afin qu'elles n'apparaissent pas dans les résultats de recherche. Les liens présents sur la page sont toutefois suivis, ce qui permet aux robots d'indexation d'accéder au contenu vers lequel ils renvoient.",
+                    "tags_label": "",
                     "tags_help": "Les discussions dans les étiquettes sélectionnées (ainsi que les pages de ces étiquettes) seront exclues des résultats de recherche grâce à la balise meta « noindex ». Les liens continuent toutefois d'être suivis. La sélection d'une étiquette parente couvre également ses étiquettes enfants.",
                     "tags_button": "Sélectionnez les étiquettes",
                     "tags_none_selected": "Aucune étiquette n'est exclue de l'indexation."
+                },
+                "dofollow": {
+                    "label": "",
+                    "help": "",
+                    "forum_label": "",
+                    "domain_label": "",
+                    "add_placeholder": "",
+                    "add": "",
+                    "remove": ""
+                },
+                "keywords": {
+                    "heading": "Mots-clés du forum",
+                    "help": "Saisissez un ou plusieurs mots-clés qui décrivent votre forum.",
+                    "placeholder": "Ajouter quelques mots-clés",
+                    "comma_note": "Remarque : les mots-clés doivent être séparés par une virgule.",
+                    "example": "Exemple : flarum, développement web, forum, pommes, sécurité"
+                },
+                "crawl": {
+                    "heading": "Paramètres d’indexation des messages de discussion",
+                    "help": "Il s'agit d'un paramètre important concernant l'exploration de vos messages de discussion dans les résultats de recherche.",
+                    "button": "Configurer les paramètres d'indexation des messages"
                 },
                 "nofollow": {
                     "heading": "Liens « no-follow »",
@@ -101,6 +113,13 @@
                 "search_engines": {
                     "heading": "Soumettez votre site web aux moteurs de recherche",
                     "intro": "Il est recommandé de signaler l'existence de votre site aux moteurs de recherche. Cette page vous guidera pour y parvenir avec succès.",
+                    "sitemap_url": "",
+                    "sitemap_missing": "",
+                    "sitemap_disabled": "",
+                    "google": "",
+                    "bing": "",
+                    "yandex": "",
+                    "confirm_button": "J'ai lu",
                     "sitemap_tip": "Il est recommandé de disposer d'un plan du site avant de suivre ce guide. Si vous n'avez pas encore un plan du site, <a>cliquez ici pour en savoir plus à ce sujet</a>.",
                     "google_heading": "Ajoutez votre site web aux résultats de recherche Google",
                     "google_visit": "Si vous souhaitez ajouter votre site web aux résultats de recherche Google, rendez-vous sur {link}. Vous devrez ajouter votre site web et confirmer que vous êtes bien le propriétaire du nom de domaine associé.",
@@ -113,8 +132,74 @@
                     "yandex_visit": "Si vous souhaitez ajouter votre site web aux résultats de recherche Yandex, rendez-vous sur {link} et suivez les étapes indiquées.",
                     "yandex_sitemap": "N'oubliez pas de configurer le plan du site dans Yandex.Webmaster.",
                     "yahoo_heading": "Ajoutez votre site web aux résultats de recherche Yahoo",
-                    "yahoo_body": "Si vous souhaitez ajouter votre site web aux résultats de recherche Yahoo, veuillez finaliser votre inscription aux résultats de recherche Bing. Yahoo utilisera ces données.",
-                    "confirm_button": "J'ai lu"
+                    "yahoo_body": "Si vous souhaitez ajouter votre site web aux résultats de recherche Yahoo, veuillez finaliser votre inscription aux résultats de recherche Bing. Yahoo utilisera ces données."
+                },
+                "health": {
+                    "legend": "Pour obtenir des résultats optimaux sur les moteurs de recherche, assurez-vous que toutes les cases soient cochées en vert.",
+                    "table": {
+                        "technique": "Technique",
+                        "status": "Statut"
+                    },
+                    "status": {
+                        "warning": "Attention !",
+                        "passed": "Tout est prêt !"
+                    },
+                    "checks": {
+                        "description": {
+                            "label": "Vérifie si votre forum comporte une description",
+                            "reason_missing": "Vous n'avez pas encore rédigé la description du forum !",
+                            "reason_default": "Vous n'avez pas modifié la description du forum par défaut après l'installation !",
+                            "reason_too_short": "Votre description du forum comporte moins de 20 caractères. Veuillez la développer pour obtenir de meilleurs résultats de recherche.",
+                            "button": "Mettre à jour la description"
+                        },
+                        "ssl": {
+                            "label": "Vérifie si votre site dispose d'une connexion sécurisée (SSL/TLS)",
+                            "reason": "Votre forum n'impose pas de connexion SSL/TLS (une connexion sécurisée à votre site web). La plupart des moteurs de recherche n'indexeront pas votre site web ou lui attribueront un classement moins favorable si aucune connexion sécurisée n'est disponible.",
+                            "button": "Comment configurer SSL"
+                        },
+                        "social_media": {
+                            "label": "Configurer une image pour les réseaux sociaux",
+                            "reason": "Vous n'avez pas défini d'image pour votre forum destinée aux réseaux sociaux. Il est recommandé d'en définir une. Votre favicon sera désormais utilisé comme aperçu sur les réseaux sociaux.",
+                            "button": "Mettre à jour l'image"
+                        },
+                        "sitemap": {
+                            "label": "Vérifie si votre forum dispose d'un plan du site",
+                            "reason_missing": "",
+                            "reason_disabled": "",
+                            "button_enable": "",
+                            "reason": "Il est fortement recommandé d'installer l'extension « FriendsOfFlarum Sitemap » !",
+                            "button": "En savoir plus sur la création d'un plan du site"
+                        },
+                        "search_engines": {
+                            "label": "Enregistrez votre forum auprès des moteurs de recherche",
+                            "reason": "Vous devrez vérifier ceci pour valider.",
+                            "button": "Plus d'informations"
+                        },
+                        "review": {
+                            "label": "Vérifiez vos paramètres SEO tous les deux mois. Prochaine vérification prévue le {date}",
+                            "reason": "Il est temps de revoir vos paramètres SEO.",
+                            "button": "OK ! Je les ai passés en revue !"
+                        },
+                        "keywords": {
+                            "label": "Vérifie si votre forum comporte des mots-clés",
+                            "reason": "Vous n'avez pas encore défini de mots-clés pour le forum !",
+                            "button": "Mettre à jour les mots-clés"
+                        },
+                        "crawl": {
+                            "label": "Vérifier les paramètres d'indexation des messages de discussion",
+                            "reason": "Vous devrez revoir ce paramètre pour valider.",
+                            "button": "Revoir les paramètres de message"
+                        },
+                        "robots": {
+                            "label": "Vérifie si votre forum dispose d'un fichier robots.txt",
+                            "reason": "Votre fichier robots.txt est généré par l'extension « FriendsOfFlarum Sitemap ». Installez-la et activez-la pour mettre un fichier robots.txt à la disposition des moteurs de recherche.",
+                            "button": "En savoir plus sur la création d'un fichier robots.txt"
+                        },
+                        "meta_tags": {
+                            "label": "Vérifie si votre forum comporte des balises meta (générées par ce plugin)"
+                        }
+                    },
+                    "default_button": "Mettre à jour les paramètres"
                 },
                 "sitemap": {
                     "why_heading": "Pourquoi utiliser un plan du site ?",
@@ -142,72 +227,36 @@
                     "added_body": "Super ! Maintenant, modifiez votre fichier <b>config.php</b> et remplacez <b>« url »</b> par <b>https</b> !",
                     "no_ssl_heading": "Et si je ne souhaite pas ajouter un certificat SSL ?",
                     "no_ssl_body": "Dans ce cas, vous pouvez désinstaller cette extension, car les moteurs de recherche <b> n'indexeront pas votre forum </b> ou le classeront bien en dessous des autres sites pour des raisons de sécurité."
+                }
+            },
+            "common": {
+                "close": "Fermer",
+                "save_changes": "Enregistrer les modifications",
+                "learn_more": "En savoir plus"
+            },
+            "modals": {
+                "crawl_post": {
+                    "title": "Paramètres d'exploration des messages",
+                    "intro": "<b>Lisez attentivement cette boîte de dialogue.</b> Cette fonction ne s'exécutera qu'au moment de l'actualisation de la page d'une discussion. Vous pourrez toujours modifier cette option ultérieurement.",
+                    "mode_main_title": "Indexer uniquement le message principal (par défaut)",
+                    "mode_main_help": "Le moteur de recherche affichera seulement le message principal dans les résultats de recherche. Cela n'aura aucune incidence sur la vitesse de chargement lorsque vous y accéderez via les liens du forum.",
+                    "mode_all_title": "Indexer tous les messages d'une discussion (option activée)",
+                    "mode_all_help": "Les moteurs de recherche comprennent les discussions et sont même capables d'afficher certains messages pertinents sous les résultats de recherche. Lorsque l'extension « <a>meilleure réponse</a> » est installée et activée sur votre forum, elle marquera la discussion comme « résolue » dans les résultats de recherche et redirigera l'utilisateur vers ce message spécifique. Chaque réponse est également affichée avec le nombre de « J'aime » et de votes positifs, ce qui permet aux moteurs de recherche d'identifier les réponses les plus utiles, même sans l'extension « meilleure réponse ». <b>Cependant, selon les paramètres de votre serveur, cela peut alourdir le système</b>. Cela peut nuire aux performances, donc l'activation de cette fonctionnalité dépend de la vitesse de votre serveur.",
+                    "question": "Voulez-vous activer cette fonctionnalité ?",
+                    "switch_label": "Explorer tous les messages (le rafraîchissement de la page est plus lent, mais les résultats de recherche seront meilleurs)"
                 },
-                "health": {
-                    "legend": "Pour obtenir des résultats optimaux sur les moteurs de recherche, assurez-vous que toutes les cases soient cochées en vert.",
-                    "default_button": "Mettre à jour les paramètres",
-                    "table": {
-                        "technique": "Technique",
-                        "status": "Statut"
-                    },
-                    "status": {
-                        "warning": "Attention !",
-                        "passed": "Tout est prêt !"
-                    },
-                    "checks": {
-                        "description": {
-                            "label": "Vérifie si votre forum comporte une description",
-                            "reason_missing": "Vous n'avez pas encore rédigé la description du forum !",
-                            "reason_default": "Vous n'avez pas modifié la description du forum par défaut après l'installation !",
-                            "reason_too_short": "Votre description du forum comporte moins de 20 caractères. Veuillez la développer pour obtenir de meilleurs résultats de recherche.",
-                            "button": "Mettre à jour la description"
-                        },
-                        "keywords": {
-                            "label": "Vérifie si votre forum comporte des mots-clés",
-                            "reason": "Vous n'avez pas encore défini de mots-clés pour le forum !",
-                            "button": "Mettre à jour les mots-clés"
-                        },
-                        "ssl": {
-                            "label": "Vérifie si votre site dispose d'une connexion sécurisée (SSL/TLS)",
-                            "reason": "Votre forum n'impose pas de connexion SSL/TLS (une connexion sécurisée à votre site web). La plupart des moteurs de recherche n'indexeront pas votre site web ou lui attribueront un classement moins favorable si aucune connexion sécurisée n'est disponible.",
-                            "button": "Comment configurer SSL"
-                        },
-                        "crawl": {
-                            "label": "Vérifier les paramètres d'indexation des messages de discussion",
-                            "reason": "Vous devrez revoir ce paramètre pour valider.",
-                            "button": "Revoir les paramètres de message"
-                        },
-                        "social_media": {
-                            "label": "Configurer une image pour les réseaux sociaux",
-                            "reason": "Vous n'avez pas défini d'image pour votre forum destinée aux réseaux sociaux. Il est recommandé d'en définir une. Votre favicon sera désormais utilisé comme aperçu sur les réseaux sociaux.",
-                            "button": "Mettre à jour l'image"
-                        },
-                        "sitemap": {
-                            "label": "Vérifie si votre forum dispose d'un plan du site",
-                            "reason": "Il est fortement recommandé d'installer l'extension « FriendsOfFlarum Sitemap » !",
-                            "button": "En savoir plus sur la création d'un plan du site"
-                        },
-                        "robots": {
-                            "label": "Vérifie si votre forum dispose d'un fichier robots.txt",
-                            "reason": "Votre fichier robots.txt est généré par l'extension « FriendsOfFlarum Sitemap ». Installez-la et activez-la pour mettre un fichier robots.txt à la disposition des moteurs de recherche.",
-                            "button": "En savoir plus sur la création d'un fichier robots.txt"
-                        },
-                        "meta_tags": {
-                            "label": "Vérifie si votre forum comporte des balises meta (générées par ce plugin)"
-                        },
-                        "search_engines": {
-                            "label": "Enregistrez votre forum auprès des moteurs de recherche",
-                            "reason": "Vous devrez vérifier ceci pour valider.",
-                            "button": "Plus d'informations"
-                        },
-                        "review": {
-                            "label": "Vérifiez vos paramètres SEO tous les deux mois. Prochaine vérification prévue le {date}",
-                            "reason": "Il est temps de revoir vos paramètres SEO.",
-                            "button": "OK ! Je les ai passés en revue !"
-                        }
-                    }
+                "dofollow": {
+                    "title": "Liste des liens « do-follow »",
+                    "intro": "Saisissez les <b>noms d'hôte</b> des domaines que vous souhaitez ajouter à la liste des liens « do-follow ».",
+                    "default_note": "Le domaine que vous utilisez pour votre instance Flarum est ajouté à la liste par défaut.",
+                    "learn_more_line": "<a>En savoir plus</a> sur la liste des liens « do-follow ».",
+                    "add_placeholder": "Autoriser un domaine",
+                    "duplicate_error": "Ce domaine figure déjà dans votre liste des liens « do-follow »."
                 }
             }
+        },
+        "lib": {
+            "unknown_author": ""
         },
         "forum": {
             "profile_title": "Profil de {username}",

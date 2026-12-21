@@ -4,6 +4,7 @@
             "available_items": "Tillgängliga objekt",
             "available_items_help": "",
             "create_new_item_button": "Skapa nytt objekt",
+            "retry_loading": "",
             "edit_item": {
                 "modal_title": "Redigera objekt",
                 "help": "",
@@ -16,7 +17,6 @@
                     "external": ""
                 },
                 "icon": "Ikon",
-                "icon_help": "Ange namnet på valfri <a>FontAwesome</a>-ikonklass, inklusive prefixet <code>fas fa-</code>.",
                 "type": {
                     "heading": "",
                     "internal": {
@@ -32,6 +32,7 @@
                 "submit_button": "Spara",
                 "delete_button": "Radera",
                 "delete_item_confirmation": "Är du säker på att du vill ta bort det här objektet?",
+                "icon_help": "Ange namnet på valfri <a>FontAwesome</a>-ikonklass, inklusive prefixet <code>fas fa-</code>.",
                 "is_internal_checkbox": "Är det en intern länk?"
             },
             "variants": {
@@ -47,6 +48,7 @@
                 "create": ""
             },
             "scroll_settings": {
+                "heading": "",
                 "toggle_label": "Växla synlighet vid skrollning",
                 "threshold_label": "Tröskelvärde för skrollning (px)",
                 "threshold_help": "Avstånd att skrolla från aktuell position för att växla synlighet."

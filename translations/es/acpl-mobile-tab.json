@@ -4,6 +4,7 @@
             "available_items": "Elementos disponibles",
             "available_items_help": "Arrastre elementos de esta lista a cualquier variante para añadirlos a la barra móvil.",
             "create_new_item_button": "Crear elemento",
+            "retry_loading": "",
             "edit_item": {
                 "modal_title": "Editar elemento",
                 "help": "¿Necesita algo más que un enlace? Consulte la <a>documentación para desarrolladores</a> sobre elementos y comportamientos personalizados.",
@@ -16,7 +17,6 @@
                     "external": "La dirección completa, incluyendo <code>https://</code>."
                 },
                 "icon": "Icono",
-                "icon_help": "Ingrese el nombre de cualquier clase de icono de <a>FontAwesome</a>, incluyendo el prefijo <code>fas fa-</code>.",
                 "type": {
                     "heading": "Función de este enlace",
                     "internal": {
@@ -32,6 +32,7 @@
                 "submit_button": "Guardar",
                 "delete_button": "Eliminar",
                 "delete_item_confirmation": "¿Está seguro de que desea eliminar este elemento?",
+                "icon_help": "Ingrese el nombre de cualquier clase de icono de <a>FontAwesome</a>, incluyendo el prefijo <code>fas fa-</code>.",
                 "is_internal_checkbox": "¿Es un enlace interno?"
             },
             "variants": {
@@ -47,6 +48,7 @@
                 "create": "Crear variante"
             },
             "scroll_settings": {
+                "heading": "",
                 "toggle_label": "Alternar visibilidad al desplazarse",
                 "threshold_label": "Umbral de desplazamiento (px)",
                 "threshold_help": "Distancia de desplazamiento desde la posición actual para alternar la visibilidad."

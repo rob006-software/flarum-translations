@@ -1,11 +1,6 @@
 {
     "fof-seo": {
         "admin": {
-            "common": {
-                "close": "Sulge",
-                "save_changes": "Salvesta muudatused",
-                "learn_more": "Vaata lisa"
-            },
             "permissions": {
                 "configure_seo": "Luba SEO seadistamine",
                 "category_label": "SEO"
@@ -14,9 +9,9 @@
                 "title": "Otsingumootoritele optimiseerimine",
                 "tools": "Tööriistad",
                 "health_check": "Tervisekontroll",
+                "search_engines_info": "Otsingumootori info",
                 "seo_settings": "SEO seaded",
                 "sitemap_info": "Sisukaardi info",
-                "search_engines_info": "Otsingumootori info",
                 "setup_ssl": "Seadista SSL"
             },
             "dashboard": {
@@ -25,37 +20,32 @@
                     "cta": "Tee tervisekontroll!"
                 }
             },
-            "modals": {
-                "crawl_post": {
-                    "title": "",
-                    "intro": "",
-                    "mode_main_title": "",
-                    "mode_main_help": "",
-                    "mode_all_title": "",
-                    "mode_all_help": "",
-                    "question": "",
-                    "switch_label": ""
+            "tabs": {
+                "search": "",
+                "indexing": "",
+                "links": ""
+            },
+            "sections": {
+                "search_results": {
+                    "label": ""
                 },
-                "dofollow": {
-                    "title": "",
-                    "intro": "",
-                    "default_note": "",
-                    "learn_more_line": "",
-                    "add_placeholder": "Luba domeen",
-                    "duplicate_error": ""
+                "social": {
+                    "label": ""
+                },
+                "structured_data": {
+                    "label": "",
+                    "description": ""
+                },
+                "links": {
+                    "label": ""
                 }
             },
+            "sitemap_settings": {
+                "profiles_noindexed": ""
+            },
             "settings": {
-                "keywords": {
-                    "heading": "Foorumi märksõnad",
-                    "help": "",
-                    "placeholder": "Lisa mõned märksõnad",
-                    "comma_note": "",
-                    "example": ""
-                },
                 "info": {
-                    "overview": "",
-                    "maintain": ""
+                    "overview": ""
                 },
                 "twitter_card": {
                     "heading": "",
@@ -68,84 +58,47 @@
                     "help_size": "",
                     "help_usage": ""
                 },
-                "crawl": {
-                    "heading": "",
-                    "help": "",
-                    "button": ""
+                "structured_data": {
+                    "replies_label": "",
+                    "replies_help": ""
                 },
                 "indexing": {
                     "heading": "",
                     "profiles_label": "",
                     "profiles_help": "",
+                    "tags_label": "",
                     "tags_help": "",
                     "tags_button": "Vali sildid",
                     "tags_none_selected": ""
                 },
-                "nofollow": {
-                    "heading": "",
+                "dofollow": {
+                    "label": "",
                     "help": "",
-                    "help_dofollow": "",
-                    "button": ""
+                    "forum_label": "",
+                    "domain_label": "",
+                    "add_placeholder": "",
+                    "add": "",
+                    "remove": ""
                 },
-                "new_tab": {
-                    "heading": "",
-                    "help": ""
-                },
-                "updated": {
-                    "heading": "",
-                    "help": "",
-                    "button": ""
+                "keywords": {
+                    "heading": "Foorumi märksõnad",
+                    "placeholder": "Lisa mõned märksõnad"
                 }
             },
             "pages": {
                 "search_engines": {
                     "heading": "",
                     "intro": "",
-                    "sitemap_tip": "",
-                    "google_heading": "",
-                    "google_visit": "",
-                    "google_www": "",
-                    "google_sitemap": "",
-                    "bing_heading": "",
-                    "bing_visit": "",
-                    "bing_sitemap": "",
-                    "yandex_heading": "",
-                    "yandex_visit": "",
-                    "yandex_sitemap": "",
-                    "yahoo_heading": "",
-                    "yahoo_body": "",
+                    "sitemap_url": "",
+                    "sitemap_missing": "",
+                    "sitemap_disabled": "",
+                    "google": "",
+                    "bing": "",
+                    "yandex": "",
                     "confirm_button": "Olen seda lugenud"
-                },
-                "sitemap": {
-                    "why_heading": "Miks sa peaksid sisukaarti kasutama?",
-                    "why_body": "",
-                    "generated_note": "",
-                    "which_extension_heading": "Mis lisaprogrammi ma peaks paigaldama?",
-                    "which_extension_body": "",
-                    "which_extension_details": "",
-                    "robots_heading": "",
-                    "robots_body": "",
-                    "just_installed_heading": "",
-                    "just_installed_body": ""
-                },
-                "ssl": {
-                    "intro_heading": "",
-                    "intro_body": "",
-                    "rankings_heading": "",
-                    "rankings_body": "",
-                    "rankings_body_ssl": "",
-                    "what_heading": "",
-                    "what_body": "Enamik inimesi teab turvaliste ühenduste jaoks kasutatavat <b>https</b>-i kui SSL-i: <i>Secure Sockets Layer</i>. Ametlikult nimetatakse seda TLS-iks: <i>Transport Layer Security</i>. Seda meetodit kasutatakse turvalise ühenduse loomiseks sinu veebiserveriga, mis takistab ründajatel või teistel veebiserveritel sinu veebisaidina esinemist ning hoiab sinu külastajaid kaitstuna. Kui nii peaks juhtuma, siis SSL-ühendus katkeb ja külastajate brauserid hoiatavad kasutajat, et ühendus ei ole usaldusväärne.",
-                    "how_heading": "Kuidas lisada SSL-i oma veebisaidile?",
-                    "how_body": "Veebimajutust kasutavate inimeste jaoks on kõige tavalisem viis siseneda veebimajutuse juhtpaneelile, avada oma veebisaidi majutuse seaded ja klõpsata valikul SSL. Saad järgida juhiseid, et lisada oma veebisaidile SSL. Enamik veebimajutuse pakkujaid toetab tänapäeval populaarset sertifikaadiväljastajat {link}.",
-                    "added_heading": "OK, lisasin SSL-i!",
-                    "added_body": "",
-                    "no_ssl_heading": "",
-                    "no_ssl_body": ""
                 },
                 "health": {
                     "legend": "",
-                    "default_button": "Uuenda seadeid",
                     "table": {
                         "technique": "Tehnika",
                         "status": "Staatus"
@@ -162,20 +115,10 @@
                             "reason_too_short": "",
                             "button": "Uuenda kirjeldust"
                         },
-                        "keywords": {
-                            "label": "",
-                            "reason": "",
-                            "button": ""
-                        },
                         "ssl": {
                             "label": "",
                             "reason": "",
                             "button": "Kuidas SSL-i seadistada"
-                        },
-                        "crawl": {
-                            "label": "",
-                            "reason": "",
-                            "button": "Vaata üle postituse seaded"
                         },
                         "social_media": {
                             "label": "",
@@ -184,16 +127,9 @@
                         },
                         "sitemap": {
                             "label": "",
-                            "reason": "",
-                            "button": ""
-                        },
-                        "robots": {
-                            "label": "",
-                            "reason": "",
-                            "button": ""
-                        },
-                        "meta_tags": {
-                            "label": ""
+                            "reason_missing": "",
+                            "reason_disabled": "",
+                            "button_enable": ""
                         },
                         "search_engines": {
                             "label": "",
@@ -204,10 +140,37 @@
                             "label": "",
                             "reason": "",
                             "button": ""
+                        },
+                        "crawl": {
+                            "button": "Vaata üle postituse seaded"
                         }
-                    }
+                    },
+                    "default_button": "Uuenda seadeid"
+                },
+                "sitemap": {
+                    "why_heading": "Miks sa peaksid sisukaarti kasutama?",
+                    "which_extension_heading": "Mis lisaprogrammi ma peaks paigaldama?"
+                },
+                "ssl": {
+                    "what_body": "Enamik inimesi teab turvaliste ühenduste jaoks kasutatavat <b>https</b>-i kui SSL-i: <i>Secure Sockets Layer</i>. Ametlikult nimetatakse seda TLS-iks: <i>Transport Layer Security</i>. Seda meetodit kasutatakse turvalise ühenduse loomiseks sinu veebiserveriga, mis takistab ründajatel või teistel veebiserveritel sinu veebisaidina esinemist ning hoiab sinu külastajaid kaitstuna. Kui nii peaks juhtuma, siis SSL-ühendus katkeb ja külastajate brauserid hoiatavad kasutajat, et ühendus ei ole usaldusväärne.",
+                    "how_heading": "Kuidas lisada SSL-i oma veebisaidile?",
+                    "how_body": "Veebimajutust kasutavate inimeste jaoks on kõige tavalisem viis siseneda veebimajutuse juhtpaneelile, avada oma veebisaidi majutuse seaded ja klõpsata valikul SSL. Saad järgida juhiseid, et lisada oma veebisaidile SSL. Enamik veebimajutuse pakkujaid toetab tänapäeval populaarset sertifikaadiväljastajat {link}.",
+                    "added_heading": "OK, lisasin SSL-i!"
+                }
+            },
+            "common": {
+                "close": "Sulge",
+                "save_changes": "Salvesta muudatused",
+                "learn_more": "Vaata lisa"
+            },
+            "modals": {
+                "dofollow": {
+                    "add_placeholder": "Luba domeen"
                 }
             }
+        },
+        "lib": {
+            "unknown_author": ""
         },
         "forum": {
             "profile_title": "{username} profiil",

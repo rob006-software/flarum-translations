@@ -1,6 +1,16 @@
 {
     "acpl-lscache": {
         "admin": {
+            "tabs": {
+                "caching": "",
+                "rules": ""
+            },
+            "sections": {
+                "public_cache": "",
+                "automatic_purging": "",
+                "paths_and_qs": "",
+                "status_codes": ""
+            },
             "cache_enabled_label": "启用 LSCache",
             "cache_enabled_help": "请查看<a>信息页面</a>，了解如何测试缓存。注意：站点的所有缓存内容均会在关闭 LSCache 时清除。",
             "public_cache_ttl_label": "默认公共缓存 TTL",

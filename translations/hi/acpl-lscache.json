@@ -1,6 +1,16 @@
 {
     "acpl-lscache": {
         "admin": {
+            "tabs": {
+                "caching": "",
+                "rules": ""
+            },
+            "sections": {
+                "public_cache": "",
+                "automatic_purging": "",
+                "paths_and_qs": "",
+                "status_codes": ""
+            },
             "cache_enabled_label": "एलएस कैश सक्षम करें",
             "cache_enabled_help": "कैश का परीक्षण कैसे करें, इसके बारे में <a>सूचना पृष्ठ</a> देखें। ध्यान दें: कैश को अक्षम करते समय, इस साइट के लिए सभी कैश्ड प्रविष्टियाँ मिटा दी जाएंगी।",
             "public_cache_ttl_label": "डिफ़ॉल्ट सार्वजनिक कैश टीटीएल",

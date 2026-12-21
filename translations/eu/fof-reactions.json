@@ -4,8 +4,10 @@
             "disabled-reaction": "Ezin duzu erreakzio hau erabili orain, mesedez freskatu orria",
             "warning": "Zure erreakzioa konbertitua izan da",
             "notification": "{username}(e)k {reaction}-rekin errakzionatu du zure postera",
+            "message_notification": "",
             "settings": {
-                "notify_post_reacted_label": "Norbaitek nire postetara erreakzionatzen duenean"
+                "notify_post_reacted_label": "Norbaitek nire postetara erreakzionatzen duenean",
+                "notify_message_reacted_label": ""
             },
             "reacting-own-post": "Ezin duzu erreakzionatu zure postetara",
             "modal": {
@@ -29,7 +31,8 @@
             "permissions": {
                 "react_posts_label": "Erreakzionatu postetara",
                 "see_reactions_label": "Ikusi nork erreakzionatu duen",
-                "delete_post_reactions_label": ""
+                "delete_post_reactions_label": "",
+                "react_messages_label": ""
             },
             "page": {
                 "cdn": {

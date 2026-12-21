@@ -4,8 +4,10 @@
             "disabled-reaction": "Anda tidak dapat memberikan reaksi saat ini, silakan refresh halaman",
             "warning": "Reaksi Anda telah dikonversi",
             "notification": "{username} bereaksi dengan {reaction} ke post Anda",
+            "message_notification": "",
             "settings": {
-                "notify_post_reacted_label": "Seseorang memberikan reaksi terhadap salah satu postingan saya"
+                "notify_post_reacted_label": "Seseorang memberikan reaksi terhadap salah satu postingan saya",
+                "notify_message_reacted_label": ""
             },
             "reacting-own-post": "Anda tidak dapat memberikan reaksi terhadap post Anda sendiri",
             "modal": {
@@ -29,7 +31,8 @@
             "permissions": {
                 "react_posts_label": "Memberikan reaksi terhadap postingan",
                 "see_reactions_label": "Melihat siapa yang memberikan reaksi pada postingan",
-                "delete_post_reactions_label": "Menghapus reaksi pada postingan"
+                "delete_post_reactions_label": "Menghapus reaksi pada postingan",
+                "react_messages_label": ""
             },
             "page": {
                 "cdn": {

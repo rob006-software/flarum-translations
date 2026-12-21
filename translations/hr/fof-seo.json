@@ -1,11 +1,6 @@
 {
     "fof-seo": {
         "admin": {
-            "common": {
-                "close": "Zatvori",
-                "save_changes": "Spremi promjene",
-                "learn_more": "Saznajte više"
-            },
             "permissions": {
                 "configure_seo": "Dopusti konfiguraciju SEO-a",
                 "category_label": "SEO"
@@ -14,9 +9,9 @@
                 "title": "Optimizacija za tražilice (SEO)",
                 "tools": "Alati",
                 "health_check": "Provjera zdravlja",
+                "search_engines_info": "Informacije o tražilicama",
                 "seo_settings": "SEO postavke",
                 "sitemap_info": "Informacije o mapi web-mjesta (Sitemap)",
-                "search_engines_info": "Informacije o tražilicama",
                 "setup_ssl": "Postavi SSL"
             },
             "dashboard": {
@@ -25,34 +20,30 @@
                     "cta": "Pokreni provjeru zdravlja!"
                 }
             },
-            "modals": {
-                "crawl_post": {
-                    "title": "Postavke indeksiranja objava",
-                    "intro": "<b>Pažljivo pročitajte ovaj prozor.</b> Ova će se funkcija izvršiti samo prilikom osvježavanja stranice s raspravom. Ovu opciju uvijek možete naknadno promijeniti.",
-                    "mode_main_title": "Indeksiraj samo prvu objavu (zadano)",
-                    "mode_main_help": "Tražilice će u rezultatima pretraživanja prikazivati samo glavnu (prvu) objavu. To neće utjecati na brzinu učitavanja kada se krećete kroz poveznice na forumu.",
-                    "mode_all_title": "Indeksiraj sve objave u raspravi (opcija omogućena)",
-                    "mode_all_help": "",
-                    "question": "Želite li omogućiti ovu značajku?",
-                    "switch_label": "Indeksiraj sve objave (sporije je pri osvježavanju stranice, ali rezultati pretraživanja će biti bolji)"
+            "tabs": {
+                "search": "",
+                "indexing": "",
+                "links": ""
+            },
+            "sections": {
+                "search_results": {
+                    "label": ""
                 },
-                "dofollow": {
-                    "title": "Do-follow popis",
-                    "intro": "Unesite <b>nazive domaćina (hostnames)</b> za domene koje želite dodati na do-follow popis.",
-                    "default_note": "Domena koju koristite za svoju Flarum instalaciju dodana je na popis po zadanom.",
-                    "learn_more_line": "<a>Saznajte više</a> o do-follow popisu.",
-                    "add_placeholder": "Dopusti domenu",
-                    "duplicate_error": "Ova domena se već nalazi na vašem do-follow popisu."
+                "social": {
+                    "label": ""
+                },
+                "structured_data": {
+                    "label": "",
+                    "description": ""
+                },
+                "links": {
+                    "label": ""
                 }
             },
+            "sitemap_settings": {
+                "profiles_noindexed": ""
+            },
             "settings": {
-                "keywords": {
-                    "heading": "Ključne riječi foruma",
-                    "help": "Unesite jednu ili više ključnih riječi koje opisuju vaš forum.",
-                    "placeholder": "Dodajte nekoliko ključnih riječi",
-                    "comma_note": "Napomena: Ključne riječi odvojite zarezom.",
-                    "example": "Primjer: flarum, web development, forum, jabuke, sigurnost"
-                },
                 "info": {
                     "overview": "Ova stranica sadrži i neke druge postavke iz administratorskog dijela. Korisno je imati dobar pregled nad njima. Ne zaboravite pokrenuti SEO provjeru.",
                     "maintain": "Provjerite sve postavke kada prvi put postavljate ovo proširenje. Održavajte ih kako biste postigli najbolje rezultate na tražilicama."
@@ -68,22 +59,42 @@
                     "help_size": "Očekuje se kvadratna slika. Preporučena veličina je 1200x1200 piksela. U suprotnom koristite vodoravnu (landscape) sliku, gdje je preporučena veličina 1200x630.",
                     "help_usage": "Ovu će sliku koristiti društvene mreže kada korisnik podijeli stranicu s vašeg web-mjesta (Facebook, X (bivši Twitter), Reddit)."
                 },
-                "crawl": {
-                    "heading": "Postavke indeksiranja objava u raspravama",
-                    "help": "Ovo je važna postavka za indeksiranje vaših objava u rezultatima pretraživanja.",
-                    "button": "Postavi indeksiranje objava"
+                "structured_data": {
+                    "replies_label": "",
+                    "replies_help": ""
                 },
                 "indexing": {
                     "heading": "Kontrola indeksiranja",
                     "profiles_label": "Deindeksiraj stranice profila",
                     "profiles_help": "Kada je omogućeno, stranice korisničkih profila generirat će 'noindex' meta oznaku kako se ne bi pojavljivale u rezultatima pretraživanja. Poveznice na stranici će se i dalje pratiti, pa roboti mogu doći do sadržaja na koji one vode.",
+                    "tags_label": "",
                     "tags_help": "Rasprave u odabranim oznakama (kao i same stranice tih oznaka) bit će izuzete iz rezultata pretraživanja pomoću 'noindex' meta oznake. Poveznice se i dalje prate. Odabir nadređene oznake obuhvaća i njezine podoznake.",
                     "tags_button": "Odaberi oznake",
                     "tags_none_selected": "Nema oznaka izuzetih iz indeksiranja."
                 },
+                "dofollow": {
+                    "label": "",
+                    "help": "",
+                    "forum_label": "",
+                    "domain_label": "",
+                    "add_placeholder": "",
+                    "add": "",
+                    "remove": ""
+                },
+                "keywords": {
+                    "heading": "Ključne riječi foruma",
+                    "help": "Unesite jednu ili više ključnih riječi koje opisuju vaš forum.",
+                    "placeholder": "Dodajte nekoliko ključnih riječi",
+                    "comma_note": "Napomena: Ključne riječi odvojite zarezom.",
+                    "example": "Primjer: flarum, web development, forum, jabuke, sigurnost"
+                },
+                "crawl": {
+                    "heading": "Postavke indeksiranja objava u raspravama",
+                    "help": "Ovo je važna postavka za indeksiranje vaših objava u rezultatima pretraživanja.",
+                    "button": "Postavi indeksiranje objava"
+                },
                 "nofollow": {
                     "heading": "No-follow poveznice",
-                    "help": "",
                     "help_dofollow": "Pomoću ove postavke možete dodati domene na 'do-follow' popis. Na primjer, možete dodati <i>flarum.org</i> kako poveznice prema tom web-mjestu ne bi dobile 'nofollow' atribut.",
                     "button": "Otvori do-follow popis domena"
                 },
@@ -101,6 +112,13 @@
                 "search_engines": {
                     "heading": "Prijavite svoje web-mjesto tražilicama",
                     "intro": "Dobra je praksa obavijestiti tražilice da vaše web-mjesto postoji. Ova stranica će vas voditi kroz taj postupak.",
+                    "sitemap_url": "",
+                    "sitemap_missing": "",
+                    "sitemap_disabled": "",
+                    "google": "",
+                    "bing": "",
+                    "yandex": "",
+                    "confirm_button": "Pročitao/la sam ovo",
                     "sitemap_tip": "Preporučuje se imati spremnu mapu web-mjesta (sitemap) prije završetka ovog vodiča. Ako je još nemate, <a>kliknite ovdje kako biste saznali više o tome</a>.",
                     "google_heading": "Dodajte svoje web-mjesto u Google rezultate pretraživanja",
                     "google_visit": "Ako želite dodati svoje web-mjesto u Google rezultate pretraživanja, posjetite {link}. Morat ćete dodati svoje web-mjesto i potvrditi da ste vlasnik povezane domene.",
@@ -113,8 +131,74 @@
                     "yandex_visit": "Ako želite dodati svoje web-mjesto u Yandex rezultate pretraživanja, posjetite {link} i slijedite navedene korake.",
                     "yandex_sitemap": "Ne zaboravite konfigurirati mapu web-mjesta unutar alata Yandex.Webmaster.",
                     "yahoo_heading": "Dodajte svoje web-mjesto u Yahoo rezultate pretraživanja",
-                    "yahoo_body": "Ako želite dodati svoje web-mjesto u Yahoo rezultate pretraživanja, dovršite registraciju za Bing rezultate pretraživanja. Yahoo koristi te iste podatke.",
-                    "confirm_button": "Pročitao/la sam ovo"
+                    "yahoo_body": "Ako želite dodati svoje web-mjesto u Yahoo rezultate pretraživanja, dovršite registraciju za Bing rezultate pretraživanja. Yahoo koristi te iste podatke."
+                },
+                "health": {
+                    "legend": "Za optimalne rezultate na tražilicama, pobrinite se da sve provjere budu zelene.",
+                    "table": {
+                        "technique": "Tehnika",
+                        "status": "Status"
+                    },
+                    "status": {
+                        "warning": "Upozorenje!",
+                        "passed": "Sve je spremno!"
+                    },
+                    "checks": {
+                        "description": {
+                            "label": "Provjerava ima li vaš forum opis",
+                            "reason_missing": "Još niste postavili opis foruma!",
+                            "reason_default": "Niste promijenili zadani opis foruma nakon instalacije!",
+                            "reason_too_short": "Opis vašeg foruma ima manje od 20 znakova. Proširite ga radi boljih rezultata na tražilicama.",
+                            "button": "Ažuriraj opis"
+                        },
+                        "ssl": {
+                            "label": "Provjerava ima li vaša stranica dostupnu sigurnu vezu (SSL/TLS)",
+                            "reason": "Vaš forum ne prisiljava SSL/TLS vezu (sigurnu vezu s vašim web-mjestom). Većina tražilica neće indeksirati vašu stranicu ili će vam smanjiti poziciju ako nemate dostupnu sigurnu vezu.",
+                            "button": "Kako postaviti SSL"
+                        },
+                        "social_media": {
+                            "label": "Postavite sliku za društvene mreže",
+                            "reason": "Niste postavili sliku za društvene mreže za svoj forum. Preporučuje se da je postavite. Vaša ikona (favicon) trenutačno se koristi kao pregled na društvenim mrežama.",
+                            "button": "Ažuriraj sliku"
+                        },
+                        "sitemap": {
+                            "label": "Provjerava ima li vaš forum dostupnu mapu web-mjesta (sitemap)",
+                            "reason_missing": "",
+                            "reason_disabled": "",
+                            "button_enable": "",
+                            "reason": "Preporučuje se instalacija proširenja FriendsOfFlarum Sitemap!",
+                            "button": "Pročitajte više o dodavanju mape web-mjesta"
+                        },
+                        "search_engines": {
+                            "label": "Registrirajte svoj forum na tražilicama",
+                            "reason": "Morat ćete ovo pregledati kako biste prošli provjeru.",
+                            "button": "Više informacija"
+                        },
+                        "review": {
+                            "label": "Pregledajte svoje SEO postavke svaka dva mjeseca. Sljedeći pregled potreban je dana {date}",
+                            "reason": "Vrijeme je za ponovni pregled vaših SEO postavki.",
+                            "button": "U redu! Pregledao/la sam ih!"
+                        },
+                        "keywords": {
+                            "label": "Provjerava jesu li postavljene ključne riječi foruma",
+                            "reason": "Još niste postavili ključne riječi foruma!",
+                            "button": "Ažuriraj ključne riječi"
+                        },
+                        "crawl": {
+                            "label": "Pregledajte postavke indeksiranja objava u raspravama",
+                            "reason": "Morat ćete pregledati ovu postavku kako biste prošli provjeru.",
+                            "button": "Pregledaj postavke objava"
+                        },
+                        "robots": {
+                            "label": "Provjerava ima li vaš forum dostupnu robots.txt datoteku",
+                            "reason": "Vašu robots.txt datoteku osigurava proširenje FriendsOfFlarum Sitemap. Instalirajte ga i omogućite kako bi robots.txt datoteka bila dostupna tražilicama.",
+                            "button": "Pročitajte više o dodavanju robots.txt datoteke"
+                        },
+                        "meta_tags": {
+                            "label": "Provjerava ima li vaš forum dostupne meta oznake (koje generira ovaj dodatak)"
+                        }
+                    },
+                    "default_button": "Ažuriraj postavku"
                 },
                 "sitemap": {
                     "why_heading": "Zašto biste trebali koristiti mapu web-mjesta (sitemap)?",
@@ -139,75 +223,37 @@
                     "how_heading": "Kako dodati SSL na svoje web-mjesto?",
                     "how_body": "Za korisnike koji koriste web-hosting, najčešći način je ulazak u upravljačku ploču hostinga, odlazak na postavke hostinga za vaše web-mjesto i odabir opcije SSL. Možete slijediti korake za dodavanje SSL-a. Većina hosting tvrtki danas podržava popularnog izdavatelja certifikata {link}.",
                     "added_heading": "U redu, dodao/la sam SSL!",
-                    "added_body": "",
                     "no_ssl_heading": "Što ako ne želim dodati SSL?",
                     "no_ssl_body": "U tom slučaju možete ukloniti ovo proširenje jer tražilice <b>neće indeksirati vaš forum</b> ili će ga zbog sigurnosnih razloga smjestiti daleko ispod drugih stranica."
+                }
+            },
+            "common": {
+                "close": "Zatvori",
+                "save_changes": "Spremi promjene",
+                "learn_more": "Saznajte više"
+            },
+            "modals": {
+                "crawl_post": {
+                    "title": "Postavke indeksiranja objava",
+                    "intro": "<b>Pažljivo pročitajte ovaj prozor.</b> Ova će se funkcija izvršiti samo prilikom osvježavanja stranice s raspravom. Ovu opciju uvijek možete naknadno promijeniti.",
+                    "mode_main_title": "Indeksiraj samo prvu objavu (zadano)",
+                    "mode_main_help": "Tražilice će u rezultatima pretraživanja prikazivati samo glavnu (prvu) objavu. To neće utjecati na brzinu učitavanja kada se krećete kroz poveznice na forumu.",
+                    "mode_all_title": "Indeksiraj sve objave u raspravi (opcija omogućena)",
+                    "question": "Želite li omogućiti ovu značajku?",
+                    "switch_label": "Indeksiraj sve objave (sporije je pri osvježavanju stranice, ali rezultati pretraživanja će biti bolji)"
                 },
-                "health": {
-                    "legend": "Za optimalne rezultate na tražilicama, pobrinite se da sve provjere budu zelene.",
-                    "default_button": "Ažuriraj postavku",
-                    "table": {
-                        "technique": "Tehnika",
-                        "status": "Status"
-                    },
-                    "status": {
-                        "warning": "Upozorenje!",
-                        "passed": "Sve je spremno!"
-                    },
-                    "checks": {
-                        "description": {
-                            "label": "Provjerava ima li vaš forum opis",
-                            "reason_missing": "Još niste postavili opis foruma!",
-                            "reason_default": "Niste promijenili zadani opis foruma nakon instalacije!",
-                            "reason_too_short": "Opis vašeg foruma ima manje od 20 znakova. Proširite ga radi boljih rezultata na tražilicama.",
-                            "button": "Ažuriraj opis"
-                        },
-                        "keywords": {
-                            "label": "Provjerava jesu li postavljene ključne riječi foruma",
-                            "reason": "Još niste postavili ključne riječi foruma!",
-                            "button": "Ažuriraj ključne riječi"
-                        },
-                        "ssl": {
-                            "label": "Provjerava ima li vaša stranica dostupnu sigurnu vezu (SSL/TLS)",
-                            "reason": "Vaš forum ne prisiljava SSL/TLS vezu (sigurnu vezu s vašim web-mjestom). Većina tražilica neće indeksirati vašu stranicu ili će vam smanjiti poziciju ako nemate dostupnu sigurnu vezu.",
-                            "button": "Kako postaviti SSL"
-                        },
-                        "crawl": {
-                            "label": "Pregledajte postavke indeksiranja objava u raspravama",
-                            "reason": "Morat ćete pregledati ovu postavku kako biste prošli provjeru.",
-                            "button": "Pregledaj postavke objava"
-                        },
-                        "social_media": {
-                            "label": "Postavite sliku za društvene mreže",
-                            "reason": "Niste postavili sliku za društvene mreže za svoj forum. Preporučuje se da je postavite. Vaša ikona (favicon) trenutačno se koristi kao pregled na društvenim mrežama.",
-                            "button": "Ažuriraj sliku"
-                        },
-                        "sitemap": {
-                            "label": "Provjerava ima li vaš forum dostupnu mapu web-mjesta (sitemap)",
-                            "reason": "Preporučuje se instalacija proširenja FriendsOfFlarum Sitemap!",
-                            "button": "Pročitajte više o dodavanju mape web-mjesta"
-                        },
-                        "robots": {
-                            "label": "Provjerava ima li vaš forum dostupnu robots.txt datoteku",
-                            "reason": "Vašu robots.txt datoteku osigurava proširenje FriendsOfFlarum Sitemap. Instalirajte ga i omogućite kako bi robots.txt datoteka bila dostupna tražilicama.",
-                            "button": "Pročitajte više o dodavanju robots.txt datoteke"
-                        },
-                        "meta_tags": {
-                            "label": "Provjerava ima li vaš forum dostupne meta oznake (koje generira ovaj dodatak)"
-                        },
-                        "search_engines": {
-                            "label": "Registrirajte svoj forum na tražilicama",
-                            "reason": "Morat ćete ovo pregledati kako biste prošli provjeru.",
-                            "button": "Više informacija"
-                        },
-                        "review": {
-                            "label": "Pregledajte svoje SEO postavke svaka dva mjeseca. Sljedeći pregled potreban je dana {date}",
-                            "reason": "Vrijeme je za ponovni pregled vaših SEO postavki.",
-                            "button": "U redu! Pregledao/la sam ih!"
-                        }
-                    }
+                "dofollow": {
+                    "title": "Do-follow popis",
+                    "intro": "Unesite <b>nazive domaćina (hostnames)</b> za domene koje želite dodati na do-follow popis.",
+                    "default_note": "Domena koju koristite za svoju Flarum instalaciju dodana je na popis po zadanom.",
+                    "learn_more_line": "<a>Saznajte više</a> o do-follow popisu.",
+                    "add_placeholder": "Dopusti domenu",
+                    "duplicate_error": "Ova domena se već nalazi na vašem do-follow popisu."
                 }
             }
+        },
+        "lib": {
+            "unknown_author": ""
         },
         "forum": {
             "profile_title": "Profil korisnika {username}",

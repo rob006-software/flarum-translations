@@ -4,8 +4,10 @@
             "disabled-reaction": "Ви не можете використовувати цю реакцію зараз, будь ласка, оновіть сторінку",
             "warning": "Вашу реакцію було конвертовано",
             "notification": "Користувач {username} відреагували {reaction} на ваш допис",
+            "message_notification": "",
             "settings": {
-                "notify_post_reacted_label": "Хтось відреагував на один з моїх дописів"
+                "notify_post_reacted_label": "Хтось відреагував на один з моїх дописів",
+                "notify_message_reacted_label": ""
             },
             "reacting-own-post": "Ви не можете реагувати на власний допис",
             "modal": {
@@ -29,7 +31,8 @@
             "permissions": {
                 "react_posts_label": "Реагувати на дописи",
                 "see_reactions_label": "Подивіться, хто відреагував на дописи",
-                "delete_post_reactions_label": "Видалення реакцій для дописів"
+                "delete_post_reactions_label": "Видалення реакцій для дописів",
+                "react_messages_label": ""
             },
             "page": {
                 "cdn": {

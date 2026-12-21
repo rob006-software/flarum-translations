@@ -1,6 +1,16 @@
 {
     "acpl-lscache": {
         "admin": {
+            "tabs": {
+                "caching": "",
+                "rules": ""
+            },
+            "sections": {
+                "public_cache": "",
+                "automatic_purging": "",
+                "paths_and_qs": "",
+                "status_codes": ""
+            },
             "cache_enabled_label": "啟用 LSCache",
             "cache_enabled_help": "查看有關如何測試緩存的<a>資訊頁面</a>。 注意：禁用緩存時，該網站的所有緩存條目都將被清除。",
             "public_cache_ttl_label": "預設公共緩存TTL",

@@ -4,6 +4,7 @@
             "available_items": "可用导航项",
             "available_items_help": "将导航项从此列表拖到任意方案中，即可添加到底部导航栏。",
             "create_new_item_button": "创建新导航项",
+            "retry_loading": "",
             "edit_item": {
                 "modal_title": "编辑导航项",
                 "help": "需要链接以外的功能？有关自定义导航项和行为，请参阅<a>开发者文档</a>。",
@@ -16,7 +17,6 @@
                     "external": "填写完整地址，包括 <code>https://</code>。"
                 },
                 "icon": "图标",
-                "icon_help": "输入任意 <a>FontAwesome</a> 图标类名，包括 <code>fas fa-</code> 前缀。",
                 "type": {
                     "heading": "链接用途",
                     "internal": {
@@ -32,6 +32,7 @@
                 "submit_button": "保存",
                 "delete_button": "删除",
                 "delete_item_confirmation": "确定要删除此导航项吗？",
+                "icon_help": "输入任意 <a>FontAwesome</a> 图标类名，包括 <code>fas fa-</code> 前缀。",
                 "is_internal_checkbox": "内部链接"
             },
             "variants": {
@@ -47,6 +48,7 @@
                 "create": "创建方案"
             },
             "scroll_settings": {
+                "heading": "",
                 "toggle_label": "滚动时自动隐藏底部导航栏",
                 "threshold_label": "触发滚动距离（px）",
                 "threshold_help": "向上或向下滚动达到此距离后，显示或隐藏底部导航栏。"

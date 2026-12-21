@@ -4,8 +4,10 @@
             "disabled-reaction": "در حال حاضر نمی‌توانید از این واکنش استفاده کنید، لطفاً صفحه را مجدداً بارگذاری کنید",
             "warning": "واکنش شما تبدیل شد",
             "notification": "{username} به پست شما واکنش {reaction} نشان داد",
+            "message_notification": "",
             "settings": {
-                "notify_post_reacted_label": "کسی به یکی از ارسالی های من واکنش نشان داد"
+                "notify_post_reacted_label": "کسی به یکی از ارسالی های من واکنش نشان داد",
+                "notify_message_reacted_label": ""
             },
             "reacting-own-post": "شما نمی‌توانید به ارسالی خودتان واکنش نشان دهید",
             "modal": {
@@ -29,7 +31,8 @@
             "permissions": {
                 "react_posts_label": "واکنش نشان دادن به ارسالی",
                 "see_reactions_label": "ببیند چه کسی روی ارسالی‌ها واکنش نشان داده",
-                "delete_post_reactions_label": "واکنش‌های ارسالی‌ها را پاک کند"
+                "delete_post_reactions_label": "واکنش‌های ارسالی‌ها را پاک کند",
+                "react_messages_label": ""
             },
             "page": {
                 "cdn": {

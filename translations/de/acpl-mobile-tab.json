@@ -4,6 +4,7 @@
             "available_items": "Verfügbare Elemente",
             "available_items_help": "Ziehe Elemente aus dieser Liste in eine beliebige Variante, um sie der Registerkarte „Mobil“ hinzuzufügen.",
             "create_new_item_button": "Element erstellen",
+            "retry_loading": "",
             "edit_item": {
                 "modal_title": "Element bearbeiten",
                 "help": "Du benötigest mehr als nur einen Link? Informationen zu benutzerdefinierten Elementen und Verhaltensweisen findest du in der <a>Entwicklerdokumentation</a>.",
@@ -16,7 +17,6 @@
                     "external": "Die vollständige Adresse, inklusive <code>https://</code>."
                 },
                 "icon": "Symbol",
-                "icon_help": "Gib den Namen einer beliebigen <a>FontAwesome</a>-Symbolklasse ein, einschließlich des Präfixes <code>fas fa-</code>.",
                 "type": {
                     "heading": "Was dieser Link bewirkt",
                     "internal": {
@@ -32,6 +32,7 @@
                 "submit_button": "Speichern",
                 "delete_button": "Löschen",
                 "delete_item_confirmation": "Möchtest du diesen Artikel wirklich löschen?",
+                "icon_help": "Gib den Namen einer beliebigen <a>FontAwesome</a>-Symbolklasse ein, einschließlich des Präfixes <code>fas fa-</code>.",
                 "is_internal_checkbox": "Ist das ein interner Link?"
             },
             "variants": {
@@ -47,6 +48,7 @@
                 "create": "Variante erstellen"
             },
             "scroll_settings": {
+                "heading": "",
                 "toggle_label": "Sichtbarkeit beim Scrollen umschalten",
                 "threshold_label": "Bildlaufschwelle (px)",
                 "threshold_help": "Entfernung, die von der aktuellen Position aus gescrollt werden muss, um die Sichtbarkeit umzuschalten."

@@ -1,11 +1,6 @@
 {
     "fof-seo": {
         "admin": {
-            "common": {
-                "close": "关闭",
-                "save_changes": "保存更改",
-                "learn_more": "了解更多"
-            },
             "permissions": {
                 "configure_seo": "配置 SEO",
                 "category_label": "SEO"
@@ -14,9 +9,9 @@
                 "title": "搜索引擎优化",
                 "tools": "工具",
                 "health_check": "SEO 检查",
+                "search_engines_info": "搜索引擎",
                 "seo_settings": "SEO 设置",
                 "sitemap_info": "站点地图",
-                "search_engines_info": "搜索引擎",
                 "setup_ssl": "配置 SSL"
             },
             "dashboard": {
@@ -25,34 +20,30 @@
                     "cta": "开始检查"
                 }
             },
-            "modals": {
-                "crawl_post": {
-                    "title": "帖子抓取设置",
-                    "intro": "<b>请仔细阅读此说明。</b>此功能只会在刷新讨论页面时执行，你可以随时回来修改此设置。",
-                    "mode_main_title": "仅索引首帖（默认）",
-                    "mode_main_help": "搜索引擎只会在搜索结果中展示讨论首帖。从论坛内的链接打开讨论时，不会影响页面加载速度。",
-                    "mode_all_title": "索引讨论中的所有帖子",
-                    "mode_all_help": "搜索引擎可以更完整地理解讨论内容，并可能在搜索结果下方展示相关帖子。如果论坛安装并启用了「<a>最佳回复</a>」扩展，还可以在搜索结果中将讨论标记为「已解决」，并将用户直接引导至对应帖子。每条回复还会附带点赞数和赞同票数，让搜索引擎即使没有「最佳回复」扩展，也能识别更有帮助的内容。<b>不过，根据服务器配置，此功能可能会带来更高的负载。</b>请根据服务器性能决定是否启用。",
-                    "question": "是否启用此功能？",
-                    "switch_label": "抓取所有帖子（刷新页面时速度会稍慢，但搜索结果会更丰富）"
+            "tabs": {
+                "search": "",
+                "indexing": "",
+                "links": ""
+            },
+            "sections": {
+                "search_results": {
+                    "label": ""
                 },
-                "dofollow": {
-                    "title": "Dofollow 域名列表",
-                    "intro": "输入要加入 Dofollow 列表的域名<b>主机名</b>。",
-                    "default_note": "当前 Flarum 站点使用的域名默认已加入此列表。",
-                    "learn_more_line": "<a>了解更多</a>关于 Dofollow 列表的信息。",
-                    "add_placeholder": "添加允许域名",
-                    "duplicate_error": "此域名已在 Dofollow 列表中。"
+                "social": {
+                    "label": ""
+                },
+                "structured_data": {
+                    "label": "",
+                    "description": ""
+                },
+                "links": {
+                    "label": ""
                 }
             },
+            "sitemap_settings": {
+                "profiles_noindexed": ""
+            },
             "settings": {
-                "keywords": {
-                    "heading": "论坛关键词",
-                    "help": "添加一个或多个用于描述论坛的关键词。",
-                    "placeholder": "添加一些关键词",
-                    "comma_note": "注意：请使用英文逗号分隔关键词。",
-                    "example": "例如：flarum,Web开发,论坛,苹果,安全"
-                },
                 "info": {
                     "overview": "此页面汇总了管理后台其他位置的一些 SEO 相关设置，方便统一检查。别忘了进行 SEO 检查。",
                     "maintain": "首次配置此扩展时，请检查所有相关设置，并定期维护，以获得更好的搜索结果。"
@@ -68,18 +59,39 @@
                     "help_size": "建议使用正方形图片，推荐尺寸为 1200×1200 像素；也可以使用横图，推荐尺寸为 1200×630 像素。",
                     "help_usage": "用户将网站页面分享到 Facebook、X（原 Twitter）、Reddit 等社交媒体时，将使用此图片作为预览图。"
                 },
-                "crawl": {
-                    "heading": "讨论帖子抓取设置",
-                    "help": "设置搜索引擎如何抓取讨论中的帖子。",
-                    "button": "配置帖子抓取"
+                "structured_data": {
+                    "replies_label": "",
+                    "replies_help": ""
                 },
                 "indexing": {
                     "heading": "索引控制",
                     "profiles_label": "禁止索引用户主页",
                     "profiles_help": "开启后，用户主页会输出「noindex」Meta 标签，使其不会出现在搜索结果中。页面中的链接仍可被继续跟踪，因此爬虫仍然可以访问这些链接指向的内容。",
+                    "tags_label": "",
                     "tags_help": "所选标签下的讨论以及这些标签自身的列表页面都会添加「noindex」Meta 标签，不再出现在搜索结果中，但其中的链接仍可被跟踪。选择主标签时，其子标签也会一并生效。",
                     "tags_button": "选择标签",
                     "tags_none_selected": "暂未选择索引排除标签。"
+                },
+                "dofollow": {
+                    "label": "",
+                    "help": "",
+                    "forum_label": "",
+                    "domain_label": "",
+                    "add_placeholder": "",
+                    "add": "",
+                    "remove": ""
+                },
+                "keywords": {
+                    "heading": "论坛关键词",
+                    "help": "添加一个或多个用于描述论坛的关键词。",
+                    "placeholder": "添加一些关键词",
+                    "comma_note": "注意：请使用英文逗号分隔关键词。",
+                    "example": "例如：flarum,Web开发,论坛,苹果,安全"
+                },
+                "crawl": {
+                    "heading": "讨论帖子抓取设置",
+                    "help": "设置搜索引擎如何抓取讨论中的帖子。",
+                    "button": "配置帖子抓取"
                 },
                 "nofollow": {
                     "heading": "外链 nofollow",
@@ -101,6 +113,13 @@
                 "search_engines": {
                     "heading": "向搜索引擎提交网站",
                     "intro": "主动向搜索引擎提交网站是个好习惯。本页将引导你完成相关设置。",
+                    "sitemap_url": "",
+                    "sitemap_missing": "",
+                    "sitemap_disabled": "",
+                    "google": "",
+                    "bing": "",
+                    "yandex": "",
+                    "confirm_button": "我已阅读",
                     "sitemap_tip": "建议先准备好站点地图再完成此向导。如果还没有站点地图，<a>点击这里了解更多</a>。",
                     "google_heading": "将网站提交至 Google",
                     "google_visit": "如需让网站出现在 Google 搜索结果中，请访问 {link}。你需要添加网站，并验证自己拥有对应域名。",
@@ -113,8 +132,74 @@
                     "yandex_visit": "如需让网站出现在 Yandex 搜索结果中，请访问 {link} 并按页面提示操作。",
                     "yandex_sitemap": "别忘了在 Yandex.Webmaster 中配置站点地图。",
                     "yahoo_heading": "将网站提交至 Yahoo",
-                    "yahoo_body": "如需让网站出现在 Yahoo 搜索结果中，只需完成 Bing 的网站提交。Yahoo 会使用 Bing 提供的数据。",
-                    "confirm_button": "我已阅读"
+                    "yahoo_body": "如需让网站出现在 Yahoo 搜索结果中，只需完成 Bing 的网站提交。Yahoo 会使用 Bing 提供的数据。"
+                },
+                "health": {
+                    "legend": "为了获得更好的搜索结果，请确保所有检查项目均已通过。",
+                    "table": {
+                        "technique": "检查项目",
+                        "status": "状态"
+                    },
+                    "status": {
+                        "warning": "警告！",
+                        "passed": "已通过！"
+                    },
+                    "checks": {
+                        "description": {
+                            "label": "检查论坛是否设置描述",
+                            "reason_missing": "尚未设置论坛描述！",
+                            "reason_default": "安装后仍在使用默认的论坛描述！",
+                            "reason_too_short": "论坛描述少于 20 个字符。建议适当补充，以获得更好的搜索结果。",
+                            "button": "更新描述"
+                        },
+                        "ssl": {
+                            "label": "检查网站是否启用安全连接（SSL/TLS）",
+                            "reason": "论坛没有强制使用 SSL/TLS 安全连接。没有安全连接时，大多数搜索引擎可能不会索引网站，或会降低网站排名。",
+                            "button": "如何配置 SSL"
+                        },
+                        "social_media": {
+                            "label": "设置社交媒体分享图",
+                            "reason": "尚未为论坛设置社交媒体分享图，建议设置一张。目前会使用网站图标作为社交媒体预览图。",
+                            "button": "更新图片"
+                        },
+                        "sitemap": {
+                            "label": "检查论坛是否提供站点地图",
+                            "reason_missing": "",
+                            "reason_disabled": "",
+                            "button_enable": "",
+                            "reason": "强烈建议安装 FriendsOfFlarum Sitemap 扩展！",
+                            "button": "了解如何添加站点地图"
+                        },
+                        "search_engines": {
+                            "label": "向搜索引擎提交论坛",
+                            "reason": "需要检查此项目后才能通过。",
+                            "button": "了解更多"
+                        },
+                        "review": {
+                            "label": "每两个月检查一次 SEO 设置。下次检查日期：{date}",
+                            "reason": "该重新检查 SEO 设置了。",
+                            "button": "好的，我已检查！"
+                        },
+                        "keywords": {
+                            "label": "检查论坛是否设置关键词",
+                            "reason": "尚未设置论坛关键词！",
+                            "button": "更新关键词"
+                        },
+                        "crawl": {
+                            "label": "检查讨论帖子抓取设置",
+                            "reason": "需要检查此设置后才能通过。",
+                            "button": "检查帖子设置"
+                        },
+                        "robots": {
+                            "label": "检查论坛是否提供 robots.txt",
+                            "reason": "robots.txt 由 FriendsOfFlarum Sitemap 扩展提供。安装并启用该扩展后，即可向搜索引擎提供 robots.txt。",
+                            "button": "了解如何添加 robots.txt"
+                        },
+                        "meta_tags": {
+                            "label": "检查论坛是否提供 Meta 标签（由此扩展生成）"
+                        }
+                    },
+                    "default_button": "更新设置"
                 },
                 "sitemap": {
                     "why_heading": "为什么需要站点地图？",
@@ -142,72 +227,36 @@
                     "added_body": "很好！接下来请修改 <b>config.php</b>，将其中的 <b>''url''</b> 改为使用 <b>https</b>。",
                     "no_ssl_heading": "如果我不想配置 SSL 呢？",
                     "no_ssl_body": "这种情况下，可以卸载此扩展。出于安全原因，搜索引擎将<b>不会索引</b>你的论坛，或会将其排名大幅降低。"
+                }
+            },
+            "common": {
+                "close": "关闭",
+                "save_changes": "保存更改",
+                "learn_more": "了解更多"
+            },
+            "modals": {
+                "crawl_post": {
+                    "title": "帖子抓取设置",
+                    "intro": "<b>请仔细阅读此说明。</b>此功能只会在刷新讨论页面时执行，你可以随时回来修改此设置。",
+                    "mode_main_title": "仅索引首帖（默认）",
+                    "mode_main_help": "搜索引擎只会在搜索结果中展示讨论首帖。从论坛内的链接打开讨论时，不会影响页面加载速度。",
+                    "mode_all_title": "索引讨论中的所有帖子",
+                    "mode_all_help": "搜索引擎可以更完整地理解讨论内容，并可能在搜索结果下方展示相关帖子。如果论坛安装并启用了「<a>最佳回复</a>」扩展，还可以在搜索结果中将讨论标记为「已解决」，并将用户直接引导至对应帖子。每条回复还会附带点赞数和赞同票数，让搜索引擎即使没有「最佳回复」扩展，也能识别更有帮助的内容。<b>不过，根据服务器配置，此功能可能会带来更高的负载。</b>请根据服务器性能决定是否启用。",
+                    "question": "是否启用此功能？",
+                    "switch_label": "抓取所有帖子（刷新页面时速度会稍慢，但搜索结果会更丰富）"
                 },
-                "health": {
-                    "legend": "为了获得更好的搜索结果，请确保所有检查项目均已通过。",
-                    "default_button": "更新设置",
-                    "table": {
-                        "technique": "检查项目",
-                        "status": "状态"
-                    },
-                    "status": {
-                        "warning": "警告！",
-                        "passed": "已通过！"
-                    },
-                    "checks": {
-                        "description": {
-                            "label": "检查论坛是否设置描述",
-                            "reason_missing": "尚未设置论坛描述！",
-                            "reason_default": "安装后仍在使用默认的论坛描述！",
-                            "reason_too_short": "论坛描述少于 20 个字符。建议适当补充，以获得更好的搜索结果。",
-                            "button": "更新描述"
-                        },
-                        "keywords": {
-                            "label": "检查论坛是否设置关键词",
-                            "reason": "尚未设置论坛关键词！",
-                            "button": "更新关键词"
-                        },
-                        "ssl": {
-                            "label": "检查网站是否启用安全连接（SSL/TLS）",
-                            "reason": "论坛没有强制使用 SSL/TLS 安全连接。没有安全连接时，大多数搜索引擎可能不会索引网站，或会降低网站排名。",
-                            "button": "如何配置 SSL"
-                        },
-                        "crawl": {
-                            "label": "检查讨论帖子抓取设置",
-                            "reason": "需要检查此设置后才能通过。",
-                            "button": "检查帖子设置"
-                        },
-                        "social_media": {
-                            "label": "设置社交媒体分享图",
-                            "reason": "尚未为论坛设置社交媒体分享图，建议设置一张。目前会使用网站图标作为社交媒体预览图。",
-                            "button": "更新图片"
-                        },
-                        "sitemap": {
-                            "label": "检查论坛是否提供站点地图",
-                            "reason": "强烈建议安装 FriendsOfFlarum Sitemap 扩展！",
-                            "button": "了解如何添加站点地图"
-                        },
-                        "robots": {
-                            "label": "检查论坛是否提供 robots.txt",
-                            "reason": "robots.txt 由 FriendsOfFlarum Sitemap 扩展提供。安装并启用该扩展后，即可向搜索引擎提供 robots.txt。",
-                            "button": "了解如何添加 robots.txt"
-                        },
-                        "meta_tags": {
-                            "label": "检查论坛是否提供 Meta 标签（由此扩展生成）"
-                        },
-                        "search_engines": {
-                            "label": "向搜索引擎提交论坛",
-                            "reason": "需要检查此项目后才能通过。",
-                            "button": "了解更多"
-                        },
-                        "review": {
-                            "label": "每两个月检查一次 SEO 设置。下次检查日期：{date}",
-                            "reason": "该重新检查 SEO 设置了。",
-                            "button": "好的，我已检查！"
-                        }
-                    }
+                "dofollow": {
+                    "title": "Dofollow 域名列表",
+                    "intro": "输入要加入 Dofollow 列表的域名<b>主机名</b>。",
+                    "default_note": "当前 Flarum 站点使用的域名默认已加入此列表。",
+                    "learn_more_line": "<a>了解更多</a>关于 Dofollow 列表的信息。",
+                    "add_placeholder": "添加允许域名",
+                    "duplicate_error": "此域名已在 Dofollow 列表中。"
                 }
             }
+        },
+        "lib": {
+            "unknown_author": ""
         },
         "forum": {
             "profile_title": "{username} 的个人主页",

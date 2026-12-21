@@ -1,11 +1,6 @@
 {
     "fof-seo": {
         "admin": {
-            "common": {
-                "close": "Đóng",
-                "save_changes": "Lưu thay đổi",
-                "learn_more": "Tìm hiểu thêm"
-            },
             "permissions": {
                 "configure_seo": "Cho phép cấu hình SEO",
                 "category_label": "SEO"
@@ -14,9 +9,9 @@
                 "title": "Tối ưu hóa công cụ tìm kiếm",
                 "tools": "Công cụ",
                 "health_check": "Kiểm tra tình trạng",
+                "search_engines_info": "Thông tin công cụ tìm kiếm",
                 "seo_settings": "Cài đặt SEO",
                 "sitemap_info": "Thông tin sitemap",
-                "search_engines_info": "Thông tin công cụ tìm kiếm",
                 "setup_ssl": "Thiết lập SSL"
             },
             "dashboard": {
@@ -25,34 +20,30 @@
                     "cta": "Thực hiện kiểm tra tình trạng!"
                 }
             },
-            "modals": {
-                "crawl_post": {
-                    "title": "Cài đặt thu thập dữ liệu bài viết",
-                    "intro": "<b>Hãy đọc kỹ hộp thoại này.</b> Chức năng này chỉ được thực thi khi tải lại trang trên một thảo luận. Bạn luôn có thể thay đổi tùy chọn này sau.",
-                    "mode_main_title": "Chỉ lập chỉ mục bài viết chính (mặc định)",
-                    "mode_main_help": "Công cụ tìm kiếm sẽ chỉ hiển thị bài viết chính trong kết quả tìm kiếm. Điều này sẽ không ảnh hưởng đến tốc độ tải khi bạn truy cập qua các liên kết trong diễn đàn.",
-                    "mode_all_title": "Lập chỉ mục tất cả bài viết trong một thảo luận (bật cài đặt)",
-                    "mode_all_help": "Các công cụ tìm kiếm sẽ hiểu được nội dung cuộc thảo luận và thậm chí có thể hiển thị vài bài viết liên quan ngay dưới kết quả tìm kiếm. Khi bạn đã cài và bật tiện ích ''<a>best answer</a>'' trên diễn đàn, nó sẽ đánh dấu cuộc thảo luận là 'đã có lời giải' trên kết quả tìm kiếm và đưa người dùng tới đúng bài viết đó. Mỗi bài trả lời cũng được công bố kèm số lượt thích và bình chọn tăng, nên công cụ tìm kiếm nhận ra được những câu trả lời hữu ích nhất ngay cả khi không có tiện ích best answer. <b>Tuy nhiên, tùy cấu hình máy chủ của bạn, việc này có thể nặng hơn</b>. Nó có thể tốn chút hiệu năng, nên việc bật tính năng này còn tùy vào máy chủ của bạn nhanh đến đâu.",
-                    "question": "Bạn có muốn bật tính năng này không?",
-                    "switch_label": "Thu thập tất cả bài viết (chậm hơn khi tải lại trang, nhưng kết quả tìm kiếm sẽ tốt hơn)"
+            "tabs": {
+                "search": "",
+                "indexing": "",
+                "links": ""
+            },
+            "sections": {
+                "search_results": {
+                    "label": ""
                 },
-                "dofollow": {
-                    "title": "Danh sách do-follow",
-                    "intro": "Nhập <b>tên máy chủ (hostname)</b> của các tên miền bạn muốn thêm vào danh sách do-follow.",
-                    "default_note": "Tên miền bạn dùng cho trang Flarum của mình được thêm vào danh sách theo mặc định.",
-                    "learn_more_line": "<a>Tìm hiểu thêm</a> về danh sách do-follow.",
-                    "add_placeholder": "Cho phép một tên miền",
-                    "duplicate_error": "Tên miền này đã có trong danh sách do-follow của bạn."
+                "social": {
+                    "label": ""
+                },
+                "structured_data": {
+                    "label": "",
+                    "description": ""
+                },
+                "links": {
+                    "label": ""
                 }
             },
+            "sitemap_settings": {
+                "profiles_noindexed": ""
+            },
             "settings": {
-                "keywords": {
-                    "heading": "Từ khóa diễn đàn",
-                    "help": "Nhập một hoặc nhiều từ khóa mô tả diễn đàn của bạn.",
-                    "placeholder": "Thêm một vài từ khóa",
-                    "comma_note": "Lưu ý: Phân tách các từ khóa bằng dấu phẩy.",
-                    "example": "Ví dụ: flarum, phát triển web, diễn đàn, táo, bảo mật"
-                },
                 "info": {
                     "overview": "Trang này chứa một số cài đặt khác từ các khu vực trong trang quản trị. Tuy nhiên, việc có cái nhìn tổng quan tốt về các cài đặt này là rất hữu ích. Đừng quên thực hiện kiểm tra SEO.",
                     "maintain": "Hãy kiểm tra tất cả cài đặt khi bạn thiết lập tiện ích mở rộng này lần đầu. Duy trì chúng để đạt kết quả tìm kiếm tốt nhất."
@@ -68,18 +59,39 @@
                     "help_size": "Nên dùng hình ảnh vuông. Kích thước khuyến nghị là 1200x1200 pixel. Nếu không, hãy dùng hình ảnh ngang với kích thước khuyến nghị là 1200x630.",
                     "help_usage": "Hình ảnh này sẽ được các mạng xã hội sử dụng khi người dùng chia sẻ một trang trên website của bạn (Facebook, X (trước đây là Twitter), Reddit)."
                 },
-                "crawl": {
-                    "heading": "Cài đặt thu thập dữ liệu bài viết trong thảo luận",
-                    "help": "Đây là cài đặt quan trọng về việc thu thập dữ liệu các bài viết trong thảo luận của bạn trong kết quả tìm kiếm.",
-                    "button": "Thiết lập cài đặt thu thập bài viết"
+                "structured_data": {
+                    "replies_label": "",
+                    "replies_help": ""
                 },
                 "indexing": {
                     "heading": "Kiểm soát lập chỉ mục",
                     "profiles_label": "Bỏ lập chỉ mục trang hồ sơ",
                     "profiles_help": "Khi bật, các trang hồ sơ người dùng sẽ phát ra thẻ meta 'noindex' để được giữ ngoài kết quả tìm kiếm. Các liên kết trên trang vẫn được theo dõi, vì vậy trình thu thập dữ liệu vẫn có thể truy cập nội dung mà chúng trỏ đến.",
+                    "tags_label": "",
                     "tags_help": "Các thảo luận trong những thẻ được chọn (và cả trang danh sách của chính các thẻ đó) sẽ được giữ ngoài kết quả tìm kiếm bằng thẻ meta 'noindex'. Các liên kết vẫn được theo dõi. Chọn thẻ cha cũng bao gồm các thẻ con của nó.",
                     "tags_button": "Chọn thẻ",
                     "tags_none_selected": "Không có thẻ nào bị loại khỏi việc lập chỉ mục."
+                },
+                "dofollow": {
+                    "label": "",
+                    "help": "",
+                    "forum_label": "",
+                    "domain_label": "",
+                    "add_placeholder": "",
+                    "add": "",
+                    "remove": ""
+                },
+                "keywords": {
+                    "heading": "Từ khóa diễn đàn",
+                    "help": "Nhập một hoặc nhiều từ khóa mô tả diễn đàn của bạn.",
+                    "placeholder": "Thêm một vài từ khóa",
+                    "comma_note": "Lưu ý: Phân tách các từ khóa bằng dấu phẩy.",
+                    "example": "Ví dụ: flarum, phát triển web, diễn đàn, táo, bảo mật"
+                },
+                "crawl": {
+                    "heading": "Cài đặt thu thập dữ liệu bài viết trong thảo luận",
+                    "help": "Đây là cài đặt quan trọng về việc thu thập dữ liệu các bài viết trong thảo luận của bạn trong kết quả tìm kiếm.",
+                    "button": "Thiết lập cài đặt thu thập bài viết"
                 },
                 "nofollow": {
                     "heading": "Liên kết no-follow",
@@ -101,6 +113,13 @@
                 "search_engines": {
                     "heading": "Gửi website của bạn đến các công cụ tìm kiếm",
                     "intro": "Việc cho các công cụ tìm kiếm biết trang của bạn tồn tại là một thực hành tốt. Trang này sẽ hướng dẫn bạn thực hiện việc đó thành công.",
+                    "sitemap_url": "",
+                    "sitemap_missing": "",
+                    "sitemap_disabled": "",
+                    "google": "",
+                    "bing": "",
+                    "yandex": "",
+                    "confirm_button": "Tôi đã đọc nội dung này",
                     "sitemap_tip": "Bạn nên chuẩn bị sẵn sitemap trước khi hoàn thành hướng dẫn này. Nếu chưa có sitemap, hãy <a>nhấp vào đây để đọc thêm về chúng</a>.",
                     "google_heading": "Thêm website của bạn vào kết quả tìm kiếm Google",
                     "google_visit": "Nếu muốn thêm website của bạn vào kết quả tìm kiếm Google, hãy truy cập {link}. Bạn sẽ cần thêm website và xác minh rằng bạn là chủ sở hữu của tên miền liên kết.",
@@ -113,8 +132,74 @@
                     "yandex_visit": "Nếu muốn thêm website của bạn vào kết quả tìm kiếm Yandex, hãy truy cập {link} và làm theo các bước được hướng dẫn.",
                     "yandex_sitemap": "Đừng quên cấu hình sitemap trong Yandex.Webmaster.",
                     "yahoo_heading": "Thêm website của bạn vào kết quả tìm kiếm Yahoo",
-                    "yahoo_body": "Nếu muốn thêm website của bạn vào kết quả tìm kiếm Yahoo, hãy hoàn thành việc đăng ký với Bing. Yahoo sẽ sử dụng dữ liệu đó.",
-                    "confirm_button": "Tôi đã đọc nội dung này"
+                    "yahoo_body": "Nếu muốn thêm website của bạn vào kết quả tìm kiếm Yahoo, hãy hoàn thành việc đăng ký với Bing. Yahoo sẽ sử dụng dữ liệu đó."
+                },
+                "health": {
+                    "legend": "Để có kết quả tối ưu trên công cụ tìm kiếm, hãy đảm bảo tất cả các mục kiểm tra đều xanh.",
+                    "table": {
+                        "technique": "Kỹ thuật",
+                        "status": "Trạng thái"
+                    },
+                    "status": {
+                        "warning": "Cảnh báo!",
+                        "passed": "Đã hoàn tất!"
+                    },
+                    "checks": {
+                        "description": {
+                            "label": "Kiểm tra xem diễn đàn của bạn có mô tả hay chưa",
+                            "reason_missing": "Bạn chưa thiết lập mô tả cho diễn đàn!",
+                            "reason_default": "Bạn chưa thay đổi mô tả diễn đàn mặc định sau khi cài đặt!",
+                            "reason_too_short": "Mô tả diễn đàn của bạn ngắn hơn 20 ký tự. Vui lòng mở rộng nó để có kết quả tìm kiếm tốt hơn.",
+                            "button": "Cập nhật mô tả"
+                        },
+                        "ssl": {
+                            "label": "Kiểm tra xem trang của bạn có kết nối bảo mật (SSL/TLS) hay không",
+                            "reason": "Diễn đàn của bạn không bắt buộc kết nối SSL/TLS (kết nối bảo mật đến website của bạn). Hầu hết các công cụ tìm kiếm sẽ không lập chỉ mục website hoặc hạ thấp xếp hạng nếu bạn không có kết nối bảo mật.",
+                            "button": "Cách thiết lập SSL"
+                        },
+                        "social_media": {
+                            "label": "Thiết lập hình ảnh mạng xã hội",
+                            "reason": "Bạn chưa đặt hình ảnh mạng xã hội cho diễn đàn. Bạn nên thiết lập một hình ảnh. Favicon của bạn hiện sẽ được dùng làm ảnh xem trước trên mạng xã hội.",
+                            "button": "Cập nhật hình ảnh"
+                        },
+                        "sitemap": {
+                            "label": "Kiểm tra xem diễn đàn của bạn có sitemap hay không",
+                            "reason_missing": "",
+                            "reason_disabled": "",
+                            "button_enable": "",
+                            "reason": "Rất khuyến khích bạn cài đặt tiện ích mở rộng FriendsOfFlarum Sitemap!",
+                            "button": "Đọc thêm về cách thêm sitemap"
+                        },
+                        "search_engines": {
+                            "label": "Đăng ký diễn đàn của bạn với các công cụ tìm kiếm",
+                            "reason": "Bạn cần xem lại mục này để đạt yêu cầu.",
+                            "button": "Thông tin thêm"
+                        },
+                        "review": {
+                            "label": "Xem lại cài đặt SEO của bạn hai tháng một lần. Lần xem lại tiếp theo vào {date}",
+                            "reason": "Đã đến lúc xem lại cài đặt SEO của bạn.",
+                            "button": "Ok! Tôi đã xem lại chúng!"
+                        },
+                        "keywords": {
+                            "label": "Kiểm tra xem diễn đàn của bạn đã thiết lập từ khóa hay chưa",
+                            "reason": "Bạn chưa thiết lập từ khóa cho diễn đàn!",
+                            "button": "Cập nhật từ khóa"
+                        },
+                        "crawl": {
+                            "label": "Xem lại cài đặt thu thập dữ liệu bài viết trong thảo luận",
+                            "reason": "Bạn cần xem lại cài đặt này để đạt yêu cầu.",
+                            "button": "Xem lại cài đặt bài viết"
+                        },
+                        "robots": {
+                            "label": "Kiểm tra xem diễn đàn của bạn có robots.txt hay không",
+                            "reason": "Tệp robots.txt của bạn được cung cấp bởi tiện ích mở rộng FriendsOfFlarum Sitemap. Hãy cài đặt và bật nó để cung cấp robots.txt cho các công cụ tìm kiếm.",
+                            "button": "Đọc thêm về cách thêm robots.txt"
+                        },
+                        "meta_tags": {
+                            "label": "Kiểm tra xem diễn đàn của bạn có thẻ meta hay không (do tiện ích này tạo ra)"
+                        }
+                    },
+                    "default_button": "Cập nhật cài đặt"
                 },
                 "sitemap": {
                     "why_heading": "Tại sao bạn nên dùng sitemap?",
@@ -142,72 +227,36 @@
                     "added_body": "Tuyệt vời! Giờ hãy sửa <b>config.php</b> của bạn và đổi <b>''url''</b> sang <b>https</b>!",
                     "no_ssl_heading": "Nếu tôi không muốn thêm SSL thì sao?",
                     "no_ssl_body": "Trong trường hợp đó, bạn có thể gỡ cài đặt tiện ích mở rộng này vì các công cụ tìm kiếm <b>sẽ không lập chỉ mục diễn đàn của bạn</b> hoặc xếp hạng nó thấp hơn nhiều so với các trang khác vì lý do an toàn."
+                }
+            },
+            "common": {
+                "close": "Đóng",
+                "save_changes": "Lưu thay đổi",
+                "learn_more": "Tìm hiểu thêm"
+            },
+            "modals": {
+                "crawl_post": {
+                    "title": "Cài đặt thu thập dữ liệu bài viết",
+                    "intro": "<b>Hãy đọc kỹ hộp thoại này.</b> Chức năng này chỉ được thực thi khi tải lại trang trên một thảo luận. Bạn luôn có thể thay đổi tùy chọn này sau.",
+                    "mode_main_title": "Chỉ lập chỉ mục bài viết chính (mặc định)",
+                    "mode_main_help": "Công cụ tìm kiếm sẽ chỉ hiển thị bài viết chính trong kết quả tìm kiếm. Điều này sẽ không ảnh hưởng đến tốc độ tải khi bạn truy cập qua các liên kết trong diễn đàn.",
+                    "mode_all_title": "Lập chỉ mục tất cả bài viết trong một thảo luận (bật cài đặt)",
+                    "mode_all_help": "Các công cụ tìm kiếm sẽ hiểu được nội dung cuộc thảo luận và thậm chí có thể hiển thị vài bài viết liên quan ngay dưới kết quả tìm kiếm. Khi bạn đã cài và bật tiện ích ''<a>best answer</a>'' trên diễn đàn, nó sẽ đánh dấu cuộc thảo luận là 'đã có lời giải' trên kết quả tìm kiếm và đưa người dùng tới đúng bài viết đó. Mỗi bài trả lời cũng được công bố kèm số lượt thích và bình chọn tăng, nên công cụ tìm kiếm nhận ra được những câu trả lời hữu ích nhất ngay cả khi không có tiện ích best answer. <b>Tuy nhiên, tùy cấu hình máy chủ của bạn, việc này có thể nặng hơn</b>. Nó có thể tốn chút hiệu năng, nên việc bật tính năng này còn tùy vào máy chủ của bạn nhanh đến đâu.",
+                    "question": "Bạn có muốn bật tính năng này không?",
+                    "switch_label": "Thu thập tất cả bài viết (chậm hơn khi tải lại trang, nhưng kết quả tìm kiếm sẽ tốt hơn)"
                 },
-                "health": {
-                    "legend": "Để có kết quả tối ưu trên công cụ tìm kiếm, hãy đảm bảo tất cả các mục kiểm tra đều xanh.",
-                    "default_button": "Cập nhật cài đặt",
-                    "table": {
-                        "technique": "Kỹ thuật",
-                        "status": "Trạng thái"
-                    },
-                    "status": {
-                        "warning": "Cảnh báo!",
-                        "passed": "Đã hoàn tất!"
-                    },
-                    "checks": {
-                        "description": {
-                            "label": "Kiểm tra xem diễn đàn của bạn có mô tả hay chưa",
-                            "reason_missing": "Bạn chưa thiết lập mô tả cho diễn đàn!",
-                            "reason_default": "Bạn chưa thay đổi mô tả diễn đàn mặc định sau khi cài đặt!",
-                            "reason_too_short": "Mô tả diễn đàn của bạn ngắn hơn 20 ký tự. Vui lòng mở rộng nó để có kết quả tìm kiếm tốt hơn.",
-                            "button": "Cập nhật mô tả"
-                        },
-                        "keywords": {
-                            "label": "Kiểm tra xem diễn đàn của bạn đã thiết lập từ khóa hay chưa",
-                            "reason": "Bạn chưa thiết lập từ khóa cho diễn đàn!",
-                            "button": "Cập nhật từ khóa"
-                        },
-                        "ssl": {
-                            "label": "Kiểm tra xem trang của bạn có kết nối bảo mật (SSL/TLS) hay không",
-                            "reason": "Diễn đàn của bạn không bắt buộc kết nối SSL/TLS (kết nối bảo mật đến website của bạn). Hầu hết các công cụ tìm kiếm sẽ không lập chỉ mục website hoặc hạ thấp xếp hạng nếu bạn không có kết nối bảo mật.",
-                            "button": "Cách thiết lập SSL"
-                        },
-                        "crawl": {
-                            "label": "Xem lại cài đặt thu thập dữ liệu bài viết trong thảo luận",
-                            "reason": "Bạn cần xem lại cài đặt này để đạt yêu cầu.",
-                            "button": "Xem lại cài đặt bài viết"
-                        },
-                        "social_media": {
-                            "label": "Thiết lập hình ảnh mạng xã hội",
-                            "reason": "Bạn chưa đặt hình ảnh mạng xã hội cho diễn đàn. Bạn nên thiết lập một hình ảnh. Favicon của bạn hiện sẽ được dùng làm ảnh xem trước trên mạng xã hội.",
-                            "button": "Cập nhật hình ảnh"
-                        },
-                        "sitemap": {
-                            "label": "Kiểm tra xem diễn đàn của bạn có sitemap hay không",
-                            "reason": "Rất khuyến khích bạn cài đặt tiện ích mở rộng FriendsOfFlarum Sitemap!",
-                            "button": "Đọc thêm về cách thêm sitemap"
-                        },
-                        "robots": {
-                            "label": "Kiểm tra xem diễn đàn của bạn có robots.txt hay không",
-                            "reason": "Tệp robots.txt của bạn được cung cấp bởi tiện ích mở rộng FriendsOfFlarum Sitemap. Hãy cài đặt và bật nó để cung cấp robots.txt cho các công cụ tìm kiếm.",
-                            "button": "Đọc thêm về cách thêm robots.txt"
-                        },
-                        "meta_tags": {
-                            "label": "Kiểm tra xem diễn đàn của bạn có thẻ meta hay không (do tiện ích này tạo ra)"
-                        },
-                        "search_engines": {
-                            "label": "Đăng ký diễn đàn của bạn với các công cụ tìm kiếm",
-                            "reason": "Bạn cần xem lại mục này để đạt yêu cầu.",
-                            "button": "Thông tin thêm"
-                        },
-                        "review": {
-                            "label": "Xem lại cài đặt SEO của bạn hai tháng một lần. Lần xem lại tiếp theo vào {date}",
-                            "reason": "Đã đến lúc xem lại cài đặt SEO của bạn.",
-                            "button": "Ok! Tôi đã xem lại chúng!"
-                        }
-                    }
+                "dofollow": {
+                    "title": "Danh sách do-follow",
+                    "intro": "Nhập <b>tên máy chủ (hostname)</b> của các tên miền bạn muốn thêm vào danh sách do-follow.",
+                    "default_note": "Tên miền bạn dùng cho trang Flarum của mình được thêm vào danh sách theo mặc định.",
+                    "learn_more_line": "<a>Tìm hiểu thêm</a> về danh sách do-follow.",
+                    "add_placeholder": "Cho phép một tên miền",
+                    "duplicate_error": "Tên miền này đã có trong danh sách do-follow của bạn."
                 }
             }
+        },
+        "lib": {
+            "unknown_author": ""
         },
         "forum": {
             "profile_title": "Hồ sơ của {username}",

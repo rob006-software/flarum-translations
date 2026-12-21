@@ -1,11 +1,6 @@
 {
     "fof-seo": {
         "admin": {
-            "common": {
-                "close": "Kapat",
-                "save_changes": "Değişiklikleri kaydet",
-                "learn_more": "Detaylı bilgi"
-            },
             "permissions": {
                 "configure_seo": "SEO'yu yapılandırmaya izin ver",
                 "category_label": "SEO"
@@ -14,9 +9,9 @@
                 "title": "Arama Motoru Optimizasyonu",
                 "tools": "Araçlar",
                 "health_check": "Sağlık kontrolü",
+                "search_engines_info": "Arama motoru bilgileri",
                 "seo_settings": "SEO ayarları",
                 "sitemap_info": "Site haritası bilgileri",
-                "search_engines_info": "Arama motoru bilgileri",
                 "setup_ssl": "SSL Yapılandırması"
             },
             "dashboard": {
@@ -25,34 +20,30 @@
                     "cta": "Sağlık kontrolünü yap!"
                 }
             },
-            "modals": {
-                "crawl_post": {
-                    "title": "Gönderi tarama ayarları",
-                    "intro": "<b>Bu pencereyi dikkatlice okuyun.</b> Bu işlev yalnızca bir tartışma sayfasını yenilediğinizde yürütülecektir. Bu seçeneği daha sonra dilediğiniz zaman değiştirebilirsiniz.",
-                    "mode_main_title": "Yalnızca ana gönderiyi dizine ekle (varsayılan)",
-                    "mode_main_help": "Arama motoru, arama sonuçlarında yalnızca ana gönderiyi gösterecektir. Forum bağlantıları üzerinden ona ulaştığınızda yükleme hızını etkilemez.",
-                    "mode_all_title": "Bir tartışmadaki tüm gönderileri dizine ekle (ayar etkin)",
-                    "mode_all_help": "Arama motorları tartışmaları anlayacak ve hatta arama sonuçlarının altında ilgili bazı gönderileri gösterebilecektir. Forumunuzda ''<a>Best Answers</a>'' uzantısı yüklü ve etkin olduğunda, tartışmayı arama sonuçlarında 'cevaplandı' olarak işaretleyecek ve kullanıcıyı doğrudan o gönderiye yönlendirecektir. Ayrıca her yanıt, beğeni ve olumlu oy sayılarıyla birlikte sunulur; böylece arama motorları, en iyi cevap eklentisi olmasa bile en faydalı yanıtları tespit edebilir. <b>Ancak sunucu ayarlarınıza bağlı olarak bu durum daha fazla yük getirebilir</b>. Bir miktar performans kaybına yol açabileceğinden, bu özelliği etkinleştirmek sunucunuzun hızına bağlıdır.",
-                    "question": "Bu özelliği etkinleştirmek istiyor musunuz?",
-                    "switch_label": "Tüm gönderileri tara (sayfa yenilemelerinde daha yavaştır, ancak arama sonuçları daha iyi olur)"
+            "tabs": {
+                "search": "",
+                "indexing": "",
+                "links": ""
+            },
+            "sections": {
+                "search_results": {
+                    "label": ""
                 },
-                "dofollow": {
-                    "title": "Do-follow listesi",
-                    "intro": "Do-follow listesine eklemek istediğiniz alan adlarının <b>ana bilgisayar adlarını (hostname)</b> girin.",
-                    "default_note": "Flarum kurulumunuz için kullandığınız alan adı varsayılan olarak listeye eklenir.",
-                    "learn_more_line": "Do-follow listesi hakkında <a>daha fazla bilgi edinin</a>.",
-                    "add_placeholder": "Bir alan adına izin ver",
-                    "duplicate_error": "Bu alan adı do-follow listenizde zaten mevcut."
+                "social": {
+                    "label": ""
+                },
+                "structured_data": {
+                    "label": "",
+                    "description": ""
+                },
+                "links": {
+                    "label": ""
                 }
             },
+            "sitemap_settings": {
+                "profiles_noindexed": ""
+            },
             "settings": {
-                "keywords": {
-                    "heading": "Forum anahtar kelimeleri",
-                    "help": "Forumunuzu tanımlayan bir veya daha fazla anahtar kelime girin.",
-                    "placeholder": "Birkaç anahtar kelime ekleyin",
-                    "comma_note": "Not: Anahtar kelimeleri virgülle ayırın.",
-                    "example": "Örnek: flarum, web geliştirme, forum, elma, güvenlik"
-                },
                 "info": {
                     "overview": "Bu sayfa yönetim panelinin diğer bölümlerinden bazı ayarları içerir. Yine de bu ayarlara topluca göz atmak faydalıdır. SEO kontrolünü yapmayı unutmayın.",
                     "maintain": "Bu uzantıyı ilk kurduğunuzda tüm ayarlarınızı kontrol edin. En iyi arama sonuçlarını almak için bunları güncel tutun."
@@ -68,18 +59,39 @@
                     "help_size": "Kare bir görsel bekleniyor. Önerilen boyut 1200x1200 pikseldir. Aksi takdirde yatay bir görsel kullanın, önerilen boyut 1200x630'dur.",
                     "help_usage": "Bu görsel, bir kullanıcı web sitenizdeki bir sayfayı paylaştığında sosyal medya platformları (Facebook, X (eski Twitter), Reddit) tarafından kullanılacaktır."
                 },
-                "crawl": {
-                    "heading": "Tartışma gönderisi tarama ayarları",
-                    "help": "Bu, tartışma gönderilerinizin arama sonuçlarında taranmasıyla ilgili önemli bir ayardır.",
-                    "button": "Gönderi tarama ayarlarını yapılandır"
+                "structured_data": {
+                    "replies_label": "",
+                    "replies_help": ""
                 },
                 "indexing": {
                     "heading": "Dizine ekleme kontrolleri",
                     "profiles_label": "Profil sayfalarını dizinden kaldır",
                     "profiles_help": "Etkinleştirildiğinde, kullanıcı profili sayfaları bir 'noindex' meta etiketi yayar, böylece arama sonuçlarının dışında tutulurlar. Sayfadaki bağlantılar yine de takip edilir, bu sayede tarayıcılar işaret ettikleri içeriğe erişebilir.",
+                    "tags_label": "",
                     "tags_help": "Seçilen etiketlerdeki tartışmalar (ve bu etiketlerin kendi liste sayfaları) bir 'noindex' meta etiketiyle arama sonuçlarının dışında tutulacaktır. Bağlantılar yine de takip edilir. Bir üst etiketin seçilmesi, onun alt etiketlerini de kapsar.",
                     "tags_button": "Etiketleri seç",
                     "tags_none_selected": "Dizine eklemeden hariç tutulan etiket yok."
+                },
+                "dofollow": {
+                    "label": "",
+                    "help": "",
+                    "forum_label": "",
+                    "domain_label": "",
+                    "add_placeholder": "",
+                    "add": "",
+                    "remove": ""
+                },
+                "keywords": {
+                    "heading": "Forum anahtar kelimeleri",
+                    "help": "Forumunuzu tanımlayan bir veya daha fazla anahtar kelime girin.",
+                    "placeholder": "Birkaç anahtar kelime ekleyin",
+                    "comma_note": "Not: Anahtar kelimeleri virgülle ayırın.",
+                    "example": "Örnek: flarum, web geliştirme, forum, elma, güvenlik"
+                },
+                "crawl": {
+                    "heading": "Tartışma gönderisi tarama ayarları",
+                    "help": "Bu, tartışma gönderilerinizin arama sonuçlarında taranmasıyla ilgili önemli bir ayardır.",
+                    "button": "Gönderi tarama ayarlarını yapılandır"
                 },
                 "nofollow": {
                     "heading": "No-follow bağlantıları",
@@ -101,6 +113,13 @@
                 "search_engines": {
                     "heading": "Web sitenizi Arama Motorlarına Gönderin",
                     "intro": "Sitenizin var olduğunu Arama Motorlarına bildirmek iyi bir uygulamadır. Bu sayfa bunu başarıyla yapmanızda size rehberlik edecektir.",
+                    "sitemap_url": "",
+                    "sitemap_missing": "",
+                    "sitemap_disabled": "",
+                    "google": "",
+                    "bing": "",
+                    "yandex": "",
+                    "confirm_button": "Bunu okudum",
                     "sitemap_tip": "Bu kılavuzu tamamlamadan önce bir site haritasının hazır olması önerilir. Henüz bir site haritanız yoksa, <a>onlar hakkında daha fazla bilgi edinmek için buraya tıklayın</a>.",
                     "google_heading": "Web sitenizi Google arama sonuçlarına ekleyin",
                     "google_visit": "Web sitenizi Google arama sonuçlarına eklemek istiyorsanız {link} adresini ziyaret edin. Web sitenizi eklemeniz ve ilişkili alan adının sahibi olduğunuzu doğrulamanız gerekecektir.",
@@ -113,8 +132,74 @@
                     "yandex_visit": "Web sitenizi Yandex arama sonuçlarına eklemek istiyorsanız {link} adresini ziyaret edin ve verilen adımları izleyin.",
                     "yandex_sitemap": "Yandex.Webmaster'da site haritasını yapılandırmayı unutmayın.",
                     "yahoo_heading": "Web sitenizi Yahoo arama sonuçlarına ekleyin",
-                    "yahoo_body": "Web sitenizi Yahoo arama sonuçlarına eklemek istiyorsanız Bing arama sonuçları kaydınızı tamamlayın. Yahoo bu verileri kullanacaktır.",
-                    "confirm_button": "Bunu okudum"
+                    "yahoo_body": "Web sitenizi Yahoo arama sonuçlarına eklemek istiyorsanız Bing arama sonuçları kaydınızı tamamlayın. Yahoo bu verileri kullanacaktır."
+                },
+                "health": {
+                    "legend": "En uygun arama motoru sonuçları için tüm kontrollerin yeşil olduğundan emin olun.",
+                    "table": {
+                        "technique": "Teknik",
+                        "status": "Durum"
+                    },
+                    "status": {
+                        "warning": "Uyarı!",
+                        "passed": "Her şey hazır!"
+                    },
+                    "checks": {
+                        "description": {
+                            "label": "Forumunuzun bir açıklaması olup olmadığını kontrol eder",
+                            "reason_missing": "Henüz bir forum açıklaması ayarlamadınız!",
+                            "reason_default": "Kurulumdan sonra varsayılan forum açıklamasını değiştirmediniz!",
+                            "reason_too_short": "Forum açıklamanız 20 karakterden az. Daha iyi arama sonuçları için lütfen genişletin.",
+                            "button": "Açıklamayı güncelle"
+                        },
+                        "ssl": {
+                            "label": "Sitenizde güvenli bir bağlantının (SSL/TLS) mevcut olup olmadığını kontrol eder",
+                            "reason": "Forumunuz bir SSL/TLS bağlantısını (web sitenize güvenli bir bağlantı) zorunlu kılmıyor. Çoğu arama motoru, güvenli bir bağlantı mevcut değilse web sitenizi dizine eklemez veya sıralamanızı düşürür.",
+                            "button": "SSL nasıl kurulur"
+                        },
+                        "social_media": {
+                            "label": "Sosyal medya görseli ayarlayın",
+                            "reason": "Forumunuz için bir sosyal medya görseli belirlemediniz. Bir tane ayarlamanız önerilir. Sosyal medyada önizleme olarak artık favicon'unuz kullanılacaktır.",
+                            "button": "Görseli güncelle"
+                        },
+                        "sitemap": {
+                            "label": "Forumunuzun bir site haritası olup olmadığını kontrol eder",
+                            "reason_missing": "",
+                            "reason_disabled": "",
+                            "button_enable": "",
+                            "reason": "FriendsOfFlarum Sitemap uzantısını yüklemeniz şiddetle tavsiye edilir!",
+                            "button": "Site haritası ekleme hakkında daha fazla bilgi edinin"
+                        },
+                        "search_engines": {
+                            "label": "Forumunuzu arama motorlarına kaydedin",
+                            "reason": "Bu kontrolü geçmek için bunu gözden geçirmeniz gerekecektir.",
+                            "button": "Daha fazla bilgi"
+                        },
+                        "review": {
+                            "label": "SEO ayarlarınızı her iki ayda bir gözden geçirin. Bir sonraki inceleme tarihi: {date}",
+                            "reason": "SEO ayarlarınızı yeniden gözden geçirme zamanı geldi.",
+                            "button": "Tamam! Gözden geçirdim!"
+                        },
+                        "keywords": {
+                            "label": "Forumunuzun anahtar kelimelerinin ayarlanıp ayarlanmadığını kontrol eder",
+                            "reason": "Henüz forum anahtar kelimelerini ayarlamadınız!",
+                            "button": "Anahtar kelimeleri güncelle"
+                        },
+                        "crawl": {
+                            "label": "Tartışma gönderisi tarama ayarlarını gözden geçirin",
+                            "reason": "Bu kontrolü geçmek için bu ayarı gözden geçirmeniz gerekecektir.",
+                            "button": "Gönderi ayarlarını gözden geçir"
+                        },
+                        "robots": {
+                            "label": "Forumunuzun bir robots.txt dosyası olup olmadığını kontrol eder",
+                            "reason": "Robots.txt dosyanız FriendsOfFlarum Sitemap uzantısı tarafından sağlanır. Arama motorlarının erişebileceği bir robots.txt sağlamak için uzantıyı yükleyin ve etkinleştirin.",
+                            "button": "Robots.txt ekleme hakkında daha fazla bilgi edinin"
+                        },
+                        "meta_tags": {
+                            "label": "Forumunuzda meta etiketlerin bulunup bulunmadığını kontrol eder (bu eklenti tarafından oluşturulur)"
+                        }
+                    },
+                    "default_button": "Ayarı güncelle"
                 },
                 "sitemap": {
                     "why_heading": "Neden bir site haritası kullanmalısınız?",
@@ -142,72 +227,36 @@
                     "added_body": "Harika! Şimdi <b>config.php</b> dosyanızı açın ve <b>''url''</b> ayarını <b>https</b> olarak değiştirin!",
                     "no_ssl_heading": "Ya SSL eklemek istemezsem?",
                     "no_ssl_body": "Bu durumda, arama motorları güvenlik nedeniyle <b>forumunuzu dizine eklemeyeceğinden</b> veya diğer sitelerin çok altında sıralayacağından bu uzantıyı kaldırabilirsiniz."
+                }
+            },
+            "common": {
+                "close": "Kapat",
+                "save_changes": "Değişiklikleri kaydet",
+                "learn_more": "Detaylı bilgi"
+            },
+            "modals": {
+                "crawl_post": {
+                    "title": "Gönderi tarama ayarları",
+                    "intro": "<b>Bu pencereyi dikkatlice okuyun.</b> Bu işlev yalnızca bir tartışma sayfasını yenilediğinizde yürütülecektir. Bu seçeneği daha sonra dilediğiniz zaman değiştirebilirsiniz.",
+                    "mode_main_title": "Yalnızca ana gönderiyi dizine ekle (varsayılan)",
+                    "mode_main_help": "Arama motoru, arama sonuçlarında yalnızca ana gönderiyi gösterecektir. Forum bağlantıları üzerinden ona ulaştığınızda yükleme hızını etkilemez.",
+                    "mode_all_title": "Bir tartışmadaki tüm gönderileri dizine ekle (ayar etkin)",
+                    "mode_all_help": "Arama motorları tartışmaları anlayacak ve hatta arama sonuçlarının altında ilgili bazı gönderileri gösterebilecektir. Forumunuzda ''<a>Best Answers</a>'' uzantısı yüklü ve etkin olduğunda, tartışmayı arama sonuçlarında 'cevaplandı' olarak işaretleyecek ve kullanıcıyı doğrudan o gönderiye yönlendirecektir. Ayrıca her yanıt, beğeni ve olumlu oy sayılarıyla birlikte sunulur; böylece arama motorları, en iyi cevap eklentisi olmasa bile en faydalı yanıtları tespit edebilir. <b>Ancak sunucu ayarlarınıza bağlı olarak bu durum daha fazla yük getirebilir</b>. Bir miktar performans kaybına yol açabileceğinden, bu özelliği etkinleştirmek sunucunuzun hızına bağlıdır.",
+                    "question": "Bu özelliği etkinleştirmek istiyor musunuz?",
+                    "switch_label": "Tüm gönderileri tara (sayfa yenilemelerinde daha yavaştır, ancak arama sonuçları daha iyi olur)"
                 },
-                "health": {
-                    "legend": "En uygun arama motoru sonuçları için tüm kontrollerin yeşil olduğundan emin olun.",
-                    "default_button": "Ayarı güncelle",
-                    "table": {
-                        "technique": "Teknik",
-                        "status": "Durum"
-                    },
-                    "status": {
-                        "warning": "Uyarı!",
-                        "passed": "Her şey hazır!"
-                    },
-                    "checks": {
-                        "description": {
-                            "label": "Forumunuzun bir açıklaması olup olmadığını kontrol eder",
-                            "reason_missing": "Henüz bir forum açıklaması ayarlamadınız!",
-                            "reason_default": "Kurulumdan sonra varsayılan forum açıklamasını değiştirmediniz!",
-                            "reason_too_short": "Forum açıklamanız 20 karakterden az. Daha iyi arama sonuçları için lütfen genişletin.",
-                            "button": "Açıklamayı güncelle"
-                        },
-                        "keywords": {
-                            "label": "Forumunuzun anahtar kelimelerinin ayarlanıp ayarlanmadığını kontrol eder",
-                            "reason": "Henüz forum anahtar kelimelerini ayarlamadınız!",
-                            "button": "Anahtar kelimeleri güncelle"
-                        },
-                        "ssl": {
-                            "label": "Sitenizde güvenli bir bağlantının (SSL/TLS) mevcut olup olmadığını kontrol eder",
-                            "reason": "Forumunuz bir SSL/TLS bağlantısını (web sitenize güvenli bir bağlantı) zorunlu kılmıyor. Çoğu arama motoru, güvenli bir bağlantı mevcut değilse web sitenizi dizine eklemez veya sıralamanızı düşürür.",
-                            "button": "SSL nasıl kurulur"
-                        },
-                        "crawl": {
-                            "label": "Tartışma gönderisi tarama ayarlarını gözden geçirin",
-                            "reason": "Bu kontrolü geçmek için bu ayarı gözden geçirmeniz gerekecektir.",
-                            "button": "Gönderi ayarlarını gözden geçir"
-                        },
-                        "social_media": {
-                            "label": "Sosyal medya görseli ayarlayın",
-                            "reason": "Forumunuz için bir sosyal medya görseli belirlemediniz. Bir tane ayarlamanız önerilir. Sosyal medyada önizleme olarak artık favicon'unuz kullanılacaktır.",
-                            "button": "Görseli güncelle"
-                        },
-                        "sitemap": {
-                            "label": "Forumunuzun bir site haritası olup olmadığını kontrol eder",
-                            "reason": "FriendsOfFlarum Sitemap uzantısını yüklemeniz şiddetle tavsiye edilir!",
-                            "button": "Site haritası ekleme hakkında daha fazla bilgi edinin"
-                        },
-                        "robots": {
-                            "label": "Forumunuzun bir robots.txt dosyası olup olmadığını kontrol eder",
-                            "reason": "Robots.txt dosyanız FriendsOfFlarum Sitemap uzantısı tarafından sağlanır. Arama motorlarının erişebileceği bir robots.txt sağlamak için uzantıyı yükleyin ve etkinleştirin.",
-                            "button": "Robots.txt ekleme hakkında daha fazla bilgi edinin"
-                        },
-                        "meta_tags": {
-                            "label": "Forumunuzda meta etiketlerin bulunup bulunmadığını kontrol eder (bu eklenti tarafından oluşturulur)"
-                        },
-                        "search_engines": {
-                            "label": "Forumunuzu arama motorlarına kaydedin",
-                            "reason": "Bu kontrolü geçmek için bunu gözden geçirmeniz gerekecektir.",
-                            "button": "Daha fazla bilgi"
-                        },
-                        "review": {
-                            "label": "SEO ayarlarınızı her iki ayda bir gözden geçirin. Bir sonraki inceleme tarihi: {date}",
-                            "reason": "SEO ayarlarınızı yeniden gözden geçirme zamanı geldi.",
-                            "button": "Tamam! Gözden geçirdim!"
-                        }
-                    }
+                "dofollow": {
+                    "title": "Do-follow listesi",
+                    "intro": "Do-follow listesine eklemek istediğiniz alan adlarının <b>ana bilgisayar adlarını (hostname)</b> girin.",
+                    "default_note": "Flarum kurulumunuz için kullandığınız alan adı varsayılan olarak listeye eklenir.",
+                    "learn_more_line": "Do-follow listesi hakkında <a>daha fazla bilgi edinin</a>.",
+                    "add_placeholder": "Bir alan adına izin ver",
+                    "duplicate_error": "Bu alan adı do-follow listenizde zaten mevcut."
                 }
             }
+        },
+        "lib": {
+            "unknown_author": ""
         },
         "forum": {
             "profile_title": "{username} Profili",
