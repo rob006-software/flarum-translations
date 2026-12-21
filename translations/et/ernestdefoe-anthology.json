@@ -48,18 +48,18 @@
                 "delete": "Kustuta",
                 "delete_confirm": "",
                 "empty_owner": "",
-                "empty": "",
-                "move_up": "",
-                "move_down": "",
+                "empty": "Peatükke pole veel.",
+                "move_up": "Liiguta üles",
+                "move_down": "Liiguta alla",
                 "remove": "",
                 "back": ""
             },
             "list_badge": "",
             "chapter_bar": {
                 "label": "",
-                "previous": "",
-                "next": "",
-                "contents": ""
+                "previous": "Eelmine",
+                "next": "Järgmine",
+                "contents": "Kõik peatükid"
             },
             "controls": {
                 "add": "",
@@ -67,36 +67,36 @@
             },
             "add_modal": {
                 "title": "",
-                "change_title": "",
+                "change_title": "Liiguta või eemalda",
                 "intro": "",
                 "none": "",
                 "none_other": "",
                 "current": "",
                 "new": "",
                 "new_for": "",
-                "new_title": "",
+                "new_title": "Pealkiri",
                 "add": "",
-                "create_and_add": "",
-                "remove": "",
-                "added": "",
+                "create_and_add": "Loo ja lisa",
+                "remove": "Eemalda {title}-st",
+                "added": "Lisatud {title}-le.",
                 "removed": ""
             },
             "edit_modal": {
                 "create_title": "",
-                "edit_title": "",
-                "title": "",
-                "description": "",
+                "edit_title": "Muuda {title}",
+                "title": "Pealkiri",
+                "description": "Kirjeldus",
                 "description_help": "",
-                "status": "",
-                "cover": "",
+                "status": "Staatus",
+                "cover": "Kaanepilt",
                 "cover_help": "",
-                "cover_remove": "",
-                "save": "",
-                "create": ""
+                "cover_remove": "Eemalda kaanepilt",
+                "save": "Salvesta",
+                "create": "Loo"
             },
             "profile": {
                 "nav": "",
-                "empty": ""
+                "empty": "Pole veel midagi näidata."
             },
             "notifications": {
                 "new_chapter": ""
@@ -113,25 +113,25 @@
                 "home_page": ""
             },
             "settings": {
-                "noun": "",
+                "noun": "Mida kutsuda seeriaks",
                 "noun_help": "",
                 "nouns": {
-                    "series": "",
-                    "novel": "",
-                    "story": "",
-                    "book": ""
+                    "series": "Seeriad",
+                    "novel": "Romaan",
+                    "story": "Lugu",
+                    "book": "Raamat"
                 },
                 "show_nav": "",
                 "list_badge": ""
             },
             "permissions": {
-                "view": "",
+                "view": "Vaata seeriaid",
                 "create": "",
                 "moderate": ""
             }
         },
         "api": {
-            "title_required": "",
+            "title_required": "Anna sellele pealkiri.",
             "title_too_long": "",
             "description_too_long": "",
             "bad_status": "",
