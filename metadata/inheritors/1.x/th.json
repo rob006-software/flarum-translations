@@ -1925,34 +1925,25 @@
                 "auth_config": {
                     "add_label": "d41d8cd98f00b204e9800998ecf8427e ee5b31403c453b4c5ef944f8834be0e2",
                     "add_modal": {
-                        "host_label": "d41d8cd98f00b204e9800998ecf8427e 67b3dba8bc6778101892eb77249db32e",
                         "submit_button": "97bf373e5e421253d15bd97d164f3350 97bf373e5e421253d15bd97d164f3350",
-                        "token_label": "d41d8cd98f00b204e9800998ecf8427e 94a08da1fecbb6e8b46990538c7b50b2",
                         "type_label": "3f99d001746179f603296f5291d20f6c 3f99d001746179f603296f5291d20f6c",
                         "unchanged_token_placeholder": "f812771030aba4f79be637a6099cca87 f812771030aba4f79be637a6099cca87"
                     },
-                    "delete_confirmation": "d41d8cd98f00b204e9800998ecf8427e 221622d877ea43ca74e1e57091b468ea",
-                    "delete_label": "d41d8cd98f00b204e9800998ecf8427e 221622d877ea43ca74e1e57091b468ea",
                     "edit_label": "d41d8cd98f00b204e9800998ecf8427e f09f7a8960deb1dc7b7a4cbc5dffae8f",
                     "fields": {
                         "host": "d41d8cd98f00b204e9800998ecf8427e 67b3dba8bc6778101892eb77249db32e",
                         "token": "d41d8cd98f00b204e9800998ecf8427e 94a08da1fecbb6e8b46990538c7b50b2"
                     },
                     "no_auth_methods_configured": "d41d8cd98f00b204e9800998ecf8427e e8f953b8cc547d51d440475082c6e76a",
-                    "remove_button_label": "d41d8cd98f00b204e9800998ecf8427e dc34cd6c16065fd2dd15b4a9a7b50278",
                     "title": "d41d8cd98f00b204e9800998ecf8427e 9f33d13a481420f610568d64de6e2357",
                     "types": {
                         "bearer": "d41d8cd98f00b204e9800998ecf8427e 040d78a40ae0c384fb528c3eedcd65f1",
                         "github-oauth": "d41d8cd98f00b204e9800998ecf8427e 54699d9a7e6df4edbca4053281b2458e",
-                        "gitlab-oauth": "d41d8cd98f00b204e9800998ecf8427e 54699d9a7e6df4edbca4053281b2458e",
                         "gitlab-token": "d41d8cd98f00b204e9800998ecf8427e 55c86611d6af9044b1cb3cec10881f51"
                     }
                 },
                 "composer": {
                     "add_repository_label": "d41d8cd98f00b204e9800998ecf8427e d317fd7623fa4ae06f27214a1ab418e3",
-                    "delete_repository_confirmation": "d41d8cd98f00b204e9800998ecf8427e 221622d877ea43ca74e1e57091b468ea",
-                    "delete_repository_label": "d41d8cd98f00b204e9800998ecf8427e 221622d877ea43ca74e1e57091b468ea",
-                    "edit_repository_label": "d41d8cd98f00b204e9800998ecf8427e f09f7a8960deb1dc7b7a4cbc5dffae8f",
                     "minimum_stability": {
                         "help": "d41d8cd98f00b204e9800998ecf8427e e8f953b8cc547d51d440475082c6e76a",
                         "label": "d41d8cd98f00b204e9800998ecf8427e 6f422f52faba38f4f47f5cc8c7c2fdd4",
@@ -1981,99 +1972,44 @@
                     },
                     "title": "d41d8cd98f00b204e9800998ecf8427e 180b81a58ca6dde990aba761b7299f43"
                 },
-                "exceptions": {
-                    "composer_command_failure": "d41d8cd98f00b204e9800998ecf8427e 7db55eac98365e3a798fecbf2b114687",
-                    "extension_already_installed": "d41d8cd98f00b204e9800998ecf8427e e8f953b8cc547d51d440475082c6e76a",
-                    "extension_not_directly_dependency": "d41d8cd98f00b204e9800998ecf8427e dc34cd6c16065fd2dd15b4a9a7b50278",
-                    "extension_not_installed": "d41d8cd98f00b204e9800998ecf8427e 19ce3fd013d859b37d6de0000522b28b",
-                    "guessed_cause": {
-                        "extension_incompatible_with_instance": "d41d8cd98f00b204e9800998ecf8427e 566bbee0f961ad71b54c3c2fd36db053",
-                        "extension_not_found": "d41d8cd98f00b204e9800998ecf8427e 19ce3fd013d859b37d6de0000522b28b",
-                        "extensions_incompatible_with_new_major": "d41d8cd98f00b204e9800998ecf8427e dc34cd6c16065fd2dd15b4a9a7b50278"
-                    }
-                },
                 "extensions": {
-                    "check_why_it_failed_updating": "d41d8cd98f00b204e9800998ecf8427e 1d31fb74620d998b333ff02b1516ef60",
                     "install": "d41d8cd98f00b204e9800998ecf8427e e8f953b8cc547d51d440475082c6e76a",
                     "proceed": "083ebb29cccc7824f4a70a68af5f0afc 083ebb29cccc7824f4a70a68af5f0afc",
                     "remove": "16836654449af3b10df45ccf9a9112c7 16836654449af3b10df45ccf9a9112c7",
-                    "successful_install": "d41d8cd98f00b204e9800998ecf8427e e8f953b8cc547d51d440475082c6e76a",
-                    "successful_remove": "d41d8cd98f00b204e9800998ecf8427e dc34cd6c16065fd2dd15b4a9a7b50278",
-                    "successful_update": "d41d8cd98f00b204e9800998ecf8427e a5e4109c1fe370955f7e99ce5ff9f932",
-                    "update": "a5e4109c1fe370955f7e99ce5ff9f932 a5e4109c1fe370955f7e99ce5ff9f932",
-                    "update_hard_label": "d41d8cd98f00b204e9800998ecf8427e a5e4109c1fe370955f7e99ce5ff9f932",
-                    "update_soft_label": "d41d8cd98f00b204e9800998ecf8427e a5e4109c1fe370955f7e99ce5ff9f932"
+                    "update": "a5e4109c1fe370955f7e99ce5ff9f932 a5e4109c1fe370955f7e99ce5ff9f932"
                 },
-                "file_permissions": "d41d8cd98f00b204e9800998ecf8427e a23f66f7d44221d2fbcbaa4fd7c29b92",
                 "major_updater": {
-                    "description": "d41d8cd98f00b204e9800998ecf8427e a5e4109c1fe370955f7e99ce5ff9f932",
-                    "dry_run": "d41d8cd98f00b204e9800998ecf8427e 39b4beda2d5c772a215944374bba47d0",
-                    "dry_run_help": "d41d8cd98f00b204e9800998ecf8427e a5e4109c1fe370955f7e99ce5ff9f932",
-                    "failure": {
-                        "desc": "d41d8cd98f00b204e9800998ecf8427e a5e4109c1fe370955f7e99ce5ff9f932",
-                        "why": "d41d8cd98f00b204e9800998ecf8427e 76a0b4baba9dea4b74a73951790af6a6"
-                    },
-                    "title": "d41d8cd98f00b204e9800998ecf8427e a5e4109c1fe370955f7e99ce5ff9f932",
                     "update": "a5e4109c1fe370955f7e99ce5ff9f932 a5e4109c1fe370955f7e99ce5ff9f932"
                 },
                 "sections": {
                     "queue": {
                         "columns": {
                             "details": "412a9419ca576b41952bc2538ca4553d 412a9419ca576b41952bc2538ca4553d",
-                            "elapsed_time": "d41d8cd98f00b204e9800998ecf8427e 1ed711736182e6dc147d6267f9ff8da4",
-                            "operation": "d41d8cd98f00b204e9800998ecf8427e f7235a61fdc3adc78d866fd8085d44db",
-                            "package": "d41d8cd98f00b204e9800998ecf8427e efe90a8e604a7c840e88d03a67f6b7d8",
-                            "peak_memory_used": "d41d8cd98f00b204e9800998ecf8427e b79de1ef62c9a512cfc51a6458ec52d3",
                             "status": "c9701a0df66dd5043a8ea7a2446ea705 c9701a0df66dd5043a8ea7a2446ea705"
                         },
                         "none": "d41d8cd98f00b204e9800998ecf8427e 19ce3fd013d859b37d6de0000522b28b",
                         "operations": {
                             "extension_install": "d41d8cd98f00b204e9800998ecf8427e e8f953b8cc547d51d440475082c6e76a",
                             "extension_remove": "d41d8cd98f00b204e9800998ecf8427e dc34cd6c16065fd2dd15b4a9a7b50278",
-                            "extension_update": "d41d8cd98f00b204e9800998ecf8427e a5e4109c1fe370955f7e99ce5ff9f932",
-                            "update_check": "d41d8cd98f00b204e9800998ecf8427e a5e4109c1fe370955f7e99ce5ff9f932",
-                            "update_global": "d41d8cd98f00b204e9800998ecf8427e a5e4109c1fe370955f7e99ce5ff9f932",
-                            "update_major": "d41d8cd98f00b204e9800998ecf8427e a5e4109c1fe370955f7e99ce5ff9f932",
-                            "update_minor": "d41d8cd98f00b204e9800998ecf8427e a5e4109c1fe370955f7e99ce5ff9f932",
-                            "why_not": "d41d8cd98f00b204e9800998ecf8427e a5e4109c1fe370955f7e99ce5ff9f932"
+                            "extension_update": "d41d8cd98f00b204e9800998ecf8427e a5e4109c1fe370955f7e99ce5ff9f932"
                         },
                         "output_modal": {
-                            "cause_unknown": "d41d8cd98f00b204e9800998ecf8427e 19ce3fd013d859b37d6de0000522b28b",
-                            "command": "d41d8cd98f00b204e9800998ecf8427e 180b81a58ca6dde990aba761b7299f43",
-                            "guessed_cause": "51d1840222bfb1237a407b6e343d25e5 51d1840222bfb1237a407b6e343d25e5",
-                            "output": "d41d8cd98f00b204e9800998ecf8427e 78e6221f6393d1356681db398f14ce6d"
+                            "guessed_cause": "51d1840222bfb1237a407b6e343d25e5 51d1840222bfb1237a407b6e343d25e5"
                         },
-                        "refresh": "d41d8cd98f00b204e9800998ecf8427e 85199e6006c4c7fae478270ec99f95f6",
                         "statuses": {
                             "failure": "7db55eac98365e3a798fecbf2b114687 7db55eac98365e3a798fecbf2b114687",
                             "pending": "e7ee657ea515ce80468f1d93e8a14514 e7ee657ea515ce80468f1d93e8a14514",
-                            "running": "d41d8cd98f00b204e9800998ecf8427e 39b4beda2d5c772a215944374bba47d0",
                             "success": "72bc0e654a7bf2421fd7574c0b417d32 72bc0e654a7bf2421fd7574c0b417d32"
                         },
-                        "task_just_started": "d41d8cd98f00b204e9800998ecf8427e a298c58ba9e30c4394792f08a99135da",
                         "title": "d41d8cd98f00b204e9800998ecf8427e a9d1cbf71942327e98b40cf5ef38a960"
                     }
                 },
                 "settings": {
-                    "access_warning": "d41d8cd98f00b204e9800998ecf8427e e8f953b8cc547d51d440475082c6e76a",
-                    "debug_mode_warning": "d41d8cd98f00b204e9800998ecf8427e a5e4109c1fe370955f7e99ce5ff9f932",
-                    "queue_jobs": "d41d8cd98f00b204e9800998ecf8427e 3fb0e684b56b3ee9aa7f2b54031b432f",
-                    "task_retention_days": "d41d8cd98f00b204e9800998ecf8427e 9ea572c40965f89a89e7633ed2b52d38",
-                    "task_retention_days_help": "d41d8cd98f00b204e9800998ecf8427e 221622d877ea43ca74e1e57091b468ea",
                     "title": "0ca86c85cafc43a4dbda7ed0736850c0 0ca86c85cafc43a4dbda7ed0736850c0"
                 },
-                "update_successful": "d41d8cd98f00b204e9800998ecf8427e a5e4109c1fe370955f7e99ce5ff9f932",
                 "updater": {
                     "check_for_updates": "d41d8cd98f00b204e9800998ecf8427e a5e4109c1fe370955f7e99ce5ff9f932",
-                    "flarum": "d41d8cd98f00b204e9800998ecf8427e f5a5b8270ff3087a967e817a6db87c90",
-                    "global_update_successful": "d41d8cd98f00b204e9800998ecf8427e a5e4109c1fe370955f7e99ce5ff9f932",
-                    "last_update_checked_at": "d41d8cd98f00b204e9800998ecf8427e a5e4109c1fe370955f7e99ce5ff9f932",
-                    "run_global_update": "d41d8cd98f00b204e9800998ecf8427e a5e4109c1fe370955f7e99ce5ff9f932",
-                    "updater_help": "d41d8cd98f00b204e9800998ecf8427e a5e4109c1fe370955f7e99ce5ff9f932",
-                    "updater_title": "d41d8cd98f00b204e9800998ecf8427e a5e4109c1fe370955f7e99ce5ff9f932"
-                },
-                "why_not_modal": {
-                    "title": "d41d8cd98f00b204e9800998ecf8427e a5e4109c1fe370955f7e99ce5ff9f932"
+                    "flarum": "d41d8cd98f00b204e9800998ecf8427e f5a5b8270ff3087a967e817a6db87c90"
                 }
             }
         }
