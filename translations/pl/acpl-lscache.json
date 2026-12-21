@@ -2,21 +2,21 @@
     "acpl-lscache": {
         "admin": {
             "tabs": {
-                "caching": "",
-                "rules": ""
+                "caching": "Pamięć podręczna",
+                "rules": "Reguły"
             },
             "sections": {
-                "public_cache": "",
-                "automatic_purging": "",
-                "paths_and_qs": "",
-                "status_codes": ""
+                "public_cache": "Publiczna pamięć podręczna",
+                "automatic_purging": "Automatyczne czyszczenie",
+                "paths_and_qs": "Ścieżki i ciągi zapytań",
+                "status_codes": "Kody statusu"
             },
             "cache_enabled_label": "Włącz LSCache",
             "cache_enabled_help": "Zajrzyj na <a>stronę informacyjną</a>, aby dowiedzieć się, jak przetestować pamięć podręczną. UWAGA: Po wyłączeniu pamięci podręcznej cała jej zawartość zostanie usunięta.",
             "public_cache_ttl_label": "Domyślny czas życia publicznej pamięci podręcznej",
             "public_cache_ttl_help": "Określ przez jak długi czas, w sekundach, publiczne strony powinny być przechowywane w pamięci podręcznej. Domyślna wartość to 604800 sekund (jeden tydzień).",
             "clearing_cache_listener_label": "Czyść LSCache, kiedy pamięć podręczna Flarum jest czyszczona",
-            "clearing_cache_listener_help": "Wyłączenie tej opcji pozwala uniknąć ponownego generowania pamięci podręcznej stron po drobnych zmianach zasobów. Strony zapisane w pamięci podręcznej mogą wczytywać przebudowane zasoby spod tych samych adresów URL, podczas gdy CDN, np. Cloudflare, może nadal udostępniać ich starsze wersje z własnej pamięci podręcznej. Ustawienia stron i dane rozszerzeń również mogą pozostać nieaktualne. Jeśli wyłączysz tę opcję, po większych aktualizacjach lub zmianach w rozszerzeniach ręcznie wyczyść LSCache.",
+            "clearing_cache_listener_help": "Czyści LSCache także przy włączaniu lub wyłączaniu rozszerzeń. Wyłączenie tej opcji pozwala uniknąć ponownego generowania pamięci podręcznej stron po drobnych zmianach, ale strony w pamięci podręcznej mogą zawierać nieaktualne ustawienia, dane rozszerzeń lub manifesty fragmentów zasobów (chunków), dopóki pamięć podręczna nie zostanie ręcznie wyczyszczona.",
             "serve_stale_label": "Serwuj nieaktualną treść",
             "serve_stale_help": "Po włączeniu tej opcji LiteSpeed może udostępniać poprzednią wersję strony po wyczyszczeniu pamięci podręcznej, w trakcie generowania nowej. Zmniejsza to obciążenie serwera, ale odwiedzający mogą tymczasowo widzieć nieaktualne treści. Po wyłączeniu opcji muszą poczekać na wygenerowanie nowej wersji strony.",
             "purge_on_discussion_update_label": "Czyść adresy URL lub tagi pamięci podręcznej przy aktualizacji dyskusji",
