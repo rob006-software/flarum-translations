@@ -2,7 +2,7 @@
     "huseyinfiliz-traderfeedback": {
         "api": {
             "validation": {
-                "negative_not_allowed": "",
+                "negative_not_allowed": "Negatiivne tagasiside pole lubatud.",
                 "self_feedback": "",
                 "min_days": "",
                 "min_posts": "",
@@ -59,17 +59,17 @@
                     "score": "",
                     "total": "",
                     "positive": "",
-                    "neutral": "",
-                    "negative": ""
+                    "neutral": "Neutraalne",
+                    "negative": "Negatiivne"
                 },
                 "no_feedback": "",
-                "give_feedback_button": "",
-                "give_feedback_button_short": "",
+                "give_feedback_button": "Anna tagasisidet",
+                "give_feedback_button_short": "Anna",
                 "filter": {
-                    "all": "",
-                    "positive": "",
-                    "neutral": "",
-                    "negative": "",
+                    "all": "Kogu tagasiside",
+                    "positive": "Ainult positiivne",
+                    "neutral": "Ainult neutraalne",
+                    "negative": "Ainult negatiivne",
                     "as_buyer": "",
                     "as_seller": "",
                     "as_trader": ""
@@ -84,23 +84,23 @@
                 "as_seller": "",
                 "as_trader": "",
                 "report_button": "",
-                "delete_button": "",
-                "edit_button": "",
+                "delete_button": "Kustuta",
+                "edit_button": "Muuda",
                 "confirm_delete": "",
                 "delete_success": "",
                 "delete_error": "",
-                "discussion_link": "",
+                "discussion_link": "Vaata vestlust",
                 "discussion_link_short": "",
-                "discussion_deleted": "",
-                "discussion_locked": "",
+                "discussion_deleted": "Vestlus on kustutatud",
+                "discussion_locked": "Vestlus on lukustatud",
                 "no_comment": "",
                 "no_permission_report": "",
-                "unknown_user": "",
+                "unknown_user": "Tundmatu kasutaja",
                 "user_id_format": ""
             },
             "report_modal": {
                 "title": "",
-                "reason_label": "",
+                "reason_label": "Põhjus",
                 "reason_placeholder": "",
                 "submit_button": "",
                 "success": "",
@@ -127,8 +127,8 @@
                 "reports_tab": "",
                 "no_pending": "",
                 "no_reports": "",
-                "approve_button": "",
-                "reject_button": "",
+                "approve_button": "Kiida heaks",
+                "reject_button": "Lükka tagasi",
                 "dismiss_button": "",
                 "delete_button": "",
                 "confirm_approve": "",
@@ -139,26 +139,26 @@
                 "rejected_success": "",
                 "dismissed_success": "",
                 "deleted_success": "",
-                "error": ""
+                "error": "Tekkis tõrge"
             },
             "badge": {
-                "format_percentage": "",
-                "format_count_percentage": "",
-                "format_letters": "",
-                "format_symbols": ""
+                "format_percentage": "{score}%",
+                "format_count_percentage": "{total} ({score}%)",
+                "format_letters": "{positive}P / {neutral}N / {negative}N",
+                "format_symbols": "+{positive} ={neutral} -{negative}"
             },
             "post_actions": {
-                "give_feedback": "",
-                "give_feedback_short": ""
+                "give_feedback": "Anna tagsisidet",
+                "give_feedback_short": "Tagasiside"
             },
             "discussion_actions": {
-                "give_feedback": "",
+                "give_feedback": "Anna tagasisidet",
                 "select_user_title": "",
-                "select_user_label": "",
+                "select_user_label": "Vali kasutaja",
                 "no_users_found": "",
                 "load_error": "",
-                "continue": "",
-                "search_user_placeholder": "",
+                "continue": "Jätka",
+                "search_user_placeholder": "Otsi kasutajaid...",
                 "showing_limited_users": "",
                 "showing_limited_results": "",
                 "no_matching_users": ""
@@ -172,17 +172,17 @@
                 "delete_feedback": ""
             },
             "tabs": {
-                "settings": "",
+                "settings": "Seaded",
                 "approvals": "",
                 "reports": ""
             },
             "settings": {
                 "title": "",
                 "help_text": "",
-                "section_general": "",
-                "section_discussion": "",
-                "section_comment": "",
-                "section_requirements": "",
+                "section_general": "Üldised seaded",
+                "section_discussion": "Vestluse seaded",
+                "section_comment": "Kommentaari seaded",
+                "section_requirements": "Kasutaja nõuded",
                 "section_post_feedback_actions": "",
                 "section_badge_display": "",
                 "allow_negative_label": "",
@@ -191,9 +191,9 @@
                 "require_discussion_help": "",
                 "one_per_discussion_label": "",
                 "one_per_discussion_help": "",
-                "min_length_label": "",
-                "max_length_label": "",
-                "submit_button": "",
+                "min_length_label": "Minimaalne kommentaari pikkus",
+                "max_length_label": "Maksimaalne kommentaari pikkus",
+                "submit_button": "Salvesta seaded",
                 "min_days_label": "",
                 "min_days_help": "",
                 "min_posts_label": "",
