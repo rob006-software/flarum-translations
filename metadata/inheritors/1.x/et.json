@@ -3798,9 +3798,13 @@
         "fof-default-user-preferences": {
             "admin": {
                 "settings": {
+                    "discloseOnline": "d41d8cd98f00b204e9800998ecf8427e e27a44b4ac41477e5b1c0aa067557e40",
+                    "discloseOnline-help": "d41d8cd98f00b204e9800998ecf8427e 6bfe1a059861317f2bc7a669c01f9c28",
                     "followAfterReply": "e4e906d3cedfa81576b793a633622090 e4e906d3cedfa81576b793a633622090",
                     "followAfterReply-help": "a462f5420501bf99451c4968bde4340e a462f5420501bf99451c4968bde4340e",
                     "groupMentioned": "d30a7b659936626609771b665b00d1e3 d30a7b659936626609771b665b00d1e3",
+                    "indexProfile": "d41d8cd98f00b204e9800998ecf8427e 9148169d9ac475b8e60ed9fe8f922842",
+                    "indexProfile-help": "d41d8cd98f00b204e9800998ecf8427e 0471cc97056f3e40afa3fb33debe2515",
                     "postMentioned": "1c567c153def68be4a4863fa125b0770 1c567c153def68be4a4863fa125b0770",
                     "postMentioned-help": "bf2c02e5396789fa901eaf68653e42c8 bf2c02e5396789fa901eaf68653e42c8",
                     "userMentioned": "3b2e1188ab0b4af96990dbf99da9e816 3b2e1188ab0b4af96990dbf99da9e816",
@@ -7426,6 +7430,47 @@
             }
         }
     },
+    "huoxin-money-reward.json": {
+        "huoxin-money-reward": {
+            "api": {
+                "error": {
+                    "decimals": "d41d8cd98f00b204e9800998ecf8427e 6d7118b0539461ce695e8e59a002084e",
+                    "notEnoughFunds": "d41d8cd98f00b204e9800998ecf8427e 8525ab04a7f26b9c10fb4199822a9d87"
+                }
+            },
+            "forum": {
+                "modal": {
+                    "balance": "d41d8cd98f00b204e9800998ecf8427e 0a1fa027951dd32d1877713600d58a00",
+                    "label": {
+                        "comment": "d41d8cd98f00b204e9800998ecf8427e 713571fa30f2f4409dee80c0fcf01161",
+                        "custom": "d41d8cd98f00b204e9800998ecf8427e e4eefe209317d28a9fcbb6375aaa074a"
+                    },
+                    "optionCustom": "d41d8cd98f00b204e9800998ecf8427e 216be79ab5d838d679c67447075492af",
+                    "submit": "d41d8cd98f00b204e9800998ecf8427e 447d65f0ceef21b9b509dd83b918ae56"
+                },
+                "notification": {
+                    "moneyReceived": "d41d8cd98f00b204e9800998ecf8427e f0c61075ddd3ca58664341528103941a"
+                },
+                "profile": {
+                    "loadMore": "d41d8cd98f00b204e9800998ecf8427e f32632181e287ea35c86b01cc8636edc"
+                },
+                "record": {
+                    "comment": "d41d8cd98f00b204e9800998ecf8427e 90009a025646c4083afa24a84a4c3697",
+                    "privatePost": "d41d8cd98f00b204e9800998ecf8427e 2f7d9c649d4d840c404e40eae763a10d"
+                }
+            },
+            "lib": {
+                "modal": {
+                    "amount": "d41d8cd98f00b204e9800998ecf8427e 82fbfd42d9f7304e431b0798a04e61a1",
+                    "message": "d41d8cd98f00b204e9800998ecf8427e a8896e33fa9e7a2dbd39fa5e89acba3e",
+                    "messagePlaceholder": "d41d8cd98f00b204e9800998ecf8427e 0ba940de833ab5e6fc0f0cd5900607e7",
+                    "notify": "d41d8cd98f00b204e9800998ecf8427e cbba0f7389a2d56913312052a41299ed",
+                    "submit": "d41d8cd98f00b204e9800998ecf8427e 447d65f0ceef21b9b509dd83b918ae56",
+                    "title": "d41d8cd98f00b204e9800998ecf8427e 9a9b6e21591f49b3a21f25370b832256"
+                }
+            }
+        }
+    },
     "huoxin-money-with-history.json": {
         "huoxin-money-with-history": {
             "admin": {
@@ -7731,6 +7776,72 @@
                     },
                     "title": "d41d8cd98f00b204e9800998ecf8427e e822d5a60477a987c0d2d284da5e1891",
                     "web_section_title": "a3941a1d7a52a552aea203b5f60953bd a3941a1d7a52a552aea203b5f60953bd"
+                }
+            }
+        }
+    },
+    "huseyinfiliz-traderfeedback.json": {
+        "huseyinfiliz-traderfeedback": {
+            "admin": {
+                "settings": {
+                    "max_length_label": "d41d8cd98f00b204e9800998ecf8427e b1e30dfffac796d3d7a1c032d049c50b",
+                    "min_length_label": "d41d8cd98f00b204e9800998ecf8427e 4b1a4aedbf766ef51dbc8e0ad4a02245",
+                    "section_comment": "d41d8cd98f00b204e9800998ecf8427e a0127304f9ddfb0166595b24dcfc655d",
+                    "section_discussion": "d41d8cd98f00b204e9800998ecf8427e 4d705a138b2458641b8593874dc0222b",
+                    "section_general": "d41d8cd98f00b204e9800998ecf8427e 7a897056cec987352218b33a1188ef55",
+                    "section_requirements": "d41d8cd98f00b204e9800998ecf8427e ee45a20b936b63fed33df4f82692074e",
+                    "submit_button": "d41d8cd98f00b204e9800998ecf8427e b6c4264f8ec2e6f34bcafbe0627b2e46"
+                },
+                "tabs": {
+                    "settings": "d41d8cd98f00b204e9800998ecf8427e a3317fc60ac1d0394cea23b86972cafe"
+                }
+            },
+            "api": {
+                "validation": {
+                    "negative_not_allowed": "d41d8cd98f00b204e9800998ecf8427e 0748ce41810475c393f4c4d03aa974de"
+                }
+            },
+            "forum": {
+                "badge": {
+                    "format_count_percentage": "d41d8cd98f00b204e9800998ecf8427e c7acc95274f1b0fd5c178b53ce78ca2b",
+                    "format_letters": "d41d8cd98f00b204e9800998ecf8427e c66566943d65a86647cc9d5d6ea0d535",
+                    "format_percentage": "d41d8cd98f00b204e9800998ecf8427e 3f2a6637c162a5f6e288b3a4025f481d",
+                    "format_symbols": "d41d8cd98f00b204e9800998ecf8427e 8a9edba9b3f3b8e81e70f3d24eb4197d"
+                },
+                "discussion_actions": {
+                    "continue": "d41d8cd98f00b204e9800998ecf8427e 1ec5e5bc801845f71cd7630a4ad97632",
+                    "give_feedback": "d41d8cd98f00b204e9800998ecf8427e 33fbc3db771431321f905d22e7ef0000",
+                    "search_user_placeholder": "d41d8cd98f00b204e9800998ecf8427e ddd90190f3af5c2cc55ad6c02e94daad",
+                    "select_user_label": "d41d8cd98f00b204e9800998ecf8427e 40f8d5b09127d995c914ecd000e73ae9"
+                },
+                "feedback_item": {
+                    "delete_button": "d41d8cd98f00b204e9800998ecf8427e d5c28b1c857d9e7a5bde5963ef154813",
+                    "discussion_deleted": "d41d8cd98f00b204e9800998ecf8427e 159c694dd58f9cca4a019c2c075b0d4e",
+                    "discussion_link": "d41d8cd98f00b204e9800998ecf8427e 15a2516386b43c28b04a4b2efa48cb13",
+                    "discussion_locked": "d41d8cd98f00b204e9800998ecf8427e 0d0de5713f531b531364006f973f6f2e",
+                    "edit_button": "d41d8cd98f00b204e9800998ecf8427e 2181165ed371873df83de3b122e79464",
+                    "unknown_user": "d41d8cd98f00b204e9800998ecf8427e 3f225b951d35f3cfb7721cdb1776d5ed"
+                },
+                "feedback_page": {
+                    "filter": {
+                        "all": "d41d8cd98f00b204e9800998ecf8427e a5935dbf32a4d2a81f0a610a976eae23",
+                        "negative": "d41d8cd98f00b204e9800998ecf8427e 1207a5ead08da99ad263aa59ff34fa72",
+                        "neutral": "d41d8cd98f00b204e9800998ecf8427e 2ea399b09af210f4cc85154b338ac893",
+                        "positive": "d41d8cd98f00b204e9800998ecf8427e 86e763ff2b5170251036c0e85d64c389"
+                    },
+                    "give_feedback_button": "d41d8cd98f00b204e9800998ecf8427e 33fbc3db771431321f905d22e7ef0000",
+                    "give_feedback_button_short": "d41d8cd98f00b204e9800998ecf8427e 97a9d330e236c8d067f01da1894a5438",
+                    "stats": {
+                        "negative": "d41d8cd98f00b204e9800998ecf8427e 4e513ff8f9c47b099632deda820d5d53",
+                        "neutral": "d41d8cd98f00b204e9800998ecf8427e ec72de7c392ef5d989dddad39b881e82"
+                    }
+                },
+                "post_actions": {
+                    "give_feedback": "d41d8cd98f00b204e9800998ecf8427e a91ad00bc086bc159b4f513b271a64c8",
+                    "give_feedback_short": "d41d8cd98f00b204e9800998ecf8427e dfa39156c8068dc70002b908674dc8b7"
+                },
+                "report_modal": {
+                    "reason_label": "d41d8cd98f00b204e9800998ecf8427e 3b3900d200dc3b51bd3b801a969ef3f6"
                 }
             }
         }
