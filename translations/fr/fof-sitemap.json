@@ -7,7 +7,7 @@
             "sections": {
                 "profiles": "Profils utilisateurs",
                 "tags": "Étiquettes",
-                "build": "Création du plan du site",
+                "build": "Génération du plan du site",
                 "hints": "Indications facultatives",
                 "performance": "Performance"
             },
@@ -17,20 +17,20 @@
                     "exclude_users": "Ne pas inclure les profils utilisateurs",
                     "exclude_users_help": "Les profils ne sont pas inclus dans le plan du site, et le fichier robots.txt demande aux moteurs de recherche de ne pas les explorer.",
                     "user_minimum": "Nombre minimum de commentaires requis pour qu'un profil apparaisse dans la liste",
-                    "user_minimum_help": "",
-                    "exclude_tags": "",
-                    "exclude_tags_help": "",
-                    "tag_minimum": "",
-                    "tag_minimum_help": ""
+                    "user_minimum_help": "Les profils ayant peu de commentaires sont ignorés afin que les moteurs de recherche ne signalent pas les pages quasi vides comme des erreurs soft 404.",
+                    "exclude_tags": "Ne pas inclure les pages d'étiquettes",
+                    "exclude_tags_help": "Les pages d'étiquettes et la liste des étiquettes ne sont pas inclus dans le plan du site, et le fichier robots.txt demande aux moteurs de recherche de ne pas les explorer.",
+                    "tag_minimum": "Nombre minimum de discussions requis pour qu'une étiquette apparaisse dans la liste",
+                    "tag_minimum_help": "Les étiquettes ayant peu de discussions sont ignorées afin que les moteurs de recherche ne signalent pas les pages quasi vides comme des erreurs soft 404."
                 },
                 "build": {
-                    "heading": "",
-                    "mode_label": "",
-                    "mode_help": "",
-                    "frequency_label": "",
-                    "last_build_time": "",
-                    "button": "",
-                    "button_help": ""
+                    "heading": "Comment c'est généré",
+                    "mode_label": "Mode de fonctionnement",
+                    "mode_help": "Runtime génère le plan du site à chaque requête, pour les forums comptant au total moins de 10 000 discussions, utilisateurs, étiquettes et pages. Multi-file génère des fichiers compressés dans le dossier public selon un calendrier défini, pour les forums plus importants : cela nécessite la configuration du <a>planificateur de Flarum</a>.",
+                    "frequency_label": "Régénérer le plan du site",
+                    "last_build_time": "Dernière génération",
+                    "button": "Régénérer maintenant",
+                    "button_help": "Reconstruit tous les fichiers de plan du site. La tâche est mise en file d'attente si une file est configurée, sinon elle s'exécute immédiatement."
                 },
                 "build_success": "La reconstruction du plan du site a été mise en file d'attente avec succès. Consultez vos journaux pour suivre la progression.",
                 "build_error": "Échec de la mise en file d'attente de la reconstruction du plan du site. Veuillez vérifier vos journaux et la configuration de la file d'attente.",
