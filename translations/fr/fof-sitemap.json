@@ -2,21 +2,21 @@
     "fof-sitemap": {
         "admin": {
             "tabs": {
-                "advanced": ""
+                "advanced": "Avancé"
             },
             "sections": {
-                "profiles": "",
-                "tags": "",
-                "build": "",
-                "hints": "",
-                "performance": ""
+                "profiles": "Profils utilisateurs",
+                "tags": "Étiquettes",
+                "build": "Création du plan du site",
+                "hints": "Indications facultatives",
+                "performance": "Performance"
             },
             "settings": {
                 "listed": {
-                    "heading": "",
-                    "exclude_users": "",
-                    "exclude_users_help": "",
-                    "user_minimum": "",
+                    "heading": "Ce qui est listé",
+                    "exclude_users": "Ne pas inclure les profils utilisateurs",
+                    "exclude_users_help": "Les profils ne sont pas inclus dans le plan du site, et le fichier robots.txt demande aux moteurs de recherche de ne pas les explorer.",
+                    "user_minimum": "Nombre minimum de commentaires requis pour qu'un profil apparaisse dans la liste",
                     "user_minimum_help": "",
                     "exclude_tags": "",
                     "exclude_tags_help": "",
