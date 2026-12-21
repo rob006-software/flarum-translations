@@ -726,8 +726,7 @@ return [
 		'tag' => 'https://raw.githubusercontent.com/flarum/mcp/v2.1.0/locale/en.yml',
 	],
 	'flarum-mentions' => [
-		'tag' => 'https://raw.githubusercontent.com/flarum/mentions/v2.0.3/locale/en.yml',
-		'beta' => 'https://raw.githubusercontent.com/flarum/mentions/v2.1.0-beta.5/locale/en.yml',
+		'tag' => 'https://raw.githubusercontent.com/flarum/mentions/v2.1.0/locale/en.yml',
 	],
 	'flarum-messages' => [
 		'tag' => 'https://raw.githubusercontent.com/flarum/messages/v2.0.2/locale/en.yml',
