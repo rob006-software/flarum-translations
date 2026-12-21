@@ -4,10 +4,10 @@
             "disabled-reaction": "Du kannst diese Reaktion im Moment nicht verwenden, bitte aktualisiere die Seite",
             "warning": "Deine Reaktion wurde umgewandelt",
             "notification": "{username} hat auf deinen Post mit {reaction} reagiert",
-            "message_notification": "",
+            "message_notification": "{username} hat mit {reaction} auf deine Nachricht reagiert",
             "settings": {
                 "notify_post_reacted_label": "Jemand reagiert auf einen meiner Beiträge",
-                "notify_message_reacted_label": ""
+                "notify_message_reacted_label": "Jemand reagiert auf eine meiner Nachrichten"
             },
             "reacting-own-post": "Du kannst nicht auf deinen eigenen Beitrag reagieren",
             "modal": {
@@ -32,7 +32,7 @@
                 "react_posts_label": "Auf Beiträge reagieren",
                 "see_reactions_label": "Sehen, wer auf Beiträge reagiert hat",
                 "delete_post_reactions_label": "Reaktionen auf Beiträge löschen",
-                "react_messages_label": ""
+                "react_messages_label": "Auf Nachrichten reagieren"
             },
             "page": {
                 "cdn": {
