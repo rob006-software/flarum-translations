@@ -14,15 +14,15 @@
             },
             "sections": {
                 "discover": {
-                    "title": "Rozszerzenia",
-                    "search": "Szukaj…",
+                    "title": "Znajdź rozszerzenia",
+                    "search": "Szukaj rozszerzenia Flarum w serwisie Packagist",
                     "search_button": "Szukaj",
                     "searching": "Wyszukiwanie…",
                     "hint": "Rozszerzenia Flarum opublikowane w serwisie Packagist, od najczęściej używanych. Porzucone rozszerzenia pojawiają się tylko podczas wyszukiwania.",
                     "against": "Sprawdzono pod kątem wersji Flarum {version}, na której działa to forum.",
                     "no_match": "Nic w serwisie Packagist nie pasuje do „{query}”.",
-                    "empty_results": "Wygląda na to, że nie ma dostępnych rozszerzeń.",
-                    "server_error": "Usługa jest obecnie niedostępna, spróbuj ponownie później.",
+                    "empty_results": "Packagist nic nie zwrócił. To nietypowe – być może serwis ma chwilowe problemy.",
+                    "server_error": "Nie udało się wykonać wyszukiwania. Packagist może być nieosiągalny z tego serwera.",
                     "show_more": "Pokaż więcej",
                     "loading_more": "Wczytywanie…",
                     "open_packagist": "{name} w serwisie Packagist",
@@ -38,7 +38,7 @@
                     "extension": {
                         "downloads": "{count, plural, one {{formattedCount} pobranie} few {{formattedCount} pobrania} many {{formattedCount} pobrań} other {{formattedCount} pobrania}}",
                         "badges": {
-                            "abandoned": "Porzucone",
+                            "abandoned": "porzucone",
                             "fof": "Friends Of Flarum",
                             "flarum": "Flarum"
                         },
@@ -68,13 +68,13 @@
                     "title": "Zainstalowane ({count})"
                 },
                 "queue": {
-                    "title": "Kolejka",
+                    "title": "Ostatnie aktualizacje",
                     "flarum": "Flarum",
-                    "none": "Nie ma jeszcze żadnych zadań.",
+                    "none": "Na tym forum nie zaktualizowano, nie zainstalowano ani nie usunięto jeszcze niczego za pomocą menedżera rozszerzeń.",
                     "operations": {
-                        "extension_install": "Instalacja rozszerzenia",
-                        "extension_remove": "Usunięcie rozszerzenia",
-                        "extension_update": "Aktualizacja rozszerzenia",
+                        "extension_install": "Zainstalowano",
+                        "extension_remove": "Usunięto",
+                        "extension_update": "Zaktualizowano",
                         "update_check": "Sprawdzenie aktualizacji",
                         "update_global": "Aktualizacja wszystkich pakietów",
                         "update_major": "Aktualizacja do nowej wersji głównej",
@@ -82,7 +82,7 @@
                         "why_not": "Analiza, dlaczego nie można zaktualizować pakietu"
                     },
                     "statuses": {
-                        "failure": "Niepowodzenie",
+                        "failure": "Zatrzymano",
                         "rolled_back": "Wycofano",
                         "success": "Sukces",
                         "pending": "Oczekuje",
@@ -115,12 +115,12 @@
                 }
             },
             "extensions": {
-                "install": "Zainstaluj nowe rozszerzenie",
-                "already_installed": "To rozszerzenie jest już zainstalowane",
+                "install": "Zainstaluj",
+                "already_installed": "zainstalowane",
                 "update": "Aktualizuj",
                 "update_one": "Aktualizuj {name}",
                 "repin_confirm": "To forum wymaga dokładnej wersji {count, plural, one {# rozszerzenia} other {# rozszerzeń}}, więc nie można zainstalować nowszej, dopóki to wymaganie się nie zmieni. Jeśli kontynuujesz, plik composer.json zostanie zaktualizowany tak, aby wymagał nowej wersji, zanim cokolwiek zostanie pobrane. Wycofanie aktualizacji przywróci również poprzednie wymaganie.",
-                "remove": "Odinstaluj",
+                "remove": "Usuń",
                 "remove_files": "Usuń pliki",
                 "remove_confirm": "Czy na pewno chcesz usunąć pliki rozszerzenia {name} z tego serwera? Tylko tyle zrobiłby Composer. Stare pliki zostaną zachowane, więc można to wycofać. Tabele w bazie danych i ustawienia rozszerzenia pozostaną bez zmian – usuwa je przycisk „Wyczyść” w samym Flarum. Jeśli nie zamierzasz wracać do tego rozszerzenia, warto najpierw go użyć.",
                 "enabled": "włączone",
@@ -142,7 +142,7 @@
                 "update_hard_label": "Twarda aktualizacja"
             },
             "updater": {
-                "up_to_date": "Brak oczekujących aktualizacji.",
+                "up_to_date": "Wszystko, co można sprawdzić, jest aktualne.",
                 "some_newer": "{count, plural, one {# rozszerzenie ma} few {# rozszerzenia mają} many {# rozszerzeń ma} other {# rozszerzenia ma}} nowszą wersję.",
                 "core_newer": "Samo Flarum ma nowszą wersję.",
                 "some_newer_and_core": "{count, plural, one {# rozszerzenie ma} few {# rozszerzenia mają} many {# rozszerzeń ma} other {# rozszerzenia ma}} nowszą wersję. Samo Flarum również.",
@@ -165,7 +165,7 @@
                     "open": "Zobacz",
                     "dismiss": "Nie teraz"
                 },
-                "flarum": "Rdzeń Flarum",
+                "flarum": "Samo Flarum",
                 "core": {
                     "loading": "Sprawdzanie Flarum…",
                     "running": "To forum działa na Flarum {version}.",
@@ -269,13 +269,13 @@
                 "stop_failed": "Nie udało się zatrzymać aktualizacji."
             },
             "composer": {
-                "title": "Composer",
+                "title": "Źródła",
                 "config_failed": "Menedżer rozszerzeń nie mógł odczytać pliku composer.json. Nic nie zostało zmienione.",
                 "add_repository_label": "Dodaj repozytorium",
                 "remove_repository_label": "Usuń {name}",
                 "repositories": {
-                    "label": "Repozytoria",
-                    "help": "Dodaj kolejne repozytoria, z których można instalować pakiety. Jest to zaawansowana funkcja – nie dodawaj repozytoriów, którym nie ufasz, ponieważ mogą zostać wykorzystane do uruchomienia złośliwego kodu na Twoim serwerze.\n",
+                    "label": "Gdzie Composer szuka pakietów",
+                    "help": "Rozszerzenia, których nie ma w serwisie Packagist – z Twoich prywatnych repozytoriów lub z płatnych sklepów z rozszerzeniami – trzeba dodać tutaj, zanim Composer będzie mógł je znaleźć.",
                     "none": "Tylko Packagist. Nie można instalować pakietów prywatnych ani płatnych.",
                     "stat": "{count, plural, one {repozytorium} few {repozytoria} many {repozytoriów} other {repozytorium}}",
                     "filter": "Filtruj repozytoria",
@@ -285,9 +285,9 @@
                     "duplicate": "To repozytorium jest już na liście.",
                     "will_add": "Dodaje {name} z {where}.",
                     "types": {
-                        "vcs": "vcs",
-                        "composer": "composer",
-                        "path": "path",
+                        "vcs": "Repozytorium Git",
+                        "composer": "Repozytorium Composera",
+                        "path": "Katalog na tym serwerze",
                         "artifact": "Katalog z archiwami pakietów"
                     },
                     "type_help": {
@@ -308,15 +308,15 @@
                     }
                 },
                 "minimum_stability": {
-                    "label": "Minimalna stabilność",
-                    "help": "Rodzaj pakietów, które mogą zostać zainstalowane. Nie zmieniaj tego ustawienia, jeśli nie wiesz, co robisz.",
+                    "label": "Jak dopracowane muszą być wydania",
+                    "help": "Composer odrzuca wszystko, co jest mniej dopracowane. Gdy to ustawienie jest zbyt restrykcyjne, Composer zgłasza błąd, że pakietu „could not be found in any version”, co brzmi tak, jakby pakiet nie istniał, a nie jakby ustawienie było nieprawidłowe.",
                     "stat": "najniższy akceptowany poziom stabilności",
                     "recommended": "zalecane",
                     "prefer_stable": "Mimo to preferuj stabilne wydanie, jeśli istnieje",
                     "prefer_stable_help": "Gdy rozszerzenie ma zarówno działające wydanie beta, jak i finalne, wybierane jest wydanie finalne.",
                     "options": {
-                        "stable": "Stabilna (zalecana)",
-                        "rc": "Release Candidate",
+                        "stable": "Stabilna",
+                        "rc": "RC",
                         "beta": "Beta",
                         "alpha": "Alfa",
                         "dev": "Deweloperska"
@@ -340,12 +340,12 @@
                 "edit_repository_label": "Edytuj repozytorium"
             },
             "auth_config": {
-                "title": "Metody uwierzytelniania",
+                "title": "Dane uwierzytelniające",
                 "help": "Dla prywatnych repozytoriów i płatnych sklepów z rozszerzeniami. Przechowywane w pliku auth.json, który odczytuje Composer i który znajduje się poza katalogiem publicznym witryny.",
-                "no_auth_methods_configured": "Nie skonfigurowano żadnych metod uwierzytelniania. Jest to opcjonalna, zaawansowana funkcja, która pozwala instalować pakiety z prywatnych repozytoriów.",
+                "no_auth_methods_configured": "Brak zapisanych danych. Pobieranie z prywatnych i płatnych repozytoriów się nie powiedzie.",
                 "stat": "{count, plural, one {host z danymi logowania} few {hosty z danymi logowania} many {hostów z danymi logowania} other {hosta z danymi logowania}}",
-                "add_label": "Nowa metoda uwierzytelniania",
-                "edit_label": "Edytuj metodę uwierzytelniania",
+                "add_label": "Dodaj dane uwierzytelniające",
+                "edit_label": "Zastąp",
                 "remove_host_label": "Usuń {name}",
                 "remove_q": "Usunąć?",
                 "submit_button": "Zapisz dane uwierzytelniające",
@@ -360,7 +360,7 @@
                     "token": "Token"
                 },
                 "add_modal": {
-                    "host_placeholder": "przykład: bearer.flarum.org",
+                    "host_placeholder": "github.com",
                     "username_placeholder": "nazwa użytkownika",
                     "secret_placeholder": "token lub hasło",
                     "host_label": "Host",
@@ -370,9 +370,9 @@
                     "unchanged_token_placeholder": "(bez zmian)"
                 },
                 "types": {
-                    "github-oauth": "GitHub OAuth",
+                    "github-oauth": "Token GitHub",
                     "gitlab-token": "Token GitLab",
-                    "bearer": "HTTP Bearer",
+                    "bearer": "Token Bearer",
                     "http-basic": "Nazwa użytkownika i hasło",
                     "gitlab-oauth": "GitLab OAuth"
                 },
