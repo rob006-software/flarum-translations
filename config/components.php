@@ -834,7 +834,7 @@ return [
 		'tag' => 'https://raw.githubusercontent.com/FriendsOfFlarum/discussion-views/2.0.0/resources/locale/en.yml',
 	],
 	'fof-disposable-emails' => [
-		'beta' => 'https://raw.githubusercontent.com/FriendsOfFlarum/disposable-emails/2.0.0-beta.1/locale/en.yml',
+		'tag' => 'https://raw.githubusercontent.com/FriendsOfFlarum/disposable-emails/2.0.0/locale/en.yml',
 	],
 	'fof-doorman' => [
 		'tag' => 'https://raw.githubusercontent.com/FriendsOfFlarum/doorman/3.0.1/resources/locale/en.yml',
