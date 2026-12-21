@@ -8790,11 +8790,29 @@
         "peopleinside-powcaptcha": {
             "admin": {
                 "logs": {
+                    "actions": {
+                        "forgot": "d41d8cd98f00b204e9800998ecf8427e afabb5188d4961e3b35b2f47b93130d5",
+                        "login": "d41d8cd98f00b204e9800998ecf8427e 7f9485d489d45e462aeec0849d347bf9",
+                        "signup": "d41d8cd98f00b204e9800998ecf8427e cb92df127563cf32f8a76e54722dc3be",
+                        "token": "d41d8cd98f00b204e9800998ecf8427e be4e147b2c474d406b1b5b7b71807525"
+                    },
                     "clear": "d41d8cd98f00b204e9800998ecf8427e f750b08d1190e8220aa13375c061019e",
+                    "col_ip": "d41d8cd98f00b204e9800998ecf8427e 87aeb4999b1e415230ced2c7833a4e38",
+                    "col_reason": "d41d8cd98f00b204e9800998ecf8427e 3b3900d200dc3b51bd3b801a969ef3f6",
+                    "col_result": "d41d8cd98f00b204e9800998ecf8427e b4c0c54c1bdf3e3a8a2da9ac364d281a",
+                    "col_time": "d41d8cd98f00b204e9800998ecf8427e 651714fffc291ba7228f2ee61f8b548e",
                     "counter": "d41d8cd98f00b204e9800998ecf8427e fd9e794950d4115427d93bcfb0339f6d",
                     "filter_all": "d41d8cd98f00b204e9800998ecf8427e 904194c95bd357ff915f86f4d15f6b71",
+                    "filter_fail": "d41d8cd98f00b204e9800998ecf8427e 51f342dbba60d03a43ec556aa6443967",
                     "filter_ok": "d41d8cd98f00b204e9800998ecf8427e da801665f06bc25cfff97765d243bc1a",
+                    "reasons": {
+                        "cache_error": "d41d8cd98f00b204e9800998ecf8427e 1e7863d19cf3fdbd3bd08343f918c134",
+                        "ok": "d41d8cd98f00b204e9800998ecf8427e d5cd17da85966f1c6481941b2799c7e7",
+                        "too_fast": "d41d8cd98f00b204e9800998ecf8427e 2ec5a34b10442144a4cc3c3cf771a70c"
+                    },
                     "refresh": "d41d8cd98f00b204e9800998ecf8427e 1d6b573e7120097311696dc230ece96f",
+                    "result_fail": "d41d8cd98f00b204e9800998ecf8427e 51f342dbba60d03a43ec556aa6443967",
+                    "result_ok": "d41d8cd98f00b204e9800998ecf8427e da801665f06bc25cfff97765d243bc1a",
                     "title": "d41d8cd98f00b204e9800998ecf8427e 2953e20eab8f93ada5d243284cb16a55"
                 },
                 "settings": {
@@ -8807,6 +8825,16 @@
                     "privacy_align_left": "d41d8cd98f00b204e9800998ecf8427e 44dfc445a0b8b94dd69fb46437d310ea",
                     "privacy_align_right": "d41d8cd98f00b204e9800998ecf8427e 61c062b7ce05f5d06080a1bcb075af63",
                     "privacy_url_label": "d41d8cd98f00b204e9800998ecf8427e fbc610092e411851a3b0b52ced27b9ab"
+                },
+                "widget": {
+                    "cell_blocked": "d41d8cd98f00b204e9800998ecf8427e d547e4b8af3fe1e47f8ef670201aceba",
+                    "cell_passed": "d41d8cd98f00b204e9800998ecf8427e da801665f06bc25cfff97765d243bc1a",
+                    "load_error": "d41d8cd98f00b204e9800998ecf8427e de5ce5588de15fd46ecabd0fcf34ba42",
+                    "open_logs": "d41d8cd98f00b204e9800998ecf8427e bfb2003fa341b5b932cad625a8520a66",
+                    "refresh": "d41d8cd98f00b204e9800998ecf8427e 1d6b573e7120097311696dc230ece96f",
+                    "title": "d41d8cd98f00b204e9800998ecf8427e b39f80ab057db5178ea2b944d8498ab5",
+                    "today": "d41d8cd98f00b204e9800998ecf8427e 72b9dfaa8a20b993e1ae7551393ea6c8",
+                    "week": "d41d8cd98f00b204e9800998ecf8427e d476c46175fe7f7e8785c5fccc0040e7"
                 }
             }
         }
