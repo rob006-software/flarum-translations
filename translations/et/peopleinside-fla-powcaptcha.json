@@ -89,7 +89,7 @@
                     "expired": "",
                     "too_fast": "Liiga kiiresti saadetud",
                     "bad_solution": "",
-                    "replayed": "",
+                    "replayed": "Kinnituskoodi on juba kasutatatud",
                     "honeypot": "",
                     "rate_limited": "",
                     "signup_limit": "",
@@ -112,25 +112,25 @@
         },
         "forum": {
             "solving": "",
-            "verified": "",
-            "error": "",
-            "rate_limited": "",
-            "retry": "",
+            "verified": "Turvakontroll on läbitud",
+            "error": "Turvakontroll ebaõnnestus. Palun proovi uuesti.",
+            "rate_limited": "Liiga palju katseid. Proovi uuesti {seconds} sekundi pärast.",
+            "retry": "Proovi uuesti",
             "challenge_not_ready": "",
             "privacy": {
-                "toggle": "",
+                "toggle": "Privaatsus",
                 "title": "",
                 "intro": "",
                 "data": "",
                 "behavior": "",
                 "ip": "",
                 "ip_days": "",
-                "policy": ""
+                "policy": "Loe privaatsuspoliitikat"
             }
         },
         "validation": {
-            "pow_captcha": "",
-            "rate_limited": "",
+            "pow_captcha": "Turvakontrolli kinnitamine ebaõnnestus. Palun proovi uuesti.",
+            "rate_limited": "Liiga palju katseid sinu võrgust. Palun proovi uuesti.",
             "signup_limit": ""
         }
     }
