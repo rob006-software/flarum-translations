@@ -80,13 +80,13 @@
                     "title": "Installiert ({count})"
                 },
                 "queue": {
-                    "title": "Warteschlange",
+                    "title": "Kürzliche Aktualisierungen",
                     "flarum": "Flarum",
-                    "none": "Es gibt noch keine Aufgaben.",
+                    "none": "Bislang wurde in diesem Forum noch nichts über den Extension Manager aktualisiert, installiert oder entfernt.",
                     "operations": {
-                        "extension_install": "Erweiterung installieren",
-                        "extension_remove": "Erweiterung entfernen",
-                        "extension_update": "Erweiterung aktualisieren",
+                        "extension_install": "Installiert",
+                        "extension_remove": "Entfernt",
+                        "extension_update": "Aktualisiert",
                         "update_check": "Nach Updates suchen",
                         "update_global": "Alle Softwarepakete aktualisieren",
                         "update_major": "Großes Update",
@@ -94,7 +94,7 @@
                         "why_not": "Analysieren, warum ein Paket nicht aktualisiert werden kann"
                     },
                     "statuses": {
-                        "failure": "Fehlgeschlagen",
+                        "failure": "Gestoppt",
                         "rolled_back": "Rückgängig gemacht",
                         "success": "Erfolgreich",
                         "pending": "Ausstehend",
@@ -127,8 +127,8 @@
                 }
             },
             "extensions": {
-                "install": "Neue Erweiterung installieren",
-                "already_installed": "Diese Erweiterung ist bereits installiert",
+                "install": "Installieren",
+                "already_installed": "installiert",
                 "update": "Aktualisieren",
                 "update_one": "{name} aktualisieren",
                 "repin_confirm": "Dieses Forum erfordert eine bestimmte Version {count, plural, one {einer Erweiterung} other {von # Erweiterungen}}; daher kann eine neuere Version erst installiert werden, wenn diese Anforderung geändert wird. Wenn du fortfährst, wird die Datei „composer.json“ aktualisiert, sodass die neue Version vorausgesetzt wird, bevor etwas heruntergeladen wird. Durch ein Rollback wird die Anforderung wieder auf den ursprünglichen Stand zurückgesetzt.",
@@ -154,7 +154,7 @@
                 "update_hard_label": "Hard-Aktualisierung"
             },
             "updater": {
-                "up_to_date": "Keine ausstehenden Aktualisierungen.",
+                "up_to_date": "Alles, was überprüft werden kann, ist auf dem neuesten Stand.",
                 "some_newer": "{count, plural, one {# Erweiterung hat} other {# Erweiterungen haben}} eine neuere Version.",
                 "core_newer": "Von Flarum selbst gibt es eine neuere Version.",
                 "some_newer_and_core": "{count, plural, one {# Erweiterung hat} other {# Erweiterungen haben}} eine neuere Version und von Flarum auch.",
@@ -177,7 +177,7 @@
                     "open": "Näher ansehen",
                     "dismiss": "Nicht jetzt"
                 },
-                "flarum": "Flarum Core",
+                "flarum": "Flarum selbst",
                 "core": {
                     "loading": "Flarum wird geprüft…",
                     "running": "Dieses Forum verwendet Flarum {version}.",
