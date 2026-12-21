@@ -521,6 +521,9 @@ return [
 	'ernestdefoe-renown' => [
 		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/renown/1.6.1/locale/en.yml',
 	],
+	'ernestdefoe-gridiron-nation' => [
+		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/gridiron-nation/2.3.19/locale/en.yml',
+	],
 	'ernestdefoe-respawn' => [
 		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/respawn/3.0.8/locale/en.yml',
 	],
