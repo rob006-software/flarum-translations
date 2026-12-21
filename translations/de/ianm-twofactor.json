@@ -110,7 +110,7 @@
                 "add_submit": "Weiter zu deinem Sicherheitsschlüssel",
                 "added_confirmation": "Dein Sicherheitsschlüssel wurde hinzugefügt.",
                 "removed_confirmation": "Dein Sicherheitsschlüssel wurde entfernt.",
-                "confirm_remove": "",
+                "confirm_remove": "Den Sicherheitsschlüssel „{name}“ entfernen? Du kannst dich weiterhin mit deiner Authentifizierungs-App anmelden.",
                 "use_key_button": "Sicherheitsschlüssel verwenden",
                 "cancelled": "Der Sicherheitsschlüssel wurde nicht verwendet. Bitte versuche es erneut.",
                 "two_factor_required": "Aktiviere die Zwei-Faktor-Authentifizierung (2FA) mit einer Authentifizierungs-App, bevor du einen Sicherheitsschlüssel hinzufügst.",
@@ -118,34 +118,34 @@
                 "name_invalid": "Gib dem Schlüssel einen Namen mit maximal 50 Zeichen.",
                 "invalid_credential": "Der Sicherheitsschlüssel konnte nicht hinzugefügt werden. Bitte versuche es erneut.",
                 "already_registered": "Dieser Sicherheitsschlüssel wurde bereits hinzugefügt.",
-                "no_keys": ""
+                "no_keys": "In deinem Konto sind keine Sicherheitsschlüssel mehr hinterlegt. Bitte verwende einen Code aus deiner Authentifizierungs-App."
             },
             "log_in": {
                 "two_factor_placeholder": "2FA-Sicherheitsschlüssel, z.B. 123456",
                 "two_factor_required_message": "Ein gültiger 2FA Sicherheitsschlüssel wird benötigt um fortzufahren.",
                 "two_factor_incorrect_message": "Der 2FA-Token ist falsch. Bitte versuche es erneut.",
-                "two_factor_restart_message": ""
+                "two_factor_restart_message": "Bitte melde dich erneut an, um fortzufahren."
             }
         },
         "email": {
             "subject": {
                 "status_changed": "Zwei-Faktor-Authentifizierung für dein Konto {type}",
-                "backup_codes_regenerated": "",
+                "backup_codes_regenerated": "Neue Backup-Codes für die Zwei-Faktor-Authentifizierung deines Kontos",
                 "security_key_added": "Ein Sicherheitsschlüssel würde zu deinem Konto hinzugefügt",
                 "security_key_removed": "Ein Sicherheitsschlüssel würde von deinem Konto entfernt"
             },
             "body": {
                 "status_changed": "Die Zwei-Faktor-Authentifizierung für dein Konto auf {forum_url} wurde {type}.\n\nWenn du diese Änderung vorgenommen hast, sind keine weiteren Schritte notwendig. Solltest du diese Umstellung nicht autorisiert haben, kontaktiere bitte umgehend die Forum-Administratoren.\n",
-                "backup_codes_regenerated": "",
-                "security_key_added": "",
-                "security_key_removed": ""
+                "backup_codes_regenerated": "Für dein Konto auf {forum_url} wurden neue Sicherungscodes für die Zwei-Faktor-Authentifizierung generiert. Deine bisherigen Sicherungscodes funktionieren nicht mehr.\n\nWenn du diese Aktion selbst veranlasst hast, sind keine weiteren Schritte erforderlich. Falls du diese Änderung nicht autorisiert hast, wende dich bitte umgehend an die Administratoren des Forums.\n",
+                "security_key_added": "Der Sicherheitsschlüssel „{key_name}“ wurde deinem Konto auf {forum_url} hinzugefügt. Er kann nun anstelle eines Codes aus deiner Authentifizierungs-App verwendet werden.\n\nWenn du diesen Schlüssel hinzugefügt hast, sind keine weiteren Schritte erforderlich. Falls nicht, wende dich bitte umgehend an die Administratoren des Forums.\n",
+                "security_key_removed": "Der Sicherheitsschlüssel „{key_name}“ wurde aus deinem Konto auf {forum_url} entfernt.\n\nFalls du diesen Schlüssel selbst entfernt hast, sind keine weiteren Schritte erforderlich. Falls nicht, wende dich bitte umgehend an die Administratoren des Forums.\n"
             },
             "status_type": {
                 "enabled": "aktiviert",
                 "disabled": "deaktiviert",
                 "device_changed": "Gerät geändert",
-                "security_key_added": "",
-                "security_key_removed": ""
+                "security_key_added": "Sicherheitsschlüssel hinzugefügt",
+                "security_key_removed": "Sicherheitsschlüssel entfernt"
             }
         },
         "views": {
@@ -153,8 +153,8 @@
                 "two_factor_token_placeholder": "2FA-Token (wenn für dein Konto aktiviert)",
                 "two_factor_required_message": "Für dieses Konto ist die Zwei-Faktor-Authentifizierung aktiviert. Gib das Token aus deiner Authentifizierungs-App oder einen Sicherungscode ein.",
                 "two_factor_incorrect_message": "Der 2FA-Token ist falsch. Bitte versuche es erneut.",
-                "use_security_key_button": "",
-                "security_key_failed": ""
+                "use_security_key_button": "Sicherheitsschlüssel verwenden",
+                "security_key_failed": "Der Sicherheitsschlüssel wurde nicht verwendet. Bitte versuche es erneut."
             },
             "reset_password": {
                 "two_factor_token_label": "2FA Sicherheitsschlüssel"
@@ -193,10 +193,10 @@
                     "two_factor_enabled": "Zwei-Faktor-Authentifizierung für {username} aktiviert",
                     "two_factor_disabled": "Zwei-Faktor-Authentifizierung für {username} deaktiviert",
                     "two_factor_device_changed": "Gerät zur Zwei-Faktor-Authentifizierung für {username} geändert",
-                    "two_factor_backup_codes_regenerated": "",
+                    "two_factor_backup_codes_regenerated": "Die Zwei-Faktor-Backup-Codes für {username} wurden neu erstellt",
                     "two_factor_backup_code_used": "Zwei-Faktor-Sicherungscode für {username} verwendet ({remaining} verbleibend)",
-                    "two_factor_security_key_added": "",
-                    "two_factor_security_key_removed": ""
+                    "two_factor_security_key_added": "Sicherheitsschlüssel „{name}“ für {username} hinzugefügt",
+                    "two_factor_security_key_removed": "Sicherheitsschlüssel „{name}“ für {username} entfernt"
                 },
                 "group": {
                     "two_factor_required": "Zwei-Faktor-Authentifizierung für Gruppe {name} erforderlich",
