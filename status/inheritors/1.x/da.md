@@ -2,7 +2,7 @@
 
 Translations for Danish (`da`) are inherited from Flarum 1.x, but they can be adjusted
 independently after inheritance. This page lists all strings which have the same source string on both
-sides, but do not match between them: **2** are translated differently and **347** are
+sides, but do not match between them: **2** are translated differently and **346** are
 translated only in `da`. Altogether they cover **10** components.
 
 <!-- {% raw %} -->
@@ -16,7 +16,7 @@ translated only in `da`. Altogether they cover **10** components.
 | `flarum-bbcode` | 0 | [1](#flarum-bbcode-missing) |
 | `flarum-flags` | 0 | [5](#flarum-flags-missing) |
 | `flarum-likes` | 0 | [1](#flarum-likes-missing) |
-| `flarum-mentions` | 0 | [11](#flarum-mentions-missing) |
+| `flarum-mentions` | 0 | [10](#flarum-mentions-missing) |
 | `flarum-suspend` | [1](#flarum-suspend) | [1](#flarum-suspend-missing) |
 | `flarum-tags` | 0 | [8](#flarum-tags-missing) |
 | `fof-byobu` | 0 | [60](#fof-byobu-missing) |
@@ -570,14 +570,6 @@ These strings are translated only in `da`, so there is nothing to inherit from F
 
 ```diff
 +{mentioner_display_name} nævnte en af dine grupper i {title}
-```
-
-#### [`flarum-mentions.forum.group_mention.deleted_text`](https://weblate.rob006.net/translate/flarum2/flarum-mentions/da/?q=context%3A%3D%22flarum-mentions.forum.group_mention.deleted_text%22)
-
-> \[unknown group\]
-
-```diff
-+[ukendt gruppe]
 ```
 
 #### [`flarum-mentions.forum.mentioned_by.load_more_button`](https://weblate.rob006.net/translate/flarum2/flarum-mentions/da/?q=context%3A%3D%22flarum-mentions.forum.mentioned_by.load_more_button%22)

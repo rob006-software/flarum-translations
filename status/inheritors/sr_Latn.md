@@ -115,7 +115,7 @@ Unesite <del>heksadecimalnu vrednost</del><ins>heksadecimalni</ins> <del>za</del
 
 #### [`core.admin.appearance.favicon_text`](https://weblate.rob006.net/translate/flarum2/core/sr_Latn/?q=context%3A%3D%22core.admin.appearance.favicon_text%22)
 
-> Upload an image to be displayed as the forum's shortcut icon.
+> Upload an image to be displayed as the forum's icon in browser tabs and bookmarks. A square image at least 48 pixels across stays sharp; an .ico file works too.
 
 ```diff
 -Pošaljite sliku koja će biti korišćena kao ikona prečice za forum.
@@ -2922,6 +2922,7 @@ These strings are translated only in `sr_Latn`, so there is nothing to inherit f
 
 > The current format for user mentions is @"Display Name"#ID.
 > This setting allows using the old format of @Username, however it will still be converted to the new format upon saving.
+> Selecting a suggestion always inserts the current format.
 >
 
 ```diff

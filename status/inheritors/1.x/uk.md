@@ -2,8 +2,8 @@
 
 Translations for Ukrainian (`uk`) are inherited from Flarum 1.x, but they can be adjusted
 independently after inheritance. This page lists all strings which have the same source string on both
-sides, but do not match between them: **42** are translated differently and **14** are
-translated only in `uk`. Altogether they cover **7** components.
+sides, but do not match between them: **40** are translated differently and **14** are
+translated only in `uk`. Altogether they cover **6** components.
 
 <!-- {% raw %} -->
 
@@ -15,7 +15,6 @@ translated only in `uk`. Altogether they cover **7** components.
 | `clarkwinkelmann-popular-discussion-badge` | [11](#clarkwinkelmann-popular-discussion-badge) | 0 |
 | `clarkwinkelmann-who-read` | [23](#clarkwinkelmann-who-read) | 0 |
 | `core` | [2](#core) | 0 |
-| `flarum-extension-manager` | [2](#flarum-extension-manager) | 0 |
 | `flarum-likes` | [4](#flarum-likes) | 0 |
 | `forumfortress-flarum` | 0 | [7](#forumfortress-flarum-missing) |
 | `huoxin-filter-rule-manager` | 0 | [7](#huoxin-filter-rule-manager-missing) |
@@ -412,27 +411,6 @@ Each entry contains the English source string, followed by a diff between the tr
 ```diff
 -Щось пішло не так під час спроби завантаження повної версії цього сайту.
 +Не вдалося завантажити повну версію сайту. Спробуйте перезавантажити сторінку без кешу.
-```
-
-
-### `flarum-extension-manager`
-
-#### [`flarum-extension-manager.admin.auth_config.types.gitlab-token`](https://weblate.rob006.net/translate/flarum2/flarum-extension-manager/uk/?q=context%3A%3D%22flarum-extension-manager.admin.auth_config.types.gitlab-token%22)
-
-> GitLab Token
-
-```diff
--GitLab Token
-+Токен GitLab
-```
-
-#### [`flarum-extension-manager.admin.updater.flarum`](https://weblate.rob006.net/translate/flarum2/flarum-extension-manager/uk/?q=context%3A%3D%22flarum-extension-manager.admin.updater.flarum%22)
-
-> Flarum Core
-
-```diff
--Flarum Core
-+Ядро Flarum
 ```
 
 

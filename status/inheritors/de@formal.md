@@ -2,7 +2,7 @@
 
 Translations for German (formal) (`de@formal`) are inherited from German informal variant, but they can be adjusted
 independently after inheritance. This page lists all strings which have the same source string on both
-sides, but do not match between them: **370** are translated differently and **3** are
+sides, but do not match between them: **360** are translated differently and **3** are
 translated only in `de@formal`. Altogether they cover **57** components.
 
 <!-- {% raw %} -->
@@ -23,7 +23,7 @@ translated only in `de@formal`. Altogether they cover **57** components.
 | `ernestdefoe-social-groups` | 0 | [3](#ernestdefoe-social-groups-missing) |
 | `flarum-approval` | [2](#flarum-approval) | 0 |
 | `flarum-emoji` | [1](#flarum-emoji) | 0 |
-| `flarum-extension-manager` | [13](#flarum-extension-manager) | 0 |
+| `flarum-extension-manager` | [3](#flarum-extension-manager) | 0 |
 | `flarum-flags` | [5](#flarum-flags) | 0 |
 | `flarum-gdpr` | [14](#flarum-gdpr) | 0 |
 | `flarum-likes` | [4](#flarum-likes) | 0 |
@@ -195,7 +195,7 @@ Das Forum befindet sich nicht mehr im Wartungsmodus. Die Erweiterung „Bisect�
 
 #### [`core.admin.advanced.search.cjk_mode_help`](https://weblate.rob006.net/translate/flarum2/core/de@formal/?q=context%3A%3D%22core.admin.advanced.search.cjk_mode_help%22)
 
-> Enable if your forum is primarily in Chinese, Japanese, or Korean. The database's word-based search cannot match parts of CJK text, so this switches to a substring match that can. It is slower on very large forums, where configuring a CJK-aware fulltext parser at the database level (such as MySQL/MariaDB's ngram parser) is a faster alternative.
+> Enable if your forum is primarily in Chinese, Japanese, or Korean. The database's word-based search cannot match parts of CJK text, so this switches to a substring match that can. It is slower on very large forums, where configuring a CJK-aware fulltext parser at the database level (such as MySQL/MariaDB's ngram parser) is a faster alternative. A single CJK character is often a whole word, so you may also want to lower the minimum search length.
 
 ```diff
 -Aktiviere diese Option, wenn dein Forum hauptsächlich auf Chinesisch, Japanisch oder Koreanisch verwendet wird. Die wortbasierte Suche der Datenbank kann keine Teilzeichenfolgen in CJK-Texten finden, daher wird hier auf eine Teilzeichenfolgen-Suche umgeschaltet, die dies ermöglicht. Bei sehr großen Foren ist dieser Vorgang langsamer; in diesem Fall ist die Konfiguration eines CJK-fähigen Volltext-Parsers auf Datenbankebene (wie beispielsweise der ngram-Parser von MySQL/MariaDB) eine schnellere Alternative.
@@ -250,7 +250,7 @@ Die Ankündigungen konnten nicht geladen werden. Bitte <del>versuche</del><ins>v
 
 #### [`core.admin.appearance.favicon_text`](https://weblate.rob006.net/translate/flarum2/core/de@formal/?q=context%3A%3D%22core.admin.appearance.favicon_text%22)
 
-> Upload an image to be displayed as the forum's shortcut icon.
+> Upload an image to be displayed as the forum's icon in browser tabs and bookmarks. A square image at least 48 pixels across stays sharp; an .ico file works too.
 
 ```diff
 -Lade ein Bild hoch, welches als Favicon für das Forum verwendet wird.
@@ -1598,31 +1598,9 @@ Auf eine Diskussion <del>antworten </del>ohne Genehmigung<ins> antworten</ins>
 
 ### `flarum-extension-manager`
 
-#### [`flarum-extension-manager.admin.auth_config.delete_confirmation`](https://weblate.rob006.net/translate/flarum2/flarum-extension-manager/de@formal/?q=context%3A%3D%22flarum-extension-manager.admin.auth_config.delete_confirmation%22)
-
-> Are you sure you want to delete this authentication method?
-
-```diff
--Bist du sicher, dass du diese Authentifizierungsmethode löschen möchtest?
-+Sind sie sicher, dass sie diese Authentifizierungsmethode löschen möchten?
-```
-
-<del>Bist</del><ins>Sind</ins> <del>du</del><ins>sie</ins> sicher, dass <del>du</del><ins>sie</ins> diese Authentifizierungsmethode löschen <del>möchtest?</del><ins>möchten?</ins>
-
-#### [`flarum-extension-manager.admin.composer.delete_repository_confirmation`](https://weblate.rob006.net/translate/flarum2/flarum-extension-manager/de@formal/?q=context%3A%3D%22flarum-extension-manager.admin.composer.delete_repository_confirmation%22)
-
-> Are you sure you want to delete this repository? All extensions installed from this repository will be removed.
-
-```diff
--Bist du sicher, dass du dieses Repository löschen willst? Alle daraus installierten Erweiterungen werden entfernt.
-+Sind sie sicher, dass sie dieses Repository löschen wollen? Alle daraus installierten Erweiterungen werden entfernt.
-```
-
-<del>Bist</del><ins>Sind</ins> <del>du</del><ins>sie</ins> sicher, dass <del>du</del><ins>sie</ins> dieses Repository löschen <del>willst?</del><ins>wollen?</ins> Alle daraus installierten Erweiterungen werden entfernt.
-
 #### [`flarum-extension-manager.admin.composer.minimum_stability.help`](https://weblate.rob006.net/translate/flarum2/flarum-extension-manager/de@formal/?q=context%3A%3D%22flarum-extension-manager.admin.composer.minimum_stability.help%22)
 
-> The type of packages allowed to be installed. Do not change this unless you know what you are doing.
+> Composer refuses anything less finished than this. The error it gives when the setting is too strict says the package "could not be found in any version", which sounds like the package is missing rather than like a setting is wrong.
 
 ```diff
 -Die Art von Paketen, die installiert werden dürfen. Ändere dies nur, wenn du weißt, was du tust.
@@ -1642,8 +1620,7 @@ Die Art von Paketen, die installiert werden dürfen. <del>Ändere</del><ins>Änd
 
 #### [`flarum-extension-manager.admin.composer.repositories.help`](https://weblate.rob006.net/translate/flarum2/flarum-extension-manager/de@formal/?q=context%3A%3D%22flarum-extension-manager.admin.composer.repositories.help%22)
 
-> Add additional repositories to install packages from. This is an advanced feature, do not add repositories that are not trusted, as they can be used to execute malicious code on your server.
->
+> Extensions that are not on Packagist — your own private repositories, or a paid marketplace — have to be listed here before Composer can find them.
 
 ```diff
 -Füge zusätzliche Repositories hinzu, um Pakete daraus zu installieren. Das ist eine fortgeschrittene Funktion, füge keine Repositories hinzu, denen du nicht vertraust, da sie genutzt werden können, um schädlichen Code auf deinem Server auszuführen.
@@ -1652,100 +1629,6 @@ Die Art von Paketen, die installiert werden dürfen. <del>Ändere</del><ins>Änd
 ```
 
 <del>Füge</del><ins>Fügen sie</ins> zusätzliche Repositories hinzu, um Pakete daraus zu installieren. <del>Das</del><ins>Dies</ins> ist eine fortgeschrittene Funktion, <del>füge</del><ins>fügen sie</ins> keine Repositories hinzu, denen <del>du</del><ins>sie</ins> nicht <del>vertraust,</del><ins>vertrauen,</ins> da sie genutzt werden können, um schädlichen Code auf <del>deinem</del><ins>ihrem</ins> Server auszuführen.<br />
-
-#### [`flarum-extension-manager.admin.exceptions.composer_command_failure`](https://weblate.rob006.net/translate/flarum2/flarum-extension-manager/de@formal/?q=context%3A%3D%22flarum-extension-manager.admin.exceptions.composer_command_failure%22)
-
-> Failed to execute. Check the composer logs in storage/logs/composer.
-
-```diff
--Ausführung fehlgeschlagen. Überprüfe die Composer-Logs in storage/logs/composer.
-+Ausführung fehlgeschlagen. Überprüfen sie die Composer-Logs in storage/logs/composer.
-```
-
-Ausführung fehlgeschlagen. <del>Überprüfe</del><ins>Überprüfen sie</ins> die Composer-Logs in storage/logs/composer.
-
-#### [`flarum-extension-manager.admin.extensions.install_help`](https://weblate.rob006.net/translate/flarum2/flarum-extension-manager/de@formal/?q=context%3A%3D%22flarum-extension-manager.admin.extensions.install_help%22)
-
-> Fill in the extension package name to proceed. You can specify a &lt;semantic\_link&gt;semantic version&lt;/semantic\_link&gt; using the format &lt;code&gt;vendor/package-name:version&lt;/code&gt;. Visit {link} to browse available packages.
->
-
-```diff
--Gib den Namen des Erweiterungspakets ein, um fortzufahren. Du kannst eine <semantic_link>semantische Version</semantic_link> im Format <code>Anbieter/Paketname:Version</code> angeben. Besuche {link}, um verfügbare Pakete zu durchsuchen.
-+Geben Sie den Paketnamen der Erweiterung ein, um fortzufahren. Sie können eine <semantic_link>semantische Version</semantic_link> angeben, indem Sie das Format <code>vendor/package-name:version</code> verwenden. Besuchen Sie {link}, um Pakete zu durchsuchen.
-
-```
-
-<del>Gib</del><ins>Geben Sie</ins> den <del>Namen</del><ins>Paketnamen</ins> <del>des</del><ins>der</ins> <del>Erweiterungspakets</del><ins>Erweiterung</ins> ein, um fortzufahren. <del>Du</del><ins>Sie</ins> <del>kannst</del><ins>können</ins> eine &lt;semantic\_link&gt;semantische Version&lt;/semantic\_link&gt; <del>im</del><ins>angeben, indem Sie das</ins> Format <del>&lt;code&gt;Anbieter/Paketname:Version&lt;/code&gt;</del><ins>&lt;code&gt;vendor/package-name:version&lt;/code&gt;</ins> <del>angeben.</del><ins>verwenden.</ins> <del>Besuche</del><ins>Besuchen Sie</ins> {link}, um<del> verfügbare</del> Pakete zu durchsuchen.<br />
-
-#### [`flarum-extension-manager.admin.major_updater.description`](https://weblate.rob006.net/translate/flarum2/flarum-extension-manager/de@formal/?q=context%3A%3D%22flarum-extension-manager.admin.major_updater.description%22)
-
-> Major Flarum updates are not backwards compatible, meaning that some of your currently installed extensions, and manually made modifications might not work with this new version. Please make sure to make a backup of your database and files before proceeding.
->
-
-```diff
--Große Flarum-Updates sind nicht rückwärtskompatibel, was bedeutet, dass einige deiner derzeit installierten Erweiterungen und manuell durchgeführten Änderungen möglicherweise nicht mit dieser neuen Version funktionieren. Bitte stelle sicher, dass du ein Backup deiner Datenbank und Dateien erstellst, bevor du fortfährst.
-+Große Flarum-Updates sind nicht rückwärtskompatibel, was bedeutet, dass einige ihrer derzeit installierten Erweiterungen und manuell durchgeführten Änderungen möglicherweise nicht mit dieser neuen Version funktionieren. Bitte stellen sie sicher, dass sie ein Backup Ihrer Datenbank und Dateien erstellen, bevor sie fortfahren.
-
-```
-
-Große Flarum-Updates sind nicht rückwärtskompatibel, was bedeutet, dass einige <del>deiner</del><ins>ihrer</ins> derzeit installierten Erweiterungen und manuell durchgeführten Änderungen möglicherweise nicht mit dieser neuen Version funktionieren. Bitte <del>stelle</del><ins>stellen sie</ins> sicher, dass <del>du</del><ins>sie</ins> ein Backup <del>deiner</del><ins>Ihrer</ins> Datenbank und Dateien <del>erstellst,</del><ins>erstellen,</ins> bevor <del>du</del><ins>sie</ins> <del>fortfährst.</del><ins>fortfahren.</ins><br />
-
-#### [`flarum-extension-manager.admin.major_updater.dry_run_help`](https://weblate.rob006.net/translate/flarum2/flarum-extension-manager/de@formal/?q=context%3A%3D%22flarum-extension-manager.admin.major_updater.dry_run_help%22)
-
-> A dry run emulates the update to see if your current setup can safely update, this does not mean that your manual made custom modifications will work in the newer version.
-
-```diff
--Ein Testlauf simuliert das Update, um zu sehen, ob dein aktuelles Setup sicher aktualisiert werden kann. Das bedeutet nicht, dass deine manuell vorgenommenen Anpassungen in der neueren Version funktionieren.
-+Ein Testlauf simuliert das Update, um zu sehen, ob ihr aktuelles Setup sicher aktualisiert werden kann. Das bedeutet nicht, dass ihre manuell vorgenommenen Anpassungen in der neueren Version funktionieren.
-```
-
-Ein Testlauf simuliert das Update, um zu sehen, ob <del>dein</del><ins>ihr</ins> aktuelles Setup sicher aktualisiert werden kann. Das bedeutet nicht, dass <del>deine</del><ins>ihre</ins> manuell vorgenommenen Anpassungen in der neueren Version funktionieren.
-
-#### [`flarum-extension-manager.admin.minor_update_confirmation.content`](https://weblate.rob006.net/translate/flarum2/flarum-extension-manager/de@formal/?q=context%3A%3D%22flarum-extension-manager.admin.minor_update_confirmation.content%22)
-
-> This will also update any other extensions/packages with available updates.
-
-```diff
--Dadurch werden auch alle anderen Erweiterungen/Pakete mit verfügbaren Updates aktualisiert.
-+Dadurch werden auch alle anderen Erweiterungen/Pakete aktualisiert, für die Aktualisierungen verfügbar sind.
-```
-
-Dadurch werden auch alle anderen Erweiterungen/Pakete <del>mit</del><ins>aktualisiert,</ins> <del>verfügbaren</del><ins>für</ins> <del>Updates</del><ins>die</ins> <del>aktualisiert.</del><ins>Aktualisierungen verfügbar sind.</ins>
-
-#### [`flarum-extension-manager.admin.settings.access_warning`](https://weblate.rob006.net/translate/flarum2/flarum-extension-manager/de@formal/?q=context%3A%3D%22flarum-extension-manager.admin.settings.access_warning%22)
-
-> Please be careful to who you give access to the admin area, the extension manager could be misused by bad actors to install packages that can lead to security breaches.
-
-```diff
--Bitte sei vorsichtig, wem du Zugang zum Admin-Bereich gibst. Der Erweiterungs-Manager könnte von bösartigen Akteuren missbraucht werden, um Pakete zu installieren, die zu Sicherheitslücken führen können.
-+Bitte seien sie vorsichtig, wem sie Zugang zum Admin-Bereich geben, der Erweiterungs-Manager könnte von bösartigen Akteuren missbraucht werden, um Pakete zu installieren, die zu Sicherheitslücken führen können.
-```
-
-Bitte <del>sei</del><ins>seien sie</ins> vorsichtig, wem <del>du</del><ins>sie</ins> Zugang zum Admin-Bereich <del>gibst.</del><ins>geben,</ins> <del>Der</del><ins>der</ins> Erweiterungs-Manager könnte von bösartigen Akteuren missbraucht werden, um Pakete zu installieren, die zu Sicherheitslücken führen können.
-
-#### [`flarum-extension-manager.admin.settings.debug_mode_warning`](https://weblate.rob006.net/translate/flarum2/flarum-extension-manager/de@formal/?q=context%3A%3D%22flarum-extension-manager.admin.settings.debug_mode_warning%22)
-
-> You are running in debug mode, the extension manager cannot properly install and update local development packages. Please use the command line interface instead for such purposes.
-
-```diff
--Du bist im Debug-Modus, der Erweiterungs-Manager kann lokale Entwicklungs-Pakete nicht richtig installieren und aktualisieren. Bitte benutze für solche Zwecke stattdessen die Kommandozeile.
-+Sie sind im Debug-Modus, der Erweiterungs-Manager kann lokale Entwicklungs-Pakete nicht richtig installieren und aktualisieren. Bitte benutzen sie für solche Zwecke stattdessen die Kommandozeilen-Schnittstelle.
-```
-
-<del>Du</del><ins>Sie</ins> <del>bist</del><ins>sind</ins> im Debug-Modus, der Erweiterungs-Manager kann lokale Entwicklungs-Pakete nicht richtig installieren und aktualisieren. Bitte <del>benutze</del><ins>benutzen sie</ins> für solche Zwecke stattdessen die <del>Kommandozeile.</del><ins>Kommandozeilen-Schnittstelle.</ins>
-
-#### [`flarum-extension-manager.admin.settings.queue_jobs_help`](https://weblate.rob006.net/translate/flarum2/flarum-extension-manager/de@formal/?q=context%3A%3D%22flarum-extension-manager.admin.settings.queue_jobs_help%22)
-
-> You can read about a &lt;basic\_impl\_link&gt;basic queue&lt;/basic\_impl\_link&gt; implementation or a &lt;adv\_impl\_link&gt;more advanced&lt;/adv\_impl\_link&gt; one. Make sure the PHP version used for the queue is {php\_version}. Make sure &lt;folder\_perms\_link&gt;folder permissions&lt;/folder\_perms\_link&gt; are correctly configured.
->
-
-```diff
--Du kannst dich über eine <basic_impl_link>einfache Warteschlange</basic_impl_link> oder eine <adv_impl_link>fortgeschrittenere</adv_impl_link> Implementierung informieren. Stelle sicher, dass die für die Warteschlange verwendete PHP-Version {php_version} ist. Prüfe auch, dass die <folder_perms_link>Ordnerberechtigungen</folder_perms_link> korrekt konfiguriert sind.
-+Sie können sich über eine <basic_impl_link>einfache Warteschlangen-Implementierung</basic_impl_link> oder eine <adv_impl_link>fortgeschrittenere</adv_impl_link> Variante informieren. Stellen Sie sicher, dass die für die Warteschlange verwendete PHP-Version {php_version} ist. Stellen Sie ausserdem sicher, dass die <folder_perms_link>Ordnerberechtigungen</folder_perms_link> korrekt konfiguriert sind.
-
-```
-
-<del>Du</del><ins>Sie</ins> <del>kannst</del><ins>können</ins> <del>dich</del><ins>sich</ins> über eine &lt;basic\_impl\_link&gt;einfache <del>Warteschlange&lt;/basic\_impl\_link&gt;</del><ins>Warteschlangen-Implementierung&lt;/basic\_impl\_link&gt;</ins> oder eine &lt;adv\_impl\_link&gt;fortgeschrittenere&lt;/adv\_impl\_link&gt; <del>Implementierung</del><ins>Variante</ins> informieren. <del>Stelle</del><ins>Stellen Sie</ins> sicher, dass die für die Warteschlange verwendete PHP-Version {php\_version} ist. <del>Prüfe</del><ins>Stellen</ins> <del>auch,</del><ins>Sie ausserdem sicher,</ins> dass die &lt;folder\_perms\_link&gt;Ordnerberechtigungen&lt;/folder\_perms\_link&gt; korrekt konfiguriert sind.<br />
 
 
 ### `flarum-flags`

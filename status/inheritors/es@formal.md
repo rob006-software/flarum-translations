@@ -2,7 +2,7 @@
 
 Translations for Spanish (formal) (`es@formal`) are inherited from Spanish informal variant, but they can be adjusted
 independently after inheritance. This page lists all strings which have the same source string on both
-sides, but do not match between them: **349** are translated differently and **0** are
+sides, but do not match between them: **340** are translated differently and **0** are
 translated only in `es@formal`. Altogether they cover **21** components.
 
 <!-- {% raw %} -->
@@ -15,7 +15,7 @@ translated only in `es@formal`. Altogether they cover **21** components.
 | `core` | [285](#core) |
 | `flarum-akismet` | [1](#flarum-akismet) |
 | `flarum-emoji` | [1](#flarum-emoji) |
-| `flarum-extension-manager` | [11](#flarum-extension-manager) |
+| `flarum-extension-manager` | [2](#flarum-extension-manager) |
 | `flarum-likes` | [4](#flarum-likes) |
 | `flarum-lock` | [5](#flarum-lock) |
 | `flarum-mentions` | [8](#flarum-mentions) |
@@ -572,7 +572,7 @@ Tu foro <del>está</del><ins>utiliza</ins> <del>usando</del><ins>el</ins> contro
 
 #### [`core.admin.advanced.search.cjk_mode_help`](https://weblate.rob006.net/translate/flarum2/core/es@formal/?q=context%3A%3D%22core.admin.advanced.search.cjk_mode_help%22)
 
-> Enable if your forum is primarily in Chinese, Japanese, or Korean. The database's word-based search cannot match parts of CJK text, so this switches to a substring match that can. It is slower on very large forums, where configuring a CJK-aware fulltext parser at the database level (such as MySQL/MariaDB's ngram parser) is a faster alternative.
+> Enable if your forum is primarily in Chinese, Japanese, or Korean. The database's word-based search cannot match parts of CJK text, so this switches to a substring match that can. It is slower on very large forums, where configuring a CJK-aware fulltext parser at the database level (such as MySQL/MariaDB's ngram parser) is a faster alternative. A single CJK character is often a whole word, so you may also want to lower the minimum search length.
 
 ```diff
 -Actívalo si tu foro está principalmente en chino, japonés o coreano. La búsqueda por palabras de la base de datos no puede encontrar coincidencias parciales en textos CJK, por lo que esta opción cambia a una búsqueda por subcadenas que sí puede hacerlo. Es más lenta en foros muy grandes, donde configurar un analizador de texto completo compatible con CJK a nivel de base de datos (como el analizador ngram de MySQL/MariaDB) es una alternativa más rápida.
@@ -744,7 +744,7 @@ Editar los <del>Estilos</del><ins>estilos</ins> <del>Personalizados</del><ins>pe
 
 #### [`core.admin.appearance.favicon_text`](https://weblate.rob006.net/translate/flarum2/core/es@formal/?q=context%3A%3D%22core.admin.appearance.favicon_text%22)
 
-> Upload an image to be displayed as the forum's shortcut icon.
+> Upload an image to be displayed as the forum's icon in browser tabs and bookmarks. A square image at least 48 pixels across stays sharp; an .ico file works too.
 
 ```diff
 -Sube una imagen para que sea mostrada como icono de acceso directo al foro.
@@ -1887,7 +1887,7 @@ Este correo electrónico se <del>envió</del><ins>ha enviado</ins> a {userEmail}
 
 #### [`core.email.notification.footer.main_text`](https://weblate.rob006.net/translate/flarum2/core/es@formal/?q=context%3A%3D%22core.email.notification.footer.main_text%22)
 
-> This email was sent to {email} because you are subscribed to "{type}" notifications on \[{forumTitle}\]({forumUrl}).
+> This email was sent to {email} because email notifications for "{type}" are turned on for your account on \[{forumTitle}\]({forumUrl}).
 
 ```diff
 -Este email se envió a {email} porque usted está suscrito a notificaciones "{type}" en [{forumTitle}]({forumUrl}).
@@ -1898,7 +1898,7 @@ Este <del>email</del><ins>correo electrónico</ins> se <del>envió</del><ins>ha 
 
 #### [`core.email.notification.footer.main_text_plain`](https://weblate.rob006.net/translate/flarum2/core/es@formal/?q=context%3A%3D%22core.email.notification.footer.main_text_plain%22)
 
-> This email was sent to {email} because you are subscribed to "{type}" notifications on {forumTitle}.
+> This email was sent to {email} because email notifications for "{type}" are turned on for your account on {forumTitle}.
 
 ```diff
 -Este email se envió a {email} porque usted está suscrito a notificaciones "{type}" en {forumTitle}.
@@ -3189,31 +3189,9 @@ Te has dado de baja correctamente de las notificaciones "{type}" de {forumTitle}
 
 ### `flarum-extension-manager`
 
-#### [`flarum-extension-manager.admin.auth_config.delete_confirmation`](https://weblate.rob006.net/translate/flarum2/flarum-extension-manager/es@formal/?q=context%3A%3D%22flarum-extension-manager.admin.auth_config.delete_confirmation%22)
-
-> Are you sure you want to delete this authentication method?
-
-```diff
--¿Estás seguro de que deseas eliminar este método de autenticación?
-+¿Está seguro de que desea eliminar este método de autenticación?
-```
-
-<del>¿Estás</del><ins>¿Está</ins> seguro de que <del>deseas</del><ins>desea</ins> eliminar este método de autenticación?
-
-#### [`flarum-extension-manager.admin.composer.delete_repository_confirmation`](https://weblate.rob006.net/translate/flarum2/flarum-extension-manager/es@formal/?q=context%3A%3D%22flarum-extension-manager.admin.composer.delete_repository_confirmation%22)
-
-> Are you sure you want to delete this repository? All extensions installed from this repository will be removed.
-
-```diff
--¿Estás seguro de que deseas eliminar este repositorio? Todas las extensiones instaladas desde este repositorio serán eliminadas.
-+¿Está seguro de que desea eliminar este repositorio? Todas las extensiones instaladas desde este repositorio serán eliminadas.
-```
-
-<del>¿Estás</del><ins>¿Está</ins> seguro de que <del>deseas</del><ins>desea</ins> eliminar este repositorio? Todas las extensiones instaladas desde este repositorio serán eliminadas.
-
 #### [`flarum-extension-manager.admin.composer.minimum_stability.help`](https://weblate.rob006.net/translate/flarum2/flarum-extension-manager/es@formal/?q=context%3A%3D%22flarum-extension-manager.admin.composer.minimum_stability.help%22)
 
-> The type of packages allowed to be installed. Do not change this unless you know what you are doing.
+> Composer refuses anything less finished than this. The error it gives when the setting is too strict says the package "could not be found in any version", which sounds like the package is missing rather than like a setting is wrong.
 
 ```diff
 -El tipo de paquetes que se permite instalar. No cambies esto a menos que sepas lo que estás haciendo.
@@ -3224,8 +3202,7 @@ El tipo de paquetes que se permite instalar. No <del>cambies</del><ins>cambie</i
 
 #### [`flarum-extension-manager.admin.composer.repositories.help`](https://weblate.rob006.net/translate/flarum2/flarum-extension-manager/es@formal/?q=context%3A%3D%22flarum-extension-manager.admin.composer.repositories.help%22)
 
-> Add additional repositories to install packages from. This is an advanced feature, do not add repositories that are not trusted, as they can be used to execute malicious code on your server.
->
+> Extensions that are not on Packagist — your own private repositories, or a paid marketplace — have to be listed here before Composer can find them.
 
 ```diff
 -Añade repositorios adicionales desde los que instalar paquetes. Esta es una característica avanzada, no añadas repositorios que no sean de confianza, ya que pueden ser utilizados para ejecutar código malicioso en tu servidor.
@@ -3234,89 +3211,6 @@ El tipo de paquetes que se permite instalar. No <del>cambies</del><ins>cambie</i
 ```
 
 <del>Añade</del><ins>Añada</ins> repositorios adicionales desde los que instalar paquetes. Esta es una característica avanzada, no <del>añadas</del><ins>añada</ins> repositorios que no sean de confianza, ya que pueden ser utilizados para ejecutar código malicioso en <del>tu</del><ins>su</ins> servidor.<br />
-
-#### [`flarum-extension-manager.admin.exceptions.guessed_cause.extensions_incompatible_with_new_major`](https://weblate.rob006.net/translate/flarum2/flarum-extension-manager/es@formal/?q=context%3A%3D%22flarum-extension-manager.admin.exceptions.guessed_cause.extensions_incompatible_with_new_major%22)
-
-> Some installed extensions are not compatible with the newest major release. Please wait until the extensions are updated to be compatible by the authors, or remove them before proceeding.
->
-
-```diff
--Algunas extensiones instaladas no son compatibles con la versión principal más reciente. Espera a que los autores actualicen las extensiones para que sean compatibles o elimínalas antes de continuar.
-+Algunas extensiones instaladas no son compatibles con la versión principal más reciente. Espere a que los autores actualicen las extensiones para que sean compatibles o elimínelas antes de continuar.
-
-```
-
-Algunas extensiones instaladas no son compatibles con la versión principal más reciente. <del>Espera</del><ins>Espere</ins> a que los autores actualicen las extensiones para que sean compatibles o <del>elimínalas</del><ins>elimínelas</ins> antes de continuar.<br />
-
-#### [`flarum-extension-manager.admin.extensions.install_help`](https://weblate.rob006.net/translate/flarum2/flarum-extension-manager/es@formal/?q=context%3A%3D%22flarum-extension-manager.admin.extensions.install_help%22)
-
-> Fill in the extension package name to proceed. You can specify a &lt;semantic\_link&gt;semantic version&lt;/semantic\_link&gt; using the format &lt;code&gt;vendor/package-name:version&lt;/code&gt;. Visit {link} to browse available packages.
->
-
-```diff
--Completa el nombre del paquete de extensión para continuar. Puedes especificar una <semantic_link>versión semántica</semantic_link> utilizando el formato <code>vendor/package-name:version</code>. Visita {link} para explorar extensiones disponibles.
-+Complete el nombre del paquete de extensión para continuar. Puede especificar una <semantic_link>versión semántica</semantic_link> utilizando el formato <code>vendor/nombre-del-paquete:versión</code>. Visite {link} para explorar extensiones.
-
-```
-
-<del>Completa</del><ins>Complete</ins> el nombre del paquete de extensión para continuar. <del>Puedes</del><ins>Puede</ins> especificar una &lt;semantic\_link&gt;versión semántica&lt;/semantic\_link&gt; utilizando el formato <del>&lt;code&gt;vendor/package-name:version&lt;/code&gt;.</del><ins>&lt;code&gt;vendor/nombre-del-paquete:versión&lt;/code&gt;.</ins> <del>Visita</del><ins>Visite</ins> {link} para explorar<del> extensiones</del> <del>disponibles.</del><ins>extensiones.</ins><br />
-
-#### [`flarum-extension-manager.admin.major_updater.description`](https://weblate.rob006.net/translate/flarum2/flarum-extension-manager/es@formal/?q=context%3A%3D%22flarum-extension-manager.admin.major_updater.description%22)
-
-> Major Flarum updates are not backwards compatible, meaning that some of your currently installed extensions, and manually made modifications might not work with this new version. Please make sure to make a backup of your database and files before proceeding.
->
-
-```diff
--Las actualizaciones mayores de Flarum no son compatibles con versiones anteriores, lo que significa que algunas de tus extensiones instaladas actualmente y las modificaciones realizadas manualmente podrían no funcionar con esta nueva versión. Por favor, asegúrate de hacer una copia de seguridad de tu base de datos y archivos antes de proceder.
-+Las actualizaciones mayores de Flarum no son compatibles con versiones anteriores, lo que significa que algunas de sus extensiones instaladas actualmente y las modificaciones realizadas manualmente podrían no funcionar con esta nueva versión. Por favor, asegúrese de hacer una copia de seguridad de su base de datos y archivos antes de proceder.
-
-```
-
-Las actualizaciones mayores de Flarum no son compatibles con versiones anteriores, lo que significa que algunas de <del>tus</del><ins>sus</ins> extensiones instaladas actualmente y las modificaciones realizadas manualmente podrían no funcionar con esta nueva versión. Por favor, <del>asegúrate</del><ins>asegúrese</ins> de hacer una copia de seguridad de <del>tu</del><ins>su</ins> base de datos y archivos antes de proceder.<br />
-
-#### [`flarum-extension-manager.admin.major_updater.dry_run_help`](https://weblate.rob006.net/translate/flarum2/flarum-extension-manager/es@formal/?q=context%3A%3D%22flarum-extension-manager.admin.major_updater.dry_run_help%22)
-
-> A dry run emulates the update to see if your current setup can safely update, this does not mean that your manual made custom modifications will work in the newer version.
-
-```diff
--Una ejecución de prueba emula la actualización para ver si tu configuración actual puede actualizarse de manera segura, esto no significa que las modificaciones personalizadas que hayas hecho manualmente funcionen en la nueva versión.
-+Una ejecución de prueba emula la actualización para ver si su configuración actual puede actualizarse de manera segura, esto no significa que las modificaciones personalizadas que haya hecho manualmente funcionen en la nueva versión.
-```
-
-Una ejecución de prueba emula la actualización para ver si <del>tu</del><ins>su</ins> configuración actual puede actualizarse de manera segura, esto no significa que las modificaciones personalizadas que <del>hayas</del><ins>haya</ins> hecho manualmente funcionen en la nueva versión.
-
-#### [`flarum-extension-manager.admin.settings.access_warning`](https://weblate.rob006.net/translate/flarum2/flarum-extension-manager/es@formal/?q=context%3A%3D%22flarum-extension-manager.admin.settings.access_warning%22)
-
-> Please be careful to who you give access to the admin area, the extension manager could be misused by bad actors to install packages that can lead to security breaches.
-
-```diff
--Por favor, ten cuidado a quién le das acceso al área de administración, el gestor de extensiones podría ser mal utilizado por personas malintencionadas para instalar paquetes que pueden conducir a brechas de seguridad.
-+Por favor, tenga cuidado a quién le da acceso al área de administración, el gestor de extensiones podría ser mal utilizado por personas malintencionadas para instalar paquetes que pueden conducir a brechas de seguridad.
-```
-
-Por favor, <del>ten</del><ins>tenga</ins> cuidado a quién le <del>das</del><ins>da</ins> acceso al área de administración, el gestor de extensiones podría ser mal utilizado por personas malintencionadas para instalar paquetes que pueden conducir a brechas de seguridad.
-
-#### [`flarum-extension-manager.admin.settings.debug_mode_warning`](https://weblate.rob006.net/translate/flarum2/flarum-extension-manager/es@formal/?q=context%3A%3D%22flarum-extension-manager.admin.settings.debug_mode_warning%22)
-
-> You are running in debug mode, the extension manager cannot properly install and update local development packages. Please use the command line interface instead for such purposes.
-
-```diff
--Estás ejecutando en modo de depuración, el gestor de extensiones no puede instalar y actualizar correctamente los paquetes de desarrollo locales. Para ello, utiliza la interfaz de línea de comandos.
-+Está ejecutando en modo de depuración, el gestor de extensiones no puede instalar y actualizar correctamente los paquetes de desarrollo locales. Para ello, utilice la interfaz de línea de comandos.
-```
-
-<del>Estás</del><ins>Está</ins> ejecutando en modo de depuración, el gestor de extensiones no puede instalar y actualizar correctamente los paquetes de desarrollo locales. Para ello, <del>utiliza</del><ins>utilice</ins> la interfaz de línea de comandos.
-
-#### [`flarum-extension-manager.admin.updater.updater_help`](https://weblate.rob006.net/translate/flarum2/flarum-extension-manager/es@formal/?q=context%3A%3D%22flarum-extension-manager.admin.updater.updater_help%22)
-
-> Runs a check for new extension and Flarum updates.
-
-```diff
--Comprueba si hay nuevas extensiones y actualizaciones de Flarum.
-+Compruebe si hay nuevas extensiones y actualizaciones de Flarum.
-```
-
-<del>Comprueba</del><ins>Compruebe</ins> si hay nuevas extensiones y actualizaciones de Flarum.
 
 
 ### `flarum-likes`

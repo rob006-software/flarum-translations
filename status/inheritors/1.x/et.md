@@ -2,8 +2,8 @@
 
 Translations for Estonian (`et`) are inherited from Flarum 1.x, but they can be adjusted
 independently after inheritance. This page lists all strings which have the same source string on both
-sides, but do not match between them: **7** are translated differently and **867** are
-translated only in `et`. Altogether they cover **74** components.
+sides, but do not match between them: **7** are translated differently and **963** are
+translated only in `et`. Altogether they cover **78** components.
 
 <!-- {% raw %} -->
 
@@ -18,13 +18,14 @@ translated only in `et`. Altogether they cover **74** components.
 | `ernestdefoe-aurora` | 0 | [20](#ernestdefoe-aurora-missing) |
 | `ffans-creator-declarations` | 0 | [7](#ffans-creator-declarations-missing) |
 | `ffans-threadmarks` | 0 | [21](#ffans-threadmarks-missing) |
-| `flarum-audit` | 0 | [24](#flarum-audit-missing) |
+| `flarum-audit` | 0 | [39](#flarum-audit-missing) |
 | `floxum-payments` | 0 | [3](#floxum-payments-missing) |
 | `fof-badges` | 0 | [155](#fof-badges-missing) |
 | `fof-best-answer` | 0 | [9](#fof-best-answer-missing) |
 | `fof-blog` | 0 | [6](#fof-blog-missing) |
 | `fof-bookmarks` | 0 | [6](#fof-bookmarks-missing) |
 | `fof-categories` | 0 | [1](#fof-categories-missing) |
+| `fof-default-user-preferences` | 0 | [4](#fof-default-user-preferences-missing) |
 | `fof-follow-tags` | 0 | [10](#fof-follow-tags-missing) |
 | `fof-geoip` | 0 | [46](#fof-geoip-missing) |
 | `fof-horizon` | 0 | [7](#fof-horizon-missing) |
@@ -44,6 +45,7 @@ translated only in `et`. Altogether they cover **74** components.
 | `forumaker-magicslider` | 0 | [26](#forumaker-magicslider-missing) |
 | `forumfortress-flarum` | 0 | [1](#forumfortress-flarum-missing) |
 | `huoxin-filter-rule-manager` | 0 | [5](#huoxin-filter-rule-manager-missing) |
+| `huoxin-money-reward` | 0 | [16](#huoxin-money-reward-missing) |
 | `huoxin-money-with-history` | 0 | [2](#huoxin-money-with-history-missing) |
 | `huseyinfiliz-awards` | 0 | [6](#huseyinfiliz-awards-missing) |
 | `huseyinfiliz-bump` | 0 | [1](#huseyinfiliz-bump-missing) |
@@ -54,12 +56,13 @@ translated only in `et`. Altogether they cover **74** components.
 | `huseyinfiliz-notificationhub` | 0 | [1](#huseyinfiliz-notificationhub-missing) |
 | `huseyinfiliz-pickem` | 0 | [3](#huseyinfiliz-pickem-missing) |
 | `huseyinfiliz-sticky-title` | 0 | [1](#huseyinfiliz-sticky-title-missing) |
+| `huseyinfiliz-traderfeedback` | 0 | [34](#huseyinfiliz-traderfeedback-missing) |
 | `ianm-gravatar` | 0 | [3](#ianm-gravatar-missing) |
 | `ianm-syndication` | [1](#ianm-syndication) | 0 |
 | `import-ai-webhook-notification` | 0 | [6](#import-ai-webhook-notification-missing) |
-| `linkrobins-badge-labels` | 0 | [11](#linkrobins-badge-labels-missing) |
-| `linkrobins-birdseye` | 0 | [49](#linkrobins-birdseye-missing) |
-| `linkrobins-discussion-banners` | 0 | [4](#linkrobins-discussion-banners-missing) |
+| `kbexit-badge-labels` | 0 | [11](#kbexit-badge-labels-missing) |
+| `kbexit-birdseye` | 0 | [49](#kbexit-birdseye-missing) |
+| `kbexit-discussion-banners` | 0 | [4](#kbexit-discussion-banners-missing) |
 | `michaelbelgium-ai-autoreply` | 0 | [3](#michaelbelgium-ai-autoreply-missing) |
 | `peopleinside-antiflood` | 0 | [7](#peopleinside-antiflood-missing) |
 | `peopleinside-fla-powcaptcha` | 0 | [2](#peopleinside-fla-powcaptcha-missing) |
@@ -78,7 +81,7 @@ translated only in `et`. Altogether they cover **74** components.
 | `ralkage-civility-filter` | 0 | [1](#ralkage-civility-filter-missing) |
 | `ralkage-linked-accounts` | 0 | [3](#ralkage-linked-accounts-missing) |
 | `ralkage-profile-messages` | 0 | [4](#ralkage-profile-messages-missing) |
-| `resofire-blog-cards` | 0 | [5](#resofire-blog-cards-missing) |
+| `resofire-blog-cards` | 0 | [25](#resofire-blog-cards-missing) |
 | `resofire-digest-mail` | 0 | [2](#resofire-digest-mail-missing) |
 | `resofire-menu-control` | [1](#resofire-menu-control) | 0 |
 | `tapao-auto-ai-moderation` | 0 | [19](#tapao-auto-ai-moderation-missing) |
@@ -86,6 +89,7 @@ translated only in `et`. Altogether they cover **74** components.
 | `tapao-line-notification` | 0 | [4](#tapao-line-notification-missing) |
 | `vlssu-cravatar` | 0 | [2](#vlssu-cravatar-missing) |
 | `walsgit-recycle-bin` | [1](#walsgit-recycle-bin) | 0 |
+| `yippy-auth-ldap` | 0 | [7](#yippy-auth-ldap-missing) |
 
 
 ## Different translations
@@ -742,12 +746,36 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 
 ### `flarum-audit` (missing)
 
+#### [`flarum-audit.admin.limitedSettings.introduction`](https://weblate.rob006.net/translate/flarum2/flarum-audit/et/?q=context%3A%3D%22flarum-audit.admin.limitedSettings.introduction%22)
+
+> Configure what users with the limited access permissions can see
+
+```diff
++Seadista, mida piiratud õigustega kasutajad näevad
+```
+
+#### [`flarum-audit.admin.limitedSettings.requiresExtension`](https://weblate.rob006.net/translate/flarum2/flarum-audit/et/?q=context%3A%3D%22flarum-audit.admin.limitedSettings.requiresExtension%22)
+
+> Requires extension {extension}
+
+```diff
++Nõuab lisaprogrammi {extension}
+```
+
 #### [`flarum-audit.admin.limitedSettings.title`](https://weblate.rob006.net/translate/flarum2/flarum-audit/et/?q=context%3A%3D%22flarum-audit.admin.limitedSettings.title%22)
 
 > Limited access settings
 
 ```diff
 +Piiratud ligipääsuseaded
+```
+
+#### [`flarum-audit.admin.permissions.viewLimited`](https://weblate.rob006.net/translate/flarum2/flarum-audit/et/?q=context%3A%3D%22flarum-audit.admin.permissions.viewLimited%22)
+
+> View limited audit log
+
+```diff
++Piiratud logi vaatamine
 ```
 
 #### [`flarum-audit.forum.modal.all-title`](https://weblate.rob006.net/translate/flarum2/flarum-audit/et/?q=context%3A%3D%22flarum-audit.forum.modal.all-title%22)
@@ -758,12 +786,28 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 +Auditi logi
 ```
 
+#### [`flarum-audit.forum.modal.discussion-title`](https://weblate.rob006.net/translate/flarum2/flarum-audit/et/?q=context%3A%3D%22flarum-audit.forum.modal.discussion-title%22)
+
+> Discussion Audit Log
+
+```diff
++Vestluse logi
+```
+
 #### [`flarum-audit.forum.modal.user-title`](https://weblate.rob006.net/translate/flarum2/flarum-audit/et/?q=context%3A%3D%22flarum-audit.forum.modal.user-title%22)
 
 > User Audit Log
 
 ```diff
 +Kasutaja auditi logi
+```
+
+#### [`flarum-audit.lib.browser.cache_cleared`](https://weblate.rob006.net/translate/flarum2/flarum-audit/et/?q=context%3A%3D%22flarum-audit.lib.browser.cache_cleared%22)
+
+> Manually cleared the cache
+
+```diff
++Tühjendas käsitsi vahemälu
 ```
 
 #### [`flarum-audit.lib.browser.client.access_token`](https://weblate.rob006.net/translate/flarum2/flarum-audit/et/?q=context%3A%3D%22flarum-audit.lib.browser.client.access_token%22)
@@ -780,6 +824,14 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 
 ```diff
 +Näita selle kliendi liigi logisid
+```
+
+#### [`flarum-audit.lib.browser.controls.filterDiscussion`](https://weblate.rob006.net/translate/flarum2/flarum-audit/et/?q=context%3A%3D%22flarum-audit.lib.browser.controls.filterDiscussion%22)
+
+> Show logs affecting the same discussion
+
+```diff
++Näita logisid, mis mõjutavad sama vestlust
 ```
 
 #### [`flarum-audit.lib.browser.controls.filterIp`](https://weblate.rob006.net/translate/flarum2/flarum-audit/et/?q=context%3A%3D%22flarum-audit.lib.browser.controls.filterIp%22)
@@ -830,6 +882,14 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 +Postitus {id}
 ```
 
+#### [`flarum-audit.lib.browser.discussion.created`](https://weblate.rob006.net/translate/flarum2/flarum-audit/et/?q=context%3A%3D%22flarum-audit.lib.browser.discussion.created%22)
+
+> Started discussion {discussion}
+
+```diff
++Alusti vestlust {discussion}
+```
+
 #### [`flarum-audit.lib.browser.discussion.deleted`](https://weblate.rob006.net/translate/flarum2/flarum-audit/et/?q=context%3A%3D%22flarum-audit.lib.browser.discussion.deleted%22)
 
 > Deleted discussion {discussion}
@@ -878,6 +938,14 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 +Lisaprogramm {package} lülitati sisse
 ```
 
+#### [`flarum-audit.lib.browser.extension.uninstalled`](https://weblate.rob006.net/translate/flarum2/flarum-audit/et/?q=context%3A%3D%22flarum-audit.lib.browser.extension.uninstalled%22)
+
+> Uninstalled extension {package}
+
+```diff
++Eemaldati lisaprogramm {package}
+```
+
 #### [`flarum-audit.lib.browser.filterPlaceholder`](https://weblate.rob006.net/translate/flarum2/flarum-audit/et/?q=context%3A%3D%22flarum-audit.lib.browser.filterPlaceholder%22)
 
 > Filter logs
@@ -894,12 +962,52 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 +Kasutaja, keda toiming mõjutas, kasutajanime järgi.
 ```
 
+#### [`flarum-audit.lib.browser.help.toggle`](https://weblate.rob006.net/translate/flarum2/flarum-audit/et/?q=context%3A%3D%22flarum-audit.lib.browser.help.toggle%22)
+
+> Search help
+
+```diff
++Otsingu abi
+```
+
+#### [`flarum-audit.lib.browser.post.created`](https://weblate.rob006.net/translate/flarum2/flarum-audit/et/?q=context%3A%3D%22flarum-audit.lib.browser.post.created%22)
+
+> Created a {post} in {discussion}
+
+```diff
++Lõi postituse {post} vestlusesse {discussion}
+```
+
 #### [`flarum-audit.lib.browser.setting_changed`](https://weblate.rob006.net/translate/flarum2/flarum-audit/et/?q=context%3A%3D%22flarum-audit.lib.browser.setting_changed%22)
 
 > Edited setting {key}
 
 ```diff
 +Muudeti sätet {key}
+```
+
+#### [`flarum-audit.lib.browser.user.activated`](https://weblate.rob006.net/translate/flarum2/flarum-audit/et/?q=context%3A%3D%22flarum-audit.lib.browser.user.activated%22)
+
+> Activated {username}'s account manually
+
+```diff
++Aktiveeris kasutaja {username} konto käsitsi
+```
+
+#### [`flarum-audit.lib.browser.user.activated_with_email`](https://weblate.rob006.net/translate/flarum2/flarum-audit/et/?q=context%3A%3D%22flarum-audit.lib.browser.user.activated_with_email%22)
+
+> Activated {username}'s account via confirmation link
+
+```diff
++Aktiveeris kasutaja {username} konto kinnituslingiga
+```
+
+#### [`flarum-audit.lib.browser.user.avatar_changed`](https://weblate.rob006.net/translate/flarum2/flarum-audit/et/?q=context%3A%3D%22flarum-audit.lib.browser.user.avatar_changed%22)
+
+> Changed {username}'s avatar
+
+```diff
++Muutis kasutaja {username} avatari
 ```
 
 #### [`flarum-audit.lib.browser.user.avatar_removed`](https://weblate.rob006.net/translate/flarum2/flarum-audit/et/?q=context%3A%3D%22flarum-audit.lib.browser.user.avatar_removed%22)
@@ -924,6 +1032,22 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 
 ```diff
 +Kustutati {username}
+```
+
+#### [`flarum-audit.lib.browser.user.logged_in`](https://weblate.rob006.net/translate/flarum2/flarum-audit/et/?q=context%3A%3D%22flarum-audit.lib.browser.user.logged_in%22)
+
+> Logged in {username} account
+
+```diff
++Logis sisse kasutaja {username} konto
+```
+
+#### [`flarum-audit.lib.browser.user.logged_out`](https://weblate.rob006.net/translate/flarum2/flarum-audit/et/?q=context%3A%3D%22flarum-audit.lib.browser.user.logged_out%22)
+
+> Logged out {username} account
+
+```diff
++Logis välja kasutaja {username} konto
 ```
 
 #### [`flarum-audit.lib.browser.user.password_changed`](https://weblate.rob006.net/translate/flarum2/flarum-audit/et/?q=context%3A%3D%22flarum-audit.lib.browser.user.password_changed%22)
@@ -2392,6 +2516,41 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 
 ```diff
 +See annab täpsema vestluste ja postituste arvu, aga see muudab keskmise suurusega ja suuri foorumeid oluliselt aeglasemaks.
+```
+
+
+### `fof-default-user-preferences` (missing)
+
+#### [`fof-default-user-preferences.admin.settings.discloseOnline`](https://weblate.rob006.net/translate/flarum2/fof-default-user-preferences/et/?q=context%3A%3D%22fof-default-user-preferences.admin.settings.discloseOnline%22)
+
+> Disclose Online
+
+```diff
++Näita staatust
+```
+
+#### [`fof-default-user-preferences.admin.settings.discloseOnline-help`](https://weblate.rob006.net/translate/flarum2/fof-default-user-preferences/et/?q=context%3A%3D%22fof-default-user-preferences.admin.settings.discloseOnline-help%22)
+
+> When enabled, new users will allow others to see when they are online. Admins and other users with permission will still be able to see online status regardless of this setting.
+
+```diff
++Kui see on sisse lülitatud, siis uued kasutajad lubavad teistel näha, kas nad on foorumis. Adminid ja teised kasutajad, kellel on vastavad õigused näevad veebis olevaid kasutajaid sõltumata sellest sättest.
+```
+
+#### [`fof-default-user-preferences.admin.settings.indexProfile`](https://weblate.rob006.net/translate/flarum2/fof-default-user-preferences/et/?q=context%3A%3D%22fof-default-user-preferences.admin.settings.indexProfile%22)
+
+> Index Profile
+
+```diff
++Profiili indekseerimine
+```
+
+#### [`fof-default-user-preferences.admin.settings.indexProfile-help`](https://weblate.rob006.net/translate/flarum2/fof-default-user-preferences/et/?q=context%3A%3D%22fof-default-user-preferences.admin.settings.indexProfile-help%22)
+
+> When enabled, new users will allow search engines to index their profile page, unless blocked by other site or extension settings.
+
+```diff
++Kui see on sisse lülitatud, siis uued kasutajad lubavad otsingumootoritel oma profiili indekseerida, kui see pole just mõne muu saidi või lisaprogrammi seadete poolt blokeeritud.
 ```
 
 
@@ -4649,6 +4808,137 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 ```
 
 
+### `huoxin-money-reward` (missing)
+
+#### [`huoxin-money-reward.api.error.decimals`](https://weblate.rob006.net/translate/flarum2/huoxin-money-reward/et/?q=context%3A%3D%22huoxin-money-reward.api.error.decimals%22)
+
+> The amount is limited to {decimals} decimals.
+
+```diff
++Summa on piiratud {decimals} komakohaga.
+```
+
+#### [`huoxin-money-reward.api.error.notEnoughFunds`](https://weblate.rob006.net/translate/flarum2/huoxin-money-reward/et/?q=context%3A%3D%22huoxin-money-reward.api.error.notEnoughFunds%22)
+
+> Not enough funds.
+
+```diff
++Pole piisavalt raha.
+```
+
+#### [`huoxin-money-reward.forum.modal.balance`](https://weblate.rob006.net/translate/flarum2/huoxin-money-reward/et/?q=context%3A%3D%22huoxin-money-reward.forum.modal.balance%22)
+
+> Your balance: {amount}
+
+```diff
++Sinu saldo: {amount}
+```
+
+#### [`huoxin-money-reward.forum.modal.label.comment`](https://weblate.rob006.net/translate/flarum2/huoxin-money-reward/et/?q=context%3A%3D%22huoxin-money-reward.forum.modal.label.comment%22)
+
+> Comment (public)
+
+```diff
++Kommentaar (avalik)
+```
+
+#### [`huoxin-money-reward.forum.modal.label.custom`](https://weblate.rob006.net/translate/flarum2/huoxin-money-reward/et/?q=context%3A%3D%22huoxin-money-reward.forum.modal.label.custom%22)
+
+> Custom amount
+
+```diff
++Kohandatud summa
+```
+
+#### [`huoxin-money-reward.forum.modal.optionCustom`](https://weblate.rob006.net/translate/flarum2/huoxin-money-reward/et/?q=context%3A%3D%22huoxin-money-reward.forum.modal.optionCustom%22)
+
+> Custom
+
+```diff
++Kohandatud
+```
+
+#### [`huoxin-money-reward.forum.modal.submit`](https://weblate.rob006.net/translate/flarum2/huoxin-money-reward/et/?q=context%3A%3D%22huoxin-money-reward.forum.modal.submit%22)
+
+> Submit
+
+```diff
++Saada
+```
+
+#### [`huoxin-money-reward.forum.notification.moneyReceived`](https://weblate.rob006.net/translate/flarum2/huoxin-money-reward/et/?q=context%3A%3D%22huoxin-money-reward.forum.notification.moneyReceived%22)
+
+> You have received {amount}
+
+```diff
++Said just {amount}
+```
+
+#### [`huoxin-money-reward.forum.profile.loadMore`](https://weblate.rob006.net/translate/flarum2/huoxin-money-reward/et/?q=context%3A%3D%22huoxin-money-reward.forum.profile.loadMore%22)
+
+> Load More
+
+```diff
++Laadi rohkem
+```
+
+#### [`huoxin-money-reward.forum.record.comment`](https://weblate.rob006.net/translate/flarum2/huoxin-money-reward/et/?q=context%3A%3D%22huoxin-money-reward.forum.record.comment%22)
+
+> Comment:
+
+```diff
++Kommentaar:
+```
+
+#### [`huoxin-money-reward.forum.record.privatePost`](https://weblate.rob006.net/translate/flarum2/huoxin-money-reward/et/?q=context%3A%3D%22huoxin-money-reward.forum.record.privatePost%22)
+
+> in a private or hidden post
+
+```diff
++privaatne või peidetud postitus
+```
+
+#### [`huoxin-money-reward.lib.modal.amount`](https://weblate.rob006.net/translate/flarum2/huoxin-money-reward/et/?q=context%3A%3D%22huoxin-money-reward.lib.modal.amount%22)
+
+> Amount
+
+```diff
++Summa
+```
+
+#### [`huoxin-money-reward.lib.modal.message`](https://weblate.rob006.net/translate/flarum2/huoxin-money-reward/et/?q=context%3A%3D%22huoxin-money-reward.lib.modal.message%22)
+
+> Message
+
+```diff
++Sõnum
+```
+
+#### [`huoxin-money-reward.lib.modal.messagePlaceholder`](https://weblate.rob006.net/translate/flarum2/huoxin-money-reward/et/?q=context%3A%3D%22huoxin-money-reward.lib.modal.messagePlaceholder%22)
+
+> Enable notification to include a message
+
+```diff
++Luba teavitusele sõnumi lisamine
+```
+
+#### [`huoxin-money-reward.lib.modal.notify`](https://weblate.rob006.net/translate/flarum2/huoxin-money-reward/et/?q=context%3A%3D%22huoxin-money-reward.lib.modal.notify%22)
+
+> Send web notification to users
+
+```diff
++Saada kasutajatele veebis teavitus
+```
+
+#### [`huoxin-money-reward.lib.modal.submit`](https://weblate.rob006.net/translate/flarum2/huoxin-money-reward/et/?q=context%3A%3D%22huoxin-money-reward.lib.modal.submit%22)
+
+> Send
+
+```diff
++Saada
+```
+
+
 ### `huoxin-money-with-history` (missing)
 
 #### [`huoxin-money-with-history.admin.settings.remove_money_trigger`](https://weblate.rob006.net/translate/flarum2/huoxin-money-with-history/et/?q=context%3A%3D%22huoxin-money-with-history.admin.settings.remove_money_trigger%22)
@@ -5207,6 +5497,281 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 ```
 
 
+### `huseyinfiliz-traderfeedback` (missing)
+
+#### [`huseyinfiliz-traderfeedback.admin.settings.max_length_label`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-traderfeedback/et/?q=context%3A%3D%22huseyinfiliz-traderfeedback.admin.settings.max_length_label%22)
+
+> Maximum comment length
+
+```diff
++Maksimaalne kommentaari pikkus
+```
+
+#### [`huseyinfiliz-traderfeedback.admin.settings.min_length_label`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-traderfeedback/et/?q=context%3A%3D%22huseyinfiliz-traderfeedback.admin.settings.min_length_label%22)
+
+> Minimum comment length
+
+```diff
++Minimaalne kommentaari pikkus
+```
+
+#### [`huseyinfiliz-traderfeedback.admin.settings.section_comment`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-traderfeedback/et/?q=context%3A%3D%22huseyinfiliz-traderfeedback.admin.settings.section_comment%22)
+
+> Comment Settings
+
+```diff
++Kommentaari seaded
+```
+
+#### [`huseyinfiliz-traderfeedback.admin.settings.section_discussion`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-traderfeedback/et/?q=context%3A%3D%22huseyinfiliz-traderfeedback.admin.settings.section_discussion%22)
+
+> Discussion Settings
+
+```diff
++Vestluse seaded
+```
+
+#### [`huseyinfiliz-traderfeedback.admin.settings.section_general`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-traderfeedback/et/?q=context%3A%3D%22huseyinfiliz-traderfeedback.admin.settings.section_general%22)
+
+> General Settings
+
+```diff
++Üldised seaded
+```
+
+#### [`huseyinfiliz-traderfeedback.admin.settings.section_requirements`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-traderfeedback/et/?q=context%3A%3D%22huseyinfiliz-traderfeedback.admin.settings.section_requirements%22)
+
+> User Requirements
+
+```diff
++Kasutaja nõuded
+```
+
+#### [`huseyinfiliz-traderfeedback.admin.settings.submit_button`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-traderfeedback/et/?q=context%3A%3D%22huseyinfiliz-traderfeedback.admin.settings.submit_button%22)
+
+> Save Settings
+
+```diff
++Salvesta seaded
+```
+
+#### [`huseyinfiliz-traderfeedback.admin.tabs.settings`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-traderfeedback/et/?q=context%3A%3D%22huseyinfiliz-traderfeedback.admin.tabs.settings%22)
+
+> Settings
+
+```diff
++Seaded
+```
+
+#### [`huseyinfiliz-traderfeedback.api.validation.negative_not_allowed`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-traderfeedback/et/?q=context%3A%3D%22huseyinfiliz-traderfeedback.api.validation.negative_not_allowed%22)
+
+> Negative feedback is not allowed.
+
+```diff
++Negatiivne tagasiside pole lubatud.
+```
+
+#### [`huseyinfiliz-traderfeedback.forum.badge.format_count_percentage`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-traderfeedback/et/?q=context%3A%3D%22huseyinfiliz-traderfeedback.forum.badge.format_count_percentage%22)
+
+> {total} ({score}%)
+
+```diff
++{total} ({score}%)
+```
+
+#### [`huseyinfiliz-traderfeedback.forum.badge.format_letters`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-traderfeedback/et/?q=context%3A%3D%22huseyinfiliz-traderfeedback.forum.badge.format_letters%22)
+
+> {positive}P / {neutral}N / {negative}N
+
+```diff
++{positive}P / {neutral}N / {negative}N
+```
+
+#### [`huseyinfiliz-traderfeedback.forum.badge.format_percentage`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-traderfeedback/et/?q=context%3A%3D%22huseyinfiliz-traderfeedback.forum.badge.format_percentage%22)
+
+> {score}%
+
+```diff
++{score}%
+```
+
+#### [`huseyinfiliz-traderfeedback.forum.badge.format_symbols`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-traderfeedback/et/?q=context%3A%3D%22huseyinfiliz-traderfeedback.forum.badge.format_symbols%22)
+
+> \+{positive} ={neutral} -{negative}
+
+```diff
+++{positive} ={neutral} -{negative}
+```
+
+#### [`huseyinfiliz-traderfeedback.forum.discussion_actions.continue`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-traderfeedback/et/?q=context%3A%3D%22huseyinfiliz-traderfeedback.forum.discussion_actions.continue%22)
+
+> Continue
+
+```diff
++Jätka
+```
+
+#### [`huseyinfiliz-traderfeedback.forum.discussion_actions.give_feedback`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-traderfeedback/et/?q=context%3A%3D%22huseyinfiliz-traderfeedback.forum.discussion_actions.give_feedback%22)
+
+> Give Feedback
+
+```diff
++Anna tagasisidet
+```
+
+#### [`huseyinfiliz-traderfeedback.forum.discussion_actions.search_user_placeholder`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-traderfeedback/et/?q=context%3A%3D%22huseyinfiliz-traderfeedback.forum.discussion_actions.search_user_placeholder%22)
+
+> Search users...
+
+```diff
++Otsi kasutajaid...
+```
+
+#### [`huseyinfiliz-traderfeedback.forum.discussion_actions.select_user_label`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-traderfeedback/et/?q=context%3A%3D%22huseyinfiliz-traderfeedback.forum.discussion_actions.select_user_label%22)
+
+> Select User
+
+```diff
++Vali kasutaja
+```
+
+#### [`huseyinfiliz-traderfeedback.forum.feedback_item.delete_button`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-traderfeedback/et/?q=context%3A%3D%22huseyinfiliz-traderfeedback.forum.feedback_item.delete_button%22)
+
+> Delete
+
+```diff
++Kustuta
+```
+
+#### [`huseyinfiliz-traderfeedback.forum.feedback_item.discussion_deleted`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-traderfeedback/et/?q=context%3A%3D%22huseyinfiliz-traderfeedback.forum.feedback_item.discussion_deleted%22)
+
+> Discussion deleted
+
+```diff
++Vestlus on kustutatud
+```
+
+#### [`huseyinfiliz-traderfeedback.forum.feedback_item.discussion_link`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-traderfeedback/et/?q=context%3A%3D%22huseyinfiliz-traderfeedback.forum.feedback_item.discussion_link%22)
+
+> View Discussion
+
+```diff
++Vaata vestlust
+```
+
+#### [`huseyinfiliz-traderfeedback.forum.feedback_item.discussion_locked`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-traderfeedback/et/?q=context%3A%3D%22huseyinfiliz-traderfeedback.forum.feedback_item.discussion_locked%22)
+
+> Discussion locked
+
+```diff
++Vestlus on lukustatud
+```
+
+#### [`huseyinfiliz-traderfeedback.forum.feedback_item.edit_button`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-traderfeedback/et/?q=context%3A%3D%22huseyinfiliz-traderfeedback.forum.feedback_item.edit_button%22)
+
+> Edit
+
+```diff
++Muuda
+```
+
+#### [`huseyinfiliz-traderfeedback.forum.feedback_item.unknown_user`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-traderfeedback/et/?q=context%3A%3D%22huseyinfiliz-traderfeedback.forum.feedback_item.unknown_user%22)
+
+> Unknown User
+
+```diff
++Tundmatu kasutaja
+```
+
+#### [`huseyinfiliz-traderfeedback.forum.feedback_page.filter.all`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-traderfeedback/et/?q=context%3A%3D%22huseyinfiliz-traderfeedback.forum.feedback_page.filter.all%22)
+
+> All Feedbacks
+
+```diff
++Kogu tagasiside
+```
+
+#### [`huseyinfiliz-traderfeedback.forum.feedback_page.filter.negative`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-traderfeedback/et/?q=context%3A%3D%22huseyinfiliz-traderfeedback.forum.feedback_page.filter.negative%22)
+
+> Negative Only
+
+```diff
++Ainult negatiivne
+```
+
+#### [`huseyinfiliz-traderfeedback.forum.feedback_page.filter.neutral`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-traderfeedback/et/?q=context%3A%3D%22huseyinfiliz-traderfeedback.forum.feedback_page.filter.neutral%22)
+
+> Neutral Only
+
+```diff
++Ainult neutraalne
+```
+
+#### [`huseyinfiliz-traderfeedback.forum.feedback_page.filter.positive`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-traderfeedback/et/?q=context%3A%3D%22huseyinfiliz-traderfeedback.forum.feedback_page.filter.positive%22)
+
+> Positive Only
+
+```diff
++Ainult positiivne
+```
+
+#### [`huseyinfiliz-traderfeedback.forum.feedback_page.give_feedback_button`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-traderfeedback/et/?q=context%3A%3D%22huseyinfiliz-traderfeedback.forum.feedback_page.give_feedback_button%22)
+
+> Give Feedback
+
+```diff
++Anna tagasisidet
+```
+
+#### [`huseyinfiliz-traderfeedback.forum.feedback_page.give_feedback_button_short`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-traderfeedback/et/?q=context%3A%3D%22huseyinfiliz-traderfeedback.forum.feedback_page.give_feedback_button_short%22)
+
+> Give
+
+```diff
++Anna
+```
+
+#### [`huseyinfiliz-traderfeedback.forum.feedback_page.stats.negative`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-traderfeedback/et/?q=context%3A%3D%22huseyinfiliz-traderfeedback.forum.feedback_page.stats.negative%22)
+
+> Negative
+
+```diff
++Negatiivne
+```
+
+#### [`huseyinfiliz-traderfeedback.forum.feedback_page.stats.neutral`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-traderfeedback/et/?q=context%3A%3D%22huseyinfiliz-traderfeedback.forum.feedback_page.stats.neutral%22)
+
+> Neutral
+
+```diff
++Neutraalne
+```
+
+#### [`huseyinfiliz-traderfeedback.forum.post_actions.give_feedback`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-traderfeedback/et/?q=context%3A%3D%22huseyinfiliz-traderfeedback.forum.post_actions.give_feedback%22)
+
+> Give Feedback
+
+```diff
++Anna tagsisidet
+```
+
+#### [`huseyinfiliz-traderfeedback.forum.post_actions.give_feedback_short`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-traderfeedback/et/?q=context%3A%3D%22huseyinfiliz-traderfeedback.forum.post_actions.give_feedback_short%22)
+
+> Feedback
+
+```diff
++Tagasiside
+```
+
+#### [`huseyinfiliz-traderfeedback.forum.report_modal.reason_label`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-traderfeedback/et/?q=context%3A%3D%22huseyinfiliz-traderfeedback.forum.report_modal.reason_label%22)
+
+> Reason
+
+```diff
++Põhjus
+```
+
+
 ### `ianm-gravatar` (missing)
 
 #### [`ianm-gravatar.admin.settings.defaults.helptext`](https://weblate.rob006.net/translate/flarum2/ianm-gravatar/et/?q=context%3A%3D%22ianm-gravatar.admin.settings.defaults.helptext%22)
@@ -5285,9 +5850,9 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 ```
 
 
-### `linkrobins-badge-labels` (missing)
+### `kbexit-badge-labels` (missing)
 
-#### [`linkrobins-badge-labels.admin.settings.arrangement_centered`](https://weblate.rob006.net/translate/flarum2/linkrobins-badge-labels/et/?q=context%3A%3D%22linkrobins-badge-labels.admin.settings.arrangement_centered%22)
+#### [`linkrobins-badge-labels.admin.settings.arrangement_centered`](https://weblate.rob006.net/translate/flarum2/kbexit-badge-labels/et/?q=context%3A%3D%22linkrobins-badge-labels.admin.settings.arrangement_centered%22)
 
 > One per row, centered
 
@@ -5295,7 +5860,7 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 +Üks rea kohta, keskel
 ```
 
-#### [`linkrobins-badge-labels.admin.settings.arrangement_rows`](https://weblate.rob006.net/translate/flarum2/linkrobins-badge-labels/et/?q=context%3A%3D%22linkrobins-badge-labels.admin.settings.arrangement_rows%22)
+#### [`linkrobins-badge-labels.admin.settings.arrangement_rows`](https://weblate.rob006.net/translate/flarum2/kbexit-badge-labels/et/?q=context%3A%3D%22linkrobins-badge-labels.admin.settings.arrangement_rows%22)
 
 > One per row
 
@@ -5303,7 +5868,7 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 +Üks rea kohta
 ```
 
-#### [`linkrobins-badge-labels.admin.settings.header_position_after`](https://weblate.rob006.net/translate/flarum2/linkrobins-badge-labels/et/?q=context%3A%3D%22linkrobins-badge-labels.admin.settings.header_position_after%22)
+#### [`linkrobins-badge-labels.admin.settings.header_position_after`](https://weblate.rob006.net/translate/flarum2/kbexit-badge-labels/et/?q=context%3A%3D%22linkrobins-badge-labels.admin.settings.header_position_after%22)
 
 > After the time
 
@@ -5311,7 +5876,7 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 +Pärast kellaaega
 ```
 
-#### [`linkrobins-badge-labels.admin.settings.header_position_before`](https://weblate.rob006.net/translate/flarum2/linkrobins-badge-labels/et/?q=context%3A%3D%22linkrobins-badge-labels.admin.settings.header_position_before%22)
+#### [`linkrobins-badge-labels.admin.settings.header_position_before`](https://weblate.rob006.net/translate/flarum2/kbexit-badge-labels/et/?q=context%3A%3D%22linkrobins-badge-labels.admin.settings.header_position_before%22)
 
 > Before the time, next to the username
 
@@ -5319,7 +5884,7 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 +Enne kellaaega, kasutajanime kõrval
 ```
 
-#### [`linkrobins-badge-labels.admin.settings.layout_below`](https://weblate.rob006.net/translate/flarum2/linkrobins-badge-labels/et/?q=context%3A%3D%22linkrobins-badge-labels.admin.settings.layout_below%22)
+#### [`linkrobins-badge-labels.admin.settings.layout_below`](https://weblate.rob006.net/translate/flarum2/kbexit-badge-labels/et/?q=context%3A%3D%22linkrobins-badge-labels.admin.settings.layout_below%22)
 
 > Below the avatar
 
@@ -5327,7 +5892,7 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 +Avatari all
 ```
 
-#### [`linkrobins-badge-labels.admin.settings.layout_beside`](https://weblate.rob006.net/translate/flarum2/linkrobins-badge-labels/et/?q=context%3A%3D%22linkrobins-badge-labels.admin.settings.layout_beside%22)
+#### [`linkrobins-badge-labels.admin.settings.layout_beside`](https://weblate.rob006.net/translate/flarum2/kbexit-badge-labels/et/?q=context%3A%3D%22linkrobins-badge-labels.admin.settings.layout_beside%22)
 
 > Beside the username
 
@@ -5335,7 +5900,7 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 +Kasutajanime kõrval
 ```
 
-#### [`linkrobins-badge-labels.admin.settings.phone_label`](https://weblate.rob006.net/translate/flarum2/linkrobins-badge-labels/et/?q=context%3A%3D%22linkrobins-badge-labels.admin.settings.phone_label%22)
+#### [`linkrobins-badge-labels.admin.settings.phone_label`](https://weblate.rob006.net/translate/flarum2/kbexit-badge-labels/et/?q=context%3A%3D%22linkrobins-badge-labels.admin.settings.phone_label%22)
 
 > Apply on phones too
 
@@ -5343,7 +5908,7 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 +Rakenda ka telefonides
 ```
 
-#### [`linkrobins-badge-labels.admin.settings.post_count_placement_below`](https://weblate.rob006.net/translate/flarum2/linkrobins-badge-labels/et/?q=context%3A%3D%22linkrobins-badge-labels.admin.settings.post_count_placement_below%22)
+#### [`linkrobins-badge-labels.admin.settings.post_count_placement_below`](https://weblate.rob006.net/translate/flarum2/kbexit-badge-labels/et/?q=context%3A%3D%22linkrobins-badge-labels.admin.settings.post_count_placement_below%22)
 
 > Below the avatar
 
@@ -5351,7 +5916,7 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 +Avatari all
 ```
 
-#### [`linkrobins-badge-labels.admin.settings.post_count_placement_beside`](https://weblate.rob006.net/translate/flarum2/linkrobins-badge-labels/et/?q=context%3A%3D%22linkrobins-badge-labels.admin.settings.post_count_placement_beside%22)
+#### [`linkrobins-badge-labels.admin.settings.post_count_placement_beside`](https://weblate.rob006.net/translate/flarum2/kbexit-badge-labels/et/?q=context%3A%3D%22linkrobins-badge-labels.admin.settings.post_count_placement_beside%22)
 
 > Beside the username
 
@@ -5359,7 +5924,7 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 +Kasutajanime kõrval
 ```
 
-#### [`linkrobins-badge-labels.admin.settings.post_count_placement_label`](https://weblate.rob006.net/translate/flarum2/linkrobins-badge-labels/et/?q=context%3A%3D%22linkrobins-badge-labels.admin.settings.post_count_placement_label%22)
+#### [`linkrobins-badge-labels.admin.settings.post_count_placement_label`](https://weblate.rob006.net/translate/flarum2/kbexit-badge-labels/et/?q=context%3A%3D%22linkrobins-badge-labels.admin.settings.post_count_placement_label%22)
 
 > Post count placement
 
@@ -5367,7 +5932,7 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 +Postituste arvu asendamine
 ```
 
-#### [`linkrobins-badge-labels.forum.post_count`](https://weblate.rob006.net/translate/flarum2/linkrobins-badge-labels/et/?q=context%3A%3D%22linkrobins-badge-labels.forum.post_count%22)
+#### [`linkrobins-badge-labels.forum.post_count`](https://weblate.rob006.net/translate/flarum2/kbexit-badge-labels/et/?q=context%3A%3D%22linkrobins-badge-labels.forum.post_count%22)
 
 > {count, plural, one {# post} other {# posts}}
 
@@ -5376,9 +5941,9 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 ```
 
 
-### `linkrobins-birdseye` (missing)
+### `kbexit-birdseye` (missing)
 
-#### [`linkrobins-birdseye.admin.permissions.view_stats_label`](https://weblate.rob006.net/translate/flarum2/linkrobins-birdseye/et/?q=context%3A%3D%22linkrobins-birdseye.admin.permissions.view_stats_label%22)
+#### [`linkrobins-birdseye.admin.permissions.view_stats_label`](https://weblate.rob006.net/translate/flarum2/kbexit-birdseye/et/?q=context%3A%3D%22linkrobins-birdseye.admin.permissions.view_stats_label%22)
 
 > View forum analytics
 
@@ -5386,7 +5951,7 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 +Vaata foorumi statistikat
 ```
 
-#### [`linkrobins-birdseye.admin.settings.collect_label`](https://weblate.rob006.net/translate/flarum2/linkrobins-birdseye/et/?q=context%3A%3D%22linkrobins-birdseye.admin.settings.collect_label%22)
+#### [`linkrobins-birdseye.admin.settings.collect_label`](https://weblate.rob006.net/translate/flarum2/kbexit-birdseye/et/?q=context%3A%3D%22linkrobins-birdseye.admin.settings.collect_label%22)
 
 > Collect analytics
 
@@ -5394,7 +5959,7 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 +Kogu statistikat
 ```
 
-#### [`linkrobins-birdseye.email.digest.heading`](https://weblate.rob006.net/translate/flarum2/linkrobins-birdseye/et/?q=context%3A%3D%22linkrobins-birdseye.email.digest.heading%22)
+#### [`linkrobins-birdseye.email.digest.heading`](https://weblate.rob006.net/translate/flarum2/kbexit-birdseye/et/?q=context%3A%3D%22linkrobins-birdseye.email.digest.heading%22)
 
 > {forum} — week of {start}–{end}
 
@@ -5402,7 +5967,7 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 +{forum} — nädal {start}–{end}
 ```
 
-#### [`linkrobins-birdseye.email.digest.pageviews_line`](https://weblate.rob006.net/translate/flarum2/linkrobins-birdseye/et/?q=context%3A%3D%22linkrobins-birdseye.email.digest.pageviews_line%22)
+#### [`linkrobins-birdseye.email.digest.pageviews_line`](https://weblate.rob006.net/translate/flarum2/kbexit-birdseye/et/?q=context%3A%3D%22linkrobins-birdseye.email.digest.pageviews_line%22)
 
 > Pageviews: {count} ({change})
 
@@ -5410,7 +5975,7 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 +Leheküljevaatamisi: {count} ({change})
 ```
 
-#### [`linkrobins-birdseye.email.digest.posts_line`](https://weblate.rob006.net/translate/flarum2/linkrobins-birdseye/et/?q=context%3A%3D%22linkrobins-birdseye.email.digest.posts_line%22)
+#### [`linkrobins-birdseye.email.digest.posts_line`](https://weblate.rob006.net/translate/flarum2/kbexit-birdseye/et/?q=context%3A%3D%22linkrobins-birdseye.email.digest.posts_line%22)
 
 > Posts: {count} ({change})
 
@@ -5418,7 +5983,7 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 +Postitusi: {count} ({change})
 ```
 
-#### [`linkrobins-birdseye.email.digest.subject`](https://weblate.rob006.net/translate/flarum2/linkrobins-birdseye/et/?q=context%3A%3D%22linkrobins-birdseye.email.digest.subject%22)
+#### [`linkrobins-birdseye.email.digest.subject`](https://weblate.rob006.net/translate/flarum2/kbexit-birdseye/et/?q=context%3A%3D%22linkrobins-birdseye.email.digest.subject%22)
 
 > {forum} last week: {visitors} visitors
 
@@ -5426,7 +5991,7 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 +{forum} eelmine nädal: {visitors} visitors
 ```
 
-#### [`linkrobins-birdseye.email.digest.visitors_line`](https://weblate.rob006.net/translate/flarum2/linkrobins-birdseye/et/?q=context%3A%3D%22linkrobins-birdseye.email.digest.visitors_line%22)
+#### [`linkrobins-birdseye.email.digest.visitors_line`](https://weblate.rob006.net/translate/flarum2/kbexit-birdseye/et/?q=context%3A%3D%22linkrobins-birdseye.email.digest.visitors_line%22)
 
 > Visitors: {count} ({change})
 
@@ -5434,7 +5999,7 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 +Külastajaid: {count} ({change})
 ```
 
-#### [`linkrobins-birdseye.forum.session_menu.analytics_button`](https://weblate.rob006.net/translate/flarum2/linkrobins-birdseye/et/?q=context%3A%3D%22linkrobins-birdseye.forum.session_menu.analytics_button%22)
+#### [`linkrobins-birdseye.forum.session_menu.analytics_button`](https://weblate.rob006.net/translate/flarum2/kbexit-birdseye/et/?q=context%3A%3D%22linkrobins-birdseye.forum.session_menu.analytics_button%22)
 
 > Analytics
 
@@ -5442,7 +6007,7 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 +Analüüs
 ```
 
-#### [`linkrobins-birdseye.lib.dashboard.avg_visit`](https://weblate.rob006.net/translate/flarum2/linkrobins-birdseye/et/?q=context%3A%3D%22linkrobins-birdseye.lib.dashboard.avg_visit%22)
+#### [`linkrobins-birdseye.lib.dashboard.avg_visit`](https://weblate.rob006.net/translate/flarum2/kbexit-birdseye/et/?q=context%3A%3D%22linkrobins-birdseye.lib.dashboard.avg_visit%22)
 
 > Avg. visit
 
@@ -5450,7 +6015,7 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 +Keskm. külastusi
 ```
 
-#### [`linkrobins-birdseye.lib.dashboard.col_label`](https://weblate.rob006.net/translate/flarum2/linkrobins-birdseye/et/?q=context%3A%3D%22linkrobins-birdseye.lib.dashboard.col_label%22)
+#### [`linkrobins-birdseye.lib.dashboard.col_label`](https://weblate.rob006.net/translate/flarum2/kbexit-birdseye/et/?q=context%3A%3D%22linkrobins-birdseye.lib.dashboard.col_label%22)
 
 > Label
 
@@ -5458,7 +6023,7 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 +Silt
 ```
 
-#### [`linkrobins-birdseye.lib.dashboard.col_members`](https://weblate.rob006.net/translate/flarum2/linkrobins-birdseye/et/?q=context%3A%3D%22linkrobins-birdseye.lib.dashboard.col_members%22)
+#### [`linkrobins-birdseye.lib.dashboard.col_members`](https://weblate.rob006.net/translate/flarum2/kbexit-birdseye/et/?q=context%3A%3D%22linkrobins-birdseye.lib.dashboard.col_members%22)
 
 > New members
 
@@ -5466,7 +6031,7 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 +Uusi liikmeid
 ```
 
-#### [`linkrobins-birdseye.lib.dashboard.col_searches`](https://weblate.rob006.net/translate/flarum2/linkrobins-birdseye/et/?q=context%3A%3D%22linkrobins-birdseye.lib.dashboard.col_searches%22)
+#### [`linkrobins-birdseye.lib.dashboard.col_searches`](https://weblate.rob006.net/translate/flarum2/kbexit-birdseye/et/?q=context%3A%3D%22linkrobins-birdseye.lib.dashboard.col_searches%22)
 
 > Searches
 
@@ -5474,7 +6039,7 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 +Otsinguid
 ```
 
-#### [`linkrobins-birdseye.lib.dashboard.col_section`](https://weblate.rob006.net/translate/flarum2/linkrobins-birdseye/et/?q=context%3A%3D%22linkrobins-birdseye.lib.dashboard.col_section%22)
+#### [`linkrobins-birdseye.lib.dashboard.col_section`](https://weblate.rob006.net/translate/flarum2/kbexit-birdseye/et/?q=context%3A%3D%22linkrobins-birdseye.lib.dashboard.col_section%22)
 
 > Section
 
@@ -5482,7 +6047,7 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 +Sektsioon
 ```
 
-#### [`linkrobins-birdseye.lib.dashboard.col_value`](https://weblate.rob006.net/translate/flarum2/linkrobins-birdseye/et/?q=context%3A%3D%22linkrobins-birdseye.lib.dashboard.col_value%22)
+#### [`linkrobins-birdseye.lib.dashboard.col_value`](https://weblate.rob006.net/translate/flarum2/kbexit-birdseye/et/?q=context%3A%3D%22linkrobins-birdseye.lib.dashboard.col_value%22)
 
 > Value
 
@@ -5490,7 +6055,7 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 +Väärtus
 ```
 
-#### [`linkrobins-birdseye.lib.dashboard.col_views`](https://weblate.rob006.net/translate/flarum2/linkrobins-birdseye/et/?q=context%3A%3D%22linkrobins-birdseye.lib.dashboard.col_views%22)
+#### [`linkrobins-birdseye.lib.dashboard.col_views`](https://weblate.rob006.net/translate/flarum2/kbexit-birdseye/et/?q=context%3A%3D%22linkrobins-birdseye.lib.dashboard.col_views%22)
 
 > Views
 
@@ -5498,7 +6063,7 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 +Vaatamisi
 ```
 
-#### [`linkrobins-birdseye.lib.dashboard.col_visitors`](https://weblate.rob006.net/translate/flarum2/linkrobins-birdseye/et/?q=context%3A%3D%22linkrobins-birdseye.lib.dashboard.col_visitors%22)
+#### [`linkrobins-birdseye.lib.dashboard.col_visitors`](https://weblate.rob006.net/translate/flarum2/kbexit-birdseye/et/?q=context%3A%3D%22linkrobins-birdseye.lib.dashboard.col_visitors%22)
 
 > Visitors
 
@@ -5506,7 +6071,7 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 +Külastajaid
 ```
 
-#### [`linkrobins-birdseye.lib.dashboard.countries`](https://weblate.rob006.net/translate/flarum2/linkrobins-birdseye/et/?q=context%3A%3D%22linkrobins-birdseye.lib.dashboard.countries%22)
+#### [`linkrobins-birdseye.lib.dashboard.countries`](https://weblate.rob006.net/translate/flarum2/kbexit-birdseye/et/?q=context%3A%3D%22linkrobins-birdseye.lib.dashboard.countries%22)
 
 > Countries
 
@@ -5514,7 +6079,7 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 +Riigid
 ```
 
-#### [`linkrobins-birdseye.lib.dashboard.devices`](https://weblate.rob006.net/translate/flarum2/linkrobins-birdseye/et/?q=context%3A%3D%22linkrobins-birdseye.lib.dashboard.devices%22)
+#### [`linkrobins-birdseye.lib.dashboard.devices`](https://weblate.rob006.net/translate/flarum2/kbexit-birdseye/et/?q=context%3A%3D%22linkrobins-birdseye.lib.dashboard.devices%22)
 
 > Devices
 
@@ -5522,7 +6087,7 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 +Seadmed
 ```
 
-#### [`linkrobins-birdseye.lib.dashboard.direct`](https://weblate.rob006.net/translate/flarum2/linkrobins-birdseye/et/?q=context%3A%3D%22linkrobins-birdseye.lib.dashboard.direct%22)
+#### [`linkrobins-birdseye.lib.dashboard.direct`](https://weblate.rob006.net/translate/flarum2/kbexit-birdseye/et/?q=context%3A%3D%22linkrobins-birdseye.lib.dashboard.direct%22)
 
 > Direct / unknown
 
@@ -5530,7 +6095,7 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 +Otsene/ teadmata
 ```
 
-#### [`linkrobins-birdseye.lib.dashboard.export`](https://weblate.rob006.net/translate/flarum2/linkrobins-birdseye/et/?q=context%3A%3D%22linkrobins-birdseye.lib.dashboard.export%22)
+#### [`linkrobins-birdseye.lib.dashboard.export`](https://weblate.rob006.net/translate/flarum2/kbexit-birdseye/et/?q=context%3A%3D%22linkrobins-birdseye.lib.dashboard.export%22)
 
 > Export as CSV
 
@@ -5538,7 +6103,7 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 +Ekspordi CSV-na
 ```
 
-#### [`linkrobins-birdseye.lib.dashboard.export_all`](https://weblate.rob006.net/translate/flarum2/linkrobins-birdseye/et/?q=context%3A%3D%22linkrobins-birdseye.lib.dashboard.export_all%22)
+#### [`linkrobins-birdseye.lib.dashboard.export_all`](https://weblate.rob006.net/translate/flarum2/kbexit-birdseye/et/?q=context%3A%3D%22linkrobins-birdseye.lib.dashboard.export_all%22)
 
 > Export CSV
 
@@ -5546,7 +6111,7 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 +Ekspordi CSV
 ```
 
-#### [`linkrobins-birdseye.lib.dashboard.map_collapse`](https://weblate.rob006.net/translate/flarum2/linkrobins-birdseye/et/?q=context%3A%3D%22linkrobins-birdseye.lib.dashboard.map_collapse%22)
+#### [`linkrobins-birdseye.lib.dashboard.map_collapse`](https://weblate.rob006.net/translate/flarum2/kbexit-birdseye/et/?q=context%3A%3D%22linkrobins-birdseye.lib.dashboard.map_collapse%22)
 
 > Exit full screen
 
@@ -5554,7 +6119,7 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 +Välju täisekraanilt
 ```
 
-#### [`linkrobins-birdseye.lib.dashboard.map_expand`](https://weblate.rob006.net/translate/flarum2/linkrobins-birdseye/et/?q=context%3A%3D%22linkrobins-birdseye.lib.dashboard.map_expand%22)
+#### [`linkrobins-birdseye.lib.dashboard.map_expand`](https://weblate.rob006.net/translate/flarum2/kbexit-birdseye/et/?q=context%3A%3D%22linkrobins-birdseye.lib.dashboard.map_expand%22)
 
 > Full screen
 
@@ -5562,7 +6127,7 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 +Täisekraan
 ```
 
-#### [`linkrobins-birdseye.lib.dashboard.members_word`](https://weblate.rob006.net/translate/flarum2/linkrobins-birdseye/et/?q=context%3A%3D%22linkrobins-birdseye.lib.dashboard.members_word%22)
+#### [`linkrobins-birdseye.lib.dashboard.members_word`](https://weblate.rob006.net/translate/flarum2/kbexit-birdseye/et/?q=context%3A%3D%22linkrobins-birdseye.lib.dashboard.members_word%22)
 
 > members
 
@@ -5570,7 +6135,7 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 +liiget
 ```
 
-#### [`linkrobins-birdseye.lib.dashboard.new_members`](https://weblate.rob006.net/translate/flarum2/linkrobins-birdseye/et/?q=context%3A%3D%22linkrobins-birdseye.lib.dashboard.new_members%22)
+#### [`linkrobins-birdseye.lib.dashboard.new_members`](https://weblate.rob006.net/translate/flarum2/kbexit-birdseye/et/?q=context%3A%3D%22linkrobins-birdseye.lib.dashboard.new_members%22)
 
 > New members
 
@@ -5578,7 +6143,7 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 +Uusi liikmeid
 ```
 
-#### [`linkrobins-birdseye.lib.dashboard.no_data`](https://weblate.rob006.net/translate/flarum2/linkrobins-birdseye/et/?q=context%3A%3D%22linkrobins-birdseye.lib.dashboard.no_data%22)
+#### [`linkrobins-birdseye.lib.dashboard.no_data`](https://weblate.rob006.net/translate/flarum2/kbexit-birdseye/et/?q=context%3A%3D%22linkrobins-birdseye.lib.dashboard.no_data%22)
 
 > No data yet.
 
@@ -5586,7 +6151,7 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 +Andmeid pole veel.
 ```
 
-#### [`linkrobins-birdseye.lib.dashboard.no_visitors`](https://weblate.rob006.net/translate/flarum2/linkrobins-birdseye/et/?q=context%3A%3D%22linkrobins-birdseye.lib.dashboard.no_visitors%22)
+#### [`linkrobins-birdseye.lib.dashboard.no_visitors`](https://weblate.rob006.net/translate/flarum2/kbexit-birdseye/et/?q=context%3A%3D%22linkrobins-birdseye.lib.dashboard.no_visitors%22)
 
 > No visitors
 
@@ -5594,7 +6159,7 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 +Külastajaid pole
 ```
 
-#### [`linkrobins-birdseye.lib.dashboard.other`](https://weblate.rob006.net/translate/flarum2/linkrobins-birdseye/et/?q=context%3A%3D%22linkrobins-birdseye.lib.dashboard.other%22)
+#### [`linkrobins-birdseye.lib.dashboard.other`](https://weblate.rob006.net/translate/flarum2/kbexit-birdseye/et/?q=context%3A%3D%22linkrobins-birdseye.lib.dashboard.other%22)
 
 > Other
 
@@ -5602,7 +6167,7 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 +Muu
 ```
 
-#### [`linkrobins-birdseye.lib.dashboard.pageviews`](https://weblate.rob006.net/translate/flarum2/linkrobins-birdseye/et/?q=context%3A%3D%22linkrobins-birdseye.lib.dashboard.pageviews%22)
+#### [`linkrobins-birdseye.lib.dashboard.pageviews`](https://weblate.rob006.net/translate/flarum2/kbexit-birdseye/et/?q=context%3A%3D%22linkrobins-birdseye.lib.dashboard.pageviews%22)
 
 > Pageviews
 
@@ -5610,7 +6175,7 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 +Lehevaatamisi
 ```
 
-#### [`linkrobins-birdseye.lib.dashboard.posts`](https://weblate.rob006.net/translate/flarum2/linkrobins-birdseye/et/?q=context%3A%3D%22linkrobins-birdseye.lib.dashboard.posts%22)
+#### [`linkrobins-birdseye.lib.dashboard.posts`](https://weblate.rob006.net/translate/flarum2/kbexit-birdseye/et/?q=context%3A%3D%22linkrobins-birdseye.lib.dashboard.posts%22)
 
 > Posts
 
@@ -5618,7 +6183,7 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 +Postitusi
 ```
 
-#### [`linkrobins-birdseye.lib.dashboard.range_30d`](https://weblate.rob006.net/translate/flarum2/linkrobins-birdseye/et/?q=context%3A%3D%22linkrobins-birdseye.lib.dashboard.range_30d%22)
+#### [`linkrobins-birdseye.lib.dashboard.range_30d`](https://weblate.rob006.net/translate/flarum2/kbexit-birdseye/et/?q=context%3A%3D%22linkrobins-birdseye.lib.dashboard.range_30d%22)
 
 > 30 days
 
@@ -5626,7 +6191,7 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 +30 päeva
 ```
 
-#### [`linkrobins-birdseye.lib.dashboard.range_7d`](https://weblate.rob006.net/translate/flarum2/linkrobins-birdseye/et/?q=context%3A%3D%22linkrobins-birdseye.lib.dashboard.range_7d%22)
+#### [`linkrobins-birdseye.lib.dashboard.range_7d`](https://weblate.rob006.net/translate/flarum2/kbexit-birdseye/et/?q=context%3A%3D%22linkrobins-birdseye.lib.dashboard.range_7d%22)
 
 > 7 days
 
@@ -5634,7 +6199,7 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 +7 päeva
 ```
 
-#### [`linkrobins-birdseye.lib.dashboard.searches`](https://weblate.rob006.net/translate/flarum2/linkrobins-birdseye/et/?q=context%3A%3D%22linkrobins-birdseye.lib.dashboard.searches%22)
+#### [`linkrobins-birdseye.lib.dashboard.searches`](https://weblate.rob006.net/translate/flarum2/kbexit-birdseye/et/?q=context%3A%3D%22linkrobins-birdseye.lib.dashboard.searches%22)
 
 > Searches
 
@@ -5642,7 +6207,7 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 +Otsingud
 ```
 
-#### [`linkrobins-birdseye.lib.dashboard.searches_word`](https://weblate.rob006.net/translate/flarum2/linkrobins-birdseye/et/?q=context%3A%3D%22linkrobins-birdseye.lib.dashboard.searches_word%22)
+#### [`linkrobins-birdseye.lib.dashboard.searches_word`](https://weblate.rob006.net/translate/flarum2/kbexit-birdseye/et/?q=context%3A%3D%22linkrobins-birdseye.lib.dashboard.searches_word%22)
 
 > searches
 
@@ -5650,7 +6215,7 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 +otsingut
 ```
 
-#### [`linkrobins-birdseye.lib.dashboard.signups`](https://weblate.rob006.net/translate/flarum2/linkrobins-birdseye/et/?q=context%3A%3D%22linkrobins-birdseye.lib.dashboard.signups%22)
+#### [`linkrobins-birdseye.lib.dashboard.signups`](https://weblate.rob006.net/translate/flarum2/kbexit-birdseye/et/?q=context%3A%3D%22linkrobins-birdseye.lib.dashboard.signups%22)
 
 > Signups
 
@@ -5658,7 +6223,7 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 +Liitumisi
 ```
 
-#### [`linkrobins-birdseye.lib.dashboard.sources`](https://weblate.rob006.net/translate/flarum2/linkrobins-birdseye/et/?q=context%3A%3D%22linkrobins-birdseye.lib.dashboard.sources%22)
+#### [`linkrobins-birdseye.lib.dashboard.sources`](https://weblate.rob006.net/translate/flarum2/kbexit-birdseye/et/?q=context%3A%3D%22linkrobins-birdseye.lib.dashboard.sources%22)
 
 > Sources
 
@@ -5666,7 +6231,7 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 +Allikad
 ```
 
-#### [`linkrobins-birdseye.lib.dashboard.title`](https://weblate.rob006.net/translate/flarum2/linkrobins-birdseye/et/?q=context%3A%3D%22linkrobins-birdseye.lib.dashboard.title%22)
+#### [`linkrobins-birdseye.lib.dashboard.title`](https://weblate.rob006.net/translate/flarum2/kbexit-birdseye/et/?q=context%3A%3D%22linkrobins-birdseye.lib.dashboard.title%22)
 
 > Analytics
 
@@ -5674,7 +6239,7 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 +Analüüs
 ```
 
-#### [`linkrobins-birdseye.lib.dashboard.today`](https://weblate.rob006.net/translate/flarum2/linkrobins-birdseye/et/?q=context%3A%3D%22linkrobins-birdseye.lib.dashboard.today%22)
+#### [`linkrobins-birdseye.lib.dashboard.today`](https://weblate.rob006.net/translate/flarum2/kbexit-birdseye/et/?q=context%3A%3D%22linkrobins-birdseye.lib.dashboard.today%22)
 
 > Today so far
 
@@ -5682,7 +6247,7 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 +Täna siiani
 ```
 
-#### [`linkrobins-birdseye.lib.dashboard.totals`](https://weblate.rob006.net/translate/flarum2/linkrobins-birdseye/et/?q=context%3A%3D%22linkrobins-birdseye.lib.dashboard.totals%22)
+#### [`linkrobins-birdseye.lib.dashboard.totals`](https://weblate.rob006.net/translate/flarum2/kbexit-birdseye/et/?q=context%3A%3D%22linkrobins-birdseye.lib.dashboard.totals%22)
 
 > Totals
 
@@ -5690,7 +6255,7 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 +Kokku
 ```
 
-#### [`linkrobins-birdseye.lib.dashboard.unknown`](https://weblate.rob006.net/translate/flarum2/linkrobins-birdseye/et/?q=context%3A%3D%22linkrobins-birdseye.lib.dashboard.unknown%22)
+#### [`linkrobins-birdseye.lib.dashboard.unknown`](https://weblate.rob006.net/translate/flarum2/kbexit-birdseye/et/?q=context%3A%3D%22linkrobins-birdseye.lib.dashboard.unknown%22)
 
 > Unknown
 
@@ -5698,7 +6263,7 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 +Teadmata
 ```
 
-#### [`linkrobins-birdseye.lib.dashboard.view_bars`](https://weblate.rob006.net/translate/flarum2/linkrobins-birdseye/et/?q=context%3A%3D%22linkrobins-birdseye.lib.dashboard.view_bars%22)
+#### [`linkrobins-birdseye.lib.dashboard.view_bars`](https://weblate.rob006.net/translate/flarum2/kbexit-birdseye/et/?q=context%3A%3D%22linkrobins-birdseye.lib.dashboard.view_bars%22)
 
 > Bars
 
@@ -5706,7 +6271,7 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 +Ribad
 ```
 
-#### [`linkrobins-birdseye.lib.dashboard.view_pie`](https://weblate.rob006.net/translate/flarum2/linkrobins-birdseye/et/?q=context%3A%3D%22linkrobins-birdseye.lib.dashboard.view_pie%22)
+#### [`linkrobins-birdseye.lib.dashboard.view_pie`](https://weblate.rob006.net/translate/flarum2/kbexit-birdseye/et/?q=context%3A%3D%22linkrobins-birdseye.lib.dashboard.view_pie%22)
 
 > Pie
 
@@ -5714,7 +6279,7 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 +Sektordiagramm
 ```
 
-#### [`linkrobins-birdseye.lib.dashboard.views_word`](https://weblate.rob006.net/translate/flarum2/linkrobins-birdseye/et/?q=context%3A%3D%22linkrobins-birdseye.lib.dashboard.views_word%22)
+#### [`linkrobins-birdseye.lib.dashboard.views_word`](https://weblate.rob006.net/translate/flarum2/kbexit-birdseye/et/?q=context%3A%3D%22linkrobins-birdseye.lib.dashboard.views_word%22)
 
 > views
 
@@ -5722,7 +6287,7 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 +vaatamist
 ```
 
-#### [`linkrobins-birdseye.lib.dashboard.visitors`](https://weblate.rob006.net/translate/flarum2/linkrobins-birdseye/et/?q=context%3A%3D%22linkrobins-birdseye.lib.dashboard.visitors%22)
+#### [`linkrobins-birdseye.lib.dashboard.visitors`](https://weblate.rob006.net/translate/flarum2/kbexit-birdseye/et/?q=context%3A%3D%22linkrobins-birdseye.lib.dashboard.visitors%22)
 
 > Visitors
 
@@ -5730,7 +6295,7 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 +Külastajaid
 ```
 
-#### [`linkrobins-birdseye.lib.dashboard.visitors_per_day`](https://weblate.rob006.net/translate/flarum2/linkrobins-birdseye/et/?q=context%3A%3D%22linkrobins-birdseye.lib.dashboard.visitors_per_day%22)
+#### [`linkrobins-birdseye.lib.dashboard.visitors_per_day`](https://weblate.rob006.net/translate/flarum2/kbexit-birdseye/et/?q=context%3A%3D%22linkrobins-birdseye.lib.dashboard.visitors_per_day%22)
 
 > Visitors per day
 
@@ -5738,7 +6303,7 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 +Külastajaid päevas
 ```
 
-#### [`linkrobins-birdseye.lib.dashboard.visitors_word`](https://weblate.rob006.net/translate/flarum2/linkrobins-birdseye/et/?q=context%3A%3D%22linkrobins-birdseye.lib.dashboard.visitors_word%22)
+#### [`linkrobins-birdseye.lib.dashboard.visitors_word`](https://weblate.rob006.net/translate/flarum2/kbexit-birdseye/et/?q=context%3A%3D%22linkrobins-birdseye.lib.dashboard.visitors_word%22)
 
 > visitors
 
@@ -5746,7 +6311,7 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 +külastajat
 ```
 
-#### [`linkrobins-birdseye.lib.dashboard.world`](https://weblate.rob006.net/translate/flarum2/linkrobins-birdseye/et/?q=context%3A%3D%22linkrobins-birdseye.lib.dashboard.world%22)
+#### [`linkrobins-birdseye.lib.dashboard.world`](https://weblate.rob006.net/translate/flarum2/kbexit-birdseye/et/?q=context%3A%3D%22linkrobins-birdseye.lib.dashboard.world%22)
 
 > World
 
@@ -5754,7 +6319,7 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 +Maailm
 ```
 
-#### [`linkrobins-birdseye.lib.dashboard.zoom_in`](https://weblate.rob006.net/translate/flarum2/linkrobins-birdseye/et/?q=context%3A%3D%22linkrobins-birdseye.lib.dashboard.zoom_in%22)
+#### [`linkrobins-birdseye.lib.dashboard.zoom_in`](https://weblate.rob006.net/translate/flarum2/kbexit-birdseye/et/?q=context%3A%3D%22linkrobins-birdseye.lib.dashboard.zoom_in%22)
 
 > Zoom in
 
@@ -5762,7 +6327,7 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 +Suumi sisse
 ```
 
-#### [`linkrobins-birdseye.lib.dashboard.zoom_out`](https://weblate.rob006.net/translate/flarum2/linkrobins-birdseye/et/?q=context%3A%3D%22linkrobins-birdseye.lib.dashboard.zoom_out%22)
+#### [`linkrobins-birdseye.lib.dashboard.zoom_out`](https://weblate.rob006.net/translate/flarum2/kbexit-birdseye/et/?q=context%3A%3D%22linkrobins-birdseye.lib.dashboard.zoom_out%22)
 
 > Zoom out
 
@@ -5771,9 +6336,9 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 ```
 
 
-### `linkrobins-discussion-banners` (missing)
+### `kbexit-discussion-banners` (missing)
 
-#### [`linkrobins-discussion-banners.admin.settings.banners_add`](https://weblate.rob006.net/translate/flarum2/linkrobins-discussion-banners/et/?q=context%3A%3D%22linkrobins-discussion-banners.admin.settings.banners_add%22)
+#### [`linkrobins-discussion-banners.admin.settings.banners_add`](https://weblate.rob006.net/translate/flarum2/kbexit-discussion-banners/et/?q=context%3A%3D%22linkrobins-discussion-banners.admin.settings.banners_add%22)
 
 > Add banner
 
@@ -5781,7 +6346,7 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 +Lisa bänner
 ```
 
-#### [`linkrobins-discussion-banners.admin.settings.banners_empty`](https://weblate.rob006.net/translate/flarum2/linkrobins-discussion-banners/et/?q=context%3A%3D%22linkrobins-discussion-banners.admin.settings.banners_empty%22)
+#### [`linkrobins-discussion-banners.admin.settings.banners_empty`](https://weblate.rob006.net/translate/flarum2/kbexit-discussion-banners/et/?q=context%3A%3D%22linkrobins-discussion-banners.admin.settings.banners_empty%22)
 
 > No banners yet.
 
@@ -5789,7 +6354,7 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 +Bännereid pole veel.
 ```
 
-#### [`linkrobins-discussion-banners.admin.settings.banners_label`](https://weblate.rob006.net/translate/flarum2/linkrobins-discussion-banners/et/?q=context%3A%3D%22linkrobins-discussion-banners.admin.settings.banners_label%22)
+#### [`linkrobins-discussion-banners.admin.settings.banners_label`](https://weblate.rob006.net/translate/flarum2/kbexit-discussion-banners/et/?q=context%3A%3D%22linkrobins-discussion-banners.admin.settings.banners_label%22)
 
 > Banners
 
@@ -5797,7 +6362,7 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 +Bännerid
 ```
 
-#### [`linkrobins-discussion-banners.admin.settings.bottom_heading`](https://weblate.rob006.net/translate/flarum2/linkrobins-discussion-banners/et/?q=context%3A%3D%22linkrobins-discussion-banners.admin.settings.bottom_heading%22)
+#### [`linkrobins-discussion-banners.admin.settings.bottom_heading`](https://weblate.rob006.net/translate/flarum2/kbexit-discussion-banners/et/?q=context%3A%3D%22linkrobins-discussion-banners.admin.settings.bottom_heading%22)
 
 > Below the discussion
 
@@ -7067,12 +7632,172 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 
 ### `resofire-blog-cards` (missing)
 
+#### [`resofire_blog_cards.admin.recalculate_button`](https://weblate.rob006.net/translate/flarum2/resofire-blog-cards/et/?q=context%3A%3D%22resofire_blog_cards.admin.recalculate_button%22)
+
+> Recalculate Participants
+
+```diff
++Arvuta osalejad ümber
+```
+
+#### [`resofire_blog_cards.admin.recalculate_error`](https://weblate.rob006.net/translate/flarum2/resofire-blog-cards/et/?q=context%3A%3D%22resofire_blog_cards.admin.recalculate_error%22)
+
+> An error occurred. Please try again or use the CLI command.
+
+```diff
++Tekkis tõrge. Palun proovi uuesti või kasuta käsurea käsku.
+```
+
+#### [`resofire_blog_cards.admin.recalculate_help`](https://weblate.rob006.net/translate/flarum2/resofire-blog-cards/et/?q=context%3A%3D%22resofire_blog_cards.admin.recalculate_help%22)
+
+> Recalculates participant avatars for all discussions. Run this after first installing the extension on an existing forum, or any time you suspect the preview data is out of sync.
+
+```diff
++Arvutab kõigis vestlustes osalejate avatarid. Käivita see pärast esmast lisaprogrammi paigaldamist olemasolevas foorumis või ükskõik millal, kui sa kahtlustad, et sinu eelvaate andmed pole sünkroonis.
+```
+
+#### [`resofire_blog_cards.admin.recalculate_modal_close`](https://weblate.rob006.net/translate/flarum2/resofire-blog-cards/et/?q=context%3A%3D%22resofire_blog_cards.admin.recalculate_modal_close%22)
+
+> Close
+
+```diff
++Sulge
+```
+
+#### [`resofire_blog_cards.admin.recalculate_modal_complete`](https://weblate.rob006.net/translate/flarum2/resofire-blog-cards/et/?q=context%3A%3D%22resofire_blog_cards.admin.recalculate_modal_complete%22)
+
+> Complete! {total} discussions recalculated.
+
+```diff
++Valmis! {total} vestlust arvutati uuesti.
+```
+
+#### [`resofire_blog_cards.admin.recalculate_modal_progress`](https://weblate.rob006.net/translate/flarum2/resofire-blog-cards/et/?q=context%3A%3D%22resofire_blog_cards.admin.recalculate_modal_progress%22)
+
+> {processed} of {total} discussions
+
+```diff
++{processed} kokku {total} vestlust
+```
+
+#### [`resofire_blog_cards.admin.recalculate_modal_title`](https://weblate.rob006.net/translate/flarum2/resofire-blog-cards/et/?q=context%3A%3D%22resofire_blog_cards.admin.recalculate_modal_title%22)
+
+> Recalculating Participants
+
+```diff
++Osalejate uuesti arvutamine
+```
+
+#### [`resofire_blog_cards.admin.recalculate_modal_warning`](https://weblate.rob006.net/translate/flarum2/resofire-blog-cards/et/?q=context%3A%3D%22resofire_blog_cards.admin.recalculate_modal_warning%22)
+
+> Do not close this window or navigate away until the process is complete.
+
+```diff
++Ära sulge seda akent või liigu mujale enne, kui tegevus on lõpetatud.
+```
+
+#### [`resofire_blog_cards.admin.recalculate_success`](https://weblate.rob006.net/translate/flarum2/resofire-blog-cards/et/?q=context%3A%3D%22resofire_blog_cards.admin.recalculate_success%22)
+
+> Done. Recalculated {count} discussions in {duration}s.
+
+```diff
++Valmis. {count} vestlust arvutati uuesti üle {duration} sekundiga.
+```
+
+#### [`resofire_blog_cards.admin.recalculating_button`](https://weblate.rob006.net/translate/flarum2/resofire-blog-cards/et/?q=context%3A%3D%22resofire_blog_cards.admin.recalculating_button%22)
+
+> Recalculating…
+
+```diff
++Uuesti arvutamine…
+```
+
+#### [`resofire_blog_cards.admin.settings.fullWidth_help`](https://weblate.rob006.net/translate/flarum2/resofire-blog-cards/et/?q=context%3A%3D%22resofire_blog_cards.admin.settings.fullWidth_help%22)
+
+> If enabled, each card will span the full width instead of two per row.
+
+```diff
++Kui see on sisse lülitatud, siis iga kaarti näidatakse täislaiuses selle asemel, et näidata kahte rea kohta.
+```
+
+#### [`resofire_blog_cards.admin.settings.fullWidth_label`](https://weblate.rob006.net/translate/flarum2/resofire-blog-cards/et/?q=context%3A%3D%22resofire_blog_cards.admin.settings.fullWidth_label%22)
+
+> Full Width Cards
+
+```diff
++Täis laiuses kaardid
+```
+
+#### [`resofire_blog_cards.admin.settings.onIndexPage_help`](https://weblate.rob006.net/translate/flarum2/resofire-blog-cards/et/?q=context%3A%3D%22resofire_blog_cards.admin.settings.onIndexPage_help%22)
+
+> If enabled, the discussion list page will display cards.
+
+```diff
++Kui see on sisse lülitatud, siis vestluste nimekirjas näidatakse kaarte.
+```
+
 #### [`resofire_blog_cards.admin.settings.onIndexPage_label`](https://weblate.rob006.net/translate/flarum2/resofire-blog-cards/et/?q=context%3A%3D%22resofire_blog_cards.admin.settings.onIndexPage_label%22)
 
 > Use on Discussion List
 
 ```diff
 +Kasuta vestluste nimekirjas
+```
+
+#### [`resofire_blog_cards.admin.settings.showParticipants_help`](https://weblate.rob006.net/translate/flarum2/resofire-blog-cards/et/?q=context%3A%3D%22resofire_blog_cards.admin.settings.showParticipants_help%22)
+
+> If enabled, each card will display a strip of participant avatars at the bottom.
+
+```diff
++Kui see on sisse lülitatus, siis iga kaart näitab all riba vestluses osalejate avataridest.
+```
+
+#### [`resofire_blog_cards.admin.settings.showParticipants_label`](https://weblate.rob006.net/translate/flarum2/resofire-blog-cards/et/?q=context%3A%3D%22resofire_blog_cards.admin.settings.showParticipants_label%22)
+
+> Show Participant Avatars
+
+```diff
++Näita osalejate avatare
+```
+
+#### [`resofire_blog_cards.admin.settings.tagIds_help`](https://weblate.rob006.net/translate/flarum2/resofire-blog-cards/et/?q=context%3A%3D%22resofire_blog_cards.admin.settings.tagIds_help%22)
+
+> Select tags to show cards on. If none are selected, cards appear on all tag pages.
+
+```diff
++Vali sildid, millel kaarte näidata. Kui midagi pole valitud, siis näidatakse kaarte kõigil siltide lehekülgedel.
+```
+
+#### [`resofire_blog_cards.admin.settings.tagIds_label`](https://weblate.rob006.net/translate/flarum2/resofire-blog-cards/et/?q=context%3A%3D%22resofire_blog_cards.admin.settings.tagIds_label%22)
+
+> Restrict to Tags
+
+```diff
++Piira siltidele
+```
+
+#### [`resofire_blog_cards.admin.tools_heading`](https://weblate.rob006.net/translate/flarum2/resofire-blog-cards/et/?q=context%3A%3D%22resofire_blog_cards.admin.tools_heading%22)
+
+> Tools
+
+```diff
++Tööriistad
+```
+
+#### [`resofire_blog_cards.forum.load_more`](https://weblate.rob006.net/translate/flarum2/resofire-blog-cards/et/?q=context%3A%3D%22resofire_blog_cards.forum.load_more%22)
+
+> Load more
+
+```diff
++Laadi rohkem
+```
+
+#### [`resofire_blog_cards.forum.modal_title`](https://weblate.rob006.net/translate/flarum2/resofire-blog-cards/et/?q=context%3A%3D%22resofire_blog_cards.forum.modal_title%22)
+
+> {count} Participants
+
+```diff
++{count} osalejad
 ```
 
 #### [`resofire_blog_cards.forum.more_participants`](https://weblate.rob006.net/translate/flarum2/resofire-blog-cards/et/?q=context%3A%3D%22resofire_blog_cards.forum.more_participants%22)
@@ -7333,6 +8058,65 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 
 ```diff
 +Kasuta üles laaditud avatari
+```
+
+
+### `yippy-auth-ldap` (missing)
+
+#### [`yippy-auth-ldap.admin.settings.display_detailed_error`](https://weblate.rob006.net/translate/flarum2/yippy-auth-ldap/et/?q=context%3A%3D%22yippy-auth-ldap.admin.settings.display_detailed_error%22)
+
+> Display detailed LDAP errors for failed login attempts
+
+```diff
++Näita üksikasjalikke LDAP veateateid ebaõnnestunud sisselogimiskatsete kohta
+```
+
+#### [`yippy-auth-ldap.admin.settings.domains.data.admin_password_help`](https://weblate.rob006.net/translate/flarum2/yippy-auth-ldap/et/?q=context%3A%3D%22yippy-auth-ldap.admin.settings.domains.data.admin_password_help%22)
+
+> Leave empty for anonymous binding
+
+```diff
++Jäta tühjaks kui soovid kasutada anonüümseid sidumisi
+```
+
+#### [`yippy-auth-ldap.admin.settings.domains.data.is_enabled`](https://weblate.rob006.net/translate/flarum2/yippy-auth-ldap/et/?q=context%3A%3D%22yippy-auth-ldap.admin.settings.domains.data.is_enabled%22)
+
+> Enable LDAP Server
+
+```diff
++Lülita LDAP server sisse
+```
+
+#### [`yippy-auth-ldap.admin.settings.domains.data.permission_groups`](https://weblate.rob006.net/translate/flarum2/yippy-auth-ldap/et/?q=context%3A%3D%22yippy-auth-ldap.admin.settings.domains.data.permission_groups%22)
+
+> Assign specific Permissions
+
+```diff
++Määra konkreetsed õigused
+```
+
+#### [`yippy-auth-ldap.admin.settings.domains.data.permission_groups_help`](https://weblate.rob006.net/translate/flarum2/yippy-auth-ldap/et/?q=context%3A%3D%22yippy-auth-ldap.admin.settings.domains.data.permission_groups_help%22)
+
+> This is applied upon registration
+
+```diff
++Seda rakendatakse liitumisel
+```
+
+#### [`yippy-auth-ldap.admin.settings.domains.is_enabled.disabled`](https://weblate.rob006.net/translate/flarum2/yippy-auth-ldap/et/?q=context%3A%3D%22yippy-auth-ldap.admin.settings.domains.is_enabled.disabled%22)
+
+> Disabled
+
+```diff
++Välja lülitatud
+```
+
+#### [`yippy-auth-ldap.admin.settings.domains.is_enabled.enabled`](https://weblate.rob006.net/translate/flarum2/yippy-auth-ldap/et/?q=context%3A%3D%22yippy-auth-ldap.admin.settings.domains.is_enabled.enabled%22)
+
+> Enable
+
+```diff
++Lülita sisse
 ```
 
 <!-- {% endraw %} -->
