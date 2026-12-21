@@ -33,8 +33,8 @@
                     "debug_text": "Zapisuje informacje o powiadomieniach w `storage/logs`. Zwykle powinien być wyłączony, aby nie zapełniać niepotrzebnie logów.",
                     "reset_vapid_button": "Zresetuj klucze VAPID",
                     "reset_vapid_text": "Spowoduje to wygenerowanie nowych kluczy VAPID i usunięcie wszystkich istniejących subskrypcji korzystających z obecnych kluczy.",
-                    "reset_vapid_confirm": "Zresetowanie kluczy VAPID usunie subskrypcje korzystające z obecnych kluczy. Użytkownicy nie będą otrzymywać powiadomień, dopóki ponownie nie odwiedzą strony. Używaj tej opcji tylko przy pierwszej konfiguracji powiadomień push albo gdy powiadomienia w ogóle nie działają i powyżej widoczny jest komunikat o braku kluczy VAPID.",
-                    "reset_vapid_success": "Klucze VAPID zostały zresetowane. Zresetowano subskrypcje: {count}. Odśwież stronę, aby zobaczyć zaktualizowany raport stanu.",
+                    "reset_vapid_confirm": "Zresetowanie kluczy VAPID usunie subskrypcje korzystające z obecnych kluczy. Użytkownicy nie będą otrzymywać powiadomień, dopóki ponownie nie odwiedzą strony. Używaj tej opcji tylko przy pierwszej konfiguracji powiadomień push albo gdy powiadomienia w ogóle nie działają, a sekcja „Stan” na karcie „Aplikacja” ostrzega o braku kluczy VAPID.",
+                    "reset_vapid_success": "Klucze VAPID zostały zresetowane. Zresetowano subskrypcje: {count}. Stan na karcie „Aplikacja” zostanie ponownie sprawdzony po jej otwarciu.",
                     "heading": "Konserwacja"
                 },
                 "firebase_config": {
@@ -105,9 +105,9 @@
             "status": {
                 "config_no_https": "Adres URL w pliku config.php nie korzysta z HTTPS. HTTPS jest wymagany do działania progresywnych aplikacji internetowych.",
                 "possible_https_disabled": "Wygląda na to, że strona może nie korzystać z HTTPS. Pomóc może wyczyszczenie pamięci podręcznej (panel administracyjny => Narzędzia). Jeśli HTTPS działa, zignoruj ten komunikat. W przeciwnym razie pamiętaj, że jest on wymagany do działania progresywnych aplikacji internetowych.",
-                "no_logo": "Aby aplikację można było zainstalować, musisz przesłać co najmniej jedno logo o rozmiarze minimum 144 × 144 px.",
-                "no_name": "Aby aplikacja działała, musisz podać jej pełną nazwę.",
-                "no_vapid_keys": "Nie znaleziono kluczy VAPID. Są one wymagane do wysyłania powiadomień push. Możesz je zresetować poniżej.",
+                "no_logo": "Aby aplikację można było zainstalować, prześlij ikonę aplikacji na stronie „Wygląd forum”.",
+                "no_name": "Ustaw tytuł forum na stronie „Podstawowe”. Aplikacja używa go jako swojej nazwy.",
+                "no_vapid_keys": "Nie znaleziono kluczy VAPID. Są one wymagane do wysyłania powiadomień push. Możesz je zresetować na karcie „Powiadomienia push”.",
                 "key_gen_failed": "Nie udało się wygenerować kluczy wymaganych do obsługi powiadomień push. Pełny komunikat błędu: {error}",
                 "suggest_gmp": "Wygląda na to, że rozszerzenie PHP gmp nie jest włączone na serwerze. Nie jest ono bezwzględnie wymagane, ale może poprawić wydajność i jest zalecane. Niektóre hostingi współdzielone mogą go nie obsługiwać.",
                 "success": "Nie znaleziono żadnych potencjalnych problemów!",
