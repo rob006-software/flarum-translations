@@ -183,7 +183,7 @@ return [
 		'tag' => 'https://raw.githubusercontent.com/ekumanov/flarum-ext-markdown-tables/v1.0.4/locale/en.yml',
 	],
 	'ekumanov-menu-dot' => [
-		'tag' => 'https://raw.githubusercontent.com/ekumanov/flarum-ext-menu-dot/v1.0.3/resources/locale/en.yml',
+		'tag' => 'https://raw.githubusercontent.com/ekumanov/flarum-ext-menu-dot/v1.0.4/resources/locale/en.yml',
 	],
 	'ekumanov-new-posts-notice' => [
 		'tag' => 'https://raw.githubusercontent.com/ekumanov/flarum-ext-new-posts-notice/v2.2.2/locale/en.yml',
