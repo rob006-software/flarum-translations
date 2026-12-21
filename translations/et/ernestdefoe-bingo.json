@@ -2,12 +2,12 @@
     "ernestdefoe-bingo": {
         "admin": {
             "settings": {
-                "nav": "",
+                "nav": "Näita foorumi külgribal linki \"Bingo\"",
                 "allow_indexing": "",
                 "allow_indexing_help": ""
             },
             "permissions": {
-                "view": "",
+                "view": "Vaata bingo mänge",
                 "play": "Mängi Bingot",
                 "create": "",
                 "moderate": ""
@@ -20,36 +20,36 @@
             }
         },
         "forum": {
-            "nav": "",
+            "nav": "Bingo",
             "hub": {
-                "title": "",
+                "title": "Bingo",
                 "lead": "",
-                "create": "",
+                "create": "Uus mäng",
                 "load_error": "",
                 "empty": "",
-                "live": "",
-                "upcoming": "",
-                "past": "",
-                "more": "",
-                "board": "",
-                "board_medal": "",
+                "live": "Praegu käimas",
+                "upcoming": "Tulemas",
+                "past": "Lõpetatud",
+                "more": "Näita rohkem",
+                "board": "Võitjad",
+                "board_medal": "{place} ×{count}",
                 "mine": "",
-                "mine_bingo": ""
+                "mine_bingo": "Sa said bingo!"
             },
             "status": {
-                "upcoming": "",
-                "live": "",
-                "finished": ""
+                "upcoming": "Tulemas",
+                "live": "Käimas",
+                "finished": "Lõpetatud"
             },
             "clock": {
-                "starts_in": "",
-                "ends_in": "",
-                "ended": ""
+                "starts_in": "Algab {time}",
+                "ends_in": "Lõpeb {time}",
+                "ended": "Lõppes {time}"
             },
             "game": {
                 "hosted_by": "",
                 "players": "",
-                "winners": ""
+                "winners": "Võitjad"
             },
             "rules": {
                 "confirmed": "",
@@ -58,42 +58,42 @@
                 "places": ""
             },
             "manage": {
-                "edit": "",
-                "start": "",
-                "end": "",
+                "edit": "Muuda",
+                "start": "Alusta kohe",
+                "end": "Lõpeta kohe",
                 "end_confirm": "",
-                "delete": "",
+                "delete": "Kustuta",
                 "delete_confirm": ""
             },
             "join": {
                 "title": "",
                 "help": "",
                 "button": "",
-                "log_in": "",
+                "log_in": "Mängimiseks logi sisse",
                 "watch_only": "",
-                "over": "",
+                "over": "See mäng on läbi.",
                 "hosting_title": "",
                 "hosting": ""
             },
             "card": {
-                "label": "",
-                "free": "",
-                "bingo": "",
+                "label": "Sinu bingo kaart",
+                "free": "Tasuta",
+                "bingo": "Bingo!",
                 "call_it": "",
                 "refused": "",
-                "one_away": "",
+                "one_away": "Üks veel!",
                 "away": "",
                 "waiting": "",
-                "won": "",
+                "won": "Said {place} koha! 🎉",
                 "won_unplaced": "",
                 "not_started": "",
-                "over": "",
-                "open_page": ""
+                "over": "See mäng on läbi.",
+                "open_page": "Ava mängu lehekülg"
             },
             "place": {
-                "1": "",
-                "2": "",
-                "3": ""
+                "1": "1. koht",
+                "2": "2. koht",
+                "3": "3. koht"
             },
             "line": {
                 "row": "",
@@ -107,19 +107,19 @@
                 "show_line": "",
                 "pending": "",
                 "accepted": "",
-                "rejected": "",
+                "rejected": "Pole aktsepteeritud",
                 "disputed": "",
-                "accept": "",
-                "reject": "",
-                "reject_title": "",
+                "accept": "Aktsepteeri",
+                "reject": "Lükka tagasi",
+                "reject_title": "Lükka see bingo tagasi",
                 "reject_help": "",
                 "uphold": "",
-                "dispute": "",
+                "dispute": "Vaidlusta",
                 "dispute_title": "",
                 "dispute_help": ""
             },
             "reason": {
-                "send": ""
+                "send": "Saada"
             },
             "leaders": {
                 "title": "",
@@ -135,16 +135,16 @@
                 "help_trust": "",
                 "filter": "",
                 "crowd": "",
-                "happened": "",
-                "undo": ""
+                "happened": "See juhtuski",
+                "undo": "Tühista"
             },
             "form": {
-                "title": "",
-                "edit_title": "",
+                "title": "Uus bingo mäng",
+                "edit_title": "Muuda mängu",
                 "in_discussion": "",
-                "name": "",
+                "name": "Nimi",
                 "name_placeholder": "",
-                "description": "",
+                "description": "Kirjeldus (valikuline)",
                 "squares": "",
                 "squares_help": "",
                 "squares_locked": "",
@@ -153,18 +153,18 @@
                 "count": "",
                 "free_center": "",
                 "free_label": "",
-                "starts": "",
-                "ends": "",
-                "places": "",
+                "starts": "Algas",
+                "ends": "Lõppes",
+                "places": "Võitjad",
                 "places_1": "",
-                "places_2": "",
-                "places_3": "",
+                "places_2": "1. ja 2.",
+                "places_3": "1., 2. ja 3.",
                 "verify": "",
                 "verify_confirmed": "",
                 "verify_host": "",
                 "verify_trust": "",
                 "create": "",
-                "save": "",
+                "save": "Salvesta",
                 "created": ""
             },
             "templates": {
@@ -191,7 +191,7 @@
             },
             "post": {
                 "called": "",
-                "results": "",
+                "results": "{game} on läbi.",
                 "no_winner": "",
                 "reopened": "",
                 "pending": "",
