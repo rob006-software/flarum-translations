@@ -4,15 +4,15 @@
             "permissions": {
                 "mention_groups_label": "Mention groups"
             },
-            "settings": {
-                "allow_username_format_label": "Allow username mention format (@Username)",
-                "allow_username_format_text": "The current format for user mentions is @\"Display Name\"#ID.\nThis setting allows using the old format of @Username, however it will still be converted to the new format upon saving.\n"
-            },
             "sections": {
                 "format": {
                     "description": "Which syntax members can type to mention another member.",
                     "label": "Mention format"
                 }
+            },
+            "settings": {
+                "allow_username_format_label": "Allow username mention format (@Username)",
+                "allow_username_format_text": "The current format for user mentions is @\"Display Name\"#ID.\nThis setting allows using the old format of @Username, however it will still be converted to the new format upon saving.\nSelecting a suggestion always inserts the current format.\n"
             }
         },
         "forum": {
@@ -32,13 +32,13 @@
             },
             "post": {
                 "mentioned_by_more_text": "{count} more replies.",
+                "mentioned_by_self_only_text": "{users} replied to this.",
                 "mentioned_by_self_text": "{users} replied to this.",
                 "mentioned_by_text": "{users} replied to this.",
                 "others_text": "=> core.ref.some_others",
                 "quote_button": "Quote",
                 "reply_link": "=> core.ref.reply",
-                "you_text": "=> core.ref.you",
-                "mentioned_by_self_only_text": "{users} replied to this."
+                "you_text": "=> core.ref.you"
             },
             "settings": {
                 "notify_post_mentioned_label": "Someone replies to one of my posts",
@@ -52,7 +52,7 @@
                 "deleted_text": "[unknown]"
             },
             "group_mention": {
-                "deleted_text": "[unknown group]"
+                "deleted_text": "[not available]"
             },
             "tag_mention": {
                 "unavailable_text": "[not available]"

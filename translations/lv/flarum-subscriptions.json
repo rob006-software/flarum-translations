@@ -28,16 +28,16 @@
             "sub_controls": {
                 "follow_button": "=> flarum-subscriptions.ref.follow",
                 "following_button": "=> flarum-subscriptions.ref.following",
+                "following_option": "",
                 "following_text": "Saņem paziņojumus par visām ziņām.",
                 "ignoring_button": "=> flarum-subscriptions.ref.ignoring",
+                "ignoring_option": "",
                 "ignoring_text": "Nekad nesaņemt paziņojumus. Paslēpt no diskusiju saraksta.",
                 "not_following_button": "Neseko",
+                "not_following_option": "",
                 "not_following_text": "Saņemt paziņojumus tikai kad esi @pieminēts.",
                 "notify_alert_tooltip": "Saņem foruma paziņojumus, kad ir jaunas ziņas",
-                "notify_email_tooltip": "Saņem e-pastu, kad ir jaunas ziņas",
-                "following_option": "",
-                "ignoring_option": "",
-                "not_following_option": ""
+                "notify_email_tooltip": "Saņem e-pastu, kad ir jaunas ziņas"
             }
         },
         "email": {

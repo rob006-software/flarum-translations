@@ -15,6 +15,7 @@
             "flag_post": {
                 "confirmation_message": "Eskerrik asko post hau markatzeagatik. Moderatzaileak aztertuko dute.",
                 "dismiss_button": "=> core.ref.okay",
+                "reason_details_label": "",
                 "reason_details_placeholder": "Detaile gehio (aukerazkoa)",
                 "reason_inappropriate_label": "Desegoikia",
                 "reason_inappropriate_text": "Post hau ofensioba, abusiboa da edo <a>Komunitatearen Kondukta Kodea</a> ez du betetzen.",
@@ -26,8 +27,7 @@
                 "reason_spam_label": "Spama",
                 "reason_spam_text": "Post hau iragarki bat da.",
                 "submit_button": "=> flarum-flags.ref.flag_post",
-                "title": "=> flarum-flags.ref.flag_post",
-                "reason_details_label": ""
+                "title": "=> flarum-flags.ref.flag_post"
             },
             "flagged_posts": {
                 "empty_text": "Ez markatua",

@@ -65,6 +65,7 @@
                     "tag": "Tag #{id}",
                     "user": "Użytkownik #{id}"
                 },
+                "unknownPostUser": "nieznanego",
                 "genericResource": {
                     "comment": "Komentarz",
                     "post": "Post"
@@ -80,9 +81,9 @@
                     "session": "Sesja WWW",
                     "api_key": "Klucz API",
                     "access_token": "Token dostępu",
+                    "mcp": "MCP",
                     "cli": "Wiersz poleceń",
-                    "unknown": "Nieznany klient",
-                    "mcp": "MCP"
+                    "unknown": "Nieznany klient"
                 },
                 "controls": {
                     "title": "Elementy sterujące",
@@ -146,25 +147,25 @@
                     "avatar_removed": "Usunięto awatar użytkownika {username}",
                     "created": "Utworzono konto użytkownika {username}",
                     "deleted": "Usunięto użytkownika {username}",
+                    "email_bounced": "Wiadomość do użytkownika {username} została zwrócona: {reason}",
+                    "email_bounced_unmatched": "Wiadomość na adres {email} została zwrócona (brak pasującego konta): {reason}",
                     "email_changed": "Zmieniono adres e-mail użytkownika {username} z {old_email} na {new_email}",
                     "email_change_requested": "Poproszono o zmianę adresu e-mail użytkownika {username} na {new_email}",
+                    "email_complained": "Użytkownik {username} oznaczył wiadomość z forum jako spam",
+                    "email_complained_unmatched": "Wiadomość na adres {email} została oznaczona jako spam (brak pasującego konta)",
                     "groups_changed": "Zmieniono grupy użytkownika {username} z {old_groups} na {new_groups}",
                     "logged_in": "Zalogowano się na konto użytkownika {username}",
                     "logged_in_with_provider": "Zalogowano się na konto użytkownika {username} przez {provider}",
                     "logged_out": "Wylogowano się z konta użytkownika {username}",
+                    "logged_out_everywhere": "Wylogowano użytkownika {username} ze wszystkich sesji",
+                    "login_failed": "Nieudana próba logowania na konto użytkownika {username}",
+                    "login_failed_unmatched": "Nieudana próba logowania z nieznaną nazwą użytkownika lub adresem e-mail",
                     "password_changed": "Zmieniono hasło użytkownika {username}",
                     "password_change_requested": "Poproszono o zmianę hasła użytkownika {username}",
                     "password_reset_attempted": "Poproszono o reset hasła użytkownika {username}",
                     "password_reset_attempted_unmatched": "Poproszono o reset hasła dla adresu {email} (brak pasującego konta)",
                     "provider_connected": "Połączono dostawcę {provider} z kontem użytkownika {username}",
                     "username_changed": "Zmieniono nazwę użytkownika {username} z {old_username} na {new_username}",
-                    "email_bounced": "Wiadomość do użytkownika {username} została zwrócona: {reason}",
-                    "email_bounced_unmatched": "Wiadomość na adres {email} została zwrócona (brak pasującego konta): {reason}",
-                    "email_complained": "Użytkownik {username} oznaczył wiadomość z forum jako spam",
-                    "email_complained_unmatched": "Wiadomość na adres {email} została oznaczona jako spam (brak pasującego konta)",
-                    "logged_out_everywhere": "Wylogowano użytkownika {username} ze wszystkich sesji",
-                    "login_failed": "Nieudana próba logowania na konto użytkownika {username}",
-                    "login_failed_unmatched": "Nieudana próba logowania z nieznaną nazwą użytkownika lub adresem e-mail",
                     "bio_changed": "Zmieniono bio użytkownika {username}",
                     "impersonated": "Podszyto się pod użytkownika {username}",
                     "nickname_requested": "Poproszono o nowy pseudonim {new_nickname} dla użytkownika {username}",
@@ -174,7 +175,6 @@
                     "username_request_approved": "Zatwierdzono zmianę nazwy użytkownika {username} z {old_username} na {new_username}",
                     "username_request_rejected": "Odrzucono zmianę nazwy użytkownika {username}"
                 },
-                "unknownPostUser": "nieznanego",
                 "fof_ban_ips": {
                     "banned": "Zbanowano IP {ip}",
                     "unbanned": "Odbanowano IP {ip}"

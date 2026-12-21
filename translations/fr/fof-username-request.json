@@ -2,9 +2,11 @@
     "fof-username-request": {
         "admin": {
             "permissions": {
+                "clear_history": "",
                 "moderate_requests": "Approuver les demandes de changement de nom d'utilisateur/pseudonyme",
                 "request_nickname": "Demander une modification de pseudonyme",
-                "request_username": "Demander une modification de nom d'utilisateur"
+                "request_username": "Demander une modification de nom d'utilisateur",
+                "view_history": ""
             }
         },
         "forum": {
@@ -36,7 +38,8 @@
                     "delete_button": "Supprimer la demande",
                     "confirmation_message": "Votre demande de modification de pseudonyme a été envoyée et est en attente d'approbation.",
                     "dismiss_button": "=> core.ref.okay",
-                    "deleted": "Demande de pseudonyme supprimée."
+                    "deleted": "Demande de pseudonyme supprimée.",
+                    "unchanged_message": ""
                 }
             },
             "username_modals": {
@@ -67,7 +70,8 @@
                     "delete_button": "Supprimer la demande",
                     "confirmation_message": "Votre demande de modification de nom d'utilisateur a été envoyée et est en attente d'approbation.",
                     "dismiss_button": "=> core.ref.okay",
-                    "deleted": "Demande de nom d'utilisateur supprimée."
+                    "deleted": "Demande de nom d'utilisateur supprimée.",
+                    "unchanged_message": ""
                 }
             },
             "pending_requests": {
@@ -85,7 +89,9 @@
                 "username_request_button": "Modifier le nom d'utilisateur"
             },
             "user": {
-                "name_history_link": "Historique des noms"
+                "name_history_link": "Historique des noms",
+                "clear_history_button": "",
+                "clear_history_confirmation": ""
             }
         },
         "ref": {
@@ -117,6 +123,7 @@
                     "nickname_request_rejected": "A refusé la demande de modification de pseudonyme de {username}",
                     "username_requested": "A demandé un nouveau nom d'utilisateur {new_username} pour l'utilisateur {username}",
                     "username_request_approved": "A approuvé la demande de modification du nom d'utilisateur de {username} de {old_username} en {new_username}",
+                    "username_history_cleared": "",
                     "username_request_rejected": "A refusé la demande de modification du nom d'utilisateur de {username}"
                 }
             }

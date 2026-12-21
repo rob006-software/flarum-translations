@@ -4,15 +4,15 @@
             "permissions": {
                 "mention_groups_label": "Spomenúť skupiny"
             },
-            "settings": {
-                "allow_username_format_label": "Povoliť formát spomenutia (@Pouzivatelske_meno)",
-                "allow_username_format_text": "Súčasný formát spomenutí používateľov je @\"Zobrazované Meno\"#ID.\nToto nastavenie umožňuje používať starý formát @Pouzivatelske_meno, avšak po uložení bude stále konvertované na nový formát.\n"
-            },
             "sections": {
                 "format": {
                     "description": "",
                     "label": ""
                 }
+            },
+            "settings": {
+                "allow_username_format_label": "Povoliť formát spomenutia (@Pouzivatelske_meno)",
+                "allow_username_format_text": "Súčasný formát spomenutí používateľov je @\"Zobrazované Meno\"#ID.\nToto nastavenie umožňuje používať starý formát @Pouzivatelske_meno, avšak po uložení bude stále konvertované na nový formát.\n"
             }
         },
         "forum": {
@@ -32,13 +32,13 @@
             },
             "post": {
                 "mentioned_by_more_text": "{count} ďalších spomenutí.",
+                "mentioned_by_self_only_text": "",
                 "mentioned_by_self_text": "Používateľ(ia) {users} na toto odpovedal(i).",
                 "mentioned_by_text": "Používateľ(ia) {users} na toto odpovedal(i).",
                 "others_text": "=> core.ref.some_others",
                 "quote_button": "Citovať",
                 "reply_link": "=> core.ref.reply",
-                "you_text": "=> core.ref.you",
-                "mentioned_by_self_only_text": ""
+                "you_text": "=> core.ref.you"
             },
             "settings": {
                 "notify_post_mentioned_label": "Niekto odpovie na jeden z mojich príspevok",

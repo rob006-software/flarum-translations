@@ -9,16 +9,6 @@
             "permissions": {
                 "edit_own_nickname_label": "Editatu nicknamea"
             },
-            "settings": {
-                "max_label": "Luzeera maximoa",
-                "min_label": "Luzeera minimoa",
-                "random_username_label": "",
-                "random_username_help": "",
-                "regex_label": "Balidazioa expresio erregularra",
-                "set_on_registration_label": "",
-                "unique_label": "Nickname unikoak eskatu?"
-            },
-            "wrong_driver": "Nicknames aukeratzeko beharreko driverra ezarri behar duzu <a><strong>Gutxieneko orria</strong></a> extensio ezarpenetan funtzionatzeko.",
             "sections": {
                 "registration": {
                     "description": "",
@@ -28,7 +18,17 @@
                     "description": "",
                     "label": ""
                 }
-            }
+            },
+            "settings": {
+                "max_label": "Luzeera maximoa",
+                "min_label": "Luzeera minimoa",
+                "random_username_label": "",
+                "random_username_help": "",
+                "regex_label": "Balidazioa expresio erregularra",
+                "set_on_registration_label": "",
+                "unique_label": "Nickname unikoak eskatu?"
+            },
+            "wrong_driver": "Nicknames aukeratzeko beharreko driverra ezarri behar duzu <a><strong>Gutxieneko orria</strong></a> extensio ezarpenetan funtzionatzeko."
         },
         "api": {
             "invalid_nickname_message": "Nickname hau ez da baliogarria. Kontaktatu kudeatzailea nickname erregelak jakiteko."

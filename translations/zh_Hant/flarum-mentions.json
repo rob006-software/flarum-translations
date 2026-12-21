@@ -4,15 +4,15 @@
             "permissions": {
                 "mention_groups_label": "提及群組"
             },
-            "settings": {
-                "allow_username_format_label": "允許@用戶名",
-                "allow_username_format_text": "預設提及格式為「@暱稱#ID」\n此設置允許使用舊格式「@用戶名」，但是儲存後仍將自動轉換為新格式。\n"
-            },
             "sections": {
                 "format": {
                     "description": "",
                     "label": ""
                 }
+            },
+            "settings": {
+                "allow_username_format_label": "允許@用戶名",
+                "allow_username_format_text": "預設提及格式為「@暱稱#ID」\n此設置允許使用舊格式「@用戶名」，但是儲存後仍將自動轉換為新格式。\n"
             }
         },
         "forum": {
@@ -32,13 +32,13 @@
             },
             "post": {
                 "mentioned_by_more_text": "{count} 個回覆。",
+                "mentioned_by_self_only_text": "",
                 "mentioned_by_self_text": "{users} 回覆了貼文",
                 "mentioned_by_text": "{users} 回覆了貼文",
                 "others_text": "=> core.ref.some_others",
                 "quote_button": "引用",
                 "reply_link": "回覆",
-                "you_text": "你",
-                "mentioned_by_self_only_text": ""
+                "you_text": "你"
             },
             "settings": {
                 "notify_post_mentioned_label": "有人回覆了你",

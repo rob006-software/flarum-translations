@@ -65,6 +65,7 @@
                     "tag": "Thẻ #{id}",
                     "user": "Người dùng #{id}"
                 },
+                "unknownPostUser": "",
                 "genericResource": {
                     "comment": "Bình luận",
                     "post": "Bài viết"
@@ -80,9 +81,9 @@
                     "session": "Phiên web",
                     "api_key": "Khóa API",
                     "access_token": "Access token",
+                    "mcp": "",
                     "cli": "Dòng lệnh",
-                    "unknown": "Ứng dụng không xác định",
-                    "mcp": ""
+                    "unknown": "Ứng dụng không xác định"
                 },
                 "controls": {
                     "title": "Điều khiển",
@@ -137,27 +138,26 @@
                     "avatar_removed": "Đã xóa ảnh đại diện của {username}",
                     "created": "Đã tạo tài khoản của {username}",
                     "deleted": "Đã xóa {username}",
+                    "email_bounced": "",
+                    "email_bounced_unmatched": "",
                     "email_changed": "Đã đổi email của {username} từ {old_email} thành {new_email}",
                     "email_change_requested": "Đã yêu cầu đổi email của {username} thành {new_email}",
+                    "email_complained": "",
+                    "email_complained_unmatched": "",
                     "groups_changed": "Đã đổi nhóm của {username} từ {old_groups} thành {new_groups}",
                     "logged_in": "Đã đăng nhập vào tài khoản {username}",
                     "logged_in_with_provider": "Đã đăng nhập vào tài khoản {username} bằng {provider}",
                     "logged_out": "Đã đăng xuất khỏi tài khoản {username}",
+                    "logged_out_everywhere": "",
+                    "login_failed": "",
+                    "login_failed_unmatched": "",
                     "password_changed": "Đã đổi mật khẩu của {username}",
                     "password_change_requested": "Đã yêu cầu đổi mật khẩu của {username}",
                     "password_reset_attempted": "Đã yêu cầu đặt lại mật khẩu cho {username}",
                     "password_reset_attempted_unmatched": "Đã yêu cầu đặt lại mật khẩu cho {email} (không có tài khoản nào khớp)",
                     "provider_connected": "Đã kết nối nhà cung cấp {provider} với tài khoản {username}",
-                    "username_changed": "Đã đổi tên người dùng của {username} từ {old_username} thành {new_username}",
-                    "email_bounced": "",
-                    "email_bounced_unmatched": "",
-                    "email_complained": "",
-                    "email_complained_unmatched": "",
-                    "logged_out_everywhere": "",
-                    "login_failed": "",
-                    "login_failed_unmatched": ""
-                },
-                "unknownPostUser": ""
+                    "username_changed": "Đã đổi tên người dùng của {username} từ {old_username} thành {new_username}"
+                }
             }
         }
     }

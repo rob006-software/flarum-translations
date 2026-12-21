@@ -101,7 +101,6 @@
                     "min_length_label": "",
                     "min_length_help": ""
                 },
-                "title": "Speciális",
                 "sessions": {
                     "section_label": "",
                     "lifetime_label": "",
@@ -135,7 +134,8 @@
                         "label": "",
                         "help": ""
                     }
-                }
+                },
+                "title": "Speciális"
             },
             "appearance": {
                 "allow_user_color_scheme_label": "Engedélyezés a felhasználók számára, hogy kiválasszák a saját színsémájukat",
@@ -158,23 +158,6 @@
                 "email_logo_heading": "E-mailben küldött logó",
                 "email_logo_text": "Töltsön fel egy képet, amely az e-mailek tetején jelenik meg. Olyan formában lesz mentve, melyet minden e-mail-kliens meg tud jeleníteni. Ha nem tölt fel ilyet, akkor a levelek a logója másolatát fogják használni. Ha az e-mailek a fórum címét tartalmazzák a logója helyett, akkor töltse fel újra a logót.",
                 "enter_hex_message": "Adjon meg egy hexadecimális színkódot.",
-                "favicon_heading": "Favikon",
-                "favicon_text": "Töltse fel a fórum favikonjaként megjelenítendő képet.",
-                "logo_heading": "Logó",
-                "logo_text": "Kép feltöltése, mely a fórumcím helyett fog megjelenni.",
-                "logo_dark_mode_heading": "Sötét módú logó",
-                "logo_dark_mode_text": "Töltsön fel egy alternatív logót, amely a sötét mód engedélyezése esetén jelenik meg.",
-                "show_theme_selector_help": "A felhasználók a fejlécben válthatnak az elérhető színsémák közül.",
-                "show_theme_selector_label": "Témaválasztó megjelenítése",
-                "title": "Megjelenés",
-                "color_scheme_label": "Színséma (alapértelmezett)",
-                "color_schemes": {
-                    "auto_mode_label": "Felhasználó rendszerszintű vagy megadott beállítása",
-                    "dark_hc_mode_label": "=> core.ref.dark_hc_mode_label",
-                    "dark_mode_label": "=> core.ref.dark_mode_label",
-                    "light_hc_mode_label": "=> core.ref.light_hc_mode_label",
-                    "light_mode_label": "=> core.ref.light_mode_label"
-                },
                 "app_icon_background_help": "",
                 "app_icon_background_label": "",
                 "app_icon_heading": "",
@@ -186,6 +169,12 @@
                 "app_start_page_options": {
                     "home_page": ""
                 },
+                "favicon_heading": "Favikon",
+                "favicon_text": "Töltse fel a fórum favikonjaként megjelenítendő képet.",
+                "logo_heading": "Logó",
+                "logo_text": "Kép feltöltése, mely a fórumcím helyett fog megjelenni.",
+                "logo_dark_mode_heading": "Sötét módú logó",
+                "logo_dark_mode_text": "Töltsön fel egy alternatív logót, amely a sötét mód engedélyezése esetén jelenik meg.",
                 "open_as_app_help": "",
                 "open_as_app_label": "",
                 "sections": {
@@ -198,8 +187,19 @@
                         "label": ""
                     }
                 },
+                "show_theme_selector_help": "A felhasználók a fejlécben válthatnak az elérhető színsémák közül.",
+                "show_theme_selector_label": "Témaválasztó megjelenítése",
                 "splash_screen_background_help": "",
-                "splash_screen_background_label": ""
+                "splash_screen_background_label": "",
+                "title": "Megjelenés",
+                "color_scheme_label": "Színséma (alapértelmezett)",
+                "color_schemes": {
+                    "auto_mode_label": "Felhasználó rendszerszintű vagy megadott beállítása",
+                    "dark_hc_mode_label": "=> core.ref.dark_hc_mode_label",
+                    "dark_mode_label": "=> core.ref.dark_mode_label",
+                    "light_hc_mode_label": "=> core.ref.light_hc_mode_label",
+                    "light_mode_label": "=> core.ref.light_mode_label"
+                }
             },
             "basics": {
                 "all_discussions_label": "=> core.ref.all_discussions",
@@ -217,34 +217,11 @@
                 "avatar_driver_text": "Válasszon illesztőprogramot, amely a felhasználók profilképéhez lesz használva, ha nem érhető el felhasználó által feltöltött profilkép. Alapértelmezés szerint nem fog profilkép megjelenni, ha a felhasználó nem töltött fel.",
                 "forum_description_heading": "Fórum leírása",
                 "forum_description_text": "Írjon pár mondatot, amely leírja a fórumát. Ez fog megjelenni a meta címkében és a keresőszolgáltatásokban.",
+                "forum_short_name_heading": "",
+                "forum_short_name_text": "",
                 "forum_title_heading": "Fórumcím",
                 "home_page_heading": "Kezdőlap",
                 "home_page_text": "Válassza ki a fórum látogatói által először látott oldalt.",
-                "show_language_selector_label": "Nyelvválasztó megjelenítése",
-                "slug_driver_options": {
-                    "discussions": {
-                        "default": "Azonosító keresőbarát webcímmel",
-                        "utf8": "Azonosító UTF-8 keresőbarát webcímmel"
-                    },
-                    "users": {
-                        "default": "Felhasználónév",
-                        "id": "Azonosító",
-                        "id_with_display_name": "Azonosító megjelenítési névvel"
-                    }
-                },
-                "slug_driver_heading": "Keresőbarát webcímek illesztőprogramja: {model}",
-                "slug_driver_text": "Válasszon egy illesztőprogramot, amelyet a modell keresőbarát webcímeihez használ.",
-                "title": "Alapok",
-                "welcome_banner_heading": "Üdvözlő banner",
-                "welcome_banner_text": "Állítsa be az „Összes téma” lapon megjelenítendő banner szövegét. Ezt a fórumra érkező látogatók köszöntéséhez használhatja.",
-                "abandoned_extensions_heading": "Elhagyatott bővítmények",
-                "abandoned_extensions_text": "A Flarum karbantart egy <a>közösségi listát az elhagyatott bővítményekről</a>. Ha egy bővítmény megjelenik a listán, akkor meg lesz jelölve az adminisztrátori panelen.",
-                "abandoned_extensions_sync_button": "Ellenőrzés most",
-                "abandoned_extensions_sync_success": "Az elhagyott bővítmények listája frissítve. {count} egyező telepített bővítmény található.",
-                "abandoned_extensions_sync_error": "Nem sikerült az elhagyatott bővítmények listájának lekérése. Próbálja újra később.",
-                "abandoned_extensions_notify_admins_label": "E-mailt küld az adminisztrátoroknak, ha egy új elhagyatott bővítmény jelenik meg a heti ellenőrzés során",
-                "forum_short_name_heading": "",
-                "forum_short_name_text": "",
                 "sections": {
                     "extensions": {
                         "description": "",
@@ -271,8 +248,31 @@
                         "label": ""
                     }
                 },
+                "show_language_selector_label": "Nyelvválasztó megjelenítése",
                 "show_post_source_label": "",
-                "show_post_source_text": ""
+                "show_post_source_text": "",
+                "slug_driver_options": {
+                    "discussions": {
+                        "default": "Azonosító keresőbarát webcímmel",
+                        "utf8": "Azonosító UTF-8 keresőbarát webcímmel"
+                    },
+                    "users": {
+                        "default": "Felhasználónév",
+                        "id": "Azonosító",
+                        "id_with_display_name": "Azonosító megjelenítési névvel"
+                    }
+                },
+                "slug_driver_heading": "Keresőbarát webcímek illesztőprogramja: {model}",
+                "slug_driver_text": "Válasszon egy illesztőprogramot, amelyet a modell keresőbarát webcímeihez használ.",
+                "title": "Alapok",
+                "welcome_banner_heading": "Üdvözlő banner",
+                "welcome_banner_text": "Állítsa be az „Összes téma” lapon megjelenítendő banner szövegét. Ezt a fórumra érkező látogatók köszöntéséhez használhatja.",
+                "abandoned_extensions_heading": "Elhagyatott bővítmények",
+                "abandoned_extensions_text": "A Flarum karbantart egy <a>közösségi listát az elhagyatott bővítményekről</a>. Ha egy bővítmény megjelenik a listán, akkor meg lesz jelölve az adminisztrátori panelen.",
+                "abandoned_extensions_sync_button": "Ellenőrzés most",
+                "abandoned_extensions_sync_success": "Az elhagyott bővítmények listája frissítve. {count} egyező telepített bővítmény található.",
+                "abandoned_extensions_sync_error": "Nem sikerült az elhagyatott bővítmények listájának lekérése. Próbálja újra később.",
+                "abandoned_extensions_notify_admins_label": "E-mailt küld az adminisztrátoroknak, ha egy új elhagyatott bővítmény jelenik meg a heti ellenőrzés során"
             },
             "create_user": {
                 "email_placeholder": "=> core.ref.email",
@@ -387,6 +387,11 @@
                 "detail": "Ha a <code>hibakeresési</code> mód aktív, a Flarum újraépíti a <code>JavaScript</code> és <code>CSS</code> erőforrásait minden egyes kérésnél, és lehetséges, hogy egyéb információkat fog szivárogtatni, például adatbázistitkokat, környezeti változókat stb.\n\nÉles üzemben nagyon ajánlott kikapcsolni a <code>hibakeresést</code> a <code>config.php</code> fájlban. További információért lásd a <link>Flarum dokumentációját</link>.\n",
                 "label": "A hibakeresési mód aktív"
             },
+            "streaming-warning": {
+                "check_again_button": "",
+                "detail": "",
+                "label": ""
+            },
             "edit_css": {
                 "customize_text": "Szabja testre a fórum kinézetét saját LESS/CSS kód hozzáadásával, amellyel felülírhatja a Flarum <a>alapértelmezett stílusait</a>.",
                 "submit_button": "=> core.ref.save_changes",
@@ -403,15 +408,15 @@
                 "delete_confirmation": "Valóban törli ezt a csoportot? A csoport tagjai NEM lesznek törölve.",
                 "hide_label": "Elrejtés a fórumban",
                 "icon_label": "=> core.ref.icon",
+                "icon_image_label": "",
+                "icon_image_animated_webp_text": "",
+                "icon_image_text": "",
                 "icon_text": "=> core.ref.icon_text",
                 "name_label": "Név",
                 "plural_placeholder": "Többes szám (például moderátorok)",
                 "singular_placeholder": "Egyes szám (például moderátor)",
                 "submit_button": "=> core.ref.save_changes",
-                "title": "Csoport létrehozása",
-                "icon_image_label": "",
-                "icon_image_animated_webp_text": "",
-                "icon_image_text": ""
+                "title": "Csoport létrehozása"
             },
             "edit_header": {
                 "customize_text": "=> core.ref.custom_header_text",
@@ -420,6 +425,8 @@
             },
             "email": {
                 "addresses_heading": "Címek",
+                "bounce_handling_heading": "",
+                "bounce_handling_text": "",
                 "description": "Állítsa be a meghajtót, és a fórum által használt e-mail-küldéshez szükséges beállításokat és címeket.",
                 "driver_heading": "Válasszon meghajtót",
                 "driver_label": "Meghajtó",
@@ -439,6 +446,8 @@
                 "mail_mailgun_domain_label": "Domain",
                 "mail_mailgun_region_label": "Régió",
                 "mail_mailgun_secret_label": "Titkos kulcs",
+                "mail_mailgun_webhook_signing_key_label": "",
+                "mail_mailgun_webhook_signing_key_help": "",
                 "mail_password_label": "=> core.ref.password",
                 "mail_port_label": "Port",
                 "mail_postmark_message_stream_label": "Üzenetfolyam",
@@ -447,21 +456,10 @@
                 "mail_smtp_verify_peer_help": "A kiszolgáló SSL-tanúsítványának ellenőrzése TSL vagy SSL-titkosítás használatakor. Csak akkor tiltsa le, ha a levelezési kiszolgáló önaláírt tanúsítványt használ.",
                 "mail_username_label": "=> core.ref.username",
                 "mailgun_heading": "Mailgun beállítások",
+                "mailgun_description": "",
                 "postmark_heading": "Postmark beállítások",
                 "postmark_description": "E-mail küldése a Postmark HTTP API-jával. Megadhat egy üzenetfolyamot is, ha az alapértelmezettől eltérőt használna.",
                 "not_sending_message": "A Flarum jelenleg nem küld ki e-maileket. Ennek oka lehet a kiválasztott meghajtó, vagy a rosszul megadott beállítások.",
-                "send_test_mail_button": "Küldés",
-                "send_test_mail_heading": "Tesztlevél küldése",
-                "send_test_mail_success": "A teszt levél sikeresen elküldve!",
-                "send_test_mail_text": "Ez egy levelet fog küldeni a fenti beállításokkal az e-mail-címére: {email}.",
-                "smtp_heading": "SMTP beállítások",
-                "smtp_description": "Az SMTP kapcsolati beállításainak megadása. Gyakori konfigurációk: 587-es port TLS-sel, vagy 465-ös port SSL-lel.",
-                "title": "=> core.ref.email",
-                "bounce_handling_heading": "",
-                "bounce_handling_text": "",
-                "mail_mailgun_webhook_signing_key_label": "",
-                "mail_mailgun_webhook_signing_key_help": "",
-                "mailgun_description": "",
                 "sections": {
                     "sending": {
                         "description": "",
@@ -472,14 +470,35 @@
                 "register_webhook_success": "",
                 "unregister_webhook_button": "",
                 "unregister_webhook_success": "",
+                "send_test_mail_button": "Küldés",
+                "send_test_mail_heading": "Tesztlevél küldése",
+                "send_test_mail_success": "A teszt levél sikeresen elküldve!",
+                "send_test_mail_text": "Ez egy levelet fog küldeni a fenti beállításokkal az e-mail-címére: {email}.",
+                "smtp_heading": "SMTP beállítások",
+                "smtp_description": "Az SMTP kapcsolati beállításainak megadása. Gyakori konfigurációk: 587-es port TLS-sel, vagy 465-ös port SSL-lel.",
                 "suppress_bounced_label": "",
                 "suppress_bounced_help": "",
+                "title": "=> core.ref.email",
                 "webhook_password_label": "",
                 "webhook_url_label": "",
                 "webhook_url_help": "",
                 "webhook_url_provision_help": "",
                 "webhook_username_label": "",
                 "webhook_username_help": ""
+            },
+            "email_bounces": {
+                "title": "",
+                "about": "",
+                "refresh": "",
+                "load_error": "",
+                "period_hour": "",
+                "period_week": "",
+                "period_month": "",
+                "period_total": "",
+                "affected": "",
+                "recovered": "",
+                "not_configured": "",
+                "view_affected": ""
             },
             "extension": {
                 "abandoned_no_replacement": "A bővítmény már nincs karban tartva, és lehet, hogy nem fog frissítéseket kapni.",
@@ -491,6 +510,7 @@
                 "disabled": "Letiltva",
                 "enable_to_see": "Engedélyezze a bővítményt, hogy hozzáférjen a beállításaihoz.",
                 "enabled": "Engedélyezve",
+                "general_tab": "",
                 "info_links": {
                     "discuss": "Beszélgetés",
                     "documentation": "Dokumentáció",
@@ -501,6 +521,7 @@
                 },
                 "no_permissions": "Ennek a bővítménynek nincsenek engedélyei.",
                 "no_settings": "Ennek a bővítménynek nincsenek beállításai.",
+                "no_settings_or_permissions": "",
                 "open_modal": "Beállítások megnyitása",
                 "permissions_title": "Engedélyek",
                 "purge_button": "Tisztítás",
@@ -519,8 +540,6 @@
                     "title_extension": "A(z) {extensionTitle} beállításainak alaphelyzetbe állítása"
                 },
                 "safe_mode_warning": "A biztonságos mód jelenleg engedélyezve van. A bővítmények nincsenek elindítva, így a beállításaik nem érhetők el.",
-                "general_tab": "",
-                "no_settings_or_permissions": "",
                 "unsaved_changes": ""
             },
             "header": {
@@ -591,6 +610,7 @@
                 "participate_heading": "Közreműködés",
                 "post_without_throttle_label": "Válasz küldése több alkalommal várakozás nélkül",
                 "read_heading": "Olvasás",
+                "remove_scope_button": "",
                 "remove_scope_label": "A(z) {scope} hatókör eltávolítása",
                 "remove_scope_confirmation": "Valóban törli a(z) {scope} hatókört?",
                 "rename_discussions_label": "Téma átnevezése",
@@ -602,8 +622,7 @@
                 "view_forum_label": "Fórum megtekintése (témák és felhasználók)",
                 "view_hidden_groups_label": "Rejtett csoportjelvények megtekintése",
                 "view_last_seen_at_label": "Utolsó látogatás idejének megtekintése mindig",
-                "view_post_ips_label": "IP-címek megtekintése",
-                "remove_scope_button": ""
+                "view_post_ips_label": "IP-címek megtekintése"
             },
             "permissions_controls": {
                 "allow_indefinitely_button": "Korlátlan ideig",
@@ -628,13 +647,14 @@
             },
             "upload_image": {
                 "remove_button": "=> core.ref.remove",
-                "upload_button": "Válasszon egy képet…",
                 "set_by_extension_text": "",
-                "set_in_code_text": ""
+                "set_in_code_text": "",
+                "upload_button": "Válasszon egy képet…"
             },
             "users": {
                 "create_user_button": "Új felhasználó",
                 "description": "Az összes felhasználót tartalmazó lapozható lista.",
+                "filters_label": "",
                 "grid": {
                     "columns": {
                         "display_name": {
@@ -644,6 +664,10 @@
                             "title": "=> core.ref.email",
                             "visibility_hide": "E-mail-cím elrejtése",
                             "visibility_show": "E-mail-cím megjelenítése"
+                        },
+                        "email_bounced": {
+                            "title": "",
+                            "bounced": ""
                         },
                         "group_badges": {
                             "no_badges": "Nem",
@@ -665,37 +689,13 @@
                         "username": {
                             "profile_link_tooltip": "{username} profiljának megtekintése",
                             "title": "=> core.ref.username"
-                        },
-                        "email_bounced": {
-                            "title": "",
-                            "bounced": ""
                         }
                     },
                     "invalid_column_content": "Érvénytelen"
                 },
                 "search_placeholder": "=> core.ref.search_users",
                 "title": "=> core.ref.users",
-                "total_users": "Felhasználók száma: {count}",
-                "filters_label": ""
-            },
-            "streaming-warning": {
-                "check_again_button": "",
-                "detail": "",
-                "label": ""
-            },
-            "email_bounces": {
-                "title": "",
-                "about": "",
-                "refresh": "",
-                "load_error": "",
-                "period_hour": "",
-                "period_week": "",
-                "period_month": "",
-                "period_total": "",
-                "affected": "",
-                "recovered": "",
-                "not_configured": "",
-                "view_affected": ""
+                "total_users": "Felhasználók száma: {count}"
             }
         },
         "forum": {
@@ -714,12 +714,12 @@
             },
             "composer": {
                 "close_tooltip": "Bezárás",
+                "discard_button": "",
                 "exit_full_screen_tooltip": "Kilépés a teljes képernyős módból",
                 "full_screen_tooltip": "Teljes képernyő",
+                "keep_writing_button": "",
                 "minimize_tooltip": "Minimalizálás",
                 "preview_tooltip": "Előnézet",
-                "discard_button": "",
-                "keep_writing_button": "",
                 "restore_tooltip": ""
             },
             "composer_discussion": {
@@ -790,16 +790,16 @@
             "index": {
                 "all_discussions_link": "=> core.ref.all_discussions",
                 "cannot_start_discussion_button": "Nem indíthat témát",
+                "mark_all_as_read_button": "",
                 "mark_all_as_read_confirmation": "Valóban olvasottnak jelöli az összes témát?",
                 "mark_all_as_read_tooltip": "=> core.ref.mark_all_as_read",
+                "mark_filtered_as_read_button": "",
+                "mark_filtered_as_read_confirmation": "",
                 "meta_title_text": "=> core.ref.all_discussions",
                 "refresh_tooltip": "=> core.ref.refresh",
                 "start_discussion_button": "=> core.ref.start_a_discussion",
                 "skip_to_main_content": "Ugrás a fő tartalomhoz",
-                "toggle_sidenav_dropdown_accessible_label": "Navigációs legördülő menü be/ki",
-                "mark_all_as_read_button": "",
-                "mark_filtered_as_read_button": "",
-                "mark_filtered_as_read_confirmation": ""
+                "toggle_sidenav_dropdown_accessible_label": "Navigációs legördülő menü be/ki"
             },
             "index_sort": {
                 "az_button": "=> core.ref.title_az",
@@ -823,6 +823,7 @@
                 "username_or_email_placeholder": "=> core.ref.username_or_email_placeholder"
             },
             "notifications": {
+                "delete_all_button": "",
                 "delete_all_confirm": "Valóban törli az összes értesítést? Ez a művelet nem vonható vissza.",
                 "delete_all_tooltip": "Összes értesítés törlése",
                 "discussion_renamed_text": "{username} módosította a címet",
@@ -831,8 +832,7 @@
                 "mark_as_read_tooltip": "Megjelölés olvasottként",
                 "title": "=> core.ref.notifications",
                 "toggle_dropdown_accessible_label": "Értesítések megtekintése",
-                "tooltip": "=> core.ref.notifications",
-                "delete_all_button": ""
+                "tooltip": "=> core.ref.notifications"
             },
             "post": {
                 "edited_text": "Szerkesztve",
@@ -977,6 +977,10 @@
                 "edit_button": "=> core.ref.edit",
                 "toggle_dropdown_accessible_label": "Felhasználói beállítások legördülő menüje be/ki"
             },
+            "user_email_bounced": {
+                "alert_message": "",
+                "update_button": ""
+            },
             "user_email_confirmation": {
                 "alert_message": "=> core.ref.confirmation_email_sent",
                 "resend_button": "Megerősítő e-mail újraküldése",
@@ -984,10 +988,6 @@
             },
             "welcome_hero": {
                 "hide": "Üdvözlő üzenet elrejtése"
-            },
-            "user_email_bounced": {
-                "alert_message": "",
-                "update_button": ""
             }
         },
         "lib": {
@@ -1003,6 +1003,10 @@
             "badge": {
                 "hidden_tooltip": "Rejtett"
             },
+            "confirm_modal": {
+                "cancel_button": "",
+                "confirm_button": ""
+            },
             "dropdown": {
                 "toggle_dropdown_accessible_label": "Legördülő menü be/ki"
             },
@@ -1010,6 +1014,7 @@
                 "label": "{label}:"
             },
             "edit_user": {
+                "clear_email_bounce_label": "",
                 "activate_button": "Felhasználó aktiválása",
                 "email_heading": "=> core.ref.email",
                 "email_label": "=> core.ref.email",
@@ -1021,8 +1026,7 @@
                 "title": "=> core.ref.edit_user",
                 "username_heading": "=> core.ref.username",
                 "username_label": "=> core.ref.username",
-                "nothing_available": "Nem szerkesztheti ezt a felhasználót.",
-                "clear_email_bounce_label": ""
+                "nothing_available": "Nem szerkesztheti ezt a felhasználót."
             },
             "error": {
                 "circular_dependencies_message": "Körkörös függőségek észlelve. {extensions}. Megszakítás. Tiltsa le az egyik bővítményt, és próbálja újra.",
@@ -1074,6 +1078,9 @@
                     }
                 },
                 "users": {
+                    "bounced": {
+                        "key": ""
+                    },
                     "email": {
                         "key": "email",
                         "hint": "example@machine.local"
@@ -1081,14 +1088,42 @@
                     "group": {
                         "key": "csoport",
                         "hint": "egy vagy több csoportnév"
-                    },
-                    "bounced": {
-                        "key": ""
                     }
                 }
             },
             "group_selector": {
                 "placeholder": "Válasszon csoportot"
+            },
+            "icon_image_input": {
+                "remove_button": "",
+                "replace_button": "",
+                "upload_button": ""
+            },
+            "icon_picker": {
+                "count_text": "",
+                "families": {
+                    "brands": "",
+                    "classic": "",
+                    "duotone": "",
+                    "sharp": "",
+                    "sharp_duotone": ""
+                },
+                "family_label": "",
+                "forced_style_text": "",
+                "label": "",
+                "more_text": "",
+                "no_results_text": "",
+                "open_button": "",
+                "remove_button": "",
+                "search_placeholder": "",
+                "unreadable_text": "",
+                "use_button": "",
+                "weights": {
+                    "light": "",
+                    "regular": "",
+                    "solid": "",
+                    "thin": ""
+                }
             },
             "input": {
                 "clear_button": "Bemenet törlése"
@@ -1186,41 +1221,6 @@
                 "humanTimeLong": "ll",
                 "scrubber": "YYYY. MMMM",
                 "userListJoinDate": "LLL"
-            },
-            "confirm_modal": {
-                "cancel_button": "",
-                "confirm_button": ""
-            },
-            "icon_image_input": {
-                "remove_button": "",
-                "replace_button": "",
-                "upload_button": ""
-            },
-            "icon_picker": {
-                "count_text": "",
-                "families": {
-                    "brands": "",
-                    "classic": "",
-                    "duotone": "",
-                    "sharp": "",
-                    "sharp_duotone": ""
-                },
-                "family_label": "",
-                "forced_style_text": "",
-                "label": "",
-                "more_text": "",
-                "no_results_text": "",
-                "open_button": "",
-                "remove_button": "",
-                "search_placeholder": "",
-                "unreadable_text": "",
-                "use_button": "",
-                "weights": {
-                    "light": "",
-                    "regular": "",
-                    "solid": "",
-                    "thin": ""
-                }
             }
         },
         "views": {
@@ -1263,9 +1263,6 @@
                 "method_not_allowed": "Ez az oldal nem támogatja azt a kérési módot.",
                 "not_authenticated": "Nem rendelkezik megfelelő engedéllyel az oldal megtekintéséhez. Próbálja meg újra bejelentkezés után.",
                 "not_found": "A keresett oldal nem található.",
-                "not_found_return_link": "Visszatérés a(z) {forum} oldalra",
-                "permission_denied": "Nem rendelkezik megfelelő engedéllyel az oldal megtekintéséhez.",
-                "unknown": "Hiba történt az oldal betöltése során.",
                 "not_found_actions_label": "",
                 "not_found_description": "",
                 "not_found_discussions_link": "",
@@ -1273,7 +1270,10 @@
                 "not_found_search_button": "",
                 "not_found_search_label": "",
                 "not_found_search_placeholder": "",
-                "not_found_title": ""
+                "not_found_title": "",
+                "not_found_return_link": "Visszatérés a(z) {forum} oldalra",
+                "permission_denied": "Nem rendelkezik megfelelő engedéllyel az oldal megtekintéséhez.",
+                "unknown": "Hiba történt az oldal betöltése során."
             },
             "index": {
                 "all_discussions_heading": "=> core.ref.all_discussions",
@@ -1297,6 +1297,10 @@
                 "title": "=> core.ref.log_in",
                 "too_many_attempts_message": "=> core.ref.too_many_login_attempts_message"
             },
+            "offline": {
+                "text": "",
+                "title": ""
+            },
             "reset_password": {
                 "confirm_password_label": "Új jelszó megerősítése",
                 "new_password_label": "Új jelszó",
@@ -1312,24 +1316,20 @@
                 "success_message": "Sikeresen leiratkozott a(z) „{type}” értesítésekről innen: {forumTitle}. Ha újból meg akarja őket kapni, [frissítse a beállításait]({settingsLink}).",
                 "invalid_message": "Ez a leiratkozási hivatkozás érvénytelen vagy már fel lett használva. A(z) {forumTitle} e-mail-értesítéseinek megváltoztatásához [nézze meg a beállításait]({settingsLink})."
             },
-            "offline": {
-                "text": "",
-                "title": ""
-            },
             "unsubscribe_email_error": {
                 "title": ""
             }
         },
         "api": {
+            "app_icon_too_small_message": "",
+            "image_set_by_code_message": "",
+            "image_set_by_theme_message": "",
             "invalid_username_message": "A felhasználónév csak betűket, számokat és kötőjeleket tartalmazhat. Legalább egy betű szükséges.",
             "invalid_filter_type": {
                 "must_be_numeric_message": "A(z) {filter} szűrőnek numerikusnak kell lennie.",
                 "must_not_be_array_message": "A(z) {filter} szűrőnek tömbnek kell lennie.",
                 "must_not_be_multidimensional_array_message": "A(z) {filter} szűrőnek többdimenziós tömbnek kell lennie."
-            },
-            "app_icon_too_small_message": "",
-            "image_set_by_code_message": "",
-            "image_set_by_theme_message": ""
+            }
         },
         "email": {
             "greeting": "Kedves {displayName}!",
@@ -1344,12 +1344,12 @@
                 "footer": {
                     "main_text": "Ez az e-mail azért lett elküldve a(z) {email} címre, mert feliratkozott a(z) „{type}” értesítésekre itt: [{forumTitle}]({forumUrl}).",
                     "main_text_plain": "Ez az e-mail azért lett elküldve a(z) {email} címre, mert feliratkozott a(z) „{type}” értesítésekre itt: {forumTitle}.",
+                    "main_text_generic": "",
+                    "main_text_generic_plain": "",
                     "unsubscribe_text": "Ha már nem szeretne ilyen típusú értesítést kapni, [iratkozzon le itt]({unsubscribeLink}).",
                     "unsubscribe_text_plain": "Ha már nem szeretne ilyen típusú értesítést kapni, iratkozzon le itt: {unsubscribeLink}",
                     "settings_text": "Itt kezelje az [értesítési beállításait]({settingsLink}).",
-                    "settings_text_plain": "Itt kezelje az értesítési beállításait: {settingsLink}",
-                    "main_text_generic": "",
-                    "main_text_generic_plain": ""
+                    "settings_text_plain": "Itt kezelje az értesítési beállításait: {settingsLink}"
                 }
             },
             "activate_account": {
@@ -1400,6 +1400,9 @@
             "generic_confirmation_message": "Valóban folytatja? Ez a művelet nem vonható vissza.",
             "icon": "Ikon",
             "icon_text": "Adja meg egy <a>FontAwesome</a> ikonosztály nevét, <em>beleértve</em> előtagot is (például <code>fas fa-flag</code> vagy <code>fa-solid fa-flag</code>).",
+            "icon_image": "",
+            "icon_image_text": "",
+            "icon_image_animated_webp_text": "",
             "invalid_login_message": "A belépési adatai hibásak.",
             "light_hc_mode_label": "Világos, magas kontrasztú mód",
             "light_mode_label": "Világos mód",
@@ -1443,10 +1446,7 @@
             "users": "Felhasználók",
             "view": "Megtekintés",
             "write_a_reply": "Válasz írása…",
-            "you": "Ön",
-            "icon_image": "",
-            "icon_image_text": "",
-            "icon_image_animated_webp_text": ""
+            "you": "Ön"
         },
         "group": {
             "admin": "Adminisztrátor",

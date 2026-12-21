@@ -4,15 +4,15 @@
             "permissions": {
                 "mention_groups_label": "Zmiňované skupiny"
             },
-            "settings": {
-                "allow_username_format_label": "Povolit formát zmínky o uživatelském jménu (@Username)",
-                "allow_username_format_text": "Aktuální formát pro zmínky uživatelů je @\"ZobrazovanéJméno\"#ID.\nToto nastavení umožňuje použití starého formátu @UživatelskéJméno, nicméně při uložení bude převeden na nový formát.\n"
-            },
             "sections": {
                 "format": {
                     "description": "",
                     "label": ""
                 }
+            },
+            "settings": {
+                "allow_username_format_label": "Povolit formát zmínky o uživatelském jménu (@Username)",
+                "allow_username_format_text": "Aktuální formát pro zmínky uživatelů je @\"ZobrazovanéJméno\"#ID.\nToto nastavení umožňuje použití starého formátu @UživatelskéJméno, nicméně při uložení bude převeden na nový formát.\n"
             }
         },
         "forum": {
@@ -32,13 +32,13 @@
             },
             "post": {
                 "mentioned_by_more_text": "{count, plural, one {# další odpověď} few {# další odpovědi} other {# dalších odpovědí}}.",
+                "mentioned_by_self_only_text": "",
                 "mentioned_by_self_text": "{users} na toto odpověděli.",
                 "mentioned_by_text": "{users} na toto odpověděli.",
                 "others_text": "=> core.ref.some_others",
                 "quote_button": "Citovat",
                 "reply_link": "=> core.ref.reply",
-                "you_text": "=> core.ref.you",
-                "mentioned_by_self_only_text": ""
+                "you_text": "=> core.ref.you"
             },
             "settings": {
                 "notify_post_mentioned_label": "Někdo odpoví na jeden z mých příspěvků",

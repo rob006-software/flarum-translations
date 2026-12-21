@@ -28,16 +28,16 @@
             "sub_controls": {
                 "follow_button": "=> flarum-subscriptions.ref.follow",
                 "following_button": "=> flarum-subscriptions.ref.following",
+                "following_option": "",
                 "following_text": "Få aviseringar om alla svar.",
                 "ignoring_button": "=> flarum-subscriptions.ref.ignoring",
+                "ignoring_option": "",
                 "ignoring_text": "Ta aldrig emot aviseringar. Dölj från diskussionslistan.",
                 "not_following_button": "Följer inte",
+                "not_following_option": "",
                 "not_following_text": "Få endast aviseringar när du blir omnämnd med @.",
                 "notify_alert_tooltip": "Få aviseringar från forumet när det finns nya inlägg",
-                "notify_email_tooltip": "Få ett mail när det finns nya inlägg",
-                "following_option": "",
-                "ignoring_option": "",
-                "not_following_option": ""
+                "notify_email_tooltip": "Få ett mail när det finns nya inlägg"
             }
         },
         "email": {

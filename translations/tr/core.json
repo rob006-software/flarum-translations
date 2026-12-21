@@ -101,7 +101,6 @@
                     "min_length_label": "",
                     "min_length_help": ""
                 },
-                "title": "Gelişmiş",
                 "sessions": {
                     "section_label": "",
                     "lifetime_label": "",
@@ -135,7 +134,8 @@
                         "label": "",
                         "help": ""
                     }
-                }
+                },
+                "title": "Gelişmiş"
             },
             "appearance": {
                 "allow_user_color_scheme_label": "Kullanıcıların kendi renk düzenlerini seçmelerine izin ver",
@@ -158,23 +158,6 @@
                 "email_logo_heading": "E-posta logosu",
                 "email_logo_text": "E-postaların üst kısmında görüntülenecek bir görsel yükleyin. Görsel, tüm e-posta istemcilerinin görüntüleyebileceği bir biçimde kaydedilir. Görsel yüklemezseniz e-postalarda mevcut logonuzun bir kopyası kullanılır. E-postalarınızda logo yerine forum başlığı görünüyorsa logonuzu yeniden yükleyin.",
                 "enter_hex_message": "Lütfen onaltılık bir renk kodu gir.",
-                "favicon_heading": "Kısayol Simgesi",
-                "favicon_text": "Forumun kısayol simgesi olarak görüntülenecek bir görsel yükleyin.",
-                "logo_heading": "Logo",
-                "logo_text": "Forum başlığının yerine görüntülenecek bir görsel yükle.",
-                "logo_dark_mode_heading": "Koyu mod logosu",
-                "logo_dark_mode_text": "Koyu mod etkinken gösterilecek alternatif bir logo yükleyin.",
-                "show_theme_selector_help": "Kullanıcıların üstbilgideki bir düğmeden mevcut renk şemaları arasında geçiş yapmasına izin verin.",
-                "show_theme_selector_label": "Tema seçiciyi göster",
-                "title": "Görünüm",
-                "color_scheme_label": "Renk Şeması (varsayılan)",
-                "color_schemes": {
-                    "auto_mode_label": "Kullanıcının sistem veya yapılandırılmış tercihi",
-                    "dark_hc_mode_label": "=> core.ref.dark_hc_mode_label",
-                    "dark_mode_label": "=> core.ref.dark_mode_label",
-                    "light_hc_mode_label": "=> core.ref.light_hc_mode_label",
-                    "light_mode_label": "=> core.ref.light_mode_label"
-                },
                 "app_icon_background_help": "",
                 "app_icon_background_label": "",
                 "app_icon_heading": "",
@@ -186,6 +169,12 @@
                 "app_start_page_options": {
                     "home_page": ""
                 },
+                "favicon_heading": "Kısayol Simgesi",
+                "favicon_text": "Forumun kısayol simgesi olarak görüntülenecek bir görsel yükleyin.",
+                "logo_heading": "Logo",
+                "logo_text": "Forum başlığının yerine görüntülenecek bir görsel yükle.",
+                "logo_dark_mode_heading": "Koyu mod logosu",
+                "logo_dark_mode_text": "Koyu mod etkinken gösterilecek alternatif bir logo yükleyin.",
                 "open_as_app_help": "",
                 "open_as_app_label": "",
                 "sections": {
@@ -198,8 +187,19 @@
                         "label": ""
                     }
                 },
+                "show_theme_selector_help": "Kullanıcıların üstbilgideki bir düğmeden mevcut renk şemaları arasında geçiş yapmasına izin verin.",
+                "show_theme_selector_label": "Tema seçiciyi göster",
                 "splash_screen_background_help": "",
-                "splash_screen_background_label": ""
+                "splash_screen_background_label": "",
+                "title": "Görünüm",
+                "color_scheme_label": "Renk Şeması (varsayılan)",
+                "color_schemes": {
+                    "auto_mode_label": "Kullanıcının sistem veya yapılandırılmış tercihi",
+                    "dark_hc_mode_label": "=> core.ref.dark_hc_mode_label",
+                    "dark_mode_label": "=> core.ref.dark_mode_label",
+                    "light_hc_mode_label": "=> core.ref.light_hc_mode_label",
+                    "light_mode_label": "=> core.ref.light_mode_label"
+                }
             },
             "basics": {
                 "all_discussions_label": "=> core.ref.all_discussions",
@@ -217,34 +217,11 @@
                 "avatar_driver_text": "Kullanıcı tarafından yüklenmiş bir avatar bulunmadığında, kullanıcı avatarları için kullanılacak bir sürücü seçin. Varsayılan olarak, bir kullanıcı avatar yüklemediğinde hiçbir avatar gösterilmez.",
                 "forum_description_heading": "Forum Açıklaması",
                 "forum_description_text": "Forumunuzu açıklayan bir veya iki kısa cümle yazın. Bu alan meta etiketine eklenecek ve arama motorlarında gösterilecektir.",
+                "forum_short_name_heading": "",
+                "forum_short_name_text": "",
                 "forum_title_heading": "Forum Başlığı",
                 "home_page_heading": "Ana Sayfa",
                 "home_page_text": "Kullanıcıların forumunu ziyaret ettiklerinde ilk görecekleri sayfayı seçin.",
-                "show_language_selector_label": "Dil seçiciyi göster",
-                "slug_driver_options": {
-                    "discussions": {
-                        "default": "Kısa adla birlikte ID",
-                        "utf8": "UTF-8 kısa adla birlikte ID"
-                    },
-                    "users": {
-                        "default": "Kullanıcı adı",
-                        "id": "ID",
-                        "id_with_display_name": "ID ile Görünen Ad"
-                    }
-                },
-                "slug_driver_heading": "Adres Kısa Adı Sürücüsü: {model}",
-                "slug_driver_text": "Adres kısa adı için bir sürücü modeli seçin.",
-                "title": "Temel Öğeler",
-                "welcome_banner_heading": "Hoşgeldiniz Mesajı",
-                "welcome_banner_text": "Tüm Tartışmalar sayfasında görünecek karşılama yazısını ayarla. Ziyaretçileri karşılamak için bunu kullan.",
-                "abandoned_extensions_heading": "Terk Edilmiş Uzantılar",
-                "abandoned_extensions_text": "Flarum, <a>terk edilmiş uzantıların bir topluluk listesini</a> tutar. Yüklü bir uzantı listede göründüğünde yönetim panelinde işaretlenir.",
-                "abandoned_extensions_sync_button": "Şimdi Kontrol Et",
-                "abandoned_extensions_sync_success": "Terk edilmiş uzantılar listesi güncellendi. Eşleşen {count} yüklü uzantı bulundu.",
-                "abandoned_extensions_sync_error": "Terk edilmiş uzantılar listesi alınamadı. Lütfen daha sonra tekrar deneyin.",
-                "abandoned_extensions_notify_admins_label": "Haftalık kontrol sırasında yeni terk edilmiş bir uzantı tespit edildiğinde yöneticilere e-posta gönder",
-                "forum_short_name_heading": "",
-                "forum_short_name_text": "",
                 "sections": {
                     "extensions": {
                         "description": "",
@@ -271,8 +248,31 @@
                         "label": ""
                     }
                 },
+                "show_language_selector_label": "Dil seçiciyi göster",
                 "show_post_source_label": "",
-                "show_post_source_text": ""
+                "show_post_source_text": "",
+                "slug_driver_options": {
+                    "discussions": {
+                        "default": "Kısa adla birlikte ID",
+                        "utf8": "UTF-8 kısa adla birlikte ID"
+                    },
+                    "users": {
+                        "default": "Kullanıcı adı",
+                        "id": "ID",
+                        "id_with_display_name": "ID ile Görünen Ad"
+                    }
+                },
+                "slug_driver_heading": "Adres Kısa Adı Sürücüsü: {model}",
+                "slug_driver_text": "Adres kısa adı için bir sürücü modeli seçin.",
+                "title": "Temel Öğeler",
+                "welcome_banner_heading": "Hoşgeldiniz Mesajı",
+                "welcome_banner_text": "Tüm Tartışmalar sayfasında görünecek karşılama yazısını ayarla. Ziyaretçileri karşılamak için bunu kullan.",
+                "abandoned_extensions_heading": "Terk Edilmiş Uzantılar",
+                "abandoned_extensions_text": "Flarum, <a>terk edilmiş uzantıların bir topluluk listesini</a> tutar. Yüklü bir uzantı listede göründüğünde yönetim panelinde işaretlenir.",
+                "abandoned_extensions_sync_button": "Şimdi Kontrol Et",
+                "abandoned_extensions_sync_success": "Terk edilmiş uzantılar listesi güncellendi. Eşleşen {count} yüklü uzantı bulundu.",
+                "abandoned_extensions_sync_error": "Terk edilmiş uzantılar listesi alınamadı. Lütfen daha sonra tekrar deneyin.",
+                "abandoned_extensions_notify_admins_label": "Haftalık kontrol sırasında yeni terk edilmiş bir uzantı tespit edildiğinde yöneticilere e-posta gönder"
             },
             "create_user": {
                 "email_placeholder": "=> core.ref.email",
@@ -387,6 +387,11 @@
                 "detail": "<code>debug</code> modu etkin olduğunda, Flarum her istekte <code>JavaScript</code> ve <code>CSS</code> varlıklarını yeniden oluşturur ve ayrıca veritabanı gibi diğer bilgileri de (Secret, ortam değişkenleri vb.) sızdırabilir.\n\nYayındayken <code>config.php</code> dosyanızdaki <code>debug</code>'u devre dışı bırakmanız şiddetle tavsiye edilir. Daha fazla bilgi için <link>Flarum belgelerine</link> bakın.\n",
                 "label": "Hata ayıklama modu etkin"
             },
+            "streaming-warning": {
+                "check_again_button": "",
+                "detail": "",
+                "label": ""
+            },
             "edit_css": {
                 "customize_text": "Forumununun görünümünü, Flarum'un <a> varsayılan stillerine </a> uygulanacak kendi Less/CSS kodunu ekleyerek özelleştir.",
                 "submit_button": "=> core.ref.save_changes",
@@ -403,15 +408,15 @@
                 "delete_confirmation": "Bu grubu silmek istediğine emin misin? Grup üyeleri silinmeyecek.",
                 "hide_label": "Forumda gizle",
                 "icon_label": "=> core.ref.icon",
+                "icon_image_label": "",
+                "icon_image_animated_webp_text": "",
+                "icon_image_text": "",
                 "icon_text": "=> core.ref.icon_text",
                 "name_label": "İsim",
                 "plural_placeholder": "Çoğul (Örn: Moderatörler)",
                 "singular_placeholder": "Tekil (Örn: Moderatör)",
                 "submit_button": "=> core.ref.save_changes",
-                "title": "Grup Oluştur",
-                "icon_image_label": "",
-                "icon_image_animated_webp_text": "",
-                "icon_image_text": ""
+                "title": "Grup Oluştur"
             },
             "edit_header": {
                 "customize_text": "=> core.ref.custom_header_text",
@@ -420,6 +425,8 @@
             },
             "email": {
                 "addresses_heading": "Adresler",
+                "bounce_handling_heading": "",
+                "bounce_handling_text": "",
                 "description": "Forumunuzun e-posta göndermek için kullanacağı sürücüyü, ayarları ve adresleri yapılandırın.",
                 "driver_heading": "Sürücü Seç",
                 "driver_label": "Sürücü",
@@ -439,6 +446,8 @@
                 "mail_mailgun_domain_label": "Alanadı",
                 "mail_mailgun_region_label": "Bölge",
                 "mail_mailgun_secret_label": "Gizli anahtar",
+                "mail_mailgun_webhook_signing_key_label": "",
+                "mail_mailgun_webhook_signing_key_help": "",
                 "mail_password_label": "=> core.ref.password",
                 "mail_port_label": "Port",
                 "mail_postmark_message_stream_label": "İleti akışı",
@@ -447,21 +456,10 @@
                 "mail_smtp_verify_peer_help": "TLS veya SSL şifrelemesi kullanırken sunucunun SSL sertifikasını doğrular. Bu ayarı yalnızca e-posta sunucunuz kendinden imzalı bir sertifika kullanıyorsa devre dışı bırakın.",
                 "mail_username_label": "=> core.ref.username",
                 "mailgun_heading": "Mailgun Ayarları",
+                "mailgun_description": "",
                 "postmark_heading": "Postmark Ayarları",
                 "postmark_description": "E-postaları Postmark'ın HTTP API'si üzerinden gönderin. İsterseniz varsayılan akış yerine kullanılacak farklı bir ileti akışı belirtebilirsiniz.",
                 "not_sending_message": "Flarum şu anda e-posta gönderemiyor. Bunun nedeni seçilen sürücü veya yapılandırmasındaki hatalar olabilir.",
-                "send_test_mail_button": "Gönder",
-                "send_test_mail_heading": "Test Postası Gönder",
-                "send_test_mail_success": "Test postası başarıyla gönderildi!",
-                "send_test_mail_text": "Bu, yukarıdaki yapılandırma ayarları ile {email} adresine gönderilecektir.",
-                "smtp_heading": "SMTP Ayarları",
-                "smtp_description": "SMTP bağlantı ayarlarını yapılandırın. Yaygın yapılandırmalar: TLS ile 587 numaralı bağlantı noktası veya SSL ile 465 numaralı bağlantı noktası.",
-                "title": "=> core.ref.email",
-                "bounce_handling_heading": "",
-                "bounce_handling_text": "",
-                "mail_mailgun_webhook_signing_key_label": "",
-                "mail_mailgun_webhook_signing_key_help": "",
-                "mailgun_description": "",
                 "sections": {
                     "sending": {
                         "description": "",
@@ -472,14 +470,35 @@
                 "register_webhook_success": "",
                 "unregister_webhook_button": "",
                 "unregister_webhook_success": "",
+                "send_test_mail_button": "Gönder",
+                "send_test_mail_heading": "Test Postası Gönder",
+                "send_test_mail_success": "Test postası başarıyla gönderildi!",
+                "send_test_mail_text": "Bu, yukarıdaki yapılandırma ayarları ile {email} adresine gönderilecektir.",
+                "smtp_heading": "SMTP Ayarları",
+                "smtp_description": "SMTP bağlantı ayarlarını yapılandırın. Yaygın yapılandırmalar: TLS ile 587 numaralı bağlantı noktası veya SSL ile 465 numaralı bağlantı noktası.",
                 "suppress_bounced_label": "",
                 "suppress_bounced_help": "",
+                "title": "=> core.ref.email",
                 "webhook_password_label": "",
                 "webhook_url_label": "",
                 "webhook_url_help": "",
                 "webhook_url_provision_help": "",
                 "webhook_username_label": "",
                 "webhook_username_help": ""
+            },
+            "email_bounces": {
+                "title": "",
+                "about": "",
+                "refresh": "",
+                "load_error": "",
+                "period_hour": "",
+                "period_week": "",
+                "period_month": "",
+                "period_total": "",
+                "affected": "",
+                "recovered": "",
+                "not_configured": "",
+                "view_affected": ""
             },
             "extension": {
                 "abandoned_no_replacement": "Bu uzantı artık yazarı tarafından desteklenmiyor ve güncelleme almayabilir.",
@@ -491,6 +510,7 @@
                 "disabled": "Etkisizleştirildi",
                 "enable_to_see": "Ayarları görüntülemek ve değiştirmek için uzantıyı etkinleştirin.",
                 "enabled": "Etkin",
+                "general_tab": "",
                 "info_links": {
                     "discuss": "Tartışma",
                     "documentation": "Belgeler",
@@ -501,6 +521,7 @@
                 },
                 "no_permissions": "Bu uzantının izni yok.",
                 "no_settings": "Bu uzantının ayarları yok.",
+                "no_settings_or_permissions": "",
                 "open_modal": "Ayarları aç",
                 "permissions_title": "İzinler",
                 "purge_button": "Temizle",
@@ -519,8 +540,6 @@
                     "title_extension": "{extensionTitle} Ayarlarını Sıfırla"
                 },
                 "safe_mode_warning": "Güvenli mod şu anda etkin. Uzantılar yüklenmediğinden ayarlarına erişilemiyor.",
-                "general_tab": "",
-                "no_settings_or_permissions": "",
                 "unsaved_changes": ""
             },
             "header": {
@@ -591,6 +610,7 @@
                 "participate_heading": "Katılma",
                 "post_without_throttle_label": "Beklemeden birden çok kez yanıtlayın",
                 "read_heading": "Okuma",
+                "remove_scope_button": "",
                 "remove_scope_label": "{scope} kapsamını kaldır",
                 "remove_scope_confirmation": "{scope} kapsamını kaldırmak istediğinizden emin misiniz?",
                 "rename_discussions_label": "Tartışmaları yeniden adlandır",
@@ -602,8 +622,7 @@
                 "view_forum_label": "Forumu görüntüle (tartışmalar ve kullanıcılar)",
                 "view_hidden_groups_label": "Gizli kullanıcı grubu rozetlerini göster",
                 "view_last_seen_at_label": "Son görülme zamanını görüntüle",
-                "view_post_ips_label": "Gönderilerde IP adresini görüntüle",
-                "remove_scope_button": ""
+                "view_post_ips_label": "Gönderilerde IP adresini görüntüle"
             },
             "permissions_controls": {
                 "allow_indefinitely_button": "Sonsuza kadar",
@@ -628,13 +647,14 @@
             },
             "upload_image": {
                 "remove_button": "=> core.ref.remove",
-                "upload_button": "Bir görüntü seç...",
                 "set_by_extension_text": "",
-                "set_in_code_text": ""
+                "set_in_code_text": "",
+                "upload_button": "Bir görüntü seç..."
             },
             "users": {
                 "create_user_button": "Yeni Kullanıcı",
                 "description": "Forumunuzdaki tüm kullanıcıların sayfalandırılmış bir listesi.",
+                "filters_label": "",
                 "grid": {
                     "columns": {
                         "display_name": {
@@ -644,6 +664,10 @@
                             "title": "=> core.ref.email",
                             "visibility_hide": "E-posta adresini gizle",
                             "visibility_show": "E-posta adresini göster"
+                        },
+                        "email_bounced": {
+                            "title": "",
+                            "bounced": ""
                         },
                         "group_badges": {
                             "no_badges": "Yok",
@@ -665,37 +689,13 @@
                         "username": {
                             "profile_link_tooltip": "{username} kullanıcısının profilini ziyaret et",
                             "title": "=> core.ref.username"
-                        },
-                        "email_bounced": {
-                            "title": "",
-                            "bounced": ""
                         }
                     },
                     "invalid_column_content": "Geçersiz"
                 },
                 "search_placeholder": "=> core.ref.search_users",
                 "title": "=> core.ref.users",
-                "total_users": "Toplam kullanıcılar: {count}",
-                "filters_label": ""
-            },
-            "streaming-warning": {
-                "check_again_button": "",
-                "detail": "",
-                "label": ""
-            },
-            "email_bounces": {
-                "title": "",
-                "about": "",
-                "refresh": "",
-                "load_error": "",
-                "period_hour": "",
-                "period_week": "",
-                "period_month": "",
-                "period_total": "",
-                "affected": "",
-                "recovered": "",
-                "not_configured": "",
-                "view_affected": ""
+                "total_users": "Toplam kullanıcılar: {count}"
             }
         },
         "forum": {
@@ -714,12 +714,12 @@
             },
             "composer": {
                 "close_tooltip": "Kapat",
+                "discard_button": "",
                 "exit_full_screen_tooltip": "Tam Ekrandan Çık",
                 "full_screen_tooltip": "Tam Ekran",
+                "keep_writing_button": "",
                 "minimize_tooltip": "Küçült",
                 "preview_tooltip": "Önizleme",
-                "discard_button": "",
-                "keep_writing_button": "",
                 "restore_tooltip": ""
             },
             "composer_discussion": {
@@ -790,16 +790,16 @@
             "index": {
                 "all_discussions_link": "=> core.ref.all_discussions",
                 "cannot_start_discussion_button": "Tartışma Başlatamazsın",
+                "mark_all_as_read_button": "",
                 "mark_all_as_read_confirmation": "Tüm tartışmaları okundu olarak işaretlemek istediğinden emin misin?",
                 "mark_all_as_read_tooltip": "=> core.ref.mark_all_as_read",
+                "mark_filtered_as_read_button": "",
+                "mark_filtered_as_read_confirmation": "",
                 "meta_title_text": "=> core.ref.all_discussions",
                 "refresh_tooltip": "=> core.ref.refresh",
                 "start_discussion_button": "=> core.ref.start_a_discussion",
                 "skip_to_main_content": "Ana içeriğe atla",
-                "toggle_sidenav_dropdown_accessible_label": "Gezinme açılır menüsünü aç / kapat",
-                "mark_all_as_read_button": "",
-                "mark_filtered_as_read_button": "",
-                "mark_filtered_as_read_confirmation": ""
+                "toggle_sidenav_dropdown_accessible_label": "Gezinme açılır menüsünü aç / kapat"
             },
             "index_sort": {
                 "az_button": "=> core.ref.title_az",
@@ -823,6 +823,7 @@
                 "username_or_email_placeholder": "=> core.ref.username_or_email_placeholder"
             },
             "notifications": {
+                "delete_all_button": "",
                 "delete_all_confirm": "Tüm bildirimleri silmek istediğinizden emin misiniz? Bu işlem geri alınamaz",
                 "delete_all_tooltip": "Tüm bildirimleri sil",
                 "discussion_renamed_text": "{username} başlığı değiştirdi",
@@ -831,8 +832,7 @@
                 "mark_as_read_tooltip": "Okundu Olarak İşaretle",
                 "title": "=> core.ref.notifications",
                 "toggle_dropdown_accessible_label": "Bildirimleri görüntüle",
-                "tooltip": "=> core.ref.notifications",
-                "delete_all_button": ""
+                "tooltip": "=> core.ref.notifications"
             },
             "post": {
                 "edited_text": "Düzenlendi",
@@ -977,6 +977,10 @@
                 "edit_button": "=> core.ref.edit",
                 "toggle_dropdown_accessible_label": "Kullanıcı kontrolleri açılır menüsünü aç / kapat"
             },
+            "user_email_bounced": {
+                "alert_message": "",
+                "update_button": ""
+            },
             "user_email_confirmation": {
                 "alert_message": "=> core.ref.confirmation_email_sent",
                 "resend_button": "Onay E-postasını Yeniden Gönder",
@@ -984,10 +988,6 @@
             },
             "welcome_hero": {
                 "hide": "Hoşgeldin mesajını gizle"
-            },
-            "user_email_bounced": {
-                "alert_message": "",
-                "update_button": ""
             }
         },
         "lib": {
@@ -1003,6 +1003,10 @@
             "badge": {
                 "hidden_tooltip": "Gizli"
             },
+            "confirm_modal": {
+                "cancel_button": "",
+                "confirm_button": ""
+            },
             "dropdown": {
                 "toggle_dropdown_accessible_label": "Açılır menüyü aç / kapat"
             },
@@ -1010,6 +1014,7 @@
                 "label": "{label}:"
             },
             "edit_user": {
+                "clear_email_bounce_label": "",
                 "activate_button": "Kullanıcıyı Aktif Et",
                 "email_heading": "=> core.ref.email",
                 "email_label": "=> core.ref.email",
@@ -1021,8 +1026,7 @@
                 "title": "=> core.ref.edit_user",
                 "username_heading": "=> core.ref.username",
                 "username_label": "=> core.ref.username",
-                "nothing_available": "Bu kullanıcıyı düzenleme yetkiniz bulunmamaktadır.",
-                "clear_email_bounce_label": ""
+                "nothing_available": "Bu kullanıcıyı düzenleme yetkiniz bulunmamaktadır."
             },
             "error": {
                 "circular_dependencies_message": "Döngüsel bağımlılıklar algılandı: {extensions}. İptal ediliyor. Lütfen uzantılardan birini devre dışı bırakın ve tekrar deneyin.",
@@ -1074,6 +1078,9 @@
                     }
                 },
                 "users": {
+                    "bounced": {
+                        "key": ""
+                    },
                     "email": {
                         "key": "e-posta",
                         "hint": "ornek@makine.local"
@@ -1081,14 +1088,42 @@
                     "group": {
                         "key": "grup",
                         "hint": "tekil veya çoğul grup adları"
-                    },
-                    "bounced": {
-                        "key": ""
                     }
                 }
             },
             "group_selector": {
                 "placeholder": "Grup seçin"
+            },
+            "icon_image_input": {
+                "remove_button": "",
+                "replace_button": "",
+                "upload_button": ""
+            },
+            "icon_picker": {
+                "count_text": "",
+                "families": {
+                    "brands": "",
+                    "classic": "",
+                    "duotone": "",
+                    "sharp": "",
+                    "sharp_duotone": ""
+                },
+                "family_label": "",
+                "forced_style_text": "",
+                "label": "",
+                "more_text": "",
+                "no_results_text": "",
+                "open_button": "",
+                "remove_button": "",
+                "search_placeholder": "",
+                "unreadable_text": "",
+                "use_button": "",
+                "weights": {
+                    "light": "",
+                    "regular": "",
+                    "solid": "",
+                    "thin": ""
+                }
             },
             "input": {
                 "clear_button": "Girdiyi temizle"
@@ -1186,41 +1221,6 @@
                 "humanTimeLong": "ll",
                 "scrubber": "MMMM YYYY",
                 "userListJoinDate": "LLL"
-            },
-            "confirm_modal": {
-                "cancel_button": "",
-                "confirm_button": ""
-            },
-            "icon_image_input": {
-                "remove_button": "",
-                "replace_button": "",
-                "upload_button": ""
-            },
-            "icon_picker": {
-                "count_text": "",
-                "families": {
-                    "brands": "",
-                    "classic": "",
-                    "duotone": "",
-                    "sharp": "",
-                    "sharp_duotone": ""
-                },
-                "family_label": "",
-                "forced_style_text": "",
-                "label": "",
-                "more_text": "",
-                "no_results_text": "",
-                "open_button": "",
-                "remove_button": "",
-                "search_placeholder": "",
-                "unreadable_text": "",
-                "use_button": "",
-                "weights": {
-                    "light": "",
-                    "regular": "",
-                    "solid": "",
-                    "thin": ""
-                }
             }
         },
         "views": {
@@ -1263,9 +1263,6 @@
                 "method_not_allowed": "Bu sayfa bu istek yöntemini desteklemiyor.",
                 "not_authenticated": "Bu sayfaya erişim izniniz bulunmuyor. Giriş yaptıktan sonra tekrar deneyin.",
                 "not_found": "Aradığınız sayfa bulunamadı.",
-                "not_found_return_link": "{forum} forumuna geri dön",
-                "permission_denied": "Bu sayfaya erişmek için yetkiniz bulunmuyor.",
-                "unknown": "Sayfa yüklenmeye çalışırken bir hata meydana geldi.",
                 "not_found_actions_label": "",
                 "not_found_description": "",
                 "not_found_discussions_link": "",
@@ -1273,7 +1270,10 @@
                 "not_found_search_button": "",
                 "not_found_search_label": "",
                 "not_found_search_placeholder": "",
-                "not_found_title": ""
+                "not_found_title": "",
+                "not_found_return_link": "{forum} forumuna geri dön",
+                "permission_denied": "Bu sayfaya erişmek için yetkiniz bulunmuyor.",
+                "unknown": "Sayfa yüklenmeye çalışırken bir hata meydana geldi."
             },
             "index": {
                 "all_discussions_heading": "=> core.ref.all_discussions",
@@ -1297,6 +1297,10 @@
                 "title": "=> core.ref.log_in",
                 "too_many_attempts_message": "=> core.ref.too_many_login_attempts_message"
             },
+            "offline": {
+                "text": "",
+                "title": ""
+            },
             "reset_password": {
                 "confirm_password_label": "Yeni Şifreyi Onayla",
                 "new_password_label": "Yeni Şifre",
@@ -1312,24 +1316,20 @@
                 "success_message": "{forumTitle} sitesinden \"{type}\" bildirimlerinin aboneliğini başarıyla iptal ettiniz. Tekrar almak isterseniz lütfen [ayarlarınızı güncelleyin]({settingsLink}).",
                 "invalid_message": "Bu abonelik iptal bağlantısı geçersiz veya zaten kullanılmış. {forumTitle} sitesinden gelen e-posta bildirimlerinde değişiklik yapmak için lütfen [ayarlarınızı kontrol edin]({settingsLink})."
             },
-            "offline": {
-                "text": "",
-                "title": ""
-            },
             "unsubscribe_email_error": {
                 "title": ""
             }
         },
         "api": {
+            "app_icon_too_small_message": "",
+            "image_set_by_code_message": "",
+            "image_set_by_theme_message": "",
             "invalid_username_message": "Kullanıcı adı yalnızca harf, rakam ve tire içerebilir. En az bir harf bulunmalıdır.",
             "invalid_filter_type": {
                 "must_be_numeric_message": "{filter} filtresi sayısal olmalıdır.",
                 "must_not_be_array_message": "{filter} filtresi bir dizi olmamalıdır.",
                 "must_not_be_multidimensional_array_message": "{filter} filtresi çok boyutlu bir dizi olmamalıdır."
-            },
-            "app_icon_too_small_message": "",
-            "image_set_by_code_message": "",
-            "image_set_by_theme_message": ""
+            }
         },
         "email": {
             "greeting": "Merhaba {displayName},",
@@ -1344,12 +1344,12 @@
                 "footer": {
                     "main_text": "Bu e-posta, [{forumTitle}]({forumUrl}) sitesinde \"{type}\" bildirimlerine abone olduğunuz için {email} adresine gönderilmiştir.",
                     "main_text_plain": "Bu e-posta, {forumTitle} sitesinde \"{type}\" bildirimlerine abone olduğunuz için {email} adresine gönderilmiştir.",
+                    "main_text_generic": "",
+                    "main_text_generic_plain": "",
                     "unsubscribe_text": "Bu tür bildirimleri almak istemiyorsanız [buradan aboneliğinizi iptal edin]({unsubscribeLink}).",
                     "unsubscribe_text_plain": "Bu tür bildirimleri almak istemiyorsanız buradan aboneliğinizi iptal edin: {unsubscribeLink}",
                     "settings_text": "Bildirim ayarlarınızı [buradan]({settingsLink}) yönetin.",
-                    "settings_text_plain": "Bildirim ayarlarınızı buradan yönetin: {settingsLink}",
-                    "main_text_generic": "",
-                    "main_text_generic_plain": ""
+                    "settings_text_plain": "Bildirim ayarlarınızı buradan yönetin: {settingsLink}"
                 }
             },
             "activate_account": {
@@ -1400,6 +1400,9 @@
             "generic_confirmation_message": "Devam etmek istediğinizden emin misiniz? Bu işlem geri alınamaz.",
             "icon": "Simge",
             "icon_text": "<code>fas fa-</code> öneki <em>dahil</em>, herhangi bir <a>FontAwesome</a> ikon sınıfı adını girin.",
+            "icon_image": "",
+            "icon_image_text": "",
+            "icon_image_animated_webp_text": "",
             "invalid_login_message": "Giriş bilgileriniz hatalı.",
             "light_hc_mode_label": "Açık Yüksek Kontrastlı Mod",
             "light_mode_label": "Açık Mod",
@@ -1443,10 +1446,7 @@
             "users": "Kullanıcılar",
             "view": "Görüntüle",
             "write_a_reply": "Bir Yanıt Yaz...",
-            "you": "Sen",
-            "icon_image": "",
-            "icon_image_text": "",
-            "icon_image_animated_webp_text": ""
+            "you": "Sen"
         },
         "group": {
             "admin": "Yönetici",

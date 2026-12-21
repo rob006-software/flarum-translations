@@ -9,16 +9,6 @@
             "permissions": {
                 "edit_own_nickname_label": "Editar apodo propio"
             },
-            "settings": {
-                "max_label": "Longitud máxima del apodo",
-                "min_label": "Longitud mínima del apodo",
-                "random_username_label": "Apodos aleatorios",
-                "random_username_help": "Esto ocultará la entrada de `username` en el registro y usará un número aleatorio en su lugar. También hará obligatorio el campo `apodo`. Esto solo tendrá efecto si está habilitado \"Permitir establecer apodos en el registro\".",
-                "regex_label": "Expresión regular para validación",
-                "set_on_registration_label": "Permitir establecer apodos en el registro",
-                "unique_label": "Requerir apodos únicos"
-            },
-            "wrong_driver": "Debes seleccionar \"apodo\" como controlador de nombre para mostrar en la <a><strong>Página de información básica</strong></a> para que esta extensión surta efecto.",
             "sections": {
                 "registration": {
                     "description": "",
@@ -28,7 +18,17 @@
                     "description": "",
                     "label": ""
                 }
-            }
+            },
+            "settings": {
+                "max_label": "Longitud máxima del apodo",
+                "min_label": "Longitud mínima del apodo",
+                "random_username_label": "Apodos aleatorios",
+                "random_username_help": "Esto ocultará la entrada de `username` en el registro y usará un número aleatorio en su lugar. También hará obligatorio el campo `apodo`. Esto solo tendrá efecto si está habilitado \"Permitir establecer apodos en el registro\".",
+                "regex_label": "Expresión regular para validación",
+                "set_on_registration_label": "Permitir establecer apodos en el registro",
+                "unique_label": "Requerir apodos únicos"
+            },
+            "wrong_driver": "Debes seleccionar \"apodo\" como controlador de nombre para mostrar en la <a><strong>Página de información básica</strong></a> para que esta extensión surta efecto."
         },
         "api": {
             "invalid_nickname_message": "Este apodo no es válido. Ponte en contacto con el administrador del foro para obtener más información sobre las reglas de apodos."

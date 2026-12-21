@@ -42,6 +42,20 @@
                 "process_export_for_others": "Küsi ja hangi andmete eksporte teistele kasutajatele",
                 "see_anonymized_user_badges": "Vaata anonümiseeritud kasutajate silte"
             },
+            "sections": {
+                "anonymization": {
+                    "description": "Kuidas anonümiseeritud kasutajaid nimetatakse pärast nende andmete kustutamist.",
+                    "label": "Anonümiseerimine"
+                },
+                "erasure": {
+                    "description": "",
+                    "label": ""
+                },
+                "overview": {
+                    "description": "",
+                    "label": "Andmete ülevaade"
+                }
+            },
             "settings": {
                 "allow_anonymization": "Luba kustutamise päringute korral anonümiseerimine",
                 "allow_anonymization_help": "Vaikimisi valik ja enamikes kogukondades soovitatud valik. Selles režiimis säilitatakse postitused ja vestlused nii palju kui GDPR võimaldab, aga kõik info, mille järgi kasutajat on võimalik tuvastada eemaldatakse.",
@@ -69,20 +83,6 @@
                         }
                     }
                 }
-            },
-            "sections": {
-                "anonymization": {
-                    "description": "Kuidas anonümiseeritud kasutajaid nimetatakse pärast nende andmete kustutamist.",
-                    "label": "Anonümiseerimine"
-                },
-                "erasure": {
-                    "description": "",
-                    "label": ""
-                },
-                "overview": {
-                    "description": "",
-                    "label": "Andmete ülevaade"
-                }
             }
         },
         "lib": {
@@ -93,6 +93,11 @@
                 },
                 "discussions": {
                     "export_description": "Ekspordi kõik vestlused, mida kasutaja on alustanud. Andmed on piiratud pealkirja loomise kuupäevaga."
+                },
+                "emailbounceevents": {
+                    "anonymize_description": "",
+                    "delete_description": "",
+                    "export_description": ""
                 },
                 "forum": {
                     "export_description": "Ekspordi foorumi pealkiri, URL, kasutajanimi, e-post ja praegune kuupäev."
@@ -112,11 +117,6 @@
                     "anonymize_description": "Nullib kõik veerud kasutaja tabelis. Mitte-nullitavad veerud asendatakse vaike- või eriväärtustega. Parool muudetakse, eelistused määratakse vaikimisi seadetele ja kõik grupid eemaldatakse.",
                     "delete_description": "Kustutab kasutaja andmebaasist.",
                     "export_description": "Ekspordib andmed kasutaja tabelist. Kõik veerud välja arvatud ID ja parool."
-                },
-                "emailbounceevents": {
-                    "anonymize_description": "",
-                    "delete_description": "",
-                    "export_description": ""
                 }
             },
             "request_data": {
@@ -157,8 +157,8 @@
                 "title": "Kustuta kasutajakonto {username}",
                 "text": "Oled sa kindel, et soovid kustutada kasutaja {username} konto?\n\nSee tegevus on pöördumatu.\n",
                 "modal_delete_button": "Kustuta kasutades vaikimisi tegevust",
-                "delete_button": "Kustuta",
-                "no_method_enabled": ""
+                "no_method_enabled": "",
+                "delete_button": "Kustuta"
             },
             "erasure_requests": {
                 "empty_text": "Ühtegi ootel olevat konto kustutamise nõuet pole",

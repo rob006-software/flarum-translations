@@ -42,6 +42,20 @@
                 "process_export_for_others": "Begär och ta emot dataexporter för andra användare",
                 "see_anonymized_user_badges": "Visa anonymiserade användarmärken"
             },
+            "sections": {
+                "anonymization": {
+                    "description": "",
+                    "label": ""
+                },
+                "erasure": {
+                    "description": "",
+                    "label": ""
+                },
+                "overview": {
+                    "description": "",
+                    "label": ""
+                }
+            },
             "settings": {
                 "allow_anonymization": "Tillåt anonymisering vid begäran om radering",
                 "allow_anonymization_help": "Standardalternativet, som rekommenderas för de flesta typer av forum. I detta läge bevaras inlägg och kommentarer i så stor utsträckning som GDPR tillåter, men all information som kan kopplas till en enskild användare tas bort.",
@@ -69,20 +83,6 @@
                         }
                     }
                 }
-            },
-            "sections": {
-                "anonymization": {
-                    "description": "",
-                    "label": ""
-                },
-                "erasure": {
-                    "description": "",
-                    "label": ""
-                },
-                "overview": {
-                    "description": "",
-                    "label": ""
-                }
             }
         },
         "lib": {
@@ -93,6 +93,11 @@
                 },
                 "discussions": {
                     "export_description": "Exporterar alla diskussioner som användaren har startat. Informationen begränsas till titel och skapandedatum."
+                },
+                "emailbounceevents": {
+                    "anonymize_description": "",
+                    "delete_description": "",
+                    "export_description": ""
                 },
                 "forum": {
                     "export_description": "Exporterar forumets titel, webbadress, användarnamn, e-postadress och aktuellt datum."
@@ -112,11 +117,6 @@
                     "anonymize_description": "Sätter alla kolumner i användartabellen till null. Kolumner som inte tillåter null-värden sätts till sina standardvärden eller till särskilda värden. Lösenordet ändras, inställningarna återställs till standardvärden och alla grupptillhörigheter tas bort.",
                     "delete_description": "Tar bort användaren från databasen.",
                     "export_description": "Exporterar data från användartabellen. Alla kolumner utom id och lösenord."
-                },
-                "emailbounceevents": {
-                    "anonymize_description": "",
-                    "delete_description": "",
-                    "export_description": ""
                 }
             },
             "request_data": {
@@ -157,8 +157,8 @@
                 "title": "Radera {username}s konto",
                 "text": "Är du säker på att du vill radera {username}s konto?\n\nDenna åtgärd går inte att ångra.\n",
                 "modal_delete_button": "Radera med standardåtgärd",
-                "delete_button": "Radera",
-                "no_method_enabled": ""
+                "no_method_enabled": "",
+                "delete_button": "Radera"
             },
             "erasure_requests": {
                 "empty_text": "Inga väntande begäranden om radering av konto",

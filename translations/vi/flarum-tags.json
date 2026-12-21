@@ -19,15 +19,15 @@
                 "description_label": "Mô tả",
                 "hide_label": "Ẩn khỏi Tất cả các cuộc thảo luận",
                 "icon_label": "=> core.ref.icon",
+                "icon_image_label": "",
+                "icon_image_animated_webp_text": "",
+                "icon_image_text": "",
                 "icon_text": "=> core.ref.icon_text",
                 "name_label": "=> flarum-tags.ref.name",
                 "name_placeholder": "=> flarum-tags.ref.name",
                 "slug_label": "Slug",
                 "submit_button": "=> core.ref.save_changes",
-                "title": "Tạo thẻ",
-                "icon_image_label": "",
-                "icon_image_animated_webp_text": "",
-                "icon_image_text": ""
+                "title": "Tạo thẻ"
             },
             "nav": {
                 "tags_button": "=> flarum-tags.ref.tags",
@@ -39,8 +39,18 @@
                 "restrict_by_tag_heading": "Hạn chế theo thẻ",
                 "tag_discussions_label": "Gắn thẻ cho thảo luận"
             },
+            "sections": {
+                "requirements": {
+                    "label": "",
+                    "description": ""
+                }
+            },
             "settings": {
                 "button_text": "=> flarum-tags.ref.choose_tags"
+            },
+            "tabs": {
+                "settings": "",
+                "tags": ""
             },
             "tag_settings": {
                 "range_separator_text": " đến ",
@@ -58,17 +68,11 @@
                 "primary_heading": "Thẻ chính",
                 "secondary_heading": "Thẻ phụ",
                 "settings_heading": "Cài đặt"
-            },
-            "sections": {
-                "requirements": {
-                    "label": "",
-                    "description": ""
-                }
-            },
-            "tabs": {
-                "settings": "",
-                "tags": ""
             }
+        },
+        "api": {
+            "cannot_change_is_primary_message": "",
+            "parent_must_be_primary_message": ""
         },
         "forum": {
             "all_tags": {
@@ -132,9 +136,6 @@
             "choose_tags_placeholder": "{count, plural, one {Chọn thêm một thẻ} other {Chọn thêm # thẻ}}",
             "name": "Tên",
             "tags": "Thẻ"
-        },
-        "api": {
-            "cannot_change_is_primary_message": ""
         }
     },
     "flarum-audit": {

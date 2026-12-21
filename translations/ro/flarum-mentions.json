@@ -4,15 +4,15 @@
             "permissions": {
                 "mention_groups_label": ""
             },
-            "settings": {
-                "allow_username_format_label": "Permiteți formatul de menționare a numelui de utilizator (@Username)",
-                "allow_username_format_text": "Formatul curent pentru menționarea utilizatorilor este @\"Display Name\"#ID.\nAceastă configurare permite utilizarea formatului vechi @Username, dar oricum formatul vechi va fi convertit în formatul nou la salvare.\n"
-            },
             "sections": {
                 "format": {
                     "description": "",
                     "label": ""
                 }
+            },
+            "settings": {
+                "allow_username_format_label": "Permiteți formatul de menționare a numelui de utilizator (@Username)",
+                "allow_username_format_text": "Formatul curent pentru menționarea utilizatorilor este @\"Display Name\"#ID.\nAceastă configurare permite utilizarea formatului vechi @Username, dar oricum formatul vechi va fi convertit în formatul nou la salvare.\n"
             }
         },
         "forum": {
@@ -32,13 +32,13 @@
             },
             "post": {
                 "mentioned_by_more_text": "",
+                "mentioned_by_self_only_text": "",
                 "mentioned_by_self_text": "{count, plural, one {{users} a răspuns la această postare.} other {{users} au răspuns la această postare.}}",
                 "mentioned_by_text": "{count, plural, one {{users} a răspuns la această postare.} other {{users} au răspuns la această postare.}}",
                 "others_text": "=> core.ref.some_others",
                 "quote_button": "Citat",
                 "reply_link": "=> core.ref.reply",
-                "you_text": "=> core.ref.you",
-                "mentioned_by_self_only_text": ""
+                "you_text": "=> core.ref.you"
             },
             "settings": {
                 "notify_post_mentioned_label": "Cineva răspune la una din postările mele",

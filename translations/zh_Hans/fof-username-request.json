@@ -2,9 +2,11 @@
     "fof-username-request": {
         "admin": {
             "permissions": {
+                "clear_history": "",
                 "moderate_requests": "受理用户名/昵称更改申请",
                 "request_nickname": "申请更改昵称",
-                "request_username": "申请更改用户名"
+                "request_username": "申请更改用户名",
+                "view_history": ""
             }
         },
         "forum": {
@@ -36,7 +38,8 @@
                     "delete_button": "删除申请",
                     "confirmation_message": "昵称更改申请已提交，正在等待审核。",
                     "dismiss_button": "=> core.ref.okay",
-                    "deleted": "昵称更改申请已删除。"
+                    "deleted": "昵称更改申请已删除。",
+                    "unchanged_message": ""
                 }
             },
             "username_modals": {
@@ -67,7 +70,8 @@
                     "delete_button": "删除申请",
                     "confirmation_message": "用户名更改申请已提交，正在等待审核。",
                     "dismiss_button": "=> core.ref.okay",
-                    "deleted": "用户名更改申请已删除。"
+                    "deleted": "用户名更改申请已删除。",
+                    "unchanged_message": ""
                 }
             },
             "pending_requests": {
@@ -85,7 +89,9 @@
                 "username_request_button": "更改用户名"
             },
             "user": {
-                "name_history_link": "更名记录"
+                "name_history_link": "更名记录",
+                "clear_history_button": "",
+                "clear_history_confirmation": ""
             }
         },
         "ref": {
@@ -117,6 +123,7 @@
                     "nickname_request_rejected": "驳回了 {username} 的昵称更改申请",
                     "username_requested": "为用户 {username} 申请新用户名 {new_username}",
                     "username_request_approved": "批准将 {username} 的用户名从 {old_username} 更改为 {new_username}",
+                    "username_history_cleared": "",
                     "username_request_rejected": "驳回了 {username} 的用户名更改申请"
                 }
             }

@@ -15,6 +15,7 @@
             "flag_post": {
                 "confirmation_message": "Дякуємо, що пощначили цей допис. Наші модератори перевірять його.",
                 "dismiss_button": "=> core.ref.okay",
+                "reason_details_label": "",
                 "reason_details_placeholder": "Додаткова інформація (необов'язково)",
                 "reason_inappropriate_label": "Неприпустимо",
                 "reason_inappropriate_text": "Цей допис є образливим, нецензурним або порушує наші <a>правила спільноти</a>.",
@@ -26,8 +27,7 @@
                 "reason_spam_label": "Спам",
                 "reason_spam_text": "Допис має рекламний характер.",
                 "submit_button": "=> flarum-flags.ref.flag_post",
-                "title": "=> flarum-flags.ref.flag_post",
-                "reason_details_label": ""
+                "title": "=> flarum-flags.ref.flag_post"
             },
             "flagged_posts": {
                 "empty_text": "Без позначень",

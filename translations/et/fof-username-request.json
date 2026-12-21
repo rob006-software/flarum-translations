@@ -2,9 +2,11 @@
     "fof-username-request": {
         "admin": {
             "permissions": {
+                "clear_history": "",
                 "moderate_requests": "Kiida heaks kasutajanime muutmise soovid",
                 "request_nickname": "Küsi kasutajanime muutmist",
-                "request_username": "Kasutajanime muutmise küsimine"
+                "request_username": "Kasutajanime muutmise küsimine",
+                "view_history": ""
             }
         },
         "forum": {
@@ -36,7 +38,8 @@
                     "delete_button": "Kustuta soov",
                     "confirmation_message": "Sinu kasutajanime muutmise soov on saadetud ning see ootab heakskiitu.",
                     "dismiss_button": "=> core.ref.okay",
-                    "deleted": "Kasutajanime soov on kustutatud."
+                    "deleted": "Kasutajanime soov on kustutatud.",
+                    "unchanged_message": ""
                 }
             },
             "username_modals": {
@@ -67,7 +70,8 @@
                     "delete_button": "Kustuta soov",
                     "confirmation_message": "Sinu kasutajanime muutmise soov on edastataud ja see ootab heakskiitu.",
                     "dismiss_button": "=> core.ref.okay",
-                    "deleted": "Kasutajanime muutmise soov on tagasi lükatud."
+                    "deleted": "Kasutajanime muutmise soov on tagasi lükatud.",
+                    "unchanged_message": ""
                 }
             },
             "pending_requests": {
@@ -85,7 +89,9 @@
                 "username_request_button": "Muuda kasutajanime"
             },
             "user": {
-                "name_history_link": "Nime ajalugu"
+                "name_history_link": "Nime ajalugu",
+                "clear_history_button": "",
+                "clear_history_confirmation": ""
             }
         },
         "ref": {
@@ -117,6 +123,7 @@
                     "nickname_request_rejected": "",
                     "username_requested": "",
                     "username_request_approved": "",
+                    "username_history_cleared": "",
                     "username_request_rejected": ""
                 }
             }

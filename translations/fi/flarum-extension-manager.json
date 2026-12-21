@@ -1,193 +1,47 @@
 {
     "flarum-extension-manager": {
         "admin": {
-            "auth_config": {
-                "add_label": "Uusi autentikointi tapa",
-                "add_modal": {
-                    "host_label": "Isäntä",
-                    "host_placeholder": "esimerkki: bearer.flarum.org",
-                    "submit_button": "Lähetä",
-                    "token_label": "Tunniste (token)",
-                    "type_label": "Tyyppi",
-                    "unchanged_token_placeholder": "(muuttumaton)",
-                    "username_placeholder": "",
-                    "secret_placeholder": ""
-                },
-                "delete_confirmation": "Haluatko varmasti poistaa tämän autentikointi tavan?",
-                "delete_label": "Poista autentikointi tapa",
-                "edit_label": "Muokkaa autentikointi tapaa",
-                "fields": {
-                    "host": "Isäntä",
-                    "token": "Tunniste (token)",
-                    "username": "",
-                    "password": ""
-                },
-                "no_auth_methods_configured": "Ei autentikointi tapoja määritettynä. Tämä on valinnainen edistynyt ominaisuus, jolla voidaan asentaa lisäosia yksityisistä varastoista.",
-                "remove_button_label": "Poista autentikointi tapa",
-                "title": "Autentikointi tavat",
-                "types": {
-                    "github-oauth": "GitHub OAuth",
-                    "gitlab-oauth": "GitLab OAuth",
-                    "gitlab-token": "GitLab Token",
-                    "bearer": "HTTP Bearer",
-                    "http-basic": ""
-                },
-                "help": "",
-                "stat": "",
-                "remove_host_label": "",
-                "remove_q": "",
-                "submit_button": "",
-                "token_stored": "",
-                "username_stored": "",
-                "show": "",
-                "hide": "",
-                "type_help": {
-                    "github-oauth": "",
-                    "gitlab-token": "",
-                    "bearer": "",
-                    "http-basic": ""
-                },
-                "create_github_token": "",
-                "create_gitlab_token": "",
-                "github_token_note": "",
-                "write_only": ""
+            "actions": {
+                "add": "",
+                "cancel": "",
+                "remove": "",
+                "save": ""
             },
-            "composer": {
-                "add_repository_label": "Lisää varasto",
-                "delete_repository_confirmation": "Haluatko varmasti poistaa tämän varaston? Kaikki asennetut lisäosat tästä varastosta poistetaan.",
-                "delete_repository_label": "Poista varasto",
-                "edit_repository_label": "Muokkaa varastoa",
-                "title": "Composer",
-                "minimum_stability": {
-                    "label": "Vähimmäis vakaus",
-                    "help": "Asennettavaksi sallittujen pakettien tyyppi. Älä muuta tätä, ellei tiedät, mitä teet.",
-                    "options": {
-                        "stable": "Vakaa (suositeltu)",
-                        "rc": "Julkaisuehdokas",
-                        "beta": "Beta",
-                        "alpha": "Alpha",
-                        "dev": "Dev"
-                    },
-                    "stat": "",
-                    "recommended": "",
-                    "prefer_stable": "",
-                    "prefer_stable_help": "",
-                    "short": {
-                        "stable": "",
-                        "rc": "",
-                        "alpha": "",
-                        "dev": ""
-                    },
-                    "means": {
-                        "stable": "",
-                        "rc": "",
-                        "beta": "",
-                        "alpha": "",
-                        "dev": ""
-                    }
-                },
-                "repositories": {
-                    "label": "Varastot",
-                    "help": "Lisää lisävarastoja pakettien asentamista varten. Tämä on edistynyt ominaisuus, älä lisää epäluotettavia varastoja, sillä niitä voidaan käyttää haitallisen koodin suorittamiseen palvelimellasi.\n",
-                    "types": {
-                        "composer": "composer",
-                        "vcs": "vcs",
-                        "path": "polku",
-                        "artifact": ""
-                    },
-                    "add_modal": {
-                        "name_label": "Nimi",
-                        "type_label": "Tyyppi",
-                        "url": "URL",
-                        "submit_button": "Lähetä"
-                    },
-                    "none": "",
-                    "stat": "",
-                    "filter": "",
-                    "no_match": "",
-                    "open": "",
-                    "remove_named": "",
-                    "duplicate": "",
-                    "will_add": "",
-                    "type_help": {
-                        "vcs": "",
-                        "composer": "",
-                        "path": ""
-                    },
-                    "placeholders": {
-                        "vcs": "",
-                        "composer": "",
-                        "path": ""
-                    }
-                },
-                "config_failed": "",
-                "remove_repository_label": ""
+            "page": {
+                "load_failed": "",
+                "load_timeout": "",
+                "try_again": ""
             },
-            "exceptions": {
-                "composer_command_failure": "Suoritus epäonnistui. Tarkista Composer-lokit tiedostosta storage/logs/composer.",
-                "extension_already_installed": "Lisäosa on jo asennettuna.",
-                "extension_not_directly_dependency": "Laajennus on asennettu toisen laajennuksen riippuvuudeksi, eikä sitä voida poistaa suoraan.",
-                "extension_not_installed": "Lisäosaa ei löytynyt.",
-                "guessed_cause": {
-                    "extension_incompatible_with_instance": "Laajennus on todennäköisesti yhteensopimaton nykyisen Flarum-instanssisi kanssa.",
-                    "extension_not_found": "Lisäosaa ei löytynyt tai sitä ei ole olemassa.",
-                    "extensions_incompatible_with_new_major": "Jotkut asennetut laajennukset eivät ole yhteensopivia uusimman pääversion kanssa. Odota, kunnes laajennukset päivitetään yhteensopiviksi tekijöiden toimesta, tai poista ne ennen jatkamista.\n"
-                }
-            },
-            "extensions": {
-                "already_installed": "",
-                "check_why_it_failed_updating": "Näytä miksi sitä ei päivitetty viimeisimpään.",
-                "install": "Asenna uusi lisäosa",
-                "install_help": "Syötä lisäosan paketin nimi jatkaaksesi. Voit määrittää <semantic_link>semanttisen version</semantic_link> käyttäen muotoa <code>vendor/package-name:version</code>. Vieraile {link} selataksesi saatavilla olevia lisäosia.\n",
-                "proceed": "Jatka",
-                "remove": "Poista lisäosa",
-                "successful_install": "{extension} asennettiin onnistuneesti, ohjataan..",
-                "successful_remove": "Lisäosa poistettiin onnistuneesti.",
-                "successful_update": "{extension} päivitettiin onnistuneesti, ohjataan..",
-                "update": "Päivitä",
-                "update_soft_label": "Kevyt päivitys",
-                "update_hard_label": "Pakotettu päivitys",
-                "update_one": "",
-                "repin_confirm": "",
-                "remove_files": "",
-                "remove_confirm": "",
-                "enabled": "",
-                "disabled": "",
-                "version_unknown": "",
-                "library": "",
-                "library_why": "",
-                "path_install": "",
-                "path_install_why": "",
-                "open_settings": "",
-                "learn_more": ""
-            },
-            "file_permissions": "Lisäosien hallinta tarvitsee luku- ja kirjoitusoikeudet seuraaviin tiedostoihin ja hakemistoihin: composer.json, composer.lock, vendor, storage, storage/.composer\n",
-            "major_updater": {
-                "description": "Suuret Flarum-päivitykset eivät ole taaksepäin yhteensopivia, mikä tarkoittaa, että osa nykyisistä asennetuista lisäosistasi ja käsin tehdyistä muutoksistasi ei välttämättä toimi tämän uuden version kanssa. Varmista, että teet varmuuskopion tietokannastasi ja tiedostoistasi ennen jatkamista.\n",
-                "dry_run": "Testiajo",
-                "dry_run_help": "Testiajo emuloi päivitystä, jotta näet voiko päivityksen suorittaa turvallisesti, tämä ei tarkoita, että sinun manuaalisesti tekemät räätälöidyt muokkaukset toimii uusimman version kanssa.",
-                "failure": {
-                    "desc": "Viimeisin suuri päivitys epäonnistui, osa asennetuista lisäosista ei ole yhteensopivia uuden pääversion kanssa.",
-                    "why": "Lue lisää"
-                },
-                "title": "Flarum {version} päivitys saatavilla",
-                "update": "Päivitä"
-            },
-            "minor_update_confirmation": {
-                "content": "Tämä päivättää myös muut lisäosat/paketit millä on päivityksiä."
-            },
-            "required_php_functions": "Lisäosan hallinta työkalu vaatii, että seuraavat PHP funktiot ovat käytössä <code>{functions}</code>, jos sinulla ei ole pääsyä PHP määrityksiin, ota yhteyttä palveluntarjoajaasi.\n",
             "sections": {
                 "discover": {
-                    "description": "Lisää uusia toimintoja ja integraatioita Flarum foorumisi lisäosien avulla.",
+                    "title": "Lisäosat",
+                    "search": "Etsi...",
+                    "search_button": "",
+                    "searching": "",
+                    "hint": "",
+                    "against": "",
+                    "no_match": "",
                     "empty_results": "Näyttää siltä, että lisäosa ei ole saatavilla.",
+                    "server_error": "Palvelu ei ole tällä hetkellä saatavilla, yritä myöhemmin uudelleen.",
+                    "show_more": "",
+                    "loading_more": "",
+                    "open_packagist": "",
+                    "tabs": {
+                        "label": "",
+                        "all": "",
+                        "themes": "Teemat",
+                        "languages": "Kielet",
+                        "widgets": "",
+                        "discover": "Löydä",
+                        "extensions": "Lisäosat"
+                    },
                     "extension": {
+                        "downloads": "{count, plural, one {{formattedCount} lataus} other {{formattedCount} latausta}}",
                         "badges": {
                             "abandoned": "Hylätty",
                             "fof": "Friends Of Flarum",
                             "flarum": "Flarum"
                         },
-                        "downloads": "{count, plural, one {{formattedCount} lataus} other {{formattedCount} latausta}}",
                         "abandoned_why": "",
                         "abandoned_for": "",
                         "replaced": "",
@@ -197,29 +51,6 @@
                         "installed_as": "",
                         "replacement_installed": ""
                     },
-                    "search": "Etsi...",
-                    "server_error": "Palvelu ei ole tällä hetkellä saatavilla, yritä myöhemmin uudelleen.",
-                    "sort": {
-                        "top": "Eniten latauksia"
-                    },
-                    "tabs": {
-                        "discover": "Löydä",
-                        "extensions": "Lisäosat",
-                        "languages": "Kielet",
-                        "themes": "Teemat",
-                        "label": "",
-                        "all": "",
-                        "widgets": ""
-                    },
-                    "title": "Lisäosat",
-                    "search_button": "",
-                    "searching": "",
-                    "hint": "",
-                    "against": "",
-                    "no_match": "",
-                    "show_more": "",
-                    "loading_more": "",
-                    "open_packagist": "",
                     "compat": {
                         "incompatible": "",
                         "incompatible_why": "",
@@ -227,17 +58,18 @@
                         "needs_stability": "",
                         "prerelease": "",
                         "checking": ""
+                    },
+                    "description": "Lisää uusia toimintoja ja integraatioita Flarum foorumisi lisäosien avulla.",
+                    "sort": {
+                        "top": "Eniten latauksia"
                     }
                 },
+                "installed": {
+                    "title": ""
+                },
                 "queue": {
-                    "columns": {
-                        "details": "Tiedot",
-                        "elapsed_time": "Suoritettu",
-                        "peak_memory_used": "Korkein muistinkäyttö",
-                        "operation": "Toiminto",
-                        "package": "Paketti",
-                        "status": "Tila"
-                    },
+                    "title": "Jono",
+                    "flarum": "",
                     "none": "Tehtäviä ei ole vielä.",
                     "operations": {
                         "extension_install": "Asenna lisäosa",
@@ -249,6 +81,25 @@
                         "update_minor": "Pieni päivitys",
                         "why_not": "Analysoi miksi pakettia ei voi päivittää"
                     },
+                    "statuses": {
+                        "failure": "Epäonnistui",
+                        "rolled_back": "",
+                        "success": "Onnistui",
+                        "pending": "Odottaa",
+                        "running": "Suoritetaan"
+                    },
+                    "new_version": "",
+                    "removed_version": "",
+                    "nothing": "",
+                    "migrations": "",
+                    "columns": {
+                        "details": "Tiedot",
+                        "elapsed_time": "Suoritettu",
+                        "peak_memory_used": "Korkein muistinkäyttö",
+                        "operation": "Toiminto",
+                        "package": "Paketti",
+                        "status": "Tila"
+                    },
                     "output_modal": {
                         "cause_unknown": "Tuntematon",
                         "command": "Composer komento",
@@ -256,52 +107,48 @@
                         "output": "Tulos"
                     },
                     "refresh": "Päivitä tehtävälista",
-                    "statuses": {
-                        "success": "Onnistui",
-                        "failure": "Epäonnistui",
-                        "pending": "Odottaa",
-                        "running": "Suoritetaan",
-                        "rolled_back": ""
-                    },
-                    "task_just_started": "Tehtävä alkoi juuri",
-                    "title": "Jono",
-                    "flarum": "",
-                    "new_version": "",
-                    "removed_version": "",
-                    "nothing": "",
-                    "migrations": ""
+                    "task_just_started": "Tehtävä alkoi juuri"
                 },
                 "settings": {
                     "title": "Asetukset ja jono",
                     "description": "Määritä lisäosan hallinta työkalu ja tarkista jonon operaatiot."
-                },
-                "installed": {
-                    "title": ""
                 }
             },
-            "settings": {
-                "title": "=> core.ref.settings",
-                "access_warning": "Ole varovainen, kenelle myönnät pääsyn ylläpitoalueelle. Lisäosahallintaa voivat väärinkäyttää huonot tahot asentaakseen paketteja, jotka voivat johtaa turvallisuusongelmiin.",
-                "debug_mode_warning": "Ajaessasi debug-tilassa, lisäosahallinta ei voi oikein asentaa tai päivittää paikallisia kehityspaketteja. Käytä sen sijaan komentoriviliittymää tällaisten tehtävien suorittamiseen.",
-                "queue_jobs": "Suorita toimintoja taustajonoa käyttäen",
-                "queue_jobs_help": "Voit lukea <basic_impl_link>tavallisesta jonosta</basic_impl_link> tai <adv_impl_link>edistyneestä jonosta</adv_impl_link>. Pidä huolta, että PHP versio, jota käytetään jonoissa on {php_version}. Huoletsi myös että <folder_perms_link>kansion oikeudet</folder_perms_link> on oikein määritetty.\n",
-                "task_retention_days": "Tehtävien säilytyspäivät",
-                "task_retention_days_help": "Päivien määrä, jonka aikana suoritettuja tehtäviä säilytetään tietokannassa. Tätä vanhemmat tehtävät poistetaan. Aseta arvoksi 0 säilyttääksesi kaikki tehtävät.\n"
+            "extensions": {
+                "install": "Asenna uusi lisäosa",
+                "already_installed": "",
+                "update": "Päivitä",
+                "update_one": "",
+                "repin_confirm": "",
+                "remove": "Poista lisäosa",
+                "remove_files": "",
+                "remove_confirm": "",
+                "enabled": "",
+                "disabled": "",
+                "version_unknown": "",
+                "library": "",
+                "library_why": "",
+                "path_install": "",
+                "path_install_why": "",
+                "open_settings": "",
+                "learn_more": "",
+                "check_why_it_failed_updating": "Näytä miksi sitä ei päivitetty viimeisimpään.",
+                "install_help": "Syötä lisäosan paketin nimi jatkaaksesi. Voit määrittää <semantic_link>semanttisen version</semantic_link> käyttäen muotoa <code>vendor/package-name:version</code>. Vieraile {link} selataksesi saatavilla olevia lisäosia.\n",
+                "proceed": "Jatka",
+                "successful_install": "{extension} asennettiin onnistuneesti, ohjataan..",
+                "successful_remove": "Lisäosa poistettiin onnistuneesti.",
+                "successful_update": "{extension} päivitettiin onnistuneesti, ohjataan..",
+                "update_soft_label": "Kevyt päivitys",
+                "update_hard_label": "Pakotettu päivitys"
             },
             "updater": {
                 "up_to_date": "Ei odottavia päivityksiä.",
-                "check_for_updates": "Tarkista päivitykset",
-                "flarum": "Flarum ydin",
-                "global_update_successful": "Kaikki paketit päivitettiin onnistuneesti.",
-                "last_update_checked_at": "Viimeisin päivitystarkistus: ",
-                "run_global_update": "Suorita yleinen päivitys",
-                "updater_title": "Päivitykset",
-                "updater_help": "Suorittaa tarkistuksen uusista päivityksistä Flarumille ja lisäosille.",
                 "some_newer": "",
                 "core_newer": "",
                 "some_newer_and_core": "",
                 "check_line": "",
                 "check_now": "",
+                "check_for_updates": "Tarkista päivitykset",
                 "check_overdue": "",
                 "checking": "",
                 "update_all": "",
@@ -318,6 +165,7 @@
                     "open": "",
                     "dismiss": ""
                 },
+                "flarum": "Flarum ydin",
                 "core": {
                     "loading": "",
                     "running": "",
@@ -341,22 +189,12 @@
                         "button": "",
                         "confirm": ""
                     }
-                }
-            },
-            "update_successful": "Flarum onnistuneesti päivitetty.",
-            "why_not_modal": {
-                "title": "Miksi se ei päivittynyt"
-            },
-            "actions": {
-                "add": "",
-                "cancel": "",
-                "remove": "",
-                "save": ""
-            },
-            "page": {
-                "load_failed": "",
-                "load_timeout": "",
-                "try_again": ""
+                },
+                "global_update_successful": "Kaikki paketit päivitettiin onnistuneesti.",
+                "last_update_checked_at": "Viimeisin päivitystarkistus: ",
+                "run_global_update": "Suorita yleinen päivitys",
+                "updater_title": "Päivitykset",
+                "updater_help": "Suorittaa tarkistuksen uusista päivityksistä Flarumille ja lisäosille."
             },
             "release_notes": {
                 "title": "",
@@ -429,6 +267,128 @@
                 "stop_confirm": "",
                 "stopping": "",
                 "stop_failed": ""
+            },
+            "composer": {
+                "title": "Composer",
+                "config_failed": "",
+                "add_repository_label": "Lisää varasto",
+                "remove_repository_label": "",
+                "repositories": {
+                    "label": "Varastot",
+                    "help": "Lisää lisävarastoja pakettien asentamista varten. Tämä on edistynyt ominaisuus, älä lisää epäluotettavia varastoja, sillä niitä voidaan käyttää haitallisen koodin suorittamiseen palvelimellasi.\n",
+                    "none": "",
+                    "stat": "",
+                    "filter": "",
+                    "no_match": "",
+                    "open": "",
+                    "remove_named": "",
+                    "duplicate": "",
+                    "will_add": "",
+                    "types": {
+                        "vcs": "vcs",
+                        "composer": "composer",
+                        "path": "polku",
+                        "artifact": ""
+                    },
+                    "type_help": {
+                        "vcs": "",
+                        "composer": "",
+                        "path": ""
+                    },
+                    "placeholders": {
+                        "vcs": "",
+                        "composer": "",
+                        "path": ""
+                    },
+                    "add_modal": {
+                        "name_label": "Nimi",
+                        "type_label": "Tyyppi",
+                        "url": "URL",
+                        "submit_button": "Lähetä"
+                    }
+                },
+                "minimum_stability": {
+                    "label": "Vähimmäis vakaus",
+                    "help": "Asennettavaksi sallittujen pakettien tyyppi. Älä muuta tätä, ellei tiedät, mitä teet.",
+                    "stat": "",
+                    "recommended": "",
+                    "prefer_stable": "",
+                    "prefer_stable_help": "",
+                    "options": {
+                        "stable": "Vakaa (suositeltu)",
+                        "rc": "Julkaisuehdokas",
+                        "beta": "Beta",
+                        "alpha": "Alpha",
+                        "dev": "Dev"
+                    },
+                    "short": {
+                        "stable": "",
+                        "rc": "",
+                        "alpha": "",
+                        "dev": ""
+                    },
+                    "means": {
+                        "stable": "",
+                        "rc": "",
+                        "beta": "",
+                        "alpha": "",
+                        "dev": ""
+                    }
+                },
+                "delete_repository_confirmation": "Haluatko varmasti poistaa tämän varaston? Kaikki asennetut lisäosat tästä varastosta poistetaan.",
+                "delete_repository_label": "Poista varasto",
+                "edit_repository_label": "Muokkaa varastoa"
+            },
+            "auth_config": {
+                "title": "Autentikointi tavat",
+                "help": "",
+                "no_auth_methods_configured": "Ei autentikointi tapoja määritettynä. Tämä on valinnainen edistynyt ominaisuus, jolla voidaan asentaa lisäosia yksityisistä varastoista.",
+                "stat": "",
+                "add_label": "Uusi autentikointi tapa",
+                "edit_label": "Muokkaa autentikointi tapaa",
+                "remove_host_label": "",
+                "remove_q": "",
+                "submit_button": "",
+                "token_stored": "",
+                "username_stored": "",
+                "show": "",
+                "hide": "",
+                "fields": {
+                    "host": "Isäntä",
+                    "username": "",
+                    "password": "",
+                    "token": "Tunniste (token)"
+                },
+                "add_modal": {
+                    "host_placeholder": "esimerkki: bearer.flarum.org",
+                    "username_placeholder": "",
+                    "secret_placeholder": "",
+                    "host_label": "Isäntä",
+                    "submit_button": "Lähetä",
+                    "token_label": "Tunniste (token)",
+                    "type_label": "Tyyppi",
+                    "unchanged_token_placeholder": "(muuttumaton)"
+                },
+                "types": {
+                    "github-oauth": "GitHub OAuth",
+                    "gitlab-token": "GitLab Token",
+                    "bearer": "HTTP Bearer",
+                    "http-basic": "",
+                    "gitlab-oauth": "GitLab OAuth"
+                },
+                "type_help": {
+                    "github-oauth": "",
+                    "gitlab-token": "",
+                    "bearer": "",
+                    "http-basic": ""
+                },
+                "create_github_token": "",
+                "create_gitlab_token": "",
+                "github_token_note": "",
+                "write_only": "",
+                "delete_confirmation": "Haluatko varmasti poistaa tämän autentikointi tavan?",
+                "delete_label": "Poista autentikointi tapa",
+                "remove_button_label": "Poista autentikointi tapa"
             },
             "trash": {
                 "title": "",
@@ -505,6 +465,46 @@
                 "php_setting_clear": "",
                 "php_setting_saved": "",
                 "php_setting_cleared": ""
+            },
+            "exceptions": {
+                "composer_command_failure": "Suoritus epäonnistui. Tarkista Composer-lokit tiedostosta storage/logs/composer.",
+                "extension_already_installed": "Lisäosa on jo asennettuna.",
+                "extension_not_directly_dependency": "Laajennus on asennettu toisen laajennuksen riippuvuudeksi, eikä sitä voida poistaa suoraan.",
+                "extension_not_installed": "Lisäosaa ei löytynyt.",
+                "guessed_cause": {
+                    "extension_incompatible_with_instance": "Laajennus on todennäköisesti yhteensopimaton nykyisen Flarum-instanssisi kanssa.",
+                    "extension_not_found": "Lisäosaa ei löytynyt tai sitä ei ole olemassa.",
+                    "extensions_incompatible_with_new_major": "Jotkut asennetut laajennukset eivät ole yhteensopivia uusimman pääversion kanssa. Odota, kunnes laajennukset päivitetään yhteensopiviksi tekijöiden toimesta, tai poista ne ennen jatkamista.\n"
+                }
+            },
+            "file_permissions": "Lisäosien hallinta tarvitsee luku- ja kirjoitusoikeudet seuraaviin tiedostoihin ja hakemistoihin: composer.json, composer.lock, vendor, storage, storage/.composer\n",
+            "major_updater": {
+                "description": "Suuret Flarum-päivitykset eivät ole taaksepäin yhteensopivia, mikä tarkoittaa, että osa nykyisistä asennetuista lisäosistasi ja käsin tehdyistä muutoksistasi ei välttämättä toimi tämän uuden version kanssa. Varmista, että teet varmuuskopion tietokannastasi ja tiedostoistasi ennen jatkamista.\n",
+                "dry_run": "Testiajo",
+                "dry_run_help": "Testiajo emuloi päivitystä, jotta näet voiko päivityksen suorittaa turvallisesti, tämä ei tarkoita, että sinun manuaalisesti tekemät räätälöidyt muokkaukset toimii uusimman version kanssa.",
+                "failure": {
+                    "desc": "Viimeisin suuri päivitys epäonnistui, osa asennetuista lisäosista ei ole yhteensopivia uuden pääversion kanssa.",
+                    "why": "Lue lisää"
+                },
+                "title": "Flarum {version} päivitys saatavilla",
+                "update": "Päivitä"
+            },
+            "minor_update_confirmation": {
+                "content": "Tämä päivättää myös muut lisäosat/paketit millä on päivityksiä."
+            },
+            "required_php_functions": "Lisäosan hallinta työkalu vaatii, että seuraavat PHP funktiot ovat käytössä <code>{functions}</code>, jos sinulla ei ole pääsyä PHP määrityksiin, ota yhteyttä palveluntarjoajaasi.\n",
+            "settings": {
+                "title": "=> core.ref.settings",
+                "access_warning": "Ole varovainen, kenelle myönnät pääsyn ylläpitoalueelle. Lisäosahallintaa voivat väärinkäyttää huonot tahot asentaakseen paketteja, jotka voivat johtaa turvallisuusongelmiin.",
+                "debug_mode_warning": "Ajaessasi debug-tilassa, lisäosahallinta ei voi oikein asentaa tai päivittää paikallisia kehityspaketteja. Käytä sen sijaan komentoriviliittymää tällaisten tehtävien suorittamiseen.",
+                "queue_jobs": "Suorita toimintoja taustajonoa käyttäen",
+                "queue_jobs_help": "Voit lukea <basic_impl_link>tavallisesta jonosta</basic_impl_link> tai <adv_impl_link>edistyneestä jonosta</adv_impl_link>. Pidä huolta, että PHP versio, jota käytetään jonoissa on {php_version}. Huoletsi myös että <folder_perms_link>kansion oikeudet</folder_perms_link> on oikein määritetty.\n",
+                "task_retention_days": "Tehtävien säilytyspäivät",
+                "task_retention_days_help": "Päivien määrä, jonka aikana suoritettuja tehtäviä säilytetään tietokannassa. Tätä vanhemmat tehtävät poistetaan. Aseta arvoksi 0 säilyttääksesi kaikki tehtävät.\n"
+            },
+            "update_successful": "Flarum onnistuneesti päivitetty.",
+            "why_not_modal": {
+                "title": "Miksi se ei päivittynyt"
             }
         },
         "api": {

@@ -19,15 +19,15 @@
                 "description_label": "Beschrijving",
                 "hide_label": "Verbergen voor alle discussies",
                 "icon_label": "=> core.ref.icon",
+                "icon_image_label": "=> core.ref.icon_image",
+                "icon_image_animated_webp_text": "=> core.ref.icon_image_animated_webp_text",
+                "icon_image_text": "=> core.ref.icon_image_text",
                 "icon_text": "=> core.ref.icon_text",
                 "name_label": "=> flarum-tags.ref.name",
                 "name_placeholder": "=> flarum-tags.ref.name",
                 "slug_label": "Link",
                 "submit_button": "=> core.ref.save_changes",
-                "title": "Categorie maken",
-                "icon_image_label": "=> core.ref.icon_image",
-                "icon_image_animated_webp_text": "=> core.ref.icon_image_animated_webp_text",
-                "icon_image_text": "=> core.ref.icon_image_text"
+                "title": "Categorie maken"
             },
             "nav": {
                 "tags_button": "=> flarum-tags.ref.tags",
@@ -39,8 +39,18 @@
                 "restrict_by_tag_heading": "Beperken per categorie",
                 "tag_discussions_label": "Discussies categoriseren"
             },
+            "sections": {
+                "requirements": {
+                    "label": "Tagvereisten",
+                    "description": "Hoeveel tags elke nieuwe discussie nodig heeft. Wie de rechten heeft om de tagvereisten te omzeilen, mag met elk aantal posten."
+                }
+            },
             "settings": {
                 "button_text": "=> flarum-tags.ref.choose_tags"
+            },
+            "tabs": {
+                "settings": "=> flarum-tags.admin.tags.settings_heading",
+                "tags": "=> flarum-tags.ref.tags"
             },
             "tag_settings": {
                 "range_separator_text": " tot ",
@@ -58,17 +68,11 @@
                 "primary_heading": "Primaire categorieën",
                 "secondary_heading": "Secundaire categorieën",
                 "settings_heading": "Instellingen"
-            },
-            "sections": {
-                "requirements": {
-                    "label": "Tagvereisten",
-                    "description": "Hoeveel tags elke nieuwe discussie nodig heeft. Wie de rechten heeft om de tagvereisten te omzeilen, mag met elk aantal posten."
-                }
-            },
-            "tabs": {
-                "settings": "=> flarum-tags.admin.tags.settings_heading",
-                "tags": "=> flarum-tags.ref.tags"
             }
+        },
+        "api": {
+            "cannot_change_is_primary_message": "Een tag wordt primair of secundair door de volgorde van de tags aan te passen.",
+            "parent_must_be_primary_message": ""
         },
         "forum": {
             "all_tags": {
@@ -132,9 +136,6 @@
             "choose_tags_placeholder": "{count, plural, one {Kies nog 1 tag} other {Kies nog # tags}}",
             "name": "Naam",
             "tags": "Categorieën"
-        },
-        "api": {
-            "cannot_change_is_primary_message": "Een tag wordt primair of secundair door de volgorde van de tags aan te passen."
         }
     },
     "flarum-audit": {

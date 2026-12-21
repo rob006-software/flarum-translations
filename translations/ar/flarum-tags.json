@@ -19,15 +19,15 @@
                 "description_label": "وصف العلامة",
                 "hide_label": "الإخفاء من (جميع المناقشات)",
                 "icon_label": "=> core.ref.icon",
+                "icon_image_label": "",
+                "icon_image_animated_webp_text": "",
+                "icon_image_text": "",
                 "icon_text": "=> core.ref.icon_text",
                 "name_label": "=> flarum-tags.ref.name",
                 "name_placeholder": "=> flarum-tags.ref.name",
                 "slug_label": "الاسم اللّطيف على الرّابط",
                 "submit_button": "حفظ التغييرات",
-                "title": "إنشاء علامة",
-                "icon_image_label": "",
-                "icon_image_animated_webp_text": "",
-                "icon_image_text": ""
+                "title": "إنشاء علامة"
             },
             "nav": {
                 "tags_button": "الاقسام",
@@ -39,8 +39,18 @@
                 "restrict_by_tag_heading": "تقييد بالعلامة",
                 "tag_discussions_label": "مناقشات العلامة"
             },
+            "sections": {
+                "requirements": {
+                    "label": "",
+                    "description": ""
+                }
+            },
             "settings": {
                 "button_text": ""
+            },
+            "tabs": {
+                "settings": "",
+                "tags": ""
             },
             "tag_settings": {
                 "range_separator_text": " إلى ",
@@ -58,17 +68,11 @@
                 "primary_heading": "الاقسام الرئيسية",
                 "secondary_heading": "الاقسام الثانوية",
                 "settings_heading": "الاعدادات"
-            },
-            "sections": {
-                "requirements": {
-                    "label": "",
-                    "description": ""
-                }
-            },
-            "tabs": {
-                "settings": "",
-                "tags": ""
             }
+        },
+        "api": {
+            "cannot_change_is_primary_message": "",
+            "parent_must_be_primary_message": ""
         },
         "forum": {
             "all_tags": {
@@ -132,9 +136,6 @@
             "choose_tags_placeholder": "{count, plural, one {اختر علامة واحدة أخرى} other {اختر # علامات أخرى}}",
             "name": "الاسم",
             "tags": "الأقسام"
-        },
-        "api": {
-            "cannot_change_is_primary_message": ""
         }
     },
     "flarum-audit": {

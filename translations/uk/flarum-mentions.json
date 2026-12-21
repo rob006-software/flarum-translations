@@ -4,15 +4,15 @@
             "permissions": {
                 "mention_groups_label": "Згадувані групи"
             },
-            "settings": {
-                "allow_username_format_label": "Дозволити формат згадування користувача (@Username)",
-                "allow_username_format_text": "Поточний формат для згадок користувачів: @\"Display Name\"#ID.\nЦей параметр дозволяє використовувати старий формат @Username, однак він все одно буде перетворений у новий формат після збереження.\n"
-            },
             "sections": {
                 "format": {
                     "description": "Який синтаксис учасники можуть використовувати для згадування інших учасників.",
                     "label": "Формат згадок"
                 }
+            },
+            "settings": {
+                "allow_username_format_label": "Дозволити формат згадування користувача (@Username)",
+                "allow_username_format_text": "Поточний формат для згадок користувачів: @\"Display Name\"#ID.\nЦей параметр дозволяє використовувати старий формат @Username, однак він все одно буде перетворений у новий формат після збереження.\n"
             }
         },
         "forum": {
@@ -32,13 +32,13 @@
             },
             "post": {
                 "mentioned_by_more_text": "Більше {count} відповідей.",
+                "mentioned_by_self_only_text": "На цей допис відповіли {users}.",
                 "mentioned_by_self_text": "{users} відповіли на це.",
                 "mentioned_by_text": "{users} відповіли на це.",
                 "others_text": "=> core.ref.some_others",
                 "quote_button": "Цитата",
                 "reply_link": "=> core.ref.reply",
-                "you_text": "=> core.ref.you",
-                "mentioned_by_self_only_text": "На цей допис відповіли {users}."
+                "you_text": "=> core.ref.you"
             },
             "settings": {
                 "notify_post_mentioned_label": "Хтось відповідає на одне з моїх повідомлень",

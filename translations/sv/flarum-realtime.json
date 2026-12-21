@@ -2,6 +2,10 @@
     "flarum-realtime": {
         "forum": {
             "discussion-removed": "",
+            "session-ended": {
+                "log-in": "",
+                "message": ""
+            },
             "push": {
                 "discussion-list-new-activity": "{count, plural, one {Visa # uppdaterad diskussion} other {Visa # uppdaterade diskussioner}}",
                 "discussion-list-new-activity-with-auto-release": "{count, plural, one {# diskussion har} other {# diskussioner har}} uppdaterad aktivitet och kommer att visas om {releaseTimeout} sekunder. Klicka för att visa nu."
@@ -25,30 +29,12 @@
                         "label": "Visa vem som skriver"
                     }
                 }
-            },
-            "session-ended": {
-                "log-in": "",
-                "message": ""
             }
         },
         "admin": {
             "permission": {
                 "view-all-typing": "",
                 "view-who-types": "Se vem som skriver"
-            },
-            "settings": {
-                "release-discussion-updates": "Uppdateringar av diskussionslistan",
-                "release-discussion-updates-help": "När funktionen är aktiverad kommer nya diskussioner att läggas till i <code>diskussionslistan</code> med det intervall som anges nedan.",
-                "release-discussion-updates-interval": "Intervall för automatisk överföring av ny diskussionsaktivitet",
-                "release-discussion-updates-interval-help": "I sekunder. 0 innebär ingen automatisk push.",
-                "notification-toast-dismiss-after": "Varaktighet för meddelanderuta",
-                "notification-toast-dismiss-after-help": "Hur länge (i sekunder) en avisering i realtid visas på skärmen innan den stängs automatiskt. Ange 0 för att inaktivera aviseringar.",
-                "typing-indicator": "Indikator för pågående skrivning",
-                "typing-indicator-help": "När funktionen är aktiverad – och förutsatt att rätt behörighet finns – kan användare se hur många andra som för tillfället skriver i en diskussion. När den är inaktiverad tas information om skrivaktivitet bort både från användargränssnittet och från websocket-payloaden.",
-                "index-typing-indicator": "Indikator för pågående skrivande i diskussionslista",
-                "index-typing-indicator-help": "När funktionen är aktiverad visas en diskret ikon i diskussionslistan vid alla offentligt synliga diskussioner där någon för tillfället skriver. Inga namn visas.",
-                "index-typing-indicator-restricted": "Skrivindikator (prickar) i begränsade taggar på diskussionslistor",
-                "index-typing-indicator-restricted-help": "Visa även indikatorer för pågående skrivande vid diskussioner i begränsade taggar för användare som kan se dessa taggar. Kräver tillägget Tags. Avaktiverat som standard."
             },
             "sections": {
                 "discussion-list": {
@@ -63,6 +49,20 @@
                     "description": "",
                     "label": ""
                 }
+            },
+            "settings": {
+                "release-discussion-updates": "Uppdateringar av diskussionslistan",
+                "release-discussion-updates-help": "När funktionen är aktiverad kommer nya diskussioner att läggas till i <code>diskussionslistan</code> med det intervall som anges nedan.",
+                "release-discussion-updates-interval": "Intervall för automatisk överföring av ny diskussionsaktivitet",
+                "release-discussion-updates-interval-help": "I sekunder. 0 innebär ingen automatisk push.",
+                "notification-toast-dismiss-after": "Varaktighet för meddelanderuta",
+                "notification-toast-dismiss-after-help": "Hur länge (i sekunder) en avisering i realtid visas på skärmen innan den stängs automatiskt. Ange 0 för att inaktivera aviseringar.",
+                "typing-indicator": "Indikator för pågående skrivning",
+                "typing-indicator-help": "När funktionen är aktiverad – och förutsatt att rätt behörighet finns – kan användare se hur många andra som för tillfället skriver i en diskussion. När den är inaktiverad tas information om skrivaktivitet bort både från användargränssnittet och från websocket-payloaden.",
+                "index-typing-indicator": "Indikator för pågående skrivande i diskussionslista",
+                "index-typing-indicator-help": "När funktionen är aktiverad visas en diskret ikon i diskussionslistan vid alla offentligt synliga diskussioner där någon för tillfället skriver. Inga namn visas.",
+                "index-typing-indicator-restricted": "Skrivindikator (prickar) i begränsade taggar på diskussionslistor",
+                "index-typing-indicator-restricted-help": "Visa även indikatorer för pågående skrivande vid diskussioner i begränsade taggar för användare som kan se dessa taggar. Kräver tillägget Tags. Avaktiverat som standard."
             }
         }
     }

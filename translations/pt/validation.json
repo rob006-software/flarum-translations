@@ -8,6 +8,8 @@
         "alpha": "O campo :attribute deve conter apenas letras.",
         "alpha_dash": "O campo :attribute deve conter apenas letras, números, traços e sublinhados.",
         "alpha_num": "O campo :attribute deve conter apenas letras e números.",
+        "animated_webp": "",
+        "animation_resolution": "",
         "array": "O campo :attribute deve ser um array.",
         "ascii": "O campo :attribute deve conter apenas caracteres alfanuméricos e símbolos de um byte.",
         "before": "O campo :attribute deve ser uma data anterior a :date.",
@@ -41,6 +43,8 @@
         "exists": "O :attribute selecionado ja existe.",
         "extensions": "O campo :attribute deve ter uma das seguintes extensões: :values.",
         "file": "O campo :attribute deve ser um ficheiro.",
+        "file_too_large": "",
+        "file_upload_failed": "",
         "filled": "O campo :attribute é exigido.",
         "gt": {
             "array": "O campo :attribute deve ter mais de :value itens.",
@@ -154,10 +158,6 @@
             "name_plural": "nome plural",
             "tag_count_primary": "número de tags primárias",
             "tag_count_secondary": "número de tags secundárias"
-        },
-        "animated_webp": "",
-        "animation_resolution": "",
-        "file_too_large": "",
-        "file_upload_failed": ""
+        }
     }
 }

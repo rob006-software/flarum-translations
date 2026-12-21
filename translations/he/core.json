@@ -101,7 +101,6 @@
                     "min_length_label": "אורך חיפוש מינימלי",
                     "min_length_help": "מספר התווים הנדרש לחיפוש לפני טעינת תוצאות. ברירת המחדל היא 3. ערכים נמוכים יותר מתאימים לשפות עם מילים קצרות, כגון סינית, יפנית או קוריאנית, אך מספקים התאמות רחבות יותר. בחיפוש מבוסס המילים כברירת מחדל ב-MySQL/MariaDB, חיפושי דיונים ופוסטים אינם מוצאים מילים קצרות מאורך המילה המזערי של מסד הנתונים (3 כברירת מחדל), אלא אם חיפוש CJK מופעל."
                 },
-                "title": "מתקדם",
                 "sessions": {
                     "section_label": "הפעלות",
                     "lifetime_label": "משך הפעלה (דקות)",
@@ -135,7 +134,8 @@
                         "label": "מוגדר בקובץ config.php",
                         "help": "משכי ההפעלה מוגדרים בקובץ config.php ולא ניתן לשנותם כאן."
                     }
-                }
+                },
+                "title": "מתקדם"
             },
             "appearance": {
                 "allow_user_color_scheme_label": "אפשר למשתמשים לבחור ערכת צבעים משלהם",
@@ -158,23 +158,6 @@
                 "email_logo_heading": "לוגו לדואר אלקטרוני",
                 "email_logo_text": "העלה תמונה שתוצג בראש הודעות דואר אלקטרוני. היא נשמרת בפורמט שכל תוכנת דואר אלקטרוני יכולה להציג. אם לא תעלה תמונה, הודעות הדואר האלקטרוני ישתמשו בעותק של הלוגו שלך. אם הודעות הדואר האלקטרוני שלך מציגות את כותרת הפורום במקום הלוגו שלך, העלה את הלוגו שלך שוב.",
                 "enter_hex_message": "הכניסו בבקשה צבע הקסדצימלי.",
-                "favicon_heading": "Favicon",
-                "favicon_text": "העלה תמונה שתשמש כלוגו קיצור הדרך של הפורום.",
-                "logo_heading": "לוגו",
-                "logo_text": "העלה תמונה שתחליף את כותרת הפורום.",
-                "logo_dark_mode_heading": "לוגו למצב כהה",
-                "logo_dark_mode_text": "העלה לוגו חלופי שיוצג כאשר מצב כהה מופעל.",
-                "show_theme_selector_help": "אפשר למשתמשים לעבור בין ערכות הצבעים הזמינות באמצעות פקד בכותרת העליונה.",
-                "show_theme_selector_label": "הצג בורר ערכת נושא",
-                "title": "תצורה",
-                "color_scheme_label": "ערכת צבעים (ברירת מחדל)",
-                "color_schemes": {
-                    "auto_mode_label": "העדפת מערכת או הגדרה של המשתמש",
-                    "dark_hc_mode_label": "=> core.ref.dark_hc_mode_label",
-                    "dark_mode_label": "=> core.ref.dark_mode_label",
-                    "light_hc_mode_label": "=> core.ref.light_hc_mode_label",
-                    "light_mode_label": "=> core.ref.light_mode_label"
-                },
                 "app_icon_background_help": "ממלא את החלקים השקופים של סמל האפליקציה במכשירי אייפון ואייפד, את המרווח סביבו באנדרואיד ואת מסך הפתיחה.",
                 "app_icon_background_label": "רקע סמל האפליקציה",
                 "app_icon_heading": "סמל האפליקציה",
@@ -186,6 +169,12 @@
                 "app_start_page_options": {
                     "home_page": "זהה לדף הבית"
                 },
+                "favicon_heading": "Favicon",
+                "favicon_text": "העלה תמונה שתשמש כלוגו קיצור הדרך של הפורום.",
+                "logo_heading": "לוגו",
+                "logo_text": "העלה תמונה שתחליף את כותרת הפורום.",
+                "logo_dark_mode_heading": "לוגו למצב כהה",
+                "logo_dark_mode_text": "העלה לוגו חלופי שיוצג כאשר מצב כהה מופעל.",
                 "open_as_app_help": "טלפונים פותחים את הפורום ממסך הבית בחלון משלו, ללא סרגל הכלים של הדפדפן, ומציגים מסך פתיחה בזמן הטעינה: סמל האפליקציה על גבי רקע מסך הפתיחה, באופן זהה במכשירי אייפון, אייפד ואנדרואיד. נדרש סמל אפליקציה.",
                 "open_as_app_label": "פתיחה כאפליקציה ממסך הבית",
                 "sections": {
@@ -198,8 +187,19 @@
                         "label": "לוגואים וסמלים"
                     }
                 },
+                "show_theme_selector_help": "אפשר למשתמשים לעבור בין ערכות הצבעים הזמינות באמצעות פקד בכותרת העליונה.",
+                "show_theme_selector_label": "הצג בורר ערכת נושא",
                 "splash_screen_background_help": "ממלא את המסך סביב סמל האפליקציה, באופן זהה במכשירי אייפון, אייפד ואנדרואיד. השאר ריק כדי להשתמש בצבע שמאחורי סמל האפליקציה.",
-                "splash_screen_background_label": "רקע מסך פתיחה"
+                "splash_screen_background_label": "רקע מסך פתיחה",
+                "title": "תצורה",
+                "color_scheme_label": "ערכת צבעים (ברירת מחדל)",
+                "color_schemes": {
+                    "auto_mode_label": "העדפת מערכת או הגדרה של המשתמש",
+                    "dark_hc_mode_label": "=> core.ref.dark_hc_mode_label",
+                    "dark_mode_label": "=> core.ref.dark_mode_label",
+                    "light_hc_mode_label": "=> core.ref.light_hc_mode_label",
+                    "light_mode_label": "=> core.ref.light_mode_label"
+                }
             },
             "basics": {
                 "all_discussions_label": "=> core.ref.all_discussions",
@@ -217,34 +217,11 @@
                 "avatar_driver_text": "בחר מנגנון שישמש לתמונות הפרופיל של המשתמשים כאשר לא זמינה תמונת פרופיל שהמשתמש העלה. כברירת מחדל, לא תוצג תמונת פרופיל כאשר המשתמש לא העלה אחת.",
                 "forum_description_heading": "תיאור הפורום",
                 "forum_description_text": "הכנס משפט קצר או שניים המתארים את הפורום שלך. זה יופיע בתג ה-meta ויוצג במנועי חיפוש.",
+                "forum_short_name_heading": "שם קצר",
+                "forum_short_name_text": "עד 16 תווים, משמש במקומות שבהם כותרת הפורום לא נכנסת: מתחת לסמל הפורום במסך הבית של הטלפון, וכאשר מישהו מוסיף את הפורום כמנוע חיפוש בדפדפן. ללא שם קצר, תיעשה שימוש בכותרת הפורום, כשהיא מקוצרת במילה שלמה אם היא ארוכה מדי.",
                 "forum_title_heading": "כותרת פורום",
                 "home_page_heading": "דף בית",
                 "home_page_text": "בחר את העמוד אותו משתמשים יראו ראשונים כשהם נכנסים לפורום שלך. אם מוכנס ערך מותאם אישית, השתמש בנתיב יחסי לשורש הפרוום.",
-                "show_language_selector_label": "הצג את כפתור החלפת השפה",
-                "slug_driver_options": {
-                    "discussions": {
-                        "default": "מזהה עם slug",
-                        "utf8": "מזהה עם slug ב-UTF-8"
-                    },
-                    "users": {
-                        "default": "שם משתמש",
-                        "id": "מזהה",
-                        "id_with_display_name": "מזהה עם שם תצוגה"
-                    }
-                },
-                "slug_driver_heading": "מיקום(slug) של Driver: {model}",
-                "slug_driver_text": "בחירת driver לשימות במיקום(slug) למודל זה.",
-                "title": "בסיס",
-                "welcome_banner_heading": "קבלת הפנים",
-                "welcome_banner_text": "ערוך את הטקסט שמופיע בחלון קבלת הפנים בדף כל הדיונים. השתמש בו כדי לקבל את פניהם של האורחים לפורום שלך.",
-                "abandoned_extensions_heading": "הרחבות נטושות",
-                "abandoned_extensions_text": "Flarum מתחזקת <a>רשימה קהילתית של הרחבות נטושות</a>. כאשר הרחבה מותקנת מופיעה ברשימה, היא תסומן בלוח הניהול.",
-                "abandoned_extensions_sync_button": "בדוק כעת",
-                "abandoned_extensions_sync_success": "רשימת ההרחבות הנטושות עודכנה. נמצאו {count} הרחבות מותקנות תואמות.",
-                "abandoned_extensions_sync_error": "טעינת רשימת ההרחבות הנטושות נכשלה. אנא נסה שוב מאוחר יותר.",
-                "abandoned_extensions_notify_admins_label": "שלח אימייל למנהלים כאשר מתגלה הרחבה נטושה חדשה במהלך הבדיקה השבועית",
-                "forum_short_name_heading": "שם קצר",
-                "forum_short_name_text": "עד 16 תווים, משמש במקומות שבהם כותרת הפורום לא נכנסת: מתחת לסמל הפורום במסך הבית של הטלפון, וכאשר מישהו מוסיף את הפורום כמנוע חיפוש בדפדפן. ללא שם קצר, תיעשה שימוש בכותרת הפורום, כשהיא מקוצרת במילה שלמה אם היא ארוכה מדי.",
                 "sections": {
                     "extensions": {
                         "description": "עקוב אחר הרחבות שיוצריהן הפסיקו לתחזק אותן.",
@@ -271,8 +248,31 @@
                         "label": "קישורים"
                     }
                 },
+                "show_language_selector_label": "הצג את כפתור החלפת השפה",
                 "show_post_source_label": "הצג כיצד פורסמו תגובות",
-                "show_post_source_text": "מוסיף שורה קטנה \"באמצעות …\" ליד מחבר התגובות שפורסמו דרך ה-API או אפליקציה מחוברת, ומאפשר סינון לפי מקור בחיפוש תגובות."
+                "show_post_source_text": "מוסיף שורה קטנה \"באמצעות …\" ליד מחבר התגובות שפורסמו דרך ה-API או אפליקציה מחוברת, ומאפשר סינון לפי מקור בחיפוש תגובות.",
+                "slug_driver_options": {
+                    "discussions": {
+                        "default": "מזהה עם slug",
+                        "utf8": "מזהה עם slug ב-UTF-8"
+                    },
+                    "users": {
+                        "default": "שם משתמש",
+                        "id": "מזהה",
+                        "id_with_display_name": "מזהה עם שם תצוגה"
+                    }
+                },
+                "slug_driver_heading": "מיקום(slug) של Driver: {model}",
+                "slug_driver_text": "בחירת driver לשימות במיקום(slug) למודל זה.",
+                "title": "בסיס",
+                "welcome_banner_heading": "קבלת הפנים",
+                "welcome_banner_text": "ערוך את הטקסט שמופיע בחלון קבלת הפנים בדף כל הדיונים. השתמש בו כדי לקבל את פניהם של האורחים לפורום שלך.",
+                "abandoned_extensions_heading": "הרחבות נטושות",
+                "abandoned_extensions_text": "Flarum מתחזקת <a>רשימה קהילתית של הרחבות נטושות</a>. כאשר הרחבה מותקנת מופיעה ברשימה, היא תסומן בלוח הניהול.",
+                "abandoned_extensions_sync_button": "בדוק כעת",
+                "abandoned_extensions_sync_success": "רשימת ההרחבות הנטושות עודכנה. נמצאו {count} הרחבות מותקנות תואמות.",
+                "abandoned_extensions_sync_error": "טעינת רשימת ההרחבות הנטושות נכשלה. אנא נסה שוב מאוחר יותר.",
+                "abandoned_extensions_notify_admins_label": "שלח אימייל למנהלים כאשר מתגלה הרחבה נטושה חדשה במהלך הבדיקה השבועית"
             },
             "create_user": {
                 "email_placeholder": "=> core.ref.email",
@@ -387,6 +387,11 @@
                 "detail": "כשמצב <code>debug</code> מופעל, Flarum יבנה מחדש את <code>JavaScript</code> ואת ה<code>CSS</code> לכל בקשה, וזה ככל הנראה יגרום לזליגת מידע אחר כגון, סודות של מסד הנתונים, משתני מערכת ועוד.\nמומלץ בחום לבטל את מצב ה<code>debug</code> בקובץ <code>config.php</code> כשהפורום ציבורי. ראו <link>Flarum docs</link> למידע נוסף.\n",
                 "label": "מצב debug מופעל"
             },
+            "streaming-warning": {
+                "check_again_button": "בדוק שוב",
+                "detail": "שרת זה מעכב תגובות שאמורות להגיע לדפדפן תוך כדי כתיבתן, ושולח אותן רק לאחר שהן מושלמות. התקדמות, כגון ניקוי המטמון, ותגובות שנכתבות עם הגעתן, מוצגות רק בסוף. כבה אגירה (buffering) עבור אתר זה בכל מקום שבו היא מופעלת: output_buffering או zlib.output_compression של PHP, mod_deflate של Apache (או flushpackets=on עבור PHP-FPM מאחורי mod_proxy_fcgi), fastcgi_buffering או proxy_buffering של nginx, או פרוקסי או CDN לפני האתר.",
+                "label": "תגובות מעוכבות"
+            },
             "edit_css": {
                 "customize_text": "התאם אישית את מראה הפורום על ידי הוספת קוד CSS/LESS שיוכל לשנות את <a>עיצוב ברירת המחדל</a>.",
                 "submit_button": "=> core.ref.save_changes",
@@ -403,15 +408,15 @@
                 "delete_confirmation": "אתה בטוח שברצונך למחוק את הקבוצה? המשתמשים שבקבוצה לא יימחקו.",
                 "hide_label": "הסתרה בפורום",
                 "icon_label": "אייקון",
+                "icon_image_label": "=> core.ref.icon_image",
+                "icon_image_animated_webp_text": "=> core.ref.icon_image_animated_webp_text",
+                "icon_image_text": "=> core.ref.icon_image_text",
                 "icon_text": "=> core.ref.icon_text",
                 "name_label": "שם",
                 "plural_placeholder": "רבים (לדוגמא: מנהלים)",
                 "singular_placeholder": "יחיד (לדוגמא: מנהל)",
                 "submit_button": "=> core.ref.save_changes",
-                "title": "יצירת קבוצה",
-                "icon_image_label": "=> core.ref.icon_image",
-                "icon_image_animated_webp_text": "=> core.ref.icon_image_animated_webp_text",
-                "icon_image_text": "=> core.ref.icon_image_text"
+                "title": "יצירת קבוצה"
             },
             "edit_header": {
                 "customize_text": "=> core.ref.custom_header_text",
@@ -420,6 +425,8 @@
             },
             "email": {
                 "addresses_heading": "כתובות",
+                "bounce_handling_heading": "טיפול בהודעות חוזרות (Bounce)",
+                "bounce_handling_text": "כאשר ספק הדואר שלך מדווח שכתובת חזרה לצמיתות או סומנה כספאם, Flarum יכול לסמן את המשתמש המושפע ובאופן אופציונלי להפסיק לשלוח לו אימיילים, ובכך להגן על מוניטין השולח שלך.",
                 "description": "הגדרת driver, הגדרות וכתובות בפורומים שיישלחו מיילים.",
                 "driver_heading": "בחירת Driver",
                 "driver_label": "Driver",
@@ -439,6 +446,8 @@
                 "mail_mailgun_domain_label": "דומיין",
                 "mail_mailgun_region_label": "איזור",
                 "mail_mailgun_secret_label": "מפתח סודי",
+                "mail_mailgun_webhook_signing_key_label": "מפתח חתימת Webhook",
+                "mail_mailgun_webhook_signing_key_help": "מפתח חתימת ה-HTTP webhook של Mailgun, המשמש לאימות webhooks נכנסים של החזרות/תלונות. נמצא בלוח הבקרה של Mailgun תחת Settings → Webhooks. נדרש לטיפול בהודעות חוזרות.",
                 "mail_password_label": "=> core.ref.password",
                 "mail_port_label": "פורט",
                 "mail_postmark_message_stream_label": "זרם הודעות (Message stream)",
@@ -447,21 +456,10 @@
                 "mail_smtp_verify_peer_help": "אמת את תעודת ה-SSL של השרת בעת שימוש בהצפנת TLS או SSL. השבת רק אם שרת הדואר שלך משתמש בתעודה בחתימה עצמית.",
                 "mail_username_label": "=> core.ref.username",
                 "mailgun_heading": "הגדרות Mailgun",
+                "mailgun_description": "שלח אימייל דרך ה-HTTP API של Mailgun. הזן את הדומיין והמפתח הסודי מחשבון ה-Mailgun שלך, ובחר את האזור התואם לדומיין שלך.",
                 "postmark_heading": "הגדרות Postmark",
                 "postmark_description": "שלח אימייל דרך ה-HTTP API של Postmark. ניתן לציין באופן אופציונלי זרם הודעות כדי להשתמש בזרם שאינו ברירת המחדל.",
                 "not_sending_message": "Flarum לא שולח מיילים. ייתכן שהסיבה לכך היא driver שנבחר, או משגיאות בתצורתו.",
-                "send_test_mail_button": "שליחה",
-                "send_test_mail_heading": "שליחת מייל בדיקה",
-                "send_test_mail_success": "מייל בדיקה נשלח בהצלחה!",
-                "send_test_mail_text": "זה ישלח מייל בשימוש ההגדרות למעלה, {email}.",
-                "smtp_heading": "הגדרות SMTP",
-                "smtp_description": "הגדר את הגדרות החיבור ל-SMTP. הגדרות נפוצות: יציאה 587 עם TLS, או יציאה 465 עם SSL.",
-                "title": "=> core.ref.email",
-                "bounce_handling_heading": "טיפול בהודעות חוזרות (Bounce)",
-                "bounce_handling_text": "כאשר ספק הדואר שלך מדווח שכתובת חזרה לצמיתות או סומנה כספאם, Flarum יכול לסמן את המשתמש המושפע ובאופן אופציונלי להפסיק לשלוח לו אימיילים, ובכך להגן על מוניטין השולח שלך.",
-                "mail_mailgun_webhook_signing_key_label": "מפתח חתימת Webhook",
-                "mail_mailgun_webhook_signing_key_help": "מפתח חתימת ה-HTTP webhook של Mailgun, המשמש לאימות webhooks נכנסים של החזרות/תלונות. נמצא בלוח הבקרה של Mailgun תחת Settings → Webhooks. נדרש לטיפול בהודעות חוזרות.",
-                "mailgun_description": "שלח אימייל דרך ה-HTTP API של Mailgun. הזן את הדומיין והמפתח הסודי מחשבון ה-Mailgun שלך, ובחר את האזור התואם לדומיין שלך.",
                 "sections": {
                     "sending": {
                         "description": "ממי נשלחים האימיילים של הפורום שלך, וכיצד הם נשלחים.",
@@ -472,14 +470,35 @@
                 "register_webhook_success": "ה-Webhook נרשם אצל ספק הדואר שלך.",
                 "unregister_webhook_button": "הסר webhook מהספק",
                 "unregister_webhook_success": "ה-Webhook הוסר מספק הדואר שלך.",
+                "send_test_mail_button": "שליחה",
+                "send_test_mail_heading": "שליחת מייל בדיקה",
+                "send_test_mail_success": "מייל בדיקה נשלח בהצלחה!",
+                "send_test_mail_text": "זה ישלח מייל בשימוש ההגדרות למעלה, {email}.",
+                "smtp_heading": "הגדרות SMTP",
+                "smtp_description": "הגדר את הגדרות החיבור ל-SMTP. הגדרות נפוצות: יציאה 587 עם TLS, או יציאה 465 עם SSL.",
                 "suppress_bounced_label": "הפסק לשלוח אימיילים לכתובות חוזרות",
                 "suppress_bounced_help": "כאשר מופעל, משתמשים שכתובתם חזרה או שהגישו תלונת ספאם ידולגו בעת שליחת אימיילים של התראות, עד שיעדכנו ויאמתו את כתובתם.",
+                "title": "=> core.ref.email",
                 "webhook_password_label": "סיסמת Webhook",
                 "webhook_url_label": "כתובת URL של Webhook",
                 "webhook_url_help": "הוסף כתובת URL זו כ-webhook בלוח הבקרה של ספק הדואר שלך, עם אירועי החזרה ותלונת ספאם מופעלים.",
                 "webhook_url_provision_help": "לחיצה על \"רשום webhook אצל הספק\" מוסיפה כתובת URL זו לספק הדואר שלך באופן אוטומטי.",
                 "webhook_username_label": "שם משתמש של Webhook",
                 "webhook_username_help": "בחר שם משתמש ללא נקודתיים וסיסמה חזקה. אלה נדרשים על ידי מנהלים המאמתים webhooks עם שם משתמש וסיסמה, ועבור פורומים מאחורי אימות HTTP בסיסי. פרטי הגישה כלולים בכתובת ה-URL של ה-webhook. לאחר שינויים, רשום שוב את ה-webhook או עדכן את כתובת ה-URL שלו בלוח הבקרה של הספק."
+            },
+            "email_bounces": {
+                "title": "החזרות אימייל (Bounces)",
+                "about": "אירועי החזרה ותלונות ספאם שדווחו על ידי ספק הדואר שלך, נספרים בכל תקופה. כולל אירועים עבור משתמשים שתיקנו מאז את כתובתם.",
+                "refresh": "רענן",
+                "load_error": "לא ניתן היה לטעון את סטטיסטיקות ההחזרות. אנא נסה שוב מאוחר יותר.",
+                "period_hour": "בשעה האחרונה",
+                "period_week": "בשבוע האחרון",
+                "period_month": "בחודש האחרון",
+                "period_total": "כל הזמן",
+                "affected": "{count, plural, =0 {אין כתובות מושפעות כעת} one {כתובת # מושפעת כעת} other {# כתובות מושפעות כעת}}",
+                "recovered": "{count, plural, =0 {אף אחת לא התאוששה} one {# התאוששה} other {# התאוששו}}",
+                "not_configured": "הטיפול בהודעות חוזרות אינו מוגדר במלואו, ולכן לא יתקבלו החזרות. <a>בדוק את הגדרות האימייל שלך.</a>",
+                "view_affected": "צפה במשתמשים מושפעים"
             },
             "extension": {
                 "abandoned_no_replacement": "הרחבה זו אינה מתוחזקת עוד על ידי יוצרה וייתכן שלא תקבל עדכונים.",
@@ -491,6 +510,7 @@
                 "disabled": "מבוטל",
                 "enable_to_see": "הפעלת ההרחבה לצפיה בשינויי ההגדרות.",
                 "enabled": "מופעל",
+                "general_tab": "כללי",
                 "info_links": {
                     "discuss": "דיון",
                     "documentation": "תיעוד",
@@ -501,6 +521,7 @@
                 },
                 "no_permissions": "אין הרשאות להרחבה זו.",
                 "no_settings": "אין הגדרות להרחבה זו.",
+                "no_settings_or_permissions": "להרחבה זו אין הגדרות או הרשאות.",
                 "open_modal": "פתיחת הגדרות",
                 "permissions_title": "הרשאות",
                 "purge_button": "טיהור",
@@ -519,8 +540,6 @@
                     "title_extension": "אפס הגדרות {extensionTitle}"
                 },
                 "safe_mode_warning": "מצב בטוח מופעל כעת. הרחבות אינן נטענות ולכן הגדרותיהן אינן נגישות.",
-                "general_tab": "כללי",
-                "no_settings_or_permissions": "להרחבה זו אין הגדרות או הרשאות.",
                 "unsaved_changes": "שינויים שלא נשמרו"
             },
             "header": {
@@ -591,6 +610,7 @@
                 "participate_heading": "השתתפות",
                 "post_without_throttle_label": "מספר תגובות ברצף ללא המתנה",
                 "read_heading": "קריאה",
+                "remove_scope_button": "=> core.ref.remove",
                 "remove_scope_label": "הסר היקף של {scope}",
                 "remove_scope_confirmation": "האם אתה בטוח שברצונך להסיר את ההיקף {scope}?",
                 "rename_discussions_label": "שינוי כותרת דיון",
@@ -602,8 +622,7 @@
                 "view_forum_label": "צפיה בפורום (דיונים ומשתמשים)",
                 "view_hidden_groups_label": "צפיה בקבוצת תגים מוסתרים",
                 "view_last_seen_at_label": "תמיד להציג פעם אחרונה שמשתמש נראה",
-                "view_post_ips_label": "צפייה בכתובות IP",
-                "remove_scope_button": "=> core.ref.remove"
+                "view_post_ips_label": "צפייה בכתובות IP"
             },
             "permissions_controls": {
                 "allow_indefinitely_button": "ללא הגבלת זמן",
@@ -628,13 +647,14 @@
             },
             "upload_image": {
                 "remove_button": "=> core.ref.remove",
-                "upload_button": "בחר תמונה...",
                 "set_by_extension_text": "נקבע על ידי {extension}, ולכן לא ניתן לשנות זאת כאן.",
-                "set_in_code_text": "נקבע בקוד הפורום, ולכן לא ניתן לשנות זאת כאן."
+                "set_in_code_text": "נקבע בקוד הפורום, ולכן לא ניתן לשנות זאת כאן.",
+                "upload_button": "בחר תמונה..."
             },
             "users": {
                 "create_user_button": "משתמש חדש",
                 "description": "רשימת כל המשתמשים בפורום.",
+                "filters_label": "סנן לפי:",
                 "grid": {
                     "columns": {
                         "display_name": {
@@ -644,6 +664,10 @@
                             "title": "=> core.ref.email",
                             "visibility_hide": "הסתרת כתובת מייל",
                             "visibility_show": "הצגת כתובת מייל"
+                        },
+                        "email_bounced": {
+                            "title": "מסירת אימייל",
+                            "bounced": "המסירה נכשלה"
                         },
                         "group_badges": {
                             "no_badges": "ללא",
@@ -665,37 +689,13 @@
                         "username": {
                             "profile_link_tooltip": "ביקור בפרופיל של {username}",
                             "title": "=> core.ref.username"
-                        },
-                        "email_bounced": {
-                            "title": "מסירת אימייל",
-                            "bounced": "המסירה נכשלה"
                         }
                     },
                     "invalid_column_content": "לא תקין"
                 },
                 "search_placeholder": "=> core.ref.search_users",
                 "title": "=> core.ref.users",
-                "total_users": "סך הכל משתמשים: {count}",
-                "filters_label": "סנן לפי:"
-            },
-            "streaming-warning": {
-                "check_again_button": "בדוק שוב",
-                "detail": "שרת זה מעכב תגובות שאמורות להגיע לדפדפן תוך כדי כתיבתן, ושולח אותן רק לאחר שהן מושלמות. התקדמות, כגון ניקוי המטמון, ותגובות שנכתבות עם הגעתן, מוצגות רק בסוף. כבה אגירה (buffering) עבור אתר זה בכל מקום שבו היא מופעלת: output_buffering או zlib.output_compression של PHP, mod_deflate של Apache (או flushpackets=on עבור PHP-FPM מאחורי mod_proxy_fcgi), fastcgi_buffering או proxy_buffering של nginx, או פרוקסי או CDN לפני האתר.",
-                "label": "תגובות מעוכבות"
-            },
-            "email_bounces": {
-                "title": "החזרות אימייל (Bounces)",
-                "about": "אירועי החזרה ותלונות ספאם שדווחו על ידי ספק הדואר שלך, נספרים בכל תקופה. כולל אירועים עבור משתמשים שתיקנו מאז את כתובתם.",
-                "refresh": "רענן",
-                "load_error": "לא ניתן היה לטעון את סטטיסטיקות ההחזרות. אנא נסה שוב מאוחר יותר.",
-                "period_hour": "בשעה האחרונה",
-                "period_week": "בשבוע האחרון",
-                "period_month": "בחודש האחרון",
-                "period_total": "כל הזמן",
-                "affected": "{count, plural, =0 {אין כתובות מושפעות כעת} one {כתובת # מושפעת כעת} other {# כתובות מושפעות כעת}}",
-                "recovered": "{count, plural, =0 {אף אחת לא התאוששה} one {# התאוששה} other {# התאוששו}}",
-                "not_configured": "הטיפול בהודעות חוזרות אינו מוגדר במלואו, ולכן לא יתקבלו החזרות. <a>בדוק את הגדרות האימייל שלך.</a>",
-                "view_affected": "צפה במשתמשים מושפעים"
+                "total_users": "סך הכל משתמשים: {count}"
             }
         },
         "forum": {
@@ -714,12 +714,12 @@
             },
             "composer": {
                 "close_tooltip": "סגור",
+                "discard_button": "מחק טיוטה",
                 "exit_full_screen_tooltip": "צא ממסך מלא",
                 "full_screen_tooltip": "מסך מלא",
+                "keep_writing_button": "המשך לכתוב",
                 "minimize_tooltip": "מזער",
                 "preview_tooltip": "צפיה מקדימה",
-                "discard_button": "מחק טיוטה",
-                "keep_writing_button": "המשך לכתוב",
                 "restore_tooltip": "שחזר"
             },
             "composer_discussion": {
@@ -790,16 +790,16 @@
             "index": {
                 "all_discussions_link": "=> core.ref.all_discussions",
                 "cannot_start_discussion_button": "לא ניתן ליצור דיון",
+                "mark_all_as_read_button": "=> core.ref.mark_all_as_read",
                 "mark_all_as_read_confirmation": "בטוח שברצונך לסמן את כל הדיונים כנקראו?",
                 "mark_all_as_read_tooltip": "=> core.ref.mark_all_as_read",
+                "mark_filtered_as_read_button": "סמן כנקרא",
+                "mark_filtered_as_read_confirmation": "האם אתה בטוח שברצונך לסמן את הדיונים התואמים למסננים הנוכחיים כנקראו?",
                 "meta_title_text": "=> core.ref.all_discussions",
                 "refresh_tooltip": "=> core.ref.refresh",
                 "start_discussion_button": "=> core.ref.start_a_discussion",
                 "skip_to_main_content": "דלג לתוכן הראשי",
-                "toggle_sidenav_dropdown_accessible_label": "פתיחת תפריט ניווט",
-                "mark_all_as_read_button": "=> core.ref.mark_all_as_read",
-                "mark_filtered_as_read_button": "סמן כנקרא",
-                "mark_filtered_as_read_confirmation": "האם אתה בטוח שברצונך לסמן את הדיונים התואמים למסננים הנוכחיים כנקראו?"
+                "toggle_sidenav_dropdown_accessible_label": "פתיחת תפריט ניווט"
             },
             "index_sort": {
                 "az_button": "=> core.ref.title_az",
@@ -823,6 +823,7 @@
                 "username_or_email_placeholder": "=> core.ref.username_or_email_placeholder"
             },
             "notifications": {
+                "delete_all_button": "מחק הכול",
                 "delete_all_confirm": "האם אתה בטוח שברצונך למחוק את כל ההתראות? פעולה זו אינה הפיכה",
                 "delete_all_tooltip": "הסרת כל ההתראות",
                 "discussion_renamed_text": "{username} שינה את הכותרת",
@@ -831,8 +832,7 @@
                 "mark_as_read_tooltip": "סימון כנקרא",
                 "title": "=> core.ref.notifications",
                 "toggle_dropdown_accessible_label": "צפיה בהתראות",
-                "tooltip": "=> core.ref.notifications",
-                "delete_all_button": "מחק הכול"
+                "tooltip": "=> core.ref.notifications"
             },
             "post": {
                 "edited_text": "נערך",
@@ -977,6 +977,10 @@
                 "edit_button": "=> core.ref.edit",
                 "toggle_dropdown_accessible_label": "פתיחת תפריט פעולות משתמש"
             },
+            "user_email_bounced": {
+                "alert_message": "האימייל אל {email} חזר או דווח כספאם. אנא בדוק את כתובת האימייל שלך או פנה למנהל.",
+                "update_button": "עדכן אימייל"
+            },
             "user_email_confirmation": {
                 "alert_message": "=> core.ref.confirmation_email_sent",
                 "resend_button": "שלח מחדש את מייל האישור",
@@ -984,10 +988,6 @@
             },
             "welcome_hero": {
                 "hide": "הסתרת הודעה ברוכים הבאים"
-            },
-            "user_email_bounced": {
-                "alert_message": "האימייל אל {email} חזר או דווח כספאם. אנא בדוק את כתובת האימייל שלך או פנה למנהל.",
-                "update_button": "עדכן אימייל"
             }
         },
         "lib": {
@@ -1003,6 +1003,10 @@
             "badge": {
                 "hidden_tooltip": "מוסתר"
             },
+            "confirm_modal": {
+                "cancel_button": "ביטול",
+                "confirm_button": "אישור"
+            },
             "dropdown": {
                 "toggle_dropdown_accessible_label": "פתיחת תפריט"
             },
@@ -1010,6 +1014,7 @@
                 "label": "{label}:"
             },
             "edit_user": {
+                "clear_email_bounce_label": "נקה סימון החזרת אימייל או תלונת ספאם",
                 "activate_button": "משתמש פעיל",
                 "email_heading": "=> core.ref.email",
                 "email_label": "=> core.ref.email",
@@ -1021,8 +1026,7 @@
                 "title": "=> core.ref.edit_user",
                 "username_heading": "=> core.ref.username",
                 "username_label": "=> core.ref.username",
-                "nothing_available": "אין באפשרותך לערוך משתמש זה.",
-                "clear_email_bounce_label": "נקה סימון החזרת אימייל או תלונת ספאם"
+                "nothing_available": "אין באפשרותך לערוך משתמש זה."
             },
             "error": {
                 "circular_dependencies_message": "תלויות חוזרות התגלו: {extensions}. מבטל. אנא בטלו את אחד התוספים ונסו שנית.",
@@ -1074,6 +1078,9 @@
                     }
                 },
                 "users": {
+                    "bounced": {
+                        "key": "חזר"
+                    },
                     "email": {
                         "key": "אימייל",
                         "hint": "example@machine.local"
@@ -1081,14 +1088,42 @@
                     "group": {
                         "key": "קבוצה",
                         "hint": "שמות קבוצות ביחיד או ברבים"
-                    },
-                    "bounced": {
-                        "key": "חזר"
                     }
                 }
             },
             "group_selector": {
                 "placeholder": "בחר קבוצה"
+            },
+            "icon_image_input": {
+                "remove_button": "הסר",
+                "replace_button": "החלף תמונה",
+                "upload_button": "העלה תמונה"
+            },
+            "icon_picker": {
+                "count_text": "{count, plural, one {סמל #} other {# סמלים}}",
+                "families": {
+                    "brands": "מותגים",
+                    "classic": "קלאסי",
+                    "duotone": "Duotone",
+                    "sharp": "חד (Sharp)",
+                    "sharp_duotone": "Sharp Duotone"
+                },
+                "family_label": "משפחת סמלים",
+                "forced_style_text": "כל סמל בפורום זה מוצג בסגנון שהוגדר בדף המתקדם, כך שהסגנון שתבחר כאן לא יוצג כל עוד הגדרה זו פעילה.",
+                "label": "בחר סמל",
+                "more_text": "מציג {shown} מתוך {count}. חפש כדי לצמצם.",
+                "no_results_text": "אין סמלים תואמים.",
+                "open_button": "בחר סמל",
+                "remove_button": "הסר סמל",
+                "search_placeholder": "חפש סמלים, או הקלד מחלקה",
+                "unreadable_text": "לא ניתן להציג כאן רשימת סמלים, מכיוון שסגנונות הפורום מוגשים מאתר אחר שאינו מאפשר זאת. הקלד במקום זאת מחלקה של סמל, כגון {example}.",
+                "use_button": "השתמש ב-{value}",
+                "weights": {
+                    "light": "דק (Light)",
+                    "regular": "רגיל (Regular)",
+                    "solid": "מלא (Solid)",
+                    "thin": "דקיק (Thin)"
+                }
             },
             "input": {
                 "clear_button": "נקה קלט"
@@ -1186,41 +1221,6 @@
                 "humanTimeLong": "ll",
                 "scrubber": "MMMM YYYY",
                 "userListJoinDate": "LLL"
-            },
-            "confirm_modal": {
-                "cancel_button": "ביטול",
-                "confirm_button": "אישור"
-            },
-            "icon_image_input": {
-                "remove_button": "הסר",
-                "replace_button": "החלף תמונה",
-                "upload_button": "העלה תמונה"
-            },
-            "icon_picker": {
-                "count_text": "{count, plural, one {סמל #} other {# סמלים}}",
-                "families": {
-                    "brands": "מותגים",
-                    "classic": "קלאסי",
-                    "duotone": "Duotone",
-                    "sharp": "חד (Sharp)",
-                    "sharp_duotone": "Sharp Duotone"
-                },
-                "family_label": "משפחת סמלים",
-                "forced_style_text": "כל סמל בפורום זה מוצג בסגנון שהוגדר בדף המתקדם, כך שהסגנון שתבחר כאן לא יוצג כל עוד הגדרה זו פעילה.",
-                "label": "בחר סמל",
-                "more_text": "מציג {shown} מתוך {count}. חפש כדי לצמצם.",
-                "no_results_text": "אין סמלים תואמים.",
-                "open_button": "בחר סמל",
-                "remove_button": "הסר סמל",
-                "search_placeholder": "חפש סמלים, או הקלד מחלקה",
-                "unreadable_text": "לא ניתן להציג כאן רשימת סמלים, מכיוון שסגנונות הפורום מוגשים מאתר אחר שאינו מאפשר זאת. הקלד במקום זאת מחלקה של סמל, כגון {example}.",
-                "use_button": "השתמש ב-{value}",
-                "weights": {
-                    "light": "דק (Light)",
-                    "regular": "רגיל (Regular)",
-                    "solid": "מלא (Solid)",
-                    "thin": "דקיק (Thin)"
-                }
             }
         },
         "views": {
@@ -1263,9 +1263,6 @@
                 "method_not_allowed": "דף זה אינו תומך בשיטת בקשה זו.",
                 "not_authenticated": "אין באפשרותך להגיע לעמוד הזה. נסו שנית לאחר ההתחברות.",
                 "not_found": "עמוד שביקשת אינו קיים.",
-                "not_found_return_link": "חזרה ל{forum}",
-                "permission_denied": "אין באפשרותך להגיע לעמוד הזה.",
-                "unknown": "התרחשה שגיאה בטעינת העמוד.",
                 "not_found_actions_label": "לאן להמשיך מכאן",
                 "not_found_description": "לא מצאנו את הדף הזה. ייתכן שהוא הועבר, או שעליך להתחבר כדי לצפות בו. הנה כמה דרכים לחזור.",
                 "not_found_discussions_link": "עיין בכל הדיונים",
@@ -1273,7 +1270,10 @@
                 "not_found_search_button": "חיפוש",
                 "not_found_search_label": "חפש בפורום",
                 "not_found_search_placeholder": "חפש דיונים",
-                "not_found_title": "הדף לא נמצא"
+                "not_found_title": "הדף לא נמצא",
+                "not_found_return_link": "חזרה ל{forum}",
+                "permission_denied": "אין באפשרותך להגיע לעמוד הזה.",
+                "unknown": "התרחשה שגיאה בטעינת העמוד."
             },
             "index": {
                 "all_discussions_heading": "=> core.ref.all_discussions",
@@ -1297,6 +1297,10 @@
                 "title": "=> core.ref.log_in",
                 "too_many_attempts_message": "=> core.ref.too_many_login_attempts_message"
             },
+            "offline": {
+                "text": "לא ניתן להתחבר אל {forum}. בדוק את החיבור שלך: הדף ייטען מחדש ברגע שהחיבור יחזור.",
+                "title": "אין חיבור"
+            },
             "reset_password": {
                 "confirm_password_label": "אימות סיסמה חדשה",
                 "new_password_label": "סיסמה חדשה",
@@ -1312,24 +1316,20 @@
                 "success_message": "ביטלת בהצלחה את ההרשמה להתראות \"{type}\" מאת {forumTitle}. אם ברצונך לקבל אותן שוב, אנא [עדכן את ההגדרות שלך]({settingsLink}).",
                 "invalid_message": "קישור ביטול הרשמה זה אינו תקין או שכבר נעשה בו שימוש. לכל שינוי בהתראות האימייל שלך מ-{forumTitle}, אנא [בדוק את ההגדרות שלך]({settingsLink})."
             },
-            "offline": {
-                "text": "לא ניתן להתחבר אל {forum}. בדוק את החיבור שלך: הדף ייטען מחדש ברגע שהחיבור יחזור.",
-                "title": "אין חיבור"
-            },
             "unsubscribe_email_error": {
                 "title": ""
             }
         },
         "api": {
+            "app_icon_too_small_message": "סמל האפליקציה חייב להיות ברוחב או בגובה של לפחות {size} פיקסלים, כדי שיישאר חד במסכי הבית.",
+            "image_set_by_code_message": "תמונה זו נקבעה בקוד הפורום, ולכן לא ניתן לשנותה כאן.",
+            "image_set_by_theme_message": "תמונה זו נקבעה על ידי ההרחבה {extension}, ולכן לא ניתן לשנותה כאן.",
             "invalid_username_message": "שם המשתמש יכול להכיל רק אותיות, ספרות ומקפים. עם אות אחת לפחות.",
             "invalid_filter_type": {
                 "must_be_numeric_message": "הסנן {filter} חייב להיות מספרי.",
                 "must_not_be_array_message": "הסנן {filter} צריך להיות לא מערכי(array).",
                 "must_not_be_multidimensional_array_message": "הסנן {filter} חייב להיות לא תלת-מערכי (multidimensional array)."
-            },
-            "app_icon_too_small_message": "סמל האפליקציה חייב להיות ברוחב או בגובה של לפחות {size} פיקסלים, כדי שיישאר חד במסכי הבית.",
-            "image_set_by_code_message": "תמונה זו נקבעה בקוד הפורום, ולכן לא ניתן לשנותה כאן.",
-            "image_set_by_theme_message": "תמונה זו נקבעה על ידי ההרחבה {extension}, ולכן לא ניתן לשנותה כאן."
+            }
         },
         "email": {
             "greeting": "היי {displayName},",
@@ -1344,12 +1344,12 @@
                 "footer": {
                     "main_text": "אימייל זה נשלח אל {email} מכיוון שהתראות אימייל עבור \"{type}\" מופעלות עבור חשבונך ב-[{forumTitle}]({forumUrl}).",
                     "main_text_plain": "אימייל זה נשלח אל {email} מכיוון שהתראות אימייל עבור \"{type}\" מופעלות עבור חשבונך ב-{forumTitle}.",
+                    "main_text_generic": "אימייל זה נשלח אל {email} מכיוון שהתראות אימייל מופעלות עבור חשבונך ב-[{forumTitle}]({forumUrl}).",
+                    "main_text_generic_plain": "אימייל זה נשלח אל {email} מכיוון שהתראות אימייל מופעלות עבור חשבונך ב-{forumTitle}.",
                     "unsubscribe_text": "אם ברצונך להפסיק לקבל סוג זה של התראות, [בטל הרשמה כאן]({unsubscribeLink}).",
                     "unsubscribe_text_plain": "אם ברצונך להפסיק לקבל סוג זה של התראות, בטל הרשמה כאן: {unsubscribeLink}",
                     "settings_text": "נהל את הגדרות ההתראות שלך [כאן]({settingsLink}).",
-                    "settings_text_plain": "נהל את הגדרות ההתראות שלך כאן: {settingsLink}",
-                    "main_text_generic": "אימייל זה נשלח אל {email} מכיוון שהתראות אימייל מופעלות עבור חשבונך ב-[{forumTitle}]({forumUrl}).",
-                    "main_text_generic_plain": "אימייל זה נשלח אל {email} מכיוון שהתראות אימייל מופעלות עבור חשבונך ב-{forumTitle}."
+                    "settings_text_plain": "נהל את הגדרות ההתראות שלך כאן: {settingsLink}"
                 }
             },
             "activate_account": {
@@ -1400,6 +1400,9 @@
             "generic_confirmation_message": "האם ברצונך להמשיך? הפעולה הזו לא ניתנת לשיחזור.",
             "icon": "אייקון",
             "icon_text": "כתבו כל שם של אייקון <a>FontAwesome</a> , <em>כולל</em> ההקדמה <code>fas fa-</code> .",
+            "icon_image": "תמונת סמל",
+            "icon_image_text": "תמונה שתוצג במקום הסמל. הסמל עדיין ישמש במקומות שבהם לא ניתן להציג תמונה. PNG, JPEG, GIF, WebP או BMP; תמונות מונפשות שומרות על הפריים הראשון שלהן.",
+            "icon_image_animated_webp_text": "WebP מונפש דורש את מנהל התמונות Imagick.",
             "invalid_login_message": "פרטי ההתחברות שלך שגויים.",
             "light_hc_mode_label": "מצב בהיר בניגודיות גבוהה",
             "light_mode_label": "מצב בהיר",
@@ -1443,10 +1446,7 @@
             "users": "משתמשים",
             "view": "צפיה",
             "write_a_reply": "כתיבת תגובה...",
-            "you": "את/ה",
-            "icon_image": "תמונת סמל",
-            "icon_image_text": "תמונה שתוצג במקום הסמל. הסמל עדיין ישמש במקומות שבהם לא ניתן להציג תמונה. PNG, JPEG, GIF, WebP או BMP; תמונות מונפשות שומרות על הפריים הראשון שלהן.",
-            "icon_image_animated_webp_text": "WebP מונפש דורש את מנהל התמונות Imagick."
+            "you": "את/ה"
         },
         "group": {
             "admin": "מנהל",

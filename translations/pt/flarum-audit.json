@@ -65,6 +65,7 @@
                     "tag": "Etiqueta #{id}",
                     "user": "Utilizador #{id}"
                 },
+                "unknownPostUser": "",
                 "genericResource": {
                     "comment": "Comentário",
                     "post": "Publicação"
@@ -80,9 +81,9 @@
                     "session": "Sessão web",
                     "api_key": "Chave de API",
                     "access_token": "Token de acesso",
+                    "mcp": "",
                     "cli": "Linha de comandos",
-                    "unknown": "Cliente desconhecido",
-                    "mcp": ""
+                    "unknown": "Cliente desconhecido"
                 },
                 "controls": {
                     "title": "Controlos",
@@ -137,27 +138,26 @@
                     "avatar_removed": "Removeu o avatar de {username}",
                     "created": "Criou a conta de {username}",
                     "deleted": "Eliminou {username}",
+                    "email_bounced": "",
+                    "email_bounced_unmatched": "",
                     "email_changed": "Alterou o e-mail de {username} de {old_email} para {new_email}",
                     "email_change_requested": "Solicitou a alteração do e-mail de {username} para {new_email}",
+                    "email_complained": "",
+                    "email_complained_unmatched": "",
                     "groups_changed": "Alterou os grupos de {username} de {old_groups} para {new_groups}",
                     "logged_in": "Iniciou sessão na conta de {username}",
                     "logged_in_with_provider": "Iniciou sessão na conta de {username} utilizando {provider}",
                     "logged_out": "Terminou sessão na conta de {username}",
+                    "logged_out_everywhere": "",
+                    "login_failed": "",
+                    "login_failed_unmatched": "",
                     "password_changed": "Alterou a palavra-passe de {username}",
                     "password_change_requested": "Solicitou a alteração da palavra-passe de {username}",
                     "password_reset_attempted": "Solicitou a redefinição da palavra-passe de {username}",
                     "password_reset_attempted_unmatched": "Solicitou a redefinição da palavra-passe de {email} (nenhuma conta correspondente)",
                     "provider_connected": "Associou o fornecedor {provider} à conta de {username}",
-                    "username_changed": "Alterou o nome de utilizador de {username} de {old_username} para {new_username}",
-                    "email_bounced": "",
-                    "email_bounced_unmatched": "",
-                    "email_complained": "",
-                    "email_complained_unmatched": "",
-                    "logged_out_everywhere": "",
-                    "login_failed": "",
-                    "login_failed_unmatched": ""
-                },
-                "unknownPostUser": ""
+                    "username_changed": "Alterou o nome de utilizador de {username} de {old_username} para {new_username}"
+                }
             }
         }
     }

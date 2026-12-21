@@ -2,9 +2,11 @@
     "fof-username-request": {
         "admin": {
             "permissions": {
+                "clear_history": "",
                 "moderate_requests": "Benutzernamen/Spitznamen Änderungen bewilligen",
                 "request_nickname": "Änderung des Spitznamens anfordern",
-                "request_username": "Änderung des Benutzernamens anfordern"
+                "request_username": "Änderung des Benutzernamens anfordern",
+                "view_history": ""
             }
         },
         "forum": {
@@ -36,7 +38,8 @@
                     "delete_button": "Anfrage löschen",
                     "confirmation_message": "Deine Anfrage zur Änderung deines Spitznamens wurde eingereicht und wartet auf Genehmigung.",
                     "dismiss_button": "=> core.ref.okay",
-                    "deleted": "Spitznamenanfrage gelöscht."
+                    "deleted": "Spitznamenanfrage gelöscht.",
+                    "unchanged_message": ""
                 }
             },
             "username_modals": {
@@ -67,7 +70,8 @@
                     "delete_button": "Anfrage löschen",
                     "confirmation_message": "Deine Anfrage zur Änderung deines Benutzernamens wurde übermittelt und wartet auf Genehmigung.",
                     "dismiss_button": "=> core.ref.okay",
-                    "deleted": "Benutzernamenanfrage gelöscht."
+                    "deleted": "Benutzernamenanfrage gelöscht.",
+                    "unchanged_message": ""
                 }
             },
             "pending_requests": {
@@ -85,7 +89,9 @@
                 "username_request_button": "Benutzernamen ändern"
             },
             "user": {
-                "name_history_link": "Alte Namen"
+                "name_history_link": "Alte Namen",
+                "clear_history_button": "",
+                "clear_history_confirmation": ""
             }
         },
         "ref": {
@@ -117,6 +123,7 @@
                     "nickname_request_rejected": "Hat die Änderung des Spitznamens von {username} abgelehnt",
                     "username_requested": "Hat neuen Benutzernamen {new_username} für Benutzer {username} beantragt",
                     "username_request_approved": "Hat die Änderung des Benutzernamens für {username} von {old_username} zu {new_username} genehmigt",
+                    "username_history_cleared": "",
                     "username_request_rejected": "Hat die Änderung des Benutzernamens für {username} abgelehnt"
                 }
             }

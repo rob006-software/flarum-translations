@@ -42,6 +42,20 @@
                 "process_export_for_others": "Pyydä ja vastaanota data vientejä muilta käyttäjiltä",
                 "see_anonymized_user_badges": "Näe anonymisoitu käyttäjä merkit"
             },
+            "sections": {
+                "anonymization": {
+                    "description": "",
+                    "label": ""
+                },
+                "erasure": {
+                    "description": "",
+                    "label": ""
+                },
+                "overview": {
+                    "description": "",
+                    "label": ""
+                }
+            },
             "settings": {
                 "allow_anonymization": "Salli tyhjennyspyyntöjen anonymisointi",
                 "allow_anonymization_help": "Oletusvaihtoehto, ja suositeltava useimmille yhteisöille. Tässä tilassa viestit/kommentit säilytetään mahdollisimman paljon GDPR:n sallimissa rajoissa, mutta kaikki käyttäjän tunnistettavat tiedot poistetaan.",
@@ -69,20 +83,6 @@
                         }
                     }
                 }
-            },
-            "sections": {
-                "anonymization": {
-                    "description": "",
-                    "label": ""
-                },
-                "erasure": {
-                    "description": "",
-                    "label": ""
-                },
-                "overview": {
-                    "description": "",
-                    "label": ""
-                }
             }
         },
         "lib": {
@@ -93,6 +93,11 @@
                 },
                 "discussions": {
                     "export_description": "Vie kaikki käyttäjän aloittamat keskustelut. Tieto rajattu otsikkoon ja luontipäivään."
+                },
+                "emailbounceevents": {
+                    "anonymize_description": "",
+                    "delete_description": "",
+                    "export_description": ""
                 },
                 "forum": {
                     "export_description": "Vie foorumin otsikon, osoitteen, käyttäjätunnuksen ja nykyisen päivämäärän."
@@ -112,11 +117,6 @@
                     "anonymize_description": "Asettaa kaikki sarakkeet käyttäjätaulussa null arvoksi. Ei null arvoiset sarakkeet asetetaan oletusarvoihinsa tai erityisarvoihinsa. Salasana muutetaan, asetukset palautetaan oletusarvoiksi ja kaikki ryhmät poistetaan.",
                     "delete_description": "Poistaa käyttäjän tietokannasta.",
                     "export_description": "Vie tiedon käyttäjät taulusta. Kaikki paitsi id ja salasana."
-                },
-                "emailbounceevents": {
-                    "anonymize_description": "",
-                    "delete_description": "",
-                    "export_description": ""
                 }
             },
             "request_data": {
@@ -157,8 +157,8 @@
                 "title": "Tyhjennä {username} tili",
                 "text": "Haluatko varmasti tyhjentää tunnuksen {username} tilin?\n\nTätä toimintoa ei voi peruuttaa.\n",
                 "modal_delete_button": "Tyhjennä käyttäen oletustoimintoa",
-                "delete_button": "Tyhjennä",
-                "no_method_enabled": ""
+                "no_method_enabled": "",
+                "delete_button": "Tyhjennä"
             },
             "erasure_requests": {
                 "empty_text": "Ei odottavia tilin tyhjennyspyyntöjä",

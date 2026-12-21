@@ -8,6 +8,8 @@
         "alpha": ":attribute alanı yalnızca harflerden oluşmalıdır.",
         "alpha_dash": ":attribute alanı yalnızca harf, rakam, tire ve alt tire içermelidir.",
         "alpha_num": ":attribute alanı yalnızca harf ve rakamlardan oluşmalıdır.",
+        "animated_webp": "",
+        "animation_resolution": "",
         "array": ":attribute alanı bir dizi olmalıdır.",
         "ascii": ":attribute sadece tek baytlık alfanümerik karakterler ve semboller içermelidir.",
         "before": ":attribute alanı :date tarihinden önceki bir tarih olmalıdır.",
@@ -41,6 +43,8 @@
         "exists": "Seçilen :attribute geçersiz.",
         "extensions": ":attribute alanı şu uzantılardan birine sahip olmalıdır: :values.",
         "file": ":attribute alanı bir dosya olmalıdır.",
+        "file_too_large": ":attribute çok büyük.",
+        "file_upload_failed": ":attribute yüklenemedi.",
         "filled": ":attribute dosya olmalıdır.",
         "gt": {
             "array": ":attribute alanı :value öğeden fazla olmalıdır.",
@@ -154,10 +158,6 @@
             "name_plural": "çoğul isim",
             "tag_count_primary": "birincil etiket sayısı",
             "tag_count_secondary": "ikincil etiket sayısı"
-        },
-        "animated_webp": "",
-        "animation_resolution": "",
-        "file_too_large": ":attribute çok büyük.",
-        "file_upload_failed": ":attribute yüklenemedi."
+        }
     }
 }

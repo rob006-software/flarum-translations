@@ -2,9 +2,11 @@
     "fof-username-request": {
         "admin": {
             "permissions": {
+                "clear_history": "",
                 "moderate_requests": "Zatwierdzanie próśb o zmianę nazwy użytkownika lub pseudonimu",
                 "request_nickname": "Wysyłanie próśb o zmianę pseudonimu",
-                "request_username": "Wysyłanie próśb o zmianę nazwy użytkownika"
+                "request_username": "Wysyłanie próśb o zmianę nazwy użytkownika",
+                "view_history": ""
             }
         },
         "forum": {
@@ -36,7 +38,8 @@
                     "delete_button": "Usuń prośbę",
                     "confirmation_message": "Twoja prośba o zmianę pseudonimu została wysłana i oczekuje na zatwierdzenie przez moderatora.",
                     "dismiss_button": "=> core.ref.okay",
-                    "deleted": "Prośba o zmianę pseudonimu została usunięta."
+                    "deleted": "Prośba o zmianę pseudonimu została usunięta.",
+                    "unchanged_message": ""
                 }
             },
             "username_modals": {
@@ -67,7 +70,8 @@
                     "delete_button": "Usuń prośbę",
                     "confirmation_message": "Twoja prośba o zmianę nazwy użytkownika została wysłana i oczekuje na zatwierdzenie przez moderatora.",
                     "dismiss_button": "=> core.ref.okay",
-                    "deleted": "Prośba o zmianę nazwy użytkownika została usunięta."
+                    "deleted": "Prośba o zmianę nazwy użytkownika została usunięta.",
+                    "unchanged_message": ""
                 }
             },
             "pending_requests": {
@@ -85,7 +89,9 @@
                 "username_request_button": "Zmień nazwę użytkownika"
             },
             "user": {
-                "name_history_link": "Historia nazwy"
+                "name_history_link": "Historia nazwy",
+                "clear_history_button": "",
+                "clear_history_confirmation": ""
             }
         },
         "ref": {
@@ -117,6 +123,7 @@
                     "nickname_request_rejected": "Odrzucono prośbę o zmianę pseudonimu użytkownika {username}",
                     "username_requested": "Zgłoszono prośbę o zmianę nazwy użytkownika {username} na „{new_username}”",
                     "username_request_approved": "Zatwierdzono zmianę nazwy użytkownika {username} z „{old_username}” na „{new_username}”",
+                    "username_history_cleared": "",
                     "username_request_rejected": "Odrzucono prośbę o zmianę nazwy użytkownika {username}"
                 }
             }

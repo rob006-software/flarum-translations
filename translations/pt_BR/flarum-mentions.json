@@ -4,15 +4,15 @@
             "permissions": {
                 "mention_groups_label": "Mencionar grupos"
             },
-            "settings": {
-                "allow_username_format_label": "Permitir menção por nome de usuário (@Username)",
-                "allow_username_format_text": "O formato atual para menções de usuário é @\"Nome de Exibição\"#ID.\nEsta configuração permite usar o formato antigo @Username, mas ele ainda será convertido para o novo formato ao salvar.\n"
-            },
             "sections": {
                 "format": {
                     "description": "",
                     "label": ""
                 }
+            },
+            "settings": {
+                "allow_username_format_label": "Permitir menção por nome de usuário (@Username)",
+                "allow_username_format_text": "O formato atual para menções de usuário é @\"Nome de Exibição\"#ID.\nEsta configuração permite usar o formato antigo @Username, mas ele ainda será convertido para o novo formato ao salvar.\n"
             }
         },
         "forum": {
@@ -32,13 +32,13 @@
             },
             "post": {
                 "mentioned_by_more_text": "Mais {count} respostas.",
+                "mentioned_by_self_only_text": "",
                 "mentioned_by_self_text": "{count, plural, one {{users} respondeu a isto} other {{users} responderam a isto}}.",
                 "mentioned_by_text": "{count, plural, one {{users} respondeu a isto} other {{users} responderam a isto}}.",
                 "others_text": "=> core.ref.some_others",
                 "quote_button": "Citar",
                 "reply_link": "=> core.ref.reply",
-                "you_text": "=> core.ref.you",
-                "mentioned_by_self_only_text": ""
+                "you_text": "=> core.ref.you"
             },
             "settings": {
                 "notify_post_mentioned_label": "Alguém responde a um dos meus posts",

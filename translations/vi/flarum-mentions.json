@@ -4,15 +4,15 @@
             "permissions": {
                 "mention_groups_label": "Nhắc đến nhóm"
             },
-            "settings": {
-                "allow_username_format_label": "Cho phép định dạng nhắc đến theo tên người dùng (@Username)",
-                "allow_username_format_text": "Định dạng nhắc đến người dùng hiện tại là @\"Display Name\"#ID.\nCài đặt này cho phép sử dụng định dạng cũ @Username, tuy nhiên nó vẫn sẽ được chuyển đổi sang định dạng mới khi lưu.\n"
-            },
             "sections": {
                 "format": {
                     "description": "",
                     "label": ""
                 }
+            },
+            "settings": {
+                "allow_username_format_label": "Cho phép định dạng nhắc đến theo tên người dùng (@Username)",
+                "allow_username_format_text": "Định dạng nhắc đến người dùng hiện tại là @\"Display Name\"#ID.\nCài đặt này cho phép sử dụng định dạng cũ @Username, tuy nhiên nó vẫn sẽ được chuyển đổi sang định dạng mới khi lưu.\n"
             }
         },
         "forum": {
@@ -32,13 +32,13 @@
             },
             "post": {
                 "mentioned_by_more_text": "Còn {count} lượt trả lời nữa.",
+                "mentioned_by_self_only_text": "",
                 "mentioned_by_self_text": "{users} đã trả lời bài viết này.",
                 "mentioned_by_text": "{users} đã trả lời bài viết này.",
                 "others_text": "=> core.ref.some_others",
                 "quote_button": "Trích dẫn",
                 "reply_link": "=> core.ref.reply",
-                "you_text": "=> core.ref.you",
-                "mentioned_by_self_only_text": ""
+                "you_text": "=> core.ref.you"
             },
             "settings": {
                 "notify_post_mentioned_label": "Ai đó trả lời bài viết của tôi",

@@ -2,9 +2,11 @@
     "fof-username-request": {
         "admin": {
             "permissions": {
+                "clear_history": "",
                 "moderate_requests": "",
                 "request_nickname": "",
-                "request_username": ""
+                "request_username": "",
+                "view_history": ""
             }
         },
         "forum": {
@@ -36,7 +38,8 @@
                     "delete_button": "",
                     "confirmation_message": "",
                     "dismiss_button": "",
-                    "deleted": ""
+                    "deleted": "",
+                    "unchanged_message": ""
                 }
             },
             "username_modals": {
@@ -67,7 +70,8 @@
                     "delete_button": "",
                     "confirmation_message": "",
                     "dismiss_button": "",
-                    "deleted": ""
+                    "deleted": "",
+                    "unchanged_message": ""
                 }
             },
             "pending_requests": {
@@ -85,7 +89,9 @@
                 "username_request_button": ""
             },
             "user": {
-                "name_history_link": ""
+                "name_history_link": "",
+                "clear_history_button": "",
+                "clear_history_confirmation": ""
             }
         },
         "ref": {
@@ -117,6 +123,7 @@
                     "nickname_request_rejected": "",
                     "username_requested": "",
                     "username_request_approved": "",
+                    "username_history_cleared": "",
                     "username_request_rejected": ""
                 }
             }

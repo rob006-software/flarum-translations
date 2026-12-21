@@ -65,6 +65,7 @@
                     "tag": "Tag #{id}",
                     "user": "ผู้ใช้ #{id}"
                 },
+                "unknownPostUser": "",
                 "genericResource": {
                     "comment": "ความคิดเห็น",
                     "post": "Post"
@@ -80,9 +81,9 @@
                     "session": "Web session",
                     "api_key": "API key",
                     "access_token": "Access token",
+                    "mcp": "",
                     "cli": "Command line",
-                    "unknown": "Client ไม่ทราบ",
-                    "mcp": ""
+                    "unknown": "Client ไม่ทราบ"
                 },
                 "controls": {
                     "title": "",
@@ -146,25 +147,25 @@
                     "avatar_removed": "ลบ avatar ของ {username} แล้ว",
                     "created": "สร้างบัญชี {username} แล้ว",
                     "deleted": "ลบ {username} แล้ว",
+                    "email_bounced": "",
+                    "email_bounced_unmatched": "",
                     "email_changed": "เปลี่ยน email ของ {username} จาก {old_email} เป็น {new_email}",
                     "email_change_requested": "ส่งคำขอเปลี่ยน email ของ {username} เป็น {new_email}",
+                    "email_complained": "",
+                    "email_complained_unmatched": "",
                     "groups_changed": "เปลี่ยนกลุ่มของ {username} จาก {old_groups} เป็น {new_groups}",
                     "logged_in": "เข้าสู่ระบบบัญชี {username}",
                     "logged_in_with_provider": "เข้าสู่ระบบบัญชี {username} ด้วย {provider}",
                     "logged_out": "ออกจากระบบบัญชี {username}",
+                    "logged_out_everywhere": "",
+                    "login_failed": "",
+                    "login_failed_unmatched": "",
                     "password_changed": "เปลี่ยนรหัสผ่านของ {username} แล้ว",
                     "password_change_requested": "ส่งคำขอเปลี่ยนรหัสผ่านของ {username}",
                     "password_reset_attempted": "ส่งคำขอรีเซ็ตรหัสผ่านสำหรับ {username}",
                     "password_reset_attempted_unmatched": "ส่งคำขอรีเซ็ตรหัสผ่านสำหรับ {email} (ไม่พบบัญชีที่ตรงกัน)",
                     "provider_connected": "เชื่อมต่อ provider {provider} กับบัญชี {username} แล้ว",
                     "username_changed": "เปลี่ยน username ของ {username} จาก {old_username} เป็น {new_username}",
-                    "email_bounced": "",
-                    "email_bounced_unmatched": "",
-                    "email_complained": "",
-                    "email_complained_unmatched": "",
-                    "logged_out_everywhere": "",
-                    "login_failed": "",
-                    "login_failed_unmatched": "",
                     "bio_changed": "แก้ไข bio ของ {username} แล้ว",
                     "impersonated": "แอบอ้างเป็น {username}",
                     "nickname_requested": "ส่งคำขอ nickname ใหม่ {new_nickname} สำหรับผู้ใช้ {username}",
@@ -174,7 +175,6 @@
                     "username_request_approved": "อนุมัติการเปลี่ยน username ของ {username} จาก {old_username} เป็น {new_username}",
                     "username_request_rejected": "ปฏิเสธการเปลี่ยน username ของ {username}"
                 },
-                "unknownPostUser": "",
                 "fof_ban_ips": {
                     "banned": "แบน IP {ip} แล้ว",
                     "unbanned": "ยกเลิกการแบน IP {ip} แล้ว"

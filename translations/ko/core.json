@@ -101,7 +101,6 @@
                     "min_length_label": "",
                     "min_length_help": ""
                 },
-                "title": "",
                 "sessions": {
                     "section_label": "",
                     "lifetime_label": "",
@@ -135,7 +134,8 @@
                         "label": "",
                         "help": ""
                     }
-                }
+                },
+                "title": ""
             },
             "appearance": {
                 "allow_user_color_scheme_label": "",
@@ -158,23 +158,6 @@
                 "email_logo_heading": "",
                 "email_logo_text": "",
                 "enter_hex_message": "16 진수 색상 코드를 입력하세요.",
-                "favicon_heading": "사이트 아이콘",
-                "favicon_text": "포럼의 바로가기에 보여질 이미지를 업로드하세요.",
-                "logo_heading": "로고",
-                "logo_text": "포럼 제목에 보여질 이미지를 업로드하세요.",
-                "logo_dark_mode_heading": "",
-                "logo_dark_mode_text": "",
-                "show_theme_selector_help": "",
-                "show_theme_selector_label": "",
-                "title": "외관",
-                "color_scheme_label": "",
-                "color_schemes": {
-                    "auto_mode_label": "",
-                    "dark_hc_mode_label": "",
-                    "dark_mode_label": "",
-                    "light_hc_mode_label": "",
-                    "light_mode_label": ""
-                },
                 "app_icon_background_help": "",
                 "app_icon_background_label": "",
                 "app_icon_heading": "",
@@ -186,6 +169,12 @@
                 "app_start_page_options": {
                     "home_page": ""
                 },
+                "favicon_heading": "사이트 아이콘",
+                "favicon_text": "포럼의 바로가기에 보여질 이미지를 업로드하세요.",
+                "logo_heading": "로고",
+                "logo_text": "포럼 제목에 보여질 이미지를 업로드하세요.",
+                "logo_dark_mode_heading": "",
+                "logo_dark_mode_text": "",
                 "open_as_app_help": "",
                 "open_as_app_label": "",
                 "sections": {
@@ -198,8 +187,19 @@
                         "label": ""
                     }
                 },
+                "show_theme_selector_help": "",
+                "show_theme_selector_label": "",
                 "splash_screen_background_help": "",
-                "splash_screen_background_label": ""
+                "splash_screen_background_label": "",
+                "title": "외관",
+                "color_scheme_label": "",
+                "color_schemes": {
+                    "auto_mode_label": "",
+                    "dark_hc_mode_label": "",
+                    "dark_mode_label": "",
+                    "light_hc_mode_label": "",
+                    "light_mode_label": ""
+                }
             },
             "basics": {
                 "all_discussions_label": "=> core.ref.all_discussions",
@@ -217,34 +217,11 @@
                 "avatar_driver_text": "",
                 "forum_description_heading": "포럼 설명",
                 "forum_description_text": "커뮤니티를 설명하는 두개의 짧은 문장을 입력합니다. 이 문장은 메타 태그에 나타나고 검색 엔진에 표시됩니다.",
+                "forum_short_name_heading": "",
+                "forum_short_name_text": "",
                 "forum_title_heading": "포럼 타이틀",
                 "home_page_heading": "홈페이지",
                 "home_page_text": "사용자가 포럼을 방문했을 때 처음 보여지는 페이지를 선택합니다.",
-                "show_language_selector_label": "언어 선택기 표시",
-                "slug_driver_options": {
-                    "discussions": {
-                        "default": "",
-                        "utf8": ""
-                    },
-                    "users": {
-                        "default": "",
-                        "id": "",
-                        "id_with_display_name": ""
-                    }
-                },
-                "slug_driver_heading": "슬러그 드라이버: {model}",
-                "slug_driver_text": "이 모델을 슬러깅할 드라이버를 선택하세요.",
-                "title": "기본",
-                "welcome_banner_heading": "환영 배너",
-                "welcome_banner_text": "모든 토의 페이지의 배너에 표시되는 본문을 구성합니다. 포럼 방문자에 대한 환영 메시지로 사용됩니다.",
-                "abandoned_extensions_heading": "",
-                "abandoned_extensions_text": "",
-                "abandoned_extensions_sync_button": "",
-                "abandoned_extensions_sync_success": "",
-                "abandoned_extensions_sync_error": "",
-                "abandoned_extensions_notify_admins_label": "",
-                "forum_short_name_heading": "",
-                "forum_short_name_text": "",
                 "sections": {
                     "extensions": {
                         "description": "",
@@ -271,8 +248,31 @@
                         "label": ""
                     }
                 },
+                "show_language_selector_label": "언어 선택기 표시",
                 "show_post_source_label": "",
-                "show_post_source_text": ""
+                "show_post_source_text": "",
+                "slug_driver_options": {
+                    "discussions": {
+                        "default": "",
+                        "utf8": ""
+                    },
+                    "users": {
+                        "default": "",
+                        "id": "",
+                        "id_with_display_name": ""
+                    }
+                },
+                "slug_driver_heading": "슬러그 드라이버: {model}",
+                "slug_driver_text": "이 모델을 슬러깅할 드라이버를 선택하세요.",
+                "title": "기본",
+                "welcome_banner_heading": "환영 배너",
+                "welcome_banner_text": "모든 토의 페이지의 배너에 표시되는 본문을 구성합니다. 포럼 방문자에 대한 환영 메시지로 사용됩니다.",
+                "abandoned_extensions_heading": "",
+                "abandoned_extensions_text": "",
+                "abandoned_extensions_sync_button": "",
+                "abandoned_extensions_sync_success": "",
+                "abandoned_extensions_sync_error": "",
+                "abandoned_extensions_notify_admins_label": ""
             },
             "create_user": {
                 "email_placeholder": "=> core.ref.email",
@@ -387,6 +387,11 @@
                 "detail": "<code>debug</code> 모드가 활성화되어 있을 때, Flarum은 매 요청마다 자신의 <code>JavaScript</code> 및 <code>CSS</code> 자산을 다시 빌드하고 데이터베이스 비밀번호, 환경 변수 등과 같은 다른 정보가 노출될 수도 있습니다.\n\n운영 환경에서는 <code>config.php</code> 파일에서 <code>debug</code>를 비활성화하는 것이 매우 권장됩니다. 자세한 내용은 <link>Flarum 문서</link>를 참조하세요.\n",
                 "label": "디버그 모드 활성화"
             },
+            "streaming-warning": {
+                "check_again_button": "",
+                "detail": "",
+                "label": ""
+            },
             "edit_css": {
                 "customize_text": "Flarum <a>기본 스타일</a> 위에 적용될 LESS/CSS 코드를 추가하세요.",
                 "submit_button": "=> core.ref.save_changes",
@@ -403,15 +408,15 @@
                 "delete_confirmation": "이 그룹을 제거하시겠습니까? 그룹 안의 사용자들은 삭제되지 않습니다.",
                 "hide_label": "포럼 숨기기",
                 "icon_label": "=> core.ref.icon",
+                "icon_image_label": "",
+                "icon_image_animated_webp_text": "",
+                "icon_image_text": "",
                 "icon_text": "=> core.ref.icon_text",
                 "name_label": "이름",
                 "plural_placeholder": "복수",
                 "singular_placeholder": "단수",
                 "submit_button": "=> core.ref.save_changes",
-                "title": "그룹 생성",
-                "icon_image_label": "",
-                "icon_image_animated_webp_text": "",
-                "icon_image_text": ""
+                "title": "그룹 생성"
             },
             "edit_header": {
                 "customize_text": "=> core.ref.custom_header_text",
@@ -420,6 +425,8 @@
             },
             "email": {
                 "addresses_heading": "주소",
+                "bounce_handling_heading": "",
+                "bounce_handling_text": "",
                 "description": "포럼이 이메일을 보내는데 사용될 드라이버, 설정, 그리고 주소를 설정하세요.",
                 "driver_heading": "드라이버 선택",
                 "driver_label": "드라이버",
@@ -439,6 +446,8 @@
                 "mail_mailgun_domain_label": "도메인",
                 "mail_mailgun_region_label": "지역",
                 "mail_mailgun_secret_label": "시크릿 키",
+                "mail_mailgun_webhook_signing_key_label": "",
+                "mail_mailgun_webhook_signing_key_help": "",
                 "mail_password_label": "=> core.ref.password",
                 "mail_port_label": "포트",
                 "mail_postmark_message_stream_label": "",
@@ -447,21 +456,10 @@
                 "mail_smtp_verify_peer_help": "",
                 "mail_username_label": "=> core.ref.username",
                 "mailgun_heading": "Mailgun 설정",
+                "mailgun_description": "",
                 "postmark_heading": "",
                 "postmark_description": "",
                 "not_sending_message": "Flarum에서 현재 이메일을 보낼 수 없습니다. 이 문제는 선택한 드라이버 또는 해당 구성의 오류 때문일 수 있습니다.",
-                "send_test_mail_button": "전송",
-                "send_test_mail_heading": "테스트 이메일 전송",
-                "send_test_mail_success": "테스트 이메일이 성공적으로 전송되었습니다!",
-                "send_test_mail_text": "위의 설정을 이용하여, {email} 주소로 이메일을 전송합니다.",
-                "smtp_heading": "SMTP 설정",
-                "smtp_description": "",
-                "title": "=> core.ref.email",
-                "bounce_handling_heading": "",
-                "bounce_handling_text": "",
-                "mail_mailgun_webhook_signing_key_label": "",
-                "mail_mailgun_webhook_signing_key_help": "",
-                "mailgun_description": "",
                 "sections": {
                     "sending": {
                         "description": "",
@@ -472,14 +470,35 @@
                 "register_webhook_success": "",
                 "unregister_webhook_button": "",
                 "unregister_webhook_success": "",
+                "send_test_mail_button": "전송",
+                "send_test_mail_heading": "테스트 이메일 전송",
+                "send_test_mail_success": "테스트 이메일이 성공적으로 전송되었습니다!",
+                "send_test_mail_text": "위의 설정을 이용하여, {email} 주소로 이메일을 전송합니다.",
+                "smtp_heading": "SMTP 설정",
+                "smtp_description": "",
                 "suppress_bounced_label": "",
                 "suppress_bounced_help": "",
+                "title": "=> core.ref.email",
                 "webhook_password_label": "",
                 "webhook_url_label": "",
                 "webhook_url_help": "",
                 "webhook_url_provision_help": "",
                 "webhook_username_label": "",
                 "webhook_username_help": ""
+            },
+            "email_bounces": {
+                "title": "",
+                "about": "",
+                "refresh": "",
+                "load_error": "",
+                "period_hour": "",
+                "period_week": "",
+                "period_month": "",
+                "period_total": "",
+                "affected": "",
+                "recovered": "",
+                "not_configured": "",
+                "view_affected": ""
             },
             "extension": {
                 "abandoned_no_replacement": "",
@@ -491,6 +510,7 @@
                 "disabled": "비활성화됨",
                 "enable_to_see": "설정을 보고 변경하려면 이 확장을 켜주세요.",
                 "enabled": "활성화됨",
+                "general_tab": "",
                 "info_links": {
                     "discuss": "토의",
                     "documentation": "설명 문서",
@@ -501,6 +521,7 @@
                 },
                 "no_permissions": "이 확장은 권한이 없습니다.",
                 "no_settings": "이 확장은 설정이 없습니다.",
+                "no_settings_or_permissions": "",
                 "open_modal": "설정 열기",
                 "permissions_title": "권한",
                 "purge_button": "완전한 제거",
@@ -519,8 +540,6 @@
                     "title_extension": ""
                 },
                 "safe_mode_warning": "",
-                "general_tab": "",
-                "no_settings_or_permissions": "",
                 "unsaved_changes": ""
             },
             "header": {
@@ -591,6 +610,7 @@
                 "participate_heading": "참여",
                 "post_without_throttle_label": "기다림 없이 여러 번 답장 허용",
                 "read_heading": "읽기",
+                "remove_scope_button": "",
                 "remove_scope_label": "",
                 "remove_scope_confirmation": "",
                 "rename_discussions_label": "이름 변경",
@@ -602,8 +622,7 @@
                 "view_forum_label": "포럼 보기 (토의와 사용자들)",
                 "view_hidden_groups_label": "숨긴 그룹 배지 표시",
                 "view_last_seen_at_label": "마지막으로 본 사용자 항상 표시",
-                "view_post_ips_label": "글 작성 IP 주소 보기",
-                "remove_scope_button": ""
+                "view_post_ips_label": "글 작성 IP 주소 보기"
             },
             "permissions_controls": {
                 "allow_indefinitely_button": "제한 없음",
@@ -628,13 +647,14 @@
             },
             "upload_image": {
                 "remove_button": "=> core.ref.remove",
-                "upload_button": "이미지 선택...",
                 "set_by_extension_text": "",
-                "set_in_code_text": ""
+                "set_in_code_text": "",
+                "upload_button": "이미지 선택..."
             },
             "users": {
                 "create_user_button": "새로운 사용자",
                 "description": "포럼의 모든 유저들의 리스트.",
+                "filters_label": "",
                 "grid": {
                     "columns": {
                         "display_name": {
@@ -644,6 +664,10 @@
                             "title": "=> core.ref.email",
                             "visibility_hide": "이메일 숨기기",
                             "visibility_show": "이메일 보이기"
+                        },
+                        "email_bounced": {
+                            "title": "",
+                            "bounced": ""
                         },
                         "group_badges": {
                             "no_badges": "없음",
@@ -665,37 +689,13 @@
                         "username": {
                             "profile_link_tooltip": "{username}의 프로필 방문",
                             "title": "=> core.ref.username"
-                        },
-                        "email_bounced": {
-                            "title": "",
-                            "bounced": ""
                         }
                     },
                     "invalid_column_content": "유효하지 않음"
                 },
                 "search_placeholder": "=> core.ref.search_users",
                 "title": "=> core.ref.users",
-                "total_users": "총 유저: {count}",
-                "filters_label": ""
-            },
-            "streaming-warning": {
-                "check_again_button": "",
-                "detail": "",
-                "label": ""
-            },
-            "email_bounces": {
-                "title": "",
-                "about": "",
-                "refresh": "",
-                "load_error": "",
-                "period_hour": "",
-                "period_week": "",
-                "period_month": "",
-                "period_total": "",
-                "affected": "",
-                "recovered": "",
-                "not_configured": "",
-                "view_affected": ""
+                "total_users": "총 유저: {count}"
             }
         },
         "forum": {
@@ -714,12 +714,12 @@
             },
             "composer": {
                 "close_tooltip": "닫기",
+                "discard_button": "",
                 "exit_full_screen_tooltip": "전체 화면 종료",
                 "full_screen_tooltip": "전체 화면",
+                "keep_writing_button": "",
                 "minimize_tooltip": "화면 최소",
                 "preview_tooltip": "미리 보기",
-                "discard_button": "",
-                "keep_writing_button": "",
                 "restore_tooltip": ""
             },
             "composer_discussion": {
@@ -790,16 +790,16 @@
             "index": {
                 "all_discussions_link": "=> core.ref.all_discussions",
                 "cannot_start_discussion_button": "토의을 시작할 수 없음",
+                "mark_all_as_read_button": "",
                 "mark_all_as_read_confirmation": "모든 토의을 읽은 것으로 표시하시겠습니까?",
                 "mark_all_as_read_tooltip": "=> core.ref.mark_all_as_read",
+                "mark_filtered_as_read_button": "",
+                "mark_filtered_as_read_confirmation": "",
                 "meta_title_text": "=> core.ref.all_discussions",
                 "refresh_tooltip": "",
                 "start_discussion_button": "=> core.ref.start_a_discussion",
                 "skip_to_main_content": "",
-                "toggle_sidenav_dropdown_accessible_label": "탐색 드롭다운 메뉴 토글하기",
-                "mark_all_as_read_button": "",
-                "mark_filtered_as_read_button": "",
-                "mark_filtered_as_read_confirmation": ""
+                "toggle_sidenav_dropdown_accessible_label": "탐색 드롭다운 메뉴 토글하기"
             },
             "index_sort": {
                 "az_button": "",
@@ -823,6 +823,7 @@
                 "username_or_email_placeholder": ""
             },
             "notifications": {
+                "delete_all_button": "",
                 "delete_all_confirm": "",
                 "delete_all_tooltip": "모든 알림 삭제",
                 "discussion_renamed_text": "{username}님이 제목을 변경했습니다",
@@ -831,8 +832,7 @@
                 "mark_as_read_tooltip": "읽음으로 표시",
                 "title": "=> core.ref.notifications",
                 "toggle_dropdown_accessible_label": "알림 보기",
-                "tooltip": "=> core.ref.notifications",
-                "delete_all_button": ""
+                "tooltip": "=> core.ref.notifications"
             },
             "post": {
                 "edited_text": "수정됨",
@@ -977,6 +977,10 @@
                 "edit_button": "=> core.ref.edit",
                 "toggle_dropdown_accessible_label": "사용자 제어 드롭다운 메뉴 토글하기"
             },
+            "user_email_bounced": {
+                "alert_message": "",
+                "update_button": ""
+            },
             "user_email_confirmation": {
                 "alert_message": "=> core.ref.confirmation_email_sent",
                 "resend_button": "확인 이메일 다시 보내기",
@@ -984,10 +988,6 @@
             },
             "welcome_hero": {
                 "hide": "환영 메세지 숨기기"
-            },
-            "user_email_bounced": {
-                "alert_message": "",
-                "update_button": ""
             }
         },
         "lib": {
@@ -1003,6 +1003,10 @@
             "badge": {
                 "hidden_tooltip": "숨김"
             },
+            "confirm_modal": {
+                "cancel_button": "",
+                "confirm_button": ""
+            },
             "dropdown": {
                 "toggle_dropdown_accessible_label": "드롭다운 메뉴 토글하기"
             },
@@ -1010,6 +1014,7 @@
                 "label": "{label}:"
             },
             "edit_user": {
+                "clear_email_bounce_label": "",
                 "activate_button": "사용자 활성화",
                 "email_heading": "=> core.ref.email",
                 "email_label": "=> core.ref.email",
@@ -1021,8 +1026,7 @@
                 "title": "=> core.ref.edit_user",
                 "username_heading": "=> core.ref.username",
                 "username_label": "=> core.ref.username",
-                "nothing_available": "이 사용자를 편집할 권한이 없습니다.",
-                "clear_email_bounce_label": ""
+                "nothing_available": "이 사용자를 편집할 권한이 없습니다."
             },
             "error": {
                 "circular_dependencies_message": "순환 종속성이 감지되었습니다: {extensions}. 작업을 중단합니다. 하나의 확장을 비활성화하고 다시 시도하세요.",
@@ -1074,6 +1078,9 @@
                     }
                 },
                 "users": {
+                    "bounced": {
+                        "key": ""
+                    },
                     "email": {
                         "key": "",
                         "hint": ""
@@ -1081,14 +1088,42 @@
                     "group": {
                         "key": "",
                         "hint": ""
-                    },
-                    "bounced": {
-                        "key": ""
                     }
                 }
             },
             "group_selector": {
                 "placeholder": ""
+            },
+            "icon_image_input": {
+                "remove_button": "",
+                "replace_button": "",
+                "upload_button": ""
+            },
+            "icon_picker": {
+                "count_text": "",
+                "families": {
+                    "brands": "",
+                    "classic": "",
+                    "duotone": "",
+                    "sharp": "",
+                    "sharp_duotone": ""
+                },
+                "family_label": "",
+                "forced_style_text": "",
+                "label": "",
+                "more_text": "",
+                "no_results_text": "",
+                "open_button": "",
+                "remove_button": "",
+                "search_placeholder": "",
+                "unreadable_text": "",
+                "use_button": "",
+                "weights": {
+                    "light": "",
+                    "regular": "",
+                    "solid": "",
+                    "thin": ""
+                }
             },
             "input": {
                 "clear_button": ""
@@ -1186,41 +1221,6 @@
                 "humanTimeLong": "",
                 "scrubber": "",
                 "userListJoinDate": ""
-            },
-            "confirm_modal": {
-                "cancel_button": "",
-                "confirm_button": ""
-            },
-            "icon_image_input": {
-                "remove_button": "",
-                "replace_button": "",
-                "upload_button": ""
-            },
-            "icon_picker": {
-                "count_text": "",
-                "families": {
-                    "brands": "",
-                    "classic": "",
-                    "duotone": "",
-                    "sharp": "",
-                    "sharp_duotone": ""
-                },
-                "family_label": "",
-                "forced_style_text": "",
-                "label": "",
-                "more_text": "",
-                "no_results_text": "",
-                "open_button": "",
-                "remove_button": "",
-                "search_placeholder": "",
-                "unreadable_text": "",
-                "use_button": "",
-                "weights": {
-                    "light": "",
-                    "regular": "",
-                    "solid": "",
-                    "thin": ""
-                }
             }
         },
         "views": {
@@ -1263,9 +1263,6 @@
                 "method_not_allowed": "",
                 "not_authenticated": "이 페이지에 접속할 수 있는 권한이 없습니다. 로그인 한 후 다시 시도하십시오.",
                 "not_found": "요청한 페이지를 찾을 수 없습니다.",
-                "not_found_return_link": "{forum}으로 돌아가기",
-                "permission_denied": "이 페이지에 접속할 수 있는 권한이 없습니다.",
-                "unknown": "이 페이지를 로드하는 동안 오류가 발생했습니다.",
                 "not_found_actions_label": "",
                 "not_found_description": "",
                 "not_found_discussions_link": "",
@@ -1273,7 +1270,10 @@
                 "not_found_search_button": "",
                 "not_found_search_label": "",
                 "not_found_search_placeholder": "",
-                "not_found_title": ""
+                "not_found_title": "",
+                "not_found_return_link": "{forum}으로 돌아가기",
+                "permission_denied": "이 페이지에 접속할 수 있는 권한이 없습니다.",
+                "unknown": "이 페이지를 로드하는 동안 오류가 발생했습니다."
             },
             "index": {
                 "all_discussions_heading": "=> core.ref.all_discussions",
@@ -1297,6 +1297,10 @@
                 "title": "",
                 "too_many_attempts_message": ""
             },
+            "offline": {
+                "text": "",
+                "title": ""
+            },
             "reset_password": {
                 "confirm_password_label": "새 비밀번호 확인",
                 "new_password_label": "새 비밀번호",
@@ -1312,24 +1316,20 @@
                 "success_message": "",
                 "invalid_message": ""
             },
-            "offline": {
-                "text": "",
-                "title": ""
-            },
             "unsubscribe_email_error": {
                 "title": ""
             }
         },
         "api": {
+            "app_icon_too_small_message": "",
+            "image_set_by_code_message": "",
+            "image_set_by_theme_message": "",
             "invalid_username_message": "",
             "invalid_filter_type": {
                 "must_be_numeric_message": "{filter} 필터는 숫자여야 합니다.",
                 "must_not_be_array_message": "{filter} 필터는 배열이 아니어야 합니다.",
                 "must_not_be_multidimensional_array_message": "{filter} 필터는 다차원 배열이 아니어야 합니다."
-            },
-            "app_icon_too_small_message": "",
-            "image_set_by_code_message": "",
-            "image_set_by_theme_message": ""
+            }
         },
         "email": {
             "greeting": "",
@@ -1344,12 +1344,12 @@
                 "footer": {
                     "main_text": "",
                     "main_text_plain": "",
+                    "main_text_generic": "",
+                    "main_text_generic_plain": "",
                     "unsubscribe_text": "",
                     "unsubscribe_text_plain": "",
                     "settings_text": "",
-                    "settings_text_plain": "",
-                    "main_text_generic": "",
-                    "main_text_generic_plain": ""
+                    "settings_text_plain": ""
                 }
             },
             "activate_account": {
@@ -1400,6 +1400,9 @@
             "generic_confirmation_message": "진행하시겠습니까? 이 작업은 되돌릴 수 없습니다.",
             "icon": "아이콘",
             "icon_text": "아무 <a>FontAwesome</a> 아이콘 클래스를 입력해주세요. <em>접두사 </em> <code>fas fa-</code>를 포함해야합니다.",
+            "icon_image": "",
+            "icon_image_text": "",
+            "icon_image_animated_webp_text": "",
             "invalid_login_message": "",
             "light_hc_mode_label": "",
             "light_mode_label": "",
@@ -1443,10 +1446,7 @@
             "users": "사용자",
             "view": "보기",
             "write_a_reply": "답장 쓰기...",
-            "you": "당신",
-            "icon_image": "",
-            "icon_image_text": "",
-            "icon_image_animated_webp_text": ""
+            "you": "당신"
         },
         "group": {
             "admin": "관리자",

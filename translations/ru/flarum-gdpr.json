@@ -43,6 +43,20 @@
                 "process_export_for_others": "Запрашивать и получать экспорт данных других пользователей",
                 "see_anonymized_user_badges": "Видеть значки анонимизированных пользователей"
             },
+            "sections": {
+                "anonymization": {
+                    "description": "",
+                    "label": ""
+                },
+                "erasure": {
+                    "description": "",
+                    "label": ""
+                },
+                "overview": {
+                    "description": "",
+                    "label": ""
+                }
+            },
             "settings": {
                 "allow_anonymization": "Разрешить анонимизацию запросов на удаление",
                 "allow_anonymization_help": "Вариант по умолчанию, рекомендуемый для большинства сообществ. В этом режиме публикации и комментарии сохраняются в максимально возможном объёме в рамках GDPR. При этом вся информация, позволяющая идентифицировать пользователя, удаляется.",
@@ -70,20 +84,6 @@
                         }
                     }
                 }
-            },
-            "sections": {
-                "anonymization": {
-                    "description": "",
-                    "label": ""
-                },
-                "erasure": {
-                    "description": "",
-                    "label": ""
-                },
-                "overview": {
-                    "description": "",
-                    "label": ""
-                }
             }
         },
         "lib": {
@@ -94,6 +94,11 @@
                 },
                 "discussions": {
                     "export_description": "Экспортирует все темы, созданные пользователем. Данные ограничены названием и датой создания."
+                },
+                "emailbounceevents": {
+                    "anonymize_description": "",
+                    "delete_description": "",
+                    "export_description": ""
                 },
                 "forum": {
                     "export_description": "Экспортирует название форума, URL, имя пользователя, email и текущую дату."
@@ -113,11 +118,6 @@
                     "anonymize_description": "Все поля пользователя устанавливаются в null. Поля без поддержки null получают значения по умолчанию или специальные значения. Пароль изменяется, настройки сбрасываются, все группы удаляются.",
                     "delete_description": "Удаляет пользователя из базы данных.",
                     "export_description": "Экспортирует данные из таблицы пользователя. Все поля, кроме id и пароля."
-                },
-                "emailbounceevents": {
-                    "anonymize_description": "",
-                    "delete_description": "",
-                    "export_description": ""
                 }
             },
             "request_data": {
@@ -158,8 +158,8 @@
                 "title": "Удалить аккаунт пользователя {username}",
                 "text": "Удалить аккаунт пользователя {username}?\n\nЭто действие необратимо.\n",
                 "modal_delete_button": "Удалить стандартным способом",
-                "delete_button": "Удалить",
-                "no_method_enabled": ""
+                "no_method_enabled": "",
+                "delete_button": "Удалить"
             },
             "erasure_requests": {
                 "empty_text": "Нет ожидающих запросов на удаление аккаунта",

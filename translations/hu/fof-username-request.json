@@ -2,9 +2,11 @@
     "fof-username-request": {
         "admin": {
             "permissions": {
+                "clear_history": "",
                 "moderate_requests": "Felhasználónév- vagy becenév-módosítási kérések jóváhagyása",
                 "request_nickname": "Becenév-módosítás kérése",
-                "request_username": "Felhasználónév-módosítás kérése"
+                "request_username": "Felhasználónév-módosítás kérése",
+                "view_history": ""
             }
         },
         "forum": {
@@ -36,7 +38,8 @@
                     "delete_button": "Kérés törlés",
                     "confirmation_message": "A becenév-módosítási kérése módosítását elküldte, és jóváhagyásra vár.",
                     "dismiss_button": "=> core.ref.okay",
-                    "deleted": "Becenévkérés törölve."
+                    "deleted": "Becenévkérés törölve.",
+                    "unchanged_message": ""
                 }
             },
             "username_modals": {
@@ -67,7 +70,8 @@
                     "delete_button": "Kérés törlés",
                     "confirmation_message": "A felhasználónév-módosítási kérése módosítását elküldte, és jóváhagyásra vár.",
                     "dismiss_button": "=> core.ref.okay",
-                    "deleted": "Felhasználónév-kérés törölve."
+                    "deleted": "Felhasználónév-kérés törölve.",
+                    "unchanged_message": ""
                 }
             },
             "pending_requests": {
@@ -85,7 +89,9 @@
                 "username_request_button": "Felhasználóév módosítása"
             },
             "user": {
-                "name_history_link": "Névelőzmények"
+                "name_history_link": "Névelőzmények",
+                "clear_history_button": "",
+                "clear_history_confirmation": ""
             }
         },
         "ref": {
@@ -117,6 +123,7 @@
                     "nickname_request_rejected": "{username} becenév-módosítása elutasítva",
                     "username_requested": "Új felhasználónév kérve {username} számára: {new_username}",
                     "username_request_approved": "{username} felhasználónév-módosítása engedélyezve erről: {old_username}, erre: {new_username}",
+                    "username_history_cleared": "",
                     "username_request_rejected": "{username} felhasználónév-módosítása elutasítva"
                 }
             }

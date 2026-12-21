@@ -101,7 +101,6 @@
                     "min_length_label": "",
                     "min_length_help": ""
                 },
-                "title": "Lanjutan",
                 "sessions": {
                     "section_label": "",
                     "lifetime_label": "",
@@ -135,7 +134,8 @@
                         "label": "",
                         "help": ""
                     }
-                }
+                },
+                "title": "Lanjutan"
             },
             "appearance": {
                 "allow_user_color_scheme_label": "Izinkan pengguna memilih skema warna mereka sendiri",
@@ -158,23 +158,6 @@
                 "email_logo_heading": "",
                 "email_logo_text": "",
                 "enter_hex_message": "Masukkan kode warna heksadesimal.",
-                "favicon_heading": "Favicon",
-                "favicon_text": "Upload gambar untuk ditampilkan sebagai forum shortcut icon.",
-                "logo_heading": "Logo",
-                "logo_text": "Upload gambar untuk ditampilkan sebagai pengganti judul forum.",
-                "logo_dark_mode_heading": "Logo mode gelap",
-                "logo_dark_mode_text": "Upload logo alternatif untuk ditampilkan saat mode gelap diaktifkan.",
-                "show_theme_selector_help": "",
-                "show_theme_selector_label": "",
-                "title": "Tampilan",
-                "color_scheme_label": "Skema Warna (default)",
-                "color_schemes": {
-                    "auto_mode_label": "Sistem pengguna atau preferensi yang dikonfigurasi",
-                    "dark_hc_mode_label": "=> core.ref.dark_hc_mode_label",
-                    "dark_mode_label": "=> core.ref.dark_mode_label",
-                    "light_hc_mode_label": "=> core.ref.light_hc_mode_label",
-                    "light_mode_label": "=> core.ref.light_mode_label"
-                },
                 "app_icon_background_help": "",
                 "app_icon_background_label": "",
                 "app_icon_heading": "",
@@ -186,6 +169,12 @@
                 "app_start_page_options": {
                     "home_page": ""
                 },
+                "favicon_heading": "Favicon",
+                "favicon_text": "Upload gambar untuk ditampilkan sebagai forum shortcut icon.",
+                "logo_heading": "Logo",
+                "logo_text": "Upload gambar untuk ditampilkan sebagai pengganti judul forum.",
+                "logo_dark_mode_heading": "Logo mode gelap",
+                "logo_dark_mode_text": "Upload logo alternatif untuk ditampilkan saat mode gelap diaktifkan.",
                 "open_as_app_help": "",
                 "open_as_app_label": "",
                 "sections": {
@@ -198,8 +187,19 @@
                         "label": ""
                     }
                 },
+                "show_theme_selector_help": "",
+                "show_theme_selector_label": "",
                 "splash_screen_background_help": "",
-                "splash_screen_background_label": ""
+                "splash_screen_background_label": "",
+                "title": "Tampilan",
+                "color_scheme_label": "Skema Warna (default)",
+                "color_schemes": {
+                    "auto_mode_label": "Sistem pengguna atau preferensi yang dikonfigurasi",
+                    "dark_hc_mode_label": "=> core.ref.dark_hc_mode_label",
+                    "dark_mode_label": "=> core.ref.dark_mode_label",
+                    "light_hc_mode_label": "=> core.ref.light_hc_mode_label",
+                    "light_mode_label": "=> core.ref.light_mode_label"
+                }
             },
             "basics": {
                 "all_discussions_label": "=> core.ref.all_discussions",
@@ -217,34 +217,11 @@
                 "avatar_driver_text": "Pilih driver yang akan digunakan untuk avatar pengguna jika tidak ada avatar yang diunggah oleh pengguna. Secara default, avatar tidak akan ditampilkan jika pengguna belum mengunggah avatar.",
                 "forum_description_heading": "Deskripsi Forum",
                 "forum_description_text": "Masukkan satu atau dua kalimat singkat yang menggambarkan forum Anda. Teks ini akan dimasukkan ke dalam tag meta dan muncul di mesin pencari.",
+                "forum_short_name_heading": "",
+                "forum_short_name_text": "",
                 "forum_title_heading": "Judul Forum",
                 "home_page_heading": "Beranda",
                 "home_page_text": "Pilih halaman yang pertama kali dilihat pengguna ketika mereka mengunjungi forum Anda.",
-                "show_language_selector_label": "Tampilkan pilihan bahasa",
-                "slug_driver_options": {
-                    "discussions": {
-                        "default": "ID dengan slug",
-                        "utf8": "ID dengan slug UTF-8"
-                    },
-                    "users": {
-                        "default": "Username",
-                        "id": "ID",
-                        "id_with_display_name": "ID dengan Nama Tampilan"
-                    }
-                },
-                "slug_driver_heading": "Slug Driver: {model}",
-                "slug_driver_text": "Pilih driver yang akan digunakan untuk slugging model ini.",
-                "title": "Pengaturan Dasar",
-                "welcome_banner_heading": "Banner Selamat Datang",
-                "welcome_banner_text": "Konfigurasikan teks yang ditampilkan dalam banner di halaman Semua Diskusi. Gunakan ini untuk menyambut tamu yang datang ke forum Anda.",
-                "abandoned_extensions_heading": "Ekstensi yang Telah Ditinggalkan",
-                "abandoned_extensions_text": "Flarum mengelola <a>daftar ekstensi komunitas yang telah ditinggalkan</a>. Jika sebuah ekstensi yang terpasang muncul dalam daftar tersebut, ekstensi tersebut akan ditandai di panel admin.",
-                "abandoned_extensions_sync_button": "Periksa Sekarang",
-                "abandoned_extensions_sync_success": "Daftar ekstensi yang ditinggalkan telah diperbarui. Ditemukan {count} ekstensi terinstal.",
-                "abandoned_extensions_sync_error": "Gagal mengambil daftar ekstensi yang ditinggalkan. Silakan coba lagi nanti.",
-                "abandoned_extensions_notify_admins_label": "Kirim email ke admin saat ekstensi yang baru ditinggalkan terdeteksi selama pemeriksaan mingguan",
-                "forum_short_name_heading": "",
-                "forum_short_name_text": "",
                 "sections": {
                     "extensions": {
                         "description": "",
@@ -271,8 +248,31 @@
                         "label": ""
                     }
                 },
+                "show_language_selector_label": "Tampilkan pilihan bahasa",
                 "show_post_source_label": "",
-                "show_post_source_text": ""
+                "show_post_source_text": "",
+                "slug_driver_options": {
+                    "discussions": {
+                        "default": "ID dengan slug",
+                        "utf8": "ID dengan slug UTF-8"
+                    },
+                    "users": {
+                        "default": "Username",
+                        "id": "ID",
+                        "id_with_display_name": "ID dengan Nama Tampilan"
+                    }
+                },
+                "slug_driver_heading": "Slug Driver: {model}",
+                "slug_driver_text": "Pilih driver yang akan digunakan untuk slugging model ini.",
+                "title": "Pengaturan Dasar",
+                "welcome_banner_heading": "Banner Selamat Datang",
+                "welcome_banner_text": "Konfigurasikan teks yang ditampilkan dalam banner di halaman Semua Diskusi. Gunakan ini untuk menyambut tamu yang datang ke forum Anda.",
+                "abandoned_extensions_heading": "Ekstensi yang Telah Ditinggalkan",
+                "abandoned_extensions_text": "Flarum mengelola <a>daftar ekstensi komunitas yang telah ditinggalkan</a>. Jika sebuah ekstensi yang terpasang muncul dalam daftar tersebut, ekstensi tersebut akan ditandai di panel admin.",
+                "abandoned_extensions_sync_button": "Periksa Sekarang",
+                "abandoned_extensions_sync_success": "Daftar ekstensi yang ditinggalkan telah diperbarui. Ditemukan {count} ekstensi terinstal.",
+                "abandoned_extensions_sync_error": "Gagal mengambil daftar ekstensi yang ditinggalkan. Silakan coba lagi nanti.",
+                "abandoned_extensions_notify_admins_label": "Kirim email ke admin saat ekstensi yang baru ditinggalkan terdeteksi selama pemeriksaan mingguan"
             },
             "create_user": {
                 "email_placeholder": "=> core.ref.email",
@@ -387,6 +387,11 @@
                 "detail": "Saat mode <code>debug</code> aktif, Flarum akan membangun kembali aset <code>JavaScript</code> dan <code>CSS</code> pada setiap request yang dijalankan, dan juga berpotensi membocorkan informasi lain, seperti rahasia di dalam database, environment variable, dll.\n\nKetika Anda siap untuk masuk ke dalam tahap produksi, sangat disarankan untuk menonaktifkan <code>debug</code> pada file <code>config.php</code> Anda. Lihat <link>Flarum docs</link> untuk informasi lebih lanjut.\n",
                 "label": "Mode debug aktif"
             },
+            "streaming-warning": {
+                "check_again_button": "",
+                "detail": "",
+                "label": ""
+            },
             "edit_css": {
                 "customize_text": "Menyesuaikan tampilan forum Anda dengan menambahkan kode Less/CSS Anda sendiri untuk diterapkan di atas Flarum's <a>default styles</a>.",
                 "submit_button": "=> core.ref.save_changes",
@@ -403,15 +408,15 @@
                 "delete_confirmation": "Apakah Anda yakin ingin menghapus grup ini? Anggota grup TIDAK akan dihapus.",
                 "hide_label": "Sembunyikan di forum",
                 "icon_label": "=> core.ref.icon",
+                "icon_image_label": "",
+                "icon_image_animated_webp_text": "",
+                "icon_image_text": "",
                 "icon_text": "=> core.ref.icon_text",
                 "name_label": "Nama",
                 "plural_placeholder": "Jamak (mis. Mods)",
                 "singular_placeholder": "Tunggal (mis. Mod)",
                 "submit_button": "=> core.ref.save_changes",
-                "title": "Membuat Grup",
-                "icon_image_label": "",
-                "icon_image_animated_webp_text": "",
-                "icon_image_text": ""
+                "title": "Membuat Grup"
             },
             "edit_header": {
                 "customize_text": "=> core.ref.custom_header_text",
@@ -420,6 +425,8 @@
             },
             "email": {
                 "addresses_heading": "Alamat",
+                "bounce_handling_heading": "",
+                "bounce_handling_text": "",
                 "description": "Konfigurasikan driver, pengaturan, dan alamat yang akan digunakan forum Anda untuk mengirim email.",
                 "driver_heading": "Pilih Driver",
                 "driver_label": "Driver",
@@ -439,6 +446,8 @@
                 "mail_mailgun_domain_label": "Domain",
                 "mail_mailgun_region_label": "Wilayah",
                 "mail_mailgun_secret_label": "Secret key",
+                "mail_mailgun_webhook_signing_key_label": "",
+                "mail_mailgun_webhook_signing_key_help": "",
                 "mail_password_label": "=> core.ref.password",
                 "mail_port_label": "Port",
                 "mail_postmark_message_stream_label": "Aliran pesan",
@@ -447,21 +456,10 @@
                 "mail_smtp_verify_peer_help": "Verifikasi sertifikat SSL server saat menggunakan enkripsi TLS atau SSL. Nonaktifkan hanya jika server email Anda menggunakan sertifikat yang ditandatangani sendiri.",
                 "mail_username_label": "=> core.ref.username",
                 "mailgun_heading": "Pengaturan Mailgun",
+                "mailgun_description": "",
                 "postmark_heading": "Pengaturan Postmark",
                 "postmark_description": "Kirim email melalui Postmark HTTP API. Anda juga dapat menentukan aliran pesan untuk menggunakan aliran non-default.",
                 "not_sending_message": "Flarum saat ini tidak dapat mengirim email. Hal ini dapat disebabkan oleh driver yang dipilih, atau kesalahan dalam konfigurasinya.",
-                "send_test_mail_button": "Kirim",
-                "send_test_mail_heading": "Kirim Test Mail",
-                "send_test_mail_success": "Email percobaan berhasil terkirim!",
-                "send_test_mail_text": "Email akan dikirim menggunakan konfigurasi di atas ke email Anda, {email}.",
-                "smtp_heading": "Pengaturan SMTP",
-                "smtp_description": "Konfigurasikan pengaturan koneksi SMTP. Konfigurasi umum: Port 587 dengan TLS, atau Port 465 dengan SSL.",
-                "title": "=> core.ref.email",
-                "bounce_handling_heading": "",
-                "bounce_handling_text": "",
-                "mail_mailgun_webhook_signing_key_label": "",
-                "mail_mailgun_webhook_signing_key_help": "",
-                "mailgun_description": "",
                 "sections": {
                     "sending": {
                         "description": "",
@@ -472,14 +470,35 @@
                 "register_webhook_success": "",
                 "unregister_webhook_button": "",
                 "unregister_webhook_success": "",
+                "send_test_mail_button": "Kirim",
+                "send_test_mail_heading": "Kirim Test Mail",
+                "send_test_mail_success": "Email percobaan berhasil terkirim!",
+                "send_test_mail_text": "Email akan dikirim menggunakan konfigurasi di atas ke email Anda, {email}.",
+                "smtp_heading": "Pengaturan SMTP",
+                "smtp_description": "Konfigurasikan pengaturan koneksi SMTP. Konfigurasi umum: Port 587 dengan TLS, atau Port 465 dengan SSL.",
                 "suppress_bounced_label": "",
                 "suppress_bounced_help": "",
+                "title": "=> core.ref.email",
                 "webhook_password_label": "",
                 "webhook_url_label": "",
                 "webhook_url_help": "",
                 "webhook_url_provision_help": "",
                 "webhook_username_label": "",
                 "webhook_username_help": ""
+            },
+            "email_bounces": {
+                "title": "",
+                "about": "",
+                "refresh": "",
+                "load_error": "",
+                "period_hour": "",
+                "period_week": "",
+                "period_month": "",
+                "period_total": "",
+                "affected": "",
+                "recovered": "",
+                "not_configured": "",
+                "view_affected": ""
             },
             "extension": {
                 "abandoned_no_replacement": "Extensi ini tidak lagi dipelihara oleh pengembangnya dan mungkin tidak akan menerima pembaruan.",
@@ -491,6 +510,7 @@
                 "disabled": "Tidak Aktif",
                 "enable_to_see": "Aktifkan ekstensi untuk melihat dan mengubah pengaturan.",
                 "enabled": "Aktif",
+                "general_tab": "",
                 "info_links": {
                     "discuss": "Discuss",
                     "documentation": "Dokumentasi",
@@ -501,6 +521,7 @@
                 },
                 "no_permissions": "Ekstensi ini tidak memiliki pengaturan untuk mengatur perizinan.",
                 "no_settings": "Ekstensi ini tidak memiliki pengaturan.",
+                "no_settings_or_permissions": "",
                 "open_modal": "Buka Pengaturan",
                 "permissions_title": "Perizinan",
                 "purge_button": "Bersihkan",
@@ -519,8 +540,6 @@
                     "title_extension": "Atur Ulang Pengaturan {extensionTitle}"
                 },
                 "safe_mode_warning": "Mode aman saat ini diaktifkan. Ekstensi tidak dimuat dan pengaturannya tidak dapat diakses.",
-                "general_tab": "",
-                "no_settings_or_permissions": "",
                 "unsaved_changes": ""
             },
             "header": {
@@ -591,6 +610,7 @@
                 "participate_heading": "Partisipasi",
                 "post_without_throttle_label": "Membalas beberapa kali tanpa harus menunggu",
                 "read_heading": "Baca",
+                "remove_scope_button": "",
                 "remove_scope_label": "Hapus ruang lingkup {scope}",
                 "remove_scope_confirmation": "",
                 "rename_discussions_label": "Mengganti judul diskusi",
@@ -602,8 +622,7 @@
                 "view_forum_label": "Melihat forum (diskusi dan pengguna)",
                 "view_hidden_groups_label": "Melihat badge grup yang disembunyikan",
                 "view_last_seen_at_label": "Selalu melihat waktu terakhir dilihat pengguna",
-                "view_post_ips_label": "Melihat alamat IP postingan",
-                "remove_scope_button": ""
+                "view_post_ips_label": "Melihat alamat IP postingan"
             },
             "permissions_controls": {
                 "allow_indefinitely_button": "Tanpa batas waktu",
@@ -628,13 +647,14 @@
             },
             "upload_image": {
                 "remove_button": "=> core.ref.remove",
-                "upload_button": "Pilih Gambar...",
                 "set_by_extension_text": "",
-                "set_in_code_text": ""
+                "set_in_code_text": "",
+                "upload_button": "Pilih Gambar..."
             },
             "users": {
                 "create_user_button": "Tambah Pengguna",
                 "description": "Daftar semua anggota forum Anda.",
+                "filters_label": "",
                 "grid": {
                     "columns": {
                         "display_name": {
@@ -644,6 +664,10 @@
                             "title": "=> core.ref.email",
                             "visibility_hide": "Sembunyikan alamat email",
                             "visibility_show": "Tampilkan alamat email"
+                        },
+                        "email_bounced": {
+                            "title": "",
+                            "bounced": ""
                         },
                         "group_badges": {
                             "no_badges": "Tidak ada",
@@ -665,37 +689,13 @@
                         "username": {
                             "profile_link_tooltip": "Kunjungi profil {username}",
                             "title": "=> core.ref.username"
-                        },
-                        "email_bounced": {
-                            "title": "",
-                            "bounced": ""
                         }
                     },
                     "invalid_column_content": "Tidak valid"
                 },
                 "search_placeholder": "=> core.ref.search_users",
                 "title": "=> core.ref.users",
-                "total_users": "Total pengguna: {count}",
-                "filters_label": ""
-            },
-            "streaming-warning": {
-                "check_again_button": "",
-                "detail": "",
-                "label": ""
-            },
-            "email_bounces": {
-                "title": "",
-                "about": "",
-                "refresh": "",
-                "load_error": "",
-                "period_hour": "",
-                "period_week": "",
-                "period_month": "",
-                "period_total": "",
-                "affected": "",
-                "recovered": "",
-                "not_configured": "",
-                "view_affected": ""
+                "total_users": "Total pengguna: {count}"
             }
         },
         "forum": {
@@ -714,12 +714,12 @@
             },
             "composer": {
                 "close_tooltip": "Tutup",
+                "discard_button": "",
                 "exit_full_screen_tooltip": "Keluar dari Layar Penuh",
                 "full_screen_tooltip": "Layar Penuh",
+                "keep_writing_button": "",
                 "minimize_tooltip": "Minimalkan",
                 "preview_tooltip": "Pratinjau",
-                "discard_button": "",
-                "keep_writing_button": "",
                 "restore_tooltip": ""
             },
             "composer_discussion": {
@@ -790,16 +790,16 @@
             "index": {
                 "all_discussions_link": "=> core.ref.all_discussions",
                 "cannot_start_discussion_button": "Tidak Bisa Memulai Diskusi",
+                "mark_all_as_read_button": "",
                 "mark_all_as_read_confirmation": "Anda yakin ingin menandai semua diskusi sebagai telah dibaca?",
                 "mark_all_as_read_tooltip": "=> core.ref.mark_all_as_read",
+                "mark_filtered_as_read_button": "",
+                "mark_filtered_as_read_confirmation": "",
                 "meta_title_text": "=> core.ref.all_discussions",
                 "refresh_tooltip": "=> core.ref.refresh",
                 "start_discussion_button": "=> core.ref.start_a_discussion",
                 "skip_to_main_content": "Langsung ke konten utama",
-                "toggle_sidenav_dropdown_accessible_label": "Tampilkan/Sembunyikan menu dropdown navigasi",
-                "mark_all_as_read_button": "",
-                "mark_filtered_as_read_button": "",
-                "mark_filtered_as_read_confirmation": ""
+                "toggle_sidenav_dropdown_accessible_label": "Tampilkan/Sembunyikan menu dropdown navigasi"
             },
             "index_sort": {
                 "az_button": "",
@@ -823,6 +823,7 @@
                 "username_or_email_placeholder": "=> core.ref.username_or_email_placeholder"
             },
             "notifications": {
+                "delete_all_button": "",
                 "delete_all_confirm": "Apakah Anda yakin ingin menghapus semua notifikasi? Tindakan ini tidak dapat dibatalkan",
                 "delete_all_tooltip": "Hapus semua notifikasi",
                 "discussion_renamed_text": "{username} mengubah judul",
@@ -831,8 +832,7 @@
                 "mark_as_read_tooltip": "Tandai sebagai Telah Dibaca",
                 "title": "=> core.ref.notifications",
                 "toggle_dropdown_accessible_label": "Lihat notifikasi",
-                "tooltip": "=> core.ref.notifications",
-                "delete_all_button": ""
+                "tooltip": "=> core.ref.notifications"
             },
             "post": {
                 "edited_text": "Telah diedit",
@@ -977,6 +977,10 @@
                 "edit_button": "=> core.ref.edit",
                 "toggle_dropdown_accessible_label": "Tampilkan/Sembunyikan menu dropdown kontrol pengguna"
             },
+            "user_email_bounced": {
+                "alert_message": "",
+                "update_button": ""
+            },
             "user_email_confirmation": {
                 "alert_message": "=> core.ref.confirmation_email_sent",
                 "resend_button": "Kirim Ulang Email Konfirmasi",
@@ -984,10 +988,6 @@
             },
             "welcome_hero": {
                 "hide": "Sembunyikan pesan selamat datang"
-            },
-            "user_email_bounced": {
-                "alert_message": "",
-                "update_button": ""
             }
         },
         "lib": {
@@ -1003,6 +1003,10 @@
             "badge": {
                 "hidden_tooltip": "Disembunyikan"
             },
+            "confirm_modal": {
+                "cancel_button": "",
+                "confirm_button": ""
+            },
             "dropdown": {
                 "toggle_dropdown_accessible_label": "Tampilkan/Sembunyikan menu dropdown"
             },
@@ -1010,6 +1014,7 @@
                 "label": "{label}:"
             },
             "edit_user": {
+                "clear_email_bounce_label": "",
                 "activate_button": "Aktifkan Pengguna",
                 "email_heading": "=> core.ref.email",
                 "email_label": "=> core.ref.email",
@@ -1021,8 +1026,7 @@
                 "title": "=> core.ref.edit_user",
                 "username_heading": "=> core.ref.username",
                 "username_label": "=> core.ref.username",
-                "nothing_available": "Anda tidak diizinkan untuk mengedit pengguna ini.",
-                "clear_email_bounce_label": ""
+                "nothing_available": "Anda tidak diizinkan untuk mengedit pengguna ini."
             },
             "error": {
                 "circular_dependencies_message": "Circular dependencies terdeteksi: {extensions}. Membatalkan. Nonaktifkan salah satu ekstensi dan coba lagi.",
@@ -1074,6 +1078,9 @@
                     }
                 },
                 "users": {
+                    "bounced": {
+                        "key": ""
+                    },
                     "email": {
                         "key": "email",
                         "hint": "example@machine.local"
@@ -1081,14 +1088,42 @@
                     "group": {
                         "key": "grup",
                         "hint": "nama kelompok tunggal atau jamak"
-                    },
-                    "bounced": {
-                        "key": ""
                     }
                 }
             },
             "group_selector": {
                 "placeholder": ""
+            },
+            "icon_image_input": {
+                "remove_button": "",
+                "replace_button": "",
+                "upload_button": ""
+            },
+            "icon_picker": {
+                "count_text": "",
+                "families": {
+                    "brands": "",
+                    "classic": "",
+                    "duotone": "",
+                    "sharp": "",
+                    "sharp_duotone": ""
+                },
+                "family_label": "",
+                "forced_style_text": "",
+                "label": "",
+                "more_text": "",
+                "no_results_text": "",
+                "open_button": "",
+                "remove_button": "",
+                "search_placeholder": "",
+                "unreadable_text": "",
+                "use_button": "",
+                "weights": {
+                    "light": "",
+                    "regular": "",
+                    "solid": "",
+                    "thin": ""
+                }
             },
             "input": {
                 "clear_button": "Bersihkan input"
@@ -1186,41 +1221,6 @@
                 "humanTimeLong": "ll",
                 "scrubber": "MMMM YYYY",
                 "userListJoinDate": "LLL"
-            },
-            "confirm_modal": {
-                "cancel_button": "",
-                "confirm_button": ""
-            },
-            "icon_image_input": {
-                "remove_button": "",
-                "replace_button": "",
-                "upload_button": ""
-            },
-            "icon_picker": {
-                "count_text": "",
-                "families": {
-                    "brands": "",
-                    "classic": "",
-                    "duotone": "",
-                    "sharp": "",
-                    "sharp_duotone": ""
-                },
-                "family_label": "",
-                "forced_style_text": "",
-                "label": "",
-                "more_text": "",
-                "no_results_text": "",
-                "open_button": "",
-                "remove_button": "",
-                "search_placeholder": "",
-                "unreadable_text": "",
-                "use_button": "",
-                "weights": {
-                    "light": "",
-                    "regular": "",
-                    "solid": "",
-                    "thin": ""
-                }
             }
         },
         "views": {
@@ -1263,9 +1263,6 @@
                 "method_not_allowed": "Halaman ini tidak mendukung metode request tersebut.",
                 "not_authenticated": "Anda tidak memiliki izin untuk mengakses halaman ini. Coba lagi setelah Anda login.",
                 "not_found": "Halaman yang Anda minta tidak dapat ditemukan.",
-                "not_found_return_link": "Kembali ke {forum}",
-                "permission_denied": "Anda tidak memiliki izin untuk mengakses halaman ini.",
-                "unknown": "Terjadi kesalahan saat mencoba memuat halaman ini.",
                 "not_found_actions_label": "",
                 "not_found_description": "",
                 "not_found_discussions_link": "",
@@ -1273,7 +1270,10 @@
                 "not_found_search_button": "",
                 "not_found_search_label": "",
                 "not_found_search_placeholder": "",
-                "not_found_title": ""
+                "not_found_title": "",
+                "not_found_return_link": "Kembali ke {forum}",
+                "permission_denied": "Anda tidak memiliki izin untuk mengakses halaman ini.",
+                "unknown": "Terjadi kesalahan saat mencoba memuat halaman ini."
             },
             "index": {
                 "all_discussions_heading": "=> core.ref.all_discussions",
@@ -1297,6 +1297,10 @@
                 "title": "=> core.ref.log_in",
                 "too_many_attempts_message": ""
             },
+            "offline": {
+                "text": "",
+                "title": ""
+            },
             "reset_password": {
                 "confirm_password_label": "Konfirmasi Password Baru",
                 "new_password_label": "Password Baru",
@@ -1312,24 +1316,20 @@
                 "success_message": "Anda telah berhasil berhenti berlangganan pemberitahuan \"{type}\" dari {forumTitle}. Jika Anda ingin menerimanya kembali, silakan [perbarui pengaturan Anda]({settingsLink}).",
                 "invalid_message": "Link berhenti berlangganan ini tidak valid atau sudah pernah digunakan. Untuk perubahan apa pun pada notifikasi email Anda dari {forumTitle}, silakan [periksa pengaturan Anda]({settingsLink})."
             },
-            "offline": {
-                "text": "",
-                "title": ""
-            },
             "unsubscribe_email_error": {
                 "title": ""
             }
         },
         "api": {
+            "app_icon_too_small_message": "",
+            "image_set_by_code_message": "",
+            "image_set_by_theme_message": "",
             "invalid_username_message": "Username hanya boleh berisi huruf, angka, dan tanda hubung. Dengan setidaknya satu huruf.",
             "invalid_filter_type": {
                 "must_be_numeric_message": "Filter {filter} harus berupa angka.",
                 "must_not_be_array_message": "Filter {filter} tidak boleh berupa array.",
                 "must_not_be_multidimensional_array_message": "Filter {filter} tidak boleh berupa array multidimensi."
-            },
-            "app_icon_too_small_message": "",
-            "image_set_by_code_message": "",
-            "image_set_by_theme_message": ""
+            }
         },
         "email": {
             "greeting": "Halo {displayName},",
@@ -1344,12 +1344,12 @@
                 "footer": {
                     "main_text": "Email ini dikirim ke {email} karena Anda berlangganan notifikasi \"{type}\" di [{forumTitle}]({forumUrl}).",
                     "main_text_plain": "Email ini dikirim ke {email} karena Anda berlangganan notifikasi \"{type}\" di {forumTitle}.",
+                    "main_text_generic": "",
+                    "main_text_generic_plain": "",
                     "unsubscribe_text": "Jika Anda ingin berhenti menerima jenis notifikasi ini, [unsubscribe here]({unsubscribeLink}).",
                     "unsubscribe_text_plain": "Jika Anda ingin berhenti menerima notifikasi jenis ini, berhenti berlangganan di sini: {unsubscribeLink}",
                     "settings_text": "Kelola pengaturan notifikasi Anda [di sini]({settingsLink}).",
-                    "settings_text_plain": "Kelola pengaturan notifikasi Anda di sini: {settingsLink}",
-                    "main_text_generic": "",
-                    "main_text_generic_plain": ""
+                    "settings_text_plain": "Kelola pengaturan notifikasi Anda di sini: {settingsLink}"
                 }
             },
             "activate_account": {
@@ -1400,6 +1400,9 @@
             "generic_confirmation_message": "Apakah Anda yakin ingin melanjutkan? Tindakan ini tidak dapat dibatalkan.",
             "icon": "Ikon",
             "icon_text": "Masukkan nama kelas ikon <a>FontAwesome</a> apa pun, <em>termasuk</em> prefiksnya (misalnya <code>fas fa-flag</code> atau <code>fa-solid fa-flag</code>).",
+            "icon_image": "",
+            "icon_image_text": "",
+            "icon_image_animated_webp_text": "",
             "invalid_login_message": "Detail login Anda salah.",
             "light_hc_mode_label": "Mode Terang Kontras Tinggi",
             "light_mode_label": "Mode Terang",
@@ -1443,10 +1446,7 @@
             "users": "Pengguna",
             "view": "Lihat",
             "write_a_reply": "Tulis Balasan...",
-            "you": "Anda",
-            "icon_image": "",
-            "icon_image_text": "",
-            "icon_image_animated_webp_text": ""
+            "you": "Anda"
         },
         "group": {
             "admin": "Admin",

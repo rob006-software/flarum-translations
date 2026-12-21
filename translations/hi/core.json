@@ -101,7 +101,6 @@
                     "min_length_label": "",
                     "min_length_help": ""
                 },
-                "title": "",
                 "sessions": {
                     "section_label": "",
                     "lifetime_label": "",
@@ -135,7 +134,8 @@
                         "label": "",
                         "help": ""
                     }
-                }
+                },
+                "title": ""
             },
             "appearance": {
                 "allow_user_color_scheme_label": "",
@@ -158,23 +158,6 @@
                 "email_logo_heading": "",
                 "email_logo_text": "",
                 "enter_hex_message": "कृपया एक हेक्साडेसिमल रंग कोड दर्ज करें।",
-                "favicon_heading": "फेविकोण",
-                "favicon_text": "फ़ोरम के शॉर्टकट आइकन के रूप में प्रदर्शित होने के लिए एक छवि अपलोड करें।",
-                "logo_heading": "लोगो",
-                "logo_text": "फ़ोरम शीर्षक के स्थान पर प्रदर्शित होने वाली छवि अपलोड करें।",
-                "logo_dark_mode_heading": "",
-                "logo_dark_mode_text": "",
-                "show_theme_selector_help": "",
-                "show_theme_selector_label": "",
-                "title": "रूप",
-                "color_scheme_label": "",
-                "color_schemes": {
-                    "auto_mode_label": "",
-                    "dark_hc_mode_label": "",
-                    "dark_mode_label": "",
-                    "light_hc_mode_label": "",
-                    "light_mode_label": ""
-                },
                 "app_icon_background_help": "",
                 "app_icon_background_label": "",
                 "app_icon_heading": "",
@@ -186,6 +169,12 @@
                 "app_start_page_options": {
                     "home_page": ""
                 },
+                "favicon_heading": "फेविकोण",
+                "favicon_text": "फ़ोरम के शॉर्टकट आइकन के रूप में प्रदर्शित होने के लिए एक छवि अपलोड करें।",
+                "logo_heading": "लोगो",
+                "logo_text": "फ़ोरम शीर्षक के स्थान पर प्रदर्शित होने वाली छवि अपलोड करें।",
+                "logo_dark_mode_heading": "",
+                "logo_dark_mode_text": "",
                 "open_as_app_help": "",
                 "open_as_app_label": "",
                 "sections": {
@@ -198,8 +187,19 @@
                         "label": ""
                     }
                 },
+                "show_theme_selector_help": "",
+                "show_theme_selector_label": "",
                 "splash_screen_background_help": "",
-                "splash_screen_background_label": ""
+                "splash_screen_background_label": "",
+                "title": "रूप",
+                "color_scheme_label": "",
+                "color_schemes": {
+                    "auto_mode_label": "",
+                    "dark_hc_mode_label": "",
+                    "dark_mode_label": "",
+                    "light_hc_mode_label": "",
+                    "light_mode_label": ""
+                }
             },
             "basics": {
                 "all_discussions_label": "=> core.ref.all_discussions",
@@ -217,34 +217,11 @@
                 "avatar_driver_text": "",
                 "forum_description_heading": "फोरम विवरण",
                 "forum_description_text": "आपके समुदाय का वर्णन करने वाला एक या दो छोटा वाक्य दर्ज करें। यह मेटा टैग में दिखाई देगा और सर्च इंजन में दिखाई देगा।",
+                "forum_short_name_heading": "",
+                "forum_short_name_text": "",
                 "forum_title_heading": "फोरम शीर्षक",
                 "home_page_heading": "प्रधम पन्ना",
                 "home_page_text": "वह पन्ना चुनें जिसे उपयोगकर्ता आपके फ़ोरम पर आने पर सबसे पहले देखेंगे।",
-                "show_language_selector_label": "भाषा चयनकर्ता दिखाएं",
-                "slug_driver_options": {
-                    "discussions": {
-                        "default": "",
-                        "utf8": ""
-                    },
-                    "users": {
-                        "default": "",
-                        "id": "",
-                        "id_with_display_name": ""
-                    }
-                },
-                "slug_driver_heading": "स्लग ड्राइवर: {model}",
-                "slug_driver_text": "इस मॉडल को स्लगिंग करने के लिए उपयोग किए जाने वाले ड्राइवर का चयन करें।",
-                "title": "मूल बातें",
-                "welcome_banner_heading": "स्वागत बैनर",
-                "welcome_banner_text": "सभी चर्चा पन्ने पर बैनर में प्रदर्शित होने वाले पाठ को कॉन्फ़िगर करें। अपने मंच पर मेहमानों का स्वागत करने के लिए इसका इस्तेमाल करें।",
-                "abandoned_extensions_heading": "",
-                "abandoned_extensions_text": "",
-                "abandoned_extensions_sync_button": "",
-                "abandoned_extensions_sync_success": "",
-                "abandoned_extensions_sync_error": "",
-                "abandoned_extensions_notify_admins_label": "",
-                "forum_short_name_heading": "",
-                "forum_short_name_text": "",
                 "sections": {
                     "extensions": {
                         "description": "",
@@ -271,8 +248,31 @@
                         "label": ""
                     }
                 },
+                "show_language_selector_label": "भाषा चयनकर्ता दिखाएं",
                 "show_post_source_label": "",
-                "show_post_source_text": ""
+                "show_post_source_text": "",
+                "slug_driver_options": {
+                    "discussions": {
+                        "default": "",
+                        "utf8": ""
+                    },
+                    "users": {
+                        "default": "",
+                        "id": "",
+                        "id_with_display_name": ""
+                    }
+                },
+                "slug_driver_heading": "स्लग ड्राइवर: {model}",
+                "slug_driver_text": "इस मॉडल को स्लगिंग करने के लिए उपयोग किए जाने वाले ड्राइवर का चयन करें।",
+                "title": "मूल बातें",
+                "welcome_banner_heading": "स्वागत बैनर",
+                "welcome_banner_text": "सभी चर्चा पन्ने पर बैनर में प्रदर्शित होने वाले पाठ को कॉन्फ़िगर करें। अपने मंच पर मेहमानों का स्वागत करने के लिए इसका इस्तेमाल करें।",
+                "abandoned_extensions_heading": "",
+                "abandoned_extensions_text": "",
+                "abandoned_extensions_sync_button": "",
+                "abandoned_extensions_sync_success": "",
+                "abandoned_extensions_sync_error": "",
+                "abandoned_extensions_notify_admins_label": ""
             },
             "create_user": {
                 "email_placeholder": "=> core.ref.email",
@@ -387,6 +387,11 @@
                 "detail": "जब <code>डिबग </code> मोड सक्रिय होता है, तो Flarum प्रत्येक अनुरोध पर अपनी <code>JavaScript</code> और <code>CSS</code> संपत्तियों का पुनर्निर्माण करेगा, और इसके परिणाम स्वरुप अन्य जानकारी भी लीक कर सकता है जैसे की डेटाबेस की गोपनीय जानकारी, एनवायरनमेंट वेरिएबल, आदि।\n\nउत्पादन में आपकी <code>config.php</code> फ़ाइल में <code>debug</code> को अक्षम करने की अत्यधिक अनुशंसा की जाती है। अधिक जानकारी के लिए <link>Flarum docs</link> देखें।\n",
                 "label": "डिबग मोड सक्रिय"
             },
+            "streaming-warning": {
+                "check_again_button": "",
+                "detail": "",
+                "label": ""
+            },
             "edit_css": {
                 "customize_text": "फलरूम की <a>डिफ़ॉल्ट शैलियों</a> के शीर्ष पर लागू करने के लिए अपना लेस्स /सीएसएस कोड जोड़कर अपने मंच की उपस्थिति को अनुकूलित करें।",
                 "submit_button": "=> core.ref.save_changes",
@@ -403,15 +408,15 @@
                 "delete_confirmation": "क्या आप वाकई इस समूह को हटाना चाहते हैं? समूह के सदस्यों को हटाया नहीं जाएगा।",
                 "hide_label": "मंच पर छुपाएं",
                 "icon_label": "=> core.ref.icon",
+                "icon_image_label": "",
+                "icon_image_animated_webp_text": "",
+                "icon_image_text": "",
                 "icon_text": "=> core.ref.icon_text",
                 "name_label": "नाम",
                 "plural_placeholder": "बहुवचन (जैसे कि मॉडस)",
                 "singular_placeholder": "एकवचन (जैसे मॉड)",
                 "submit_button": "=> core.ref.save_changes",
-                "title": "समूह बनाएँ",
-                "icon_image_label": "",
-                "icon_image_animated_webp_text": "",
-                "icon_image_text": ""
+                "title": "समूह बनाएँ"
             },
             "edit_header": {
                 "customize_text": "=> core.ref.custom_header_text",
@@ -420,6 +425,8 @@
             },
             "email": {
                 "addresses_heading": "पतों",
+                "bounce_handling_heading": "",
+                "bounce_handling_text": "",
                 "description": "ड्राइवर, सेटिंग्स और पते कॉन्फ़िगर करें जिनका उपयोग आपका फ़ोरम ईमेल भेजने के लिए करेगा।",
                 "driver_heading": "ड्राइवर चुने",
                 "driver_label": "चालक",
@@ -439,6 +446,8 @@
                 "mail_mailgun_domain_label": "डोमेन",
                 "mail_mailgun_region_label": "क्षेत्र",
                 "mail_mailgun_secret_label": "गुप्त कुंजी",
+                "mail_mailgun_webhook_signing_key_label": "",
+                "mail_mailgun_webhook_signing_key_help": "",
                 "mail_password_label": "=> core.ref.password",
                 "mail_port_label": "द्वार",
                 "mail_postmark_message_stream_label": "",
@@ -447,21 +456,10 @@
                 "mail_smtp_verify_peer_help": "",
                 "mail_username_label": "=> core.ref.username",
                 "mailgun_heading": "मेलगन सेटिंग्स",
+                "mailgun_description": "",
                 "postmark_heading": "",
                 "postmark_description": "",
                 "not_sending_message": "फ्लॉरुम अभी ईमेल नहीं भेजता है। यह चयनित ड्राइवर, या इसके कॉन्फ़िगरेशन में खराबी के कारण हो सकता है।",
-                "send_test_mail_button": "भेजें",
-                "send_test_mail_heading": "टेस्ट मेल भेजें",
-                "send_test_mail_success": "परीक्षण मेल सफलतापूर्वक भेजा गया!",
-                "send_test_mail_text": "यह उपरोक्त कॉन्फ़िगरेशन का उपयोग करके आपके ईमेल, {email} पर एक ईमेल भेजेगा।",
-                "smtp_heading": "एसएमटीपी सेटिंग्स",
-                "smtp_description": "",
-                "title": "=> core.ref.email",
-                "bounce_handling_heading": "",
-                "bounce_handling_text": "",
-                "mail_mailgun_webhook_signing_key_label": "",
-                "mail_mailgun_webhook_signing_key_help": "",
-                "mailgun_description": "",
                 "sections": {
                     "sending": {
                         "description": "",
@@ -472,14 +470,35 @@
                 "register_webhook_success": "",
                 "unregister_webhook_button": "",
                 "unregister_webhook_success": "",
+                "send_test_mail_button": "भेजें",
+                "send_test_mail_heading": "टेस्ट मेल भेजें",
+                "send_test_mail_success": "परीक्षण मेल सफलतापूर्वक भेजा गया!",
+                "send_test_mail_text": "यह उपरोक्त कॉन्फ़िगरेशन का उपयोग करके आपके ईमेल, {email} पर एक ईमेल भेजेगा।",
+                "smtp_heading": "एसएमटीपी सेटिंग्स",
+                "smtp_description": "",
                 "suppress_bounced_label": "",
                 "suppress_bounced_help": "",
+                "title": "=> core.ref.email",
                 "webhook_password_label": "",
                 "webhook_url_label": "",
                 "webhook_url_help": "",
                 "webhook_url_provision_help": "",
                 "webhook_username_label": "",
                 "webhook_username_help": ""
+            },
+            "email_bounces": {
+                "title": "",
+                "about": "",
+                "refresh": "",
+                "load_error": "",
+                "period_hour": "",
+                "period_week": "",
+                "period_month": "",
+                "period_total": "",
+                "affected": "",
+                "recovered": "",
+                "not_configured": "",
+                "view_affected": ""
             },
             "extension": {
                 "abandoned_no_replacement": "",
@@ -491,6 +510,7 @@
                 "disabled": "अक्षम",
                 "enable_to_see": "सेटिंग देखने और बदलने के लिए एक्सटेंशन सक्षम करें।",
                 "enabled": "सक्रिय",
+                "general_tab": "",
                 "info_links": {
                     "discuss": "चर्चा",
                     "documentation": "प्रलेखन",
@@ -501,6 +521,7 @@
                 },
                 "no_permissions": "हम इस एक्सटेंशन की कोई अनुमति नहीं चाहिए।",
                 "no_settings": "इस एक्सटेंशन की कोई सेटिंग नहीं है।",
+                "no_settings_or_permissions": "",
                 "open_modal": "सेटिंग्स खोलें",
                 "permissions_title": "अनुमतियां",
                 "purge_button": "निकले",
@@ -519,8 +540,6 @@
                     "title_extension": ""
                 },
                 "safe_mode_warning": "",
-                "general_tab": "",
-                "no_settings_or_permissions": "",
                 "unsaved_changes": ""
             },
             "header": {
@@ -591,6 +610,7 @@
                 "participate_heading": "भाग लेना",
                 "post_without_throttle_label": "प्रतीक्षा किए बिना कई बार उत्तर दें",
                 "read_heading": "पढ़ना",
+                "remove_scope_button": "",
                 "remove_scope_label": "",
                 "remove_scope_confirmation": "",
                 "rename_discussions_label": "चर्चाओं का नाम बदलें",
@@ -602,8 +622,7 @@
                 "view_forum_label": "फ़ोरम देखें (चर्चाएँ और उपयोगकर्ता)",
                 "view_hidden_groups_label": "छिपे हुए समूह बेडज देखें",
                 "view_last_seen_at_label": "उपयोगकर्ता को हमेशा अंतिम बार देखे जाने का समय देखें",
-                "view_post_ips_label": "पोस्ट आईपी पते देखें",
-                "remove_scope_button": ""
+                "view_post_ips_label": "पोस्ट आईपी पते देखें"
             },
             "permissions_controls": {
                 "allow_indefinitely_button": "अनिश्चित काल के लिए",
@@ -628,13 +647,14 @@
             },
             "upload_image": {
                 "remove_button": "=> core.ref.remove",
-                "upload_button": "एक छवि चुनें..।",
                 "set_by_extension_text": "",
-                "set_in_code_text": ""
+                "set_in_code_text": "",
+                "upload_button": "एक छवि चुनें..।"
             },
             "users": {
                 "create_user_button": "नए उपयोगकर्ता",
                 "description": "आपके फ़ोरम के सभी उपयोगकर्ताओं की पृष्ठांकित सूची।",
+                "filters_label": "",
                 "grid": {
                     "columns": {
                         "display_name": {
@@ -644,6 +664,10 @@
                             "title": "=> core.ref.email",
                             "visibility_hide": "ईमेल पता छुपाएं",
                             "visibility_show": "ईमेल पता दिखाएं"
+                        },
+                        "email_bounced": {
+                            "title": "",
+                            "bounced": ""
                         },
                         "group_badges": {
                             "no_badges": "कुछ नहीं",
@@ -665,37 +689,13 @@
                         "username": {
                             "profile_link_tooltip": "{username} की प्रोफ़ाइल पर जाएं",
                             "title": "=> core.ref.username"
-                        },
-                        "email_bounced": {
-                            "title": "",
-                            "bounced": ""
                         }
                     },
                     "invalid_column_content": "अमान्य"
                 },
                 "search_placeholder": "=> core.ref.search_users",
                 "title": "=> core.ref.users",
-                "total_users": "कुल उपयोगकर्ता: {count}",
-                "filters_label": ""
-            },
-            "streaming-warning": {
-                "check_again_button": "",
-                "detail": "",
-                "label": ""
-            },
-            "email_bounces": {
-                "title": "",
-                "about": "",
-                "refresh": "",
-                "load_error": "",
-                "period_hour": "",
-                "period_week": "",
-                "period_month": "",
-                "period_total": "",
-                "affected": "",
-                "recovered": "",
-                "not_configured": "",
-                "view_affected": ""
+                "total_users": "कुल उपयोगकर्ता: {count}"
             }
         },
         "forum": {
@@ -714,12 +714,12 @@
             },
             "composer": {
                 "close_tooltip": "बंद करे",
+                "discard_button": "",
                 "exit_full_screen_tooltip": "पूर्ण स्क्रीन से बाहर निकलें",
                 "full_screen_tooltip": "पूर्ण स्क्रीन",
+                "keep_writing_button": "",
                 "minimize_tooltip": "छोटा करना",
                 "preview_tooltip": "पूर्वावलोकन",
-                "discard_button": "",
-                "keep_writing_button": "",
                 "restore_tooltip": ""
             },
             "composer_discussion": {
@@ -790,16 +790,16 @@
             "index": {
                 "all_discussions_link": "=> core.ref.all_discussions",
                 "cannot_start_discussion_button": "चर्चा शुरू नहीं कर सकते",
+                "mark_all_as_read_button": "",
                 "mark_all_as_read_confirmation": "क्या आप वाकई सभी चर्चाओं को पठित के रूप में चिह्नित करना चाहते हैं?",
                 "mark_all_as_read_tooltip": "=> core.ref.mark_all_as_read",
+                "mark_filtered_as_read_button": "",
+                "mark_filtered_as_read_confirmation": "",
                 "meta_title_text": "=> core.ref.all_discussions",
                 "refresh_tooltip": "",
                 "start_discussion_button": "=> core.ref.start_a_discussion",
                 "skip_to_main_content": "",
-                "toggle_sidenav_dropdown_accessible_label": "नेविगेशन ड्रॉपडाउन मेनू टॉगल करें",
-                "mark_all_as_read_button": "",
-                "mark_filtered_as_read_button": "",
-                "mark_filtered_as_read_confirmation": ""
+                "toggle_sidenav_dropdown_accessible_label": "नेविगेशन ड्रॉपडाउन मेनू टॉगल करें"
             },
             "index_sort": {
                 "az_button": "",
@@ -823,6 +823,7 @@
                 "username_or_email_placeholder": ""
             },
             "notifications": {
+                "delete_all_button": "",
                 "delete_all_confirm": "",
                 "delete_all_tooltip": "सभी सूचनाएं हटाएं",
                 "discussion_renamed_text": "{username} ने शीर्षक बदल दिया",
@@ -831,8 +832,7 @@
                 "mark_as_read_tooltip": "पढ़े हुए का चिह्न",
                 "title": "=> core.ref.notifications",
                 "toggle_dropdown_accessible_label": "सूचनाएं देखें",
-                "tooltip": "=> core.ref.notifications",
-                "delete_all_button": ""
+                "tooltip": "=> core.ref.notifications"
             },
             "post": {
                 "edited_text": "संपादित",
@@ -977,6 +977,10 @@
                 "edit_button": "=> core.ref.edit",
                 "toggle_dropdown_accessible_label": "उपयोगकर्ता नियंत्रण ड्रॉपडाउन मेनू टॉगल करे"
             },
+            "user_email_bounced": {
+                "alert_message": "",
+                "update_button": ""
+            },
             "user_email_confirmation": {
                 "alert_message": "=> core.ref.confirmation_email_sent",
                 "resend_button": "पुष्टिकरण ईमेल पुन: भेजें",
@@ -984,10 +988,6 @@
             },
             "welcome_hero": {
                 "hide": "स्वागत संदेश छुपाएं"
-            },
-            "user_email_bounced": {
-                "alert_message": "",
-                "update_button": ""
             }
         },
         "lib": {
@@ -1003,6 +1003,10 @@
             "badge": {
                 "hidden_tooltip": "छिपा हुआ"
             },
+            "confirm_modal": {
+                "cancel_button": "",
+                "confirm_button": ""
+            },
             "dropdown": {
                 "toggle_dropdown_accessible_label": "ड्रॉपडाउन मेनू टॉगल करें"
             },
@@ -1010,6 +1014,7 @@
                 "label": "{label}:"
             },
             "edit_user": {
+                "clear_email_bounce_label": "",
                 "activate_button": "उपयोगकर्ता को सक्रिय करें",
                 "email_heading": "=> core.ref.email",
                 "email_label": "=> core.ref.email",
@@ -1021,8 +1026,7 @@
                 "title": "=> core.ref.edit_user",
                 "username_heading": "=> core.ref.username",
                 "username_label": "=> core.ref.username",
-                "nothing_available": "आपको इस उपयोगकर्ता को संपादित करने की अनुमति नहीं है।",
-                "clear_email_bounce_label": ""
+                "nothing_available": "आपको इस उपयोगकर्ता को संपादित करने की अनुमति नहीं है।"
             },
             "error": {
                 "circular_dependencies_message": "परिपत्र निर्भरता का पता चला: {extensions}। गर्भपात. कृपया किसी एक एक्सटेंशन को अक्षम करें और पुनः प्रयास करें।",
@@ -1074,6 +1078,9 @@
                     }
                 },
                 "users": {
+                    "bounced": {
+                        "key": ""
+                    },
                     "email": {
                         "key": "",
                         "hint": ""
@@ -1081,14 +1088,42 @@
                     "group": {
                         "key": "",
                         "hint": ""
-                    },
-                    "bounced": {
-                        "key": ""
                     }
                 }
             },
             "group_selector": {
                 "placeholder": ""
+            },
+            "icon_image_input": {
+                "remove_button": "",
+                "replace_button": "",
+                "upload_button": ""
+            },
+            "icon_picker": {
+                "count_text": "",
+                "families": {
+                    "brands": "",
+                    "classic": "",
+                    "duotone": "",
+                    "sharp": "",
+                    "sharp_duotone": ""
+                },
+                "family_label": "",
+                "forced_style_text": "",
+                "label": "",
+                "more_text": "",
+                "no_results_text": "",
+                "open_button": "",
+                "remove_button": "",
+                "search_placeholder": "",
+                "unreadable_text": "",
+                "use_button": "",
+                "weights": {
+                    "light": "",
+                    "regular": "",
+                    "solid": "",
+                    "thin": ""
+                }
             },
             "input": {
                 "clear_button": ""
@@ -1186,41 +1221,6 @@
                 "humanTimeLong": "",
                 "scrubber": "",
                 "userListJoinDate": ""
-            },
-            "confirm_modal": {
-                "cancel_button": "",
-                "confirm_button": ""
-            },
-            "icon_image_input": {
-                "remove_button": "",
-                "replace_button": "",
-                "upload_button": ""
-            },
-            "icon_picker": {
-                "count_text": "",
-                "families": {
-                    "brands": "",
-                    "classic": "",
-                    "duotone": "",
-                    "sharp": "",
-                    "sharp_duotone": ""
-                },
-                "family_label": "",
-                "forced_style_text": "",
-                "label": "",
-                "more_text": "",
-                "no_results_text": "",
-                "open_button": "",
-                "remove_button": "",
-                "search_placeholder": "",
-                "unreadable_text": "",
-                "use_button": "",
-                "weights": {
-                    "light": "",
-                    "regular": "",
-                    "solid": "",
-                    "thin": ""
-                }
             }
         },
         "views": {
@@ -1263,9 +1263,6 @@
                 "method_not_allowed": "",
                 "not_authenticated": "आपको इस पन्ने का उपयोग करने की अनुमति नहीं है। लॉग इन करने के बाद पुनः प्रयास करें।",
                 "not_found": "आपने जिस पन्ने का अनुरोध किया है वह नहीं मिल सका।",
-                "not_found_return_link": "{forum} पर लौटें",
-                "permission_denied": "आपको इस पन्ने को उपयोग करने की अनुमति नहीं है।",
-                "unknown": "इस पन्ने को लाने का प्रयास करते समय एक खराबी हुई।",
                 "not_found_actions_label": "",
                 "not_found_description": "",
                 "not_found_discussions_link": "",
@@ -1273,7 +1270,10 @@
                 "not_found_search_button": "",
                 "not_found_search_label": "",
                 "not_found_search_placeholder": "",
-                "not_found_title": ""
+                "not_found_title": "",
+                "not_found_return_link": "{forum} पर लौटें",
+                "permission_denied": "आपको इस पन्ने को उपयोग करने की अनुमति नहीं है।",
+                "unknown": "इस पन्ने को लाने का प्रयास करते समय एक खराबी हुई।"
             },
             "index": {
                 "all_discussions_heading": "=> core.ref.all_discussions",
@@ -1297,6 +1297,10 @@
                 "title": "",
                 "too_many_attempts_message": ""
             },
+            "offline": {
+                "text": "",
+                "title": ""
+            },
             "reset_password": {
                 "confirm_password_label": "नए पासवर्ड की पुष्टि करें",
                 "new_password_label": "नए पासवर्ड",
@@ -1312,24 +1316,20 @@
                 "success_message": "",
                 "invalid_message": ""
             },
-            "offline": {
-                "text": "",
-                "title": ""
-            },
             "unsubscribe_email_error": {
                 "title": ""
             }
         },
         "api": {
+            "app_icon_too_small_message": "",
+            "image_set_by_code_message": "",
+            "image_set_by_theme_message": "",
             "invalid_username_message": "",
             "invalid_filter_type": {
                 "must_be_numeric_message": "{filter} फ़िल्टर संख्यात्मक होना चाहिए।",
                 "must_not_be_array_message": "{filter} फ़िल्टर एक सरणी नहीं होना चाहिए।",
                 "must_not_be_multidimensional_array_message": "{filter} फ़िल्टर एक बहुआयामी सरणी नहीं होना चाहिए।"
-            },
-            "app_icon_too_small_message": "",
-            "image_set_by_code_message": "",
-            "image_set_by_theme_message": ""
+            }
         },
         "email": {
             "greeting": "",
@@ -1344,12 +1344,12 @@
                 "footer": {
                     "main_text": "",
                     "main_text_plain": "",
+                    "main_text_generic": "",
+                    "main_text_generic_plain": "",
                     "unsubscribe_text": "",
                     "unsubscribe_text_plain": "",
                     "settings_text": "",
-                    "settings_text_plain": "",
-                    "main_text_generic": "",
-                    "main_text_generic_plain": ""
+                    "settings_text_plain": ""
                 }
             },
             "activate_account": {
@@ -1400,6 +1400,9 @@
             "generic_confirmation_message": "क्या आप सुनिश्चित रूप से आगे बढ़ना चाहते हैं? इस एक्शन को वापस नहीं किया जा सकता।",
             "icon": "आइकन",
             "icon_text": "किसी भी <a>FontAwesome</a> आइकन वर्ग का नाम दर्ज करें, <em>सहित</em> <code>fas fa-</code> उपसर्ग।",
+            "icon_image": "",
+            "icon_image_text": "",
+            "icon_image_animated_webp_text": "",
             "invalid_login_message": "",
             "light_hc_mode_label": "",
             "light_mode_label": "",
@@ -1443,10 +1446,7 @@
             "users": "उपयोगकर्ता",
             "view": "दृष्टि",
             "write_a_reply": "जवाब लिखें...",
-            "you": "आप",
-            "icon_image": "",
-            "icon_image_text": "",
-            "icon_image_animated_webp_text": ""
+            "you": "आप"
         },
         "group": {
             "admin": "व्यवस्थापक",

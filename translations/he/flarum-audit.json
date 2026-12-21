@@ -65,6 +65,7 @@
                     "tag": "",
                     "user": ""
                 },
+                "unknownPostUser": "",
                 "genericResource": {
                     "comment": "",
                     "post": ""
@@ -80,9 +81,9 @@
                     "session": "",
                     "api_key": "",
                     "access_token": "",
+                    "mcp": "",
                     "cli": "",
-                    "unknown": "",
-                    "mcp": ""
+                    "unknown": ""
                 },
                 "controls": {
                     "title": "",
@@ -137,27 +138,26 @@
                     "avatar_removed": "",
                     "created": "",
                     "deleted": "",
+                    "email_bounced": "",
+                    "email_bounced_unmatched": "",
                     "email_changed": "",
                     "email_change_requested": "",
+                    "email_complained": "",
+                    "email_complained_unmatched": "",
                     "groups_changed": "",
                     "logged_in": "",
                     "logged_in_with_provider": "",
                     "logged_out": "",
+                    "logged_out_everywhere": "",
+                    "login_failed": "",
+                    "login_failed_unmatched": "",
                     "password_changed": "",
                     "password_change_requested": "",
                     "password_reset_attempted": "",
                     "password_reset_attempted_unmatched": "",
                     "provider_connected": "",
-                    "username_changed": "",
-                    "email_bounced": "",
-                    "email_bounced_unmatched": "",
-                    "email_complained": "",
-                    "email_complained_unmatched": "",
-                    "logged_out_everywhere": "",
-                    "login_failed": "",
-                    "login_failed_unmatched": ""
-                },
-                "unknownPostUser": ""
+                    "username_changed": ""
+                }
             }
         }
     }

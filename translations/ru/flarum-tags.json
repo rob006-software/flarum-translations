@@ -19,15 +19,15 @@
                 "description_label": "Описание",
                 "hide_label": "Скрыть темы с этим тегом из общего списка",
                 "icon_label": "=> core.ref.icon",
+                "icon_image_label": "",
+                "icon_image_animated_webp_text": "",
+                "icon_image_text": "",
                 "icon_text": "=> core.ref.icon_text",
                 "name_label": "=> flarum-tags.ref.name",
                 "name_placeholder": "=> flarum-tags.ref.name",
                 "slug_label": "Путь",
                 "submit_button": "=> core.ref.save_changes",
-                "title": "Создать тег",
-                "icon_image_label": "",
-                "icon_image_animated_webp_text": "",
-                "icon_image_text": ""
+                "title": "Создать тег"
             },
             "nav": {
                 "tags_button": "=> flarum-tags.ref.tags",
@@ -39,8 +39,18 @@
                 "restrict_by_tag_heading": "По тегу",
                 "tag_discussions_label": "Изменять теги тем"
             },
+            "sections": {
+                "requirements": {
+                    "label": "",
+                    "description": ""
+                }
+            },
             "settings": {
                 "button_text": "=> flarum-tags.ref.choose_tags"
+            },
+            "tabs": {
+                "settings": "",
+                "tags": ""
             },
             "tag_settings": {
                 "range_separator_text": " - ",
@@ -58,17 +68,11 @@
                 "primary_heading": "Основные",
                 "secondary_heading": "Дополнительные",
                 "settings_heading": "Настройки"
-            },
-            "sections": {
-                "requirements": {
-                    "label": "",
-                    "description": ""
-                }
-            },
-            "tabs": {
-                "settings": "",
-                "tags": ""
             }
+        },
+        "api": {
+            "cannot_change_is_primary_message": "",
+            "parent_must_be_primary_message": ""
         },
         "forum": {
             "all_tags": {
@@ -132,9 +136,6 @@
             "choose_tags_placeholder": "{count, plural, one {Укажите ещё # тег} few {Укажите ещё # тега} other {Укажите ещё # тегов}}",
             "name": "Название",
             "tags": "Теги"
-        },
-        "api": {
-            "cannot_change_is_primary_message": ""
         }
     },
     "flarum-audit": {

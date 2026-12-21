@@ -2,16 +2,16 @@
     "flarum-messages": {
         "admin": {
             "permissions": {
-                "send_messages_label": "Private Nachrichten senden",
-                "message_users_without_permission_label": "Nachrichten an Empfänger ohne Nachrichtenberechtigung senden",
-                "delete_own_messages_label": "Eigene Nachrichten löschen",
-                "send_without_throttle_label": "Nachrichten ohne Drosselung senden",
-                "view_ips_label": "IP-Adressen von Nachrichten anzeigen",
                 "delete_messages_forever_label": "Nachrichten dauerhaft löschen",
                 "edit_own_messages_label": "Eigene Nachrichten bearbeiten",
                 "flag_messages_label": "Nachrichten melden",
                 "message_groups_label": "Konversationen in Gruppen starten",
+                "send_messages_label": "Private Nachrichten senden",
+                "message_users_without_permission_label": "Nachrichten an Empfänger ohne Nachrichtenberechtigung senden",
                 "remove_members_label": "Mitglieder aus Gruppenunterhaltungen entfernen",
+                "delete_own_messages_label": "Eigene Nachrichten löschen",
+                "send_without_throttle_label": "Nachrichten ohne Drosselung senden",
+                "view_ips_label": "IP-Adressen von Nachrichten anzeigen",
                 "view_message_flags_label": "Gemeldete Nachrichten anzeigen und verwerfen"
             },
             "sections": {
@@ -30,43 +30,56 @@
             }
         },
         "forum": {
+            "compose_link": {
+                "cannot_send_message_text": "Du hast keine Berechtigung, Nachrichten zu senden.",
+                "more_recipients_text": "{count, plural, one {# anderer} other {# andere}}",
+                "recipients_skipped_text": "{count, plural, one {Dieser Empfänger konnte nicht hinzugefügt werden} other {Diese Empfänger konnten nicht hinzugefügt werden}}: {recipients}"
+            },
             "composer": {
                 "discard_confirmation": "Du hast deine Nachricht nicht gesendet. Möchtest du sie wirklich verwerfen?",
                 "placeholder": "Schreib eine Nachricht...",
                 "recipients": "Empfänger",
                 "submit_button": "Nachricht senden",
-                "to": "An:",
-                "title": "Neue Nachricht"
+                "title": "Neue Nachricht",
+                "to": "An:"
+            },
+            "composer_edit": {
+                "discard_confirmation": "=> core.forum.composer_edit.discard_confirmation",
+                "submit_button": "=> core.ref.save_changes",
+                "title": "Nachricht bearbeiten"
+            },
+            "add_members_modal": {
+                "title": "Leute zu dieser Unterhaltung hinzufügen"
             },
             "dialog_list": {
                 "load_more_button": "=> core.ref.load_more",
                 "mark_as_read_tooltip": "Als gelesen markieren",
+                "group_last_message_preview": "{username}: {content}",
                 "own_last_message_preview": "Du: {content}",
                 "title": "Nachrichten",
                 "unread_count_text": "{count} ungelesen",
-                "view_all": "Alle Nachrichten ansehen",
-                "group_last_message_preview": "{username}: {content}"
+                "view_all": "Alle Nachrichten ansehen"
             },
             "dialog_section": {
-                "back_label": "Zurück",
                 "cannot_reply_text": "Dieser Benutzer kann nicht antworten",
                 "controls": {
-                    "details_button": "Details",
                     "add_members_button": "Mitglieder hinzufügen",
+                    "details_button": "Details",
                     "leave_button": "Unterhaltung verlassen",
                     "rename_button": "Unterhaltung umbenennen"
                 },
                 "controls_toggle_label": "Dialogsteuerungsaktionen",
                 "details_modal": {
+                    "add_members_button": "Mitglieder oder Gruppen hinzufügen",
                     "created_at": "Erstellungsdatum",
                     "recipients": "Teilnehmer",
-                    "title": "Konversationsdetails",
-                    "add_members_button": "Mitglieder oder Gruppen hinzufügen",
                     "remove_button": "{name} entfernen",
-                    "remove_confirmation": "{name} aus dieser Unterhaltung entfernen? Die Person sieht diese Unterhaltung dann nicht mehr und wird auch nicht über neue Nachrichten darin benachrichtigt, es sei denn, jemand fügt sie erneut hinzu. Ihre bisherigen Beiträge bleiben erhalten."
+                    "remove_confirmation": "{name} aus dieser Unterhaltung entfernen? Die Person sieht diese Unterhaltung dann nicht mehr und wird auch nicht über neue Nachrichten darin benachrichtigt, es sei denn, jemand fügt sie erneut hinzu. Ihre bisherigen Beiträge bleiben erhalten.",
+                    "title": "Konversationsdetails"
                 },
                 "leave_confirmation": "Diese Unterhaltung verlassen? Dann wirst du sie nicht mehr sehen und auch nicht mehr über neue Nachrichten darin benachrichtigt. Was du geschrieben hast, bleibt für die anderen sichtbar.",
-                "members_button": "{count, plural, one {# Mitglied} other {# Mitglieder}}"
+                "members_button": "{count, plural, one {# Mitglied} other {# Mitglieder}}",
+                "back_label": "Zurück"
             },
             "header": {
                 "dropdown_tooltip": "Nachrichten"
@@ -79,81 +92,6 @@
                 "newest_button": "Neueste",
                 "oldest_button": "Älteste"
             },
-            "message_controls": {
-                "delete_button": "Löschen",
-                "delete_confirmation": "Möchtest du diese Nachricht wirklich löschen? Diese Aktion kann nicht rückgängig gemacht werden.",
-                "delete_forever_button": "=> core.ref.delete_forever",
-                "delete_forever_confirmation": "Möchtest du diese Nachricht wirklich endgültig löschen? Diese Aktion kann nicht rückgängig gemacht werden.",
-                "edit_button": "=> core.ref.edit",
-                "report_button": "Melden",
-                "restore_button": "=> core.ref.restore"
-            },
-            "messages_page": {
-                "cannot_send_message_button": "Kann keine Nachricht senden",
-                "empty_text": "Keine neuen Nachrichten",
-                "hero": {
-                    "title": "Nachrichten",
-                    "subtitle": "Deine privaten Unterhaltungen mit anderen Benutzern"
-                },
-                "mark_all_as_read_tooltip": "Alle als gelesen markieren",
-                "refresh_tooltip": "Aktualisieren",
-                "send_message_button": "Nachricht senden",
-                "stream": {
-                    "load_previous_button": "Vorherige Nachrichten laden",
-                    "load_next_button": "Nächste Nachrichten laden",
-                    "start_of_the_conversation": "Beginn der Unterhaltung",
-                    "time_lapsed_text": "=> core.forum.post_stream.time_lapsed_text",
-                    "name_removed_text": "{username} hat den Namen der Unterhaltung entfernt",
-                    "renamed_text": "{username} hat die Unterhaltung „{name}“ benannt",
-                    "user_left_text": "{username} hat die Unterhaltung verlassen",
-                    "users_added_text": "{username} hat {users} hinzugefügt",
-                    "users_removed_text": "{username} hat {users} entfernt",
-                    "groups_added_text": "{username} hat {groups} hinzugefügt",
-                    "groups_removed_text": "{username} hat {groups} entfernt"
-                },
-                "title": "Nachrichten",
-                "no_dialog_text": "Wähle eine Unterhaltung, um sie zu lesen"
-            },
-            "recipient_selection_modal": {
-                "cannot_reply_text": "Kann nicht auf Nachrichten antworten",
-                "title": "Wähle die Empfänger für diese Nachricht",
-                "groups_heading": "Gruppen",
-                "groups_help": "Aktuelle und zukünftige Mitglieder dieser Gruppen können die gesamte Unterhaltung lesen. Bis zu 10 Gruppen.",
-                "refuses_new_messages_text": "Nimmt keine neuen Nachrichten an"
-            },
-            "search_source": {
-                "conversation_with": "Unterhaltung mit {username}",
-                "heading": "Nachrichten"
-            },
-            "settings": {
-                "notify_message_received_label": "Jemand schickt mir eine Nachricht",
-                "notify_message_liked_label": "Jemand liked eine meiner Nachrichten",
-                "privacy_disclose_read_receipts_label": "Anderen anzeigen, wenn ich ihre Nachrichten gelesen habe (und sehen, wann sie meine gelesen haben)",
-                "privacy_refuse_new_messages_help": "Mitarbeiter des Forums können dir weiterhin Nachrichten senden, und die Unterhaltungen, an denen du bereits teilnimmst, laufen weiter.",
-                "privacy_refuse_new_messages_label": "Andere dürfen keine privaten Unterhaltungen mit mir beginnen"
-            },
-            "user_controls": {
-                "send_message_button": "Nachricht senden",
-                "cannot_reply_text": "Dieser Benutzer kann nicht antworten",
-                "refuses_new_messages_text": "Diese Benutzer nimmt keine neuen Nachrichten an"
-            },
-            "notifications": {
-                "message_received_text": "Benachrichtigung über dein Erhalt einer Nachricht von {user}",
-                "message_liked_text": "{username} hat deine Nachricht geliked"
-            },
-            "compose_link": {
-                "cannot_send_message_text": "Du hast keine Berechtigung, Nachrichten zu senden.",
-                "more_recipients_text": "{count, plural, one {# anderer} other {# andere}}",
-                "recipients_skipped_text": "{count, plural, one {Dieser Empfänger konnte nicht hinzugefügt werden} other {Diese Empfänger konnten nicht hinzugefügt werden}}: {recipients}"
-            },
-            "composer_edit": {
-                "discard_confirmation": "=> core.forum.composer_edit.discard_confirmation",
-                "submit_button": "=> core.ref.save_changes",
-                "title": "Nachricht bearbeiten"
-            },
-            "add_members_modal": {
-                "title": "Leute zu dieser Unterhaltung hinzufügen"
-            },
             "message": {
                 "deleted_text": "Diese Nachricht wurde gelöscht.",
                 "edited_text": "=> core.forum.post.edited_text",
@@ -164,6 +102,15 @@
                     "read_tooltip": "Gelesen",
                     "sent_tooltip": "Gesendet"
                 }
+            },
+            "message_controls": {
+                "delete_button": "Löschen",
+                "delete_confirmation": "Möchtest du diese Nachricht wirklich löschen? Diese Aktion kann nicht rückgängig gemacht werden.",
+                "delete_forever_button": "=> core.ref.delete_forever",
+                "delete_forever_confirmation": "Möchtest du diese Nachricht wirklich endgültig löschen? Diese Aktion kann nicht rückgängig gemacht werden.",
+                "edit_button": "=> core.ref.edit",
+                "report_button": "Melden",
+                "restore_button": "=> core.ref.restore"
             },
             "message_flags": {
                 "empty_text": "Keine gemeldeten Nachrichten",
@@ -180,6 +127,32 @@
                 "reported_label": "Gemeldet",
                 "show_copy_button": "Zeige an, was sie geteilt haben ({count, plural, one {# Nachricht} other {# Nachrichten}})",
                 "title": "Gemeldete Nachricht"
+            },
+            "messages_page": {
+                "cannot_send_message_button": "Kann keine Nachricht senden",
+                "empty_text": "Keine neuen Nachrichten",
+                "hero": {
+                    "title": "Nachrichten",
+                    "subtitle": "Deine privaten Unterhaltungen mit anderen Benutzern"
+                },
+                "mark_all_as_read_tooltip": "Alle als gelesen markieren",
+                "no_dialog_text": "Wähle eine Unterhaltung, um sie zu lesen",
+                "refresh_tooltip": "Aktualisieren",
+                "send_message_button": "Nachricht senden",
+                "stream": {
+                    "load_previous_button": "Vorherige Nachrichten laden",
+                    "load_next_button": "Nächste Nachrichten laden",
+                    "name_removed_text": "{username} hat den Namen der Unterhaltung entfernt",
+                    "renamed_text": "{username} hat die Unterhaltung „{name}“ benannt",
+                    "start_of_the_conversation": "Beginn der Unterhaltung",
+                    "user_left_text": "{username} hat die Unterhaltung verlassen",
+                    "users_added_text": "{username} hat {users} hinzugefügt",
+                    "users_removed_text": "{username} hat {users} entfernt",
+                    "groups_added_text": "{username} hat {groups} hinzugefügt",
+                    "groups_removed_text": "{username} hat {groups} entfernt",
+                    "time_lapsed_text": "=> core.forum.post_stream.time_lapsed_text"
+                },
+                "title": "Nachrichten"
             },
             "read_by_modal": {
                 "title": "Gelesen von"
@@ -202,38 +175,65 @@
                 "name_label": "Name",
                 "submit_button": "Speichern",
                 "title": "Unterhaltung umbenennen"
+            },
+            "recipient_selection_modal": {
+                "groups_heading": "Gruppen",
+                "groups_help": "Aktuelle und zukünftige Mitglieder dieser Gruppen können die gesamte Unterhaltung lesen. Bis zu 10 Gruppen.",
+                "cannot_reply_text": "Kann nicht auf Nachrichten antworten",
+                "refuses_new_messages_text": "Nimmt keine neuen Nachrichten an",
+                "title": "Wähle die Empfänger für diese Nachricht"
+            },
+            "search_source": {
+                "conversation_with": "Unterhaltung mit {username}",
+                "heading": "Nachrichten"
+            },
+            "settings": {
+                "notify_message_liked_label": "Jemand liked eine meiner Nachrichten",
+                "notify_message_received_label": "Jemand schickt mir eine Nachricht",
+                "privacy_disclose_read_receipts_label": "Anderen anzeigen, wenn ich ihre Nachrichten gelesen habe (und sehen, wann sie meine gelesen haben)",
+                "privacy_refuse_new_messages_help": "Mitarbeiter des Forums können dir weiterhin Nachrichten senden, und die Unterhaltungen, an denen du bereits teilnimmst, laufen weiter.",
+                "privacy_refuse_new_messages_label": "Andere dürfen keine privaten Unterhaltungen mit mir beginnen"
+            },
+            "user_controls": {
+                "send_message_button": "Nachricht senden",
+                "cannot_reply_text": "Dieser Benutzer kann nicht antworten",
+                "refuses_new_messages_text": "Diese Benutzer nimmt keine neuen Nachrichten an"
+            },
+            "notifications": {
+                "message_liked_text": "{username} hat deine Nachricht geliked",
+                "message_received_text": "Benachrichtigung über dein Erhalt einer Nachricht von {user}"
             }
         },
         "email": {
             "message_received": {
                 "subject": "{user_display_name} hat dir eine Nachricht gesendet",
+                "group_subject": "{user_display_name} hat dir eine Nachricht geschickt und {count, plural, one {einem weiteren} other {# weiteren}}",
                 "plain": {
                     "body": "{user_display_name} hat dir eine Nachricht gesendet.\n\n{url}\n\n---\n\n{content}\n\n---\n\nDu erhältst keine weiteren E-Mails zu dieser Unterhaltung, bis du diese gelesen hast.\n"
                 },
                 "html": {
                     "body": "{user_display_name} hat dir eine [neue Nachricht]({url}) gesendet.\n\nDu erhältst keine weiteren E-Mails zu dieser Unterhaltung, bis du diese gelesen hast.\n"
-                },
-                "group_subject": "{user_display_name} hat dir eine Nachricht geschickt und {count, plural, one {einem weiteren} other {# weiteren}}"
+                }
             }
         },
         "lib": {
-            "dialog": {
-                "title": "Unterhaltung {username}",
-                "private_group_title": "Private Unterhaltung",
-                "group_title": "{names}{others, plural, =0 {} other { +#}}"
-            },
-            "no_other_members_message": "Sonst ist niemand in dieser Unterhaltung.",
-            "recipient_cannot_reply_message": "{username} kann nicht auf Nachrichten antworten.",
-            "recipient_unavailable_message": "{username} kann keine Nachrichten empfangen.",
             "too_many_groups_message": "Eine Nachricht darf an maximal {count} Gruppen gehen.",
             "groups_unavailable_message": "Diese Gruppen können keine Nachrichten empfangen.",
             "not_members_message": "Nur diejenigen, die an der Unterhaltung beteiligt sind, können daraus ausgeschlossen werden.",
             "cannot_remove_administrator_message": "Nur ein Moderator kann Administratoren aus einer Unterhaltung entfernen.",
             "cannot_remove_member_message": "Nur ein Moderator kann diese Änderung an den Mitgliedern in der Unterhaltung vornehmen.",
             "cannot_bring_back_message": "Nur derjenige, der die Unterhaltung gestartet hat, oder ein Moderator kann jemanden zurückholen, der die Unterhaltung verlassen hat oder aus ihr entfernt wurde.",
+            "dialog": {
+                "private_group_title": "Private Unterhaltung",
+                "title": "Unterhaltung {username}",
+                "group_title": "{names}{others, plural, =0 {} other { +#}}"
+            },
+            "no_other_members_message": "Sonst ist niemand in dieser Unterhaltung.",
+            "recipient_cannot_reply_message": "{username} kann nicht auf Nachrichten antworten.",
             "recipient_refuses_message": "{username} nimmt keine neuen Nachrichten an.",
             "remove_yourself_message": "Verlasse die Unterhaltung, um dich zu entfernen.",
             "add_yourself_message": "Du kannst dich nicht selbst zu einer Unterhaltung hinzufügen.",
+            "recipient_unavailable_message": "{username} kann keine Nachrichten empfangen.",
             "too_many_recipients_message": "{count, plural, one {Eine Nachricht kann nur an ein Mitglied gesendet werden.} other {Eine Nachricht kann an höchstens # Mitglieder gesendet werden.}}"
         }
     },

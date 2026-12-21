@@ -4,15 +4,15 @@
             "permissions": {
                 "mention_groups_label": "Wspominanie grup"
             },
-            "settings": {
-                "allow_username_format_label": "Pozwól na wspominanie używając nazwy użytkownika (@login)",
-                "allow_username_format_text": "Obecny format wspominania o użytkownikach to @\"Nazwa Wyświetlana\"#ID.\nTo ustawienie pozwala korzystać ze starego formatu (@login), zostanie on jednak przekonwertowany na nowy format podczas zapisywania.\n"
-            },
             "sections": {
                 "format": {
                     "description": "Jaką składnię mogą wpisywać użytkownicy, aby wspomnieć o innym użytkowniku.",
                     "label": "Format wzmianek"
                 }
+            },
+            "settings": {
+                "allow_username_format_label": "Pozwól na wspominanie używając nazwy użytkownika (@login)",
+                "allow_username_format_text": "Obecny format wspominania o użytkownikach to @\"Nazwa Wyświetlana\"#ID.\nTo ustawienie pozwala korzystać ze starego formatu (@login), zostanie on jednak przekonwertowany na nowy format podczas zapisywania.\n"
             }
         },
         "forum": {
@@ -32,13 +32,13 @@
             },
             "post": {
                 "mentioned_by_more_text": "{count, plural, one {# odpowiedź więcej} other {# odpowiedzi więcej}}.",
+                "mentioned_by_self_only_text": "{users} odpowiedziałeś na to.",
                 "mentioned_by_self_text": "{count, plural, one {{users} odpowiedziałeś na to} other {{users} odpowiedzieliście na to}}.",
                 "mentioned_by_text": "{users} {count, plural, one {odpowiedział na to} =2 {odpowiedzieli na to} =3 {odpowiedzieli na to} =4 {odpowiedzieli na to} other {odpowiedziało na to}}.",
                 "others_text": "=> core.ref.some_others",
                 "quote_button": "Cytuj",
                 "reply_link": "=> core.ref.reply",
-                "you_text": "=> core.ref.you",
-                "mentioned_by_self_only_text": "{users} odpowiedziałeś na to."
+                "you_text": "=> core.ref.you"
             },
             "settings": {
                 "notify_post_mentioned_label": "Ktoś odpowiedział na mój post",

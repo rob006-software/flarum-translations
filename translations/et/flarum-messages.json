@@ -2,16 +2,16 @@
     "flarum-messages": {
         "admin": {
             "permissions": {
-                "send_messages_label": "Saada privaatsõnumeid",
-                "message_users_without_permission_label": "Sõnumi saatmine kasutajale, kellel pole sõnumite saatmise õigust",
-                "delete_own_messages_label": "Omaenda sõnumite kustutamine",
-                "send_without_throttle_label": "",
-                "view_ips_label": "Vaata sõnumite IP aadresse",
                 "delete_messages_forever_label": "Kustuta sõnumid jäädavaks",
                 "edit_own_messages_label": "Omaenda sõnumite muutmine",
                 "flag_messages_label": "",
                 "message_groups_label": "Alusta vestlust gruppidega",
+                "send_messages_label": "Saada privaatsõnumeid",
+                "message_users_without_permission_label": "Sõnumi saatmine kasutajale, kellel pole sõnumite saatmise õigust",
                 "remove_members_label": "Eemalda grupivestlustest",
+                "delete_own_messages_label": "Omaenda sõnumite kustutamine",
+                "send_without_throttle_label": "",
+                "view_ips_label": "Vaata sõnumite IP aadresse",
                 "view_message_flags_label": ""
             },
             "sections": {
@@ -30,43 +30,56 @@
             }
         },
         "forum": {
+            "compose_link": {
+                "cannot_send_message_text": "Sul pole õigusi sõnumite saatmiseks.",
+                "more_recipients_text": "{count, plural, one {veel #} other { veel #}}",
+                "recipients_skipped_text": ""
+            },
             "composer": {
                 "discard_confirmation": "Sa pole oma sõnumit saatnud. Oled sa kindel, et soovid sellest loobuda?",
                 "placeholder": "Kirjuta sõnum...",
                 "recipients": "Saajad",
                 "submit_button": "Saada sõnum",
-                "to": "Saaja:",
-                "title": "Uus sõnum"
+                "title": "Uus sõnum",
+                "to": "Saaja:"
+            },
+            "composer_edit": {
+                "discard_confirmation": "=> core.forum.composer_edit.discard_confirmation",
+                "submit_button": "=> core.ref.save_changes",
+                "title": "Muuda sõnumit"
+            },
+            "add_members_modal": {
+                "title": "Lisa inimesi sellele vestlusele"
             },
             "dialog_list": {
                 "load_more_button": "=> core.ref.load_more",
                 "mark_as_read_tooltip": "Märgi loetuks",
+                "group_last_message_preview": "{username}: {content}",
                 "own_last_message_preview": "Sina: {content}",
                 "title": "Sõnumid",
                 "unread_count_text": "{count} lugemata",
-                "view_all": "Vaata kõiki sõnumeid",
-                "group_last_message_preview": "{username}: {content}"
+                "view_all": "Vaata kõiki sõnumeid"
             },
             "dialog_section": {
-                "back_label": "Mine tagasi",
                 "cannot_reply_text": "See kasutaja ei saa vastata",
                 "controls": {
-                    "details_button": "Üksikasjad",
                     "add_members_button": "Lisa inimesi",
+                    "details_button": "Üksikasjad",
                     "leave_button": "Lahku vestlusest",
                     "rename_button": "Nimeta vestlus ümber"
                 },
                 "controls_toggle_label": "",
                 "details_modal": {
+                    "add_members_button": "Lisa inimesi või gruppe",
                     "created_at": "Loomise kuupäev",
                     "recipients": "Osalajad",
-                    "title": "Vestluse üksikasjad",
-                    "add_members_button": "Lisa inimesi või gruppe",
                     "remove_button": "Eemalda {name}",
-                    "remove_confirmation": ""
+                    "remove_confirmation": "",
+                    "title": "Vestluse üksikasjad"
                 },
                 "leave_confirmation": "",
-                "members_button": "{count, plural, one {# liige} other {# liiget}}"
+                "members_button": "{count, plural, one {# liige} other {# liiget}}",
+                "back_label": "Mine tagasi"
             },
             "header": {
                 "dropdown_tooltip": "Sõnumid"
@@ -79,81 +92,6 @@
                 "newest_button": "Uusimad",
                 "oldest_button": "Vanimad"
             },
-            "message_controls": {
-                "delete_button": "Kustuta",
-                "delete_confirmation": "Oled sa kindel, et soovid selle sõnumi kustutada? Seda tegevust ei saa tagasi võtta.",
-                "delete_forever_button": "=> core.ref.delete_forever",
-                "delete_forever_confirmation": "Oled sa kindel, et soovid selle sõnumi jäädavalt kustutada? Seda tegevust ei saa tagasi võtta.",
-                "edit_button": "=> core.ref.edit",
-                "report_button": "",
-                "restore_button": "=> core.ref.restore"
-            },
-            "messages_page": {
-                "cannot_send_message_button": "Ei saa sõnumit saata",
-                "empty_text": "Uusi sõnumeid pole",
-                "hero": {
-                    "title": "Sõnumeid",
-                    "subtitle": "Sinu privaatsed vestlused teiste kasutajatega"
-                },
-                "mark_all_as_read_tooltip": "Märgi kõik loetuks",
-                "refresh_tooltip": "Värskenda",
-                "send_message_button": "Saada sõnum",
-                "stream": {
-                    "load_previous_button": "Laadi eelmised sõnumid",
-                    "load_next_button": "Laadi järgmised sõnumid",
-                    "start_of_the_conversation": "Alusta vestlust",
-                    "time_lapsed_text": "=> core.forum.post_stream.time_lapsed_text",
-                    "name_removed_text": "{username} eemaldas vestluse nime",
-                    "renamed_text": "{username} nimetas vestluse ümber. Uus nimi “{name}”",
-                    "user_left_text": "{username} lahkus vestlusest",
-                    "users_added_text": "{username} lisas {users}",
-                    "users_removed_text": "{username} eemaldas {users}",
-                    "groups_added_text": "{username} lisas {groups}",
-                    "groups_removed_text": "{username} eemaldas {groups}"
-                },
-                "title": "Sõnumid",
-                "no_dialog_text": ""
-            },
-            "recipient_selection_modal": {
-                "cannot_reply_text": "Ei saa sõnumitele vastata",
-                "title": "Vali selle sõnumi saajad",
-                "groups_heading": "Grupid",
-                "groups_help": "",
-                "refuses_new_messages_text": "Ei võta uusi sõnumeid vastu"
-            },
-            "search_source": {
-                "conversation_with": "Vestlused kasutajaga {username}",
-                "heading": "Sõnumid"
-            },
-            "settings": {
-                "notify_message_received_label": "Keegi saatis mulle sõnumi",
-                "notify_message_liked_label": "Kellelegi meeldis üks mu sõnumitest",
-                "privacy_disclose_read_receipts_label": "Näita teistele, kui ma olen nende sõnumeid lugenud (ja näe, millal nad on minu omi lugenud)",
-                "privacy_refuse_new_messages_help": "Foorumi personal saab ikka sulle sõnumeid saata ja vestlused, milles sa oled saavad ikka jätkuda.",
-                "privacy_refuse_new_messages_label": "Ära luba teistel minuga privaatseid vestlusi alustada"
-            },
-            "user_controls": {
-                "send_message_button": "Saada sõnum",
-                "cannot_reply_text": "See kasutaja ei saa vastata",
-                "refuses_new_messages_text": "See kasutaja ei võta uusi sõnumeid vastu"
-            },
-            "notifications": {
-                "message_received_text": "Sõnum kasutajalt {user}",
-                "message_liked_text": "Kasutajale {username} meeldis sinu sõnum"
-            },
-            "compose_link": {
-                "cannot_send_message_text": "Sul pole õigusi sõnumite saatmiseks.",
-                "more_recipients_text": "{count, plural, one {veel #} other { veel #}}",
-                "recipients_skipped_text": ""
-            },
-            "composer_edit": {
-                "discard_confirmation": "=> core.forum.composer_edit.discard_confirmation",
-                "submit_button": "=> core.ref.save_changes",
-                "title": "Muuda sõnumit"
-            },
-            "add_members_modal": {
-                "title": "Lisa inimesi sellele vestlusele"
-            },
             "message": {
                 "deleted_text": "See sõnum kustuti.",
                 "edited_text": "=> core.forum.post.edited_text",
@@ -164,6 +102,15 @@
                     "read_tooltip": "Loetud",
                     "sent_tooltip": "Saadetud"
                 }
+            },
+            "message_controls": {
+                "delete_button": "Kustuta",
+                "delete_confirmation": "Oled sa kindel, et soovid selle sõnumi kustutada? Seda tegevust ei saa tagasi võtta.",
+                "delete_forever_button": "=> core.ref.delete_forever",
+                "delete_forever_confirmation": "Oled sa kindel, et soovid selle sõnumi jäädavalt kustutada? Seda tegevust ei saa tagasi võtta.",
+                "edit_button": "=> core.ref.edit",
+                "report_button": "",
+                "restore_button": "=> core.ref.restore"
             },
             "message_flags": {
                 "empty_text": "",
@@ -180,6 +127,32 @@
                 "reported_label": "",
                 "show_copy_button": "",
                 "title": ""
+            },
+            "messages_page": {
+                "cannot_send_message_button": "Ei saa sõnumit saata",
+                "empty_text": "Uusi sõnumeid pole",
+                "hero": {
+                    "title": "Sõnumeid",
+                    "subtitle": "Sinu privaatsed vestlused teiste kasutajatega"
+                },
+                "mark_all_as_read_tooltip": "Märgi kõik loetuks",
+                "no_dialog_text": "",
+                "refresh_tooltip": "Värskenda",
+                "send_message_button": "Saada sõnum",
+                "stream": {
+                    "load_previous_button": "Laadi eelmised sõnumid",
+                    "load_next_button": "Laadi järgmised sõnumid",
+                    "name_removed_text": "{username} eemaldas vestluse nime",
+                    "renamed_text": "{username} nimetas vestluse ümber. Uus nimi “{name}”",
+                    "start_of_the_conversation": "Alusta vestlust",
+                    "user_left_text": "{username} lahkus vestlusest",
+                    "users_added_text": "{username} lisas {users}",
+                    "users_removed_text": "{username} eemaldas {users}",
+                    "groups_added_text": "{username} lisas {groups}",
+                    "groups_removed_text": "{username} eemaldas {groups}",
+                    "time_lapsed_text": "=> core.forum.post_stream.time_lapsed_text"
+                },
+                "title": "Sõnumid"
             },
             "read_by_modal": {
                 "title": "Loetud:"
@@ -202,38 +175,65 @@
                 "name_label": "Nimi",
                 "submit_button": "Salvesta",
                 "title": "Nimeta vestlus ümber"
+            },
+            "recipient_selection_modal": {
+                "groups_heading": "Grupid",
+                "groups_help": "",
+                "cannot_reply_text": "Ei saa sõnumitele vastata",
+                "refuses_new_messages_text": "Ei võta uusi sõnumeid vastu",
+                "title": "Vali selle sõnumi saajad"
+            },
+            "search_source": {
+                "conversation_with": "Vestlused kasutajaga {username}",
+                "heading": "Sõnumid"
+            },
+            "settings": {
+                "notify_message_liked_label": "Kellelegi meeldis üks mu sõnumitest",
+                "notify_message_received_label": "Keegi saatis mulle sõnumi",
+                "privacy_disclose_read_receipts_label": "Näita teistele, kui ma olen nende sõnumeid lugenud (ja näe, millal nad on minu omi lugenud)",
+                "privacy_refuse_new_messages_help": "Foorumi personal saab ikka sulle sõnumeid saata ja vestlused, milles sa oled saavad ikka jätkuda.",
+                "privacy_refuse_new_messages_label": "Ära luba teistel minuga privaatseid vestlusi alustada"
+            },
+            "user_controls": {
+                "send_message_button": "Saada sõnum",
+                "cannot_reply_text": "See kasutaja ei saa vastata",
+                "refuses_new_messages_text": "See kasutaja ei võta uusi sõnumeid vastu"
+            },
+            "notifications": {
+                "message_liked_text": "Kasutajale {username} meeldis sinu sõnum",
+                "message_received_text": "Sõnum kasutajalt {user}"
             }
         },
         "email": {
             "message_received": {
                 "subject": "{user_display_name} saatis sulle sõnumi",
+                "group_subject": "",
                 "plain": {
                     "body": ""
                 },
                 "html": {
                     "body": ""
-                },
-                "group_subject": ""
+                }
             }
         },
         "lib": {
-            "dialog": {
-                "title": "Sõnum kasutajale {username}",
-                "private_group_title": "Privaatne vestlus",
-                "group_title": "{names}{others, plural, =0 {} other { +#}}"
-            },
-            "no_other_members_message": "Selles vestluses pole mitte kedagi teist.",
-            "recipient_cannot_reply_message": "{username} ei saa sõnumitele vastata.",
-            "recipient_unavailable_message": "{username} ei saa sõnumeid vastu võtta.",
             "too_many_groups_message": "Sõnum saab minna maksimaalselt {count} grupile.",
             "groups_unavailable_message": "Need grupid ei saa sõnumeid vastu võtta.",
             "not_members_message": "Vestlusest saab eemaldada ainult neid, kes juba on vestluses.",
             "cannot_remove_administrator_message": "",
             "cannot_remove_member_message": "",
             "cannot_bring_back_message": "Ainult vestluse alustaja või moderaator saab tagasi tuua kasutaja, kes lahkus või eemaldati.",
+            "dialog": {
+                "private_group_title": "Privaatne vestlus",
+                "title": "Sõnum kasutajale {username}",
+                "group_title": "{names}{others, plural, =0 {} other { +#}}"
+            },
+            "no_other_members_message": "Selles vestluses pole mitte kedagi teist.",
+            "recipient_cannot_reply_message": "{username} ei saa sõnumitele vastata.",
             "recipient_refuses_message": "{username} ei võta uusi sõnumeid vastu.",
             "remove_yourself_message": "Enda vestlusest eemaldamiseks lihtsalt lahku.",
             "add_yourself_message": "Sa ei saa iseennast vestlusele lisada.",
+            "recipient_unavailable_message": "{username} ei saa sõnumeid vastu võtta.",
             "too_many_recipients_message": "{count, plural, one {Sõnum võib minna ainult ühele liikmele.} other {Sõnum võib minna maksimaalselt # liikmele.}}"
         }
     },

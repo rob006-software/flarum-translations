@@ -101,7 +101,6 @@
                     "min_length_label": "",
                     "min_length_help": ""
                 },
-                "title": "Avansat",
                 "sessions": {
                     "section_label": "",
                     "lifetime_label": "",
@@ -135,7 +134,8 @@
                         "label": "",
                         "help": ""
                     }
-                }
+                },
+                "title": "Avansat"
             },
             "appearance": {
                 "allow_user_color_scheme_label": "Permite utilizatorilor să își aleagă propria schemă de culori",
@@ -158,23 +158,6 @@
                 "email_logo_heading": "Logo-ul e-mailului",
                 "email_logo_text": "Încărcați o imagine care va fi afișată în partea de sus a e-mailurilor. Aceasta este salvată într-un format pe care îl poate afișa orice client de e-mail. Dacă nu încărcați una, e-mailurile vor folosi o copie a siglei dumneavoastră. Dacă e-mailurile afișează titlul forumului în loc de siglă, încărcați din nou sigla.",
                 "enter_hex_message": "Vă rugăm, introduceți un cod hexazecimal de culoare.",
-                "favicon_heading": "Pictogramă de site",
-                "favicon_text": "Încărcați o imagine care va fi afișată ca și pictograma paginii în navigator.",
-                "logo_heading": "Logo",
-                "logo_text": "Încărcați o imagine care va înlocui titlul forumului.",
-                "logo_dark_mode_heading": "Logo pentru modul întunecat",
-                "logo_dark_mode_text": "Încărcați un logo alternativ care să fie afișat atunci când modul întunecat este activat.",
-                "show_theme_selector_help": "Permite utilizatorilor să comute între schemele de culori disponibile dintr-un control din antet.",
-                "show_theme_selector_label": "Afișare selector temă",
-                "title": "Aspect",
-                "color_scheme_label": "Schemă de culori (implicită)",
-                "color_schemes": {
-                    "auto_mode_label": "Preferința sistemului utilizatorului sau cea configurată",
-                    "dark_hc_mode_label": "=> core.ref.dark_hc_mode_label",
-                    "dark_mode_label": "=> core.ref.dark_mode_label",
-                    "light_hc_mode_label": "=> core.ref.light_hc_mode_label",
-                    "light_mode_label": "=> core.ref.light_mode_label"
-                },
                 "app_icon_background_help": "",
                 "app_icon_background_label": "",
                 "app_icon_heading": "",
@@ -186,6 +169,12 @@
                 "app_start_page_options": {
                     "home_page": ""
                 },
+                "favicon_heading": "Pictogramă de site",
+                "favicon_text": "Încărcați o imagine care va fi afișată ca și pictograma paginii în navigator.",
+                "logo_heading": "Logo",
+                "logo_text": "Încărcați o imagine care va înlocui titlul forumului.",
+                "logo_dark_mode_heading": "Logo pentru modul întunecat",
+                "logo_dark_mode_text": "Încărcați un logo alternativ care să fie afișat atunci când modul întunecat este activat.",
                 "open_as_app_help": "",
                 "open_as_app_label": "",
                 "sections": {
@@ -198,8 +187,19 @@
                         "label": ""
                     }
                 },
+                "show_theme_selector_help": "Permite utilizatorilor să comute între schemele de culori disponibile dintr-un control din antet.",
+                "show_theme_selector_label": "Afișare selector temă",
                 "splash_screen_background_help": "",
-                "splash_screen_background_label": ""
+                "splash_screen_background_label": "",
+                "title": "Aspect",
+                "color_scheme_label": "Schemă de culori (implicită)",
+                "color_schemes": {
+                    "auto_mode_label": "Preferința sistemului utilizatorului sau cea configurată",
+                    "dark_hc_mode_label": "=> core.ref.dark_hc_mode_label",
+                    "dark_mode_label": "=> core.ref.dark_mode_label",
+                    "light_hc_mode_label": "=> core.ref.light_hc_mode_label",
+                    "light_mode_label": "=> core.ref.light_mode_label"
+                }
             },
             "basics": {
                 "all_discussions_label": "=> core.ref.all_discussions",
@@ -217,34 +217,11 @@
                 "avatar_driver_text": "Selectați un driver care să fie utilizat pentru avatarele utilizatorilor atunci când nu este disponibil niciun avatar încărcat de aceștia. În mod implicit, nu va fi afișat niciun avatar atunci când un utilizator nu a încărcat unul.",
                 "forum_description_heading": "Descrierea Forumului",
                 "forum_description_text": "Introdu o propoziție sau două scurte care descriu forumul tău. Aceasta va apărea în etichetă meta și în motoarele de căutare.",
+                "forum_short_name_heading": "",
+                "forum_short_name_text": "",
                 "forum_title_heading": "Titlul Forumului",
                 "home_page_heading": "Pagină de start",
                 "home_page_text": "Alegeți care este prima pagină pe care utilizatorii o vor vedea când vor intra pe forum.",
-                "show_language_selector_label": "Afișarea selectorul de limbă",
-                "slug_driver_options": {
-                    "discussions": {
-                        "default": "ID cu slug",
-                        "utf8": "ID cu slug UTF-8"
-                    },
-                    "users": {
-                        "default": "Nume de utilizator",
-                        "id": "ID",
-                        "id_with_display_name": "ID cu nume de afișat"
-                    }
-                },
-                "slug_driver_heading": "Driver-ul de slug pentru {model}",
-                "slug_driver_text": "Selectați driver-ul pentru slug-ul acestui model.",
-                "title": "Setări de bază",
-                "welcome_banner_heading": "Mesaj de bun-venit",
-                "welcome_banner_text": "Introduceți textul care va apărea deasupra listei de discuții. Utilizați-l pentru a ura bun venit noilor vizitatori ai acestui forum.",
-                "abandoned_extensions_heading": "Extensii abandonate",
-                "abandoned_extensions_text": "Flarum menține o <a>listă comunitară de extensii abandonate</a>. Când o extensie instalată apare în listă, aceasta va fi marcată în panoul de administrare.",
-                "abandoned_extensions_sync_button": "Verifică acum",
-                "abandoned_extensions_sync_success": "Lista de extensii abandonate actualizată. S-a găsit {count} extensie instalată care se potrivește.",
-                "abandoned_extensions_sync_error": "Eșec la preluarea listei de extensii abandonate. Te rugăm să încerci din nou mai târziu.",
-                "abandoned_extensions_notify_admins_label": "Trimite un e-mail administratorilor când este detectată o extensie nou abandonată în timpul verificării săptămânale",
-                "forum_short_name_heading": "",
-                "forum_short_name_text": "",
                 "sections": {
                     "extensions": {
                         "description": "",
@@ -271,8 +248,31 @@
                         "label": ""
                     }
                 },
+                "show_language_selector_label": "Afișarea selectorul de limbă",
                 "show_post_source_label": "",
-                "show_post_source_text": ""
+                "show_post_source_text": "",
+                "slug_driver_options": {
+                    "discussions": {
+                        "default": "ID cu slug",
+                        "utf8": "ID cu slug UTF-8"
+                    },
+                    "users": {
+                        "default": "Nume de utilizator",
+                        "id": "ID",
+                        "id_with_display_name": "ID cu nume de afișat"
+                    }
+                },
+                "slug_driver_heading": "Driver-ul de slug pentru {model}",
+                "slug_driver_text": "Selectați driver-ul pentru slug-ul acestui model.",
+                "title": "Setări de bază",
+                "welcome_banner_heading": "Mesaj de bun-venit",
+                "welcome_banner_text": "Introduceți textul care va apărea deasupra listei de discuții. Utilizați-l pentru a ura bun venit noilor vizitatori ai acestui forum.",
+                "abandoned_extensions_heading": "Extensii abandonate",
+                "abandoned_extensions_text": "Flarum menține o <a>listă comunitară de extensii abandonate</a>. Când o extensie instalată apare în listă, aceasta va fi marcată în panoul de administrare.",
+                "abandoned_extensions_sync_button": "Verifică acum",
+                "abandoned_extensions_sync_success": "Lista de extensii abandonate actualizată. S-a găsit {count} extensie instalată care se potrivește.",
+                "abandoned_extensions_sync_error": "Eșec la preluarea listei de extensii abandonate. Te rugăm să încerci din nou mai târziu.",
+                "abandoned_extensions_notify_admins_label": "Trimite un e-mail administratorilor când este detectată o extensie nou abandonată în timpul verificării săptămânale"
             },
             "create_user": {
                 "email_placeholder": "=> core.ref.email",
@@ -387,6 +387,11 @@
                 "detail": "Atunci când modul <code>debug</code> este activ, Flarum își va reconstruii fișierele <code>JavaScript</code> și <code>CSS</code> la fiecare cerere, și ar putea probabil să scurgă și alte informații, cum ar fi secrete ale bazei de date, variabile de mediu, etc.\n\nEste foarte recomandat să dezactivezi <code>debug</code> din fișierul tău <code>config.php</code> în modul producție. Vezi <link>documentația Flarum</link> pentru mai multe informații.\n",
                 "label": "Modul Debug este activ"
             },
+            "streaming-warning": {
+                "check_again_button": "",
+                "detail": "",
+                "label": ""
+            },
             "edit_css": {
                 "customize_text": "Personalizați-vă aspectul forumului dvs. adăugând propriul cod Less/CSS care să fie aplicat peste <a>stilurile implicite</a> ale Flarum.",
                 "submit_button": "=> core.ref.save_changes",
@@ -403,15 +408,15 @@
                 "delete_confirmation": "Sunteți sigur că doriți să ștergeți acest grup? Membrii grupului NU vor fi șterși.",
                 "hide_label": "Ascundere insigna de grup în forum",
                 "icon_label": "=> core.ref.icon",
+                "icon_image_label": "",
+                "icon_image_animated_webp_text": "",
+                "icon_image_text": "",
                 "icon_text": "=> core.ref.icon_text",
                 "name_label": "Nume",
                 "plural_placeholder": "Nume la plural (ex: «Moderatori»)",
                 "singular_placeholder": "Nume la singular (ex: «Moderator»)",
                 "submit_button": "=> core.ref.save_changes",
-                "title": "Creare grup",
-                "icon_image_label": "",
-                "icon_image_animated_webp_text": "",
-                "icon_image_text": ""
+                "title": "Creare grup"
             },
             "edit_header": {
                 "customize_text": "=> core.ref.custom_header_text",
@@ -420,6 +425,8 @@
             },
             "email": {
                 "addresses_heading": "Adrese",
+                "bounce_handling_heading": "",
+                "bounce_handling_text": "",
                 "description": "Configurați driver-ul, setările și adresele pe care forumul Dvs. le va folosi pentru a trimite e-mailuri.",
                 "driver_heading": "Alegeți un driver de e-mail",
                 "driver_label": "Driver de e-mail",
@@ -439,6 +446,8 @@
                 "mail_mailgun_domain_label": "Domeniu",
                 "mail_mailgun_region_label": "Regiune",
                 "mail_mailgun_secret_label": "Cheie secretă",
+                "mail_mailgun_webhook_signing_key_label": "",
+                "mail_mailgun_webhook_signing_key_help": "",
                 "mail_password_label": "=> core.ref.password",
                 "mail_port_label": "Port",
                 "mail_postmark_message_stream_label": "Flux de mesaje",
@@ -447,21 +456,10 @@
                 "mail_smtp_verify_peer_help": "Verificați certificatul SSL al serverului atunci când utilizați criptarea TLS sau SSL. Dezactivați această opțiune numai dacă serverul de mail folosește un certificat auto-semnat (self-signed).",
                 "mail_username_label": "=> core.ref.username",
                 "mailgun_heading": "Setări Mailgun",
+                "mailgun_description": "",
                 "postmark_heading": "Setări Postmark",
                 "postmark_description": "Trimiteți e-mailul prin API-ul HTTP al Postmark. Opțional, specificați un flux de mesaje pentru a utiliza un flux care nu este cel implicit.",
                 "not_sending_message": "Flarum în prezent nu trimite e-mailuri. Acest lucru se poate datora driver-ului selectat sau erorilor în configurația acestuia.",
-                "send_test_mail_button": "Trimitere",
-                "send_test_mail_heading": "E-mail de testare",
-                "send_test_mail_success": "E-mailul de testare a fost trimis cu succes!",
-                "send_test_mail_text": "Aceasta va trimite un e-mail utilizând configurația de mai sus către e-mailul Dvs., {email}.",
-                "smtp_heading": "Setări SMTP",
-                "smtp_description": "Configurați setările conexiunii SMTP. Configurații comune: Portul 587 cu TLS sau Portul 465 cu SSL.",
-                "title": "=> core.ref.email",
-                "bounce_handling_heading": "",
-                "bounce_handling_text": "",
-                "mail_mailgun_webhook_signing_key_label": "",
-                "mail_mailgun_webhook_signing_key_help": "",
-                "mailgun_description": "",
                 "sections": {
                     "sending": {
                         "description": "",
@@ -472,14 +470,35 @@
                 "register_webhook_success": "",
                 "unregister_webhook_button": "",
                 "unregister_webhook_success": "",
+                "send_test_mail_button": "Trimitere",
+                "send_test_mail_heading": "E-mail de testare",
+                "send_test_mail_success": "E-mailul de testare a fost trimis cu succes!",
+                "send_test_mail_text": "Aceasta va trimite un e-mail utilizând configurația de mai sus către e-mailul Dvs., {email}.",
+                "smtp_heading": "Setări SMTP",
+                "smtp_description": "Configurați setările conexiunii SMTP. Configurații comune: Portul 587 cu TLS sau Portul 465 cu SSL.",
                 "suppress_bounced_label": "",
                 "suppress_bounced_help": "",
+                "title": "=> core.ref.email",
                 "webhook_password_label": "",
                 "webhook_url_label": "",
                 "webhook_url_help": "",
                 "webhook_url_provision_help": "",
                 "webhook_username_label": "",
                 "webhook_username_help": ""
+            },
+            "email_bounces": {
+                "title": "",
+                "about": "",
+                "refresh": "",
+                "load_error": "",
+                "period_hour": "",
+                "period_week": "",
+                "period_month": "",
+                "period_total": "",
+                "affected": "",
+                "recovered": "",
+                "not_configured": "",
+                "view_affected": ""
             },
             "extension": {
                 "abandoned_no_replacement": "Această extensie nu mai este întreținută de autorul său și este posibil să nu mai primească actualizări.",
@@ -491,6 +510,7 @@
                 "disabled": "Dezactivat",
                 "enable_to_see": "Activați extensia pentru a vizualiza și modifica setările.",
                 "enabled": "Activat",
+                "general_tab": "",
                 "info_links": {
                     "discuss": "Discută",
                     "documentation": "Documentație",
@@ -501,6 +521,7 @@
                 },
                 "no_permissions": "Această extensie nu are permisiuni setate.",
                 "no_settings": "Această extensie nu are setări setate.",
+                "no_settings_or_permissions": "",
                 "open_modal": "Deschide Setările",
                 "permissions_title": "Permisiuni",
                 "purge_button": "Curățare",
@@ -519,8 +540,6 @@
                     "title_extension": "Resetați setările {extensionTitle}"
                 },
                 "safe_mode_warning": "Modul de siguranță este activat în prezent. Extensiile nu sunt pornite, iar setările acestora sunt, prin urmare, inaccesibile.",
-                "general_tab": "",
-                "no_settings_or_permissions": "",
                 "unsaved_changes": ""
             },
             "header": {
@@ -591,6 +610,7 @@
                 "participate_heading": "Participare",
                 "post_without_throttle_label": "Răspunsuri consecutive fără așteptare",
                 "read_heading": "Citire",
+                "remove_scope_button": "",
                 "remove_scope_label": "Elimină domeniul (scopul) pentru {scope}",
                 "remove_scope_confirmation": "Sigur doriți să eliminați scopul {scope}?",
                 "rename_discussions_label": "Redenumirea discuțiilor",
@@ -602,8 +622,7 @@
                 "view_forum_label": "Vizualizarea forumului (discuții și utilizatori)",
                 "view_hidden_groups_label": "Vizualizarea insignele de grup ascunse",
                 "view_last_seen_at_label": "Vizualizarea 'ultima dată văzut' a utilizatorului",
-                "view_post_ips_label": "Vizualizarea adreselor IP ale postărilor",
-                "remove_scope_button": ""
+                "view_post_ips_label": "Vizualizarea adreselor IP ale postărilor"
             },
             "permissions_controls": {
                 "allow_indefinitely_button": "Pe o durată nedefinită",
@@ -628,13 +647,14 @@
             },
             "upload_image": {
                 "remove_button": "=> core.ref.remove",
-                "upload_button": "Alegeți o Imagine...",
                 "set_by_extension_text": "",
-                "set_in_code_text": ""
+                "set_in_code_text": "",
+                "upload_button": "Alegeți o Imagine..."
             },
             "users": {
                 "create_user_button": "Utilizator nou",
                 "description": "O listă a tuturor utilizatorilor de pe forumul Dvs.",
+                "filters_label": "",
                 "grid": {
                     "columns": {
                         "display_name": {
@@ -644,6 +664,10 @@
                             "title": "=> core.ref.email",
                             "visibility_hide": "Ascundere adresă de e-mail",
                             "visibility_show": "Afișare adresă de e-mail"
+                        },
+                        "email_bounced": {
+                            "title": "",
+                            "bounced": ""
                         },
                         "group_badges": {
                             "no_badges": "Membru",
@@ -665,37 +689,13 @@
                         "username": {
                             "profile_link_tooltip": "Vizitare profil {username}",
                             "title": "=> core.ref.username"
-                        },
-                        "email_bounced": {
-                            "title": "",
-                            "bounced": ""
                         }
                     },
                     "invalid_column_content": "Nevalid"
                 },
                 "search_placeholder": "=> core.ref.search_users",
                 "title": "=> core.ref.users",
-                "total_users": "Numărul total de utilizatori: {count}",
-                "filters_label": ""
-            },
-            "streaming-warning": {
-                "check_again_button": "",
-                "detail": "",
-                "label": ""
-            },
-            "email_bounces": {
-                "title": "",
-                "about": "",
-                "refresh": "",
-                "load_error": "",
-                "period_hour": "",
-                "period_week": "",
-                "period_month": "",
-                "period_total": "",
-                "affected": "",
-                "recovered": "",
-                "not_configured": "",
-                "view_affected": ""
+                "total_users": "Numărul total de utilizatori: {count}"
             }
         },
         "forum": {
@@ -714,12 +714,12 @@
             },
             "composer": {
                 "close_tooltip": "Închidere",
+                "discard_button": "",
                 "exit_full_screen_tooltip": "Închidere ecran complet",
                 "full_screen_tooltip": "Ecran complet",
+                "keep_writing_button": "",
                 "minimize_tooltip": "Minimizare",
                 "preview_tooltip": "Pre-vizualizare",
-                "discard_button": "",
-                "keep_writing_button": "",
                 "restore_tooltip": ""
             },
             "composer_discussion": {
@@ -790,16 +790,16 @@
             "index": {
                 "all_discussions_link": "=> core.ref.all_discussions",
                 "cannot_start_discussion_button": "=> core.ref.start_a_discussion",
+                "mark_all_as_read_button": "",
                 "mark_all_as_read_confirmation": "Sigur doriți ca toate discuțiile să fie marcate ca citite?",
                 "mark_all_as_read_tooltip": "=> core.ref.mark_all_as_read",
+                "mark_filtered_as_read_button": "",
+                "mark_filtered_as_read_confirmation": "",
                 "meta_title_text": "=> core.ref.all_discussions",
                 "refresh_tooltip": "=> core.ref.refresh",
                 "start_discussion_button": "=> core.ref.start_a_discussion",
                 "skip_to_main_content": "Sari la conținutul principal",
-                "toggle_sidenav_dropdown_accessible_label": "Comutare meniul derulant de navigare",
-                "mark_all_as_read_button": "",
-                "mark_filtered_as_read_button": "",
-                "mark_filtered_as_read_confirmation": ""
+                "toggle_sidenav_dropdown_accessible_label": "Comutare meniul derulant de navigare"
             },
             "index_sort": {
                 "az_button": "=> core.ref.title_az",
@@ -823,6 +823,7 @@
                 "username_or_email_placeholder": "=> core.ref.username_or_email_placeholder"
             },
             "notifications": {
+                "delete_all_button": "",
                 "delete_all_confirm": "Sigur doriți să ștergeți toate notificările? Această acțiune este ireversibilă",
                 "delete_all_tooltip": "Șterge toate notificările",
                 "discussion_renamed_text": "{username} a modificat titlul discuției",
@@ -831,8 +832,7 @@
                 "mark_as_read_tooltip": "Marcare ca citit",
                 "title": "=> core.ref.notifications",
                 "toggle_dropdown_accessible_label": "Vizualizare notificări",
-                "tooltip": "=> core.ref.notifications",
-                "delete_all_button": ""
+                "tooltip": "=> core.ref.notifications"
             },
             "post": {
                 "edited_text": "Modificat",
@@ -977,6 +977,10 @@
                 "edit_button": "=> core.ref.edit_user",
                 "toggle_dropdown_accessible_label": "Comutare meniul derulant cu opțiunile utilizatorului"
             },
+            "user_email_bounced": {
+                "alert_message": "",
+                "update_button": ""
+            },
             "user_email_confirmation": {
                 "alert_message": "=> core.ref.confirmation_email_sent",
                 "resend_button": "Retrimitere mesajul de confirmare",
@@ -984,10 +988,6 @@
             },
             "welcome_hero": {
                 "hide": "Ascunde mesajul de bun venit"
-            },
-            "user_email_bounced": {
-                "alert_message": "",
-                "update_button": ""
             }
         },
         "lib": {
@@ -1003,6 +1003,10 @@
             "badge": {
                 "hidden_tooltip": "Ascuns"
             },
+            "confirm_modal": {
+                "cancel_button": "",
+                "confirm_button": ""
+            },
             "dropdown": {
                 "toggle_dropdown_accessible_label": "Comutare meniul derulant"
             },
@@ -1010,6 +1014,7 @@
                 "label": "{label}:"
             },
             "edit_user": {
+                "clear_email_bounce_label": "",
                 "activate_button": "Activare utilizator",
                 "email_heading": "=> core.ref.email",
                 "email_label": "=> core.ref.email",
@@ -1021,8 +1026,7 @@
                 "title": "=> core.ref.edit_user",
                 "username_heading": "=> core.ref.username",
                 "username_label": "=> core.ref.username",
-                "nothing_available": "Nu aveți permisiunea de a edita acest utilizator.",
-                "clear_email_bounce_label": ""
+                "nothing_available": "Nu aveți permisiunea de a edita acest utilizator."
             },
             "error": {
                 "circular_dependencies_message": "S-au detectat dependențe circulare: {extensions}. Se întrerupe operațiunea. Te rugăm să dezactivezi una dintre extensii și să încerci din nou.",
@@ -1074,6 +1078,9 @@
                     }
                 },
                 "users": {
+                    "bounced": {
+                        "key": ""
+                    },
                     "email": {
                         "key": "email",
                         "hint": "example@machine.local"
@@ -1081,14 +1088,42 @@
                     "group": {
                         "key": "grup",
                         "hint": "nume de grup la singular sau plural"
-                    },
-                    "bounced": {
-                        "key": ""
                     }
                 }
             },
             "group_selector": {
                 "placeholder": "Alegeți un grup"
+            },
+            "icon_image_input": {
+                "remove_button": "",
+                "replace_button": "",
+                "upload_button": ""
+            },
+            "icon_picker": {
+                "count_text": "",
+                "families": {
+                    "brands": "",
+                    "classic": "",
+                    "duotone": "",
+                    "sharp": "",
+                    "sharp_duotone": ""
+                },
+                "family_label": "",
+                "forced_style_text": "",
+                "label": "",
+                "more_text": "",
+                "no_results_text": "",
+                "open_button": "",
+                "remove_button": "",
+                "search_placeholder": "",
+                "unreadable_text": "",
+                "use_button": "",
+                "weights": {
+                    "light": "",
+                    "regular": "",
+                    "solid": "",
+                    "thin": ""
+                }
             },
             "input": {
                 "clear_button": "Șterge intrarea"
@@ -1186,41 +1221,6 @@
                 "humanTimeLong": "ll",
                 "scrubber": "MMMM YYYY",
                 "userListJoinDate": "LLL"
-            },
-            "confirm_modal": {
-                "cancel_button": "",
-                "confirm_button": ""
-            },
-            "icon_image_input": {
-                "remove_button": "",
-                "replace_button": "",
-                "upload_button": ""
-            },
-            "icon_picker": {
-                "count_text": "",
-                "families": {
-                    "brands": "",
-                    "classic": "",
-                    "duotone": "",
-                    "sharp": "",
-                    "sharp_duotone": ""
-                },
-                "family_label": "",
-                "forced_style_text": "",
-                "label": "",
-                "more_text": "",
-                "no_results_text": "",
-                "open_button": "",
-                "remove_button": "",
-                "search_placeholder": "",
-                "unreadable_text": "",
-                "use_button": "",
-                "weights": {
-                    "light": "",
-                    "regular": "",
-                    "solid": "",
-                    "thin": ""
-                }
             }
         },
         "views": {
@@ -1263,9 +1263,6 @@
                 "method_not_allowed": "Această pagină nu acceptă acea metodă de solicitare.",
                 "not_authenticated": "Nu aveți permisiunea de a accesa această pagină. Încercați din nou după conectare.",
                 "not_found": "Pagina pe care ați solicitat-o nu a putut fi găsită.",
-                "not_found_return_link": "Întoarceți-vă la {forum}",
-                "permission_denied": "Nu aveți permisiunea de a accesa această pagină.",
-                "unknown": "A apărut o eroare la încercarea de încărcare a acestei pagini.",
                 "not_found_actions_label": "",
                 "not_found_description": "",
                 "not_found_discussions_link": "",
@@ -1273,7 +1270,10 @@
                 "not_found_search_button": "",
                 "not_found_search_label": "",
                 "not_found_search_placeholder": "",
-                "not_found_title": ""
+                "not_found_title": "",
+                "not_found_return_link": "Întoarceți-vă la {forum}",
+                "permission_denied": "Nu aveți permisiunea de a accesa această pagină.",
+                "unknown": "A apărut o eroare la încercarea de încărcare a acestei pagini."
             },
             "index": {
                 "all_discussions_heading": "=> core.ref.all_discussions",
@@ -1297,6 +1297,10 @@
                 "title": "=> core.ref.log_in",
                 "too_many_attempts_message": "=> core.ref.too_many_login_attempts_message"
             },
+            "offline": {
+                "text": "",
+                "title": ""
+            },
             "reset_password": {
                 "confirm_password_label": "Confirmare parolă nouă",
                 "new_password_label": "Parolă nouă",
@@ -1312,24 +1316,20 @@
                 "success_message": "V-ați dezabonat cu succes de la notificările de tip „{type}” de la {forumTitle}. Dacă doriți să le primiți din nou, vă rugăm să [vă actualizați setările]({settingsLink}).",
                 "invalid_message": "Acest link de dezabonare este nevalid sau a fost deja folosit. Pentru orice modificări ale notificărilor prin e-mail de la {forumTitle}, vă rugăm să [vă verificați setările]({settingsLink})."
             },
-            "offline": {
-                "text": "",
-                "title": ""
-            },
             "unsubscribe_email_error": {
                 "title": ""
             }
         },
         "api": {
+            "app_icon_too_small_message": "",
+            "image_set_by_code_message": "",
+            "image_set_by_theme_message": "",
             "invalid_username_message": "Numele de utilizator poate conține doar litere, numere și cratime. Trebuie să conțină cel puțin o literă.",
             "invalid_filter_type": {
                 "must_be_numeric_message": "Filtrul {filter} trebuie să fie numeric.",
                 "must_not_be_array_message": "Filtrul {filter} nu trebuie să fie o matrice (array).",
                 "must_not_be_multidimensional_array_message": "Filtrul {filter} nu trebuie să fie o matrice multidimensională."
-            },
-            "app_icon_too_small_message": "",
-            "image_set_by_code_message": "",
-            "image_set_by_theme_message": ""
+            }
         },
         "email": {
             "greeting": "Salut {displayName},",
@@ -1344,12 +1344,12 @@
                 "footer": {
                     "main_text": "Acest e-mail a fost trimis către {email} deoarece sunteți abonat la notificările de tip „{type}” de pe [{forumTitle}]({forumUrl}).",
                     "main_text_plain": "Acest e-mail a fost trimis către {email} deoarece sunteți abonat la notificările de tip „{type}” de pe {forumTitle}.",
+                    "main_text_generic": "",
+                    "main_text_generic_plain": "",
                     "unsubscribe_text": "Dacă doriți să nu mai primiți acest tip de notificare, [dezabonați-vă aici]({unsubscribeLink}).",
                     "unsubscribe_text_plain": "Dacă doriți să nu mai primiți acest tip de notificare, dezabonați-vă aici: {unsubscribeLink}",
                     "settings_text": "Gestionați setările de notificare [aici]({settingsLink}).",
-                    "settings_text_plain": "Gestionați setările de notificare aici: {settingsLink}",
-                    "main_text_generic": "",
-                    "main_text_generic_plain": ""
+                    "settings_text_plain": "Gestionați setările de notificare aici: {settingsLink}"
                 }
             },
             "activate_account": {
@@ -1400,6 +1400,9 @@
             "generic_confirmation_message": "Ești sigur că dorești să continui? Această acțiune nu poate fi anulată.",
             "icon": "Iconiță",
             "icon_text": "Introduceți numele oricărei clase de pictograme <a>FontAwesome</a>, <em>inclusiv</em> prefixul (de ex. <code>fas fa-flag</code> sau <code>fa-solid fa-flag</code>).",
+            "icon_image": "",
+            "icon_image_text": "",
+            "icon_image_animated_webp_text": "",
             "invalid_login_message": "Datele dumneavoastră de autentificare au fost incorecte.",
             "light_hc_mode_label": "Modul luminos cu contrast ridicat",
             "light_mode_label": "Modul luminos",
@@ -1443,10 +1446,7 @@
             "users": "Utilizatori",
             "view": "Vizualizare",
             "write_a_reply": "Scrieți un răspuns…",
-            "you": "Dvs.",
-            "icon_image": "",
-            "icon_image_text": "",
-            "icon_image_animated_webp_text": ""
+            "you": "Dvs."
         },
         "group": {
             "admin": "Administrator",

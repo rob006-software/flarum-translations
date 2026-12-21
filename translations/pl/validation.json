@@ -8,6 +8,8 @@
         "alpha": "Pole :attribute może zawierać jedynie litery.",
         "alpha_dash": "Pole :attribute może zawierać jedynie litery, cyfry, myślniki i podkreślniki.",
         "alpha_num": "Pole :attribute może zawierać jedynie litery i cyfry.",
+        "animated_webp": "Animowane obrazy WebP nie są obsługiwane. Użyj zamiast tego pliku GIF lub obrazu statycznego.",
+        "animation_resolution": "Animacja jest zbyt duża. Użyj mniejszych wymiarów lub mniejszej liczby klatek.",
         "array": "Pole :attribute musi być tablicą.",
         "ascii": "Pole :attribute może zawierać jedynie jednobajtowe znaki alfanumeryczne i symbole.",
         "before": "Pole :attribute musi być datą wcześniejszą od :date.",
@@ -41,6 +43,8 @@
         "exists": "Zaznaczone pole :attribute jest nieprawidłowe.",
         "extensions": "Pole :attribute musi mieć jedno z następujących rozszerzeń: :values.",
         "file": "Pole :attribute musi być plikiem.",
+        "file_too_large": "Pole :attribute jest za duże.",
+        "file_upload_failed": "Nie udało się przesłać pliku :attribute.",
         "filled": "Pole :attribute nie może być puste.",
         "gt": {
             "array": "Pole :attribute musi mieć więcej niż :value elementów.",
@@ -154,10 +158,6 @@
             "name_plural": "nazwa w liczbie mnogiej",
             "tag_count_primary": "liczba tagów głównych",
             "tag_count_secondary": "liczba tagów dodatkowych"
-        },
-        "animated_webp": "Animowane obrazy WebP nie są obsługiwane. Użyj zamiast tego pliku GIF lub obrazu statycznego.",
-        "animation_resolution": "Animacja jest zbyt duża. Użyj mniejszych wymiarów lub mniejszej liczby klatek.",
-        "file_too_large": "Pole :attribute jest za duże.",
-        "file_upload_failed": "Nie udało się przesłać pliku :attribute."
+        }
     }
 }

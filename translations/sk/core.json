@@ -101,7 +101,6 @@
                     "min_length_label": "",
                     "min_length_help": ""
                 },
-                "title": "",
                 "sessions": {
                     "section_label": "",
                     "lifetime_label": "",
@@ -135,7 +134,8 @@
                         "label": "",
                         "help": ""
                     }
-                }
+                },
+                "title": ""
             },
             "appearance": {
                 "allow_user_color_scheme_label": "",
@@ -158,23 +158,6 @@
                 "email_logo_heading": "",
                 "email_logo_text": "",
                 "enter_hex_message": "Prosím, uveďte farbu v hexadecimálnom tvare.",
-                "favicon_heading": "Favikona",
-                "favicon_text": "Nahrajte obrázok ktorý bude použitý ako favicon Vášho fóra.",
-                "logo_heading": "Logo",
-                "logo_text": "Nahrajte obrázok ktorý bude zobrazený namiesto názvu Vášho fóra.",
-                "logo_dark_mode_heading": "",
-                "logo_dark_mode_text": "",
-                "show_theme_selector_help": "",
-                "show_theme_selector_label": "",
-                "title": "Vzhľad",
-                "color_scheme_label": "",
-                "color_schemes": {
-                    "auto_mode_label": "",
-                    "dark_hc_mode_label": "",
-                    "dark_mode_label": "",
-                    "light_hc_mode_label": "",
-                    "light_mode_label": ""
-                },
                 "app_icon_background_help": "",
                 "app_icon_background_label": "",
                 "app_icon_heading": "",
@@ -186,6 +169,12 @@
                 "app_start_page_options": {
                     "home_page": ""
                 },
+                "favicon_heading": "Favikona",
+                "favicon_text": "Nahrajte obrázok ktorý bude použitý ako favicon Vášho fóra.",
+                "logo_heading": "Logo",
+                "logo_text": "Nahrajte obrázok ktorý bude zobrazený namiesto názvu Vášho fóra.",
+                "logo_dark_mode_heading": "",
+                "logo_dark_mode_text": "",
                 "open_as_app_help": "",
                 "open_as_app_label": "",
                 "sections": {
@@ -198,8 +187,19 @@
                         "label": ""
                     }
                 },
+                "show_theme_selector_help": "",
+                "show_theme_selector_label": "",
                 "splash_screen_background_help": "",
-                "splash_screen_background_label": ""
+                "splash_screen_background_label": "",
+                "title": "Vzhľad",
+                "color_scheme_label": "",
+                "color_schemes": {
+                    "auto_mode_label": "",
+                    "dark_hc_mode_label": "",
+                    "dark_mode_label": "",
+                    "light_hc_mode_label": "",
+                    "light_mode_label": ""
+                }
             },
             "basics": {
                 "all_discussions_label": "=> core.ref.all_discussions",
@@ -217,34 +217,11 @@
                 "avatar_driver_text": "",
                 "forum_description_heading": "Popis Fóra",
                 "forum_description_text": "Popíšte Vaše fórum 1 - 2 krátkymi vetami. Toto sa taktiež zobrazí v meta štítkoch a v internetových vyhľadávačoch.",
+                "forum_short_name_heading": "",
+                "forum_short_name_text": "",
                 "forum_title_heading": "Názov Fóra",
                 "home_page_heading": "Domovská Stránka",
                 "home_page_text": "Vyberte stránku ktorú Vaši návštevníci uvidia ako prvú keď navštívia Vaše fórum.",
-                "show_language_selector_label": "Zobraziť výber jazyka",
-                "slug_driver_options": {
-                    "discussions": {
-                        "default": "",
-                        "utf8": ""
-                    },
-                    "users": {
-                        "default": "",
-                        "id": "",
-                        "id_with_display_name": ""
-                    }
-                },
-                "slug_driver_heading": "Ovládač Identifikátorov: {model}",
-                "slug_driver_text": "Vyberte ovládač ktorý sa použie na identifikovanie tohto modelu.",
-                "title": "Základy",
-                "welcome_banner_heading": "Uvítací Baner",
-                "welcome_banner_text": "Vyberte textové tablo, ktoré sa zobrazí na vrchole stránky \"Všetky Diskusie\". Využite to pre privítanie Vašich používateľov.",
-                "abandoned_extensions_heading": "",
-                "abandoned_extensions_text": "",
-                "abandoned_extensions_sync_button": "",
-                "abandoned_extensions_sync_success": "",
-                "abandoned_extensions_sync_error": "",
-                "abandoned_extensions_notify_admins_label": "",
-                "forum_short_name_heading": "",
-                "forum_short_name_text": "",
                 "sections": {
                     "extensions": {
                         "description": "",
@@ -271,8 +248,31 @@
                         "label": ""
                     }
                 },
+                "show_language_selector_label": "Zobraziť výber jazyka",
                 "show_post_source_label": "",
-                "show_post_source_text": ""
+                "show_post_source_text": "",
+                "slug_driver_options": {
+                    "discussions": {
+                        "default": "",
+                        "utf8": ""
+                    },
+                    "users": {
+                        "default": "",
+                        "id": "",
+                        "id_with_display_name": ""
+                    }
+                },
+                "slug_driver_heading": "Ovládač Identifikátorov: {model}",
+                "slug_driver_text": "Vyberte ovládač ktorý sa použie na identifikovanie tohto modelu.",
+                "title": "Základy",
+                "welcome_banner_heading": "Uvítací Baner",
+                "welcome_banner_text": "Vyberte textové tablo, ktoré sa zobrazí na vrchole stránky \"Všetky Diskusie\". Využite to pre privítanie Vašich používateľov.",
+                "abandoned_extensions_heading": "",
+                "abandoned_extensions_text": "",
+                "abandoned_extensions_sync_button": "",
+                "abandoned_extensions_sync_success": "",
+                "abandoned_extensions_sync_error": "",
+                "abandoned_extensions_notify_admins_label": ""
             },
             "create_user": {
                 "email_placeholder": "=> core.ref.email",
@@ -387,6 +387,11 @@
                 "detail": "Keď je aktívny režim <code>debug</code>, Flarum pri každej požiadavke obnoví svoje prostriedky <code>JavaScript</code> a <code>CSS</code> a môže potenciálne vypustiť aj iné informácie, ako sú secrety databázy, premenné prostredia atď.\n\nDôrazne sa odporúča vypnúť <code>debug</code> v súbore <code>config.php</code> v produkčnom prostredí. Viac informácií nájdete v <link>dokumentácií k programu Flarum</link>.\n",
                 "label": "Debug režim aktivovaný"
             },
+            "streaming-warning": {
+                "check_again_button": "",
+                "detail": "",
+                "label": ""
+            },
             "edit_css": {
                 "customize_text": "Prispôsobte vzhľad Vášho fóra pridaním Vašich vlastných LESS/CSS kódov, ktoré budú aplikované spolu so <a>základnými Flarum štýlmi</a>.",
                 "submit_button": "=> core.ref.save_changes",
@@ -403,15 +408,15 @@
                 "delete_confirmation": "Ste si istý že chcete odstrániť túto skupinu? Používatelia v tejto skupine NEBUDÚ odstránení.",
                 "hide_label": "Skryť na fóre",
                 "icon_label": "=> core.ref.icon",
+                "icon_image_label": "",
+                "icon_image_animated_webp_text": "",
+                "icon_image_text": "",
                 "icon_text": "=> core.ref.icon_text",
                 "name_label": "Názov",
                 "plural_placeholder": "Plurál (napr.: Moderátori)",
                 "singular_placeholder": "Singulár (napr.: Moderátor)",
                 "submit_button": "=> core.ref.save_changes",
-                "title": "Vytvoriť Skupinu",
-                "icon_image_label": "",
-                "icon_image_animated_webp_text": "",
-                "icon_image_text": ""
+                "title": "Vytvoriť Skupinu"
             },
             "edit_header": {
                 "customize_text": "=> core.ref.custom_header_text",
@@ -420,6 +425,8 @@
             },
             "email": {
                 "addresses_heading": "Adresy",
+                "bounce_handling_heading": "",
+                "bounce_handling_text": "",
                 "description": "Konfigurujte ovládač, nastavenia a adresy ktoré Vaše fórum použie pre posielanie mailov.",
                 "driver_heading": "Vyber Ovládač",
                 "driver_label": "Ovládač",
@@ -439,6 +446,8 @@
                 "mail_mailgun_domain_label": "Doméma",
                 "mail_mailgun_region_label": "Región",
                 "mail_mailgun_secret_label": "Tajný kľúč",
+                "mail_mailgun_webhook_signing_key_label": "",
+                "mail_mailgun_webhook_signing_key_help": "",
                 "mail_password_label": "=> core.ref.password",
                 "mail_port_label": "Port",
                 "mail_postmark_message_stream_label": "",
@@ -447,21 +456,10 @@
                 "mail_smtp_verify_peer_help": "",
                 "mail_username_label": "=> core.ref.username",
                 "mailgun_heading": "Nastavenia Mailgun",
+                "mailgun_description": "",
                 "postmark_heading": "",
                 "postmark_description": "",
                 "not_sending_message": "Flarum momentálne neodosiela žiadne maily. Môže to byť vďaka nesprávnemu ovládaču alebo chybe v jeho konfigurácii.",
-                "send_test_mail_button": "Odoslať",
-                "send_test_mail_heading": "Odoslať Testovací Mail",
-                "send_test_mail_success": "Testovací mail bol úspešne odoslaný!",
-                "send_test_mail_text": "Toto odošle testovací email podľa konfigurácie vyššie na Váš email, {email}.",
-                "smtp_heading": "SMTP Nastavenia",
-                "smtp_description": "",
-                "title": "=> core.ref.email",
-                "bounce_handling_heading": "",
-                "bounce_handling_text": "",
-                "mail_mailgun_webhook_signing_key_label": "",
-                "mail_mailgun_webhook_signing_key_help": "",
-                "mailgun_description": "",
                 "sections": {
                     "sending": {
                         "description": "",
@@ -472,14 +470,35 @@
                 "register_webhook_success": "",
                 "unregister_webhook_button": "",
                 "unregister_webhook_success": "",
+                "send_test_mail_button": "Odoslať",
+                "send_test_mail_heading": "Odoslať Testovací Mail",
+                "send_test_mail_success": "Testovací mail bol úspešne odoslaný!",
+                "send_test_mail_text": "Toto odošle testovací email podľa konfigurácie vyššie na Váš email, {email}.",
+                "smtp_heading": "SMTP Nastavenia",
+                "smtp_description": "",
                 "suppress_bounced_label": "",
                 "suppress_bounced_help": "",
+                "title": "=> core.ref.email",
                 "webhook_password_label": "",
                 "webhook_url_label": "",
                 "webhook_url_help": "",
                 "webhook_url_provision_help": "",
                 "webhook_username_label": "",
                 "webhook_username_help": ""
+            },
+            "email_bounces": {
+                "title": "",
+                "about": "",
+                "refresh": "",
+                "load_error": "",
+                "period_hour": "",
+                "period_week": "",
+                "period_month": "",
+                "period_total": "",
+                "affected": "",
+                "recovered": "",
+                "not_configured": "",
+                "view_affected": ""
             },
             "extension": {
                 "abandoned_no_replacement": "",
@@ -491,6 +510,7 @@
                 "disabled": "Deaktivovaný",
                 "enable_to_see": "Aktivujte tento doplnok pre zobrazenie a zmenu jeho nastavení.",
                 "enabled": "Aktivovaný",
+                "general_tab": "",
                 "info_links": {
                     "discuss": "Discuss",
                     "documentation": "Dokumentácia",
@@ -501,6 +521,7 @@
                 },
                 "no_permissions": "Tento doplnok neobsahuje žiadne nastavenia oprávnení.",
                 "no_settings": "Tento doplnok neobsahuje žiadne nastavenia.",
+                "no_settings_or_permissions": "",
                 "open_modal": "Otvoriť Nastavenia",
                 "permissions_title": "Oprávnenia",
                 "purge_button": "Vyčistiť",
@@ -519,8 +540,6 @@
                     "title_extension": ""
                 },
                 "safe_mode_warning": "",
-                "general_tab": "",
-                "no_settings_or_permissions": "",
                 "unsaved_changes": ""
             },
             "header": {
@@ -591,6 +610,7 @@
                 "participate_heading": "Zúčastniť sa",
                 "post_without_throttle_label": "Odpovedať viackrát bez čakania",
                 "read_heading": "Čítať",
+                "remove_scope_button": "",
                 "remove_scope_label": "",
                 "remove_scope_confirmation": "",
                 "rename_discussions_label": "Premenovať diskusie",
@@ -602,8 +622,7 @@
                 "view_forum_label": "Zobraziť fórum (diskusie a používateľov)",
                 "view_hidden_groups_label": "Zobraziť skryté odznaky skupín",
                 "view_last_seen_at_label": "Vždy zobraziť čas poslednej návštevy používateľa",
-                "view_post_ips_label": "Zobraziť IP adresy príspevkov",
-                "remove_scope_button": ""
+                "view_post_ips_label": "Zobraziť IP adresy príspevkov"
             },
             "permissions_controls": {
                 "allow_indefinitely_button": "Na neurčito",
@@ -628,13 +647,14 @@
             },
             "upload_image": {
                 "remove_button": "=> core.ref.remove",
-                "upload_button": "Vybrať Obrázok...",
                 "set_by_extension_text": "",
-                "set_in_code_text": ""
+                "set_in_code_text": "",
+                "upload_button": "Vybrať Obrázok..."
             },
             "users": {
                 "create_user_button": "Nový používateľ",
                 "description": "Stránkovaný zoznam všetkých používateľov na Vašom fóre.",
+                "filters_label": "",
                 "grid": {
                     "columns": {
                         "display_name": {
@@ -644,6 +664,10 @@
                             "title": "=> core.ref.email",
                             "visibility_hide": "Skryť emailovú adresu",
                             "visibility_show": "Zobraziť emailovú adresu"
+                        },
+                        "email_bounced": {
+                            "title": "",
+                            "bounced": ""
                         },
                         "group_badges": {
                             "no_badges": "Žiadne",
@@ -665,37 +689,13 @@
                         "username": {
                             "profile_link_tooltip": "Navštíviť profil používateľa {username}",
                             "title": "=> core.ref.username"
-                        },
-                        "email_bounced": {
-                            "title": "",
-                            "bounced": ""
                         }
                     },
                     "invalid_column_content": "Neplatné"
                 },
                 "search_placeholder": "=> core.ref.search_users",
                 "title": "=> core.ref.users",
-                "total_users": "Celkový počet používateľov: {count}",
-                "filters_label": ""
-            },
-            "streaming-warning": {
-                "check_again_button": "",
-                "detail": "",
-                "label": ""
-            },
-            "email_bounces": {
-                "title": "",
-                "about": "",
-                "refresh": "",
-                "load_error": "",
-                "period_hour": "",
-                "period_week": "",
-                "period_month": "",
-                "period_total": "",
-                "affected": "",
-                "recovered": "",
-                "not_configured": "",
-                "view_affected": ""
+                "total_users": "Celkový počet používateľov: {count}"
             }
         },
         "forum": {
@@ -714,12 +714,12 @@
             },
             "composer": {
                 "close_tooltip": "Zavrieť",
+                "discard_button": "",
                 "exit_full_screen_tooltip": "Vypnúť Režim Plnej Obrazovky",
                 "full_screen_tooltip": "Plná Obrazovka",
+                "keep_writing_button": "",
                 "minimize_tooltip": "Minimalizovať",
                 "preview_tooltip": "Náhľad",
-                "discard_button": "",
-                "keep_writing_button": "",
                 "restore_tooltip": ""
             },
             "composer_discussion": {
@@ -790,16 +790,16 @@
             "index": {
                 "all_discussions_link": "=> core.ref.all_discussions",
                 "cannot_start_discussion_button": "Nemožno Začať Diskusiu",
+                "mark_all_as_read_button": "",
                 "mark_all_as_read_confirmation": "Ste si istý že chcete označiť všetky diskusie za prečítané?",
                 "mark_all_as_read_tooltip": "=> core.ref.mark_all_as_read",
+                "mark_filtered_as_read_button": "",
+                "mark_filtered_as_read_confirmation": "",
                 "meta_title_text": "=> core.ref.all_discussions",
                 "refresh_tooltip": "",
                 "start_discussion_button": "=> core.ref.start_a_discussion",
                 "skip_to_main_content": "",
-                "toggle_sidenav_dropdown_accessible_label": "Prepnúť rozbaľovacie menu navigácie",
-                "mark_all_as_read_button": "",
-                "mark_filtered_as_read_button": "",
-                "mark_filtered_as_read_confirmation": ""
+                "toggle_sidenav_dropdown_accessible_label": "Prepnúť rozbaľovacie menu navigácie"
             },
             "index_sort": {
                 "az_button": "",
@@ -823,6 +823,7 @@
                 "username_or_email_placeholder": ""
             },
             "notifications": {
+                "delete_all_button": "",
                 "delete_all_confirm": "",
                 "delete_all_tooltip": "Zmazať všetky notifikácie",
                 "discussion_renamed_text": "Používateľ {username} zmenil názov",
@@ -831,8 +832,7 @@
                 "mark_as_read_tooltip": "Označiť Ako Prečítané",
                 "title": "=> core.ref.notifications",
                 "toggle_dropdown_accessible_label": "Zobraziť upozornenia",
-                "tooltip": "=> core.ref.notifications",
-                "delete_all_button": ""
+                "tooltip": "=> core.ref.notifications"
             },
             "post": {
                 "edited_text": "Upravené",
@@ -977,6 +977,10 @@
                 "edit_button": "=> core.ref.edit",
                 "toggle_dropdown_accessible_label": "Prepnúť rozbaľovacie menu akcií používateľa"
             },
+            "user_email_bounced": {
+                "alert_message": "",
+                "update_button": ""
+            },
             "user_email_confirmation": {
                 "alert_message": "=> core.ref.confirmation_email_sent",
                 "resend_button": "Znovu Odoslať Potvrdzovací Mail",
@@ -984,10 +988,6 @@
             },
             "welcome_hero": {
                 "hide": "Skryť uvítaciu správu"
-            },
-            "user_email_bounced": {
-                "alert_message": "",
-                "update_button": ""
             }
         },
         "lib": {
@@ -1003,6 +1003,10 @@
             "badge": {
                 "hidden_tooltip": "Skrytá"
             },
+            "confirm_modal": {
+                "cancel_button": "",
+                "confirm_button": ""
+            },
             "dropdown": {
                 "toggle_dropdown_accessible_label": "Prepnúť rozbaľovacie menu"
             },
@@ -1010,6 +1014,7 @@
                 "label": "{label}:"
             },
             "edit_user": {
+                "clear_email_bounce_label": "",
                 "activate_button": "Aktivovať používateľa",
                 "email_heading": "=> core.ref.email",
                 "email_label": "=> core.ref.email",
@@ -1021,8 +1026,7 @@
                 "title": "=> core.ref.edit_user",
                 "username_heading": "=> core.ref.username",
                 "username_label": "=> core.ref.username",
-                "nothing_available": "Nemáte povolenia na úpravu tohto používateľa.",
-                "clear_email_bounce_label": ""
+                "nothing_available": "Nemáte povolenia na úpravu tohto používateľa."
             },
             "error": {
                 "circular_dependencies_message": "Boli zistené cyklické závislosti: {extensions}. Prerušujem. Vypnite jedno z rozšírení a skúste to znova.",
@@ -1074,6 +1078,9 @@
                     }
                 },
                 "users": {
+                    "bounced": {
+                        "key": ""
+                    },
                     "email": {
                         "key": "",
                         "hint": ""
@@ -1081,14 +1088,42 @@
                     "group": {
                         "key": "",
                         "hint": ""
-                    },
-                    "bounced": {
-                        "key": ""
                     }
                 }
             },
             "group_selector": {
                 "placeholder": ""
+            },
+            "icon_image_input": {
+                "remove_button": "",
+                "replace_button": "",
+                "upload_button": ""
+            },
+            "icon_picker": {
+                "count_text": "",
+                "families": {
+                    "brands": "",
+                    "classic": "",
+                    "duotone": "",
+                    "sharp": "",
+                    "sharp_duotone": ""
+                },
+                "family_label": "",
+                "forced_style_text": "",
+                "label": "",
+                "more_text": "",
+                "no_results_text": "",
+                "open_button": "",
+                "remove_button": "",
+                "search_placeholder": "",
+                "unreadable_text": "",
+                "use_button": "",
+                "weights": {
+                    "light": "",
+                    "regular": "",
+                    "solid": "",
+                    "thin": ""
+                }
             },
             "input": {
                 "clear_button": ""
@@ -1186,41 +1221,6 @@
                 "humanTimeLong": "",
                 "scrubber": "",
                 "userListJoinDate": ""
-            },
-            "confirm_modal": {
-                "cancel_button": "",
-                "confirm_button": ""
-            },
-            "icon_image_input": {
-                "remove_button": "",
-                "replace_button": "",
-                "upload_button": ""
-            },
-            "icon_picker": {
-                "count_text": "",
-                "families": {
-                    "brands": "",
-                    "classic": "",
-                    "duotone": "",
-                    "sharp": "",
-                    "sharp_duotone": ""
-                },
-                "family_label": "",
-                "forced_style_text": "",
-                "label": "",
-                "more_text": "",
-                "no_results_text": "",
-                "open_button": "",
-                "remove_button": "",
-                "search_placeholder": "",
-                "unreadable_text": "",
-                "use_button": "",
-                "weights": {
-                    "light": "",
-                    "regular": "",
-                    "solid": "",
-                    "thin": ""
-                }
             }
         },
         "views": {
@@ -1263,9 +1263,6 @@
                 "method_not_allowed": "",
                 "not_authenticated": "Nemáš oprávnenie na zobrazenie tohto obsahu. Skús sa najprv prihlásiť.",
                 "not_found": "Požadovaná stránka sa nenašla.",
-                "not_found_return_link": "Späť na {forum}",
-                "permission_denied": "Nemáš oprávnenie na zobrazenie tohto obsahu.",
-                "unknown": "Pri zobrazovaní tejto stránky sa vyskytla chyba.",
                 "not_found_actions_label": "",
                 "not_found_description": "",
                 "not_found_discussions_link": "",
@@ -1273,7 +1270,10 @@
                 "not_found_search_button": "",
                 "not_found_search_label": "",
                 "not_found_search_placeholder": "",
-                "not_found_title": ""
+                "not_found_title": "",
+                "not_found_return_link": "Späť na {forum}",
+                "permission_denied": "Nemáš oprávnenie na zobrazenie tohto obsahu.",
+                "unknown": "Pri zobrazovaní tejto stránky sa vyskytla chyba."
             },
             "index": {
                 "all_discussions_heading": "=> core.ref.all_discussions",
@@ -1297,6 +1297,10 @@
                 "title": "",
                 "too_many_attempts_message": ""
             },
+            "offline": {
+                "text": "",
+                "title": ""
+            },
             "reset_password": {
                 "confirm_password_label": "Potvrď Nové Heslo",
                 "new_password_label": "Nové Heslo",
@@ -1312,24 +1316,20 @@
                 "success_message": "",
                 "invalid_message": ""
             },
-            "offline": {
-                "text": "",
-                "title": ""
-            },
             "unsubscribe_email_error": {
                 "title": ""
             }
         },
         "api": {
+            "app_icon_too_small_message": "",
+            "image_set_by_code_message": "",
+            "image_set_by_theme_message": "",
             "invalid_username_message": "",
             "invalid_filter_type": {
                 "must_be_numeric_message": "Filter {filter} musí byť číselný.",
                 "must_not_be_array_message": "Filter {filter} nemôže byť pole.",
                 "must_not_be_multidimensional_array_message": "Filter {filter} nesmie byť multidimenzionálne pole."
-            },
-            "app_icon_too_small_message": "",
-            "image_set_by_code_message": "",
-            "image_set_by_theme_message": ""
+            }
         },
         "email": {
             "greeting": "",
@@ -1344,12 +1344,12 @@
                 "footer": {
                     "main_text": "",
                     "main_text_plain": "",
+                    "main_text_generic": "",
+                    "main_text_generic_plain": "",
                     "unsubscribe_text": "",
                     "unsubscribe_text_plain": "",
                     "settings_text": "",
-                    "settings_text_plain": "",
-                    "main_text_generic": "",
-                    "main_text_generic_plain": ""
+                    "settings_text_plain": ""
                 }
             },
             "activate_account": {
@@ -1400,6 +1400,9 @@
             "generic_confirmation_message": "Naozaj si praješ pokračovať? Táto akcia je nevratná.",
             "icon": "Ikona",
             "icon_text": "Uveď názov akejkoľvek <a>FontAwesome</a> ikonovej triedy, <em>zároveň s</em> predponou <code>fas fa-</code>.",
+            "icon_image": "",
+            "icon_image_text": "",
+            "icon_image_animated_webp_text": "",
             "invalid_login_message": "",
             "light_hc_mode_label": "",
             "light_mode_label": "",
@@ -1443,10 +1446,7 @@
             "users": "Používatelia",
             "view": "Zobraziť",
             "write_a_reply": "Napísať Odpoveď...",
-            "you": "Ty",
-            "icon_image": "",
-            "icon_image_text": "",
-            "icon_image_animated_webp_text": ""
+            "you": "Ty"
         },
         "group": {
             "admin": "Administrátor",

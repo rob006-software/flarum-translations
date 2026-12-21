@@ -9,16 +9,6 @@
             "permissions": {
                 "edit_own_nickname_label": "Ändra ditt egna nickname"
             },
-            "settings": {
-                "max_label": "Maximal längd på smeknamn",
-                "min_label": "Minsta längd för smeknamn",
-                "random_username_label": "Slumpa användarnamn",
-                "random_username_help": "Detta döljer inmatningsfältet för `användarnamn` vid registrering och använder ett slumpvalt nummer istället. Det gör även fältet `smeknamn` obligatoriskt. Detta träder endast i kraft om alternativet för att tillåta smeknamn vid registrering är aktiverat.",
-                "regex_label": "Reguljärt uttryck för validering",
-                "set_on_registration_label": "Tillåt inställning av smeknamn vid registrering",
-                "unique_label": "Kräv unika smeknamn"
-            },
-            "wrong_driver": "Du måste välja ”smeknamn” som drivrutin för visningsnamn på <a><strong>grundinställningssidan</strong></a> för att tillägget ska börja fungera.",
             "sections": {
                 "registration": {
                     "description": "",
@@ -28,7 +18,17 @@
                     "description": "",
                     "label": ""
                 }
-            }
+            },
+            "settings": {
+                "max_label": "Maximal längd på smeknamn",
+                "min_label": "Minsta längd för smeknamn",
+                "random_username_label": "Slumpa användarnamn",
+                "random_username_help": "Detta döljer inmatningsfältet för `användarnamn` vid registrering och använder ett slumpvalt nummer istället. Det gör även fältet `smeknamn` obligatoriskt. Detta träder endast i kraft om alternativet för att tillåta smeknamn vid registrering är aktiverat.",
+                "regex_label": "Reguljärt uttryck för validering",
+                "set_on_registration_label": "Tillåt inställning av smeknamn vid registrering",
+                "unique_label": "Kräv unika smeknamn"
+            },
+            "wrong_driver": "Du måste välja ”smeknamn” som drivrutin för visningsnamn på <a><strong>grundinställningssidan</strong></a> för att tillägget ska börja fungera."
         },
         "api": {
             "invalid_nickname_message": "Detta smeknamn är ogiltigt. Vänligen kontakta forumadministratören för mer information om reglerna för smeknamn."

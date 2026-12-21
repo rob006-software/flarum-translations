@@ -101,7 +101,6 @@
                     "min_length_label": "",
                     "min_length_help": ""
                 },
-                "title": "",
                 "sessions": {
                     "section_label": "",
                     "lifetime_label": "",
@@ -135,7 +134,8 @@
                         "label": "",
                         "help": ""
                     }
-                }
+                },
+                "title": ""
             },
             "appearance": {
                 "allow_user_color_scheme_label": "",
@@ -158,23 +158,6 @@
                 "email_logo_heading": "",
                 "email_logo_text": "",
                 "enter_hex_message": "กรุณาใส่รหัสสีแบบ Hexadecimal",
-                "favicon_heading": "Favicon",
-                "favicon_text": "อัปโหลดรูปภาพที่จะใช้แสดงเป็นไอคอนในแท็บเบราว์เซอร์",
-                "logo_heading": "โลโก้",
-                "logo_text": "อัปโหลดรูปภาพที่จะแสดงแทนชื่อฟอรัม",
-                "logo_dark_mode_heading": "",
-                "logo_dark_mode_text": "",
-                "show_theme_selector_help": "",
-                "show_theme_selector_label": "",
-                "title": "การแสดงผล",
-                "color_scheme_label": "",
-                "color_schemes": {
-                    "auto_mode_label": "",
-                    "dark_hc_mode_label": "",
-                    "dark_mode_label": "",
-                    "light_hc_mode_label": "",
-                    "light_mode_label": ""
-                },
                 "app_icon_background_help": "",
                 "app_icon_background_label": "",
                 "app_icon_heading": "",
@@ -186,6 +169,12 @@
                 "app_start_page_options": {
                     "home_page": ""
                 },
+                "favicon_heading": "Favicon",
+                "favicon_text": "อัปโหลดรูปภาพที่จะใช้แสดงเป็นไอคอนในแท็บเบราว์เซอร์",
+                "logo_heading": "โลโก้",
+                "logo_text": "อัปโหลดรูปภาพที่จะแสดงแทนชื่อฟอรัม",
+                "logo_dark_mode_heading": "",
+                "logo_dark_mode_text": "",
                 "open_as_app_help": "",
                 "open_as_app_label": "",
                 "sections": {
@@ -198,8 +187,19 @@
                         "label": ""
                     }
                 },
+                "show_theme_selector_help": "",
+                "show_theme_selector_label": "",
                 "splash_screen_background_help": "",
-                "splash_screen_background_label": ""
+                "splash_screen_background_label": "",
+                "title": "การแสดงผล",
+                "color_scheme_label": "",
+                "color_schemes": {
+                    "auto_mode_label": "",
+                    "dark_hc_mode_label": "",
+                    "dark_mode_label": "",
+                    "light_hc_mode_label": "",
+                    "light_mode_label": ""
+                }
             },
             "basics": {
                 "all_discussions_label": "=> core.ref.all_discussions",
@@ -217,34 +217,11 @@
                 "avatar_driver_text": "",
                 "forum_description_heading": "คำอธิบายฟอรัม",
                 "forum_description_text": "กรุณาใส่คำอธิบายสั่นๆ เพื่ออธิบายฟอรั่มของคุณ สิ่งนี้จะเเสดงภายใน Meta Tag เเละโชว์ในผลการค้นหา",
+                "forum_short_name_heading": "",
+                "forum_short_name_text": "",
                 "forum_title_heading": "ชื่อฟอรัม",
                 "home_page_heading": "หน้าแรก",
                 "home_page_text": "เลือกหน้าที่ผู้ใช้จะเห็นเป็นอันดับแรกเมื่อเข้าฟอรัม",
-                "show_language_selector_label": "แสดงตัวเลือกภาษา",
-                "slug_driver_options": {
-                    "discussions": {
-                        "default": "",
-                        "utf8": ""
-                    },
-                    "users": {
-                        "default": "",
-                        "id": "",
-                        "id_with_display_name": ""
-                    }
-                },
-                "slug_driver_heading": "Slug Driver: {model}",
-                "slug_driver_text": "เลือก driver ที่จะใช้สร้าง slug สำหรับโมเดลนี้",
-                "title": "พื้นฐาน",
-                "welcome_banner_heading": "แบนเนอร์ต้อนรับ",
-                "welcome_banner_text": "กำหนดข้อความที่แสดงในแบนเนอร์บนหน้าโพสต์ทั้งหมด ใช้เพื่อต้อนรับผู้เยี่ยมชมฟอรัมของคุณ",
-                "abandoned_extensions_heading": "ส่วนขยายที่ถูกทอดทิ้ง",
-                "abandoned_extensions_text": "Flarum ดูแล <a>รายการส่วนขยายที่ถูกทอดทิ้งของชุมชน</a> หากส่วนขยายที่ติดตั้งอยู่ปรากฏในรายการ จะมีการแจ้งเตือนในหน้าผู้ดูแลระบบ",
-                "abandoned_extensions_sync_button": "ตรวจสอบเดี๋ยวนี้",
-                "abandoned_extensions_sync_success": "อัปเดตรายการส่วนขยายที่ถูกทอดทิ้งแล้ว พบส่วนขยายที่ติดตั้งตรงกัน {count} รายการ",
-                "abandoned_extensions_sync_error": "ไม่สามารถดึงรายการส่วนขยายที่ถูกทอดทิ้งได้ กรุณาลองอีกครั้งในภายหลัง",
-                "abandoned_extensions_notify_admins_label": "ส่งอีเมลแจ้งแอดมินเมื่อตรวจพบส่วนขยายที่ถูกทอดทิ้งใหม่ในการตรวจสอบรายสัปดาห์",
-                "forum_short_name_heading": "",
-                "forum_short_name_text": "",
                 "sections": {
                     "extensions": {
                         "description": "",
@@ -271,8 +248,31 @@
                         "label": ""
                     }
                 },
+                "show_language_selector_label": "แสดงตัวเลือกภาษา",
                 "show_post_source_label": "",
-                "show_post_source_text": ""
+                "show_post_source_text": "",
+                "slug_driver_options": {
+                    "discussions": {
+                        "default": "",
+                        "utf8": ""
+                    },
+                    "users": {
+                        "default": "",
+                        "id": "",
+                        "id_with_display_name": ""
+                    }
+                },
+                "slug_driver_heading": "Slug Driver: {model}",
+                "slug_driver_text": "เลือก driver ที่จะใช้สร้าง slug สำหรับโมเดลนี้",
+                "title": "พื้นฐาน",
+                "welcome_banner_heading": "แบนเนอร์ต้อนรับ",
+                "welcome_banner_text": "กำหนดข้อความที่แสดงในแบนเนอร์บนหน้าโพสต์ทั้งหมด ใช้เพื่อต้อนรับผู้เยี่ยมชมฟอรัมของคุณ",
+                "abandoned_extensions_heading": "ส่วนขยายที่ถูกทอดทิ้ง",
+                "abandoned_extensions_text": "Flarum ดูแล <a>รายการส่วนขยายที่ถูกทอดทิ้งของชุมชน</a> หากส่วนขยายที่ติดตั้งอยู่ปรากฏในรายการ จะมีการแจ้งเตือนในหน้าผู้ดูแลระบบ",
+                "abandoned_extensions_sync_button": "ตรวจสอบเดี๋ยวนี้",
+                "abandoned_extensions_sync_success": "อัปเดตรายการส่วนขยายที่ถูกทอดทิ้งแล้ว พบส่วนขยายที่ติดตั้งตรงกัน {count} รายการ",
+                "abandoned_extensions_sync_error": "ไม่สามารถดึงรายการส่วนขยายที่ถูกทอดทิ้งได้ กรุณาลองอีกครั้งในภายหลัง",
+                "abandoned_extensions_notify_admins_label": "ส่งอีเมลแจ้งแอดมินเมื่อตรวจพบส่วนขยายที่ถูกทอดทิ้งใหม่ในการตรวจสอบรายสัปดาห์"
             },
             "create_user": {
                 "email_placeholder": "=> core.ref.email",
@@ -387,6 +387,11 @@
                 "detail": "เมื่อโหมด <code>debug</code> ทำงานอยู่ Flarum จะสร้างไฟล์ <code>JavaScript</code> และ <code>CSS</code> ใหม่ทุกครั้งที่มีการร้องขอ และอาจรั่วไหลข้อมูลสำคัญ เช่น ข้อมูลลับของฐานข้อมูล ตัวแปรสภาพแวดล้อม เป็นต้น\n\nแนะนำอย่างยิ่งให้ปิดโหมด <code>debug</code> ในไฟล์ <code>config.php</code> ของคุณบนเซิร์ฟเวอร์จริง ดู <link>เอกสาร Flarum</link> เพื่อข้อมูลเพิ่มเติม\n",
                 "label": "โหมด Debug กำลังทำงาน"
             },
+            "streaming-warning": {
+                "check_again_button": "",
+                "detail": "",
+                "label": ""
+            },
             "edit_css": {
                 "customize_text": "ปรับแต่งหน้าตาฟอรัมโดยเพิ่มโค้ด Less/CSS ของคุณเองเพื่อใช้ทับ<a>สไตล์เริ่มต้น</a>ของ Flarum",
                 "submit_button": "=> core.ref.save_changes",
@@ -403,15 +408,15 @@
                 "delete_confirmation": "คุณแน่ใจหรือไม่ที่จะลบกลุ่มนี้? สมาชิกในกลุ่มจะไม่ถูกลบ",
                 "hide_label": "ซ่อนในฟอรัม",
                 "icon_label": "=> core.ref.icon",
+                "icon_image_label": "",
+                "icon_image_animated_webp_text": "",
+                "icon_image_text": "",
                 "icon_text": "=> core.ref.icon_text",
                 "name_label": "ชื่อ",
                 "plural_placeholder": "พหูพจน์ (เช่น Mods)",
                 "singular_placeholder": "เอกพจน์ (เช่น Mod)",
                 "submit_button": "=> core.ref.save_changes",
-                "title": "สร้างกลุ่ม",
-                "icon_image_label": "",
-                "icon_image_animated_webp_text": "",
-                "icon_image_text": ""
+                "title": "สร้างกลุ่ม"
             },
             "edit_header": {
                 "customize_text": "=> core.ref.custom_header_text",
@@ -420,6 +425,8 @@
             },
             "email": {
                 "addresses_heading": "ที่อยู่อีเมล",
+                "bounce_handling_heading": "",
+                "bounce_handling_text": "",
                 "description": "กำหนดค่า driver การตั้งค่า และที่อยู่อีเมลที่ฟอรัมจะใช้ในการส่งอีเมล",
                 "driver_heading": "เลือก Driver",
                 "driver_label": "Driver",
@@ -439,6 +446,8 @@
                 "mail_mailgun_domain_label": "โดเมน",
                 "mail_mailgun_region_label": "ภูมิภาค",
                 "mail_mailgun_secret_label": "Secret Key",
+                "mail_mailgun_webhook_signing_key_label": "",
+                "mail_mailgun_webhook_signing_key_help": "",
                 "mail_password_label": "=> core.ref.password",
                 "mail_port_label": "พอร์ต",
                 "mail_postmark_message_stream_label": "",
@@ -447,21 +456,10 @@
                 "mail_smtp_verify_peer_help": "",
                 "mail_username_label": "=> core.ref.username",
                 "mailgun_heading": "ตั้งค่า Mailgun",
+                "mailgun_description": "",
                 "postmark_heading": "",
                 "postmark_description": "",
                 "not_sending_message": "Flarum ไม่ได้ส่งอีเมลอยู่ในขณะนี้ อาจเกิดจาก driver ที่เลือก หรือข้อผิดพลาดในการตั้งค่า",
-                "send_test_mail_button": "ส่ง",
-                "send_test_mail_heading": "ส่งอีเมลทดสอบ",
-                "send_test_mail_success": "ส่งอีเมลทดสอบสำเร็จแล้ว!",
-                "send_test_mail_text": "ระบบจะส่งอีเมลโดยใช้การตั้งค่าด้านบนไปยังอีเมลของคุณ {email}",
-                "smtp_heading": "ตั้งค่า SMTP",
-                "smtp_description": "",
-                "title": "=> core.ref.email",
-                "bounce_handling_heading": "",
-                "bounce_handling_text": "",
-                "mail_mailgun_webhook_signing_key_label": "",
-                "mail_mailgun_webhook_signing_key_help": "",
-                "mailgun_description": "",
                 "sections": {
                     "sending": {
                         "description": "",
@@ -472,14 +470,35 @@
                 "register_webhook_success": "",
                 "unregister_webhook_button": "",
                 "unregister_webhook_success": "",
+                "send_test_mail_button": "ส่ง",
+                "send_test_mail_heading": "ส่งอีเมลทดสอบ",
+                "send_test_mail_success": "ส่งอีเมลทดสอบสำเร็จแล้ว!",
+                "send_test_mail_text": "ระบบจะส่งอีเมลโดยใช้การตั้งค่าด้านบนไปยังอีเมลของคุณ {email}",
+                "smtp_heading": "ตั้งค่า SMTP",
+                "smtp_description": "",
                 "suppress_bounced_label": "",
                 "suppress_bounced_help": "",
+                "title": "=> core.ref.email",
                 "webhook_password_label": "",
                 "webhook_url_label": "",
                 "webhook_url_help": "",
                 "webhook_url_provision_help": "",
                 "webhook_username_label": "",
                 "webhook_username_help": ""
+            },
+            "email_bounces": {
+                "title": "",
+                "about": "",
+                "refresh": "",
+                "load_error": "",
+                "period_hour": "",
+                "period_week": "",
+                "period_month": "",
+                "period_total": "",
+                "affected": "",
+                "recovered": "",
+                "not_configured": "",
+                "view_affected": ""
             },
             "extension": {
                 "abandoned_no_replacement": "ส่วนขยายนี้ไม่ได้รับการดูแลจากผู้พัฒนาอีกต่อไป และอาจไม่มีการอัปเดตในอนาคต",
@@ -491,6 +510,7 @@
                 "disabled": "ปิดใช้งาน",
                 "enable_to_see": "เปิดใช้งานส่วนขยายเพื่อดูและแก้ไขการตั้งค่า",
                 "enabled": "เปิดใช้งาน",
+                "general_tab": "",
                 "info_links": {
                     "discuss": "พูดคุย",
                     "documentation": "เอกสาร",
@@ -501,6 +521,7 @@
                 },
                 "no_permissions": "ส่วนขยายนี้ไม่มีสิทธิ์",
                 "no_settings": "ส่วนขยายนี้ไม่มีการตั้งค่า",
+                "no_settings_or_permissions": "",
                 "open_modal": "เปิดการตั้งค่า",
                 "permissions_title": "สิทธิ์",
                 "purge_button": "ล้างข้อมูล",
@@ -519,8 +540,6 @@
                     "title_extension": ""
                 },
                 "safe_mode_warning": "",
-                "general_tab": "",
-                "no_settings_or_permissions": "",
                 "unsaved_changes": ""
             },
             "header": {
@@ -591,6 +610,7 @@
                 "participate_heading": "การมีส่วนร่วม",
                 "post_without_throttle_label": "ตอบกลับได้หลายครั้งโดยไม่ต้องรอ",
                 "read_heading": "อ่าน",
+                "remove_scope_button": "",
                 "remove_scope_label": "ลบ scope ของ {scope}",
                 "remove_scope_confirmation": "",
                 "rename_discussions_label": "เปลี่ยนชื่อโพสต์",
@@ -602,8 +622,7 @@
                 "view_forum_label": "ดูฟอรัม (โพสต์และผู้ใช้)",
                 "view_hidden_groups_label": "ดูป้ายกลุ่มที่ซ่อนอยู่",
                 "view_last_seen_at_label": "ดูเวลาออนไลน์ล่าสุดของผู้ใช้ได้เสมอ",
-                "view_post_ips_label": "ดูที่อยู่ IP ของโพสต์",
-                "remove_scope_button": ""
+                "view_post_ips_label": "ดูที่อยู่ IP ของโพสต์"
             },
             "permissions_controls": {
                 "allow_indefinitely_button": "ไม่จำกัดเวลา",
@@ -628,13 +647,14 @@
             },
             "upload_image": {
                 "remove_button": "=> core.ref.remove",
-                "upload_button": "เลือกรูปภาพ...",
                 "set_by_extension_text": "",
-                "set_in_code_text": ""
+                "set_in_code_text": "",
+                "upload_button": "เลือกรูปภาพ..."
             },
             "users": {
                 "create_user_button": "ผู้ใช้ใหม่",
                 "description": "รายการผู้ใช้ทั้งหมดในฟอรัมของคุณ",
+                "filters_label": "",
                 "grid": {
                     "columns": {
                         "display_name": {
@@ -644,6 +664,10 @@
                             "title": "=> core.ref.email",
                             "visibility_hide": "ซ่อนที่อยู่อีเมล",
                             "visibility_show": "แสดงที่อยู่อีเมล"
+                        },
+                        "email_bounced": {
+                            "title": "",
+                            "bounced": ""
                         },
                         "group_badges": {
                             "no_badges": "ไม่มี",
@@ -665,37 +689,13 @@
                         "username": {
                             "profile_link_tooltip": "ดูโปรไฟล์ของ {username}",
                             "title": "=> core.ref.username"
-                        },
-                        "email_bounced": {
-                            "title": "",
-                            "bounced": ""
                         }
                     },
                     "invalid_column_content": "ไม่ถูกต้อง"
                 },
                 "search_placeholder": "=> core.ref.search_users",
                 "title": "=> core.ref.users",
-                "total_users": "ผู้ใช้ทั้งหมด: {count} คน",
-                "filters_label": ""
-            },
-            "streaming-warning": {
-                "check_again_button": "",
-                "detail": "",
-                "label": ""
-            },
-            "email_bounces": {
-                "title": "",
-                "about": "",
-                "refresh": "",
-                "load_error": "",
-                "period_hour": "",
-                "period_week": "",
-                "period_month": "",
-                "period_total": "",
-                "affected": "",
-                "recovered": "",
-                "not_configured": "",
-                "view_affected": ""
+                "total_users": "ผู้ใช้ทั้งหมด: {count} คน"
             }
         },
         "forum": {
@@ -714,12 +714,12 @@
             },
             "composer": {
                 "close_tooltip": "ปิด",
+                "discard_button": "",
                 "exit_full_screen_tooltip": "ออกจากโหมดเต็มจอ",
                 "full_screen_tooltip": "โหมดเต็มจอ",
+                "keep_writing_button": "",
                 "minimize_tooltip": "ย่อ",
                 "preview_tooltip": "ดูตัวอย่าง",
-                "discard_button": "",
-                "keep_writing_button": "",
                 "restore_tooltip": ""
             },
             "composer_discussion": {
@@ -790,16 +790,16 @@
             "index": {
                 "all_discussions_link": "=> core.ref.all_discussions",
                 "cannot_start_discussion_button": "ไม่สามารถตั้งโพสต์ได้",
+                "mark_all_as_read_button": "",
                 "mark_all_as_read_confirmation": "คุณแน่ใจหรือไม่ที่จะทำเครื่องหมายว่าอ่านแล้วทุกโพสต์?",
                 "mark_all_as_read_tooltip": "=> core.ref.mark_all_as_read",
+                "mark_filtered_as_read_button": "",
+                "mark_filtered_as_read_confirmation": "",
                 "meta_title_text": "=> core.ref.all_discussions",
                 "refresh_tooltip": "",
                 "start_discussion_button": "=> core.ref.start_a_discussion",
                 "skip_to_main_content": "",
-                "toggle_sidenav_dropdown_accessible_label": "เปิด/ปิดเมนูนำทาง",
-                "mark_all_as_read_button": "",
-                "mark_filtered_as_read_button": "",
-                "mark_filtered_as_read_confirmation": ""
+                "toggle_sidenav_dropdown_accessible_label": "เปิด/ปิดเมนูนำทาง"
             },
             "index_sort": {
                 "az_button": "",
@@ -823,6 +823,7 @@
                 "username_or_email_placeholder": ""
             },
             "notifications": {
+                "delete_all_button": "",
                 "delete_all_confirm": "",
                 "delete_all_tooltip": "ลบการแจ้งเตือนทั้งหมด",
                 "discussion_renamed_text": "{username} ได้เปลี่ยนชื่อโพสต์",
@@ -831,8 +832,7 @@
                 "mark_as_read_tooltip": "ทำเครื่องหมายว่าอ่านแล้ว",
                 "title": "=> core.ref.notifications",
                 "toggle_dropdown_accessible_label": "ดูการแจ้งเตือน",
-                "tooltip": "=> core.ref.notifications",
-                "delete_all_button": ""
+                "tooltip": "=> core.ref.notifications"
             },
             "post": {
                 "edited_text": "แก้ไขแล้ว",
@@ -977,6 +977,10 @@
                 "edit_button": "=> core.ref.edit",
                 "toggle_dropdown_accessible_label": "เปิด/ปิดเมนูจัดการผู้ใช้"
             },
+            "user_email_bounced": {
+                "alert_message": "",
+                "update_button": ""
+            },
             "user_email_confirmation": {
                 "alert_message": "=> core.ref.confirmation_email_sent",
                 "resend_button": "ส่งอีเมลยืนยันอีกครั้ง",
@@ -984,10 +988,6 @@
             },
             "welcome_hero": {
                 "hide": "ซ่อนข้อความต้อนรับ"
-            },
-            "user_email_bounced": {
-                "alert_message": "",
-                "update_button": ""
             }
         },
         "lib": {
@@ -1003,6 +1003,10 @@
             "badge": {
                 "hidden_tooltip": "ซ่อน"
             },
+            "confirm_modal": {
+                "cancel_button": "",
+                "confirm_button": ""
+            },
             "dropdown": {
                 "toggle_dropdown_accessible_label": "เปิด/ปิดเมนูดรอปดาวน์"
             },
@@ -1010,6 +1014,7 @@
                 "label": "{label}:"
             },
             "edit_user": {
+                "clear_email_bounce_label": "",
                 "activate_button": "เปิดใช้งานผู้ใช้",
                 "email_heading": "=> core.ref.email",
                 "email_label": "=> core.ref.email",
@@ -1021,8 +1026,7 @@
                 "title": "=> core.ref.edit_user",
                 "username_heading": "=> core.ref.username",
                 "username_label": "=> core.ref.username",
-                "nothing_available": "คุณไม่มีสิทธิ์แก้ไขผู้ใช้นี้",
-                "clear_email_bounce_label": ""
+                "nothing_available": "คุณไม่มีสิทธิ์แก้ไขผู้ใช้นี้"
             },
             "error": {
                 "circular_dependencies_message": "ตรวจพบ dependency แบบวงกลม: {extensions} กำลังยกเลิก กรุณาปิดใช้งานส่วนขยายหนึ่งรายการแล้วลองอีกครั้ง",
@@ -1074,6 +1078,9 @@
                     }
                 },
                 "users": {
+                    "bounced": {
+                        "key": ""
+                    },
                     "email": {
                         "key": "",
                         "hint": ""
@@ -1081,14 +1088,42 @@
                     "group": {
                         "key": "",
                         "hint": ""
-                    },
-                    "bounced": {
-                        "key": ""
                     }
                 }
             },
             "group_selector": {
                 "placeholder": ""
+            },
+            "icon_image_input": {
+                "remove_button": "",
+                "replace_button": "",
+                "upload_button": ""
+            },
+            "icon_picker": {
+                "count_text": "",
+                "families": {
+                    "brands": "",
+                    "classic": "",
+                    "duotone": "",
+                    "sharp": "",
+                    "sharp_duotone": ""
+                },
+                "family_label": "",
+                "forced_style_text": "",
+                "label": "",
+                "more_text": "",
+                "no_results_text": "",
+                "open_button": "",
+                "remove_button": "",
+                "search_placeholder": "",
+                "unreadable_text": "",
+                "use_button": "",
+                "weights": {
+                    "light": "",
+                    "regular": "",
+                    "solid": "",
+                    "thin": ""
+                }
             },
             "input": {
                 "clear_button": ""
@@ -1186,41 +1221,6 @@
                 "humanTimeLong": "ll",
                 "scrubber": "MMMM YYYY",
                 "userListJoinDate": ""
-            },
-            "confirm_modal": {
-                "cancel_button": "",
-                "confirm_button": ""
-            },
-            "icon_image_input": {
-                "remove_button": "",
-                "replace_button": "",
-                "upload_button": ""
-            },
-            "icon_picker": {
-                "count_text": "",
-                "families": {
-                    "brands": "",
-                    "classic": "",
-                    "duotone": "",
-                    "sharp": "",
-                    "sharp_duotone": ""
-                },
-                "family_label": "",
-                "forced_style_text": "",
-                "label": "",
-                "more_text": "",
-                "no_results_text": "",
-                "open_button": "",
-                "remove_button": "",
-                "search_placeholder": "",
-                "unreadable_text": "",
-                "use_button": "",
-                "weights": {
-                    "light": "",
-                    "regular": "",
-                    "solid": "",
-                    "thin": ""
-                }
             }
         },
         "views": {
@@ -1263,9 +1263,6 @@
                 "method_not_allowed": "หน้านี้ไม่รองรับวิธีการร้องขอนั้น",
                 "not_authenticated": "คุณไม่มีสิทธิ์เข้าถึงหน้านี้ กรุณาเข้าสู่ระบบก่อนแล้วลองอีกครั้ง",
                 "not_found": "ไม่พบหน้าที่คุณร้องขอ",
-                "not_found_return_link": "กลับไปที่ {forum}",
-                "permission_denied": "คุณไม่มีสิทธิ์เข้าถึงหน้านี้",
-                "unknown": "เกิดข้อผิดพลาดขณะโหลดหน้านี้",
                 "not_found_actions_label": "",
                 "not_found_description": "",
                 "not_found_discussions_link": "",
@@ -1273,7 +1270,10 @@
                 "not_found_search_button": "",
                 "not_found_search_label": "",
                 "not_found_search_placeholder": "",
-                "not_found_title": ""
+                "not_found_title": "",
+                "not_found_return_link": "กลับไปที่ {forum}",
+                "permission_denied": "คุณไม่มีสิทธิ์เข้าถึงหน้านี้",
+                "unknown": "เกิดข้อผิดพลาดขณะโหลดหน้านี้"
             },
             "index": {
                 "all_discussions_heading": "=> core.ref.all_discussions",
@@ -1297,6 +1297,10 @@
                 "title": "",
                 "too_many_attempts_message": ""
             },
+            "offline": {
+                "text": "",
+                "title": ""
+            },
             "reset_password": {
                 "confirm_password_label": "ยืนยันรหัสผ่านใหม่",
                 "new_password_label": "รหัสผ่านใหม่",
@@ -1312,24 +1316,20 @@
                 "success_message": "",
                 "invalid_message": ""
             },
-            "offline": {
-                "text": "",
-                "title": ""
-            },
             "unsubscribe_email_error": {
                 "title": ""
             }
         },
         "api": {
+            "app_icon_too_small_message": "",
+            "image_set_by_code_message": "",
+            "image_set_by_theme_message": "",
             "invalid_username_message": "",
             "invalid_filter_type": {
                 "must_be_numeric_message": "ตัวกรอง {filter} ต้องเป็นตัวเลข",
                 "must_not_be_array_message": "ตัวกรอง {filter} ต้องไม่เป็น array",
                 "must_not_be_multidimensional_array_message": "ตัวกรอง {filter} ต้องไม่เป็น array แบบหลายมิติ"
-            },
-            "app_icon_too_small_message": "",
-            "image_set_by_code_message": "",
-            "image_set_by_theme_message": ""
+            }
         },
         "email": {
             "greeting": "",
@@ -1344,12 +1344,12 @@
                 "footer": {
                     "main_text": "",
                     "main_text_plain": "",
+                    "main_text_generic": "",
+                    "main_text_generic_plain": "",
                     "unsubscribe_text": "",
                     "unsubscribe_text_plain": "",
                     "settings_text": "",
-                    "settings_text_plain": "",
-                    "main_text_generic": "",
-                    "main_text_generic_plain": ""
+                    "settings_text_plain": ""
                 }
             },
             "activate_account": {
@@ -1400,6 +1400,9 @@
             "generic_confirmation_message": "คุณแน่ใจหรือไม่ที่จะดำเนินการต่อ? การกระทำนี้ไม่สามารถย้อนกลับได้",
             "icon": "ไอคอน",
             "icon_text": "ใส่ชื่ออะไรก็ได้ของ <a>FontAwesome</a> icon class, <em>ที่ประกอบไปด้วย</em> <code>fas fa-</code> ข้างหน้า",
+            "icon_image": "",
+            "icon_image_text": "",
+            "icon_image_animated_webp_text": "",
             "invalid_login_message": "",
             "light_hc_mode_label": "",
             "light_mode_label": "",
@@ -1443,10 +1446,7 @@
             "users": "ผู้ใช้",
             "view": "ดู",
             "write_a_reply": "เขียนข้อความตอบกลับ...",
-            "you": "คุณ",
-            "icon_image": "",
-            "icon_image_text": "",
-            "icon_image_animated_webp_text": ""
+            "you": "คุณ"
         },
         "group": {
             "admin": "แอดมิน",

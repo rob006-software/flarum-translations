@@ -101,7 +101,6 @@
                     "min_length_label": "",
                     "min_length_help": ""
                 },
-                "title": "",
                 "sessions": {
                     "section_label": "",
                     "lifetime_label": "",
@@ -135,7 +134,8 @@
                         "label": "",
                         "help": ""
                     }
-                }
+                },
+                "title": ""
             },
             "appearance": {
                 "allow_user_color_scheme_label": "",
@@ -158,23 +158,6 @@
                 "email_logo_heading": "",
                 "email_logo_text": "",
                 "enter_hex_message": "o pana e nanpa kule kepeken nasin ni: #nnnnnn.",
-                "favicon_heading": "nimi lipu la sitelen lili",
-                "favicon_text": "jan li lukin e lipu sina la ilo lukin lipu li ken pana e sitelen ni lon poka pi nimi lipu.",
-                "logo_heading": "nimi lipu la sitelen suli",
-                "logo_text": "o pana e sitelen. sewi lipu la nimi pi lipu sina li weka li kama sitelen ni.",
-                "logo_dark_mode_heading": "",
-                "logo_dark_mode_text": "",
-                "show_theme_selector_help": "",
-                "show_theme_selector_label": "",
-                "title": "selo",
-                "color_scheme_label": "",
-                "color_schemes": {
-                    "auto_mode_label": "",
-                    "dark_hc_mode_label": "",
-                    "dark_mode_label": "",
-                    "light_hc_mode_label": "",
-                    "light_mode_label": ""
-                },
                 "app_icon_background_help": "",
                 "app_icon_background_label": "",
                 "app_icon_heading": "",
@@ -186,6 +169,12 @@
                 "app_start_page_options": {
                     "home_page": ""
                 },
+                "favicon_heading": "nimi lipu la sitelen lili",
+                "favicon_text": "jan li lukin e lipu sina la ilo lukin lipu li ken pana e sitelen ni lon poka pi nimi lipu.",
+                "logo_heading": "nimi lipu la sitelen suli",
+                "logo_text": "o pana e sitelen. sewi lipu la nimi pi lipu sina li weka li kama sitelen ni.",
+                "logo_dark_mode_heading": "",
+                "logo_dark_mode_text": "",
                 "open_as_app_help": "",
                 "open_as_app_label": "",
                 "sections": {
@@ -198,8 +187,19 @@
                         "label": ""
                     }
                 },
+                "show_theme_selector_help": "",
+                "show_theme_selector_label": "",
                 "splash_screen_background_help": "",
-                "splash_screen_background_label": ""
+                "splash_screen_background_label": "",
+                "title": "selo",
+                "color_scheme_label": "",
+                "color_schemes": {
+                    "auto_mode_label": "",
+                    "dark_hc_mode_label": "",
+                    "dark_mode_label": "",
+                    "light_hc_mode_label": "",
+                    "light_mode_label": ""
+                }
             },
             "basics": {
                 "all_discussions_label": "=> core.ref.all_discussions",
@@ -217,34 +217,11 @@
                 "avatar_driver_text": "",
                 "forum_description_heading": "lipu sina la toki sona lili",
                 "forum_description_text": "seme li lon kulupu sina? o pana e toki lili. toki ni li kama lon poki lili lon lipu sina la ilo mute li ken lukin e ona. ilo alasa lipu en ilo toki li pana e lipu sina la ona li ken pana e toki ni lon poka.",
+                "forum_short_name_heading": "",
+                "forum_short_name_text": "",
                 "forum_title_heading": "nimi pi lipu sina",
                 "home_page_heading": "lipu open",
                 "home_page_text": "jan li kama lon lipu sina la ona li lukin e lipu lili seme? o pana e wile.",
-                "show_language_selector_label": "o lukin e ilo ni - ona li ante e nasin toki",
-                "slug_driver_options": {
-                    "discussions": {
-                        "default": "",
-                        "utf8": ""
-                    },
-                    "users": {
-                        "default": "",
-                        "id": "",
-                        "id_with_display_name": ""
-                    }
-                },
-                "slug_driver_heading": "nasin ijo {model} la ilo nimi",
-                "slug_driver_text": "ijo pi nasin ni la ilo ni li pali e nimi ilo tawa ijo.",
-                "title": "ijo suli",
-                "welcome_banner_heading": "toki open suli",
-                "welcome_banner_text": "lipu pi \"toki ale\" la toki ni li suli lon sewi. toki ni la o toki pona tawa jan kama.",
-                "abandoned_extensions_heading": "",
-                "abandoned_extensions_text": "",
-                "abandoned_extensions_sync_button": "",
-                "abandoned_extensions_sync_success": "",
-                "abandoned_extensions_sync_error": "",
-                "abandoned_extensions_notify_admins_label": "",
-                "forum_short_name_heading": "",
-                "forum_short_name_text": "",
                 "sections": {
                     "extensions": {
                         "description": "",
@@ -271,8 +248,31 @@
                         "label": ""
                     }
                 },
+                "show_language_selector_label": "o lukin e ilo ni - ona li ante e nasin toki",
                 "show_post_source_label": "",
-                "show_post_source_text": ""
+                "show_post_source_text": "",
+                "slug_driver_options": {
+                    "discussions": {
+                        "default": "",
+                        "utf8": ""
+                    },
+                    "users": {
+                        "default": "",
+                        "id": "",
+                        "id_with_display_name": ""
+                    }
+                },
+                "slug_driver_heading": "nasin ijo {model} la ilo nimi",
+                "slug_driver_text": "ijo pi nasin ni la ilo ni li pali e nimi ilo tawa ijo.",
+                "title": "ijo suli",
+                "welcome_banner_heading": "toki open suli",
+                "welcome_banner_text": "lipu pi \"toki ale\" la toki ni li suli lon sewi. toki ni la o toki pona tawa jan kama.",
+                "abandoned_extensions_heading": "",
+                "abandoned_extensions_text": "",
+                "abandoned_extensions_sync_button": "",
+                "abandoned_extensions_sync_success": "",
+                "abandoned_extensions_sync_error": "",
+                "abandoned_extensions_notify_admins_label": ""
             },
             "create_user": {
                 "email_placeholder": "=> core.ref.email",
@@ -387,6 +387,11 @@
                 "detail": "nasin <code>debug</code> li lon la, ilo Flarum li pali sin e ijo <code>JavaScript</code> e ijo <code>CSS</code> tawa lukin sin ale. ken kin la ona li kama pana ike e sona ante len tan insa pi ilo sina. ni li ken sona len pi poki sona, li ken sona len pi lawa ilo, li ken ante.\n\nale li ken lukin e lipu sina la sina o weka e nasin <code>debug</code> lon lipu <code>config.php</code>. o kama sona mute lon <link>lipu sona pi ilo Flarum</link>.\n",
                 "label": "nasin ni li lon - sina ken alasa e pakala ilo"
             },
+            "streaming-warning": {
+                "check_again_button": "",
+                "detail": "",
+                "label": ""
+            },
             "edit_css": {
                 "customize_text": "o ante e selo pi lipu sina kepeken ni: o pana e toki pi nasin Less/CSS. toki ilo sina li ken anpa e <a>toki ilo pi ilo Flarum</a>.",
                 "submit_button": "=> core.ref.save_changes",
@@ -403,15 +408,15 @@
                 "delete_confirmation": "sina wile ala wile weka e kulupu ni? jan kulupu li weka ALA kin.",
                 "hide_label": "toki jan la o len e kulupu ni ona",
                 "icon_label": "=> core.ref.icon",
+                "icon_image_label": "",
+                "icon_image_animated_webp_text": "",
+                "icon_image_text": "",
                 "icon_text": "=> core.ref.icon_text",
                 "name_label": "nimi",
                 "plural_placeholder": "nimi kulupu (sama ni: kulupu lawa)",
                 "singular_placeholder": "nimi pi jan kulupu (sama ni: jan lawa)",
                 "submit_button": "=> core.ref.save_changes",
-                "title": "o pali e kulupu",
-                "icon_image_label": "",
-                "icon_image_animated_webp_text": "",
-                "icon_image_text": ""
+                "title": "o pali e kulupu"
             },
             "edit_header": {
                 "customize_text": "=> core.ref.custom_header_text",
@@ -420,6 +425,8 @@
             },
             "email": {
                 "addresses_heading": "lipu toki li tan nimi ni",
+                "bounce_handling_heading": "",
+                "bounce_handling_text": "",
                 "description": "ilo li pana e lipu toki kepeken ilo ni lon nasin ni tan nimi ni.",
                 "driver_heading": "o wile e ilo pana",
                 "driver_label": "ilo pana",
@@ -439,6 +446,8 @@
                 "mail_mailgun_domain_label": "",
                 "mail_mailgun_region_label": "ma",
                 "mail_mailgun_secret_label": "nanpa len",
+                "mail_mailgun_webhook_signing_key_label": "",
+                "mail_mailgun_webhook_signing_key_help": "",
                 "mail_password_label": "=> core.ref.password",
                 "mail_port_label": "nanpa pi toki ilo",
                 "mail_postmark_message_stream_label": "",
@@ -447,21 +456,10 @@
                 "mail_smtp_verify_peer_help": "",
                 "mail_username_label": "=> core.ref.username",
                 "mailgun_heading": "wile pi ilo Mailgun",
+                "mailgun_description": "",
                 "postmark_heading": "",
                 "postmark_description": "",
                 "not_sending_message": "ilo Flarum li pana ala e lipu toki lon tenpo ni. ni li ken tan wile sina pi ilo pana li ken tan pakala pi nasin ona.",
-                "send_test_mail_button": "o pana",
-                "send_test_mail_heading": "o pana e lipu toki o alasa e pakala",
-                "send_test_mail_success": "pana li pini pona!",
-                "send_test_mail_text": "ni la mi pana e lipu kepeken nasin ni sewi tawa poki sina {email}.",
-                "smtp_heading": "wile pi nasin SMTP",
-                "smtp_description": "",
-                "title": "=> core.ref.email",
-                "bounce_handling_heading": "",
-                "bounce_handling_text": "",
-                "mail_mailgun_webhook_signing_key_label": "",
-                "mail_mailgun_webhook_signing_key_help": "",
-                "mailgun_description": "",
                 "sections": {
                     "sending": {
                         "description": "",
@@ -472,14 +470,35 @@
                 "register_webhook_success": "",
                 "unregister_webhook_button": "",
                 "unregister_webhook_success": "",
+                "send_test_mail_button": "o pana",
+                "send_test_mail_heading": "o pana e lipu toki o alasa e pakala",
+                "send_test_mail_success": "pana li pini pona!",
+                "send_test_mail_text": "ni la mi pana e lipu kepeken nasin ni sewi tawa poki sina {email}.",
+                "smtp_heading": "wile pi nasin SMTP",
+                "smtp_description": "",
                 "suppress_bounced_label": "",
                 "suppress_bounced_help": "",
+                "title": "=> core.ref.email",
                 "webhook_password_label": "",
                 "webhook_url_label": "",
                 "webhook_url_help": "",
                 "webhook_url_provision_help": "",
                 "webhook_username_label": "",
                 "webhook_username_help": ""
+            },
+            "email_bounces": {
+                "title": "",
+                "about": "",
+                "refresh": "",
+                "load_error": "",
+                "period_hour": "",
+                "period_week": "",
+                "period_month": "",
+                "period_total": "",
+                "affected": "",
+                "recovered": "",
+                "not_configured": "",
+                "view_affected": ""
             },
             "extension": {
                 "abandoned_no_replacement": "",
@@ -491,6 +510,7 @@
                 "disabled": "lon ala",
                 "enable_to_see": "sina wile lukin anu ante e wile la o lon e namako.",
                 "enabled": "lon",
+                "general_tab": "",
                 "info_links": {
                     "discuss": "o toki",
                     "documentation": "lipu sona",
@@ -501,6 +521,7 @@
                 },
                 "no_permissions": "ken ala li lon ilo namako ni.",
                 "no_settings": "ilo namako ni li jo ala e ante ken.",
+                "no_settings_or_permissions": "",
                 "open_modal": "",
                 "permissions_title": "ken",
                 "purge_button": "o weka",
@@ -519,8 +540,6 @@
                     "title_extension": ""
                 },
                 "safe_mode_warning": "",
-                "general_tab": "",
-                "no_settings_or_permissions": "",
                 "unsaved_changes": ""
             },
             "header": {
@@ -591,6 +610,7 @@
                 "participate_heading": "",
                 "post_without_throttle_label": "toki mute pi awen ala",
                 "read_heading": "lukin",
+                "remove_scope_button": "",
                 "remove_scope_label": "",
                 "remove_scope_confirmation": "",
                 "rename_discussions_label": "ken ante e nimi pi toki suli",
@@ -602,8 +622,7 @@
                 "view_forum_label": "",
                 "view_hidden_groups_label": "",
                 "view_last_seen_at_label": "",
-                "view_post_ips_label": "lukin e nanpa pi jan toki",
-                "remove_scope_button": ""
+                "view_post_ips_label": "lukin e nanpa pi jan toki"
             },
             "permissions_controls": {
                 "allow_indefinitely_button": "",
@@ -628,13 +647,14 @@
             },
             "upload_image": {
                 "remove_button": "=> core.ref.remove",
-                "upload_button": "o pana e sitelen...",
                 "set_by_extension_text": "",
-                "set_in_code_text": ""
+                "set_in_code_text": "",
+                "upload_button": "o pana e sitelen..."
             },
             "users": {
                 "create_user_button": "o lon e jan",
                 "description": "",
+                "filters_label": "",
                 "grid": {
                     "columns": {
                         "display_name": {
@@ -644,6 +664,10 @@
                             "title": "=> core.ref.email",
                             "visibility_hide": "",
                             "visibility_show": ""
+                        },
+                        "email_bounced": {
+                            "title": "",
+                            "bounced": ""
                         },
                         "group_badges": {
                             "no_badges": "ala",
@@ -665,37 +689,13 @@
                         "username": {
                             "profile_link_tooltip": "o tawa lipu pi jan {username}",
                             "title": "=> core.ref.username"
-                        },
-                        "email_bounced": {
-                            "title": "",
-                            "bounced": ""
                         }
                     },
                     "invalid_column_content": "pakala"
                 },
                 "search_placeholder": "=> core.ref.search_users",
                 "title": "=> core.ref.users",
-                "total_users": "nanpa pi jan ale: {count}",
-                "filters_label": ""
-            },
-            "streaming-warning": {
-                "check_again_button": "",
-                "detail": "",
-                "label": ""
-            },
-            "email_bounces": {
-                "title": "",
-                "about": "",
-                "refresh": "",
-                "load_error": "",
-                "period_hour": "",
-                "period_week": "",
-                "period_month": "",
-                "period_total": "",
-                "affected": "",
-                "recovered": "",
-                "not_configured": "",
-                "view_affected": ""
+                "total_users": "nanpa pi jan ale: {count}"
             }
         },
         "forum": {
@@ -714,12 +714,12 @@
             },
             "composer": {
                 "close_tooltip": "o pini",
+                "discard_button": "",
                 "exit_full_screen_tooltip": "o lili e lipu",
                 "full_screen_tooltip": "o suli e lipu",
+                "keep_writing_button": "",
                 "minimize_tooltip": "o len e lipu",
                 "preview_tooltip": "o lukin",
-                "discard_button": "",
-                "keep_writing_button": "",
                 "restore_tooltip": ""
             },
             "composer_discussion": {
@@ -790,16 +790,16 @@
             "index": {
                 "all_discussions_link": "=> core.ref.all_discussions",
                 "cannot_start_discussion_button": "sina ken ala open e toki suli",
+                "mark_all_as_read_button": "",
                 "mark_all_as_read_confirmation": "",
                 "mark_all_as_read_tooltip": "=> core.ref.mark_all_as_read",
+                "mark_filtered_as_read_button": "",
+                "mark_filtered_as_read_confirmation": "",
                 "meta_title_text": "=> core.ref.all_discussions",
                 "refresh_tooltip": "",
                 "start_discussion_button": "=> core.ref.start_a_discussion",
                 "skip_to_main_content": "",
-                "toggle_sidenav_dropdown_accessible_label": "",
-                "mark_all_as_read_button": "",
-                "mark_filtered_as_read_button": "",
-                "mark_filtered_as_read_confirmation": ""
+                "toggle_sidenav_dropdown_accessible_label": ""
             },
             "index_sort": {
                 "az_button": "",
@@ -823,6 +823,7 @@
                 "username_or_email_placeholder": ""
             },
             "notifications": {
+                "delete_all_button": "",
                 "delete_all_confirm": "",
                 "delete_all_tooltip": "",
                 "discussion_renamed_text": "",
@@ -831,8 +832,7 @@
                 "mark_as_read_tooltip": "",
                 "title": "",
                 "toggle_dropdown_accessible_label": "",
-                "tooltip": "",
-                "delete_all_button": ""
+                "tooltip": ""
             },
             "post": {
                 "edited_text": "",
@@ -977,6 +977,10 @@
                 "edit_button": "",
                 "toggle_dropdown_accessible_label": ""
             },
+            "user_email_bounced": {
+                "alert_message": "",
+                "update_button": ""
+            },
             "user_email_confirmation": {
                 "alert_message": "",
                 "resend_button": "",
@@ -984,10 +988,6 @@
             },
             "welcome_hero": {
                 "hide": ""
-            },
-            "user_email_bounced": {
-                "alert_message": "",
-                "update_button": ""
             }
         },
         "lib": {
@@ -1003,6 +1003,10 @@
             "badge": {
                 "hidden_tooltip": ""
             },
+            "confirm_modal": {
+                "cancel_button": "",
+                "confirm_button": ""
+            },
             "dropdown": {
                 "toggle_dropdown_accessible_label": ""
             },
@@ -1010,6 +1014,7 @@
                 "label": ""
             },
             "edit_user": {
+                "clear_email_bounce_label": "",
                 "activate_button": "",
                 "email_heading": "",
                 "email_label": "",
@@ -1021,8 +1026,7 @@
                 "title": "",
                 "username_heading": "",
                 "username_label": "=> core.ref.username",
-                "nothing_available": "",
-                "clear_email_bounce_label": ""
+                "nothing_available": ""
             },
             "error": {
                 "circular_dependencies_message": "",
@@ -1074,6 +1078,9 @@
                     }
                 },
                 "users": {
+                    "bounced": {
+                        "key": ""
+                    },
                     "email": {
                         "key": "",
                         "hint": ""
@@ -1081,14 +1088,42 @@
                     "group": {
                         "key": "",
                         "hint": ""
-                    },
-                    "bounced": {
-                        "key": ""
                     }
                 }
             },
             "group_selector": {
                 "placeholder": ""
+            },
+            "icon_image_input": {
+                "remove_button": "",
+                "replace_button": "",
+                "upload_button": ""
+            },
+            "icon_picker": {
+                "count_text": "",
+                "families": {
+                    "brands": "",
+                    "classic": "",
+                    "duotone": "",
+                    "sharp": "",
+                    "sharp_duotone": ""
+                },
+                "family_label": "",
+                "forced_style_text": "",
+                "label": "",
+                "more_text": "",
+                "no_results_text": "",
+                "open_button": "",
+                "remove_button": "",
+                "search_placeholder": "",
+                "unreadable_text": "",
+                "use_button": "",
+                "weights": {
+                    "light": "",
+                    "regular": "",
+                    "solid": "",
+                    "thin": ""
+                }
             },
             "input": {
                 "clear_button": ""
@@ -1186,41 +1221,6 @@
                 "humanTimeLong": "",
                 "scrubber": "",
                 "userListJoinDate": ""
-            },
-            "confirm_modal": {
-                "cancel_button": "",
-                "confirm_button": ""
-            },
-            "icon_image_input": {
-                "remove_button": "",
-                "replace_button": "",
-                "upload_button": ""
-            },
-            "icon_picker": {
-                "count_text": "",
-                "families": {
-                    "brands": "",
-                    "classic": "",
-                    "duotone": "",
-                    "sharp": "",
-                    "sharp_duotone": ""
-                },
-                "family_label": "",
-                "forced_style_text": "",
-                "label": "",
-                "more_text": "",
-                "no_results_text": "",
-                "open_button": "",
-                "remove_button": "",
-                "search_placeholder": "",
-                "unreadable_text": "",
-                "use_button": "",
-                "weights": {
-                    "light": "",
-                    "regular": "",
-                    "solid": "",
-                    "thin": ""
-                }
             }
         },
         "views": {
@@ -1263,9 +1263,6 @@
                 "method_not_allowed": "",
                 "not_authenticated": "",
                 "not_found": "",
-                "not_found_return_link": "",
-                "permission_denied": "",
-                "unknown": "",
                 "not_found_actions_label": "",
                 "not_found_description": "",
                 "not_found_discussions_link": "",
@@ -1273,7 +1270,10 @@
                 "not_found_search_button": "",
                 "not_found_search_label": "",
                 "not_found_search_placeholder": "",
-                "not_found_title": ""
+                "not_found_title": "",
+                "not_found_return_link": "",
+                "permission_denied": "",
+                "unknown": ""
             },
             "index": {
                 "all_discussions_heading": "",
@@ -1297,6 +1297,10 @@
                 "title": "",
                 "too_many_attempts_message": ""
             },
+            "offline": {
+                "text": "",
+                "title": ""
+            },
             "reset_password": {
                 "confirm_password_label": "",
                 "new_password_label": "",
@@ -1312,24 +1316,20 @@
                 "success_message": "",
                 "invalid_message": ""
             },
-            "offline": {
-                "text": "",
-                "title": ""
-            },
             "unsubscribe_email_error": {
                 "title": ""
             }
         },
         "api": {
+            "app_icon_too_small_message": "",
+            "image_set_by_code_message": "",
+            "image_set_by_theme_message": "",
             "invalid_username_message": "",
             "invalid_filter_type": {
                 "must_be_numeric_message": "",
                 "must_not_be_array_message": "",
                 "must_not_be_multidimensional_array_message": ""
-            },
-            "app_icon_too_small_message": "",
-            "image_set_by_code_message": "",
-            "image_set_by_theme_message": ""
+            }
         },
         "email": {
             "greeting": "",
@@ -1344,12 +1344,12 @@
                 "footer": {
                     "main_text": "",
                     "main_text_plain": "",
+                    "main_text_generic": "",
+                    "main_text_generic_plain": "",
                     "unsubscribe_text": "",
                     "unsubscribe_text_plain": "",
                     "settings_text": "",
-                    "settings_text_plain": "",
-                    "main_text_generic": "",
-                    "main_text_generic_plain": ""
+                    "settings_text_plain": ""
                 }
             },
             "activate_account": {
@@ -1400,6 +1400,9 @@
             "generic_confirmation_message": "",
             "icon": "",
             "icon_text": "",
+            "icon_image": "",
+            "icon_image_text": "",
+            "icon_image_animated_webp_text": "",
             "invalid_login_message": "",
             "light_hc_mode_label": "",
             "light_mode_label": "",
@@ -1443,10 +1446,7 @@
             "users": "",
             "view": "",
             "write_a_reply": "",
-            "you": "",
-            "icon_image": "",
-            "icon_image_text": "",
-            "icon_image_animated_webp_text": ""
+            "you": ""
         },
         "group": {
             "admin": "jan lawa",

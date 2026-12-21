@@ -28,16 +28,16 @@
             "sub_controls": {
                 "follow_button": "=> flarum-subscriptions.ref.follow",
                 "following_button": "=> flarum-subscriptions.ref.following",
+                "following_option": "",
                 "following_text": "Barcha javoblardan xabardor bo'ling.",
                 "ignoring_button": "=> flarum-subscriptions.ref.ignoring",
+                "ignoring_option": "",
                 "ignoring_text": "Hech qachon xabardor bo'lmang. Muhokama ro'yxatidan yashirish.",
                 "not_following_button": "Kuzatmaslik",
+                "not_following_option": "",
                 "not_following_text": "@mentioned bo'lganda xabar berish.",
                 "notify_alert_tooltip": "Yangi xabarlar paydo bo'lganda forum xabarnomasini oling",
-                "notify_email_tooltip": "Yangi xabarlar paydo bo'lganda elektron pochta xabarini oling",
-                "following_option": "",
-                "ignoring_option": "",
-                "not_following_option": ""
+                "notify_email_tooltip": "Yangi xabarlar paydo bo'lganda elektron pochta xabarini oling"
             }
         },
         "email": {

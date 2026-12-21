@@ -1,154 +1,90 @@
 {
     "flarum-extension-manager": {
         "admin": {
-            "auth_config": {
-                "add_label": "Yeni autentifikasiya üsulu",
-                "add_modal": {
-                    "host_label": "Host",
-                    "host_placeholder": "",
-                    "submit_button": "Təqdim",
-                    "token_label": "Token",
-                    "type_label": "Növ",
-                    "unchanged_token_placeholder": "(dəyişməz)",
-                    "username_placeholder": "",
-                    "secret_placeholder": ""
-                },
-                "delete_confirmation": "Bu doğrulama metodunu silmək istədiyinizə əminsiniz?",
-                "delete_label": "Doğrulama metodunu silin",
-                "edit_label": "Doğrulama metodunu redaktə edin",
-                "fields": {
-                    "host": "Host",
-                    "token": "Dəyər",
-                    "username": "",
-                    "password": ""
-                },
-                "no_auth_methods_configured": "Heç bir identifikasiya metodu konfiqurasiya edilməyib. Bu, şəxsi depolardan quraşdırmaya icazə verən əlavə inkişaf etmiş xüsusiyyətdir.",
-                "remove_button_label": "Doğrulama metodunu silin",
-                "title": "Doğrulama üsulları",
-                "types": {
-                    "github-oauth": "GitHub O Auth",
-                    "gitlab-oauth": "GitLab O Auth",
-                    "gitlab-token": "GitLab Token",
-                    "bearer": "HTTP daşıyıcısı",
-                    "http-basic": ""
-                },
-                "help": "",
-                "stat": "",
-                "remove_host_label": "",
-                "remove_q": "",
-                "submit_button": "",
-                "token_stored": "",
-                "username_stored": "",
-                "show": "",
-                "hide": "",
-                "type_help": {
-                    "github-oauth": "",
-                    "gitlab-token": "",
-                    "bearer": "",
-                    "http-basic": ""
-                },
-                "create_github_token": "",
-                "create_gitlab_token": "",
-                "github_token_note": "",
-                "write_only": ""
+            "actions": {
+                "add": "",
+                "cancel": "",
+                "remove": "",
+                "save": ""
             },
-            "composer": {
-                "add_repository_label": "Repozitor əlavə edin",
-                "delete_repository_confirmation": "Bu deponu silmək istədiyinizə əminsiniz? Bu depodan quraşdırılmış bütün genişləndirmələr silinəcək.",
-                "delete_repository_label": "Anbarı silin",
-                "edit_repository_label": "Anbarı redaktə edin",
-                "title": "Composer",
-                "minimum_stability": {
-                    "label": "Minimum Sabitlik",
-                    "help": "Quraşdırılmasına icazə verilən paketlərin növü.\nNə etdiyinizi bilmədən bunu dəyişməyin.",
-                    "options": {
-                        "stable": "Stabil (tövsiyə olunur)",
-                        "rc": "Namizədi azad edin",
-                        "beta": "Beta",
-                        "alpha": "Alfa",
-                        "dev": "Dev"
-                    },
-                    "stat": "",
-                    "recommended": "",
-                    "prefer_stable": "",
-                    "prefer_stable_help": "",
-                    "short": {
-                        "stable": "",
-                        "rc": "",
-                        "alpha": "",
-                        "dev": ""
-                    },
-                    "means": {
-                        "stable": "",
-                        "rc": "",
-                        "beta": "",
-                        "alpha": "",
-                        "dev": ""
-                    }
-                },
-                "repositories": {
-                    "label": "Anbarlar",
-                    "help": "Paketləri quraşdırmaq üçün əlavə depolar əlavə edin.Bu inkişaf etmiş bir xüsusiyyətdir, etibarsız depoları əlavə etməyin, çünki onlar serverinizdə zərərli kodu icra etmək üçün istifadə edilə bilər.\n",
-                    "types": {
-                        "composer": "komposer",
-                        "vcs": "vcs.",
-                        "path": "yol",
-                        "artifact": ""
-                    },
-                    "add_modal": {
-                        "name_label": "Ad",
-                        "type_label": "Növ",
-                        "url": "Keçid",
-                        "submit_button": "Təqdim"
-                    },
-                    "none": "",
-                    "stat": "",
-                    "filter": "",
+            "page": {
+                "load_failed": "",
+                "load_timeout": "",
+                "try_again": ""
+            },
+            "sections": {
+                "discover": {
+                    "title": "",
+                    "search": "",
+                    "search_button": "",
+                    "searching": "",
+                    "hint": "",
+                    "against": "",
                     "no_match": "",
-                    "open": "",
-                    "remove_named": "",
-                    "duplicate": "",
-                    "will_add": "",
-                    "type_help": {
-                        "vcs": "",
-                        "composer": "",
-                        "path": ""
+                    "empty_results": "",
+                    "server_error": "",
+                    "show_more": "",
+                    "loading_more": "",
+                    "open_packagist": "",
+                    "tabs": {
+                        "label": "",
+                        "all": "",
+                        "themes": "",
+                        "languages": "",
+                        "widgets": ""
                     },
-                    "placeholders": {
-                        "vcs": "",
-                        "composer": "",
-                        "path": ""
+                    "extension": {
+                        "downloads": "",
+                        "badges": {
+                            "abandoned": ""
+                        },
+                        "abandoned_why": "",
+                        "abandoned_for": "",
+                        "replaced": "",
+                        "replaced_by": "",
+                        "replaced_why": "",
+                        "install_replacement": "",
+                        "installed_as": "",
+                        "replacement_installed": ""
+                    },
+                    "compat": {
+                        "incompatible": "",
+                        "incompatible_why": "",
+                        "unknown": "",
+                        "needs_stability": "",
+                        "prerelease": "",
+                        "checking": ""
                     }
                 },
-                "config_failed": "",
-                "remove_repository_label": ""
-            },
-            "exceptions": {
-                "composer_command_failure": "İcra etmək alınmadı. composer girişlərini yoxlayın storage/logs/composer",
-                "extension_already_installed": "Artırma artıq quraşdırılıb.",
-                "extension_not_directly_dependency": "Artırma başqa bir uzantıdan asılı olaraq quraşdırılıb, onu birbaşa silmək mümkün deyil.",
-                "extension_not_installed": "Artırma tapılmadı.",
-                "guessed_cause": {
-                    "extension_incompatible_with_instance": "Genişlənmə çox güman ki, cari Flarum instansiyanızla uyğun gəlmir.",
-                    "extension_not_found": "Artırma tapılmadı və ya mövcud deyil.",
-                    "extensions_incompatible_with_new_major": "Bəzi quraşdırılmış genişləndirmələr ən yeni əsas buraxılışla uyğun gəlmir. Lütfən, artırmaların müəlliflər tərəfindən uyğun olması üçün yenilənməsini gözləyin və ya davam etməzdən əvvəl onları silin\n"
+                "installed": {
+                    "title": ""
+                },
+                "queue": {
+                    "title": "",
+                    "flarum": "",
+                    "none": "",
+                    "operations": {
+                        "extension_install": "",
+                        "extension_remove": "",
+                        "extension_update": ""
+                    },
+                    "statuses": {
+                        "failure": "",
+                        "rolled_back": ""
+                    },
+                    "new_version": "",
+                    "removed_version": "",
+                    "nothing": "",
+                    "migrations": ""
                 }
             },
             "extensions": {
-                "already_installed": "",
-                "check_why_it_failed_updating": "Niyə ən son versiyaya yenilənmədiyini göstərin.",
                 "install": "Yeni bir uzantı quraşdırın",
-                "install_help": "Davam etmək üçün genişləndirmə paketinin adını daxil edin. Siz <code>vendor/package-name:version</code> formatından istifadə edərək <semantic_link>semantik versiya</semantic_link> təyin edə bilərsiniz. Artırmalara baxmaq üçün {link} saytına daxil olun\n",
-                "proceed": "Davam et",
-                "remove": "Silin",
-                "successful_install": "{extension} uğurla quraşdırıldı, yönləndirilir..",
-                "successful_remove": "Artırma uğurla silindi.",
-                "successful_update": "{extension} uğurla yeniləndi, yönləndirilir..",
+                "already_installed": "",
                 "update": "Yeniləyin",
-                "update_soft_label": "Yumşaq yeniləmə",
-                "update_hard_label": "Çətin yeniləmə",
                 "update_one": "",
                 "repin_confirm": "",
+                "remove": "Silin",
                 "remove_files": "",
                 "remove_confirm": "",
                 "enabled": "",
@@ -159,149 +95,24 @@
                 "path_install": "",
                 "path_install_why": "",
                 "open_settings": "",
-                "learn_more": ""
-            },
-            "file_permissions": "Artırma meneceri aşağıdakı fayl və qovluqlarda oxumaq və yazma icazələrini tələb edir: composer.json, composer.lock, vendor, storage, storage/.composer\n",
-            "major_updater": {
-                "description": "Əsas Flarum yeniləmələri geriyə uyğun deyil, yəni hazırda quraşdırılmış genişləndirmələrdən bəziləri və əl ilə edilən dəyişikliklər bu yeni versiya ilə işləməyə bilər. Davam etməzdən əvvəl verilənlər bazanızın və fayllarınızın ehtiyat nüsxəsini çıxardığınızdan əmin olun.\n",
-                "dry_run": "Quru çalışdırma",
-                "dry_run_help": "",
-                "failure": {
-                    "desc": "",
-                    "why": ""
-                },
-                "title": "",
-                "update": ""
-            },
-            "minor_update_confirmation": {
-                "content": ""
-            },
-            "required_php_functions": "",
-            "sections": {
-                "discover": {
-                    "description": "",
-                    "empty_results": "",
-                    "extension": {
-                        "badges": {
-                            "abandoned": "",
-                            "fof": "",
-                            "flarum": ""
-                        },
-                        "downloads": "",
-                        "abandoned_why": "",
-                        "abandoned_for": "",
-                        "replaced": "",
-                        "replaced_by": "",
-                        "replaced_why": "",
-                        "install_replacement": "",
-                        "installed_as": "",
-                        "replacement_installed": ""
-                    },
-                    "search": "",
-                    "server_error": "",
-                    "sort": {
-                        "top": ""
-                    },
-                    "tabs": {
-                        "discover": "",
-                        "extensions": "",
-                        "languages": "",
-                        "themes": "",
-                        "label": "",
-                        "all": "",
-                        "widgets": ""
-                    },
-                    "title": "",
-                    "search_button": "",
-                    "searching": "",
-                    "hint": "",
-                    "against": "",
-                    "no_match": "",
-                    "show_more": "",
-                    "loading_more": "",
-                    "open_packagist": "",
-                    "compat": {
-                        "incompatible": "",
-                        "incompatible_why": "",
-                        "unknown": "",
-                        "needs_stability": "",
-                        "prerelease": "",
-                        "checking": ""
-                    }
-                },
-                "queue": {
-                    "columns": {
-                        "details": "",
-                        "elapsed_time": "",
-                        "peak_memory_used": "",
-                        "operation": "",
-                        "package": "",
-                        "status": ""
-                    },
-                    "none": "",
-                    "operations": {
-                        "extension_install": "",
-                        "extension_remove": "",
-                        "extension_update": "",
-                        "update_check": "",
-                        "update_global": "",
-                        "update_major": "",
-                        "update_minor": "",
-                        "why_not": ""
-                    },
-                    "output_modal": {
-                        "cause_unknown": "",
-                        "command": "",
-                        "guessed_cause": "",
-                        "output": ""
-                    },
-                    "refresh": "",
-                    "statuses": {
-                        "success": "",
-                        "failure": "",
-                        "pending": "",
-                        "running": "",
-                        "rolled_back": ""
-                    },
-                    "task_just_started": "",
-                    "title": "",
-                    "flarum": "",
-                    "new_version": "",
-                    "removed_version": "",
-                    "nothing": "",
-                    "migrations": ""
-                },
-                "settings": {
-                    "title": "",
-                    "description": ""
-                },
-                "installed": {
-                    "title": ""
-                }
-            },
-            "settings": {
-                "title": "",
-                "access_warning": "",
-                "debug_mode_warning": "",
-                "queue_jobs": "",
-                "queue_jobs_help": "",
-                "task_retention_days": "",
-                "task_retention_days_help": ""
+                "learn_more": "",
+                "check_why_it_failed_updating": "Niyə ən son versiyaya yenilənmədiyini göstərin.",
+                "install_help": "Davam etmək üçün genişləndirmə paketinin adını daxil edin. Siz <code>vendor/package-name:version</code> formatından istifadə edərək <semantic_link>semantik versiya</semantic_link> təyin edə bilərsiniz. Artırmalara baxmaq üçün {link} saytına daxil olun\n",
+                "proceed": "Davam et",
+                "successful_install": "{extension} uğurla quraşdırıldı, yönləndirilir..",
+                "successful_remove": "Artırma uğurla silindi.",
+                "successful_update": "{extension} uğurla yeniləndi, yönləndirilir..",
+                "update_soft_label": "Yumşaq yeniləmə",
+                "update_hard_label": "Çətin yeniləmə"
             },
             "updater": {
                 "up_to_date": "",
-                "check_for_updates": "",
-                "flarum": "",
-                "global_update_successful": "",
-                "last_update_checked_at": "",
-                "run_global_update": "",
-                "updater_title": "",
-                "updater_help": "",
                 "some_newer": "",
                 "core_newer": "",
                 "some_newer_and_core": "",
                 "check_line": "",
                 "check_now": "",
+                "check_for_updates": "",
                 "check_overdue": "",
                 "checking": "",
                 "update_all": "",
@@ -318,6 +129,7 @@
                     "open": "",
                     "dismiss": ""
                 },
+                "flarum": "",
                 "core": {
                     "loading": "",
                     "running": "",
@@ -342,21 +154,6 @@
                         "confirm": ""
                     }
                 }
-            },
-            "update_successful": "",
-            "why_not_modal": {
-                "title": ""
-            },
-            "actions": {
-                "add": "",
-                "cancel": "",
-                "remove": "",
-                "save": ""
-            },
-            "page": {
-                "load_failed": "",
-                "load_timeout": "",
-                "try_again": ""
             },
             "release_notes": {
                 "title": "",
@@ -429,6 +226,128 @@
                 "stop_confirm": "",
                 "stopping": "",
                 "stop_failed": ""
+            },
+            "composer": {
+                "title": "Composer",
+                "config_failed": "",
+                "add_repository_label": "Repozitor əlavə edin",
+                "remove_repository_label": "",
+                "repositories": {
+                    "label": "Anbarlar",
+                    "help": "Paketləri quraşdırmaq üçün əlavə depolar əlavə edin.Bu inkişaf etmiş bir xüsusiyyətdir, etibarsız depoları əlavə etməyin, çünki onlar serverinizdə zərərli kodu icra etmək üçün istifadə edilə bilər.\n",
+                    "none": "",
+                    "stat": "",
+                    "filter": "",
+                    "no_match": "",
+                    "open": "",
+                    "remove_named": "",
+                    "duplicate": "",
+                    "will_add": "",
+                    "types": {
+                        "vcs": "vcs.",
+                        "composer": "komposer",
+                        "path": "yol",
+                        "artifact": ""
+                    },
+                    "type_help": {
+                        "vcs": "",
+                        "composer": "",
+                        "path": ""
+                    },
+                    "placeholders": {
+                        "vcs": "",
+                        "composer": "",
+                        "path": ""
+                    },
+                    "add_modal": {
+                        "name_label": "Ad",
+                        "type_label": "Növ",
+                        "url": "Keçid",
+                        "submit_button": "Təqdim"
+                    }
+                },
+                "minimum_stability": {
+                    "label": "Minimum Sabitlik",
+                    "help": "Quraşdırılmasına icazə verilən paketlərin növü.\nNə etdiyinizi bilmədən bunu dəyişməyin.",
+                    "stat": "",
+                    "recommended": "",
+                    "prefer_stable": "",
+                    "prefer_stable_help": "",
+                    "options": {
+                        "stable": "Stabil (tövsiyə olunur)",
+                        "rc": "Namizədi azad edin",
+                        "beta": "Beta",
+                        "alpha": "Alfa",
+                        "dev": "Dev"
+                    },
+                    "short": {
+                        "stable": "",
+                        "rc": "",
+                        "alpha": "",
+                        "dev": ""
+                    },
+                    "means": {
+                        "stable": "",
+                        "rc": "",
+                        "beta": "",
+                        "alpha": "",
+                        "dev": ""
+                    }
+                },
+                "delete_repository_confirmation": "Bu deponu silmək istədiyinizə əminsiniz? Bu depodan quraşdırılmış bütün genişləndirmələr silinəcək.",
+                "delete_repository_label": "Anbarı silin",
+                "edit_repository_label": "Anbarı redaktə edin"
+            },
+            "auth_config": {
+                "title": "Doğrulama üsulları",
+                "help": "",
+                "no_auth_methods_configured": "Heç bir identifikasiya metodu konfiqurasiya edilməyib. Bu, şəxsi depolardan quraşdırmaya icazə verən əlavə inkişaf etmiş xüsusiyyətdir.",
+                "stat": "",
+                "add_label": "Yeni autentifikasiya üsulu",
+                "edit_label": "Doğrulama metodunu redaktə edin",
+                "remove_host_label": "",
+                "remove_q": "",
+                "submit_button": "",
+                "token_stored": "",
+                "username_stored": "",
+                "show": "",
+                "hide": "",
+                "fields": {
+                    "host": "Host",
+                    "username": "",
+                    "password": "",
+                    "token": "Dəyər"
+                },
+                "add_modal": {
+                    "host_placeholder": "",
+                    "username_placeholder": "",
+                    "secret_placeholder": "",
+                    "host_label": "Host",
+                    "submit_button": "Təqdim",
+                    "token_label": "Token",
+                    "type_label": "Növ",
+                    "unchanged_token_placeholder": "(dəyişməz)"
+                },
+                "types": {
+                    "github-oauth": "GitHub O Auth",
+                    "gitlab-token": "GitLab Token",
+                    "bearer": "HTTP daşıyıcısı",
+                    "http-basic": "",
+                    "gitlab-oauth": "GitLab O Auth"
+                },
+                "type_help": {
+                    "github-oauth": "",
+                    "gitlab-token": "",
+                    "bearer": "",
+                    "http-basic": ""
+                },
+                "create_github_token": "",
+                "create_gitlab_token": "",
+                "github_token_note": "",
+                "write_only": "",
+                "delete_confirmation": "Bu doğrulama metodunu silmək istədiyinizə əminsiniz?",
+                "delete_label": "Doğrulama metodunu silin",
+                "remove_button_label": "Doğrulama metodunu silin"
             },
             "trash": {
                 "title": "",
@@ -505,6 +424,22 @@
                 "php_setting_clear": "",
                 "php_setting_saved": "",
                 "php_setting_cleared": ""
+            },
+            "exceptions": {
+                "composer_command_failure": "İcra etmək alınmadı. composer girişlərini yoxlayın storage/logs/composer",
+                "extension_already_installed": "Artırma artıq quraşdırılıb.",
+                "extension_not_directly_dependency": "Artırma başqa bir uzantıdan asılı olaraq quraşdırılıb, onu birbaşa silmək mümkün deyil.",
+                "extension_not_installed": "Artırma tapılmadı.",
+                "guessed_cause": {
+                    "extension_incompatible_with_instance": "Genişlənmə çox güman ki, cari Flarum instansiyanızla uyğun gəlmir.",
+                    "extension_not_found": "Artırma tapılmadı və ya mövcud deyil.",
+                    "extensions_incompatible_with_new_major": "Bəzi quraşdırılmış genişləndirmələr ən yeni əsas buraxılışla uyğun gəlmir. Lütfən, artırmaların müəlliflər tərəfindən uyğun olması üçün yenilənməsini gözləyin və ya davam etməzdən əvvəl onları silin\n"
+                }
+            },
+            "file_permissions": "Artırma meneceri aşağıdakı fayl və qovluqlarda oxumaq və yazma icazələrini tələb edir: composer.json, composer.lock, vendor, storage, storage/.composer\n",
+            "major_updater": {
+                "description": "Əsas Flarum yeniləmələri geriyə uyğun deyil, yəni hazırda quraşdırılmış genişləndirmələrdən bəziləri və əl ilə edilən dəyişikliklər bu yeni versiya ilə işləməyə bilər. Davam etməzdən əvvəl verilənlər bazanızın və fayllarınızın ehtiyat nüsxəsini çıxardığınızdan əmin olun.\n",
+                "dry_run": "Quru çalışdırma"
             }
         },
         "api": {

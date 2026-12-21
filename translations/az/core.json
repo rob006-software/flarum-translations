@@ -101,7 +101,6 @@
                     "min_length_label": "",
                     "min_length_help": ""
                 },
-                "title": "",
                 "sessions": {
                     "section_label": "",
                     "lifetime_label": "",
@@ -135,7 +134,8 @@
                         "label": "",
                         "help": ""
                     }
-                }
+                },
+                "title": ""
             },
             "appearance": {
                 "allow_user_color_scheme_label": "İstifadəçilərə öz rəng sxemini seçməyə icazə verin",
@@ -158,23 +158,6 @@
                 "email_logo_heading": "",
                 "email_logo_text": "",
                 "enter_hex_message": "Zəhmət olmasa onaltılıq (hexadecimal) rəng kodu daxil edin.",
-                "favicon_heading": "Favikon",
-                "favicon_text": "Forumun qısayol simvolu kimi göstəriləcək bir şəkil yükləyin (favikon).",
-                "logo_heading": "Loqo",
-                "logo_text": "Forumun başlığının yerinə göstəriləcək bir şəkil yükləyin (Loqo).",
-                "logo_dark_mode_heading": "",
-                "logo_dark_mode_text": "",
-                "show_theme_selector_help": "",
-                "show_theme_selector_label": "",
-                "title": "Görünüş",
-                "color_scheme_label": "Rəng sxemi (defolt)",
-                "color_schemes": {
-                    "auto_mode_label": "",
-                    "dark_hc_mode_label": "",
-                    "dark_mode_label": "",
-                    "light_hc_mode_label": "",
-                    "light_mode_label": ""
-                },
                 "app_icon_background_help": "",
                 "app_icon_background_label": "",
                 "app_icon_heading": "",
@@ -186,6 +169,12 @@
                 "app_start_page_options": {
                     "home_page": ""
                 },
+                "favicon_heading": "Favikon",
+                "favicon_text": "Forumun qısayol simvolu kimi göstəriləcək bir şəkil yükləyin (favikon).",
+                "logo_heading": "Loqo",
+                "logo_text": "Forumun başlığının yerinə göstəriləcək bir şəkil yükləyin (Loqo).",
+                "logo_dark_mode_heading": "",
+                "logo_dark_mode_text": "",
                 "open_as_app_help": "",
                 "open_as_app_label": "",
                 "sections": {
@@ -198,8 +187,19 @@
                         "label": ""
                     }
                 },
+                "show_theme_selector_help": "",
+                "show_theme_selector_label": "",
                 "splash_screen_background_help": "",
-                "splash_screen_background_label": ""
+                "splash_screen_background_label": "",
+                "title": "Görünüş",
+                "color_scheme_label": "Rəng sxemi (defolt)",
+                "color_schemes": {
+                    "auto_mode_label": "",
+                    "dark_hc_mode_label": "",
+                    "dark_mode_label": "",
+                    "light_hc_mode_label": "",
+                    "light_mode_label": ""
+                }
             },
             "basics": {
                 "all_discussions_label": "=> core.ref.all_discussions",
@@ -217,34 +217,11 @@
                 "avatar_driver_text": "",
                 "forum_description_heading": "Forum Açıqlaması",
                 "forum_description_text": "İcmanızı (forum istifadəçilərini) təsvir edən qısa bir və ya iki cümlə daxil edin. Bu meta etiketdə görünəcək və axtarış motorlarında çıxacaq.",
+                "forum_short_name_heading": "",
+                "forum_short_name_text": "",
                 "forum_title_heading": "Forum Başlığı",
                 "home_page_heading": "Ana Səhifə",
                 "home_page_text": "İstifadəçilərin forumunuzu ziyarət etdikdə ilk görəcəyi səhifəni seçin.",
-                "show_language_selector_label": "Dil seçicisini göstər",
-                "slug_driver_options": {
-                    "discussions": {
-                        "default": "",
-                        "utf8": ""
-                    },
-                    "users": {
-                        "default": "İstifadəçi adı",
-                        "id": "",
-                        "id_with_display_name": ""
-                    }
-                },
-                "slug_driver_heading": "Slug Sürücü (Slug Driver): {model}",
-                "slug_driver_text": "Bu modeldə \"Slugging\" üçün istifadə ediləcək bir sürücü seçin.",
-                "title": "Əsaslar",
-                "welcome_banner_heading": "Xoş gəlmisiniz Banneri",
-                "welcome_banner_text": "\"Bütün Müzakirələr\" səhifəsindəki bannerdə göstərilən mətni redaktə edin. Forumunuza yeni gələnləri qarşılamaq üçün bundan istifadə edin.",
-                "abandoned_extensions_heading": "",
-                "abandoned_extensions_text": "",
-                "abandoned_extensions_sync_button": "",
-                "abandoned_extensions_sync_success": "",
-                "abandoned_extensions_sync_error": "",
-                "abandoned_extensions_notify_admins_label": "Həftəlik yoxlama zamanı yeni tərk edilmiş genişləndirmə aşkar edildikdə adminlərə e-poçt göndərin",
-                "forum_short_name_heading": "",
-                "forum_short_name_text": "",
                 "sections": {
                     "extensions": {
                         "description": "",
@@ -271,8 +248,31 @@
                         "label": ""
                     }
                 },
+                "show_language_selector_label": "Dil seçicisini göstər",
                 "show_post_source_label": "",
-                "show_post_source_text": ""
+                "show_post_source_text": "",
+                "slug_driver_options": {
+                    "discussions": {
+                        "default": "",
+                        "utf8": ""
+                    },
+                    "users": {
+                        "default": "İstifadəçi adı",
+                        "id": "",
+                        "id_with_display_name": ""
+                    }
+                },
+                "slug_driver_heading": "Slug Sürücü (Slug Driver): {model}",
+                "slug_driver_text": "Bu modeldə \"Slugging\" üçün istifadə ediləcək bir sürücü seçin.",
+                "title": "Əsaslar",
+                "welcome_banner_heading": "Xoş gəlmisiniz Banneri",
+                "welcome_banner_text": "\"Bütün Müzakirələr\" səhifəsindəki bannerdə göstərilən mətni redaktə edin. Forumunuza yeni gələnləri qarşılamaq üçün bundan istifadə edin.",
+                "abandoned_extensions_heading": "",
+                "abandoned_extensions_text": "",
+                "abandoned_extensions_sync_button": "",
+                "abandoned_extensions_sync_success": "",
+                "abandoned_extensions_sync_error": "",
+                "abandoned_extensions_notify_admins_label": "Həftəlik yoxlama zamanı yeni tərk edilmiş genişləndirmə aşkar edildikdə adminlərə e-poçt göndərin"
             },
             "create_user": {
                 "email_placeholder": "=> core.ref.email",
@@ -387,6 +387,11 @@
                 "detail": "<code>debug</code> rejimi aktiv olduqda, Flarum hər sorğuda öz <code>JavaScript</code> və <code>CSS</code> varlıqlarını bərpa edəcək və həmçinin potensial olaraq verilənlər bazası sirləri, mühit dəyişənləri və s. kimi məlumatları sızdıra bilər.\n\nİstehsalda olan <code>config.php</code> faylınızda <code>debug</code>-u deaktiv etmək böyük ölçüdə tövsiyə olunur. Ətraflı məlumat üçün <link>Flarum docs</link>-ə baxın.\n",
                 "label": "Sazlama (Debug) rejimi aktivdir"
             },
+            "streaming-warning": {
+                "check_again_button": "",
+                "detail": "",
+                "label": ""
+            },
             "edit_css": {
                 "customize_text": "Flarumun <a>defolt üslubları</a> üzərinə tətbiq olunacaq Less/CSS kodunuzu əlavə etməklə forumunuzun görünüşünü fərdiləşdirin.",
                 "submit_button": "=> core.ref.save_changes",
@@ -403,15 +408,15 @@
                 "delete_confirmation": "Bu qrupu silmək istədiyinizə əminsiniz? Qrup üzvləri silinməyəcək.",
                 "hide_label": "Forumda gizlət",
                 "icon_label": "=> core.ref.icon",
+                "icon_image_label": "",
+                "icon_image_animated_webp_text": "",
+                "icon_image_text": "",
                 "icon_text": "=> core.ref.icon_text",
                 "name_label": "Ad",
                 "plural_placeholder": "Cəm (məs. Modlar)",
                 "singular_placeholder": "Tək (məs. Mod)",
                 "submit_button": "=> core.ref.save_changes",
-                "title": "Qrup Yarat",
-                "icon_image_label": "",
-                "icon_image_animated_webp_text": "",
-                "icon_image_text": ""
+                "title": "Qrup Yarat"
             },
             "edit_header": {
                 "customize_text": "=> core.ref.custom_header_text",
@@ -420,6 +425,8 @@
             },
             "email": {
                 "addresses_heading": "Ünvanlar",
+                "bounce_handling_heading": "",
+                "bounce_handling_text": "",
                 "description": "Forumunuzun e-poçt göndərmək üçün istifadə edəcəyi sürücünü, parametrləri və ünvanları konfiqurasiya edin.",
                 "driver_heading": "Sürücü seçin",
                 "driver_label": "Sürücü",
@@ -439,6 +446,8 @@
                 "mail_mailgun_domain_label": "Domen",
                 "mail_mailgun_region_label": "Region",
                 "mail_mailgun_secret_label": "Gizli açar",
+                "mail_mailgun_webhook_signing_key_label": "",
+                "mail_mailgun_webhook_signing_key_help": "",
                 "mail_password_label": "=> core.ref.password",
                 "mail_port_label": "Port",
                 "mail_postmark_message_stream_label": "",
@@ -447,21 +456,10 @@
                 "mail_smtp_verify_peer_help": "",
                 "mail_username_label": "=> core.ref.username",
                 "mailgun_heading": "Mailgun Parametrləri",
+                "mailgun_description": "",
                 "postmark_heading": "",
                 "postmark_description": "",
                 "not_sending_message": "Flarum hazırda e-poçt göndərmir. Bunun səbəbi seçilmiş sürücü və ya onun konfiqurasiyasındakı səhvlər ola bilər.",
-                "send_test_mail_button": "Göndər",
-                "send_test_mail_heading": "Test poçtu göndər",
-                "send_test_mail_success": "Test poçtu uğurla göndərildi!",
-                "send_test_mail_text": "Bu, yuxarıdakı konfiqurasiyadan istifadə edərək {email} e-poçtunuza e-poçt göndərəcək.",
-                "smtp_heading": "SMTP Parametrləri",
-                "smtp_description": "",
-                "title": "=> core.ref.email",
-                "bounce_handling_heading": "",
-                "bounce_handling_text": "",
-                "mail_mailgun_webhook_signing_key_label": "",
-                "mail_mailgun_webhook_signing_key_help": "",
-                "mailgun_description": "",
                 "sections": {
                     "sending": {
                         "description": "",
@@ -472,14 +470,35 @@
                 "register_webhook_success": "",
                 "unregister_webhook_button": "",
                 "unregister_webhook_success": "",
+                "send_test_mail_button": "Göndər",
+                "send_test_mail_heading": "Test poçtu göndər",
+                "send_test_mail_success": "Test poçtu uğurla göndərildi!",
+                "send_test_mail_text": "Bu, yuxarıdakı konfiqurasiyadan istifadə edərək {email} e-poçtunuza e-poçt göndərəcək.",
+                "smtp_heading": "SMTP Parametrləri",
+                "smtp_description": "",
                 "suppress_bounced_label": "",
                 "suppress_bounced_help": "",
+                "title": "=> core.ref.email",
                 "webhook_password_label": "",
                 "webhook_url_label": "",
                 "webhook_url_help": "",
                 "webhook_url_provision_help": "",
                 "webhook_username_label": "",
                 "webhook_username_help": ""
+            },
+            "email_bounces": {
+                "title": "",
+                "about": "",
+                "refresh": "",
+                "load_error": "",
+                "period_hour": "",
+                "period_week": "",
+                "period_month": "",
+                "period_total": "",
+                "affected": "",
+                "recovered": "",
+                "not_configured": "",
+                "view_affected": ""
             },
             "extension": {
                 "abandoned_no_replacement": "",
@@ -491,6 +510,7 @@
                 "disabled": "Qeyri-aktiv",
                 "enable_to_see": "Parametrləri görmək və dəyişdirmək üçün uzantını aktiv edin.",
                 "enabled": "Aktivdir",
+                "general_tab": "",
                 "info_links": {
                     "discuss": "Müzakirə et",
                     "documentation": "Sənədlər",
@@ -501,6 +521,7 @@
                 },
                 "no_permissions": "Bu uzantının heç bir icazəsi yoxdur.",
                 "no_settings": "Bu uzantıda heç bir parametr yoxdur.",
+                "no_settings_or_permissions": "",
                 "open_modal": "Parametrləri açın",
                 "permissions_title": "İcazələr",
                 "purge_button": "Təmizlə",
@@ -519,8 +540,6 @@
                     "title_extension": ""
                 },
                 "safe_mode_warning": "",
-                "general_tab": "",
-                "no_settings_or_permissions": "",
                 "unsaved_changes": ""
             },
             "header": {
@@ -591,6 +610,7 @@
                 "participate_heading": "İştirak et",
                 "post_without_throttle_label": "Gözləmədən dəfələrlə cavab ver",
                 "read_heading": "Oxu",
+                "remove_scope_button": "",
                 "remove_scope_label": "",
                 "remove_scope_confirmation": "",
                 "rename_discussions_label": "Müzakirələrin adını dəyişdir",
@@ -602,8 +622,7 @@
                 "view_forum_label": "Forumu görüntülə (müzakirələr və istifadəçilər)",
                 "view_hidden_groups_label": "Gizli qrup nişanlarına bax",
                 "view_last_seen_at_label": "İstifadəçinin son görülmə vaxtına həmişə bax",
-                "view_post_ips_label": "Paylaşımın IP ünvanlarına bax",
-                "remove_scope_button": ""
+                "view_post_ips_label": "Paylaşımın IP ünvanlarına bax"
             },
             "permissions_controls": {
                 "allow_indefinitely_button": "Sonsuza qədər",
@@ -628,13 +647,14 @@
             },
             "upload_image": {
                 "remove_button": "=> core.ref.remove",
-                "upload_button": "Şəkil seçin ...",
                 "set_by_extension_text": "",
-                "set_in_code_text": ""
+                "set_in_code_text": "",
+                "upload_button": "Şəkil seçin ..."
             },
             "users": {
                 "create_user_button": "Yeni istifadəçi",
                 "description": "Forumunuzdakı bütün istifadəçilərin səhifələnmiş siyahısı.",
+                "filters_label": "",
                 "grid": {
                     "columns": {
                         "display_name": {
@@ -644,6 +664,10 @@
                             "title": "=> core.ref.email",
                             "visibility_hide": "E-poçt ünvanını gizlət",
                             "visibility_show": "E-poçt ünvanını göstər"
+                        },
+                        "email_bounced": {
+                            "title": "",
+                            "bounced": ""
                         },
                         "group_badges": {
                             "no_badges": "Heç biri",
@@ -665,37 +689,13 @@
                         "username": {
                             "profile_link_tooltip": "{username} adlı istifadəçinin profilini ziyarət et",
                             "title": "=> core.ref.username"
-                        },
-                        "email_bounced": {
-                            "title": "",
-                            "bounced": ""
                         }
                     },
                     "invalid_column_content": "Yanlış"
                 },
                 "search_placeholder": "=> core.ref.search_users",
                 "title": "=> core.ref.users",
-                "total_users": "Ümumi istifadəçilər: {count}",
-                "filters_label": ""
-            },
-            "streaming-warning": {
-                "check_again_button": "",
-                "detail": "",
-                "label": ""
-            },
-            "email_bounces": {
-                "title": "",
-                "about": "",
-                "refresh": "",
-                "load_error": "",
-                "period_hour": "",
-                "period_week": "",
-                "period_month": "",
-                "period_total": "",
-                "affected": "",
-                "recovered": "",
-                "not_configured": "",
-                "view_affected": ""
+                "total_users": "Ümumi istifadəçilər: {count}"
             }
         },
         "forum": {
@@ -714,12 +714,12 @@
             },
             "composer": {
                 "close_tooltip": "Bağla",
+                "discard_button": "",
                 "exit_full_screen_tooltip": "Tam Ekrandan çıx",
                 "full_screen_tooltip": "Tam Ekran",
+                "keep_writing_button": "",
                 "minimize_tooltip": "Minimallaşdır",
                 "preview_tooltip": "Önizləmə",
-                "discard_button": "",
-                "keep_writing_button": "",
                 "restore_tooltip": ""
             },
             "composer_discussion": {
@@ -790,16 +790,16 @@
             "index": {
                 "all_discussions_link": "=> core.ref.all_discussions",
                 "cannot_start_discussion_button": "Müzakirə başlatmaq mümkün deyil",
+                "mark_all_as_read_button": "",
                 "mark_all_as_read_confirmation": "Bütün müzakirələri oxunmuş kimi qeyd etmək istədiyinizə əminsiniz?",
                 "mark_all_as_read_tooltip": "=> core.ref.mark_all_as_read",
+                "mark_filtered_as_read_button": "",
+                "mark_filtered_as_read_confirmation": "",
                 "meta_title_text": "=> core.ref.all_discussions",
                 "refresh_tooltip": "",
                 "start_discussion_button": "=> core.ref.start_a_discussion",
                 "skip_to_main_content": "",
-                "toggle_sidenav_dropdown_accessible_label": "Naviqasiya menyusunu dəyiş",
-                "mark_all_as_read_button": "",
-                "mark_filtered_as_read_button": "",
-                "mark_filtered_as_read_confirmation": ""
+                "toggle_sidenav_dropdown_accessible_label": "Naviqasiya menyusunu dəyiş"
             },
             "index_sort": {
                 "az_button": "",
@@ -823,6 +823,7 @@
                 "username_or_email_placeholder": ""
             },
             "notifications": {
+                "delete_all_button": "",
                 "delete_all_confirm": "",
                 "delete_all_tooltip": "Bütün bildirişləri sil",
                 "discussion_renamed_text": "{username} başlığı dəyişdi",
@@ -831,8 +832,7 @@
                 "mark_as_read_tooltip": "Oxunmuş kimi işarələ",
                 "title": "=> core.ref.notifications",
                 "toggle_dropdown_accessible_label": "Bildirişlərə bax",
-                "tooltip": "=> core.ref.notifications",
-                "delete_all_button": ""
+                "tooltip": "=> core.ref.notifications"
             },
             "post": {
                 "edited_text": "Redaktə edildi",
@@ -977,6 +977,10 @@
                 "edit_button": "=> core.ref.edit",
                 "toggle_dropdown_accessible_label": "İstifadəçi nəzarətləri menyusunu dəyişdir"
             },
+            "user_email_bounced": {
+                "alert_message": "",
+                "update_button": ""
+            },
             "user_email_confirmation": {
                 "alert_message": "=> core.ref.confirmation_email_sent",
                 "resend_button": "Təsdiq məktubunu yenidən göndər",
@@ -984,10 +988,6 @@
             },
             "welcome_hero": {
                 "hide": "Xoş gəlmisiniz mesajını gizlət"
-            },
-            "user_email_bounced": {
-                "alert_message": "",
-                "update_button": ""
             }
         },
         "lib": {
@@ -1003,6 +1003,10 @@
             "badge": {
                 "hidden_tooltip": "Gizli"
             },
+            "confirm_modal": {
+                "cancel_button": "",
+                "confirm_button": ""
+            },
             "dropdown": {
                 "toggle_dropdown_accessible_label": "Açılan menyunu dəyiş"
             },
@@ -1010,6 +1014,7 @@
                 "label": "{label}:"
             },
             "edit_user": {
+                "clear_email_bounce_label": "",
                 "activate_button": "İstifadəçini aktivləşdir",
                 "email_heading": "=> core.ref.email",
                 "email_label": "=> core.ref.email",
@@ -1021,8 +1026,7 @@
                 "title": "=> core.ref.edit_user",
                 "username_heading": "=> core.ref.username",
                 "username_label": "=> core.ref.username",
-                "nothing_available": "Bu istifadəçini redaktə etmək icazəniz yoxdur.",
-                "clear_email_bounce_label": ""
+                "nothing_available": "Bu istifadəçini redaktə etmək icazəniz yoxdur."
             },
             "error": {
                 "circular_dependencies_message": "Dairəvi asılılıqlar aşkar edildi: {extensions}. Abort edilir. Zəhmət olmasa, uzatmaların birini deaktiv edin və yenidən cəhd edin.",
@@ -1074,6 +1078,9 @@
                     }
                 },
                 "users": {
+                    "bounced": {
+                        "key": ""
+                    },
                     "email": {
                         "key": "e-poçt",
                         "hint": ""
@@ -1081,14 +1088,42 @@
                     "group": {
                         "key": "",
                         "hint": ""
-                    },
-                    "bounced": {
-                        "key": ""
                     }
                 }
             },
             "group_selector": {
                 "placeholder": ""
+            },
+            "icon_image_input": {
+                "remove_button": "",
+                "replace_button": "",
+                "upload_button": ""
+            },
+            "icon_picker": {
+                "count_text": "",
+                "families": {
+                    "brands": "",
+                    "classic": "",
+                    "duotone": "",
+                    "sharp": "",
+                    "sharp_duotone": ""
+                },
+                "family_label": "",
+                "forced_style_text": "",
+                "label": "",
+                "more_text": "",
+                "no_results_text": "",
+                "open_button": "",
+                "remove_button": "",
+                "search_placeholder": "",
+                "unreadable_text": "",
+                "use_button": "",
+                "weights": {
+                    "light": "",
+                    "regular": "",
+                    "solid": "",
+                    "thin": ""
+                }
             },
             "input": {
                 "clear_button": ""
@@ -1186,41 +1221,6 @@
                 "humanTimeLong": "",
                 "scrubber": "",
                 "userListJoinDate": ""
-            },
-            "confirm_modal": {
-                "cancel_button": "",
-                "confirm_button": ""
-            },
-            "icon_image_input": {
-                "remove_button": "",
-                "replace_button": "",
-                "upload_button": ""
-            },
-            "icon_picker": {
-                "count_text": "",
-                "families": {
-                    "brands": "",
-                    "classic": "",
-                    "duotone": "",
-                    "sharp": "",
-                    "sharp_duotone": ""
-                },
-                "family_label": "",
-                "forced_style_text": "",
-                "label": "",
-                "more_text": "",
-                "no_results_text": "",
-                "open_button": "",
-                "remove_button": "",
-                "search_placeholder": "",
-                "unreadable_text": "",
-                "use_button": "",
-                "weights": {
-                    "light": "",
-                    "regular": "",
-                    "solid": "",
-                    "thin": ""
-                }
             }
         },
         "views": {
@@ -1263,9 +1263,6 @@
                 "method_not_allowed": "",
                 "not_authenticated": "Bu səhifəyə daxil olmaq üçün icazəniz yoxdur. Daxil olduqdan sonra yenidən cəhd edin.",
                 "not_found": "İstədiyiniz səhifəni tapmaq mümkün olmadı.",
-                "not_found_return_link": "{forum} səhifəsinə qayıt",
-                "permission_denied": "Bu səhifəyə daxil olmaq üçün icazəniz yoxdur.",
-                "unknown": "Bu səhifəni yükləməyə çalışarkən xəta baş verdi.",
                 "not_found_actions_label": "",
                 "not_found_description": "",
                 "not_found_discussions_link": "",
@@ -1273,7 +1270,10 @@
                 "not_found_search_button": "",
                 "not_found_search_label": "",
                 "not_found_search_placeholder": "",
-                "not_found_title": ""
+                "not_found_title": "",
+                "not_found_return_link": "{forum} səhifəsinə qayıt",
+                "permission_denied": "Bu səhifəyə daxil olmaq üçün icazəniz yoxdur.",
+                "unknown": "Bu səhifəni yükləməyə çalışarkən xəta baş verdi."
             },
             "index": {
                 "all_discussions_heading": "=> core.ref.all_discussions",
@@ -1297,6 +1297,10 @@
                 "title": "",
                 "too_many_attempts_message": ""
             },
+            "offline": {
+                "text": "",
+                "title": ""
+            },
             "reset_password": {
                 "confirm_password_label": "Yeni şifrəni təstiq edin",
                 "new_password_label": "Yeni şifrə",
@@ -1312,24 +1316,20 @@
                 "success_message": "",
                 "invalid_message": "Bu abunəlikdən çıxmaq linki etibarsızdır və ya artıq istifadə olunub. {forumTitle} saytından e-poçt bildirişlərinizdə hər hansı dəyişiklik üçün [parametrlərinizi yoxlayın]({settingsLink})."
             },
-            "offline": {
-                "text": "",
-                "title": ""
-            },
             "unsubscribe_email_error": {
                 "title": ""
             }
         },
         "api": {
+            "app_icon_too_small_message": "",
+            "image_set_by_code_message": "",
+            "image_set_by_theme_message": "",
             "invalid_username_message": "İstifadəçi adı yalnız hərflər, rəqəmlər və tirelərdən ibarət ola bilər. Ən azı bir hərflə.",
             "invalid_filter_type": {
                 "must_be_numeric_message": "{filter} filtri rəqəmli olmalıdır.",
                 "must_not_be_array_message": "{filter} filtri massiv olmamalıdır.",
                 "must_not_be_multidimensional_array_message": "{filter} filtri çoxölçülü massiv olmamalıdır."
-            },
-            "app_icon_too_small_message": "",
-            "image_set_by_code_message": "",
-            "image_set_by_theme_message": ""
+            }
         },
         "email": {
             "greeting": "Salam {displayName},",
@@ -1344,12 +1344,12 @@
                 "footer": {
                     "main_text": "Bu e-məktub {email} ünvanına göndərildi, çünki siz [{forumTitle}]({forumUrl}) saytında \"{type}\" bildirişlərinə abunəsiniz.",
                     "main_text_plain": "Bu e-poçt {email} ünvanına göndərildi, çünki siz {forumTitle} saytında \"{type}\" bildirişlərinə abunəsiniz.",
+                    "main_text_generic": "",
+                    "main_text_generic_plain": "",
                     "unsubscribe_text": "Bu tip bildirişləri almağı dayandırmaq istəyirsinizsə, [burada abunəlikdən çıxın]({unsubscribeLink}).",
                     "unsubscribe_text_plain": "Bu tip bildirişləri almağı dayandırmaq istəyirsinizsə, burada abunəlikdən çıxın: {unsubscribeLink}",
                     "settings_text": "Bildiriş ayarlarınızı [burada]({settingsLink}) idarə edin.",
-                    "settings_text_plain": "Bildiriş ayarlarınızı buradan idarə edin: {settingsLink}",
-                    "main_text_generic": "",
-                    "main_text_generic_plain": ""
+                    "settings_text_plain": "Bildiriş ayarlarınızı buradan idarə edin: {settingsLink}"
                 }
             },
             "activate_account": {
@@ -1400,6 +1400,9 @@
             "generic_confirmation_message": "Davam etmək istədiyinizə əminsiniz? Bu əməliyyat geri qaytarıla bilməz.",
             "icon": "İkon",
             "icon_text": "Hansısa bir <a> FontAwesome </a> ikon sinfinin adını daxil edin. <code> fas fa-</code> prefiksi <em>daxil olmaqla</em>.",
+            "icon_image": "",
+            "icon_image_text": "",
+            "icon_image_animated_webp_text": "",
             "invalid_login_message": "",
             "light_hc_mode_label": "",
             "light_mode_label": "",
@@ -1443,10 +1446,7 @@
             "users": "İstifadəçilər",
             "view": "Bax",
             "write_a_reply": "Cavab yaz...",
-            "you": "Siz",
-            "icon_image": "",
-            "icon_image_text": "",
-            "icon_image_animated_webp_text": ""
+            "you": "Siz"
         },
         "group": {
             "admin": "Admin",

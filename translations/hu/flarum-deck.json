@@ -4,17 +4,17 @@
             "permissions": {
                 "use_deck_label": ""
             },
-            "settings": {
-                "max_columns_help": "",
-                "max_columns_label": "",
-                "poll_interval_help": "",
-                "poll_interval_label": ""
-            },
             "sections": {
                 "columns": {
                     "description": "",
                     "label": ""
                 }
+            },
+            "settings": {
+                "max_columns_help": "",
+                "max_columns_label": "",
+                "poll_interval_help": "",
+                "poll_interval_label": ""
             }
         },
         "forum": {
@@ -32,16 +32,17 @@
                 "in_deck_badge": "",
                 "in_deck_count_badge": "",
                 "filter_placeholder": "",
+                "filter_unknown_message": "",
                 "invalid_value_message": "",
                 "pick_a_result_message": "",
                 "submit_button": "",
                 "title": "",
-                "use_filters_button": "",
-                "filter_unknown_message": ""
+                "use_filters_button": ""
             },
             "column": {
                 "controls_label": "",
                 "drag_handle_label": "",
+                "edit_button": "",
                 "move_left_button": "",
                 "move_right_button": "",
                 "move_to_bottom_row_button": "",
@@ -54,8 +55,7 @@
                 "refresh_button": "",
                 "remove_button": "",
                 "reset_width_button": "",
-                "resize_label": "",
-                "edit_button": ""
+                "resize_label": ""
             },
             "column_types": {
                 "all": "",
@@ -73,6 +73,11 @@
             "discussion_controls": {
                 "add_to_deck_button": "",
                 "added_message": ""
+            },
+            "edit_column": {
+                "name_label": "",
+                "submit_button": "",
+                "title": ""
             },
             "index": {
                 "deck_link": ""
@@ -106,11 +111,6 @@
                 "reset_confirmation": "",
                 "scroll_left_label": "",
                 "scroll_right_label": "",
-                "title": ""
-            },
-            "edit_column": {
-                "name_label": "",
-                "submit_button": "",
                 "title": ""
             }
         }

@@ -101,7 +101,6 @@
                     "min_length_label": "",
                     "min_length_help": ""
                 },
-                "title": "",
                 "sessions": {
                     "section_label": "",
                     "lifetime_label": "",
@@ -135,7 +134,8 @@
                         "label": "",
                         "help": ""
                     }
-                }
+                },
+                "title": ""
             },
             "appearance": {
                 "allow_user_color_scheme_label": "",
@@ -158,23 +158,6 @@
                 "email_logo_heading": "",
                 "email_logo_text": "",
                 "enter_hex_message": "Унесите хексадецималну вредност за боју.",
-                "favicon_heading": "Иконица",
-                "favicon_text": "Пошаљите слику која ће бити коришћена као икона пречице за форум.",
-                "logo_heading": "Лого",
-                "logo_text": "Пошаљите слику која ће се користити уместо наслова форума.",
-                "logo_dark_mode_heading": "",
-                "logo_dark_mode_text": "",
-                "show_theme_selector_help": "",
-                "show_theme_selector_label": "",
-                "title": "Изглед",
-                "color_scheme_label": "",
-                "color_schemes": {
-                    "auto_mode_label": "",
-                    "dark_hc_mode_label": "",
-                    "dark_mode_label": "",
-                    "light_hc_mode_label": "",
-                    "light_mode_label": ""
-                },
                 "app_icon_background_help": "",
                 "app_icon_background_label": "",
                 "app_icon_heading": "",
@@ -186,6 +169,12 @@
                 "app_start_page_options": {
                     "home_page": ""
                 },
+                "favicon_heading": "Иконица",
+                "favicon_text": "Пошаљите слику која ће бити коришћена као икона пречице за форум.",
+                "logo_heading": "Лого",
+                "logo_text": "Пошаљите слику која ће се користити уместо наслова форума.",
+                "logo_dark_mode_heading": "",
+                "logo_dark_mode_text": "",
                 "open_as_app_help": "",
                 "open_as_app_label": "",
                 "sections": {
@@ -198,8 +187,19 @@
                         "label": ""
                     }
                 },
+                "show_theme_selector_help": "",
+                "show_theme_selector_label": "",
                 "splash_screen_background_help": "",
-                "splash_screen_background_label": ""
+                "splash_screen_background_label": "",
+                "title": "Изглед",
+                "color_scheme_label": "",
+                "color_schemes": {
+                    "auto_mode_label": "",
+                    "dark_hc_mode_label": "",
+                    "dark_mode_label": "",
+                    "light_hc_mode_label": "",
+                    "light_mode_label": ""
+                }
             },
             "basics": {
                 "all_discussions_label": "=> core.ref.all_discussions",
@@ -217,34 +217,11 @@
                 "avatar_driver_text": "",
                 "forum_description_heading": "Опис форума",
                 "forum_description_text": "Унесите једну или две реченице које описују вашу заједницу. Овај опис ће бити коришћен за мета таг и такође ће се појављивати у веб претраживачима.",
+                "forum_short_name_heading": "",
+                "forum_short_name_text": "",
                 "forum_title_heading": "Наслов форума",
                 "home_page_heading": "Почетна страна",
                 "home_page_text": "Одаберите страницу коју ће корисници прво видети када посете ваш форум.",
-                "show_language_selector_label": "Прикажи опцију за одабир језика",
-                "slug_driver_options": {
-                    "discussions": {
-                        "default": "",
-                        "utf8": ""
-                    },
-                    "users": {
-                        "default": "",
-                        "id": "",
-                        "id_with_display_name": ""
-                    }
-                },
-                "slug_driver_heading": "Механизам за slug: {model}",
-                "slug_driver_text": "Изаберите управљачки програм који ће се користити за спајање овог модела.",
-                "title": "Основно",
-                "welcome_banner_heading": "Банер за добродошлицу",
-                "welcome_banner_text": "Конфигуришите текст који ће се приказивати на банеру странице са свим дискусијама. Функција текста је да пожелите добродошлицу посетиоцима форума.",
-                "abandoned_extensions_heading": "",
-                "abandoned_extensions_text": "",
-                "abandoned_extensions_sync_button": "Провери сада",
-                "abandoned_extensions_sync_success": "",
-                "abandoned_extensions_sync_error": "",
-                "abandoned_extensions_notify_admins_label": "",
-                "forum_short_name_heading": "",
-                "forum_short_name_text": "",
                 "sections": {
                     "extensions": {
                         "description": "",
@@ -271,8 +248,31 @@
                         "label": ""
                     }
                 },
+                "show_language_selector_label": "Прикажи опцију за одабир језика",
                 "show_post_source_label": "",
-                "show_post_source_text": ""
+                "show_post_source_text": "",
+                "slug_driver_options": {
+                    "discussions": {
+                        "default": "",
+                        "utf8": ""
+                    },
+                    "users": {
+                        "default": "",
+                        "id": "",
+                        "id_with_display_name": ""
+                    }
+                },
+                "slug_driver_heading": "Механизам за slug: {model}",
+                "slug_driver_text": "Изаберите управљачки програм који ће се користити за спајање овог модела.",
+                "title": "Основно",
+                "welcome_banner_heading": "Банер за добродошлицу",
+                "welcome_banner_text": "Конфигуришите текст који ће се приказивати на банеру странице са свим дискусијама. Функција текста је да пожелите добродошлицу посетиоцима форума.",
+                "abandoned_extensions_heading": "",
+                "abandoned_extensions_text": "",
+                "abandoned_extensions_sync_button": "Провери сада",
+                "abandoned_extensions_sync_success": "",
+                "abandoned_extensions_sync_error": "",
+                "abandoned_extensions_notify_admins_label": ""
             },
             "create_user": {
                 "email_placeholder": "=> core.ref.email",
@@ -387,6 +387,11 @@
                 "detail": "",
                 "label": "Дебаг мод је укључен"
             },
+            "streaming-warning": {
+                "check_again_button": "",
+                "detail": "",
+                "label": ""
+            },
             "edit_css": {
                 "customize_text": "Прилагодите изглед форума додавањем вашег Less/CSS кода који ће бити примењен поврх Фларумових <a>подразумеваних стилова</a>.",
                 "submit_button": "=> core.ref.save_changes",
@@ -403,15 +408,15 @@
                 "delete_confirmation": "Да ли сте сигурни да желите да обришете ову групу? Чланови групе неће бити обрисани.",
                 "hide_label": "Не приказуј на форуму",
                 "icon_label": "=> core.ref.icon",
+                "icon_image_label": "",
+                "icon_image_animated_webp_text": "",
+                "icon_image_text": "",
                 "icon_text": "=> core.ref.icon_text",
                 "name_label": "Име",
                 "plural_placeholder": "Множина (нпр. Модератори)",
                 "singular_placeholder": "Једнина (нпр. Модератор)",
                 "submit_button": "=> core.ref.save_changes",
-                "title": "Направи групу",
-                "icon_image_label": "",
-                "icon_image_animated_webp_text": "",
-                "icon_image_text": ""
+                "title": "Направи групу"
             },
             "edit_header": {
                 "customize_text": "=> core.ref.custom_header_text",
@@ -420,6 +425,8 @@
             },
             "email": {
                 "addresses_heading": "Адресе",
+                "bounce_handling_heading": "",
+                "bounce_handling_text": "",
                 "description": "Конфигуришите механизам, подешавања и адресу који ће бити коришћени за слање е-поште.",
                 "driver_heading": "Изаберите механизам",
                 "driver_label": "Механизам",
@@ -439,6 +446,8 @@
                 "mail_mailgun_domain_label": "Домен",
                 "mail_mailgun_region_label": "Регија",
                 "mail_mailgun_secret_label": "Тајни кључ",
+                "mail_mailgun_webhook_signing_key_label": "",
+                "mail_mailgun_webhook_signing_key_help": "",
                 "mail_password_label": "=> core.ref.password",
                 "mail_port_label": "Порт",
                 "mail_postmark_message_stream_label": "",
@@ -447,21 +456,10 @@
                 "mail_smtp_verify_peer_help": "",
                 "mail_username_label": "=> core.ref.username",
                 "mailgun_heading": "Mailgun подешавања",
+                "mailgun_description": "",
                 "postmark_heading": "",
                 "postmark_description": "",
                 "not_sending_message": "Фларум тренутно не може да шаље мејлове. Узрок може бити у одабраном механизму, или грешкама у његовој конфигурацији.",
-                "send_test_mail_button": "Пошаљи",
-                "send_test_mail_heading": "Пошаљи тест имејл",
-                "send_test_mail_success": "Тест имејл је успешно послат!",
-                "send_test_mail_text": "Ово ће послати имејл користећи горњу конфигурацију на вашу адресу, {email}.",
-                "smtp_heading": "SMTP подешавања",
-                "smtp_description": "",
-                "title": "=> core.ref.email",
-                "bounce_handling_heading": "",
-                "bounce_handling_text": "",
-                "mail_mailgun_webhook_signing_key_label": "",
-                "mail_mailgun_webhook_signing_key_help": "",
-                "mailgun_description": "",
                 "sections": {
                     "sending": {
                         "description": "",
@@ -472,14 +470,35 @@
                 "register_webhook_success": "",
                 "unregister_webhook_button": "",
                 "unregister_webhook_success": "",
+                "send_test_mail_button": "Пошаљи",
+                "send_test_mail_heading": "Пошаљи тест имејл",
+                "send_test_mail_success": "Тест имејл је успешно послат!",
+                "send_test_mail_text": "Ово ће послати имејл користећи горњу конфигурацију на вашу адресу, {email}.",
+                "smtp_heading": "SMTP подешавања",
+                "smtp_description": "",
                 "suppress_bounced_label": "",
                 "suppress_bounced_help": "",
+                "title": "=> core.ref.email",
                 "webhook_password_label": "",
                 "webhook_url_label": "",
                 "webhook_url_help": "",
                 "webhook_url_provision_help": "",
                 "webhook_username_label": "",
                 "webhook_username_help": ""
+            },
+            "email_bounces": {
+                "title": "",
+                "about": "",
+                "refresh": "",
+                "load_error": "",
+                "period_hour": "",
+                "period_week": "",
+                "period_month": "",
+                "period_total": "",
+                "affected": "",
+                "recovered": "",
+                "not_configured": "",
+                "view_affected": ""
             },
             "extension": {
                 "abandoned_no_replacement": "",
@@ -491,6 +510,7 @@
                 "disabled": "Онемогућено",
                 "enable_to_see": "Омогућите овом додатку да чита и пише подешавања.",
                 "enabled": "Омогућено",
+                "general_tab": "",
                 "info_links": {
                     "discuss": "Расправите",
                     "documentation": "Документација",
@@ -501,6 +521,7 @@
                 },
                 "no_permissions": "Овај додатак нема дозволе.",
                 "no_settings": "Овај додатак нема подешавања.",
+                "no_settings_or_permissions": "",
                 "open_modal": "Отвори подешавања",
                 "permissions_title": "Дозволе",
                 "purge_button": "Очисти",
@@ -519,8 +540,6 @@
                     "title_extension": ""
                 },
                 "safe_mode_warning": "",
-                "general_tab": "",
-                "no_settings_or_permissions": "",
                 "unsaved_changes": ""
             },
             "header": {
@@ -591,6 +610,7 @@
                 "participate_heading": "Учествуј",
                 "post_without_throttle_label": "Одговори из више пута без чекања",
                 "read_heading": "Прочитај",
+                "remove_scope_button": "",
                 "remove_scope_label": "Обриши опсег {scope}",
                 "remove_scope_confirmation": "",
                 "rename_discussions_label": "Преименуј дискусију",
@@ -602,8 +622,7 @@
                 "view_forum_label": "Погледај форум (дискусију и кориснике)",
                 "view_hidden_groups_label": "Погледај скривене значке групе",
                 "view_last_seen_at_label": "Увек погледај последње време приступа корисника",
-                "view_post_ips_label": "Погледај IP адресу са које је послата порука",
-                "remove_scope_button": ""
+                "view_post_ips_label": "Погледај IP адресу са које је послата порука"
             },
             "permissions_controls": {
                 "allow_indefinitely_button": "Неодређено",
@@ -628,13 +647,14 @@
             },
             "upload_image": {
                 "remove_button": "=> core.ref.remove",
-                "upload_button": "Изабери слику...",
                 "set_by_extension_text": "",
-                "set_in_code_text": ""
+                "set_in_code_text": "",
+                "upload_button": "Изабери слику..."
             },
             "users": {
                 "create_user_button": "Нови корисник",
                 "description": "Пагинирана лиса свих корисника на вашем форуму.",
+                "filters_label": "",
                 "grid": {
                     "columns": {
                         "display_name": {
@@ -644,6 +664,10 @@
                             "title": "=> core.ref.email",
                             "visibility_hide": "Сакриј адресу е-поште",
                             "visibility_show": "Прикажи адресу е-поште"
+                        },
+                        "email_bounced": {
+                            "title": "",
+                            "bounced": ""
                         },
                         "group_badges": {
                             "no_badges": "Ништа",
@@ -665,37 +689,13 @@
                         "username": {
                             "profile_link_tooltip": "Посети профил {username}",
                             "title": "=> core.ref.username"
-                        },
-                        "email_bounced": {
-                            "title": "",
-                            "bounced": ""
                         }
                     },
                     "invalid_column_content": "Неважеће"
                 },
                 "search_placeholder": "=> core.ref.search_users",
                 "title": "=> core.ref.users",
-                "total_users": "Укупно корисника: {count}",
-                "filters_label": ""
-            },
-            "streaming-warning": {
-                "check_again_button": "",
-                "detail": "",
-                "label": ""
-            },
-            "email_bounces": {
-                "title": "",
-                "about": "",
-                "refresh": "",
-                "load_error": "",
-                "period_hour": "",
-                "period_week": "",
-                "period_month": "",
-                "period_total": "",
-                "affected": "",
-                "recovered": "",
-                "not_configured": "",
-                "view_affected": ""
+                "total_users": "Укупно корисника: {count}"
             }
         },
         "forum": {
@@ -714,12 +714,12 @@
             },
             "composer": {
                 "close_tooltip": "Затвори",
+                "discard_button": "",
                 "exit_full_screen_tooltip": "Изађите из режима преко целог екрана",
                 "full_screen_tooltip": "Режим преко целог екрана",
+                "keep_writing_button": "",
                 "minimize_tooltip": "Минимизуј",
                 "preview_tooltip": "Преглед",
-                "discard_button": "",
-                "keep_writing_button": "",
                 "restore_tooltip": ""
             },
             "composer_discussion": {
@@ -790,16 +790,16 @@
             "index": {
                 "all_discussions_link": "=> core.ref.all_discussions",
                 "cannot_start_discussion_button": "Не можете почети дискусију",
+                "mark_all_as_read_button": "",
                 "mark_all_as_read_confirmation": "Да ли сте сигурни да желите да обележите све дискусије као прочитане?",
                 "mark_all_as_read_tooltip": "=> core.ref.mark_all_as_read",
+                "mark_filtered_as_read_button": "",
+                "mark_filtered_as_read_confirmation": "",
                 "meta_title_text": "=> core.ref.all_discussions",
                 "refresh_tooltip": "",
                 "start_discussion_button": "=> core.ref.start_a_discussion",
                 "skip_to_main_content": "",
-                "toggle_sidenav_dropdown_accessible_label": "Укључи/искључи падајућу мени за навигацију",
-                "mark_all_as_read_button": "",
-                "mark_filtered_as_read_button": "",
-                "mark_filtered_as_read_confirmation": ""
+                "toggle_sidenav_dropdown_accessible_label": "Укључи/искључи падајућу мени за навигацију"
             },
             "index_sort": {
                 "az_button": "",
@@ -823,6 +823,7 @@
                 "username_or_email_placeholder": ""
             },
             "notifications": {
+                "delete_all_button": "",
                 "delete_all_confirm": "",
                 "delete_all_tooltip": "Избриши сва обавештења",
                 "discussion_renamed_text": "{username} је променио наслов",
@@ -831,8 +832,7 @@
                 "mark_as_read_tooltip": "Обележи као прочитано",
                 "title": "=> core.ref.notifications",
                 "toggle_dropdown_accessible_label": "Погледај обавештења",
-                "tooltip": "=> core.ref.notifications",
-                "delete_all_button": ""
+                "tooltip": "=> core.ref.notifications"
             },
             "post": {
                 "edited_text": "Уређено",
@@ -977,6 +977,10 @@
                 "edit_button": "=> core.ref.edit",
                 "toggle_dropdown_accessible_label": "Укључи / искључи падајући мени за корисничке контроле"
             },
+            "user_email_bounced": {
+                "alert_message": "",
+                "update_button": ""
+            },
             "user_email_confirmation": {
                 "alert_message": "=> core.ref.confirmation_email_sent",
                 "resend_button": "Поново пошаљи мејл са потврдом",
@@ -984,10 +988,6 @@
             },
             "welcome_hero": {
                 "hide": "Сакрите поруку добродошлице"
-            },
-            "user_email_bounced": {
-                "alert_message": "",
-                "update_button": ""
             }
         },
         "lib": {
@@ -1003,6 +1003,10 @@
             "badge": {
                 "hidden_tooltip": "Скривено"
             },
+            "confirm_modal": {
+                "cancel_button": "",
+                "confirm_button": ""
+            },
             "dropdown": {
                 "toggle_dropdown_accessible_label": "Укључи / искључи падајући мени"
             },
@@ -1010,6 +1014,7 @@
                 "label": "{label}:"
             },
             "edit_user": {
+                "clear_email_bounce_label": "",
                 "activate_button": "Активирај корисника",
                 "email_heading": "=> core.ref.email",
                 "email_label": "=> core.ref.email",
@@ -1021,8 +1026,7 @@
                 "title": "=> core.ref.edit_user",
                 "username_heading": "=> core.ref.username",
                 "username_label": "=> core.ref.username",
-                "nothing_available": "Ви нисте овлашћени да правите промене на овом кориснику.",
-                "clear_email_bounce_label": ""
+                "nothing_available": "Ви нисте овлашћени да правите промене на овом кориснику."
             },
             "error": {
                 "circular_dependencies_message": "",
@@ -1074,6 +1078,9 @@
                     }
                 },
                 "users": {
+                    "bounced": {
+                        "key": ""
+                    },
                     "email": {
                         "key": "",
                         "hint": ""
@@ -1081,14 +1088,42 @@
                     "group": {
                         "key": "",
                         "hint": ""
-                    },
-                    "bounced": {
-                        "key": ""
                     }
                 }
             },
             "group_selector": {
                 "placeholder": ""
+            },
+            "icon_image_input": {
+                "remove_button": "",
+                "replace_button": "",
+                "upload_button": ""
+            },
+            "icon_picker": {
+                "count_text": "",
+                "families": {
+                    "brands": "",
+                    "classic": "",
+                    "duotone": "",
+                    "sharp": "",
+                    "sharp_duotone": ""
+                },
+                "family_label": "",
+                "forced_style_text": "",
+                "label": "",
+                "more_text": "",
+                "no_results_text": "",
+                "open_button": "",
+                "remove_button": "",
+                "search_placeholder": "",
+                "unreadable_text": "",
+                "use_button": "",
+                "weights": {
+                    "light": "",
+                    "regular": "",
+                    "solid": "",
+                    "thin": ""
+                }
             },
             "input": {
                 "clear_button": ""
@@ -1186,41 +1221,6 @@
                 "humanTimeLong": "",
                 "scrubber": "",
                 "userListJoinDate": ""
-            },
-            "confirm_modal": {
-                "cancel_button": "",
-                "confirm_button": ""
-            },
-            "icon_image_input": {
-                "remove_button": "",
-                "replace_button": "",
-                "upload_button": ""
-            },
-            "icon_picker": {
-                "count_text": "",
-                "families": {
-                    "brands": "",
-                    "classic": "",
-                    "duotone": "",
-                    "sharp": "",
-                    "sharp_duotone": ""
-                },
-                "family_label": "",
-                "forced_style_text": "",
-                "label": "",
-                "more_text": "",
-                "no_results_text": "",
-                "open_button": "",
-                "remove_button": "",
-                "search_placeholder": "",
-                "unreadable_text": "",
-                "use_button": "",
-                "weights": {
-                    "light": "",
-                    "regular": "",
-                    "solid": "",
-                    "thin": ""
-                }
             }
         },
         "views": {
@@ -1263,9 +1263,6 @@
                 "method_not_allowed": "",
                 "not_authenticated": "Немате права да приступите овој страници. Пријавите се и покушајте поново.",
                 "not_found": "Нема странице коју сте затражили.",
-                "not_found_return_link": "Вратите се на {forum}",
-                "permission_denied": "Немате право да приступите овој страници.",
-                "unknown": "Дошло је до грешке приликом учитавања ове странице.",
                 "not_found_actions_label": "",
                 "not_found_description": "",
                 "not_found_discussions_link": "",
@@ -1273,7 +1270,10 @@
                 "not_found_search_button": "",
                 "not_found_search_label": "",
                 "not_found_search_placeholder": "",
-                "not_found_title": ""
+                "not_found_title": "",
+                "not_found_return_link": "Вратите се на {forum}",
+                "permission_denied": "Немате право да приступите овој страници.",
+                "unknown": "Дошло је до грешке приликом учитавања ове странице."
             },
             "index": {
                 "all_discussions_heading": "=> core.ref.all_discussions",
@@ -1297,6 +1297,10 @@
                 "title": "",
                 "too_many_attempts_message": ""
             },
+            "offline": {
+                "text": "",
+                "title": ""
+            },
             "reset_password": {
                 "confirm_password_label": "Потврдите нову лозинку",
                 "new_password_label": "Нова лозинка",
@@ -1312,24 +1316,20 @@
                 "success_message": "",
                 "invalid_message": ""
             },
-            "offline": {
-                "text": "",
-                "title": ""
-            },
             "unsubscribe_email_error": {
                 "title": ""
             }
         },
         "api": {
+            "app_icon_too_small_message": "",
+            "image_set_by_code_message": "",
+            "image_set_by_theme_message": "",
             "invalid_username_message": "",
             "invalid_filter_type": {
                 "must_be_numeric_message": "{filter} филтар мора бити нумерички.",
                 "must_not_be_array_message": "{filter} филтар не сме бити низ.",
                 "must_not_be_multidimensional_array_message": "{filter} филтар не сме бити вишедимензиони низ."
-            },
-            "app_icon_too_small_message": "",
-            "image_set_by_code_message": "",
-            "image_set_by_theme_message": ""
+            }
         },
         "email": {
             "greeting": "",
@@ -1344,12 +1344,12 @@
                 "footer": {
                     "main_text": "",
                     "main_text_plain": "",
+                    "main_text_generic": "",
+                    "main_text_generic_plain": "",
                     "unsubscribe_text": "",
                     "unsubscribe_text_plain": "",
                     "settings_text": "",
-                    "settings_text_plain": "",
-                    "main_text_generic": "",
-                    "main_text_generic_plain": ""
+                    "settings_text_plain": ""
                 }
             },
             "activate_account": {
@@ -1400,6 +1400,9 @@
             "generic_confirmation_message": "Да ли желите да наставите? Ова радња не може бити опозвана.",
             "icon": "Икона",
             "icon_text": "",
+            "icon_image": "",
+            "icon_image_text": "",
+            "icon_image_animated_webp_text": "",
             "invalid_login_message": "",
             "light_hc_mode_label": "",
             "light_mode_label": "",
@@ -1443,10 +1446,7 @@
             "users": "Корисници",
             "view": "Преглед",
             "write_a_reply": "Напиши одговор...",
-            "you": "Ти",
-            "icon_image": "",
-            "icon_image_text": "",
-            "icon_image_animated_webp_text": ""
+            "you": "Ти"
         },
         "group": {
             "admin": "Администратор",

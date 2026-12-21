@@ -8,6 +8,8 @@
         "alpha": "Поле «:attribute» може містити лише літери.",
         "alpha_dash": "Поле «:attribute» може містити лише літери, цифри, дефіси та знаки підкреслення.",
         "alpha_num": "Поле «:attribute» може містити лише літери та цифри.",
+        "animated_webp": "Анімовані зображення WebP не підтримуються. Використайте GIF або статичне зображення.",
+        "animation_resolution": "",
         "array": "Поле «:attribute» має бути масивом.",
         "ascii": "Поле «:attribute» може містити лише однобайтові літери, цифри та інші символи.",
         "before": "У полі «:attribute» має бути дата до :date.",
@@ -41,6 +43,8 @@
         "exists": "Обраний :attribute некоректний.",
         "extensions": "Файл у полі «:attribute» має мати одне з таких розширень: :values.",
         "file": "У полі «:attribute» має бути файл.",
+        "file_too_large": ":attribute завеликий.",
+        "file_upload_failed": "Не вдалося завантажити :attribute.",
         "filled": "Поле :attribute має містити значення.",
         "gt": {
             "array": "Кількість елементів у полі «:attribute» має становити понад :value.",
@@ -154,10 +158,6 @@
             "name_plural": "ім'я в множині",
             "tag_count_primary": "кількість основних тегів",
             "tag_count_secondary": "кількість додаткових тегів"
-        },
-        "animated_webp": "Анімовані зображення WebP не підтримуються. Використайте GIF або статичне зображення.",
-        "animation_resolution": "",
-        "file_too_large": ":attribute завеликий.",
-        "file_upload_failed": "Не вдалося завантажити :attribute."
+        }
     }
 }

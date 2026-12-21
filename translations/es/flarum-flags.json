@@ -15,6 +15,7 @@
             "flag_post": {
                 "confirmation_message": "Gracias por reportar el mensaje. El Equipo del Foro lo revisará lo antes posible.",
                 "dismiss_button": "=> core.ref.okay",
+                "reason_details_label": "",
                 "reason_details_placeholder": "Detalles adicionales (opcional)",
                 "reason_inappropriate_label": "Inapropiado",
                 "reason_inappropriate_text": "Este mensaje es ofensivo, inapropiado o viola las <a>Normas del Foro</a>.",
@@ -26,8 +27,7 @@
                 "reason_spam_label": "Spam",
                 "reason_spam_text": "Este mensaje es un anuncio comercial.",
                 "submit_button": "=> flarum-flags.ref.flag_post",
-                "title": "=> flarum-flags.ref.flag_post",
-                "reason_details_label": ""
+                "title": "=> flarum-flags.ref.flag_post"
             },
             "flagged_posts": {
                 "empty_text": "No hay reportes",

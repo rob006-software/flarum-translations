@@ -8,6 +8,8 @@
         "alpha": "Pole :attribute smí obsahovat pouze písmena.",
         "alpha_dash": "Pole :attribute smí obsahovat pouze písmena, číslice, pomlčky a podtržítka.",
         "alpha_num": "Pole :attribute smí obsahovat pouze písmena a číslice.",
+        "animated_webp": "",
+        "animation_resolution": "",
         "array": "Pole :attribute musí být seznam.",
         "ascii": "Pole :attribute smí obsahovat pouze jednobajtové alfanumerické znaky a symboly.",
         "before": "Pole :attribute musí být datum před :date.",
@@ -41,6 +43,8 @@
         "exists": "Zvolené :attribute není platné.",
         "extensions": "Pole :attribute musí mít jednu z těchto přípon: :values.",
         "file": "Pole :attribute musí být soubor.",
+        "file_too_large": "Pole :attribute je příliš velké.",
+        "file_upload_failed": "Pole :attribute se nepodařilo nahrát.",
         "filled": "Pole :attribute musí mít hodnotu.",
         "gt": {
             "array": "Pole :attribute musí obsahovat více než :value položek.",
@@ -154,10 +158,6 @@
             "name_plural": "plurál názvu",
             "tag_count_primary": "počet hlavních štítků",
             "tag_count_secondary": "počet vedlejších štítků"
-        },
-        "animated_webp": "",
-        "animation_resolution": "",
-        "file_too_large": "Pole :attribute je příliš velké.",
-        "file_upload_failed": "Pole :attribute se nepodařilo nahrát."
+        }
     }
 }

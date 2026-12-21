@@ -2,9 +2,11 @@
     "fof-username-request": {
         "admin": {
             "permissions": {
+                "clear_history": "",
                 "moderate_requests": "Подтверждать запросы на изменение имён участников",
                 "request_nickname": "Запрашивать изменение псевдонима пользователя",
-                "request_username": "Запрашивать изменение имени пользователя"
+                "request_username": "Запрашивать изменение имени пользователя",
+                "view_history": ""
             }
         },
         "forum": {
@@ -36,7 +38,8 @@
                     "delete_button": "Удалить",
                     "confirmation_message": "Ваш запрос на изменение псевдонима отправлен и ожидает рассмотрения.",
                     "dismiss_button": "=> core.ref.okay",
-                    "deleted": "Запрос удалён."
+                    "deleted": "Запрос удалён.",
+                    "unchanged_message": ""
                 }
             },
             "username_modals": {
@@ -67,7 +70,8 @@
                     "delete_button": "Удалить",
                     "confirmation_message": "Ваш запрос на изменение имени пользователя отправлен и ожидает рассмотрения.",
                     "dismiss_button": "=> core.ref.okay",
-                    "deleted": "Запрос удалён."
+                    "deleted": "Запрос удалён.",
+                    "unchanged_message": ""
                 }
             },
             "pending_requests": {
@@ -85,7 +89,9 @@
                 "username_request_button": "Изменить имя пользователя"
             },
             "user": {
-                "name_history_link": "История имени"
+                "name_history_link": "История имени",
+                "clear_history_button": "",
+                "clear_history_confirmation": ""
             }
         },
         "ref": {
@@ -117,6 +123,7 @@
                     "nickname_request_rejected": "Отклонено изменение псевдонима {username}",
                     "username_requested": "Запрошено новое имя пользователя {new_username} для {username}",
                     "username_request_approved": "Одобрено изменение имени {username} с {old_username} на {new_username}",
+                    "username_history_cleared": "",
                     "username_request_rejected": "Отклонено изменение имени {username}"
                 }
             }

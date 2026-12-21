@@ -9,16 +9,6 @@
             "permissions": {
                 "edit_own_nickname_label": "Rediģēt savu segvārdu"
             },
-            "settings": {
-                "max_label": "Maksimālais segvārda garums",
-                "min_label": "Minimālais segvārda garums",
-                "random_username_label": "Randomizēt lietotājvārdus",
-                "random_username_help": "Tādējādi reģistrācijas laikā ievadītais lietotājvārds tiks paslēpts un tā vietā tiks izmantots nejaušs skaitlis. Tas arī padarīs obligātu lauku \"segvārds\". Tas stāsies spēkā tikai tad, ja ir iespējota opcija “Atļaut reģistrēt segvārdus”.",
-                "regex_label": "Regulārā izteiksme apstiprināšanai",
-                "set_on_registration_label": "Reģistrējoties atļaut iestatīt segvārdus",
-                "unique_label": "Nepieciešami unikāli segvārdi"
-            },
-            "wrong_driver": "Lai šis paplašinājums stātos spēkā, <a><strong>Pamata lapā</strong></a> ir jāatlasa segvārds kā parādāmā vārda draiveris.",
             "sections": {
                 "registration": {
                     "description": "",
@@ -28,7 +18,17 @@
                     "description": "",
                     "label": ""
                 }
-            }
+            },
+            "settings": {
+                "max_label": "Maksimālais segvārda garums",
+                "min_label": "Minimālais segvārda garums",
+                "random_username_label": "Randomizēt lietotājvārdus",
+                "random_username_help": "Tādējādi reģistrācijas laikā ievadītais lietotājvārds tiks paslēpts un tā vietā tiks izmantots nejaušs skaitlis. Tas arī padarīs obligātu lauku \"segvārds\". Tas stāsies spēkā tikai tad, ja ir iespējota opcija “Atļaut reģistrēt segvārdus”.",
+                "regex_label": "Regulārā izteiksme apstiprināšanai",
+                "set_on_registration_label": "Reģistrējoties atļaut iestatīt segvārdus",
+                "unique_label": "Nepieciešami unikāli segvārdi"
+            },
+            "wrong_driver": "Lai šis paplašinājums stātos spēkā, <a><strong>Pamata lapā</strong></a> ir jāatlasa segvārds kā parādāmā vārda draiveris."
         },
         "api": {
             "invalid_nickname_message": "Šis segvārds nav derīgs. Lūdzu, sazinieties ar sava foruma administratoru, lai iegūtu plašāku informāciju par segvārdu noteikumiem."

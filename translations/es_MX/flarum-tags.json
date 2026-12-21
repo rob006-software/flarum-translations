@@ -19,15 +19,15 @@
                 "description_label": "",
                 "hide_label": "",
                 "icon_label": "",
+                "icon_image_label": "",
+                "icon_image_animated_webp_text": "",
+                "icon_image_text": "",
                 "icon_text": "",
                 "name_label": "",
                 "name_placeholder": "",
                 "slug_label": "",
                 "submit_button": "",
-                "title": "",
-                "icon_image_label": "",
-                "icon_image_animated_webp_text": "",
-                "icon_image_text": ""
+                "title": ""
             },
             "nav": {
                 "tags_button": "",
@@ -39,8 +39,18 @@
                 "restrict_by_tag_heading": "",
                 "tag_discussions_label": ""
             },
+            "sections": {
+                "requirements": {
+                    "label": "",
+                    "description": ""
+                }
+            },
             "settings": {
                 "button_text": ""
+            },
+            "tabs": {
+                "settings": "",
+                "tags": ""
             },
             "tag_settings": {
                 "range_separator_text": "",
@@ -58,17 +68,11 @@
                 "primary_heading": "",
                 "secondary_heading": "",
                 "settings_heading": ""
-            },
-            "sections": {
-                "requirements": {
-                    "label": "",
-                    "description": ""
-                }
-            },
-            "tabs": {
-                "settings": "",
-                "tags": ""
             }
+        },
+        "api": {
+            "cannot_change_is_primary_message": "",
+            "parent_must_be_primary_message": ""
         },
         "forum": {
             "all_tags": {
@@ -132,9 +136,6 @@
             "choose_tags_placeholder": "",
             "name": "",
             "tags": ""
-        },
-        "api": {
-            "cannot_change_is_primary_message": ""
         }
     },
     "flarum-audit": {

@@ -101,7 +101,6 @@
                     "min_length_label": "Minimaalne otsingu pikkus",
                     "min_length_help": "Tähemärkide arv, mida on vaja otsingutulemuste laadimiseks. Vaikeväärtus on 3. Väiksemad väärtused sobivad lühikeste sõnadega keeltele, nagu hiina, jaapani või korea keel, kuid annavad ebatäpsemaid vasteid. MySQL-i ja MariaDB vaikimisi sõnapõhise otsingu puhul ei leia vestluste ja postituste otsing sõnu, mis on lühemad kui andmebaasi minimaalne sõnapikkus (vaikimisi 3), välja arvatud juhul, kui CJK-otsing on sisse lülitatud."
                 },
-                "title": "Edasijõudnutele",
                 "sessions": {
                     "section_label": "Sessioonid",
                     "lifetime_label": "Sessiooni pikkus (minutites)",
@@ -135,7 +134,8 @@
                         "label": "Seadistatud failis config.php",
                         "help": "Sessiooni pikkused on määratud failis config.php ja neid ei saa siin muuta."
                     }
-                }
+                },
+                "title": "Edasijõudnutele"
             },
             "appearance": {
                 "allow_user_color_scheme_label": "Luba kasutajatel nende endi värviskeeme valida",
@@ -158,23 +158,6 @@
                 "email_logo_heading": "E-posti logo",
                 "email_logo_text": "Laadi üles pilt, mida kuvatakse kirjade ülaosas. See salvestatakse vormingus, mida suudab näidata iga e-posti klient. Kui sa eraldi pilti üles ei laadi, kasutatakse kirjades sinu foorumi logo koopiat. Kui kirjades kuvatakse logo asemel foorumi pealkirja, laadi oma logo uuesti üles.",
                 "enter_hex_message": "Sisesta kuueteistkümnendsüsteemis värvikood.",
-                "favicon_heading": "Väikeikoon",
-                "favicon_text": "Laadi üles pilt, mida näidatakse foorumi otsetee ikoonil.",
-                "logo_heading": "Logo",
-                "logo_text": "Laadi üles pilt, mida näidatakse foorumi pealkirja asemel.",
-                "logo_dark_mode_heading": "Tumeda režiimi logo",
-                "logo_dark_mode_text": "Vali alternatiivne logo, mida näidatakse, kui tume režiim on sisse lülitatud.",
-                "show_theme_selector_help": "Luba kasutajatel saidi päises värviskeeme valida.",
-                "show_theme_selector_label": "Näita teema valijat",
-                "title": "Välimus",
-                "color_scheme_label": "Värviskeem (vaikeväärtus)",
-                "color_schemes": {
-                    "auto_mode_label": "Kasutaja süsteem või seadistatud eelistus",
-                    "dark_hc_mode_label": "=> core.ref.dark_hc_mode_label",
-                    "dark_mode_label": "=> core.ref.dark_mode_label",
-                    "light_hc_mode_label": "=> core.ref.light_hc_mode_label",
-                    "light_mode_label": "=> core.ref.light_mode_label"
-                },
                 "app_icon_background_help": "Täidab iPhone-idel ja iPad-idel rakenduse ikooni ümber oleva läbipaistva osa, Androidil ikooni ümber oleva ala ja laadimisekraani.",
                 "app_icon_background_label": "Rakenduse ikooni taust",
                 "app_icon_heading": "Rakenduse ikoon",
@@ -186,6 +169,12 @@
                 "app_start_page_options": {
                     "home_page": "Sama kui avaleht"
                 },
+                "favicon_heading": "Väikeikoon",
+                "favicon_text": "Laadi üles pilt, mida näidatakse foorumi otsetee ikoonil.",
+                "logo_heading": "Logo",
+                "logo_text": "Laadi üles pilt, mida näidatakse foorumi pealkirja asemel.",
+                "logo_dark_mode_heading": "Tumeda režiimi logo",
+                "logo_dark_mode_text": "Vali alternatiivne logo, mida näidatakse, kui tume režiim on sisse lülitatud.",
                 "open_as_app_help": "Telefonid avavad foorumi avakuvalt omaette aknas, ilma brauseri tööriistaribata, ning näitavad laadimise ajal laadimisekraani: rakenduse ikooni laadimisekraani taustal – ühtemoodi nii iPhone'ides, iPadides kui ka Androidis. Selleks on vaja rakenduse ikooni.",
                 "open_as_app_label": "Ava kui rakendus avalehelt",
                 "sections": {
@@ -198,8 +187,19 @@
                         "label": "Logod ja ikoonid"
                     }
                 },
+                "show_theme_selector_help": "Luba kasutajatel saidi päises värviskeeme valida.",
+                "show_theme_selector_label": "Näita teema valijat",
                 "splash_screen_background_help": "Täidab ekraani rakenduse ikooni ümber – ühtemoodi nii iPhone-ides, iPadides kui ka Androidis. Jäta see tühjaks, kui soovid kasutada rakenduse ikooni taga olevat värvi.",
-                "splash_screen_background_label": "Laadimisekraani taust"
+                "splash_screen_background_label": "Laadimisekraani taust",
+                "title": "Välimus",
+                "color_scheme_label": "Värviskeem (vaikeväärtus)",
+                "color_schemes": {
+                    "auto_mode_label": "Kasutaja süsteem või seadistatud eelistus",
+                    "dark_hc_mode_label": "=> core.ref.dark_hc_mode_label",
+                    "dark_mode_label": "=> core.ref.dark_mode_label",
+                    "light_hc_mode_label": "=> core.ref.light_hc_mode_label",
+                    "light_mode_label": "=> core.ref.light_mode_label"
+                }
             },
             "basics": {
                 "all_discussions_label": "=> core.ref.all_discussions",
@@ -217,34 +217,11 @@
                 "avatar_driver_text": "Vali draiver, mida kasutatakse kasutajate puhul, kui kasutaja poolt valitud avatar pole saadaval. Vaikimisi avatari ei näidata, kui kasutaja pole ise seda üles laadinud.",
                 "forum_description_heading": "Foorumi kirjeldus",
                 "forum_description_text": "Sisesta lühike lause või kaks, mis kirjeldab sinu foorumit. See läheb meta sildi sisse ja seda kasutatakse otsingumootorite poolt.",
+                "forum_short_name_heading": "Lühinimi",
+                "forum_short_name_text": "Kuni 16 tähemärki; kasutatakse seal, kuhu foorumi pealkiri ära ei mahu – telefoni avakuval foorumi ikooni all ja siis, kui keegi lisab foorumi oma brauseris otsingumootoriks. Kui seda pole määratud, kasutatakse foorumi pealkirja, mis lõigatakse liigse pikkuse korral täissõna pealt lühemaks.",
                 "forum_title_heading": "Foorumi pealkiri",
                 "home_page_heading": "Koduleht",
                 "home_page_text": "Vali leht, mida näidatakse foorumi külastajatele avalehena.",
-                "show_language_selector_label": "Näita keelevalikut",
-                "slug_driver_options": {
-                    "discussions": {
-                        "default": "ID koos nimeviitega",
-                        "utf8": "ID koos UTF-8 nimeviitega"
-                    },
-                    "users": {
-                        "default": "Kasutajanimi",
-                        "id": "ID",
-                        "id_with_display_name": "ID näidatava nimega"
-                    }
-                },
-                "slug_driver_heading": "Slug draiver: {model}",
-                "slug_driver_text": "Vali draiver, mida kasutatakse selle mudeli sluggimiseks.",
-                "title": "Põhiseaded",
-                "welcome_banner_heading": "Tervitusloosung",
-                "welcome_banner_text": "Sisesta tekst, mida kuvatakse 'Kõikide teemade' lehe päises. Kasuta seda oma foorumi külaliste tervitamiseks.",
-                "abandoned_extensions_heading": "Hüljatud lisaprogrammid",
-                "abandoned_extensions_text": "Flarumi kogukond haldab nimekirja <a>hüljatud lisaprogrammidest</a>. Kui sinu saidil olev lisaprogramm esineb selles nimekirjas, siis antakse sellest adminiliideses märku.",
-                "abandoned_extensions_sync_button": "Kontrolli kohe",
-                "abandoned_extensions_sync_success": "Hüljatud lisaprogrammide nimekirja on uuendatud. Leiti {count} lisaprogramm(i).",
-                "abandoned_extensions_sync_error": "Hüljatud lisaprogrammide nimekirja tõmbamine ebaõnnestus. Proovi hiljem uuesti.",
-                "abandoned_extensions_notify_admins_label": "Saada adminidele kiri, kui nädalase kontrolli käigus leitakse uus hüljetud lisaprogramm",
-                "forum_short_name_heading": "Lühinimi",
-                "forum_short_name_text": "Kuni 16 tähemärki; kasutatakse seal, kuhu foorumi pealkiri ära ei mahu – telefoni avakuval foorumi ikooni all ja siis, kui keegi lisab foorumi oma brauseris otsingumootoriks. Kui seda pole määratud, kasutatakse foorumi pealkirja, mis lõigatakse liigse pikkuse korral täissõna pealt lühemaks.",
                 "sections": {
                     "extensions": {
                         "description": "Hoia silm peal lisaprogrammidel, mida nende autorid enam ei hoolda.",
@@ -271,8 +248,31 @@
                         "label": "Lingid"
                     }
                 },
+                "show_language_selector_label": "Näita keelevalikut",
                 "show_post_source_label": "Näita, kudias postitus loodi",
-                "show_post_source_text": "Lisab API või ühendatud rakenduse kaudu tehtud postituste autori nime kõrvale väikese märke „kaudu …“ ning lubab postituste otsingus allikafiltri kasutamise."
+                "show_post_source_text": "Lisab API või ühendatud rakenduse kaudu tehtud postituste autori nime kõrvale väikese märke „kaudu …“ ning lubab postituste otsingus allikafiltri kasutamise.",
+                "slug_driver_options": {
+                    "discussions": {
+                        "default": "ID koos nimeviitega",
+                        "utf8": "ID koos UTF-8 nimeviitega"
+                    },
+                    "users": {
+                        "default": "Kasutajanimi",
+                        "id": "ID",
+                        "id_with_display_name": "ID näidatava nimega"
+                    }
+                },
+                "slug_driver_heading": "Slug draiver: {model}",
+                "slug_driver_text": "Vali draiver, mida kasutatakse selle mudeli sluggimiseks.",
+                "title": "Põhiseaded",
+                "welcome_banner_heading": "Tervitusloosung",
+                "welcome_banner_text": "Sisesta tekst, mida kuvatakse 'Kõikide teemade' lehe päises. Kasuta seda oma foorumi külaliste tervitamiseks.",
+                "abandoned_extensions_heading": "Hüljatud lisaprogrammid",
+                "abandoned_extensions_text": "Flarumi kogukond haldab nimekirja <a>hüljatud lisaprogrammidest</a>. Kui sinu saidil olev lisaprogramm esineb selles nimekirjas, siis antakse sellest adminiliideses märku.",
+                "abandoned_extensions_sync_button": "Kontrolli kohe",
+                "abandoned_extensions_sync_success": "Hüljatud lisaprogrammide nimekirja on uuendatud. Leiti {count} lisaprogramm(i).",
+                "abandoned_extensions_sync_error": "Hüljatud lisaprogrammide nimekirja tõmbamine ebaõnnestus. Proovi hiljem uuesti.",
+                "abandoned_extensions_notify_admins_label": "Saada adminidele kiri, kui nädalase kontrolli käigus leitakse uus hüljetud lisaprogramm"
             },
             "create_user": {
                 "email_placeholder": "E-post",
@@ -387,6 +387,11 @@
                 "detail": "Kui <code>silumisrežiim</code> on aktiivne, siis Flarum taasloob <code>Javascripti</code> ja <code>CSS</code> failid igal päringul ning võib potensiaalselt lekkida muud tundlikku informatsiooni - nagu näiteks salastatud andmed andmebaasis, keskkonnamuutujad jne.\n\nRangelt soovituslik on toodangukeskkonnas <code>silumisrežiim</code> välja lülitada <code>config.php</code> konfiguratsioonifailist. Lisainformatsiooni leiab <link>Flarumi dokumentatsioonist</link>.\n",
                 "label": "Silumisrežiim on aktiivne"
             },
+            "streaming-warning": {
+                "check_again_button": "Kontrolli uuesti",
+                "detail": "See server hoiab tagasi vastuseid, mis peaksid brauserisse jõudma jooksvalt nende loomise ajal, ja saadab need välja alles siis, kui kogu vastus on valmis. Tegevuste edenemine (näiteks vahemälu tühjendamine) ja jooksvalt ilmuvad vastused kuvatakse seetõttu alles kõige lõpus. Lülita sellel saidil puhverdamine välja kõikjal, kus see on sisse lülitatud: PHP seadetes output_buffering või zlib.output_compression, Apache'is mod_deflate (või kasuta flushpackets=on valikut, kui PHP-FPM töötab mod_proxy_fcgi taga), nginxis fastcgi_buffering või proxy_buffering ning saidi ees olevas puhverserveris või CDN-is.",
+                "label": "Tagasi hoitud vastused"
+            },
             "edit_css": {
                 "customize_text": "Kohanda oma foorumi välimust enda Less/CSS koodi abil, mida kasutatakse lisaks Flarumi <a>vaikimisi stiilidele</a>.",
                 "submit_button": "=> core.ref.save_changes",
@@ -403,15 +408,15 @@
                 "delete_confirmation": "Oled sa kindel, et tahad selle grupi kustutada? Grupi liikmeid ei kustutata.",
                 "hide_label": "Peida foorumis",
                 "icon_label": "=> core.ref.icon",
+                "icon_image_label": "=> core.ref.icon_image",
+                "icon_image_animated_webp_text": "=> core.ref.icon_image_animated_webp_text",
+                "icon_image_text": "=> core.ref.icon_image_text",
                 "icon_text": "=> core.ref.icon_text",
                 "name_label": "Nimi",
                 "plural_placeholder": "Mitmus",
                 "singular_placeholder": "Ainsus",
                 "submit_button": "=> core.ref.save_changes",
-                "title": "Loo uus grupp",
-                "icon_image_label": "=> core.ref.icon_image",
-                "icon_image_animated_webp_text": "=> core.ref.icon_image_animated_webp_text",
-                "icon_image_text": "=> core.ref.icon_image_text"
+                "title": "Loo uus grupp"
             },
             "edit_header": {
                 "customize_text": "=> core.ref.custom_header_text",
@@ -420,6 +425,8 @@
             },
             "email": {
                 "addresses_heading": "Aadressid",
+                "bounce_handling_heading": "Tagasipõrkamiste haldamine",
+                "bounce_handling_text": "Kui sinu meiliteenuse pakkuja teatab, et e-posti aadress põrkas püsivalt tagasi (kiri ei jõudnud kohale) või kiri märgiti rämpspostiks, saab Flarum vastava kasutaja märgistada ja soovi korral lõpetada talle kirjade saatmise, kaitstes seeläbi sinu saatja mainet.",
                 "description": "Määra foorumi meilisaatmise seaded.",
                 "driver_heading": "Vali draiver",
                 "driver_label": "Draiver",
@@ -439,6 +446,8 @@
                 "mail_mailgun_domain_label": "Domeen",
                 "mail_mailgun_region_label": "Regioon",
                 "mail_mailgun_secret_label": "Salavõti",
+                "mail_mailgun_webhook_signing_key_label": "Webhooki allkirjastamise võti",
+                "mail_mailgun_webhook_signing_key_help": "Mailguni HTTP webhooki allkirjastamisvõti, mida kasutatakse sissetulevate tagasipõrke- ja kaebusteadete kinnitamiseks. Selle leiab Mailguni juhtpaneelilt jaotisest Settings → Webhooks. Kohustuslik kohaletoimetamata kirjade halduseks.",
                 "mail_password_label": "=> core.ref.password",
                 "mail_port_label": "Port",
                 "mail_postmark_message_stream_label": "Sõnumi voog",
@@ -447,21 +456,10 @@
                 "mail_smtp_verify_peer_help": "Kontrolli serveri SSL-sertifikaati TLS- või SSL-krüptimise kasutamisel. Lülita see välja ainult siis, kui sinu meiliserver kasutab iseallkirjastatud sertifikaati.",
                 "mail_username_label": "=> core.ref.username",
                 "mailgun_heading": "Mailgun seaded",
+                "mailgun_description": "Saada e-kirju Mailguni HTTP API kaudu. Sisesta oma Mailguni konto domeen ja salavõti ning vali oma domeenile vastav piirkond.",
                 "postmark_heading": "Poastmarki seaded",
                 "postmark_description": "Saada e-kirjad Postmarki HTTP API kaudu. Soovi korral võid määrata nitte-vaikimisi sõnumite voogu.",
                 "not_sending_message": "Hetkel Flarum e-posti ei saada. See võib olla tingitud valitud draiverist või selle valedest seadetest.",
-                "send_test_mail_button": "Saada",
-                "send_test_mail_heading": "Saada proovimeil",
-                "send_test_mail_success": "Proovimeili saatmine õnnestus!",
-                "send_test_mail_text": "Saada proovikiri aadressile {email}.",
-                "smtp_heading": "SMTP seaded",
-                "smtp_description": "Seadista SMTP ühendus. Tavapärased seadistused: port 587 TSL-iga või port 465 SSL-iga.",
-                "title": "=> core.ref.email",
-                "bounce_handling_heading": "Tagasipõrkamiste haldamine",
-                "bounce_handling_text": "Kui sinu meiliteenuse pakkuja teatab, et e-posti aadress põrkas püsivalt tagasi (kiri ei jõudnud kohale) või kiri märgiti rämpspostiks, saab Flarum vastava kasutaja märgistada ja soovi korral lõpetada talle kirjade saatmise, kaitstes seeläbi sinu saatja mainet.",
-                "mail_mailgun_webhook_signing_key_label": "Webhooki allkirjastamise võti",
-                "mail_mailgun_webhook_signing_key_help": "Mailguni HTTP webhooki allkirjastamisvõti, mida kasutatakse sissetulevate tagasipõrke- ja kaebusteadete kinnitamiseks. Selle leiab Mailguni juhtpaneelilt jaotisest Settings → Webhooks. Kohustuslik kohaletoimetamata kirjade halduseks.",
-                "mailgun_description": "Saada e-kirju Mailguni HTTP API kaudu. Sisesta oma Mailguni konto domeen ja salavõti ning vali oma domeenile vastav piirkond.",
                 "sections": {
                     "sending": {
                         "description": "Kellelt sinu foorumi e-kirjad tulevad ja kuidas need saadetakse.",
@@ -472,14 +470,35 @@
                 "register_webhook_success": "Webhook on registreeritud sinu e-posti teenusepakkujaga.",
                 "unregister_webhook_button": "Eemalda teenusepakkujalt webhook",
                 "unregister_webhook_success": "E-posti teenusepakkujalt on eemaldatud webhook.",
+                "send_test_mail_button": "Saada",
+                "send_test_mail_heading": "Saada proovimeil",
+                "send_test_mail_success": "Proovimeili saatmine õnnestus!",
+                "send_test_mail_text": "Saada proovikiri aadressile {email}.",
+                "smtp_heading": "SMTP seaded",
+                "smtp_description": "Seadista SMTP ühendus. Tavapärased seadistused: port 587 TSL-iga või port 465 SSL-iga.",
                 "suppress_bounced_label": "Lõpeta tagasipõrkunud aadressidele kirjade saatmine",
                 "suppress_bounced_help": "Kui see on sisse lülitatud, jäetakse teavituskirjade saatmisel vahele kasutajad, kelle e-posti aadress on tagasi põrganud või kes on esitanud rämpspostikaebuse, kuni nad oma aadressi uuendavad ja kinnitavad.",
+                "title": "=> core.ref.email",
                 "webhook_password_label": "Webhooki parool",
                 "webhook_url_label": "Webhooki URL",
                 "webhook_url_help": "Lisa see URL oma meiliteenuse pakkuja juhtpaneelil webhookina ning lülita sisse tagasipõrgete ja rämpspostikaebuste sündmused.",
                 "webhook_url_provision_help": "Registreeri webhook teenusepakkuja juures lisab selle URL-i sinu meiliteenuse pakkuja juurde automaatselt.",
                 "webhook_username_label": "Webhooki kasutajanimi",
                 "webhook_username_help": "Vali kooloniteta kasutajanimi ja tugev parool. Neid nõuavad draiverid, mis autentivad webhooke kasutajanime ja parooliga, ning foorumid, mis on kaitstud HTTP põhiautentimisega. Sisselogimisandmed lisatakse webhooki URL-i. Pärast nende muutmist registreeri webhook uuesti või uuenda selle URL-i oma teenusepakkuja juhtpaneelil."
+            },
+            "email_bounces": {
+                "title": "E-posti tagasi põrkamised",
+                "about": "Sinu meiliteenuse pakkuja teatatud tagasipõrgete ja rämpspostikaebuste sündmused, loendatuna iga perioodi kohta. Sisaldab ka nende kasutajate sündmusi, kes on vahepeal oma aadressi parandanud.",
+                "refresh": "Värskenda",
+                "load_error": "Tagasipõrkamise statistika laadimine ebaõnnestus. Proovi hiljem uuesti.",
+                "period_hour": "Viimane tund",
+                "period_week": "Viimane nädal",
+                "period_month": "Eelmine kuu",
+                "period_total": "Kogu aeg",
+                "affected": "{count, plural, =0 {Ükski aadress pole praegu mõjutatud} one {# aasdress on praegu mõjutatud} other {# aadressi on praegu mõjutatud}}",
+                "recovered": "{count, plural, =0 {midagi ei taastatud} one {# taastati} other {# taastati}}",
+                "not_configured": "Kohaletoimetamata kirjade haldus pole täielikult seadistatud, mistõttu tagasipõrketeateid vastu ei võeta. <a>Kontrolli oma e-posti seadeid.</a>",
+                "view_affected": "Vaata mõjutatud kasutajaid"
             },
             "extension": {
                 "abandoned_no_replacement": "Selle lisaprogrammi autor ei arendata seda enam ning seega ei pruugi see uuendusi saada.",
@@ -491,6 +510,7 @@
                 "disabled": "Keelatud",
                 "enable_to_see": "Luba laiendusel näha ja muuta seadeid.",
                 "enabled": "Lubatud",
+                "general_tab": "Üldine",
                 "info_links": {
                     "discuss": "Aruta",
                     "documentation": "Dokumentatsioon",
@@ -501,6 +521,7 @@
                 },
                 "no_permissions": "Sellel laiendusel pole õiguseid.",
                 "no_settings": "Sellel laiendusel pole seadeid.",
+                "no_settings_or_permissions": "Sellel lisaprogrammil pole seadeid või õiguseid.",
                 "open_modal": "Ava seaded",
                 "permissions_title": "Õigused",
                 "purge_button": "Eemalda",
@@ -519,8 +540,6 @@
                     "title_extension": "Nulli {extensionTitle} seaded"
                 },
                 "safe_mode_warning": "Turvaline režiim on praegu sisse lülitatud. Lisaprogramme ei käivitata ja seetõttu pole nende seaded saadaval.",
-                "general_tab": "Üldine",
-                "no_settings_or_permissions": "Sellel lisaprogrammil pole seadeid või õiguseid.",
                 "unsaved_changes": "Salvestamata muudatused"
             },
             "header": {
@@ -591,6 +610,7 @@
                 "participate_heading": "Osalemine",
                 "post_without_throttle_label": "Ilma vahepausita vastamine",
                 "read_heading": "Vaatamine",
+                "remove_scope_button": "=> core.ref.remove",
                 "remove_scope_label": "Eemalda ulatus {scope}",
                 "remove_scope_confirmation": "Oled sa kindel, et soovid eemaldada ulatust {scope}?",
                 "rename_discussions_label": "Vestluste ümbernimetamine",
@@ -602,8 +622,7 @@
                 "view_forum_label": "Vestluste ja kasutajate vaatamine",
                 "view_hidden_groups_label": "Peidetud gruppide vaatamine",
                 "view_last_seen_at_label": "Kasutaja viimati lehel olemise vaatamine",
-                "view_post_ips_label": "Postituse IP-aadressi näitamine",
-                "remove_scope_button": "=> core.ref.remove"
+                "view_post_ips_label": "Postituse IP-aadressi näitamine"
             },
             "permissions_controls": {
                 "allow_indefinitely_button": "Määramata ajaks",
@@ -628,13 +647,14 @@
             },
             "upload_image": {
                 "remove_button": "=> core.ref.remove",
-                "upload_button": "Vali pilt...",
                 "set_by_extension_text": "Selle määras lisaprogramm {extension} ja seega ei saa seda siin muuta.",
-                "set_in_code_text": "See on määratud foorumi koodis ja seda ei saa siin muuta."
+                "set_in_code_text": "See on määratud foorumi koodis ja seda ei saa siin muuta.",
+                "upload_button": "Vali pilt..."
             },
             "users": {
                 "create_user_button": "Uus kasutaja",
                 "description": "Foorumi kõikide kasutajate loend.",
+                "filters_label": "Filtreeri:",
                 "grid": {
                     "columns": {
                         "display_name": {
@@ -644,6 +664,10 @@
                             "title": "=> core.ref.email",
                             "visibility_hide": "Peida meiliaadress",
                             "visibility_show": "Näita meiliaadressi"
+                        },
+                        "email_bounced": {
+                            "title": "E-posti saatmine",
+                            "bounced": "Saatmine ebaõnnestus"
                         },
                         "group_badges": {
                             "no_badges": "Pole",
@@ -665,37 +689,13 @@
                         "username": {
                             "profile_link_tooltip": "Vaata kasutaja {username} profiili",
                             "title": "=> core.ref.username"
-                        },
-                        "email_bounced": {
-                            "title": "E-posti saatmine",
-                            "bounced": "Saatmine ebaõnnestus"
                         }
                     },
                     "invalid_column_content": "Vigane"
                 },
                 "search_placeholder": "Otsi kasutajaid",
                 "title": "=> core.ref.users",
-                "total_users": "Kasutajaid kokku: {count}",
-                "filters_label": "Filtreeri:"
-            },
-            "streaming-warning": {
-                "check_again_button": "Kontrolli uuesti",
-                "detail": "See server hoiab tagasi vastuseid, mis peaksid brauserisse jõudma jooksvalt nende loomise ajal, ja saadab need välja alles siis, kui kogu vastus on valmis. Tegevuste edenemine (näiteks vahemälu tühjendamine) ja jooksvalt ilmuvad vastused kuvatakse seetõttu alles kõige lõpus. Lülita sellel saidil puhverdamine välja kõikjal, kus see on sisse lülitatud: PHP seadetes output_buffering või zlib.output_compression, Apache'is mod_deflate (või kasuta flushpackets=on valikut, kui PHP-FPM töötab mod_proxy_fcgi taga), nginxis fastcgi_buffering või proxy_buffering ning saidi ees olevas puhverserveris või CDN-is.",
-                "label": "Tagasi hoitud vastused"
-            },
-            "email_bounces": {
-                "title": "E-posti tagasi põrkamised",
-                "about": "Sinu meiliteenuse pakkuja teatatud tagasipõrgete ja rämpspostikaebuste sündmused, loendatuna iga perioodi kohta. Sisaldab ka nende kasutajate sündmusi, kes on vahepeal oma aadressi parandanud.",
-                "refresh": "Värskenda",
-                "load_error": "Tagasipõrkamise statistika laadimine ebaõnnestus. Proovi hiljem uuesti.",
-                "period_hour": "Viimane tund",
-                "period_week": "Viimane nädal",
-                "period_month": "Eelmine kuu",
-                "period_total": "Kogu aeg",
-                "affected": "{count, plural, =0 {Ükski aadress pole praegu mõjutatud} one {# aasdress on praegu mõjutatud} other {# aadressi on praegu mõjutatud}}",
-                "recovered": "{count, plural, =0 {midagi ei taastatud} one {# taastati} other {# taastati}}",
-                "not_configured": "Kohaletoimetamata kirjade haldus pole täielikult seadistatud, mistõttu tagasipõrketeateid vastu ei võeta. <a>Kontrolli oma e-posti seadeid.</a>",
-                "view_affected": "Vaata mõjutatud kasutajaid"
+                "total_users": "Kasutajaid kokku: {count}"
             }
         },
         "forum": {
@@ -714,12 +714,12 @@
             },
             "composer": {
                 "close_tooltip": "Sulge",
+                "discard_button": "Loobu",
                 "exit_full_screen_tooltip": "Välju täisekraanilt",
                 "full_screen_tooltip": "Täisekraanile",
+                "keep_writing_button": "Jätka kirjutamist",
                 "minimize_tooltip": "Minimeeri",
                 "preview_tooltip": "Eelvaade",
-                "discard_button": "Loobu",
-                "keep_writing_button": "Jätka kirjutamist",
                 "restore_tooltip": "Taasta"
             },
             "composer_discussion": {
@@ -790,16 +790,16 @@
             "index": {
                 "all_discussions_link": "=> core.ref.all_discussions",
                 "cannot_start_discussion_button": "Ei saa uut teemat alustada",
+                "mark_all_as_read_button": "=> core.ref.mark_all_as_read",
                 "mark_all_as_read_confirmation": "Oled sa kindel, et soovid kõik vestlused loetuks märkida?",
                 "mark_all_as_read_tooltip": "=> core.ref.mark_all_as_read",
+                "mark_filtered_as_read_button": "Märgi loetuks",
+                "mark_filtered_as_read_confirmation": "Oled sa kindel, et soovid oma praegusele filtrile vastavad postitused loetuks märkida?",
                 "meta_title_text": "=> core.ref.all_discussions",
                 "refresh_tooltip": "=> core.ref.refresh",
                 "start_discussion_button": "=> core.ref.start_a_discussion",
                 "skip_to_main_content": "Otse põhisisu juurde",
-                "toggle_sidenav_dropdown_accessible_label": "Näita navigeerimise menüüd",
-                "mark_all_as_read_button": "=> core.ref.mark_all_as_read",
-                "mark_filtered_as_read_button": "Märgi loetuks",
-                "mark_filtered_as_read_confirmation": "Oled sa kindel, et soovid oma praegusele filtrile vastavad postitused loetuks märkida?"
+                "toggle_sidenav_dropdown_accessible_label": "Näita navigeerimise menüüd"
             },
             "index_sort": {
                 "az_button": "=> core.ref.title_az",
@@ -823,6 +823,7 @@
                 "username_or_email_placeholder": "=> core.ref.username_or_email_placeholder"
             },
             "notifications": {
+                "delete_all_button": "Kustuta kõik",
                 "delete_all_confirm": "Oled sa kindel, et soovid kustutada kõik teavitused? Seda ei saa tagasi võtta",
                 "delete_all_tooltip": "Kustuta kõik teated",
                 "discussion_renamed_text": "{username} muutis pealkirja",
@@ -831,8 +832,7 @@
                 "mark_as_read_tooltip": "Märgi loetuks",
                 "title": "=> core.ref.notifications",
                 "toggle_dropdown_accessible_label": "Näita teateid",
-                "tooltip": "=> core.ref.notifications",
-                "delete_all_button": "Kustuta kõik"
+                "tooltip": "=> core.ref.notifications"
             },
             "post": {
                 "edited_text": "Muudetud",
@@ -977,6 +977,10 @@
                 "edit_button": "=> core.ref.edit",
                 "toggle_dropdown_accessible_label": "Näita kasutaja juhtpaneeli"
             },
+            "user_email_bounced": {
+                "alert_message": "Aadressile {email} saadetud e-kiri põrkas tagasi või märgiti rämpspostiks. Palun kontrolli oma e-posti aadressi või võta ühendust administraatoriga.",
+                "update_button": "Uuenda e-posti"
+            },
             "user_email_confirmation": {
                 "alert_message": "=> core.ref.confirmation_email_sent",
                 "resend_button": "Saada kinnitusmeil uuesti",
@@ -984,10 +988,6 @@
             },
             "welcome_hero": {
                 "hide": "Peida tervitussõnum"
-            },
-            "user_email_bounced": {
-                "alert_message": "Aadressile {email} saadetud e-kiri põrkas tagasi või märgiti rämpspostiks. Palun kontrolli oma e-posti aadressi või võta ühendust administraatoriga.",
-                "update_button": "Uuenda e-posti"
             }
         },
         "lib": {
@@ -1003,6 +1003,10 @@
             "badge": {
                 "hidden_tooltip": "Peidetud"
             },
+            "confirm_modal": {
+                "cancel_button": "Loobu",
+                "confirm_button": "Kinnita"
+            },
             "dropdown": {
                 "toggle_dropdown_accessible_label": "Näita menüüd"
             },
@@ -1010,6 +1014,7 @@
                 "label": "{label}:"
             },
             "edit_user": {
+                "clear_email_bounce_label": "Eemalda e-posti tagasipõrke või rämpspostikaebuse märge",
                 "activate_button": "Aktiveeri kasutaja",
                 "email_heading": "=> core.ref.email",
                 "email_label": "=> core.ref.email",
@@ -1021,8 +1026,7 @@
                 "title": "=> core.ref.edit_user",
                 "username_heading": "=> core.ref.username",
                 "username_label": "=> core.ref.username",
-                "nothing_available": "Sul pole õigust seda kasutajat muuta.",
-                "clear_email_bounce_label": "Eemalda e-posti tagasipõrke või rämpspostikaebuse märge"
+                "nothing_available": "Sul pole õigust seda kasutajat muuta."
             },
             "error": {
                 "circular_dependencies_message": "Tuvastati probleemsed sõltuvused: {extensions}. Katkestamine. Palun lülita üks lisaprogrammidest välja ja proovi siis uuesti.",
@@ -1074,6 +1078,9 @@
                     }
                 },
                 "users": {
+                    "bounced": {
+                        "key": "põrkas tagasi"
+                    },
                     "email": {
                         "key": "e-post",
                         "hint": "example@machine.local"
@@ -1081,14 +1088,42 @@
                     "group": {
                         "key": "grupp",
                         "hint": "grupi nimi ainsuses või mitmuses"
-                    },
-                    "bounced": {
-                        "key": "põrkas tagasi"
                     }
                 }
             },
             "group_selector": {
                 "placeholder": "Vali grupp"
+            },
+            "icon_image_input": {
+                "remove_button": "Eemalda",
+                "replace_button": "Asenda pilt",
+                "upload_button": "Laadi pilt üles"
+            },
+            "icon_picker": {
+                "count_text": "{count, plural, one {# ikoon} other {# ikooni}}",
+                "families": {
+                    "brands": "Brändid",
+                    "classic": "Klassikaline",
+                    "duotone": "Kahetooniline",
+                    "sharp": "Terav",
+                    "sharp_duotone": "Terav kahetooniline"
+                },
+                "family_label": "Ikoonide perekond",
+                "forced_style_text": "Kõiki selle foorumi ikoone kuvatakse lehel Täpsemad valikud määratud stiilis, seega siin valitud stiil ei rakendu seni, kuni see säte on sisse lülitatud.",
+                "label": "Vali ikoon",
+                "more_text": "Näidatakse {shown} / {count}. Valiku kitsendamiseks kasuta otsingut.",
+                "no_results_text": "Ükski ikoon ei kattu.",
+                "open_button": "Vali ikoon",
+                "remove_button": "Eemalda ikoon",
+                "search_placeholder": "Otsi ikoone või kirjuta klass",
+                "unreadable_text": "Ikoone ei saa siin loetleda, kuna selle foorumi stiilifaile pakutakse teiselt veebisaidilt, mis seda ei luba. Sisesta selle asemel ikooni klass, näiteks {example}.",
+                "use_button": "Kasuta {value}",
+                "weights": {
+                    "light": "Hele",
+                    "regular": "Tavaline",
+                    "solid": "Täidetud",
+                    "thin": "Peenike joon"
+                }
             },
             "input": {
                 "clear_button": "Tühjenda lahter"
@@ -1186,41 +1221,6 @@
                 "humanTimeLong": "ll",
                 "scrubber": "MMMM YYYY",
                 "userListJoinDate": "LLL"
-            },
-            "confirm_modal": {
-                "cancel_button": "Loobu",
-                "confirm_button": "Kinnita"
-            },
-            "icon_image_input": {
-                "remove_button": "Eemalda",
-                "replace_button": "Asenda pilt",
-                "upload_button": "Laadi pilt üles"
-            },
-            "icon_picker": {
-                "count_text": "{count, plural, one {# ikoon} other {# ikooni}}",
-                "families": {
-                    "brands": "Brändid",
-                    "classic": "Klassikaline",
-                    "duotone": "Kahetooniline",
-                    "sharp": "Terav",
-                    "sharp_duotone": "Terav kahetooniline"
-                },
-                "family_label": "Ikoonide perekond",
-                "forced_style_text": "Kõiki selle foorumi ikoone kuvatakse lehel Täpsemad valikud määratud stiilis, seega siin valitud stiil ei rakendu seni, kuni see säte on sisse lülitatud.",
-                "label": "Vali ikoon",
-                "more_text": "Näidatakse {shown} / {count}. Valiku kitsendamiseks kasuta otsingut.",
-                "no_results_text": "Ükski ikoon ei kattu.",
-                "open_button": "Vali ikoon",
-                "remove_button": "Eemalda ikoon",
-                "search_placeholder": "Otsi ikoone või kirjuta klass",
-                "unreadable_text": "Ikoone ei saa siin loetleda, kuna selle foorumi stiilifaile pakutakse teiselt veebisaidilt, mis seda ei luba. Sisesta selle asemel ikooni klass, näiteks {example}.",
-                "use_button": "Kasuta {value}",
-                "weights": {
-                    "light": "Hele",
-                    "regular": "Tavaline",
-                    "solid": "Täidetud",
-                    "thin": "Peenike joon"
-                }
             }
         },
         "views": {
@@ -1263,9 +1263,6 @@
                 "method_not_allowed": "See lehekülg ei toeta seda nõutud meetodit.",
                 "not_authenticated": "Sul pole selle lehe ligipääsuõigust. Proovi peale sisselogimist uuesti.",
                 "not_found": "Nõutud lehte ei leitud.",
-                "not_found_return_link": "Mine tagasi lehele {forum}",
-                "permission_denied": "Sul pole sellele lehele ligipääsuõigust.",
-                "unknown": "Lehel laadimisel tekkis viga.",
                 "not_found_actions_label": "Millega jätkata",
                 "not_found_description": "Seda lehekülge ei leitud. Võimalik, et seda on liigutatud või sa pead selle nägemiseks sisse logima. Siin on mõned viisid tagasi sisse saamiseks.",
                 "not_found_discussions_link": "Sirvi kõiki vestlusi",
@@ -1273,7 +1270,10 @@
                 "not_found_search_button": "Otsi",
                 "not_found_search_label": "Otsi foorumist",
                 "not_found_search_placeholder": "Otsi vestluseid",
-                "not_found_title": "Lehekülge ei leitud"
+                "not_found_title": "Lehekülge ei leitud",
+                "not_found_return_link": "Mine tagasi lehele {forum}",
+                "permission_denied": "Sul pole sellele lehele ligipääsuõigust.",
+                "unknown": "Lehel laadimisel tekkis viga."
             },
             "index": {
                 "all_discussions_heading": "=> core.ref.all_discussions",
@@ -1297,6 +1297,10 @@
                 "title": "=> core.ref.log_in",
                 "too_many_attempts_message": "=> core.ref.too_many_login_attempts_message"
             },
+            "offline": {
+                "text": "Foorumiga {forum} ei saa ühendust. Kontrolli oma ühendust: see lehekülg laadib ennast uuesti niipea, kui see taas töötab.",
+                "title": "Ühendust pole"
+            },
             "reset_password": {
                 "confirm_password_label": "Kinnita uus parool",
                 "new_password_label": "Uus parool",
@@ -1312,24 +1316,20 @@
                 "success_message": "Oled tühistanud \"{type}\" tüüpi e-posti teavitused foorumis {forumTitle}. Kui soovid neid hiljem uuesti saada, siis palun [uuenda oma seadeid]({settingsLink}).",
                 "invalid_message": "Teavituste tühistamise link on vigane või seda on juba kasutatud. Muudatusi oma e-posti teavitustest foorumis {forumTitle} näed [oma seadetest]({settingsLink})."
             },
-            "offline": {
-                "text": "Foorumiga {forum} ei saa ühendust. Kontrolli oma ühendust: see lehekülg laadib ennast uuesti niipea, kui see taas töötab.",
-                "title": "Ühendust pole"
-            },
             "unsubscribe_email_error": {
                 "title": "Vigane jälgimise lõpetamise link"
             }
         },
         "api": {
+            "app_icon_too_small_message": "Rakenduse ikoon peab olema vähemalt {size} pikslit lai või kõrge, et see oleks avaekraanil alati terava pildiga.",
+            "image_set_by_code_message": "See pilt on määratud foorumi koodis ja seega ei saa seda siin muuta.",
+            "image_set_by_theme_message": "See pilt on määratud lisaprogrammi {extension} poolt ning seega ei saa seda siit muuta.",
             "invalid_username_message": "KAsutajanimes võivad olla ainult tähed, numbrid ja sidekriipsud. Selles peab olema vähemalt üks täht.",
             "invalid_filter_type": {
                 "must_be_numeric_message": "Filter {filter} peab olema number.",
                 "must_not_be_array_message": "Filter {filter} ei tohi olla andmemassiiv.",
                 "must_not_be_multidimensional_array_message": "Filter {filter} ei tohi olla mitmemõõduline andmemassiiv."
-            },
-            "app_icon_too_small_message": "Rakenduse ikoon peab olema vähemalt {size} pikslit lai või kõrge, et see oleks avaekraanil alati terava pildiga.",
-            "image_set_by_code_message": "See pilt on määratud foorumi koodis ja seega ei saa seda siin muuta.",
-            "image_set_by_theme_message": "See pilt on määratud lisaprogrammi {extension} poolt ning seega ei saa seda siit muuta."
+            }
         },
         "email": {
             "greeting": "Tere {displayName},",
@@ -1344,12 +1344,12 @@
                 "footer": {
                     "main_text": "See e-kiri saadeti aadressile {email}, kuna oled tellinud foorumi {forumTitle}({forumUrl}) teavitused „{type}“.",
                     "main_text_plain": "See e-kiri saadeti aadressile {email}, kuna oled tellinud foorumi {forumTitle} teavitused „{type}“.",
+                    "main_text_generic": "See kiri saadeti aadressile {email} kuna sinu kontol foorumis [{forumTitle}]({forumUrl}) on sisse lülitatud teavitused e-postile.",
+                    "main_text_generic_plain": "See kiri saadeti aadressile {email} kuna sinu kontol foorumis {forumTitle} on sisse lülitatud teavitused e-postile.",
                     "unsubscribe_text": "Kui sa ei soovi seda tüüpi teavitusi saada, siis tühista need [siin]({unsubscribeLink}).",
                     "unsubscribe_text_plain": "Kui sa ei soovi seda tüüpi teavitusi saada, siis tühista need siin: {unsubscribeLink}",
                     "settings_text": "Halda oma teavituste seadeid [siin]({settingsLink}).",
-                    "settings_text_plain": "Halda oma teavituste seadeid siin: {settingsLink}",
-                    "main_text_generic": "See kiri saadeti aadressile {email} kuna sinu kontol foorumis [{forumTitle}]({forumUrl}) on sisse lülitatud teavitused e-postile.",
-                    "main_text_generic_plain": "See kiri saadeti aadressile {email} kuna sinu kontol foorumis {forumTitle} on sisse lülitatud teavitused e-postile."
+                    "settings_text_plain": "Halda oma teavituste seadeid siin: {settingsLink}"
                 }
             },
             "activate_account": {
@@ -1400,6 +1400,9 @@
             "generic_confirmation_message": "Oled sa kindel, et soovid jätkata? Seda toimingut ei saa tühistada.",
             "icon": "Ikoon",
             "icon_text": "Sisesta <a>FontAwesome</a> ikooni klassinimi <em>koos</em> eesliitega (nt. <code>fas fa-flag</code> või <code>fa-solid fa-flag</code>).",
+            "icon_image": "Ikooni pilt",
+            "icon_image_text": "Pilt, mida näidatakse ikooni asemel. Seal kus pilti ei saa kasutada näidatakse ikooni. Sobivad PNG, JPEG, GIF või BMP. Animeeritud piltidest näidatakse esimest kaardit.",
+            "icon_image_animated_webp_text": "Animeeritud WebP vajab Imagick pildi draiverit.",
             "invalid_login_message": "Sinu kasutaja andmed polnud korrektsed.",
             "light_hc_mode_label": "Hele kõrge kontrastiga režiim",
             "light_mode_label": "Hele režiim",
@@ -1443,10 +1446,7 @@
             "users": "Kasutajad",
             "view": "Vaata",
             "write_a_reply": "Kirjuta vastus...",
-            "you": "Sina",
-            "icon_image": "Ikooni pilt",
-            "icon_image_text": "Pilt, mida näidatakse ikooni asemel. Seal kus pilti ei saa kasutada näidatakse ikooni. Sobivad PNG, JPEG, GIF või BMP. Animeeritud piltidest näidatakse esimest kaardit.",
-            "icon_image_animated_webp_text": "Animeeritud WebP vajab Imagick pildi draiverit."
+            "you": "Sina"
         },
         "group": {
             "admin": "Administraator",

@@ -4,15 +4,15 @@
             "permissions": {
                 "mention_groups_label": ""
             },
-            "settings": {
-                "allow_username_format_label": "Eski eslatib o'tish formatini ruxsat etish",
-                "allow_username_format_text": "Foydalanuvchining hozirgi eslatib o'tish formati: @\"Display Name\"#ID.\nBu sozlama eski eslatib o'tish formatini islatishga ruxsat beradi (@Username). Ammo eski format saqlangandan keyin bari bir yangisiga o'zgaradi.\n"
-            },
             "sections": {
                 "format": {
                     "description": "",
                     "label": ""
                 }
+            },
+            "settings": {
+                "allow_username_format_label": "Eski eslatib o'tish formatini ruxsat etish",
+                "allow_username_format_text": "Foydalanuvchining hozirgi eslatib o'tish formati: @\"Display Name\"#ID.\nBu sozlama eski eslatib o'tish formatini islatishga ruxsat beradi (@Username). Ammo eski format saqlangandan keyin bari bir yangisiga o'zgaradi.\n"
             }
         },
         "forum": {
@@ -32,13 +32,13 @@
             },
             "post": {
                 "mentioned_by_more_text": "",
+                "mentioned_by_self_only_text": "",
                 "mentioned_by_self_text": "{users} bu postga javob berishdi.",
                 "mentioned_by_text": "{users} bu postga javob berishdi.",
                 "others_text": "=> core.ref.some_others",
                 "quote_button": "Iqtibos",
                 "reply_link": "=> core.ref.reply",
-                "you_text": "=> core.ref.you",
-                "mentioned_by_self_only_text": ""
+                "you_text": "=> core.ref.you"
             },
             "settings": {
                 "notify_post_mentioned_label": "Kimdir mening postlarimdan biriga javob berayapti",

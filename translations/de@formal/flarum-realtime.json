@@ -2,6 +2,10 @@
     "flarum-realtime": {
         "forum": {
             "discussion-removed": "Diese Diskussion wurde entfernt.",
+            "session-ended": {
+                "log-in": "=> core.ref.log_in",
+                "message": "Deine Sitzung ist abgelaufen, daher wird diese Seite nicht mehr aktualisiert. Melde dich erneut an, um fortzufahren."
+            },
             "push": {
                 "discussion-list-new-activity": "{count, plural, one {# aktualisierte Diskussion anzeigen} other {# aktualisierte Diskussionen anzeigen}}",
                 "discussion-list-new-activity-with-auto-release": "{count, plural, one {# Diskussion hat} other {# Diskussionen haben}} aktualisierte Aktivität und wird in {releaseTimeout} Sekunden veröffentlicht. Klicke hier, um sie jetzt anzuzeigen."
@@ -25,30 +29,12 @@
                         "label": "Anzeigen, wer gerade tippt"
                     }
                 }
-            },
-            "session-ended": {
-                "log-in": "=> core.ref.log_in",
-                "message": "Deine Sitzung ist abgelaufen, daher wird diese Seite nicht mehr aktualisiert. Melde dich erneut an, um fortzufahren."
             }
         },
         "admin": {
             "permission": {
                 "view-all-typing": "Anzeigen, wer gerade irgendwo im Forum tippt",
                 "view-who-types": "Sehen, wer gerade tippt"
-            },
-            "settings": {
-                "release-discussion-updates": "DiscussionList-Aktualisierungen",
-                "release-discussion-updates-help": "Wenn aktiviert, werden neue Diskussionen in dem unten definierten Intervall in die <code>DiscussionList</code> verschoben.",
-                "release-discussion-updates-interval": "Intervall für das automatische Pushen neuer Diskussionsaktivitäten",
-                "release-discussion-updates-interval-help": "In Sekunden. 0 bedeutet kein automatischer Push.",
-                "notification-toast-dismiss-after": "Anzeigedauer der Benachrichtigungs-Toasts",
-                "notification-toast-dismiss-after-help": "Wie lange (in Sekunden) eine Echtzeit-Benachrichtigung auf dem Bildschirm angezeigt wird, bevor sie automatisch ausgeblendet wird. Setze den Wert auf 0, um Benachrichtigungen zu deaktivieren.",
-                "typing-indicator": "Live-Eingabeanzeige",
-                "typing-indicator-help": "Wenn aktiviert, können Benutzer vorbehaltlich einer entsprechenden Berechtigung die Anzahl der anderen Benutzer anzeigen, die gerade in einer Diskussion tippen. Wenn deaktiviert, wird die Tippaktivität sowohl aus der Benutzeroberfläche als auch aus der Websocket-Nutzlast entfernt.",
-                "index-typing-indicator": "Eingabe-Punkte in der Diskussionsliste",
-                "index-typing-indicator-help": "Wenn aktiviert, erscheint in der Diskussionsliste ein Symbol für jede öffentlich sichtbare Diskussion, in der gerade jemand einen Beitrag eingibt. Es werden keine Namen angezeigt.",
-                "index-typing-indicator-restricted": "Eingabe-Punkte in der Diskussionsliste für eingeschränkte Tags",
-                "index-typing-indicator-restricted-help": "Zeige auch Eingabe-Punkte für Diskussionen in eingeschränkten Tags an – für Benutzer, die diese Tags sehen können. Erfordert die „Tags“-Erweiterung. Standardmäßig deaktiviert."
             },
             "sections": {
                 "discussion-list": {
@@ -63,6 +49,20 @@
                     "description": "Mitgliedern anzeigen, wenn gerade jemand anderes eine Antwort schreibt.",
                     "label": "Schreibanzeigen"
                 }
+            },
+            "settings": {
+                "release-discussion-updates": "DiscussionList-Aktualisierungen",
+                "release-discussion-updates-help": "Wenn aktiviert, werden neue Diskussionen in dem unten definierten Intervall in die <code>DiscussionList</code> verschoben.",
+                "release-discussion-updates-interval": "Intervall für das automatische Pushen neuer Diskussionsaktivitäten",
+                "release-discussion-updates-interval-help": "In Sekunden. 0 bedeutet kein automatischer Push.",
+                "notification-toast-dismiss-after": "Anzeigedauer der Benachrichtigungs-Toasts",
+                "notification-toast-dismiss-after-help": "Wie lange (in Sekunden) eine Echtzeit-Benachrichtigung auf dem Bildschirm angezeigt wird, bevor sie automatisch ausgeblendet wird. Setze den Wert auf 0, um Benachrichtigungen zu deaktivieren.",
+                "typing-indicator": "Live-Eingabeanzeige",
+                "typing-indicator-help": "Wenn aktiviert, können Benutzer vorbehaltlich einer entsprechenden Berechtigung die Anzahl der anderen Benutzer anzeigen, die gerade in einer Diskussion tippen. Wenn deaktiviert, wird die Tippaktivität sowohl aus der Benutzeroberfläche als auch aus der Websocket-Nutzlast entfernt.",
+                "index-typing-indicator": "Eingabe-Punkte in der Diskussionsliste",
+                "index-typing-indicator-help": "Wenn aktiviert, erscheint in der Diskussionsliste ein Symbol für jede öffentlich sichtbare Diskussion, in der gerade jemand einen Beitrag eingibt. Es werden keine Namen angezeigt.",
+                "index-typing-indicator-restricted": "Eingabe-Punkte in der Diskussionsliste für eingeschränkte Tags",
+                "index-typing-indicator-restricted-help": "Zeige auch Eingabe-Punkte für Diskussionen in eingeschränkten Tags an – für Benutzer, die diese Tags sehen können. Erfordert die „Tags“-Erweiterung. Standardmäßig deaktiviert."
             }
         }
     }

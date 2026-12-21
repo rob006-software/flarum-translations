@@ -8,6 +8,8 @@
         "alpha": ":attribute 只能由字母组成。",
         "alpha_dash": ":attribute 只能由字母、数字、连字符和下划线组成。",
         "alpha_num": ":attribute 只能由字母和数字组成。",
+        "animated_webp": "",
+        "animation_resolution": "",
         "array": ":attribute 必须是数组。",
         "ascii": ":attribute 只能由单字节字母、数字和符号组成。",
         "before": ":attribute 必须早于 :date。",
@@ -41,6 +43,8 @@
         "exists": "所选的 :attribute 无效。",
         "extensions": ":attribute 文件扩展名必须是 :values 中的任一值。",
         "file": ":attribute 必须是文件。",
+        "file_too_large": ":attribute 过大。",
+        "file_upload_failed": ":attribute 上传失败。",
         "filled": ":attribute 不能为空。",
         "gt": {
             "array": ":attribute 必须多于 :value 项。",
@@ -154,10 +158,6 @@
             "name_plural": "复数名称",
             "tag_count_primary": "主标签数量",
             "tag_count_secondary": "次标签数量"
-        },
-        "animated_webp": "",
-        "animation_resolution": "",
-        "file_too_large": ":attribute 过大。",
-        "file_upload_failed": ":attribute 上传失败。"
+        }
     }
 }

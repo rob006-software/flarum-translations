@@ -65,6 +65,7 @@
                     "tag": "標籤 #{id}",
                     "user": "使用者 #{id}"
                 },
+                "unknownPostUser": "",
                 "genericResource": {
                     "comment": "貼文",
                     "post": "貼文"
@@ -80,9 +81,9 @@
                     "session": "工作階段",
                     "api_key": "API 金鑰",
                     "access_token": "存取權杖",
+                    "mcp": "",
                     "cli": "命令列",
-                    "unknown": "未知用戶端",
-                    "mcp": ""
+                    "unknown": "未知用戶端"
                 },
                 "controls": {
                     "title": "操作",
@@ -146,25 +147,25 @@
                     "avatar_removed": "已移除 {username} 的頭像",
                     "created": "建立帳號 {username}",
                     "deleted": "刪除使用者 {username}",
+                    "email_bounced": "",
+                    "email_bounced_unmatched": "",
                     "email_changed": "{username} 的電子郵件已由 {old_email} 變更為 {new_email}",
                     "email_change_requested": "{username} 已申請將電子郵件變更為 {new_email}",
+                    "email_complained": "",
+                    "email_complained_unmatched": "",
                     "groups_changed": "{username} 的群組已由 {old_groups} 變更為 {new_groups}",
                     "logged_in": "{username} 已登入",
                     "logged_in_with_provider": "{username} 已透過 {provider} 登入",
                     "logged_out": "{username} 已登出",
+                    "logged_out_everywhere": "",
+                    "login_failed": "",
+                    "login_failed_unmatched": "",
                     "password_changed": "{username} 已變更密碼",
                     "password_change_requested": "{username} 已申請變更密碼",
                     "password_reset_attempted": "{username} 已申請重設密碼",
                     "password_reset_attempted_unmatched": "收到 {email} 的密碼重設申請，但找不到對應帳號",
                     "provider_connected": "已將 {provider} 綁定至 {username} 的帳號",
                     "username_changed": "{username} 已由 {old_username} 變更為 {new_username}",
-                    "email_bounced": "",
-                    "email_bounced_unmatched": "",
-                    "email_complained": "",
-                    "email_complained_unmatched": "",
-                    "logged_out_everywhere": "",
-                    "login_failed": "",
-                    "login_failed_unmatched": "",
                     "bio_changed": "已變更 {username} 的個人簡介",
                     "impersonated": "以 {username} 身分登入",
                     "nickname_requested": "{username} 已申請新的暱稱 {new_nickname}",
@@ -174,7 +175,6 @@
                     "username_request_approved": "已核准使用者名稱變更：{old_username} → {new_username}",
                     "username_request_rejected": "已拒絕使用者名稱變更申請"
                 },
-                "unknownPostUser": "",
                 "fof_ban_ips": {
                     "banned": "已封鎖 IP 位址 {ip}",
                     "unbanned": "已解除封鎖 IP 位址 {ip}"

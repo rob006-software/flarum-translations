@@ -101,7 +101,6 @@
                     "min_length_label": "",
                     "min_length_help": ""
                 },
-                "title": "高级设置",
                 "sessions": {
                     "section_label": "",
                     "lifetime_label": "",
@@ -135,7 +134,8 @@
                         "label": "",
                         "help": ""
                     }
-                }
+                },
+                "title": "高级设置"
             },
             "appearance": {
                 "allow_user_color_scheme_label": "允许用户切换显示模式",
@@ -158,23 +158,6 @@
                 "email_logo_heading": "",
                 "email_logo_text": "",
                 "enter_hex_message": "请输入十六进制颜色代码。",
-                "favicon_heading": "站点图标",
-                "favicon_text": "上传图片，用于浏览器标签页、书签、搜索引擎结果等位置。",
-                "logo_heading": "Logo",
-                "logo_text": "上传图片，替代论坛名称展示在导航栏左侧。",
-                "logo_dark_mode_heading": "深色模式 Logo",
-                "logo_dark_mode_text": "上传更适合在深色模式下展示的 Logo 图片。",
-                "show_theme_selector_help": "允许用户在导航栏切换显示模式。",
-                "show_theme_selector_label": "导航栏支持切换显示模式",
-                "title": "外观",
-                "color_scheme_label": "默认显示模式",
-                "color_schemes": {
-                    "auto_mode_label": "跟随系统或用户设置",
-                    "dark_hc_mode_label": "=> core.ref.dark_hc_mode_label",
-                    "dark_mode_label": "=> core.ref.dark_mode_label",
-                    "light_hc_mode_label": "=> core.ref.light_hc_mode_label",
-                    "light_mode_label": "=> core.ref.light_mode_label"
-                },
                 "app_icon_background_help": "",
                 "app_icon_background_label": "",
                 "app_icon_heading": "",
@@ -186,6 +169,12 @@
                 "app_start_page_options": {
                     "home_page": ""
                 },
+                "favicon_heading": "站点图标",
+                "favicon_text": "上传图片，用于浏览器标签页、书签、搜索引擎结果等位置。",
+                "logo_heading": "Logo",
+                "logo_text": "上传图片，替代论坛名称展示在导航栏左侧。",
+                "logo_dark_mode_heading": "深色模式 Logo",
+                "logo_dark_mode_text": "上传更适合在深色模式下展示的 Logo 图片。",
                 "open_as_app_help": "",
                 "open_as_app_label": "",
                 "sections": {
@@ -198,8 +187,19 @@
                         "label": ""
                     }
                 },
+                "show_theme_selector_help": "允许用户在导航栏切换显示模式。",
+                "show_theme_selector_label": "导航栏支持切换显示模式",
                 "splash_screen_background_help": "",
-                "splash_screen_background_label": ""
+                "splash_screen_background_label": "",
+                "title": "外观",
+                "color_scheme_label": "默认显示模式",
+                "color_schemes": {
+                    "auto_mode_label": "跟随系统或用户设置",
+                    "dark_hc_mode_label": "=> core.ref.dark_hc_mode_label",
+                    "dark_mode_label": "=> core.ref.dark_mode_label",
+                    "light_hc_mode_label": "=> core.ref.light_hc_mode_label",
+                    "light_mode_label": "=> core.ref.light_mode_label"
+                }
             },
             "basics": {
                 "all_discussions_label": "=> core.ref.all_discussions",
@@ -217,34 +217,11 @@
                 "avatar_driver_text": "设置用户未上传头像时的头像显示方式，默认不显示头像。",
                 "forum_description_heading": "论坛描述",
                 "forum_description_text": "简要介绍你的论坛，该内容将用于 Meta 标签，并可能显示在搜索引擎的结果中。",
+                "forum_short_name_heading": "",
+                "forum_short_name_text": "",
                 "forum_title_heading": "论坛名称",
                 "home_page_heading": "论坛首页",
                 "home_page_text": "选择用户访问论坛时默认进入的页面。",
-                "show_language_selector_label": "允许用户切换语言",
-                "slug_driver_options": {
-                    "discussions": {
-                        "default": "ID + Slug",
-                        "utf8": "ID + UTF-8 Slug"
-                    },
-                    "users": {
-                        "default": "用户名",
-                        "id": "ID",
-                        "id_with_display_name": "ID + 外显名称"
-                    }
-                },
-                "slug_driver_heading": "固定链接格式：{model}",
-                "slug_driver_text": "选择此内容的链接生成方式。",
-                "title": "常规",
-                "welcome_banner_heading": "欢迎横幅",
-                "welcome_banner_text": "设置「全部主题」页面顶部的欢迎横幅文本。",
-                "abandoned_extensions_heading": "停止维护的扩展程序",
-                "abandoned_extensions_text": "若安装了 <a>停止维护清单</a> 中的扩展，仪表盘中会有提示。",
-                "abandoned_extensions_sync_button": "立即检查",
-                "abandoned_extensions_sync_success": "停止维护的扩展清单已更新，发现 {count} 个已安装。",
-                "abandoned_extensions_sync_error": "获取停止维护的扩展程序清单失败，请稍后重试。",
-                "abandoned_extensions_notify_admins_label": "每周检查停止维护清单，匹配时邮件通知管理员",
-                "forum_short_name_heading": "",
-                "forum_short_name_text": "",
                 "sections": {
                     "extensions": {
                         "description": "",
@@ -271,8 +248,31 @@
                         "label": ""
                     }
                 },
+                "show_language_selector_label": "允许用户切换语言",
                 "show_post_source_label": "",
-                "show_post_source_text": ""
+                "show_post_source_text": "",
+                "slug_driver_options": {
+                    "discussions": {
+                        "default": "ID + Slug",
+                        "utf8": "ID + UTF-8 Slug"
+                    },
+                    "users": {
+                        "default": "用户名",
+                        "id": "ID",
+                        "id_with_display_name": "ID + 外显名称"
+                    }
+                },
+                "slug_driver_heading": "固定链接格式：{model}",
+                "slug_driver_text": "选择此内容的链接生成方式。",
+                "title": "常规",
+                "welcome_banner_heading": "欢迎横幅",
+                "welcome_banner_text": "设置「全部主题」页面顶部的欢迎横幅文本。",
+                "abandoned_extensions_heading": "停止维护的扩展程序",
+                "abandoned_extensions_text": "若安装了 <a>停止维护清单</a> 中的扩展，仪表盘中会有提示。",
+                "abandoned_extensions_sync_button": "立即检查",
+                "abandoned_extensions_sync_success": "停止维护的扩展清单已更新，发现 {count} 个已安装。",
+                "abandoned_extensions_sync_error": "获取停止维护的扩展程序清单失败，请稍后重试。",
+                "abandoned_extensions_notify_admins_label": "每周检查停止维护清单，匹配时邮件通知管理员"
             },
             "create_user": {
                 "email_placeholder": "=> core.ref.email",
@@ -387,6 +387,11 @@
                 "detail": "启用 <code>debug</code> 模式时，Flarum 会在每次请求时重新构建 <code>JavaScript</code> 和 <code>CSS</code> 资源。页面警告和错误也会以弹窗形式展示详细信息，数据库凭据、环境变量等敏感信息可能会在此期间泄露。\n\n强烈建议在生产环境中禁用 <code>config.php</code> 中的 <code>debug</code> 模式。详情请参阅 <link>Flarum 官方文档</link>。\n",
                 "label": "调试模式已启用"
             },
+            "streaming-warning": {
+                "check_again_button": "",
+                "detail": "",
+                "label": ""
+            },
             "edit_css": {
                 "customize_text": "添加 Less/CSS 代码以自定义论坛外观，此设置将覆盖 Flarum <a>默认样式</a>。",
                 "submit_button": "=> core.ref.save_changes",
@@ -403,15 +408,15 @@
                 "delete_confirmation": "确定要删除此用户组吗？此操作不会删除组内成员的账号。",
                 "hide_label": "在论坛中隐藏",
                 "icon_label": "=> core.ref.icon",
+                "icon_image_label": "",
+                "icon_image_animated_webp_text": "",
+                "icon_image_text": "",
                 "icon_text": "=> core.ref.icon_text",
                 "name_label": "名称",
                 "plural_placeholder": "用户组（例如：管理组）",
                 "singular_placeholder": "成员（例如：管理员）",
                 "submit_button": "=> core.ref.save_changes",
-                "title": "创建用户组",
-                "icon_image_label": "",
-                "icon_image_animated_webp_text": "",
-                "icon_image_text": ""
+                "title": "创建用户组"
             },
             "edit_header": {
                 "customize_text": "=> core.ref.custom_header_text",
@@ -420,6 +425,8 @@
             },
             "email": {
                 "addresses_heading": "发件地址",
+                "bounce_handling_heading": "",
+                "bounce_handling_text": "",
                 "description": "配置论坛邮件服务",
                 "driver_heading": "选择发件方式",
                 "driver_label": "发件方式",
@@ -439,6 +446,8 @@
                 "mail_mailgun_domain_label": "域名",
                 "mail_mailgun_region_label": "区域",
                 "mail_mailgun_secret_label": "密钥",
+                "mail_mailgun_webhook_signing_key_label": "",
+                "mail_mailgun_webhook_signing_key_help": "",
                 "mail_password_label": "=> core.ref.password",
                 "mail_port_label": "端口",
                 "mail_postmark_message_stream_label": "消息流（Message stream）",
@@ -447,21 +456,10 @@
                 "mail_smtp_verify_peer_help": "使用 TLS 或 SSL 加密时验证邮件服务器的 SSL 证书。服务器使用自签名证书时请关闭此项。",
                 "mail_username_label": "用户名（部分邮件服务商要求用户名必须与发件地址一致）",
                 "mailgun_heading": "Mailgun 服务",
+                "mailgun_description": "",
                 "postmark_heading": "Postmark 服务",
                 "postmark_description": "通过 Postmark HTTP API 发送邮件，也可指定其他消息流。",
                 "not_sending_message": "Flarum 当前无法发送电子邮件，请检查发件方式及其配置。",
-                "send_test_mail_button": "发送",
-                "send_test_mail_heading": "发送测试邮件",
-                "send_test_mail_success": "测试邮件发送成功！",
-                "send_test_mail_text": "使用上述配置向 {email} 发送测试邮件。",
-                "smtp_heading": "SMTP 服务",
-                "smtp_description": "配置 SMTP 服务器连接。通常使用 587 端口（TLS）或 465 端口（SSL）。",
-                "title": "=> core.ref.email",
-                "bounce_handling_heading": "",
-                "bounce_handling_text": "",
-                "mail_mailgun_webhook_signing_key_label": "",
-                "mail_mailgun_webhook_signing_key_help": "",
-                "mailgun_description": "",
                 "sections": {
                     "sending": {
                         "description": "",
@@ -472,14 +470,35 @@
                 "register_webhook_success": "",
                 "unregister_webhook_button": "",
                 "unregister_webhook_success": "",
+                "send_test_mail_button": "发送",
+                "send_test_mail_heading": "发送测试邮件",
+                "send_test_mail_success": "测试邮件发送成功！",
+                "send_test_mail_text": "使用上述配置向 {email} 发送测试邮件。",
+                "smtp_heading": "SMTP 服务",
+                "smtp_description": "配置 SMTP 服务器连接。通常使用 587 端口（TLS）或 465 端口（SSL）。",
                 "suppress_bounced_label": "",
                 "suppress_bounced_help": "",
+                "title": "=> core.ref.email",
                 "webhook_password_label": "",
                 "webhook_url_label": "",
                 "webhook_url_help": "",
                 "webhook_url_provision_help": "",
                 "webhook_username_label": "",
                 "webhook_username_help": ""
+            },
+            "email_bounces": {
+                "title": "",
+                "about": "",
+                "refresh": "",
+                "load_error": "",
+                "period_hour": "",
+                "period_week": "",
+                "period_month": "",
+                "period_total": "",
+                "affected": "",
+                "recovered": "",
+                "not_configured": "",
+                "view_affected": ""
             },
             "extension": {
                 "abandoned_no_replacement": "此扩展已停止维护，今后可能不再更新。",
@@ -491,6 +510,7 @@
                 "disabled": "关闭",
                 "enable_to_see": "启用扩展以查看和修改设置。",
                 "enabled": "开启",
+                "general_tab": "",
                 "info_links": {
                     "discuss": "英文社区",
                     "documentation": "文档",
@@ -501,6 +521,7 @@
                 },
                 "no_permissions": "无新增权限",
                 "no_settings": "无设置项",
+                "no_settings_or_permissions": "",
                 "open_modal": "打开设置",
                 "permissions_title": "权限",
                 "purge_button": "重置",
@@ -519,8 +540,6 @@
                     "title_extension": "重置 {extensionTitle} 设置"
                 },
                 "safe_mode_warning": "当前处于安全模式，无法加载扩展及其设置。",
-                "general_tab": "",
-                "no_settings_or_permissions": "",
                 "unsaved_changes": ""
             },
             "header": {
@@ -591,6 +610,7 @@
                 "participate_heading": "参与",
                 "post_without_throttle_label": "允许连续发帖",
                 "read_heading": "访问",
+                "remove_scope_button": "",
                 "remove_scope_label": "移除 {scope} 的权限设置",
                 "remove_scope_confirmation": "确定要移除 {scope} 的权限设置？",
                 "rename_discussions_label": "更改讨论标题",
@@ -602,8 +622,7 @@
                 "view_forum_label": "浏览论坛（讨论和用户）",
                 "view_hidden_groups_label": "查看隐藏的用户组徽章",
                 "view_last_seen_at_label": "始终查看用户最后在线时间",
-                "view_post_ips_label": "查看 IP 地址",
-                "remove_scope_button": ""
+                "view_post_ips_label": "查看 IP 地址"
             },
             "permissions_controls": {
                 "allow_indefinitely_button": "无限制",
@@ -628,13 +647,14 @@
             },
             "upload_image": {
                 "remove_button": "=> core.ref.remove",
-                "upload_button": "选择图片...",
                 "set_by_extension_text": "",
-                "set_in_code_text": ""
+                "set_in_code_text": "",
+                "upload_button": "选择图片..."
             },
             "users": {
                 "create_user_button": "新建用户",
                 "description": "论坛用户一览。",
+                "filters_label": "",
                 "grid": {
                     "columns": {
                         "display_name": {
@@ -644,6 +664,10 @@
                             "title": "=> core.ref.email",
                             "visibility_hide": "隐藏邮箱地址",
                             "visibility_show": "显示邮箱地址"
+                        },
+                        "email_bounced": {
+                            "title": "",
+                            "bounced": ""
                         },
                         "group_badges": {
                             "no_badges": "无",
@@ -665,37 +689,13 @@
                         "username": {
                             "profile_link_tooltip": "访问 {username} 的主页",
                             "title": "=> core.ref.username"
-                        },
-                        "email_bounced": {
-                            "title": "",
-                            "bounced": ""
                         }
                     },
                     "invalid_column_content": "数据异常"
                 },
                 "search_placeholder": "=> core.ref.search_users",
                 "title": "=> core.ref.users",
-                "total_users": "用户数：{count}",
-                "filters_label": ""
-            },
-            "streaming-warning": {
-                "check_again_button": "",
-                "detail": "",
-                "label": ""
-            },
-            "email_bounces": {
-                "title": "",
-                "about": "",
-                "refresh": "",
-                "load_error": "",
-                "period_hour": "",
-                "period_week": "",
-                "period_month": "",
-                "period_total": "",
-                "affected": "",
-                "recovered": "",
-                "not_configured": "",
-                "view_affected": ""
+                "total_users": "用户数：{count}"
             }
         },
         "forum": {
@@ -714,12 +714,12 @@
             },
             "composer": {
                 "close_tooltip": "关闭",
+                "discard_button": "",
                 "exit_full_screen_tooltip": "退出全屏",
                 "full_screen_tooltip": "全屏",
+                "keep_writing_button": "",
                 "minimize_tooltip": "最小化",
                 "preview_tooltip": "预览",
-                "discard_button": "",
-                "keep_writing_button": "",
                 "restore_tooltip": ""
             },
             "composer_discussion": {
@@ -790,16 +790,16 @@
             "index": {
                 "all_discussions_link": "=> core.ref.all_discussions",
                 "cannot_start_discussion_button": "发帖功能已关闭",
+                "mark_all_as_read_button": "",
                 "mark_all_as_read_confirmation": "确定要将所有讨论标记为已读吗？",
                 "mark_all_as_read_tooltip": "=> core.ref.mark_all_as_read",
+                "mark_filtered_as_read_button": "",
+                "mark_filtered_as_read_confirmation": "",
                 "meta_title_text": "=> core.ref.all_discussions",
                 "refresh_tooltip": "=> core.ref.refresh",
                 "start_discussion_button": "=> core.ref.start_a_discussion",
                 "skip_to_main_content": "跳至主体内容",
-                "toggle_sidenav_dropdown_accessible_label": "展开或收起导航栏菜单",
-                "mark_all_as_read_button": "",
-                "mark_filtered_as_read_button": "",
-                "mark_filtered_as_read_confirmation": ""
+                "toggle_sidenav_dropdown_accessible_label": "展开或收起导航栏菜单"
             },
             "index_sort": {
                 "az_button": "=> core.ref.title_az",
@@ -823,6 +823,7 @@
                 "username_or_email_placeholder": "=> core.ref.username_or_email_placeholder"
             },
             "notifications": {
+                "delete_all_button": "",
                 "delete_all_confirm": "确定要删除所有通知吗？此操作不可撤销",
                 "delete_all_tooltip": "删除所有通知",
                 "discussion_renamed_text": "{username} 更改了标题",
@@ -831,8 +832,7 @@
                 "mark_as_read_tooltip": "标记为已读",
                 "title": "=> core.ref.notifications",
                 "toggle_dropdown_accessible_label": "查看通知",
-                "tooltip": "=> core.ref.notifications",
-                "delete_all_button": ""
+                "tooltip": "=> core.ref.notifications"
             },
             "post": {
                 "edited_text": "已编辑",
@@ -977,6 +977,10 @@
                 "edit_button": "=> core.ref.edit",
                 "toggle_dropdown_accessible_label": "展开或收起用户操作菜单"
             },
+            "user_email_bounced": {
+                "alert_message": "",
+                "update_button": ""
+            },
             "user_email_confirmation": {
                 "alert_message": "=> core.ref.confirmation_email_sent",
                 "resend_button": "重新发送验证邮件",
@@ -984,10 +988,6 @@
             },
             "welcome_hero": {
                 "hide": "隐藏欢迎横幅"
-            },
-            "user_email_bounced": {
-                "alert_message": "",
-                "update_button": ""
             }
         },
         "lib": {
@@ -1003,6 +1003,10 @@
             "badge": {
                 "hidden_tooltip": "隐藏"
             },
+            "confirm_modal": {
+                "cancel_button": "",
+                "confirm_button": ""
+            },
             "dropdown": {
                 "toggle_dropdown_accessible_label": "展开或收起更多菜单"
             },
@@ -1010,6 +1014,7 @@
                 "label": "{label}："
             },
             "edit_user": {
+                "clear_email_bounce_label": "",
                 "activate_button": "激活用户",
                 "email_heading": "=> core.ref.email",
                 "email_label": "=> core.ref.email",
@@ -1021,8 +1026,7 @@
                 "title": "=> core.ref.edit_user",
                 "username_heading": "=> core.ref.username",
                 "username_label": "=> core.ref.username",
-                "nothing_available": "你没有权限编辑此用户。",
-                "clear_email_bounce_label": ""
+                "nothing_available": "你没有权限编辑此用户。"
             },
             "error": {
                 "circular_dependencies_message": "检测到循环依赖关系：{extensions}，已中止操作。请禁用其中一个扩展后重试。",
@@ -1074,6 +1078,9 @@
                     }
                 },
                 "users": {
+                    "bounced": {
+                        "key": ""
+                    },
                     "email": {
                         "key": "邮箱",
                         "hint": "example@qq.com"
@@ -1081,14 +1088,42 @@
                     "group": {
                         "key": "用户组",
                         "hint": "成员称谓或用户组名称"
-                    },
-                    "bounced": {
-                        "key": ""
                     }
                 }
             },
             "group_selector": {
                 "placeholder": ""
+            },
+            "icon_image_input": {
+                "remove_button": "",
+                "replace_button": "",
+                "upload_button": ""
+            },
+            "icon_picker": {
+                "count_text": "",
+                "families": {
+                    "brands": "",
+                    "classic": "",
+                    "duotone": "",
+                    "sharp": "",
+                    "sharp_duotone": ""
+                },
+                "family_label": "",
+                "forced_style_text": "",
+                "label": "",
+                "more_text": "",
+                "no_results_text": "",
+                "open_button": "",
+                "remove_button": "",
+                "search_placeholder": "",
+                "unreadable_text": "",
+                "use_button": "",
+                "weights": {
+                    "light": "",
+                    "regular": "",
+                    "solid": "",
+                    "thin": ""
+                }
             },
             "input": {
                 "clear_button": "清空输入"
@@ -1186,41 +1221,6 @@
                 "humanTimeLong": "ll",
                 "scrubber": "YYYY年M月",
                 "userListJoinDate": "LLL"
-            },
-            "confirm_modal": {
-                "cancel_button": "",
-                "confirm_button": ""
-            },
-            "icon_image_input": {
-                "remove_button": "",
-                "replace_button": "",
-                "upload_button": ""
-            },
-            "icon_picker": {
-                "count_text": "",
-                "families": {
-                    "brands": "",
-                    "classic": "",
-                    "duotone": "",
-                    "sharp": "",
-                    "sharp_duotone": ""
-                },
-                "family_label": "",
-                "forced_style_text": "",
-                "label": "",
-                "more_text": "",
-                "no_results_text": "",
-                "open_button": "",
-                "remove_button": "",
-                "search_placeholder": "",
-                "unreadable_text": "",
-                "use_button": "",
-                "weights": {
-                    "light": "",
-                    "regular": "",
-                    "solid": "",
-                    "thin": ""
-                }
             }
         },
         "views": {
@@ -1263,9 +1263,6 @@
                 "method_not_allowed": "此页面不支持该请求方式。",
                 "not_authenticated": "你没有权限访问此页面，请登录后再试。",
                 "not_found": "你访问的页面不存在。",
-                "not_found_return_link": "返回 {forum}",
-                "permission_denied": "你没有权限访问此页面。",
-                "unknown": "出了点岔子，页面暂时无法加载。",
                 "not_found_actions_label": "",
                 "not_found_description": "",
                 "not_found_discussions_link": "",
@@ -1273,7 +1270,10 @@
                 "not_found_search_button": "",
                 "not_found_search_label": "",
                 "not_found_search_placeholder": "",
-                "not_found_title": ""
+                "not_found_title": "",
+                "not_found_return_link": "返回 {forum}",
+                "permission_denied": "你没有权限访问此页面。",
+                "unknown": "出了点岔子，页面暂时无法加载。"
             },
             "index": {
                 "all_discussions_heading": "=> core.ref.all_discussions",
@@ -1297,6 +1297,10 @@
                 "title": "=> core.ref.log_in",
                 "too_many_attempts_message": ""
             },
+            "offline": {
+                "text": "",
+                "title": ""
+            },
             "reset_password": {
                 "confirm_password_label": "=> core.ref.confirm_password",
                 "new_password_label": "新密码",
@@ -1312,24 +1316,20 @@
                 "success_message": "你已成功退订来自 {forumTitle} 的“{type}”邮件通知。如需再次接收，请 [更新你的设置]({settingsLink})。",
                 "invalid_message": "此退订链接无效或已被使用。如需调整来自 {forumTitle} 的邮件通知，请 [查看你的设置]({settingsLink})。"
             },
-            "offline": {
-                "text": "",
-                "title": ""
-            },
             "unsubscribe_email_error": {
                 "title": ""
             }
         },
         "api": {
+            "app_icon_too_small_message": "",
+            "image_set_by_code_message": "",
+            "image_set_by_theme_message": "",
             "invalid_username_message": "用户名只能使用字母、数字和连字符（-），并且至少要有一个字母。",
             "invalid_filter_type": {
                 "must_be_numeric_message": "查询条件 {filter} 必须是数值。",
                 "must_not_be_array_message": "查询条件 {filter} 不能是数组。",
                 "must_not_be_multidimensional_array_message": "查询条件 {filter} 不能是多维数组。"
-            },
-            "app_icon_too_small_message": "",
-            "image_set_by_code_message": "",
-            "image_set_by_theme_message": ""
+            }
         },
         "email": {
             "greeting": "{displayName}，你好！",
@@ -1344,12 +1344,12 @@
                 "footer": {
                     "main_text": "此邮件发送至 {email}，是因为你已订阅 [{forumTitle}]({forumUrl}) 的“{type}”通知。",
                     "main_text_plain": "此邮件发送至 {email}，是因为你已订阅 {forumTitle} 的“{type}”通知。",
+                    "main_text_generic": "",
+                    "main_text_generic_plain": "",
                     "unsubscribe_text": "如不想再接收此类通知，可 [在此退订]({unsubscribeLink})。",
                     "unsubscribe_text_plain": "如不想再接收此类通知，可在此退订：{unsubscribeLink}",
                     "settings_text": "你可以 [在此]({settingsLink}) 管理通知设置。",
-                    "settings_text_plain": "你可以在此管理通知设置：{settingsLink}",
-                    "main_text_generic": "",
-                    "main_text_generic_plain": ""
+                    "settings_text_plain": "你可以在此管理通知设置：{settingsLink}"
                 }
             },
             "activate_account": {
@@ -1400,6 +1400,9 @@
             "generic_confirmation_message": "确定要继续吗？此操作无法撤销。",
             "icon": "图标",
             "icon_text": "请输入完整的 <a>FontAwesome</a> 图标类名，<em>不要省略</em>样式前缀，例如 <code>fas fa-flag</code> 或 <code>fa-solid fa-flag</code>。",
+            "icon_image": "",
+            "icon_image_text": "",
+            "icon_image_animated_webp_text": "",
             "invalid_login_message": "登录信息有误。",
             "light_hc_mode_label": "浅色高对比度",
             "light_mode_label": "浅色",
@@ -1443,10 +1446,7 @@
             "users": "用户",
             "view": "查看",
             "write_a_reply": "说点什么吧...",
-            "you": "你",
-            "icon_image": "",
-            "icon_image_text": "",
-            "icon_image_animated_webp_text": ""
+            "you": "你"
         },
         "group": {
             "admin": "管理员",

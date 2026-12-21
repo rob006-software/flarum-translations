@@ -4,15 +4,15 @@
             "permissions": {
                 "mention_groups_label": "Omeni skupine"
             },
-            "settings": {
-                "allow_username_format_label": "Dovoli format omembe uporabniškega imena (@Username)",
-                "allow_username_format_text": "Trenutni format za omembo uporabnikov je @\"Prikazno ime\"#ID.\nTa nastavitev omogoča uporabo starega formata @Username, vendar bo ob shranjevanju še vedno pretvorjen v nov format.\n"
-            },
             "sections": {
                 "format": {
                     "description": "",
                     "label": ""
                 }
+            },
+            "settings": {
+                "allow_username_format_label": "Dovoli format omembe uporabniškega imena (@Username)",
+                "allow_username_format_text": "Trenutni format za omembo uporabnikov je @\"Prikazno ime\"#ID.\nTa nastavitev omogoča uporabo starega formata @Username, vendar bo ob shranjevanju še vedno pretvorjen v nov format.\n"
             }
         },
         "forum": {
@@ -32,13 +32,13 @@
             },
             "post": {
                 "mentioned_by_more_text": "Še {count} odgovorov.",
+                "mentioned_by_self_only_text": "",
                 "mentioned_by_self_text": "{users} je odgovoril na to.",
                 "mentioned_by_text": "{users} je odgovoril na to.",
                 "others_text": "=> core.ref.some_others",
                 "quote_button": "Citat",
                 "reply_link": "=> core.ref.reply",
-                "you_text": "=> core.ref.you",
-                "mentioned_by_self_only_text": ""
+                "you_text": "=> core.ref.you"
             },
             "settings": {
                 "notify_post_mentioned_label": "Nekdo odgovori na eno od mojih objav",

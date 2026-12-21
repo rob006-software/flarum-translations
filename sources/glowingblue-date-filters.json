@@ -1,5 +1,8 @@
 {
     "glowingblue-date-filters": {
+        "api": {
+            "invalid_created_range_message": "The {filter} filter takes two ISO 8601 times, start..end, with the end after the start."
+        },
         "admin": {
             "permissions": {
                 "view_date_filter_label": "View date filter in forum"

@@ -42,6 +42,20 @@
                 "process_export_for_others": "請求並接收其他使用者的資料匯出",
                 "see_anonymized_user_badges": "查看匿名用戶徽章"
             },
+            "sections": {
+                "anonymization": {
+                    "description": "",
+                    "label": ""
+                },
+                "erasure": {
+                    "description": "",
+                    "label": ""
+                },
+                "overview": {
+                    "description": "",
+                    "label": ""
+                }
+            },
             "settings": {
                 "allow_anonymization": "允許對刪除請求進行匿名處理",
                 "allow_anonymization_help": "預設選項，推薦大多數社區使用。 在此模式下，貼文/留言將在 GDPR 允許的範圍內盡可能保留，但任何使用者識別資訊都會被刪除。",
@@ -69,20 +83,6 @@
                         }
                     }
                 }
-            },
-            "sections": {
-                "anonymization": {
-                    "description": "",
-                    "label": ""
-                },
-                "erasure": {
-                    "description": "",
-                    "label": ""
-                },
-                "overview": {
-                    "description": "",
-                    "label": ""
-                }
             }
         },
         "lib": {
@@ -93,6 +93,11 @@
                 },
                 "discussions": {
                     "export_description": "匯出用戶已開始的所有討論。 資料僅限於標題和建立日期。"
+                },
+                "emailbounceevents": {
+                    "anonymize_description": "",
+                    "delete_description": "",
+                    "export_description": ""
                 },
                 "forum": {
                     "export_description": "匯出論壇標題、網址、使用者名稱、電子郵件和目前日期。"
@@ -112,11 +117,6 @@
                     "anonymize_description": "將用戶表上的所有列設置為 null。不可為 null 的列設置為其預設值或特殊值。更改密碼，將首選項設置為預設值，並刪除所有組。",
                     "delete_description": "從資料庫中刪除使用者。",
                     "export_description": "從使用者表中匯出數據。除 id、password 之外的所有列。"
-                },
-                "emailbounceevents": {
-                    "anonymize_description": "",
-                    "delete_description": "",
-                    "export_description": ""
                 }
             },
             "request_data": {
@@ -157,8 +157,8 @@
                 "title": "擦除{username}的帳戶",
                 "text": "您確定要擦除嗎{username}的帳戶？\n\n此操作是不可逆的。\n",
                 "modal_delete_button": "使用預設操作擦除",
-                "delete_button": "擦 除",
-                "no_method_enabled": ""
+                "no_method_enabled": "",
+                "delete_button": "擦 除"
             },
             "erasure_requests": {
                 "empty_text": "沒有待處理的帳戶擦除請求",

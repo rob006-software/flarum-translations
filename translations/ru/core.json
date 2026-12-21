@@ -101,7 +101,6 @@
                     "min_length_label": "",
                     "min_length_help": ""
                 },
-                "title": "Расширенные",
                 "sessions": {
                     "section_label": "",
                     "lifetime_label": "",
@@ -135,7 +134,8 @@
                         "label": "",
                         "help": ""
                     }
-                }
+                },
+                "title": "Расширенные"
             },
             "appearance": {
                 "allow_user_color_scheme_label": "Разрешить пользователям выбирать цветовую схему",
@@ -158,23 +158,6 @@
                 "email_logo_heading": "Логотип электронной почты",
                 "email_logo_text": "Загрузите изображение, которое будет отображаться в верхней части писем. Оно сохраняется в формате, который может отображать любой почтовый клиент. Если вы не загрузите изображение, в письмах будет использоваться копия вашего логотипа. Если в ваших письмах вместо логотипа отображается название форума, загрузите логотип еще раз.",
                 "enter_hex_message": "Пожалуйста, введите код цвета в формате HEX.",
-                "favicon_heading": "Фавикон",
-                "favicon_text": "Загрузите изображение, которое будет отображаться в качестве значка форума.",
-                "logo_heading": "Логотип",
-                "logo_text": "Загрузите изображение, которое будет отображаться вместо названия форума.",
-                "logo_dark_mode_heading": "Логотип для тёмной темы",
-                "logo_dark_mode_text": "Загрузите альтернативный логотип для тёмной темы.",
-                "show_theme_selector_help": "Позволяет переключаться между доступными темами в шапке форума.",
-                "show_theme_selector_label": "Показывать переключатель темы",
-                "title": "Оформление",
-                "color_scheme_label": "Цветовая схема по умолчанию",
-                "color_schemes": {
-                    "auto_mode_label": "Как в системе",
-                    "dark_hc_mode_label": "=> core.ref.dark_hc_mode_label",
-                    "dark_mode_label": "=> core.ref.dark_mode_label",
-                    "light_hc_mode_label": "=> core.ref.light_hc_mode_label",
-                    "light_mode_label": "=> core.ref.light_mode_label"
-                },
                 "app_icon_background_help": "",
                 "app_icon_background_label": "",
                 "app_icon_heading": "",
@@ -186,6 +169,12 @@
                 "app_start_page_options": {
                     "home_page": ""
                 },
+                "favicon_heading": "Фавикон",
+                "favicon_text": "Загрузите изображение, которое будет отображаться в качестве значка форума.",
+                "logo_heading": "Логотип",
+                "logo_text": "Загрузите изображение, которое будет отображаться вместо названия форума.",
+                "logo_dark_mode_heading": "Логотип для тёмной темы",
+                "logo_dark_mode_text": "Загрузите альтернативный логотип для тёмной темы.",
                 "open_as_app_help": "",
                 "open_as_app_label": "",
                 "sections": {
@@ -198,8 +187,19 @@
                         "label": ""
                     }
                 },
+                "show_theme_selector_help": "Позволяет переключаться между доступными темами в шапке форума.",
+                "show_theme_selector_label": "Показывать переключатель темы",
                 "splash_screen_background_help": "",
-                "splash_screen_background_label": ""
+                "splash_screen_background_label": "",
+                "title": "Оформление",
+                "color_scheme_label": "Цветовая схема по умолчанию",
+                "color_schemes": {
+                    "auto_mode_label": "Как в системе",
+                    "dark_hc_mode_label": "=> core.ref.dark_hc_mode_label",
+                    "dark_mode_label": "=> core.ref.dark_mode_label",
+                    "light_hc_mode_label": "=> core.ref.light_hc_mode_label",
+                    "light_mode_label": "=> core.ref.light_mode_label"
+                }
             },
             "basics": {
                 "all_discussions_label": "=> core.ref.all_discussions",
@@ -217,34 +217,11 @@
                 "avatar_driver_text": "Выберите источник аватаров, который будет использоваться, если пользователь не загрузил свой аватар. По умолчанию аватар не отображается, если пользователь его не загрузил.",
                 "forum_description_heading": "Описание форума",
                 "forum_description_text": "Введите краткое описание форума. Оно появится в одноимённом meta-теге и будет использоваться поисковыми системами.",
+                "forum_short_name_heading": "",
+                "forum_short_name_text": "",
                 "forum_title_heading": "Название форума",
                 "home_page_heading": "Главная страница",
                 "home_page_text": "Выберите страницу, которую пользователи будут видеть первой при посещении форума.",
-                "show_language_selector_label": "Показывать переключатель языка",
-                "slug_driver_options": {
-                    "discussions": {
-                        "default": "ID и slug",
-                        "utf8": "ID и UTF-8 slug"
-                    },
-                    "users": {
-                        "default": "Имя пользователя",
-                        "id": "ID",
-                        "id_with_display_name": "ID и отображаемое имя"
-                    }
-                },
-                "slug_driver_heading": "Драйвер путей: {model}",
-                "slug_driver_text": "Выберите драйвер, который будет использоваться при создании семантических путей (URL) для этой модели.",
-                "title": "Основные",
-                "welcome_banner_heading": "Баннер приветствия",
-                "welcome_banner_text": "Введите текст, который будет отображаться на всех страницах форума. Используйте этот элемент для того, чтобы приветствовать гостей форума.",
-                "abandoned_extensions_heading": "Заброшенные расширения",
-                "abandoned_extensions_text": "Flarum ведёт <a>список заброшенных расширений сообщества</a>. Если установленное расширение появится в этом списке, оно будет отмечено в панели администратора.",
-                "abandoned_extensions_sync_button": "Проверить",
-                "abandoned_extensions_sync_success": "Список заброшенных расширений обновлён. Найдено {count} совпадений с установленными.",
-                "abandoned_extensions_sync_error": "Не удалось получить список заброшенных расширений. Попробуйте позже.",
-                "abandoned_extensions_notify_admins_label": "Присылать email, если при еженедельной проверке обнаружено новое заброшенное расширение",
-                "forum_short_name_heading": "",
-                "forum_short_name_text": "",
                 "sections": {
                     "extensions": {
                         "description": "",
@@ -271,8 +248,31 @@
                         "label": ""
                     }
                 },
+                "show_language_selector_label": "Показывать переключатель языка",
                 "show_post_source_label": "",
-                "show_post_source_text": ""
+                "show_post_source_text": "",
+                "slug_driver_options": {
+                    "discussions": {
+                        "default": "ID и slug",
+                        "utf8": "ID и UTF-8 slug"
+                    },
+                    "users": {
+                        "default": "Имя пользователя",
+                        "id": "ID",
+                        "id_with_display_name": "ID и отображаемое имя"
+                    }
+                },
+                "slug_driver_heading": "Драйвер путей: {model}",
+                "slug_driver_text": "Выберите драйвер, который будет использоваться при создании семантических путей (URL) для этой модели.",
+                "title": "Основные",
+                "welcome_banner_heading": "Баннер приветствия",
+                "welcome_banner_text": "Введите текст, который будет отображаться на всех страницах форума. Используйте этот элемент для того, чтобы приветствовать гостей форума.",
+                "abandoned_extensions_heading": "Заброшенные расширения",
+                "abandoned_extensions_text": "Flarum ведёт <a>список заброшенных расширений сообщества</a>. Если установленное расширение появится в этом списке, оно будет отмечено в панели администратора.",
+                "abandoned_extensions_sync_button": "Проверить",
+                "abandoned_extensions_sync_success": "Список заброшенных расширений обновлён. Найдено {count} совпадений с установленными.",
+                "abandoned_extensions_sync_error": "Не удалось получить список заброшенных расширений. Попробуйте позже.",
+                "abandoned_extensions_notify_admins_label": "Присылать email, если при еженедельной проверке обнаружено новое заброшенное расширение"
             },
             "create_user": {
                 "email_placeholder": "=> core.ref.email",
@@ -387,6 +387,11 @@
                 "detail": "При активном режиме <code>отладки</code> Flarum будет перестраивать <code>JavaScript</code> и <code>CSS</code> при каждом запросе. Это может привести к утечке потенциально важной информации, например, паролей баз данных, переменных окружения и другого.\n\nНастоятельно рекомендуется отключить режим <code>отладки</code> в вашем файле <code>config.php</code>. Дополнительную информацию смотрите в <link>документации Flarum</link>.\n",
                 "label": "Включён режим отладки"
             },
+            "streaming-warning": {
+                "check_again_button": "",
+                "detail": "",
+                "label": ""
+            },
             "edit_css": {
                 "customize_text": "Настройка внешнего вида форума при помощи пользовательского кода LESS/CSS, который переопределяет <a>стандартные стилевые конструкции</a> Flarum.",
                 "submit_button": "=> core.ref.save_changes",
@@ -403,15 +408,15 @@
                 "delete_confirmation": "Вы уверены, что хотите удалить группу? Пользователи в этой группе НЕ будут удалены.",
                 "hide_label": "Скрытая группа",
                 "icon_label": "=> core.ref.icon",
+                "icon_image_label": "",
+                "icon_image_animated_webp_text": "",
+                "icon_image_text": "",
                 "icon_text": "=> core.ref.icon_text",
                 "name_label": "Название",
                 "plural_placeholder": "Множественное число",
                 "singular_placeholder": "Единственное число",
                 "submit_button": "=> core.ref.save_changes",
-                "title": "Создание группы",
-                "icon_image_label": "",
-                "icon_image_animated_webp_text": "",
-                "icon_image_text": ""
+                "title": "Создание группы"
             },
             "edit_header": {
                 "customize_text": "=> core.ref.custom_header_text",
@@ -420,6 +425,8 @@
             },
             "email": {
                 "addresses_heading": "Адреса",
+                "bounce_handling_heading": "",
+                "bounce_handling_text": "",
                 "description": "Настройка драйвера, параметров и адресов, которые будут использоваться на вашем форуме для отправки email.",
                 "driver_heading": "Выберите драйвер",
                 "driver_label": "Драйвер",
@@ -439,6 +446,8 @@
                 "mail_mailgun_domain_label": "Домен",
                 "mail_mailgun_region_label": "Регион",
                 "mail_mailgun_secret_label": "Секретный ключ",
+                "mail_mailgun_webhook_signing_key_label": "",
+                "mail_mailgun_webhook_signing_key_help": "",
                 "mail_password_label": "=> core.ref.password",
                 "mail_port_label": "Порт",
                 "mail_postmark_message_stream_label": "Лента сообщений",
@@ -447,21 +456,10 @@
                 "mail_smtp_verify_peer_help": "Проверять SSL-сертификат сервера при использовании TLS/SSL. Отключайте только при самоподписанном сертификате.",
                 "mail_username_label": "=> core.ref.username",
                 "mailgun_heading": "Настройки Mailgun",
+                "mailgun_description": "",
                 "postmark_heading": "Настройки Postmark",
                 "postmark_description": "Отправка писем через HTTP API Postmark. При необходимости укажите поток сообщений вместо стандартного.",
                 "not_sending_message": "Сейчас Flarum не отправляет электронные письма. Это может быть связано с выбранным драйвером или параметрами конфигурации.",
-                "send_test_mail_button": "Отправить",
-                "send_test_mail_heading": "Отправить пробное письмо",
-                "send_test_mail_success": "Пробное письмо успешно отправлено!",
-                "send_test_mail_text": "На ваш адрес электронной почты {email} будет отправлено письмо с использованием указанной выше конфигурации.",
-                "smtp_heading": "Настройки SMTP",
-                "smtp_description": "Настройте параметры SMTP-подключения. Распространённые варианты: порт 587 с TLS или порт 465 с SSL.",
-                "title": "=> core.ref.email",
-                "bounce_handling_heading": "",
-                "bounce_handling_text": "",
-                "mail_mailgun_webhook_signing_key_label": "",
-                "mail_mailgun_webhook_signing_key_help": "",
-                "mailgun_description": "",
                 "sections": {
                     "sending": {
                         "description": "",
@@ -472,14 +470,35 @@
                 "register_webhook_success": "",
                 "unregister_webhook_button": "",
                 "unregister_webhook_success": "",
+                "send_test_mail_button": "Отправить",
+                "send_test_mail_heading": "Отправить пробное письмо",
+                "send_test_mail_success": "Пробное письмо успешно отправлено!",
+                "send_test_mail_text": "На ваш адрес электронной почты {email} будет отправлено письмо с использованием указанной выше конфигурации.",
+                "smtp_heading": "Настройки SMTP",
+                "smtp_description": "Настройте параметры SMTP-подключения. Распространённые варианты: порт 587 с TLS или порт 465 с SSL.",
                 "suppress_bounced_label": "",
                 "suppress_bounced_help": "",
+                "title": "=> core.ref.email",
                 "webhook_password_label": "",
                 "webhook_url_label": "",
                 "webhook_url_help": "",
                 "webhook_url_provision_help": "",
                 "webhook_username_label": "",
                 "webhook_username_help": ""
+            },
+            "email_bounces": {
+                "title": "",
+                "about": "",
+                "refresh": "",
+                "load_error": "",
+                "period_hour": "",
+                "period_week": "",
+                "period_month": "",
+                "period_total": "",
+                "affected": "",
+                "recovered": "",
+                "not_configured": "",
+                "view_affected": ""
             },
             "extension": {
                 "abandoned_no_replacement": "Это расширение больше не поддерживается автором (обновления не гарантируются).",
@@ -491,6 +510,7 @@
                 "disabled": "Отключено",
                 "enable_to_see": "Включите расширение для отображения и изменения его настроек.",
                 "enabled": "Включено",
+                "general_tab": "",
                 "info_links": {
                     "discuss": "Обсуждение",
                     "documentation": "Документация",
@@ -501,6 +521,7 @@
                 },
                 "no_permissions": "Расширение не имеет разрешений.",
                 "no_settings": "Расширение не имеет настроек.",
+                "no_settings_or_permissions": "",
                 "open_modal": "Открыть настройки",
                 "permissions_title": "Разрешения",
                 "purge_button": "Удалить",
@@ -519,8 +540,6 @@
                     "title_extension": "Сброс настроек {extensionTitle}"
                 },
                 "safe_mode_warning": "Включён безопасный режим. Расширения не запускаются — их настройки недоступны.",
-                "general_tab": "",
-                "no_settings_or_permissions": "",
                 "unsaved_changes": ""
             },
             "header": {
@@ -591,6 +610,7 @@
                 "participate_heading": "Участие",
                 "post_without_throttle_label": "Отвечать подряд без ожидания",
                 "read_heading": "Чтение",
+                "remove_scope_button": "",
                 "remove_scope_label": "Удалить разрешение {scope}",
                 "remove_scope_confirmation": "Удалить разрешение {scope}?",
                 "rename_discussions_label": "Изменять название тем",
@@ -602,8 +622,7 @@
                 "view_forum_label": "Смотреть форум — темы и пользователей",
                 "view_hidden_groups_label": "Смотреть скрытые группы",
                 "view_last_seen_at_label": "Смотреть время последнего посещения",
-                "view_post_ips_label": "Смотреть IP адреса",
-                "remove_scope_button": ""
+                "view_post_ips_label": "Смотреть IP адреса"
             },
             "permissions_controls": {
                 "allow_indefinitely_button": "Неограниченно",
@@ -628,13 +647,14 @@
             },
             "upload_image": {
                 "remove_button": "=> core.ref.remove",
-                "upload_button": "Выбрать изображение...",
                 "set_by_extension_text": "",
-                "set_in_code_text": ""
+                "set_in_code_text": "",
+                "upload_button": "Выбрать изображение..."
             },
             "users": {
                 "create_user_button": "Новый пользователь",
                 "description": "Список всех пользователей форума.",
+                "filters_label": "",
                 "grid": {
                     "columns": {
                         "display_name": {
@@ -644,6 +664,10 @@
                             "title": "=> core.ref.email",
                             "visibility_hide": "Скрыть email",
                             "visibility_show": "Показать email"
+                        },
+                        "email_bounced": {
+                            "title": "",
+                            "bounced": ""
                         },
                         "group_badges": {
                             "no_badges": "Нет",
@@ -665,37 +689,13 @@
                         "username": {
                             "profile_link_tooltip": "Посмотреть профиль {username}",
                             "title": "=> core.ref.username"
-                        },
-                        "email_bounced": {
-                            "title": "",
-                            "bounced": ""
                         }
                     },
                     "invalid_column_content": "Недопустимое содержимое"
                 },
                 "search_placeholder": "=> core.ref.search_users",
                 "title": "=> core.ref.users",
-                "total_users": "Всего пользователей: {count}",
-                "filters_label": ""
-            },
-            "streaming-warning": {
-                "check_again_button": "",
-                "detail": "",
-                "label": ""
-            },
-            "email_bounces": {
-                "title": "",
-                "about": "",
-                "refresh": "",
-                "load_error": "",
-                "period_hour": "",
-                "period_week": "",
-                "period_month": "",
-                "period_total": "",
-                "affected": "",
-                "recovered": "",
-                "not_configured": "",
-                "view_affected": ""
+                "total_users": "Всего пользователей: {count}"
             }
         },
         "forum": {
@@ -714,12 +714,12 @@
             },
             "composer": {
                 "close_tooltip": "Закрыть",
+                "discard_button": "",
                 "exit_full_screen_tooltip": "Выход из полноэкранного режима",
                 "full_screen_tooltip": "Развернуть",
+                "keep_writing_button": "",
                 "minimize_tooltip": "Свернуть",
                 "preview_tooltip": "Предварительный просмотр",
-                "discard_button": "",
-                "keep_writing_button": "",
                 "restore_tooltip": ""
             },
             "composer_discussion": {
@@ -790,16 +790,16 @@
             "index": {
                 "all_discussions_link": "=> core.ref.all_discussions",
                 "cannot_start_discussion_button": "Нельзя создать",
+                "mark_all_as_read_button": "",
                 "mark_all_as_read_confirmation": "Отметить все темы прочитанными?",
                 "mark_all_as_read_tooltip": "=> core.ref.mark_all_as_read",
+                "mark_filtered_as_read_button": "",
+                "mark_filtered_as_read_confirmation": "",
                 "meta_title_text": "=> core.ref.all_discussions",
                 "refresh_tooltip": "=> core.ref.refresh",
                 "start_discussion_button": "=> core.ref.start_a_discussion",
                 "skip_to_main_content": "К основному содержимому",
-                "toggle_sidenav_dropdown_accessible_label": "Меню навигации",
-                "mark_all_as_read_button": "",
-                "mark_filtered_as_read_button": "",
-                "mark_filtered_as_read_confirmation": ""
+                "toggle_sidenav_dropdown_accessible_label": "Меню навигации"
             },
             "index_sort": {
                 "az_button": "=> core.ref.title_az",
@@ -823,6 +823,7 @@
                 "username_or_email_placeholder": "=> core.ref.username_or_email_placeholder"
             },
             "notifications": {
+                "delete_all_button": "",
                 "delete_all_confirm": "Удалить все уведомления? Это действие нельзя отменить",
                 "delete_all_tooltip": "Удалить все уведомления",
                 "discussion_renamed_text": "{username} изменил(а) название",
@@ -831,8 +832,7 @@
                 "mark_as_read_tooltip": "Отметить как прочитанное",
                 "title": "=> core.ref.notifications",
                 "toggle_dropdown_accessible_label": "Смотреть уведомления",
-                "tooltip": "=> core.ref.notifications",
-                "delete_all_button": ""
+                "tooltip": "=> core.ref.notifications"
             },
             "post": {
                 "edited_text": "Изменено",
@@ -977,6 +977,10 @@
                 "edit_button": "=> core.ref.edit",
                 "toggle_dropdown_accessible_label": "Выпадающее меню управления пользователем"
             },
+            "user_email_bounced": {
+                "alert_message": "",
+                "update_button": ""
+            },
             "user_email_confirmation": {
                 "alert_message": "=> core.ref.confirmation_email_sent",
                 "resend_button": "Повторно отправить подтверждение на email",
@@ -984,10 +988,6 @@
             },
             "welcome_hero": {
                 "hide": "Скрыть сообщение приветствия"
-            },
-            "user_email_bounced": {
-                "alert_message": "",
-                "update_button": ""
             }
         },
         "lib": {
@@ -1003,6 +1003,10 @@
             "badge": {
                 "hidden_tooltip": "Скрыто"
             },
+            "confirm_modal": {
+                "cancel_button": "",
+                "confirm_button": ""
+            },
             "dropdown": {
                 "toggle_dropdown_accessible_label": "Выпадающее меню"
             },
@@ -1010,6 +1014,7 @@
                 "label": "{label}:"
             },
             "edit_user": {
+                "clear_email_bounce_label": "",
                 "activate_button": "Активировать пользователя",
                 "email_heading": "=> core.ref.email",
                 "email_label": "=> core.ref.email",
@@ -1021,8 +1026,7 @@
                 "title": "=> core.ref.edit_user",
                 "username_heading": "=> core.ref.username",
                 "username_label": "=> core.ref.username",
-                "nothing_available": "Вам не разрешено редактировать этого пользователя.",
-                "clear_email_bounce_label": ""
+                "nothing_available": "Вам не разрешено редактировать этого пользователя."
             },
             "error": {
                 "circular_dependencies_message": "Обнаружены циклические зависимости: {extensions}. Прерывание действия. Пожалуйста, отключите одно из расширений и попробуйте ещё раз.",
@@ -1074,6 +1078,9 @@
                     }
                 },
                 "users": {
+                    "bounced": {
+                        "key": ""
+                    },
                     "email": {
                         "key": "email",
                         "hint": "example@machine.local"
@@ -1081,14 +1088,42 @@
                     "group": {
                         "key": "группа",
                         "hint": "название группы или несколько названий групп"
-                    },
-                    "bounced": {
-                        "key": ""
                     }
                 }
             },
             "group_selector": {
                 "placeholder": "Выбрать группу"
+            },
+            "icon_image_input": {
+                "remove_button": "",
+                "replace_button": "",
+                "upload_button": ""
+            },
+            "icon_picker": {
+                "count_text": "",
+                "families": {
+                    "brands": "",
+                    "classic": "",
+                    "duotone": "",
+                    "sharp": "",
+                    "sharp_duotone": ""
+                },
+                "family_label": "",
+                "forced_style_text": "",
+                "label": "",
+                "more_text": "",
+                "no_results_text": "",
+                "open_button": "",
+                "remove_button": "",
+                "search_placeholder": "",
+                "unreadable_text": "",
+                "use_button": "",
+                "weights": {
+                    "light": "",
+                    "regular": "",
+                    "solid": "",
+                    "thin": ""
+                }
             },
             "input": {
                 "clear_button": "Очистить поле"
@@ -1186,41 +1221,6 @@
                 "humanTimeLong": "ll",
                 "scrubber": "DD/MM/YYYY",
                 "userListJoinDate": "LLL"
-            },
-            "confirm_modal": {
-                "cancel_button": "",
-                "confirm_button": ""
-            },
-            "icon_image_input": {
-                "remove_button": "",
-                "replace_button": "",
-                "upload_button": ""
-            },
-            "icon_picker": {
-                "count_text": "",
-                "families": {
-                    "brands": "",
-                    "classic": "",
-                    "duotone": "",
-                    "sharp": "",
-                    "sharp_duotone": ""
-                },
-                "family_label": "",
-                "forced_style_text": "",
-                "label": "",
-                "more_text": "",
-                "no_results_text": "",
-                "open_button": "",
-                "remove_button": "",
-                "search_placeholder": "",
-                "unreadable_text": "",
-                "use_button": "",
-                "weights": {
-                    "light": "",
-                    "regular": "",
-                    "solid": "",
-                    "thin": ""
-                }
             }
         },
         "views": {
@@ -1263,9 +1263,6 @@
                 "method_not_allowed": "Эта страница не поддерживает такой метод запроса.",
                 "not_authenticated": "У вас нет прав доступа к этой странице. Попробуйте ещё раз после входа в свой аккаунт.",
                 "not_found": "Страница по вашему запросу не найдена.",
-                "not_found_return_link": "Вернуться на {forum}",
-                "permission_denied": "У вас нет прав доступа к этой странице.",
-                "unknown": "Произошла ошибка при попытке загрузить страницу.",
                 "not_found_actions_label": "",
                 "not_found_description": "",
                 "not_found_discussions_link": "",
@@ -1273,7 +1270,10 @@
                 "not_found_search_button": "",
                 "not_found_search_label": "",
                 "not_found_search_placeholder": "",
-                "not_found_title": ""
+                "not_found_title": "",
+                "not_found_return_link": "Вернуться на {forum}",
+                "permission_denied": "У вас нет прав доступа к этой странице.",
+                "unknown": "Произошла ошибка при попытке загрузить страницу."
             },
             "index": {
                 "all_discussions_heading": "=> core.ref.all_discussions",
@@ -1297,6 +1297,10 @@
                 "title": "=> core.ref.log_in",
                 "too_many_attempts_message": "=> core.ref.too_many_login_attempts_message"
             },
+            "offline": {
+                "text": "",
+                "title": ""
+            },
             "reset_password": {
                 "confirm_password_label": "Подтвердить пароль",
                 "new_password_label": "Новый пароль",
@@ -1312,24 +1316,20 @@
                 "success_message": "Вы успешно отписались от уведомлений типа «{type}» с форума {forumTitle}. Если захотите получать их снова, [измените настройки]({settingsLink}).",
                 "invalid_message": "Ссылка для отписки недействительна или уже была использована. Для изменения настройки почтовых уведомлений на форуме {forumTitle} [проверьте свои настройки]({settingsLink})."
             },
-            "offline": {
-                "text": "",
-                "title": ""
-            },
             "unsubscribe_email_error": {
                 "title": ""
             }
         },
         "api": {
+            "app_icon_too_small_message": "",
+            "image_set_by_code_message": "",
+            "image_set_by_theme_message": "",
             "invalid_username_message": "Имя пользователя может содержать только буквы, цифры и дефисы. Оно должно содержать хотя бы одну букву.",
             "invalid_filter_type": {
                 "must_be_numeric_message": "Фильтр {filter} должен быть числовым.",
                 "must_not_be_array_message": "Фильтр {filter} не должен быть массивом.",
                 "must_not_be_multidimensional_array_message": "Фильтр {filter} не должен быть многомерным массивом."
-            },
-            "app_icon_too_small_message": "",
-            "image_set_by_code_message": "",
-            "image_set_by_theme_message": ""
+            }
         },
         "email": {
             "greeting": "Здравствуйте, {displayName},",
@@ -1344,12 +1344,12 @@
                 "footer": {
                     "main_text": "Это письмо отправлено на адрес {email}, потому что вы подписаны на уведомления «{type}» на [[{forumTitle}]]({forumUrl}).",
                     "main_text_plain": "Это письмо отправлено на адрес {email}, потому что вы подписаны на уведомления «{type}» на форуме {forumTitle}.",
+                    "main_text_generic": "",
+                    "main_text_generic_plain": "",
                     "unsubscribe_text": "Если вы больше не хотите получать такие уведомления, [отпишитесь здесь]({unsubscribeLink}).",
                     "unsubscribe_text_plain": "Если вы больше не хотите получать такие уведомления, перейдите по ссылке для отписки: {unsubscribeLink}",
                     "settings_text": "Управлять настройками уведомлений можно [здесь]({settingsLink}).",
-                    "settings_text_plain": "Управлять настройками уведомлений: {settingsLink}",
-                    "main_text_generic": "",
-                    "main_text_generic_plain": ""
+                    "settings_text_plain": "Управлять настройками уведомлений: {settingsLink}"
                 }
             },
             "activate_account": {
@@ -1400,6 +1400,9 @@
             "generic_confirmation_message": "Вы уверены, что хотите продолжить? Это действие невозможно отменить.",
             "icon": "Иконка",
             "icon_text": "Введите название любого класса иконки <a>Font Awesome</a>, <em>включая</em> префикс. Например, <code>fas fa-flag</code> или <code>fa-solid fa-flag</code>.",
+            "icon_image": "",
+            "icon_image_text": "",
+            "icon_image_animated_webp_text": "",
             "invalid_login_message": "Указаны неверные данные для входа.",
             "light_hc_mode_label": "Контрастная светлая",
             "light_mode_label": "Светлая",
@@ -1443,10 +1446,7 @@
             "users": "Пользователи",
             "view": "Посмотреть",
             "write_a_reply": "Написать ответ...",
-            "you": "Вы",
-            "icon_image": "",
-            "icon_image_text": "",
-            "icon_image_animated_webp_text": ""
+            "you": "Вы"
         },
         "group": {
             "admin": "Админ",

@@ -28,16 +28,16 @@
             "sub_controls": {
                 "follow_button": "=> flarum-subscriptions.ref.follow",
                 "following_button": "=> flarum-subscriptions.ref.following",
+                "following_option": "",
                 "following_text": "Budite obavješteni o svim odgovorima.",
                 "ignoring_button": "=> flarum-subscriptions.ref.ignoring",
+                "ignoring_option": "",
                 "ignoring_text": "Ne budite ikad obavješteni. Sakrij s popisa rasprava.",
                 "not_following_button": "Ne pratim",
+                "not_following_option": "",
                 "not_following_text": "Budite obavješteni samo kad vas se @spomene.",
                 "notify_alert_tooltip": "Dobijte forumsku obavijest kad bude novih objava",
-                "notify_email_tooltip": "Dobijte e-mail kad bude novih objava",
-                "following_option": "",
-                "ignoring_option": "",
-                "not_following_option": ""
+                "notify_email_tooltip": "Dobijte e-mail kad bude novih objava"
             }
         },
         "email": {

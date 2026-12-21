@@ -8,6 +8,8 @@
         "alpha": "A(z) :attribute mező kizárólag betűket tartalmazhat.",
         "alpha_dash": "A(z) :attribute mező kizárólag betűket, számokat, kötőjeleket és aláhúzásokat tartalmazhat.",
         "alpha_num": "A(z) :attribute mező kizárólag betűket és számokat tartalmazhat.",
+        "animated_webp": "",
+        "animation_resolution": "",
         "array": "A(z) :attribute mezőnek tömbnek kell lennie.",
         "ascii": "A(z) :attribute mező kizárólag egy bájtos alfanumerikus karaktereket és szimbólumokat tartalmazhat.",
         "before": "A(z) :attribute mezőnek :date előtti dátumnak kell lennie.",
@@ -41,6 +43,8 @@
         "exists": "A kiválasztott :attribute érvénytelen.",
         "extensions": "A(z) :attribute mezőnek a következő kiterjesztések egyikét kell tartalmaznia: :values.",
         "file": "A(z) :attribute mezőnek fájlnak kell lennie.",
+        "file_too_large": "A(z) :attribute túl nagy.",
+        "file_upload_failed": "A(z) :attribute feltöltése sikertelen.",
         "filled": "A(z) :attribute megadása kötelező.",
         "gt": {
             "array": "A(z) :attribute mezőnek több mint :value eleműnek kell lennie.",
@@ -154,10 +158,6 @@
             "name_plural": "többes számú név",
             "tag_count_primary": "elsődleges címkék száma",
             "tag_count_secondary": "másodlagos címkék száma"
-        },
-        "animated_webp": "",
-        "animation_resolution": "",
-        "file_too_large": "A(z) :attribute túl nagy.",
-        "file_upload_failed": "A(z) :attribute feltöltése sikertelen."
+        }
     }
 }

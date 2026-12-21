@@ -43,6 +43,20 @@
                 "process_export_for_others": "Diğer kullanıcılar için veri aktarımlarını talep etme ve alma",
                 "see_anonymized_user_badges": "Anonimleştirilmiş kullanıcı rozetlerini görün"
             },
+            "sections": {
+                "anonymization": {
+                    "description": "",
+                    "label": ""
+                },
+                "erasure": {
+                    "description": "",
+                    "label": ""
+                },
+                "overview": {
+                    "description": "",
+                    "label": ""
+                }
+            },
             "settings": {
                 "allow_anonymization": "Silme istekleri için anonimleştirmeye izin ver",
                 "allow_anonymization_help": "Varsayılan seçenektir ve çoğu topluluk için önerilir. Bu modda, gönderiler/yorumlar GDPR'nin izin verdiği ölçüde mümkün olduğu kadar korunacak, ancak kullanıcıyı tanımlayabilecek tüm bilgiler kaldırılacaktır.",
@@ -70,20 +84,6 @@
                         }
                     }
                 }
-            },
-            "sections": {
-                "anonymization": {
-                    "description": "",
-                    "label": ""
-                },
-                "erasure": {
-                    "description": "",
-                    "label": ""
-                },
-                "overview": {
-                    "description": "",
-                    "label": ""
-                }
             }
         },
         "lib": {
@@ -94,6 +94,11 @@
                 },
                 "discussions": {
                     "export_description": "Kullanıcının başlattığı tüm tartışmaları dışa aktarır. Veriler başlık ve oluşturma tarihiyle sınırlıdır."
+                },
+                "emailbounceevents": {
+                    "anonymize_description": "",
+                    "delete_description": "",
+                    "export_description": ""
                 },
                 "forum": {
                     "export_description": "Forum başlığını, bağlantıyı, kullanıcı adını, e-postayı ve geçerli tarihi dışa aktarır."
@@ -113,11 +118,6 @@
                     "anonymize_description": "Kullanıcı tablosundaki tüm sütunları null olarak ayarlar. Boş olmayan sütunlar varsayılan değerlerine veya özel değerlerine ayarlanır. Parola değiştirilir, tercihler varsayılan olarak ayarlanır ve tüm gruplar kaldırılır.",
                     "delete_description": "Kullanıcıyı veritabanından siler.",
                     "export_description": "Kullanıcı tablosundan verileri dışa aktarır. id, password hariç tüm sütunlar."
-                },
-                "emailbounceevents": {
-                    "anonymize_description": "",
-                    "delete_description": "",
-                    "export_description": ""
                 }
             },
             "request_data": {
@@ -158,8 +158,8 @@
                 "title": "{username} adlı kullanıcının hesabını sil",
                 "text": "{username}'in hesabını silmek istediğinizden emin misiniz?\n\nBu eylem geri alınamaz.\n",
                 "modal_delete_button": "Varsayılan eylemi kullanarak sil",
-                "delete_button": "Sil",
-                "no_method_enabled": ""
+                "no_method_enabled": "",
+                "delete_button": "Sil"
             },
             "erasure_requests": {
                 "empty_text": "Bekleyen hesap silme talebi yok",

@@ -101,7 +101,6 @@
                     "min_length_label": "",
                     "min_length_help": ""
                 },
-                "title": "",
                 "sessions": {
                     "section_label": "",
                     "lifetime_label": "",
@@ -135,7 +134,8 @@
                         "label": "",
                         "help": ""
                     }
-                }
+                },
+                "title": ""
             },
             "appearance": {
                 "allow_user_color_scheme_label": "",
@@ -158,23 +158,6 @@
                 "email_logo_heading": "",
                 "email_logo_text": "",
                 "enter_hex_message": "Iltimos, oʻn oltilik rang kodini kiriting.",
-                "favicon_heading": "Favicon",
-                "favicon_text": "Forumning yorliq belgisi sifatida ko'rsatiladigan rasmni yuklang.",
-                "logo_heading": "Logotip",
-                "logo_text": "Forum sarlavhasi o'rniga ko'rsatiladigan rasmni yuklang.",
-                "logo_dark_mode_heading": "",
-                "logo_dark_mode_text": "",
-                "show_theme_selector_help": "",
-                "show_theme_selector_label": "",
-                "title": "Ko'rinish",
-                "color_scheme_label": "",
-                "color_schemes": {
-                    "auto_mode_label": "",
-                    "dark_hc_mode_label": "",
-                    "dark_mode_label": "",
-                    "light_hc_mode_label": "",
-                    "light_mode_label": ""
-                },
                 "app_icon_background_help": "",
                 "app_icon_background_label": "",
                 "app_icon_heading": "",
@@ -186,6 +169,12 @@
                 "app_start_page_options": {
                     "home_page": ""
                 },
+                "favicon_heading": "Favicon",
+                "favicon_text": "Forumning yorliq belgisi sifatida ko'rsatiladigan rasmni yuklang.",
+                "logo_heading": "Logotip",
+                "logo_text": "Forum sarlavhasi o'rniga ko'rsatiladigan rasmni yuklang.",
+                "logo_dark_mode_heading": "",
+                "logo_dark_mode_text": "",
                 "open_as_app_help": "",
                 "open_as_app_label": "",
                 "sections": {
@@ -198,8 +187,19 @@
                         "label": ""
                     }
                 },
+                "show_theme_selector_help": "",
+                "show_theme_selector_label": "",
                 "splash_screen_background_help": "",
-                "splash_screen_background_label": ""
+                "splash_screen_background_label": "",
+                "title": "Ko'rinish",
+                "color_scheme_label": "",
+                "color_schemes": {
+                    "auto_mode_label": "",
+                    "dark_hc_mode_label": "",
+                    "dark_mode_label": "",
+                    "light_hc_mode_label": "",
+                    "light_mode_label": ""
+                }
             },
             "basics": {
                 "all_discussions_label": "=> core.ref.all_discussions",
@@ -217,34 +217,11 @@
                 "avatar_driver_text": "",
                 "forum_description_heading": "Forum tavsifi",
                 "forum_description_text": "Jamiyatingizni tavsiflovchi qisqa yoki ikkita jumla kiriting. Bu meta tegda paydo bo'ladi va qidiruv tizimlarida ko'rsatiladi.",
+                "forum_short_name_heading": "",
+                "forum_short_name_text": "",
                 "forum_title_heading": "Forum sarlavhasi",
                 "home_page_heading": "Bosh sahifa",
                 "home_page_text": "Sizning forumingizga tashrif buyurgan foydalanuvchilar birinchi marta ko'radigan sahifani tanlang.",
-                "show_language_selector_label": "Til selektorini ko'rsatish",
-                "slug_driver_options": {
-                    "discussions": {
-                        "default": "",
-                        "utf8": ""
-                    },
-                    "users": {
-                        "default": "",
-                        "id": "",
-                        "id_with_display_name": ""
-                    }
-                },
-                "slug_driver_heading": "Yo'llar drayveri: {model}",
-                "slug_driver_text": "Ushbu modelni siljitish uchun ishlatiladigan drayverni tanlang.",
-                "title": "Asoslari",
-                "welcome_banner_heading": "Xush kelibsiz banneri",
-                "welcome_banner_text": "Barcha Muhokamalar sahifasidagi bannerda ko'rsatiladigan matnni sozlang. Buni forumingizga mehmonlarni kutib olish uchun foydalaning.",
-                "abandoned_extensions_heading": "",
-                "abandoned_extensions_text": "",
-                "abandoned_extensions_sync_button": "",
-                "abandoned_extensions_sync_success": "",
-                "abandoned_extensions_sync_error": "",
-                "abandoned_extensions_notify_admins_label": "",
-                "forum_short_name_heading": "",
-                "forum_short_name_text": "",
                 "sections": {
                     "extensions": {
                         "description": "",
@@ -271,8 +248,31 @@
                         "label": ""
                     }
                 },
+                "show_language_selector_label": "Til selektorini ko'rsatish",
                 "show_post_source_label": "",
-                "show_post_source_text": ""
+                "show_post_source_text": "",
+                "slug_driver_options": {
+                    "discussions": {
+                        "default": "",
+                        "utf8": ""
+                    },
+                    "users": {
+                        "default": "",
+                        "id": "",
+                        "id_with_display_name": ""
+                    }
+                },
+                "slug_driver_heading": "Yo'llar drayveri: {model}",
+                "slug_driver_text": "Ushbu modelni siljitish uchun ishlatiladigan drayverni tanlang.",
+                "title": "Asoslari",
+                "welcome_banner_heading": "Xush kelibsiz banneri",
+                "welcome_banner_text": "Barcha Muhokamalar sahifasidagi bannerda ko'rsatiladigan matnni sozlang. Buni forumingizga mehmonlarni kutib olish uchun foydalaning.",
+                "abandoned_extensions_heading": "",
+                "abandoned_extensions_text": "",
+                "abandoned_extensions_sync_button": "",
+                "abandoned_extensions_sync_success": "",
+                "abandoned_extensions_sync_error": "",
+                "abandoned_extensions_notify_admins_label": ""
             },
             "create_user": {
                 "email_placeholder": "",
@@ -387,6 +387,11 @@
                 "detail": "",
                 "label": ""
             },
+            "streaming-warning": {
+                "check_again_button": "",
+                "detail": "",
+                "label": ""
+            },
             "edit_css": {
                 "customize_text": "Flarumning <a>standart uslublari</a> ustiga qo'llanilishi uchun o'zingizning Less/CSS kodingizni qo'shish orqali forumingiz ko'rinishini moslashtiring.",
                 "submit_button": "=> core.ref.save_changes",
@@ -403,15 +408,15 @@
                 "delete_confirmation": "Bu guruhni oʻchirib tashlamoqchimisiz? Guruh a'zolari o'chirilmaydi.",
                 "hide_label": "Forumda yashirish",
                 "icon_label": "=> core.ref.icon",
+                "icon_image_label": "",
+                "icon_image_animated_webp_text": "",
+                "icon_image_text": "",
                 "icon_text": "=> core.ref.icon_text",
                 "name_label": "Nomi",
                 "plural_placeholder": "Ko‘plik (masalan, Modlar)",
                 "singular_placeholder": "Birlik (masalan, Mod)",
                 "submit_button": "=> core.ref.save_changes",
-                "title": "Guruh yaratish",
-                "icon_image_label": "",
-                "icon_image_animated_webp_text": "",
-                "icon_image_text": ""
+                "title": "Guruh yaratish"
             },
             "edit_header": {
                 "customize_text": "=> core.ref.custom_header_text",
@@ -420,6 +425,8 @@
             },
             "email": {
                 "addresses_heading": "Manzillar",
+                "bounce_handling_heading": "",
+                "bounce_handling_text": "",
                 "description": "Forumingiz elektron pochta xabarlarini yuborish uchun foydalanadigan drayver, sozlamalar va manzillarni sozlang.",
                 "driver_heading": "Drayverni tanlang",
                 "driver_label": "Drayver",
@@ -439,6 +446,8 @@
                 "mail_mailgun_domain_label": "Domen",
                 "mail_mailgun_region_label": "Hudud",
                 "mail_mailgun_secret_label": "Maxfiy kalit",
+                "mail_mailgun_webhook_signing_key_label": "",
+                "mail_mailgun_webhook_signing_key_help": "",
                 "mail_password_label": "=> core.ref.password",
                 "mail_port_label": "Port",
                 "mail_postmark_message_stream_label": "",
@@ -447,21 +456,10 @@
                 "mail_smtp_verify_peer_help": "",
                 "mail_username_label": "=> core.ref.username",
                 "mailgun_heading": "Pochta quroli sozlamalari",
+                "mailgun_description": "",
                 "postmark_heading": "",
                 "postmark_description": "",
                 "not_sending_message": "Flarum hozirda elektron pochta xabarlarini yubormaydi. Buning sababi tanlangan drayver yoki uning konfiguratsiyasidagi xatolar bo'lishi mumkin.",
-                "send_test_mail_button": "Jo'natish",
-                "send_test_mail_heading": "Sinov xatini yuborish",
-                "send_test_mail_success": "Sinov xati muvaffaqiyatli yuborildi!",
-                "send_test_mail_text": "Bu sizning {email} manzilingizga yuqoridagi konfiguratsiyadan foydalangan holda xat yuboradi.",
-                "smtp_heading": "SMTP sozlamalar",
-                "smtp_description": "",
-                "title": "=> core.ref.email",
-                "bounce_handling_heading": "",
-                "bounce_handling_text": "",
-                "mail_mailgun_webhook_signing_key_label": "",
-                "mail_mailgun_webhook_signing_key_help": "",
-                "mailgun_description": "",
                 "sections": {
                     "sending": {
                         "description": "",
@@ -472,14 +470,35 @@
                 "register_webhook_success": "",
                 "unregister_webhook_button": "",
                 "unregister_webhook_success": "",
+                "send_test_mail_button": "Jo'natish",
+                "send_test_mail_heading": "Sinov xatini yuborish",
+                "send_test_mail_success": "Sinov xati muvaffaqiyatli yuborildi!",
+                "send_test_mail_text": "Bu sizning {email} manzilingizga yuqoridagi konfiguratsiyadan foydalangan holda xat yuboradi.",
+                "smtp_heading": "SMTP sozlamalar",
+                "smtp_description": "",
                 "suppress_bounced_label": "",
                 "suppress_bounced_help": "",
+                "title": "=> core.ref.email",
                 "webhook_password_label": "",
                 "webhook_url_label": "",
                 "webhook_url_help": "",
                 "webhook_url_provision_help": "",
                 "webhook_username_label": "",
                 "webhook_username_help": ""
+            },
+            "email_bounces": {
+                "title": "",
+                "about": "",
+                "refresh": "",
+                "load_error": "",
+                "period_hour": "",
+                "period_week": "",
+                "period_month": "",
+                "period_total": "",
+                "affected": "",
+                "recovered": "",
+                "not_configured": "",
+                "view_affected": ""
             },
             "extension": {
                 "abandoned_no_replacement": "",
@@ -491,6 +510,7 @@
                 "disabled": "Oʻchirilgan",
                 "enable_to_see": "Sozlamalarni ko'rish va o'zgartirish uchun kengaytmani yoqing.",
                 "enabled": "Yoqilgan",
+                "general_tab": "",
                 "info_links": {
                     "discuss": "Muhokama qiling",
                     "documentation": "Hujjatlar",
@@ -501,6 +521,7 @@
                 },
                 "no_permissions": "Bu kengaytmada ruxsat yo‘q.",
                 "no_settings": "Bu kengaytmada sozlamalar yo‘q.",
+                "no_settings_or_permissions": "",
                 "open_modal": "Ochiq sozlamalar",
                 "permissions_title": "Ruxsatlar",
                 "purge_button": "Tozalash",
@@ -519,8 +540,6 @@
                     "title_extension": ""
                 },
                 "safe_mode_warning": "",
-                "general_tab": "",
-                "no_settings_or_permissions": "",
                 "unsaved_changes": ""
             },
             "header": {
@@ -591,6 +610,7 @@
                 "participate_heading": "Qatnashish",
                 "post_without_throttle_label": "Kutmasdan ko'p marta javob berish",
                 "read_heading": "O'qish",
+                "remove_scope_button": "",
                 "remove_scope_label": "",
                 "remove_scope_confirmation": "",
                 "rename_discussions_label": "Muhokama nomini o'zgartirish",
@@ -602,8 +622,7 @@
                 "view_forum_label": "Forumni ko'rish (muhokamalar va foydalanuvchilar)",
                 "view_hidden_groups_label": "Yashirin guruhlarni ko'rish",
                 "view_last_seen_at_label": "Har doim foydalanuvchini so'ngi tashrifini ko'rish",
-                "view_post_ips_label": "Post IP adresini ko'rish",
-                "remove_scope_button": ""
+                "view_post_ips_label": "Post IP adresini ko'rish"
             },
             "permissions_controls": {
                 "allow_indefinitely_button": "Cheklanmagan",
@@ -628,13 +647,14 @@
             },
             "upload_image": {
                 "remove_button": "=> core.ref.remove",
-                "upload_button": "Rasm tanlang...",
                 "set_by_extension_text": "",
-                "set_in_code_text": ""
+                "set_in_code_text": "",
+                "upload_button": "Rasm tanlang..."
             },
             "users": {
                 "create_user_button": "",
                 "description": "Forumdagi foydalanuvchilar ro'yxati.",
+                "filters_label": "",
                 "grid": {
                     "columns": {
                         "display_name": {
@@ -644,6 +664,10 @@
                             "title": "=> core.ref.email",
                             "visibility_hide": "Emailni yashirish",
                             "visibility_show": "Emailni ko'rsatish"
+                        },
+                        "email_bounced": {
+                            "title": "",
+                            "bounced": ""
                         },
                         "group_badges": {
                             "no_badges": "Yo'q",
@@ -665,37 +689,13 @@
                         "username": {
                             "profile_link_tooltip": "{username}ning profilini ko'rish",
                             "title": "=> core.ref.username"
-                        },
-                        "email_bounced": {
-                            "title": "",
-                            "bounced": ""
                         }
                     },
                     "invalid_column_content": "Yaroqsiz"
                 },
                 "search_placeholder": "",
                 "title": "=> core.ref.users",
-                "total_users": "Jami foydalanuvchilar: {count}",
-                "filters_label": ""
-            },
-            "streaming-warning": {
-                "check_again_button": "",
-                "detail": "",
-                "label": ""
-            },
-            "email_bounces": {
-                "title": "",
-                "about": "",
-                "refresh": "",
-                "load_error": "",
-                "period_hour": "",
-                "period_week": "",
-                "period_month": "",
-                "period_total": "",
-                "affected": "",
-                "recovered": "",
-                "not_configured": "",
-                "view_affected": ""
+                "total_users": "Jami foydalanuvchilar: {count}"
             }
         },
         "forum": {
@@ -714,12 +714,12 @@
             },
             "composer": {
                 "close_tooltip": "Yopish",
+                "discard_button": "",
                 "exit_full_screen_tooltip": "To'liq ekrandan chiqish",
                 "full_screen_tooltip": "To'liq ekran",
+                "keep_writing_button": "",
                 "minimize_tooltip": "Kichraytirish",
                 "preview_tooltip": "Oldindan ko'rish",
-                "discard_button": "",
-                "keep_writing_button": "",
                 "restore_tooltip": ""
             },
             "composer_discussion": {
@@ -790,16 +790,16 @@
             "index": {
                 "all_discussions_link": "=> core.ref.all_discussions",
                 "cannot_start_discussion_button": "Muhokama yasaolmaysiz",
+                "mark_all_as_read_button": "",
                 "mark_all_as_read_confirmation": "Barcha muhokamalarni o'qildi deb belgilashga ishonchingiz komilmi?",
                 "mark_all_as_read_tooltip": "=> core.ref.mark_all_as_read",
+                "mark_filtered_as_read_button": "",
+                "mark_filtered_as_read_confirmation": "",
                 "meta_title_text": "=> core.ref.all_discussions",
                 "refresh_tooltip": "",
                 "start_discussion_button": "=> core.ref.start_a_discussion",
                 "skip_to_main_content": "",
-                "toggle_sidenav_dropdown_accessible_label": "Navigatsiya menyusi",
-                "mark_all_as_read_button": "",
-                "mark_filtered_as_read_button": "",
-                "mark_filtered_as_read_confirmation": ""
+                "toggle_sidenav_dropdown_accessible_label": "Navigatsiya menyusi"
             },
             "index_sort": {
                 "az_button": "",
@@ -823,6 +823,7 @@
                 "username_or_email_placeholder": ""
             },
             "notifications": {
+                "delete_all_button": "",
                 "delete_all_confirm": "",
                 "delete_all_tooltip": "",
                 "discussion_renamed_text": "{username} sarlavhani o'zgartirdi",
@@ -831,8 +832,7 @@
                 "mark_as_read_tooltip": "O'qildi deb belgilash",
                 "title": "=> core.ref.notifications",
                 "toggle_dropdown_accessible_label": "Xabarlarni ko'rish",
-                "tooltip": "=> core.ref.notifications",
-                "delete_all_button": ""
+                "tooltip": "=> core.ref.notifications"
             },
             "post": {
                 "edited_text": "O'zgartirildi",
@@ -977,6 +977,10 @@
                 "edit_button": "=> core.ref.edit",
                 "toggle_dropdown_accessible_label": "Foydalanuvchi boshqaruv tushadigan menyusi"
             },
+            "user_email_bounced": {
+                "alert_message": "",
+                "update_button": ""
+            },
             "user_email_confirmation": {
                 "alert_message": "=> core.ref.confirmation_email_sent",
                 "resend_button": "Tasdiqlash emailnini qayta jo'natish",
@@ -984,10 +988,6 @@
             },
             "welcome_hero": {
                 "hide": "Salom xabarini yashirish"
-            },
-            "user_email_bounced": {
-                "alert_message": "",
-                "update_button": ""
             }
         },
         "lib": {
@@ -1003,6 +1003,10 @@
             "badge": {
                 "hidden_tooltip": "Yashirin"
             },
+            "confirm_modal": {
+                "cancel_button": "",
+                "confirm_button": ""
+            },
             "dropdown": {
                 "toggle_dropdown_accessible_label": "Ochiladigan menyuni"
             },
@@ -1010,6 +1014,7 @@
                 "label": ""
             },
             "edit_user": {
+                "clear_email_bounce_label": "",
                 "activate_button": "Foydalanuvchini aktivlashtirish",
                 "email_heading": "=> core.ref.email",
                 "email_label": "=> core.ref.email",
@@ -1021,8 +1026,7 @@
                 "title": "=> core.ref.edit_user",
                 "username_heading": "=> core.ref.username",
                 "username_label": "=> core.ref.username",
-                "nothing_available": "Siz bu foydalanuvchini o'zgartira olmaysiz.",
-                "clear_email_bounce_label": ""
+                "nothing_available": "Siz bu foydalanuvchini o'zgartira olmaysiz."
             },
             "error": {
                 "circular_dependencies_message": "",
@@ -1074,6 +1078,9 @@
                     }
                 },
                 "users": {
+                    "bounced": {
+                        "key": ""
+                    },
                     "email": {
                         "key": "",
                         "hint": ""
@@ -1081,14 +1088,42 @@
                     "group": {
                         "key": "",
                         "hint": ""
-                    },
-                    "bounced": {
-                        "key": ""
                     }
                 }
             },
             "group_selector": {
                 "placeholder": ""
+            },
+            "icon_image_input": {
+                "remove_button": "",
+                "replace_button": "",
+                "upload_button": ""
+            },
+            "icon_picker": {
+                "count_text": "",
+                "families": {
+                    "brands": "",
+                    "classic": "",
+                    "duotone": "",
+                    "sharp": "",
+                    "sharp_duotone": ""
+                },
+                "family_label": "",
+                "forced_style_text": "",
+                "label": "",
+                "more_text": "",
+                "no_results_text": "",
+                "open_button": "",
+                "remove_button": "",
+                "search_placeholder": "",
+                "unreadable_text": "",
+                "use_button": "",
+                "weights": {
+                    "light": "",
+                    "regular": "",
+                    "solid": "",
+                    "thin": ""
+                }
             },
             "input": {
                 "clear_button": ""
@@ -1186,41 +1221,6 @@
                 "humanTimeLong": "",
                 "scrubber": "",
                 "userListJoinDate": ""
-            },
-            "confirm_modal": {
-                "cancel_button": "",
-                "confirm_button": ""
-            },
-            "icon_image_input": {
-                "remove_button": "",
-                "replace_button": "",
-                "upload_button": ""
-            },
-            "icon_picker": {
-                "count_text": "",
-                "families": {
-                    "brands": "",
-                    "classic": "",
-                    "duotone": "",
-                    "sharp": "",
-                    "sharp_duotone": ""
-                },
-                "family_label": "",
-                "forced_style_text": "",
-                "label": "",
-                "more_text": "",
-                "no_results_text": "",
-                "open_button": "",
-                "remove_button": "",
-                "search_placeholder": "",
-                "unreadable_text": "",
-                "use_button": "",
-                "weights": {
-                    "light": "",
-                    "regular": "",
-                    "solid": "",
-                    "thin": ""
-                }
             }
         },
         "views": {
@@ -1263,9 +1263,6 @@
                 "method_not_allowed": "",
                 "not_authenticated": "Bu sahifaga o'tishga sizda ruxsat yo'q. Saytga kirib qaytadan urinib ko'ring.",
                 "not_found": "Siz so'ragan sahifa topilmadi.",
-                "not_found_return_link": "{forum} ga qaytish",
-                "permission_denied": "Sizda bu sahifaga ruxsat yo'q.",
-                "unknown": "Sahifani yuklashda xatolik yuz berdi.",
                 "not_found_actions_label": "",
                 "not_found_description": "",
                 "not_found_discussions_link": "",
@@ -1273,7 +1270,10 @@
                 "not_found_search_button": "",
                 "not_found_search_label": "",
                 "not_found_search_placeholder": "",
-                "not_found_title": ""
+                "not_found_title": "",
+                "not_found_return_link": "{forum} ga qaytish",
+                "permission_denied": "Sizda bu sahifaga ruxsat yo'q.",
+                "unknown": "Sahifani yuklashda xatolik yuz berdi."
             },
             "index": {
                 "all_discussions_heading": "=> core.ref.all_discussions",
@@ -1297,6 +1297,10 @@
                 "title": "",
                 "too_many_attempts_message": ""
             },
+            "offline": {
+                "text": "",
+                "title": ""
+            },
             "reset_password": {
                 "confirm_password_label": "Yangi parolni tasdiqlang",
                 "new_password_label": "Yangi parol",
@@ -1312,24 +1316,20 @@
                 "success_message": "",
                 "invalid_message": ""
             },
-            "offline": {
-                "text": "",
-                "title": ""
-            },
             "unsubscribe_email_error": {
                 "title": ""
             }
         },
         "api": {
+            "app_icon_too_small_message": "",
+            "image_set_by_code_message": "",
+            "image_set_by_theme_message": "",
             "invalid_username_message": "",
             "invalid_filter_type": {
                 "must_be_numeric_message": "",
                 "must_not_be_array_message": "",
                 "must_not_be_multidimensional_array_message": ""
-            },
-            "app_icon_too_small_message": "",
-            "image_set_by_code_message": "",
-            "image_set_by_theme_message": ""
+            }
         },
         "email": {
             "greeting": "",
@@ -1344,12 +1344,12 @@
                 "footer": {
                     "main_text": "",
                     "main_text_plain": "",
+                    "main_text_generic": "",
+                    "main_text_generic_plain": "",
                     "unsubscribe_text": "",
                     "unsubscribe_text_plain": "",
                     "settings_text": "",
-                    "settings_text_plain": "",
-                    "main_text_generic": "",
-                    "main_text_generic_plain": ""
+                    "settings_text_plain": ""
                 }
             },
             "activate_account": {
@@ -1400,6 +1400,9 @@
             "generic_confirmation_message": "",
             "icon": "Yorliq",
             "icon_text": "Har qanday <a>FontAwesome</a> klass yorlig'ini kiriting,<code>fas fa-</code>prefiksini <em>o'z ichiga olgan holda</em>.",
+            "icon_image": "",
+            "icon_image_text": "",
+            "icon_image_animated_webp_text": "",
             "invalid_login_message": "",
             "light_hc_mode_label": "",
             "light_mode_label": "",
@@ -1443,10 +1446,7 @@
             "users": "Foydalanuvchilar",
             "view": "Ko'rish",
             "write_a_reply": "Javob yozish...",
-            "you": "Siz",
-            "icon_image": "",
-            "icon_image_text": "",
-            "icon_image_animated_webp_text": ""
+            "you": "Siz"
         },
         "group": {
             "admin": "Admin",

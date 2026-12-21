@@ -9,16 +9,6 @@
             "permissions": {
                 "edit_own_nickname_label": "Upravte Vašu prezývku"
             },
-            "settings": {
-                "max_label": "Maximálna dĺžka prezývok",
-                "min_label": "Minimálna dĺžka prezývok",
-                "random_username_label": "Náhodne vyberať používateľské mená",
-                "random_username_help": "Toto nastavenie skryje pole `username`počas registrácie a namiesto toho použije náhodne vygenerované číslo. Taktiež to spôsobí, že pole `nickname` bude povinné. Zmeny sa prejavia iba pokiaľ je povolené nastavenie \"Povoliť vyberať prezývky počas registrácie\".",
-                "regex_label": "Regulárny výraz pre validáciu",
-                "set_on_registration_label": "Povoliť vyberať prezývky počas registrácie",
-                "unique_label": "Vyžadovať originálne prezývky"
-            },
-            "wrong_driver": "Aby tento doplnok fungoval, musíte na stránke <a><strong>Základné nastavenia</strong></a> vybrať \"nickname\" ako ovládač pre zobrazovanie mien.",
             "sections": {
                 "registration": {
                     "description": "",
@@ -28,7 +18,17 @@
                     "description": "",
                     "label": ""
                 }
-            }
+            },
+            "settings": {
+                "max_label": "Maximálna dĺžka prezývok",
+                "min_label": "Minimálna dĺžka prezývok",
+                "random_username_label": "Náhodne vyberať používateľské mená",
+                "random_username_help": "Toto nastavenie skryje pole `username`počas registrácie a namiesto toho použije náhodne vygenerované číslo. Taktiež to spôsobí, že pole `nickname` bude povinné. Zmeny sa prejavia iba pokiaľ je povolené nastavenie \"Povoliť vyberať prezývky počas registrácie\".",
+                "regex_label": "Regulárny výraz pre validáciu",
+                "set_on_registration_label": "Povoliť vyberať prezývky počas registrácie",
+                "unique_label": "Vyžadovať originálne prezývky"
+            },
+            "wrong_driver": "Aby tento doplnok fungoval, musíte na stránke <a><strong>Základné nastavenia</strong></a> vybrať \"nickname\" ako ovládač pre zobrazovanie mien."
         },
         "api": {
             "invalid_nickname_message": "Táto prezývka je neplatná. Ďalšie informácie o pravidlách pre prezývky získate od správcu fóra."

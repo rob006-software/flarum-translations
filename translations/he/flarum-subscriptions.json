@@ -28,16 +28,16 @@
             "sub_controls": {
                 "follow_button": "=> flarum-subscriptions.ref.follow",
                 "following_button": "=> flarum-subscriptions.ref.following",
+                "following_option": "",
                 "following_text": "קבל התראות לכל התגובות.",
                 "ignoring_button": "=> flarum-subscriptions.ref.ignoring",
+                "ignoring_option": "",
                 "ignoring_text": "אל תקבל התראות לעולם. הסתר מרשימת הדיונים.",
                 "not_following_button": "לא עוקב",
+                "not_following_option": "",
                 "not_following_text": "קבל התראות אך ורק כשאני @מוזכר",
                 "notify_alert_tooltip": "קבלת התראות פורום כשיש פוסטים חדשים",
-                "notify_email_tooltip": "קבל מייל כשיש פוסטים חדשים",
-                "following_option": "",
-                "ignoring_option": "",
-                "not_following_option": ""
+                "notify_email_tooltip": "קבל מייל כשיש פוסטים חדשים"
             }
         },
         "email": {

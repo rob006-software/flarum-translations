@@ -42,6 +42,20 @@
                 "process_export_for_others": "",
                 "see_anonymized_user_badges": ""
             },
+            "sections": {
+                "anonymization": {
+                    "description": "",
+                    "label": ""
+                },
+                "erasure": {
+                    "description": "",
+                    "label": ""
+                },
+                "overview": {
+                    "description": "",
+                    "label": ""
+                }
+            },
             "settings": {
                 "allow_anonymization": "",
                 "allow_anonymization_help": "",
@@ -69,20 +83,6 @@
                         }
                     }
                 }
-            },
-            "sections": {
-                "anonymization": {
-                    "description": "",
-                    "label": ""
-                },
-                "erasure": {
-                    "description": "",
-                    "label": ""
-                },
-                "overview": {
-                    "description": "",
-                    "label": ""
-                }
             }
         },
         "lib": {
@@ -92,6 +92,11 @@
                     "export_description": ""
                 },
                 "discussions": {
+                    "export_description": ""
+                },
+                "emailbounceevents": {
+                    "anonymize_description": "",
+                    "delete_description": "",
                     "export_description": ""
                 },
                 "forum": {
@@ -109,11 +114,6 @@
                     "export_description": ""
                 },
                 "user": {
-                    "anonymize_description": "",
-                    "delete_description": "",
-                    "export_description": ""
-                },
-                "emailbounceevents": {
                     "anonymize_description": "",
                     "delete_description": "",
                     "export_description": ""
@@ -157,8 +157,8 @@
                 "title": "",
                 "text": "",
                 "modal_delete_button": "",
-                "delete_button": "ลบ",
-                "no_method_enabled": ""
+                "no_method_enabled": "",
+                "delete_button": "ลบ"
             },
             "erasure_requests": {
                 "empty_text": "",

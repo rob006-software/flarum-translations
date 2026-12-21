@@ -4,15 +4,15 @@
             "permissions": {
                 "mention_groups_label": "Упоминание групп пользователей"
             },
-            "settings": {
-                "allow_username_format_label": "Разрешить старый формат упоминания (@Username)",
-                "allow_username_format_text": "Текущий формат упоминания пользователя: @\"Display Name\"#ID.\nДанная настройка позволяет задействовать старый формат упоминания (@Username). Но старый формат всё равно будет преобразован в новый при сохранении сообщения.\n"
-            },
             "sections": {
                 "format": {
                     "description": "",
                     "label": ""
                 }
+            },
+            "settings": {
+                "allow_username_format_label": "Разрешить старый формат упоминания (@Username)",
+                "allow_username_format_text": "Текущий формат упоминания пользователя: @\"Display Name\"#ID.\nДанная настройка позволяет задействовать старый формат упоминания (@Username). Но старый формат всё равно будет преобразован в новый при сохранении сообщения.\n"
             }
         },
         "forum": {
@@ -32,13 +32,13 @@
             },
             "post": {
                 "mentioned_by_more_text": "Ещё {count} ответов.",
+                "mentioned_by_self_only_text": "",
                 "mentioned_by_self_text": "{users} ответили на это сообщение.",
                 "mentioned_by_text": "{users} ответили на это сообщение.",
                 "others_text": "=> core.ref.some_others",
                 "quote_button": "Цитата",
                 "reply_link": "=> core.ref.reply",
-                "you_text": "=> core.ref.you",
-                "mentioned_by_self_only_text": ""
+                "you_text": "=> core.ref.you"
             },
             "settings": {
                 "notify_post_mentioned_label": "Кто-то ответил на моё сообщение",

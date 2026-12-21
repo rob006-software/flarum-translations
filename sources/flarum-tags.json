@@ -19,15 +19,15 @@
                 "description_label": "Description",
                 "hide_label": "Hide from All Discussions",
                 "icon_label": "=> core.ref.icon",
+                "icon_image_label": "=> core.ref.icon_image",
+                "icon_image_animated_webp_text": "=> core.ref.icon_image_animated_webp_text",
+                "icon_image_text": "=> core.ref.icon_image_text",
                 "icon_text": "=> core.ref.icon_text",
                 "name_label": "=> flarum-tags.ref.name",
                 "name_placeholder": "=> flarum-tags.ref.name",
                 "slug_label": "Slug",
                 "submit_button": "=> core.ref.save_changes",
-                "title": "Create Tag",
-                "icon_image_label": "=> core.ref.icon_image",
-                "icon_image_animated_webp_text": "=> core.ref.icon_image_animated_webp_text",
-                "icon_image_text": "=> core.ref.icon_image_text"
+                "title": "Create Tag"
             },
             "nav": {
                 "tags_button": "=> flarum-tags.ref.tags",
@@ -39,8 +39,18 @@
                 "restrict_by_tag_heading": "Restrict by Tag",
                 "tag_discussions_label": "Tag discussions"
             },
+            "sections": {
+                "requirements": {
+                    "label": "Tag requirements",
+                    "description": "How many tags each new discussion needs. Members with the Bypass tag requirements permission can post with any number."
+                }
+            },
             "settings": {
                 "button_text": "=> flarum-tags.ref.choose_tags"
+            },
+            "tabs": {
+                "settings": "=> flarum-tags.admin.tags.settings_heading",
+                "tags": "=> flarum-tags.ref.tags"
             },
             "tag_settings": {
                 "range_separator_text": " to ",
@@ -58,17 +68,11 @@
                 "primary_heading": "Primary Tags",
                 "secondary_heading": "Secondary Tags",
                 "settings_heading": "Settings"
-            },
-            "sections": {
-                "requirements": {
-                    "label": "Tag requirements",
-                    "description": "How many tags each new discussion needs. Members with the Bypass tag requirements permission can post with any number."
-                }
-            },
-            "tabs": {
-                "settings": "=> flarum-tags.admin.tags.settings_heading",
-                "tags": "=> flarum-tags.ref.tags"
             }
+        },
+        "api": {
+            "cannot_change_is_primary_message": "A tag is made primary or secondary by changing the tag order.",
+            "parent_must_be_primary_message": "The parent must be a primary tag that is not a child itself."
         },
         "forum": {
             "all_tags": {
@@ -132,9 +136,6 @@
             "choose_tags_placeholder": "{count, plural, one {Choose 1 more tag} other {Choose # more tags}}",
             "name": "Name",
             "tags": "Tags"
-        },
-        "api": {
-            "cannot_change_is_primary_message": "A tag is made primary or secondary by changing the tag order."
         }
     },
     "flarum-audit": {

@@ -28,16 +28,16 @@
             "sub_controls": {
                 "follow_button": "=> flarum-subscriptions.ref.follow",
                 "following_button": "=> flarum-subscriptions.ref.following",
+                "following_option": "",
                 "following_text": "सभी उत्तरों से अवगत रहें।",
                 "ignoring_button": "=> flarum-subscriptions.ref.ignoring",
+                "ignoring_option": "",
                 "ignoring_text": "कभी भी सूचित न किया जाए. चर्चा सूची से छिपाएँ।",
                 "not_following_button": "पालन नहीं करते हुए",
+                "not_following_option": "",
                 "not_following_text": "केवल @mentioned होने पर ही सूचित किया जाए।",
                 "notify_alert_tooltip": "नई पोस्ट आने पर फोरम अधिसूचना प्राप्त करें",
-                "notify_email_tooltip": "नई पोस्ट आने पर ईमेल प्राप्त करें",
-                "following_option": "",
-                "ignoring_option": "",
-                "not_following_option": ""
+                "notify_email_tooltip": "नई पोस्ट आने पर ईमेल प्राप्त करें"
             }
         },
         "email": {

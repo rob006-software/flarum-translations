@@ -42,6 +42,20 @@
                 "process_export_for_others": "为其他用户请求并接收导出数据",
                 "see_anonymized_user_badges": "查看匿名化用户徽章"
             },
+            "sections": {
+                "anonymization": {
+                    "description": "",
+                    "label": ""
+                },
+                "erasure": {
+                    "description": "",
+                    "label": ""
+                },
+                "overview": {
+                    "description": "",
+                    "label": ""
+                }
+            },
             "settings": {
                 "allow_anonymization": "允许匿名化处理",
                 "allow_anonymization_help": "默认选项，推荐大多数社区使用。采用此方式时，会在 GDPR 允许的范围内尽可能保留帖子和回复，同时移除所有可识别用户身份的信息。",
@@ -69,20 +83,6 @@
                         }
                     }
                 }
-            },
-            "sections": {
-                "anonymization": {
-                    "description": "",
-                    "label": ""
-                },
-                "erasure": {
-                    "description": "",
-                    "label": ""
-                },
-                "overview": {
-                    "description": "",
-                    "label": ""
-                }
             }
         },
         "lib": {
@@ -93,6 +93,11 @@
                 },
                 "discussions": {
                     "export_description": "导出用户发起的所有讨论，仅包含标题和创建日期。"
+                },
+                "emailbounceevents": {
+                    "anonymize_description": "",
+                    "delete_description": "",
+                    "export_description": ""
                 },
                 "forum": {
                     "export_description": "导出论坛名称、URL、用户名、邮箱和当前日期。"
@@ -112,11 +117,6 @@
                     "anonymize_description": "将用户表中的所有列设为 null。不可为空的列会设为默认值或特殊值，同时修改密码、恢复个人设置默认值并移除所有用户组。",
                     "delete_description": "从数据库中删除该用户。",
                     "export_description": "导出用户表中的数据，包括除 id 和 password 外的所有列。"
-                },
-                "emailbounceevents": {
-                    "anonymize_description": "",
-                    "delete_description": "",
-                    "export_description": ""
                 }
             },
             "request_data": {
@@ -157,8 +157,8 @@
                 "title": "擦除 {username} 的账号数据",
                 "text": "确定要擦除 {username} 的帐号数据吗？\n\n此操作无法撤消。\n",
                 "modal_delete_button": "按默认方式擦除",
-                "delete_button": "擦除",
-                "no_method_enabled": ""
+                "no_method_enabled": "",
+                "delete_button": "擦除"
             },
             "erasure_requests": {
                 "empty_text": "暂无账号数据擦除请求",

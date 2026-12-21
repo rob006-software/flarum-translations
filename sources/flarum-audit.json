@@ -47,7 +47,7 @@
                     "user": "The user the action affected, by username.",
                     "action": "The type of action, e.g. action:post.created.",
                     "client": "How the request was made.",
-                    "ip": "The IP address the action came from.",
+                    "ip": "The IP address the action came from. Also accepts partial addresses and ranges, e.g. ip:192.168, ip:10.0.0.0/8 or ip:2a02:390:9e5c:beef::/64.",
                     "discussion": "Actions affecting a specific discussion, by ID."
                 },
                 "help": {
@@ -65,6 +65,7 @@
                     "tag": "Tag #{id}",
                     "user": "User #{id}"
                 },
+                "unknownPostUser": "an unknown user",
                 "genericResource": {
                     "comment": "Comment",
                     "post": "Post"
@@ -80,9 +81,9 @@
                     "session": "Web session",
                     "api_key": "API key",
                     "access_token": "Access token",
+                    "mcp": "MCP",
                     "cli": "Command line",
-                    "unknown": "Unknown client",
-                    "mcp": "MCP"
+                    "unknown": "Unknown client"
                 },
                 "controls": {
                     "title": "Controls",
@@ -137,27 +138,26 @@
                     "avatar_removed": "Removed {username}'s avatar",
                     "created": "Created {username}'s account",
                     "deleted": "Deleted {username}",
+                    "email_bounced": "Mail to {username} bounced: {reason}",
+                    "email_bounced_unmatched": "Mail to {email} bounced (no matching account): {reason}",
                     "email_changed": "Changed {username}'s email from {old_email} to {new_email}",
                     "email_change_requested": "Requested to change {username}'s email to {new_email}",
+                    "email_complained": "{username} marked mail from the forum as spam",
+                    "email_complained_unmatched": "Mail to {email} was marked as spam (no matching account)",
                     "groups_changed": "Changed {username}'s groups from {old_groups} to {new_groups}",
                     "logged_in": "Logged in {username} account",
                     "logged_in_with_provider": "Logged in {username} account using {provider}",
                     "logged_out": "Logged out {username} account",
+                    "logged_out_everywhere": "Logged out {username} account everywhere",
+                    "login_failed": "Failed to log in to {username}'s account",
+                    "login_failed_unmatched": "Failed to log in with an unknown username or email",
                     "password_changed": "Changed {username}'s password",
                     "password_change_requested": "Requested to change {username}'s password",
                     "password_reset_attempted": "Requested a password reset for {username}",
                     "password_reset_attempted_unmatched": "Requested a password reset for {email} (no matching account)",
                     "provider_connected": "Connected provider {provider} to {username} account",
-                    "username_changed": "Changed {username}'s username from {old_username} to {new_username}",
-                    "email_bounced": "Mail to {username} bounced: {reason}",
-                    "email_bounced_unmatched": "Mail to {email} bounced (no matching account): {reason}",
-                    "email_complained": "{username} marked mail from the forum as spam",
-                    "email_complained_unmatched": "Mail to {email} was marked as spam (no matching account)",
-                    "logged_out_everywhere": "Logged out {username} account everywhere",
-                    "login_failed": "Failed to log in to {username}'s account",
-                    "login_failed_unmatched": "Failed to log in with an unknown username or email"
-                },
-                "unknownPostUser": "an unknown user"
+                    "username_changed": "Changed {username}'s username from {old_username} to {new_username}"
+                }
             }
         }
     }

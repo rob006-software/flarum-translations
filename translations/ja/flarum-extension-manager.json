@@ -1,154 +1,90 @@
 {
     "flarum-extension-manager": {
         "admin": {
-            "auth_config": {
-                "add_label": "新しい認証方式",
-                "add_modal": {
-                    "host_label": "ホスト",
-                    "host_placeholder": "",
-                    "submit_button": "送信",
-                    "token_label": "トークン",
-                    "type_label": "種類",
-                    "unchanged_token_placeholder": "(未変更)",
-                    "username_placeholder": "",
-                    "secret_placeholder": ""
-                },
-                "delete_confirmation": "本当にこの認証方式を削除しますか？",
-                "delete_label": "認証方式を削除",
-                "edit_label": "認証方式を編集",
-                "fields": {
-                    "host": "ホスト",
-                    "token": "トークン",
-                    "username": "",
-                    "password": ""
-                },
-                "no_auth_methods_configured": "認証方式が設定されていません。これは、プライベートリポジトリからのインストールを可能にする高度なオプション機能です。",
-                "remove_button_label": "認証方式を削除",
-                "title": "認証方式",
-                "types": {
-                    "github-oauth": "GitHub OAuth",
-                    "gitlab-oauth": "GitLab OAuth",
-                    "gitlab-token": "GitLab Token",
-                    "bearer": "HTTP Bearer",
-                    "http-basic": ""
-                },
-                "help": "",
-                "stat": "",
-                "remove_host_label": "",
-                "remove_q": "",
-                "submit_button": "",
-                "token_stored": "",
-                "username_stored": "",
-                "show": "",
-                "hide": "",
-                "type_help": {
-                    "github-oauth": "",
-                    "gitlab-token": "",
-                    "bearer": "",
-                    "http-basic": ""
-                },
-                "create_github_token": "",
-                "create_gitlab_token": "",
-                "github_token_note": "",
-                "write_only": ""
+            "actions": {
+                "add": "",
+                "cancel": "",
+                "remove": "",
+                "save": ""
             },
-            "composer": {
-                "add_repository_label": "リポジトリを追加",
-                "delete_repository_confirmation": "本当にこのリポジトリを削除しますか？このリポジトリからインストールされた全ての拡張機能は削除されます。",
-                "delete_repository_label": "リポジトリを削除",
-                "edit_repository_label": "リポジトリを編集",
-                "title": "Composer",
-                "minimum_stability": {
-                    "label": "最低安定度",
-                    "help": "インストールが許可されるパッケージの種類。何をしているのか理解せずに、この設定を変更しないでください。",
-                    "options": {
-                        "stable": "Stable (推奨)",
-                        "rc": "Release Candidate",
-                        "beta": "Beta",
-                        "alpha": "Alpha",
-                        "dev": "Dev"
-                    },
-                    "stat": "",
-                    "recommended": "",
-                    "prefer_stable": "",
-                    "prefer_stable_help": "",
-                    "short": {
-                        "stable": "",
-                        "rc": "",
-                        "alpha": "",
-                        "dev": ""
-                    },
-                    "means": {
-                        "stable": "",
-                        "rc": "",
-                        "beta": "",
-                        "alpha": "",
-                        "dev": ""
-                    }
-                },
-                "repositories": {
-                    "label": "リポジトリ",
-                    "help": "パッケージのインストール元となるリポジトリを追加します。これは高度な機能であり、信頼できないリポジトリは追加しないでください。サーバー上で悪意のあるコードを実行するために使用される可能性があります。\n",
-                    "types": {
-                        "composer": "composer",
-                        "vcs": "",
-                        "path": "",
-                        "artifact": ""
-                    },
-                    "add_modal": {
-                        "name_label": "",
-                        "type_label": "",
-                        "url": "",
-                        "submit_button": ""
-                    },
-                    "none": "",
-                    "stat": "",
-                    "filter": "",
+            "page": {
+                "load_failed": "",
+                "load_timeout": "",
+                "try_again": ""
+            },
+            "sections": {
+                "discover": {
+                    "title": "",
+                    "search": "",
+                    "search_button": "",
+                    "searching": "",
+                    "hint": "",
+                    "against": "",
                     "no_match": "",
-                    "open": "",
-                    "remove_named": "",
-                    "duplicate": "",
-                    "will_add": "",
-                    "type_help": {
-                        "vcs": "",
-                        "composer": "",
-                        "path": ""
+                    "empty_results": "",
+                    "server_error": "",
+                    "show_more": "",
+                    "loading_more": "",
+                    "open_packagist": "",
+                    "tabs": {
+                        "label": "",
+                        "all": "",
+                        "themes": "",
+                        "languages": "",
+                        "widgets": ""
                     },
-                    "placeholders": {
-                        "vcs": "",
-                        "composer": "",
-                        "path": ""
+                    "extension": {
+                        "downloads": "",
+                        "badges": {
+                            "abandoned": ""
+                        },
+                        "abandoned_why": "",
+                        "abandoned_for": "",
+                        "replaced": "",
+                        "replaced_by": "",
+                        "replaced_why": "",
+                        "install_replacement": "",
+                        "installed_as": "",
+                        "replacement_installed": ""
+                    },
+                    "compat": {
+                        "incompatible": "",
+                        "incompatible_why": "",
+                        "unknown": "",
+                        "needs_stability": "",
+                        "prerelease": "",
+                        "checking": ""
                     }
                 },
-                "config_failed": "",
-                "remove_repository_label": ""
-            },
-            "exceptions": {
-                "composer_command_failure": "",
-                "extension_already_installed": "",
-                "extension_not_directly_dependency": "",
-                "extension_not_installed": "",
-                "guessed_cause": {
-                    "extension_incompatible_with_instance": "",
-                    "extension_not_found": "",
-                    "extensions_incompatible_with_new_major": ""
+                "installed": {
+                    "title": ""
+                },
+                "queue": {
+                    "title": "",
+                    "flarum": "",
+                    "none": "",
+                    "operations": {
+                        "extension_install": "",
+                        "extension_remove": "",
+                        "extension_update": ""
+                    },
+                    "statuses": {
+                        "failure": "",
+                        "rolled_back": ""
+                    },
+                    "new_version": "",
+                    "removed_version": "",
+                    "nothing": "",
+                    "migrations": ""
                 }
             },
             "extensions": {
-                "already_installed": "",
-                "check_why_it_failed_updating": "",
                 "install": "",
-                "install_help": "",
-                "proceed": "",
-                "remove": "",
-                "successful_install": "",
-                "successful_remove": "",
-                "successful_update": "",
+                "already_installed": "",
                 "update": "",
-                "update_soft_label": "",
-                "update_hard_label": "",
                 "update_one": "",
                 "repin_confirm": "",
+                "remove": "",
                 "remove_files": "",
                 "remove_confirm": "",
                 "enabled": "",
@@ -161,147 +97,14 @@
                 "open_settings": "",
                 "learn_more": ""
             },
-            "file_permissions": "",
-            "major_updater": {
-                "description": "",
-                "dry_run": "",
-                "dry_run_help": "",
-                "failure": {
-                    "desc": "",
-                    "why": ""
-                },
-                "title": "",
-                "update": ""
-            },
-            "minor_update_confirmation": {
-                "content": ""
-            },
-            "required_php_functions": "",
-            "sections": {
-                "discover": {
-                    "description": "",
-                    "empty_results": "",
-                    "extension": {
-                        "badges": {
-                            "abandoned": "",
-                            "fof": "",
-                            "flarum": ""
-                        },
-                        "downloads": "",
-                        "abandoned_why": "",
-                        "abandoned_for": "",
-                        "replaced": "",
-                        "replaced_by": "",
-                        "replaced_why": "",
-                        "install_replacement": "",
-                        "installed_as": "",
-                        "replacement_installed": ""
-                    },
-                    "search": "",
-                    "server_error": "",
-                    "sort": {
-                        "top": ""
-                    },
-                    "tabs": {
-                        "discover": "",
-                        "extensions": "",
-                        "languages": "",
-                        "themes": "",
-                        "label": "",
-                        "all": "",
-                        "widgets": ""
-                    },
-                    "title": "",
-                    "search_button": "",
-                    "searching": "",
-                    "hint": "",
-                    "against": "",
-                    "no_match": "",
-                    "show_more": "",
-                    "loading_more": "",
-                    "open_packagist": "",
-                    "compat": {
-                        "incompatible": "",
-                        "incompatible_why": "",
-                        "unknown": "",
-                        "needs_stability": "",
-                        "prerelease": "",
-                        "checking": ""
-                    }
-                },
-                "queue": {
-                    "columns": {
-                        "details": "",
-                        "elapsed_time": "",
-                        "peak_memory_used": "",
-                        "operation": "",
-                        "package": "",
-                        "status": ""
-                    },
-                    "none": "",
-                    "operations": {
-                        "extension_install": "",
-                        "extension_remove": "",
-                        "extension_update": "",
-                        "update_check": "",
-                        "update_global": "",
-                        "update_major": "",
-                        "update_minor": "",
-                        "why_not": ""
-                    },
-                    "output_modal": {
-                        "cause_unknown": "",
-                        "command": "",
-                        "guessed_cause": "",
-                        "output": ""
-                    },
-                    "refresh": "",
-                    "statuses": {
-                        "success": "",
-                        "failure": "",
-                        "pending": "",
-                        "running": "",
-                        "rolled_back": ""
-                    },
-                    "task_just_started": "",
-                    "title": "",
-                    "flarum": "",
-                    "new_version": "",
-                    "removed_version": "",
-                    "nothing": "",
-                    "migrations": ""
-                },
-                "settings": {
-                    "title": "",
-                    "description": ""
-                },
-                "installed": {
-                    "title": ""
-                }
-            },
-            "settings": {
-                "title": "",
-                "access_warning": "",
-                "debug_mode_warning": "",
-                "queue_jobs": "",
-                "queue_jobs_help": "",
-                "task_retention_days": "",
-                "task_retention_days_help": ""
-            },
             "updater": {
                 "up_to_date": "",
-                "check_for_updates": "",
-                "flarum": "",
-                "global_update_successful": "",
-                "last_update_checked_at": "",
-                "run_global_update": "",
-                "updater_title": "",
-                "updater_help": "",
                 "some_newer": "",
                 "core_newer": "",
                 "some_newer_and_core": "",
                 "check_line": "",
                 "check_now": "",
+                "check_for_updates": "",
                 "check_overdue": "",
                 "checking": "",
                 "update_all": "",
@@ -318,6 +121,7 @@
                     "open": "",
                     "dismiss": ""
                 },
+                "flarum": "",
                 "core": {
                     "loading": "",
                     "running": "",
@@ -342,21 +146,6 @@
                         "confirm": ""
                     }
                 }
-            },
-            "update_successful": "",
-            "why_not_modal": {
-                "title": ""
-            },
-            "actions": {
-                "add": "",
-                "cancel": "",
-                "remove": "",
-                "save": ""
-            },
-            "page": {
-                "load_failed": "",
-                "load_timeout": "",
-                "try_again": ""
             },
             "release_notes": {
                 "title": "",
@@ -429,6 +218,122 @@
                 "stop_confirm": "",
                 "stopping": "",
                 "stop_failed": ""
+            },
+            "composer": {
+                "title": "Composer",
+                "config_failed": "",
+                "add_repository_label": "リポジトリを追加",
+                "remove_repository_label": "",
+                "repositories": {
+                    "label": "リポジトリ",
+                    "help": "パッケージのインストール元となるリポジトリを追加します。これは高度な機能であり、信頼できないリポジトリは追加しないでください。サーバー上で悪意のあるコードを実行するために使用される可能性があります。\n",
+                    "none": "",
+                    "stat": "",
+                    "filter": "",
+                    "no_match": "",
+                    "open": "",
+                    "remove_named": "",
+                    "duplicate": "",
+                    "will_add": "",
+                    "types": {
+                        "vcs": "",
+                        "composer": "composer",
+                        "path": "",
+                        "artifact": ""
+                    },
+                    "type_help": {
+                        "vcs": "",
+                        "composer": "",
+                        "path": ""
+                    },
+                    "placeholders": {
+                        "vcs": "",
+                        "composer": "",
+                        "path": ""
+                    }
+                },
+                "minimum_stability": {
+                    "label": "最低安定度",
+                    "help": "インストールが許可されるパッケージの種類。何をしているのか理解せずに、この設定を変更しないでください。",
+                    "stat": "",
+                    "recommended": "",
+                    "prefer_stable": "",
+                    "prefer_stable_help": "",
+                    "options": {
+                        "stable": "Stable (推奨)",
+                        "rc": "Release Candidate",
+                        "beta": "Beta",
+                        "alpha": "Alpha",
+                        "dev": "Dev"
+                    },
+                    "short": {
+                        "stable": "",
+                        "rc": "",
+                        "alpha": "",
+                        "dev": ""
+                    },
+                    "means": {
+                        "stable": "",
+                        "rc": "",
+                        "beta": "",
+                        "alpha": "",
+                        "dev": ""
+                    }
+                },
+                "delete_repository_confirmation": "本当にこのリポジトリを削除しますか？このリポジトリからインストールされた全ての拡張機能は削除されます。",
+                "delete_repository_label": "リポジトリを削除",
+                "edit_repository_label": "リポジトリを編集"
+            },
+            "auth_config": {
+                "title": "認証方式",
+                "help": "",
+                "no_auth_methods_configured": "認証方式が設定されていません。これは、プライベートリポジトリからのインストールを可能にする高度なオプション機能です。",
+                "stat": "",
+                "add_label": "新しい認証方式",
+                "edit_label": "認証方式を編集",
+                "remove_host_label": "",
+                "remove_q": "",
+                "submit_button": "",
+                "token_stored": "",
+                "username_stored": "",
+                "show": "",
+                "hide": "",
+                "fields": {
+                    "host": "ホスト",
+                    "username": "",
+                    "password": "",
+                    "token": "トークン"
+                },
+                "add_modal": {
+                    "host_placeholder": "",
+                    "username_placeholder": "",
+                    "secret_placeholder": "",
+                    "host_label": "ホスト",
+                    "submit_button": "送信",
+                    "token_label": "トークン",
+                    "type_label": "種類",
+                    "unchanged_token_placeholder": "(未変更)"
+                },
+                "types": {
+                    "github-oauth": "GitHub OAuth",
+                    "gitlab-token": "GitLab Token",
+                    "bearer": "HTTP Bearer",
+                    "http-basic": "",
+                    "gitlab-oauth": "GitLab OAuth"
+                },
+                "type_help": {
+                    "github-oauth": "",
+                    "gitlab-token": "",
+                    "bearer": "",
+                    "http-basic": ""
+                },
+                "create_github_token": "",
+                "create_gitlab_token": "",
+                "github_token_note": "",
+                "write_only": "",
+                "delete_confirmation": "本当にこの認証方式を削除しますか？",
+                "delete_label": "認証方式を削除",
+                "remove_button_label": "認証方式を削除"
             },
             "trash": {
                 "title": "",

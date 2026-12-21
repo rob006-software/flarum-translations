@@ -9,16 +9,6 @@
             "permissions": {
                 "edit_own_nickname_label": "Αλλαγή του nickname"
             },
-            "settings": {
-                "max_label": "Μέγιστο αριθμό χαρακτήρων του nickname",
-                "min_label": "Ελάχιστο αριθμό χαρακτήρων του nickname",
-                "random_username_label": "",
-                "random_username_help": "",
-                "regex_label": "Κανονική έκφραση για επικύρωση",
-                "set_on_registration_label": "",
-                "unique_label": "Απαιτούνται μοναδικό nickname?"
-            },
-            "wrong_driver": "Πρέπει να επιλέξεις \"nickname\" ως πρόγραμμα οδήγησης για την εμφάνιση ονομάτων στην κατηγορία <a><strong>Βασικές ρυθμίσεις</strong></a> ώστε αυτό το πρόσθετο να λειτουργήσει.",
             "sections": {
                 "registration": {
                     "description": "",
@@ -28,7 +18,17 @@
                     "description": "",
                     "label": ""
                 }
-            }
+            },
+            "settings": {
+                "max_label": "Μέγιστο αριθμό χαρακτήρων του nickname",
+                "min_label": "Ελάχιστο αριθμό χαρακτήρων του nickname",
+                "random_username_label": "",
+                "random_username_help": "",
+                "regex_label": "Κανονική έκφραση για επικύρωση",
+                "set_on_registration_label": "",
+                "unique_label": "Απαιτούνται μοναδικό nickname?"
+            },
+            "wrong_driver": "Πρέπει να επιλέξεις \"nickname\" ως πρόγραμμα οδήγησης για την εμφάνιση ονομάτων στην κατηγορία <a><strong>Βασικές ρυθμίσεις</strong></a> ώστε αυτό το πρόσθετο να λειτουργήσει."
         },
         "api": {
             "invalid_nickname_message": "Το nickname δεν είναι έγκυρο. Παρακαλώ επικοινώνησε με τον διαχειριστή του forum για περισσότερες πληροφορίες σχετικά με τους κανόνες επιλογής ενός nickname."

@@ -101,7 +101,6 @@
                     "min_length_label": "",
                     "min_length_help": ""
                 },
-                "title": "",
                 "sessions": {
                     "section_label": "",
                     "lifetime_label": "",
@@ -135,7 +134,8 @@
                         "label": "",
                         "help": ""
                     }
-                }
+                },
+                "title": ""
             },
             "appearance": {
                 "allow_user_color_scheme_label": "",
@@ -158,23 +158,6 @@
                 "email_logo_heading": "",
                 "email_logo_text": "",
                 "enter_hex_message": "Lūdzu, ievadiet heksadecimālo krāsu kodu.",
-                "favicon_heading": "Favikona",
-                "favicon_text": "Augšupielādējiet attēlu, kas tiks parādīts kā foruma saīsnes ikona.",
-                "logo_heading": "Logo",
-                "logo_text": "Augšupielādējiet attēlu, kas tiks parādīts foruma nosaukuma vietā.",
-                "logo_dark_mode_heading": "",
-                "logo_dark_mode_text": "",
-                "show_theme_selector_help": "",
-                "show_theme_selector_label": "",
-                "title": "Izskats",
-                "color_scheme_label": "",
-                "color_schemes": {
-                    "auto_mode_label": "",
-                    "dark_hc_mode_label": "",
-                    "dark_mode_label": "",
-                    "light_hc_mode_label": "",
-                    "light_mode_label": ""
-                },
                 "app_icon_background_help": "",
                 "app_icon_background_label": "",
                 "app_icon_heading": "",
@@ -186,6 +169,12 @@
                 "app_start_page_options": {
                     "home_page": ""
                 },
+                "favicon_heading": "Favikona",
+                "favicon_text": "Augšupielādējiet attēlu, kas tiks parādīts kā foruma saīsnes ikona.",
+                "logo_heading": "Logo",
+                "logo_text": "Augšupielādējiet attēlu, kas tiks parādīts foruma nosaukuma vietā.",
+                "logo_dark_mode_heading": "",
+                "logo_dark_mode_text": "",
                 "open_as_app_help": "",
                 "open_as_app_label": "",
                 "sections": {
@@ -198,8 +187,19 @@
                         "label": ""
                     }
                 },
+                "show_theme_selector_help": "",
+                "show_theme_selector_label": "",
                 "splash_screen_background_help": "",
-                "splash_screen_background_label": ""
+                "splash_screen_background_label": "",
+                "title": "Izskats",
+                "color_scheme_label": "",
+                "color_schemes": {
+                    "auto_mode_label": "",
+                    "dark_hc_mode_label": "",
+                    "dark_mode_label": "",
+                    "light_hc_mode_label": "",
+                    "light_mode_label": ""
+                }
             },
             "basics": {
                 "all_discussions_label": "=> core.ref.all_discussions",
@@ -217,34 +217,11 @@
                 "avatar_driver_text": "",
                 "forum_description_heading": "Foruma apraksts",
                 "forum_description_text": "Ievadiet īsu teikumu vai divus, kas raksturo jūsu kopienu. Tas parādīsies metatagā un tiks parādīts meklētājprogrammās.",
+                "forum_short_name_heading": "",
+                "forum_short_name_text": "",
                 "forum_title_heading": "Foruma nosaukums",
                 "home_page_heading": "Mājas lapa",
                 "home_page_text": "Izvēlieties lapu, kuru lietotāji pirmo reizi redzēs, kad viņi apmeklēs jūsu forumu.",
-                "show_language_selector_label": "Rādīt valodas atlasītāju",
-                "slug_driver_options": {
-                    "discussions": {
-                        "default": "",
-                        "utf8": ""
-                    },
-                    "users": {
-                        "default": "",
-                        "id": "",
-                        "id_with_display_name": ""
-                    }
-                },
-                "slug_driver_heading": "Gliemežu draiveris: {model}",
-                "slug_driver_text": "Izvēlieties draiveri, kas tiks izmantots šī modeļa pārtraukšanai.",
-                "title": "Pamati",
-                "welcome_banner_heading": "Laipni lūdzam reklāmkarogs",
-                "welcome_banner_text": "Konfigurējiet tekstu, kas tiek rādīts lapas Visas diskusijas reklāmkarogā. Izmantojiet to, lai uzņemtu viesus savā forumā.",
-                "abandoned_extensions_heading": "",
-                "abandoned_extensions_text": "",
-                "abandoned_extensions_sync_button": "",
-                "abandoned_extensions_sync_success": "",
-                "abandoned_extensions_sync_error": "",
-                "abandoned_extensions_notify_admins_label": "",
-                "forum_short_name_heading": "",
-                "forum_short_name_text": "",
                 "sections": {
                     "extensions": {
                         "description": "",
@@ -271,8 +248,31 @@
                         "label": ""
                     }
                 },
+                "show_language_selector_label": "Rādīt valodas atlasītāju",
                 "show_post_source_label": "",
-                "show_post_source_text": ""
+                "show_post_source_text": "",
+                "slug_driver_options": {
+                    "discussions": {
+                        "default": "",
+                        "utf8": ""
+                    },
+                    "users": {
+                        "default": "",
+                        "id": "",
+                        "id_with_display_name": ""
+                    }
+                },
+                "slug_driver_heading": "Gliemežu draiveris: {model}",
+                "slug_driver_text": "Izvēlieties draiveri, kas tiks izmantots šī modeļa pārtraukšanai.",
+                "title": "Pamati",
+                "welcome_banner_heading": "Laipni lūdzam reklāmkarogs",
+                "welcome_banner_text": "Konfigurējiet tekstu, kas tiek rādīts lapas Visas diskusijas reklāmkarogā. Izmantojiet to, lai uzņemtu viesus savā forumā.",
+                "abandoned_extensions_heading": "",
+                "abandoned_extensions_text": "",
+                "abandoned_extensions_sync_button": "",
+                "abandoned_extensions_sync_success": "",
+                "abandoned_extensions_sync_error": "",
+                "abandoned_extensions_notify_admins_label": ""
             },
             "create_user": {
                 "email_placeholder": "=> core.ref.email",
@@ -387,6 +387,11 @@
                 "detail": "Kad ir aktīvs <code>atkļūdošanas</code> režīms, Flarum pēc katra pieprasījuma atjaunos savus <code>JavaScript</code> un <code>CSS</code> līdzekļus, kā arī, iespējams, noplūdīs citu informāciju, piemēram, datu bāzi. noslēpumi, vides mainīgie utt.\n\nĻoti ieteicams produkcijas failā <code>config.php</code> atspējot <code>debug</code>. Papildinformāciju skatiet sadaļā <link>Flarum dokumenti</link>.\n",
                 "label": "Atkļūdošanas režīms ir aktīvs"
             },
+            "streaming-warning": {
+                "check_again_button": "",
+                "detail": "",
+                "label": ""
+            },
             "edit_css": {
                 "customize_text": "Pielāgojiet sava foruma izskatu, pievienojot savu Less/CSS kodu, kas tiks lietots papildus Flarum <a>noklusējuma stiliem</a>.",
                 "submit_button": "=> core.ref.save_changes",
@@ -403,15 +408,15 @@
                 "delete_confirmation": "Vai tiešām vēlaties dzēst šo grupu? Grupas dalībnieki NETIKS dzēsti.",
                 "hide_label": "Slēpt forumā",
                 "icon_label": "=> core.ref.icon",
+                "icon_image_label": "",
+                "icon_image_animated_webp_text": "",
+                "icon_image_text": "",
                 "icon_text": "=> core.ref.icon_text",
                 "name_label": "Nosaukums",
                 "plural_placeholder": "Daudzskaitlis (piem., Mods)",
                 "singular_placeholder": "Vienskaitlis (piem., mod)",
                 "submit_button": "=> core.ref.save_changes",
-                "title": "Izveidot grupu",
-                "icon_image_label": "",
-                "icon_image_animated_webp_text": "",
-                "icon_image_text": ""
+                "title": "Izveidot grupu"
             },
             "edit_header": {
                 "customize_text": "=> core.ref.custom_header_text",
@@ -420,6 +425,8 @@
             },
             "email": {
                 "addresses_heading": "Adreses",
+                "bounce_handling_heading": "",
+                "bounce_handling_text": "",
                 "description": "Konfigurējiet draiveri, iestatījumus un adreses, kuras jūsu forums izmantos e-pasta sūtīšanai.",
                 "driver_heading": "Izvēlieties draiveri",
                 "driver_label": "draiveris",
@@ -439,6 +446,8 @@
                 "mail_mailgun_domain_label": "Domēns",
                 "mail_mailgun_region_label": "Reģions",
                 "mail_mailgun_secret_label": "Slepenā atslēga",
+                "mail_mailgun_webhook_signing_key_label": "",
+                "mail_mailgun_webhook_signing_key_help": "",
                 "mail_password_label": "=> core.ref.password",
                 "mail_port_label": "Ports",
                 "mail_postmark_message_stream_label": "",
@@ -447,21 +456,10 @@
                 "mail_smtp_verify_peer_help": "",
                 "mail_username_label": "=> core.ref.username",
                 "mailgun_heading": "Mailgun iestatījumi",
+                "mailgun_description": "",
                 "postmark_heading": "",
                 "postmark_description": "",
                 "not_sending_message": "Flarum pašlaik nesūta e-pastus. Tas var būt saistīts ar izvēlēto draiveri vai tā konfigurācijas kļūdām.",
-                "send_test_mail_button": "Sūtīt",
-                "send_test_mail_heading": "Nosūtiet testa pastu",
-                "send_test_mail_success": "Testa pasts veiksmīgi nosūtīts!",
-                "send_test_mail_text": "Tādējādi uz jūsu e-pasta adresi {email} tiks nosūtīts e-pasta ziņojums, izmantojot iepriekš minēto konfigurāciju.",
-                "smtp_heading": "SMTP iestatījumi",
-                "smtp_description": "",
-                "title": "=> core.ref.email",
-                "bounce_handling_heading": "",
-                "bounce_handling_text": "",
-                "mail_mailgun_webhook_signing_key_label": "",
-                "mail_mailgun_webhook_signing_key_help": "",
-                "mailgun_description": "",
                 "sections": {
                     "sending": {
                         "description": "",
@@ -472,14 +470,35 @@
                 "register_webhook_success": "",
                 "unregister_webhook_button": "",
                 "unregister_webhook_success": "",
+                "send_test_mail_button": "Sūtīt",
+                "send_test_mail_heading": "Nosūtiet testa pastu",
+                "send_test_mail_success": "Testa pasts veiksmīgi nosūtīts!",
+                "send_test_mail_text": "Tādējādi uz jūsu e-pasta adresi {email} tiks nosūtīts e-pasta ziņojums, izmantojot iepriekš minēto konfigurāciju.",
+                "smtp_heading": "SMTP iestatījumi",
+                "smtp_description": "",
                 "suppress_bounced_label": "",
                 "suppress_bounced_help": "",
+                "title": "=> core.ref.email",
                 "webhook_password_label": "",
                 "webhook_url_label": "",
                 "webhook_url_help": "",
                 "webhook_url_provision_help": "",
                 "webhook_username_label": "",
                 "webhook_username_help": ""
+            },
+            "email_bounces": {
+                "title": "",
+                "about": "",
+                "refresh": "",
+                "load_error": "",
+                "period_hour": "",
+                "period_week": "",
+                "period_month": "",
+                "period_total": "",
+                "affected": "",
+                "recovered": "",
+                "not_configured": "",
+                "view_affected": ""
             },
             "extension": {
                 "abandoned_no_replacement": "",
@@ -491,6 +510,7 @@
                 "disabled": "Atspējots",
                 "enable_to_see": "Iespējojiet paplašinājumu, lai skatītu un mainītu iestatījumus.",
                 "enabled": "Iespējots",
+                "general_tab": "",
                 "info_links": {
                     "discuss": "Apspriest",
                     "documentation": "Dokumentācija",
@@ -501,6 +521,7 @@
                 },
                 "no_permissions": "Šim paplašinājumam nav atļauju.",
                 "no_settings": "Šim paplašinājumam nav iestatījumu.",
+                "no_settings_or_permissions": "",
                 "open_modal": "Atveriet iestatījumus",
                 "permissions_title": "Atļaujas",
                 "purge_button": "Iztīrīšana",
@@ -519,8 +540,6 @@
                     "title_extension": ""
                 },
                 "safe_mode_warning": "",
-                "general_tab": "",
-                "no_settings_or_permissions": "",
                 "unsaved_changes": ""
             },
             "header": {
@@ -591,6 +610,7 @@
                 "participate_heading": "Piedalīties",
                 "post_without_throttle_label": "Atbildiet vairākas reizes, negaidot",
                 "read_heading": "Lasīt",
+                "remove_scope_button": "",
                 "remove_scope_label": "",
                 "remove_scope_confirmation": "",
                 "rename_discussions_label": "Pārdēvējiet diskusijas",
@@ -602,8 +622,7 @@
                 "view_forum_label": "Skatīt forumu (diskusijas un lietotāji)",
                 "view_hidden_groups_label": "Skatīt slēptās grupas emblēmas",
                 "view_last_seen_at_label": "Vienmēr skatīt lietotāju pēdējo reizi",
-                "view_post_ips_label": "Skatīt ziņu IP adreses",
-                "remove_scope_button": ""
+                "view_post_ips_label": "Skatīt ziņu IP adreses"
             },
             "permissions_controls": {
                 "allow_indefinitely_button": "Uz nenoteiktu laiku",
@@ -628,13 +647,14 @@
             },
             "upload_image": {
                 "remove_button": "=> core.ref.remove",
-                "upload_button": "Izvēlieties attēlu...",
                 "set_by_extension_text": "",
-                "set_in_code_text": ""
+                "set_in_code_text": "",
+                "upload_button": "Izvēlieties attēlu..."
             },
             "users": {
                 "create_user_button": "Jauns lietotājs",
                 "description": "Visu jūsu foruma lietotāju saraksts ar lappusēm.",
+                "filters_label": "",
                 "grid": {
                     "columns": {
                         "display_name": {
@@ -644,6 +664,10 @@
                             "title": "=> core.ref.email",
                             "visibility_hide": "Slēpt e-pasta adresi",
                             "visibility_show": "Rādīt e-pasta adresi"
+                        },
+                        "email_bounced": {
+                            "title": "",
+                            "bounced": ""
                         },
                         "group_badges": {
                             "no_badges": "Nav",
@@ -665,37 +689,13 @@
                         "username": {
                             "profile_link_tooltip": "Apmeklējiet lietotāja {username} profilu",
                             "title": "=> core.ref.username"
-                        },
-                        "email_bounced": {
-                            "title": "",
-                            "bounced": ""
                         }
                     },
                     "invalid_column_content": "Nederīgs"
                 },
                 "search_placeholder": "=> core.ref.search_users",
                 "title": "=> core.ref.users",
-                "total_users": "Kopējais lietotāju skaits: {count}",
-                "filters_label": ""
-            },
-            "streaming-warning": {
-                "check_again_button": "",
-                "detail": "",
-                "label": ""
-            },
-            "email_bounces": {
-                "title": "",
-                "about": "",
-                "refresh": "",
-                "load_error": "",
-                "period_hour": "",
-                "period_week": "",
-                "period_month": "",
-                "period_total": "",
-                "affected": "",
-                "recovered": "",
-                "not_configured": "",
-                "view_affected": ""
+                "total_users": "Kopējais lietotāju skaits: {count}"
             }
         },
         "forum": {
@@ -714,12 +714,12 @@
             },
             "composer": {
                 "close_tooltip": "Aizvērt",
+                "discard_button": "",
                 "exit_full_screen_tooltip": "Iziet no pilnekrāna",
                 "full_screen_tooltip": "Pilnekrāns",
+                "keep_writing_button": "",
                 "minimize_tooltip": "Minimizēt",
                 "preview_tooltip": "Priekšskatījums",
-                "discard_button": "",
-                "keep_writing_button": "",
                 "restore_tooltip": ""
             },
             "composer_discussion": {
@@ -790,16 +790,16 @@
             "index": {
                 "all_discussions_link": "=> core.ref.all_discussions",
                 "cannot_start_discussion_button": "Nevar sākt diskusiju",
+                "mark_all_as_read_button": "",
                 "mark_all_as_read_confirmation": "Vai tiešām vēlaties atzīmēt visas diskusijas kā izlasītas?",
                 "mark_all_as_read_tooltip": "=> core.ref.mark_all_as_read",
+                "mark_filtered_as_read_button": "",
+                "mark_filtered_as_read_confirmation": "",
                 "meta_title_text": "=> core.ref.all_discussions",
                 "refresh_tooltip": "",
                 "start_discussion_button": "=> core.ref.start_a_discussion",
                 "skip_to_main_content": "",
-                "toggle_sidenav_dropdown_accessible_label": "Pārslēgt navigācijas nolaižamo izvēlni",
-                "mark_all_as_read_button": "",
-                "mark_filtered_as_read_button": "",
-                "mark_filtered_as_read_confirmation": ""
+                "toggle_sidenav_dropdown_accessible_label": "Pārslēgt navigācijas nolaižamo izvēlni"
             },
             "index_sort": {
                 "az_button": "",
@@ -823,6 +823,7 @@
                 "username_or_email_placeholder": ""
             },
             "notifications": {
+                "delete_all_button": "",
                 "delete_all_confirm": "",
                 "delete_all_tooltip": "Dzēst visus paziņojumus",
                 "discussion_renamed_text": "{username} nomainīja nosaukumu",
@@ -831,8 +832,7 @@
                 "mark_as_read_tooltip": "Atzīmēt kā izlasītu",
                 "title": "=> core.ref.notifications",
                 "toggle_dropdown_accessible_label": "Apskatīt paziņojumus",
-                "tooltip": "=> core.ref.notifications",
-                "delete_all_button": ""
+                "tooltip": "=> core.ref.notifications"
             },
             "post": {
                 "edited_text": "Labots",
@@ -977,6 +977,10 @@
                 "edit_button": "=> core.ref.edit",
                 "toggle_dropdown_accessible_label": "Pārslēgt lietotāja vadīklu nolaižamo izvēlni"
             },
+            "user_email_bounced": {
+                "alert_message": "",
+                "update_button": ""
+            },
             "user_email_confirmation": {
                 "alert_message": "=> core.ref.confirmation_email_sent",
                 "resend_button": "Vēlreiz nosūtīt apstiprinājuma e-pastu",
@@ -984,10 +988,6 @@
             },
             "welcome_hero": {
                 "hide": "Slēpt sveiciena ziņojumu"
-            },
-            "user_email_bounced": {
-                "alert_message": "",
-                "update_button": ""
             }
         },
         "lib": {
@@ -1003,6 +1003,10 @@
             "badge": {
                 "hidden_tooltip": "Noslēpts"
             },
+            "confirm_modal": {
+                "cancel_button": "",
+                "confirm_button": ""
+            },
             "dropdown": {
                 "toggle_dropdown_accessible_label": "Pārslēgt nolaižamo izvēlni"
             },
@@ -1010,6 +1014,7 @@
                 "label": "{label}:"
             },
             "edit_user": {
+                "clear_email_bounce_label": "",
                 "activate_button": "Aktivizēt lietotāju",
                 "email_heading": "=> core.ref.email",
                 "email_label": "=> core.ref.email",
@@ -1021,8 +1026,7 @@
                 "title": "=> core.ref.edit_user",
                 "username_heading": "=> core.ref.username",
                 "username_label": "=> core.ref.username",
-                "nothing_available": "Jums nav atļauts rediģēt šo lietotāju.",
-                "clear_email_bounce_label": ""
+                "nothing_available": "Jums nav atļauts rediģēt šo lietotāju."
             },
             "error": {
                 "circular_dependencies_message": "Konstatētas cirkulāras atkarības: {extensions}. Pārtraukšana. Lūdzu, atspējojiet vienu no paplašinājumiem un mēģiniet vēlreiz.",
@@ -1074,6 +1078,9 @@
                     }
                 },
                 "users": {
+                    "bounced": {
+                        "key": ""
+                    },
                     "email": {
                         "key": "",
                         "hint": ""
@@ -1081,14 +1088,42 @@
                     "group": {
                         "key": "",
                         "hint": ""
-                    },
-                    "bounced": {
-                        "key": ""
                     }
                 }
             },
             "group_selector": {
                 "placeholder": ""
+            },
+            "icon_image_input": {
+                "remove_button": "",
+                "replace_button": "",
+                "upload_button": ""
+            },
+            "icon_picker": {
+                "count_text": "",
+                "families": {
+                    "brands": "",
+                    "classic": "",
+                    "duotone": "",
+                    "sharp": "",
+                    "sharp_duotone": ""
+                },
+                "family_label": "",
+                "forced_style_text": "",
+                "label": "",
+                "more_text": "",
+                "no_results_text": "",
+                "open_button": "",
+                "remove_button": "",
+                "search_placeholder": "",
+                "unreadable_text": "",
+                "use_button": "",
+                "weights": {
+                    "light": "",
+                    "regular": "",
+                    "solid": "",
+                    "thin": ""
+                }
             },
             "input": {
                 "clear_button": ""
@@ -1186,41 +1221,6 @@
                 "humanTimeLong": "ll",
                 "scrubber": "MMMM YYYY",
                 "userListJoinDate": ""
-            },
-            "confirm_modal": {
-                "cancel_button": "",
-                "confirm_button": ""
-            },
-            "icon_image_input": {
-                "remove_button": "",
-                "replace_button": "",
-                "upload_button": ""
-            },
-            "icon_picker": {
-                "count_text": "",
-                "families": {
-                    "brands": "",
-                    "classic": "",
-                    "duotone": "",
-                    "sharp": "",
-                    "sharp_duotone": ""
-                },
-                "family_label": "",
-                "forced_style_text": "",
-                "label": "",
-                "more_text": "",
-                "no_results_text": "",
-                "open_button": "",
-                "remove_button": "",
-                "search_placeholder": "",
-                "unreadable_text": "",
-                "use_button": "",
-                "weights": {
-                    "light": "",
-                    "regular": "",
-                    "solid": "",
-                    "thin": ""
-                }
             }
         },
         "views": {
@@ -1263,9 +1263,6 @@
                 "method_not_allowed": "",
                 "not_authenticated": "Tev nav atļaujas piekļūt šai lapai. Pēc pieteikšanās mēģini vēlreiz.",
                 "not_found": "Pieprasītā lapa nav atrasta.",
-                "not_found_return_link": "Atgriezties uz {forum}",
-                "permission_denied": "Tev nav atļaujat piekļūt šai lapai.",
-                "unknown": "Radās kļūda ielādējot lapu.",
                 "not_found_actions_label": "",
                 "not_found_description": "",
                 "not_found_discussions_link": "",
@@ -1273,7 +1270,10 @@
                 "not_found_search_button": "",
                 "not_found_search_label": "",
                 "not_found_search_placeholder": "",
-                "not_found_title": ""
+                "not_found_title": "",
+                "not_found_return_link": "Atgriezties uz {forum}",
+                "permission_denied": "Tev nav atļaujat piekļūt šai lapai.",
+                "unknown": "Radās kļūda ielādējot lapu."
             },
             "index": {
                 "all_discussions_heading": "=> core.ref.all_discussions",
@@ -1297,6 +1297,10 @@
                 "title": "",
                 "too_many_attempts_message": ""
             },
+            "offline": {
+                "text": "",
+                "title": ""
+            },
             "reset_password": {
                 "confirm_password_label": "Apstiprini jauno paroli",
                 "new_password_label": "Jaunā parole",
@@ -1312,24 +1316,20 @@
                 "success_message": "",
                 "invalid_message": ""
             },
-            "offline": {
-                "text": "",
-                "title": ""
-            },
             "unsubscribe_email_error": {
                 "title": ""
             }
         },
         "api": {
+            "app_icon_too_small_message": "",
+            "image_set_by_code_message": "",
+            "image_set_by_theme_message": "",
             "invalid_username_message": "",
             "invalid_filter_type": {
                 "must_be_numeric_message": "Filtram {filter} ir jābūt cipariem.",
                 "must_not_be_array_message": "Filtrs {filter} nedrīkst būt masīvs.",
                 "must_not_be_multidimensional_array_message": "Filtrs {filter} nedrīkst būt daudzdimensiju masīvs."
-            },
-            "app_icon_too_small_message": "",
-            "image_set_by_code_message": "",
-            "image_set_by_theme_message": ""
+            }
         },
         "email": {
             "greeting": "",
@@ -1344,12 +1344,12 @@
                 "footer": {
                     "main_text": "",
                     "main_text_plain": "",
+                    "main_text_generic": "",
+                    "main_text_generic_plain": "",
                     "unsubscribe_text": "",
                     "unsubscribe_text_plain": "",
                     "settings_text": "",
-                    "settings_text_plain": "",
-                    "main_text_generic": "",
-                    "main_text_generic_plain": ""
+                    "settings_text_plain": ""
                 }
             },
             "activate_account": {
@@ -1400,6 +1400,9 @@
             "generic_confirmation_message": "Vai tiešām vēlaties turpināt? Šo darbību nevar atsaukt.",
             "icon": "Ikona",
             "icon_text": "Ievadiet jebkuras <a>FontAwesome</a> ikonu klases nosaukumu, <em>ieskaitot</em> prefiksu <code>fas fa-</code>.",
+            "icon_image": "",
+            "icon_image_text": "",
+            "icon_image_animated_webp_text": "",
             "invalid_login_message": "",
             "light_hc_mode_label": "",
             "light_mode_label": "",
@@ -1443,10 +1446,7 @@
             "users": "Lietotāji",
             "view": "Apskatīt",
             "write_a_reply": "Rakstīt atbildi...",
-            "you": "Tu",
-            "icon_image": "",
-            "icon_image_text": "",
-            "icon_image_animated_webp_text": ""
+            "you": "Tu"
         },
         "group": {
             "admin": "Administrators",

@@ -2,9 +2,11 @@
     "fof-username-request": {
         "admin": {
             "permissions": {
+                "clear_history": "",
                 "moderate_requests": "Aprovar solicitações de alteração de nome de usuário/apelido",
                 "request_nickname": "Solicitar alteração de apelido",
-                "request_username": "Solicitar alteração de nome de usuário"
+                "request_username": "Solicitar alteração de nome de usuário",
+                "view_history": ""
             }
         },
         "forum": {
@@ -36,7 +38,8 @@
                     "delete_button": "Excluir Solicitação",
                     "confirmation_message": "Sua solicitação de alteração de apelido foi enviada e aguarda aprovação.",
                     "dismiss_button": "=> core.ref.okay",
-                    "deleted": "Solicitação de apelido excluída."
+                    "deleted": "Solicitação de apelido excluída.",
+                    "unchanged_message": ""
                 }
             },
             "username_modals": {
@@ -67,7 +70,8 @@
                     "delete_button": "Excluir Solicitação",
                     "confirmation_message": "Sua solicitação de alteração de nome de usuário foi enviada e aguarda aprovação.",
                     "dismiss_button": "=> core.ref.okay",
-                    "deleted": "Solicitação de nome de usuário excluída."
+                    "deleted": "Solicitação de nome de usuário excluída.",
+                    "unchanged_message": ""
                 }
             },
             "pending_requests": {
@@ -85,7 +89,9 @@
                 "username_request_button": "Alterar Nome de Usuário"
             },
             "user": {
-                "name_history_link": "Histórico de Nomes"
+                "name_history_link": "Histórico de Nomes",
+                "clear_history_button": "",
+                "clear_history_confirmation": ""
             }
         },
         "ref": {
@@ -117,6 +123,7 @@
                     "nickname_request_rejected": "Rejeitou a alteração do apelido de {username}",
                     "username_requested": "Solicitou o novo nome de usuário {new_username} para o usuário {username}",
                     "username_request_approved": "Aprovou a alteração do nome de usuário de {username} de {old_username} para {new_username}",
+                    "username_history_cleared": "",
                     "username_request_rejected": "Rejeitou a alteração do nome de usuário de {username}"
                 }
             }

@@ -8,6 +8,8 @@
         "alpha": "Kenttä :attribute saa sisältää vain kirjaimia.",
         "alpha_dash": "Kenttä :attribute saa sisältää vain kirjaimia, numeroita, väliviivoja ja alaviivoja.",
         "alpha_num": "Kenttä :attribute saa sisältää vain kirjaimia ja numeroita.",
+        "animated_webp": "",
+        "animation_resolution": "",
         "array": "Kentän :attribute on oltava taulukko.",
         "ascii": "Kenttä :attribute saa sisältää vain yksitavuisia alfanumeerisia merkkejä ja symboleita.",
         "before": "Kentän :attribute on oltava :date-päivämäärää edeltävä päivämäärä.",
@@ -41,6 +43,8 @@
         "exists": ":attribute valittu arvo on virheellinen.",
         "extensions": "Kentän :attribute tiedostopäätteen on oltava jokin seuraavista: :values.",
         "file": "Kentän :attribute on oltava tiedosto.",
+        "file_too_large": ":attribute on liian suuri.",
+        "file_upload_failed": ":attribute siirto epäonnistui.",
         "filled": ":attribute on pakollinen.",
         "gt": {
             "array": "Kentässä :attribute on oltava enemmän kuin :value kohdetta.",
@@ -154,10 +158,6 @@
             "name_plural": "nimi monikossa",
             "tag_count_primary": "pääavainsanojen määrä",
             "tag_count_secondary": "toissijaisten avainsanojen määrä"
-        },
-        "animated_webp": "",
-        "animation_resolution": "",
-        "file_too_large": ":attribute on liian suuri.",
-        "file_upload_failed": ":attribute siirto epäonnistui."
+        }
     }
 }

@@ -9,16 +9,6 @@
             "permissions": {
                 "edit_own_nickname_label": "Redaguoti savo slapyvardį"
             },
-            "settings": {
-                "max_label": "Ilgiausias slapyvardis",
-                "min_label": "Trumpiausias slapyvardis",
-                "random_username_label": "",
-                "random_username_help": "",
-                "regex_label": "Reguliari patvirtinimo išraiška",
-                "set_on_registration_label": "",
-                "unique_label": "Reikalauti unikalių slapyvardžių?"
-            },
-            "wrong_driver": "Turite pasirinkti \"slapyvardį\" kaip rodomą vartotojo vardą <a><strong>Pagrindiniame puslapyje</strong></a>, kad šis įskiepis įsigaliotų.",
             "sections": {
                 "registration": {
                     "description": "",
@@ -28,7 +18,17 @@
                     "description": "",
                     "label": ""
                 }
-            }
+            },
+            "settings": {
+                "max_label": "Ilgiausias slapyvardis",
+                "min_label": "Trumpiausias slapyvardis",
+                "random_username_label": "",
+                "random_username_help": "",
+                "regex_label": "Reguliari patvirtinimo išraiška",
+                "set_on_registration_label": "",
+                "unique_label": "Reikalauti unikalių slapyvardžių?"
+            },
+            "wrong_driver": "Turite pasirinkti \"slapyvardį\" kaip rodomą vartotojo vardą <a><strong>Pagrindiniame puslapyje</strong></a>, kad šis įskiepis įsigaliotų."
         },
         "api": {
             "invalid_nickname_message": "Šis slapyvardis yra neteisingas. Norėdami gauti daugiau informacijos apie slapyvardžio taisykles, susiekite su administracija."

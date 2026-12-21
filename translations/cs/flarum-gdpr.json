@@ -42,6 +42,20 @@
                 "process_export_for_others": "Žádat a přijímat exporty dat pro jiné uživatele",
                 "see_anonymized_user_badges": "Zobrazit odznaky anonymizovaných uživatelů"
             },
+            "sections": {
+                "anonymization": {
+                    "description": "",
+                    "label": ""
+                },
+                "erasure": {
+                    "description": "",
+                    "label": ""
+                },
+                "overview": {
+                    "description": "",
+                    "label": ""
+                }
+            },
             "settings": {
                 "allow_anonymization": "Povolit anonymizaci u žádostí o výmaz",
                 "allow_anonymization_help": "Výchozí a doporučená volba pro většinu komunit. V tomto režimu jsou příspěvky a komentáře zachovány v souladu s GDPR, ale veškeré údaje umožňující identifikaci uživatele jsou odstraněny.",
@@ -69,20 +83,6 @@
                         }
                     }
                 }
-            },
-            "sections": {
-                "anonymization": {
-                    "description": "",
-                    "label": ""
-                },
-                "erasure": {
-                    "description": "",
-                    "label": ""
-                },
-                "overview": {
-                    "description": "",
-                    "label": ""
-                }
             }
         },
         "lib": {
@@ -93,6 +93,11 @@
                 },
                 "discussions": {
                     "export_description": "Exportuje všechny diskuze, které uživatel založil. Data jsou omezena na název a datum vytvoření."
+                },
+                "emailbounceevents": {
+                    "anonymize_description": "",
+                    "delete_description": "",
+                    "export_description": ""
                 },
                 "forum": {
                     "export_description": "Exportuje název fóra, URL, uživatelské jméno, e‑mail a aktuální datum."
@@ -112,11 +117,6 @@
                     "anonymize_description": "Nastaví všechny sloupce v tabulce uživatele na hodnotu null. Sloupce, které nemohou být null, jsou nastaveny na výchozí nebo speciální hodnoty. Heslo je změněno, předvolby resetovány a všechny skupiny odstraněny.",
                     "delete_description": "Odstraní uživatele z databáze.",
                     "export_description": "Exportuje data z tabulky uživatele. Všechny sloupce kromě ID a hesla."
-                },
-                "emailbounceevents": {
-                    "anonymize_description": "",
-                    "delete_description": "",
-                    "export_description": ""
                 }
             },
             "request_data": {
@@ -157,8 +157,8 @@
                 "title": "Vymazat účet uživatele {username}",
                 "text": "Opravdu chcete vymazat účet uživatele {username}?\n\nTato akce je nevratná.\n",
                 "modal_delete_button": "Vymazat pomocí výchozí akce",
-                "delete_button": "Vymazat",
-                "no_method_enabled": ""
+                "no_method_enabled": "",
+                "delete_button": "Vymazat"
             },
             "erasure_requests": {
                 "empty_text": "Žádné čekající žádosti o výmaz účtu",

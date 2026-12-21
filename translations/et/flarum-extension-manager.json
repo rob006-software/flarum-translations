@@ -1,193 +1,47 @@
 {
     "flarum-extension-manager": {
         "admin": {
-            "auth_config": {
-                "add_label": "Uus autentimisviis",
-                "add_modal": {
-                    "host_label": "Host",
-                    "host_placeholder": "Näidis: bearer.flarum.org",
-                    "submit_button": "Saada",
-                    "token_label": "Kontrollkood",
-                    "type_label": "Liik",
-                    "unchanged_token_placeholder": "(muutmata)",
-                    "username_placeholder": "kasutajanimi",
-                    "secret_placeholder": "kontrollkood või parool"
-                },
-                "delete_confirmation": "Oled sa kindel, et soovid seda autentimisviisi kustutada?",
-                "delete_label": "Kustuta autentimisviis",
-                "edit_label": "Muuda autentimisviisi",
-                "fields": {
-                    "host": "Host",
-                    "token": "Kontrollkood",
-                    "username": "Kasutajanimi",
-                    "password": "Parool"
-                },
-                "no_auth_methods_configured": "Ühtegi autentimisviisi pole seadistatud. See on valikuline funktsioon edasijõudnutele, mis võimaldab paigaldada privaatsetest hoidlatest.",
-                "remove_button_label": "Eemalda autentimisviis",
-                "title": "Autentimiseviisid",
-                "types": {
-                    "github-oauth": "GitHub OAuth",
-                    "gitlab-oauth": "GitLab OAuth",
-                    "gitlab-token": "GitLab kontrollkood",
-                    "bearer": "HTTP Bearer",
-                    "http-basic": "Kasutajanimi ja parool"
-                },
-                "help": "",
-                "stat": "",
-                "remove_host_label": "Eemalda {name}",
-                "remove_q": "Eemaldada?",
-                "submit_button": "Salvesta kasutajaandmed",
-                "token_stored": "",
-                "username_stored": "kasutajanimi {username}",
-                "show": "Näita",
-                "hide": "Peida",
-                "type_help": {
-                    "github-oauth": "Privaatsed GitHubi hoidlad",
-                    "gitlab-token": "GitLab.com või sinu enda GitLab",
-                    "bearer": "",
-                    "http-basic": ""
-                },
-                "create_github_token": "",
-                "create_gitlab_token": "",
-                "github_token_note": "",
-                "write_only": ""
-            },
-            "composer": {
-                "add_repository_label": "Lisa hoidla",
-                "delete_repository_confirmation": "Oled sa kindel, et soovid seda hoidlat kustutada? Kõik laiendused, mis on sellest hoidlast paigaldatud eemaldatakse.",
-                "delete_repository_label": "Kustuta hoidla",
-                "edit_repository_label": "Muuda hoidlat",
-                "title": "Composer",
-                "minimum_stability": {
-                    "label": "Minimaalne stabiilsus",
-                    "help": "Seda liiki pakette pole lubatud paigaldada. Muuda seda ainult siis kui sa tõesti tead, mida sa teed.",
-                    "options": {
-                        "stable": "Stabiilne (soovitatud)",
-                        "rc": "Väljalaske kandidaat",
-                        "beta": "Beeta",
-                        "alpha": "Alfa",
-                        "dev": "Arendusversioon"
-                    },
-                    "stat": "",
-                    "recommended": "soovitatud",
-                    "prefer_stable": "",
-                    "prefer_stable_help": "",
-                    "short": {
-                        "stable": "ainult lõpetatud",
-                        "rc": "Väljalaske kandidaadid",
-                        "alpha": "varased eelvaated",
-                        "dev": "avaldamata kood"
-                    },
-                    "means": {
-                        "stable": "",
-                        "rc": "",
-                        "beta": "",
-                        "alpha": "",
-                        "dev": ""
-                    }
-                },
-                "repositories": {
-                    "label": "Hoidlad",
-                    "help": "Lisa hoidlaid, millest lisaprogramme paigaldada. See on funktsioon asjatundjatele. Ära lisa hoidlaid, mis pole usaldusväärsed, kuna selle kaudu võidakse sinu serveris käivitada pahatahtliku koodi.\n",
-                    "types": {
-                        "composer": "composer",
-                        "vcs": "vcs",
-                        "path": "kaust",
-                        "artifact": ""
-                    },
-                    "add_modal": {
-                        "name_label": "Nimi",
-                        "type_label": "Liik",
-                        "url": "URL",
-                        "submit_button": "OK"
-                    },
-                    "none": "",
-                    "stat": "",
-                    "filter": "Filtreeri hoidlaid",
-                    "no_match": "Ükski hoidla ei vasta päringule \"{query}\".",
-                    "open": "Ava uuel vahekaardil",
-                    "remove_named": "Kas eemaldada {name}?",
-                    "duplicate": "See hoidla on juba loetletud.",
-                    "will_add": "Lisab {name} hoidlast {where}.",
-                    "type_help": {
-                        "vcs": "GitHub, GitLab, Bitbucket või mõni Git host",
-                        "composer": "",
-                        "path": ""
-                    },
-                    "placeholders": {
-                        "vcs": "https://github.com/sina/sinu-lisaprogramm",
-                        "composer": "https://hoidla.sait.com",
-                        "path": "/home/sina/lisaprogramm/sinu-lisaprogramm"
-                    }
-                },
-                "config_failed": "",
-                "remove_repository_label": "Eemalda {name}"
-            },
-            "exceptions": {
-                "composer_command_failure": "Käivitamine ebaõnnestus. Heida pilk composeri logidele kaustas storage/logs/composer.",
-                "extension_already_installed": "Laiendus on juba paigaldatud.",
-                "extension_not_directly_dependency": "Laiendus on paigaldatud kui mõne teise laienduse sõltuvus. Seda ei saa otse eemaldada.",
-                "extension_not_installed": "Laiendust ei leitud.",
-                "guessed_cause": {
-                    "extension_incompatible_with_instance": "Lisa tõenäoliselt ühildub sinu Flarumi versiooniga.",
-                    "extension_not_found": "Seda lisa ei leitud või seda pole olemas.",
-                    "extensions_incompatible_with_new_major": "Mõned paigaldatud lisaprogrammid pole uusima versiooniga ühilduvad. Oota, kuni arendajad on oma lisaprogramme uuendanud või eemalda need lisaprogrammid enne jätkamist.\n"
-                }
-            },
-            "extensions": {
-                "already_installed": "See lisaprogramm on juba paigaldatud",
-                "check_why_it_failed_updating": "Näita, miks see ei uuenda viimasele versioonile.",
-                "install": "Paigalda uus laiendus",
-                "install_help": "Enne jätkamist sisesta lisaprogrammi paketi nimi. Võid sisestada <semantic_link>semantilise versiooni</semantic_link> kasutades vormingut <code>arendaja/paketi nimi:versioon</code>. Lisaprogramme võid vaadata siit: {link}.\n",
-                "proceed": "Jätka",
+            "actions": {
+                "add": "Lisa",
+                "cancel": "Loobu",
                 "remove": "Eemalda",
-                "successful_install": "{extension} paigaldati edukalt, ümbersuunamine..",
-                "successful_remove": "Laiendus on eemaldatud.",
-                "successful_update": "{extension} uuendati, ümbersuunamine...",
-                "update": "Uuenda",
-                "update_soft_label": "Pehme uuendus",
-                "update_hard_label": "Karm uuendus",
-                "update_one": "Uuenda {name}",
-                "repin_confirm": "",
-                "remove_files": "Eemalda failid",
-                "remove_confirm": "",
-                "enabled": "sisse lülitatud",
-                "disabled": "välja lülitatud",
-                "version_unknown": "tundmatu versioon",
-                "library": "Composeri pakk",
-                "library_why": "",
-                "path_install": "",
-                "path_install_why": "",
-                "open_settings": "Ava {name} seaded",
-                "learn_more": "Loe lisa"
+                "save": "Salvesta"
             },
-            "file_permissions": "Lisaprogrammide haldur vajab kirjutusõigust järgnevates failides ja kaustades: composer.json, composer.lock, vendor, storage, storage/.composer\n",
-            "major_updater": {
-                "description": "Peamised Flarumi uuendused pole tagasiühilduvad, mis tähendab, et sinu praegu paigaldatud lisaprogrammid ja käsitsi tehtud muudatused ei pruugi selle uue versiooniga töötada. Palun veendu, et oled teinud varukoopia oma andmebaasist ja failidest enne, kui sa jätkad.\n",
-                "dry_run": "Prooviuuendus",
-                "dry_run_help": "Prooviuuendus emuleerib uuendamise protsessi, et näha, kas uuendus toimiks turvaliselt. See ei tähenda, et käsitsi tehtud kohendused töötaksid uuema versiooniga.",
-                "failure": {
-                    "desc": "Viimane suurem uuendus ebaõnnestus. Mõned paigaldatud lisaprogrammid ei ühildu uue peamise versiooniga.",
-                    "why": "Otsi lisainfot"
-                },
-                "title": "Suur Flarumi {version} uuendus on saadaval",
-                "update": "Uuenda"
+            "page": {
+                "load_failed": "",
+                "load_timeout": "",
+                "try_again": "Proovi uuesti"
             },
-            "minor_update_confirmation": {
-                "content": ""
-            },
-            "required_php_functions": "",
             "sections": {
                 "discover": {
-                    "description": "",
+                    "title": "Lisaprogrammid",
+                    "search": "Otsi...",
+                    "search_button": "Otsi",
+                    "searching": "Otsimine…",
+                    "hint": "",
+                    "against": "",
+                    "no_match": "",
                     "empty_results": "",
+                    "server_error": "Teenus pole praegu saadaval. Palun proovi hiljem uuesti.",
+                    "show_more": "Näita lisa",
+                    "loading_more": "Laadimine…",
+                    "open_packagist": "{name} saidil Packagist",
+                    "tabs": {
+                        "label": "Näita",
+                        "all": "Kõik",
+                        "themes": "Teemad",
+                        "languages": "Keeled",
+                        "widgets": "Vidinad",
+                        "discover": "Avasta",
+                        "extensions": "Lisaprogrammid"
+                    },
                     "extension": {
+                        "downloads": "",
                         "badges": {
                             "abandoned": "Hüljatud",
                             "fof": "Flarumi sõbrad (FoF)",
                             "flarum": "Flarum"
                         },
-                        "downloads": "",
                         "abandoned_why": "",
                         "abandoned_for": "Ei arendata enam: kasuta asendusena {replacement}.",
                         "replaced": "asendatud",
@@ -197,29 +51,6 @@
                         "installed_as": "paigaldatud kui {replacement}",
                         "replacement_installed": "{replacement} on paigaldatud"
                     },
-                    "search": "Otsi...",
-                    "server_error": "Teenus pole praegu saadaval. Palun proovi hiljem uuesti.",
-                    "sort": {
-                        "top": "Enim allalaadimisi"
-                    },
-                    "tabs": {
-                        "discover": "Avasta",
-                        "extensions": "Lisaprogrammid",
-                        "languages": "Keeled",
-                        "themes": "Teemad",
-                        "label": "Näita",
-                        "all": "Kõik",
-                        "widgets": "Vidinad"
-                    },
-                    "title": "Lisaprogrammid",
-                    "search_button": "Otsi",
-                    "searching": "Otsimine…",
-                    "hint": "",
-                    "against": "",
-                    "no_match": "",
-                    "show_more": "Näita lisa",
-                    "loading_more": "Laadimine…",
-                    "open_packagist": "{name} saidil Packagist",
                     "compat": {
                         "incompatible": "mitte sellel Flarumi saidil",
                         "incompatible_why": "",
@@ -227,17 +58,17 @@
                         "needs_stability": "",
                         "prerelease": "",
                         "checking": "Kontrollimine…"
+                    },
+                    "sort": {
+                        "top": "Enim allalaadimisi"
                     }
                 },
+                "installed": {
+                    "title": "Paigaldatud ({count})"
+                },
                 "queue": {
-                    "columns": {
-                        "details": "Üksikasjad",
-                        "elapsed_time": "Lõpetatud",
-                        "peak_memory_used": "Kõrgeim mälukasutus",
-                        "operation": "Tegevus",
-                        "package": "Pakk",
-                        "status": "Staatus"
-                    },
+                    "title": "Järjekord",
+                    "flarum": "Flarum",
                     "none": "Ühtegi ülesannet pole veel.",
                     "operations": {
                         "extension_install": "Paigalda laiendus",
@@ -249,6 +80,25 @@
                         "update_minor": "Väike uuendus",
                         "why_not": "Analüüsi, miks paketti ei saa uuendada"
                     },
+                    "statuses": {
+                        "failure": "Ebaõnnestus",
+                        "rolled_back": "Tühistatud",
+                        "success": "Korras",
+                        "pending": "Ootel",
+                        "running": "Käimas"
+                    },
+                    "new_version": "{version} (uus)",
+                    "removed_version": "{version} (eemaldatud)",
+                    "nothing": "Midagi ei muudetud",
+                    "migrations": "",
+                    "columns": {
+                        "details": "Üksikasjad",
+                        "elapsed_time": "Lõpetatud",
+                        "peak_memory_used": "Kõrgeim mälukasutus",
+                        "operation": "Tegevus",
+                        "package": "Pakk",
+                        "status": "Staatus"
+                    },
                     "output_modal": {
                         "cause_unknown": "Tundmatu",
                         "command": "Composeri käsk",
@@ -256,52 +106,47 @@
                         "output": "Väljund"
                     },
                     "refresh": "Värskenda ülesannete nimekirja",
-                    "statuses": {
-                        "success": "Korras",
-                        "failure": "Ebaõnnestus",
-                        "pending": "Ootel",
-                        "running": "Käimas",
-                        "rolled_back": "Tühistatud"
-                    },
-                    "task_just_started": "Ülesanne just algas",
-                    "title": "Järjekord",
-                    "flarum": "Flarum",
-                    "new_version": "{version} (uus)",
-                    "removed_version": "{version} (eemaldatud)",
-                    "nothing": "Midagi ei muudetud",
-                    "migrations": ""
+                    "task_just_started": "Ülesanne just algas"
                 },
                 "settings": {
-                    "title": "Valikud ja järjekord",
-                    "description": ""
-                },
-                "installed": {
-                    "title": "Paigaldatud ({count})"
+                    "title": "Valikud ja järjekord"
                 }
             },
-            "settings": {
-                "title": "Seaded",
-                "access_warning": "Palun ole ettevaatlik, kui annad ligipääsu adminiliidesele, kuna lisaprogrammide haldurit on võimalik kasutada ka pahatahtlikult ning see võib viia turvaprobleemideni.",
-                "debug_mode_warning": "Sa töötad veatuvastusrežiimis. Lisaprogrammide haldur ei saa kohalikke pakke korrektselt paigaldada ja uuendada. Palun kasuta selle asemel käsurida.",
-                "queue_jobs": "Käivita toimingud järjekorras taustal",
-                "queue_jobs_help": "",
-                "task_retention_days": "Ülesande säilitamise aeg päevades",
-                "task_retention_days_help": "Päevade arv, mil lõpetatud ülesandeid hoitakse andmebaasis alles. Vanemad ülesanded kustutatakse. Kõikide ülesannete alleshoidmiseks sisesta 0.\n"
+            "extensions": {
+                "install": "Paigalda uus laiendus",
+                "already_installed": "See lisaprogramm on juba paigaldatud",
+                "update": "Uuenda",
+                "update_one": "Uuenda {name}",
+                "repin_confirm": "",
+                "remove": "Eemalda",
+                "remove_files": "Eemalda failid",
+                "remove_confirm": "",
+                "enabled": "sisse lülitatud",
+                "disabled": "välja lülitatud",
+                "version_unknown": "tundmatu versioon",
+                "library": "Composeri pakk",
+                "library_why": "",
+                "path_install": "",
+                "path_install_why": "",
+                "open_settings": "Ava {name} seaded",
+                "learn_more": "Loe lisa",
+                "check_why_it_failed_updating": "Näita, miks see ei uuenda viimasele versioonile.",
+                "install_help": "Enne jätkamist sisesta lisaprogrammi paketi nimi. Võid sisestada <semantic_link>semantilise versiooni</semantic_link> kasutades vormingut <code>arendaja/paketi nimi:versioon</code>. Lisaprogramme võid vaadata siit: {link}.\n",
+                "proceed": "Jätka",
+                "successful_install": "{extension} paigaldati edukalt, ümbersuunamine..",
+                "successful_remove": "Laiendus on eemaldatud.",
+                "successful_update": "{extension} uuendati, ümbersuunamine...",
+                "update_soft_label": "Pehme uuendus",
+                "update_hard_label": "Karm uuendus"
             },
             "updater": {
                 "up_to_date": "Ootel uuendusi pole.",
-                "check_for_updates": "Kontrolli uuendusi",
-                "flarum": "Flarumi tuum",
-                "global_update_successful": "Kõik paketid on uuendatud.",
-                "last_update_checked_at": "Viimane uuenduste kontroll: ",
-                "run_global_update": "Käivita üldine uuendamine",
-                "updater_title": "Uuendused",
-                "updater_help": "Otsib Flarumi ja lisaprogrammide uuendusi.",
                 "some_newer": "",
                 "core_newer": "Flarumil endal on uuem versioon.",
                 "some_newer_and_core": "",
                 "check_line": "",
                 "check_now": "Kontrolli kohe",
+                "check_for_updates": "Kontrolli uuendusi",
                 "check_overdue": "",
                 "checking": "Kontrollimine…",
                 "update_all": "Uuenda kõik {count}",
@@ -318,6 +163,7 @@
                     "open": "Vaata",
                     "dismiss": "Mitte nüüd"
                 },
+                "flarum": "Flarumi tuum",
                 "core": {
                     "loading": "Flarumi kontrollimine…",
                     "running": "See foorum kasutab Flarumi versiooni {version}.",
@@ -341,22 +187,12 @@
                         "button": "",
                         "confirm": ""
                     }
-                }
-            },
-            "update_successful": "Flarum on uuendatud.",
-            "why_not_modal": {
-                "title": "Mis see ei uuenda"
-            },
-            "actions": {
-                "add": "Lisa",
-                "cancel": "Loobu",
-                "remove": "Eemalda",
-                "save": "Salvesta"
-            },
-            "page": {
-                "load_failed": "",
-                "load_timeout": "",
-                "try_again": "Proovi uuesti"
+                },
+                "global_update_successful": "Kõik paketid on uuendatud.",
+                "last_update_checked_at": "Viimane uuenduste kontroll: ",
+                "run_global_update": "Käivita üldine uuendamine",
+                "updater_title": "Uuendused",
+                "updater_help": "Otsib Flarumi ja lisaprogrammide uuendusi."
             },
             "release_notes": {
                 "title": "{name}: mis on uus alates versioonist {from}",
@@ -429,6 +265,128 @@
                 "stop_confirm": "",
                 "stopping": "",
                 "stop_failed": ""
+            },
+            "composer": {
+                "title": "Composer",
+                "config_failed": "",
+                "add_repository_label": "Lisa hoidla",
+                "remove_repository_label": "Eemalda {name}",
+                "repositories": {
+                    "label": "Hoidlad",
+                    "help": "Lisa hoidlaid, millest lisaprogramme paigaldada. See on funktsioon asjatundjatele. Ära lisa hoidlaid, mis pole usaldusväärsed, kuna selle kaudu võidakse sinu serveris käivitada pahatahtliku koodi.\n",
+                    "none": "",
+                    "stat": "",
+                    "filter": "Filtreeri hoidlaid",
+                    "no_match": "Ükski hoidla ei vasta päringule \"{query}\".",
+                    "open": "Ava uuel vahekaardil",
+                    "remove_named": "Kas eemaldada {name}?",
+                    "duplicate": "See hoidla on juba loetletud.",
+                    "will_add": "Lisab {name} hoidlast {where}.",
+                    "types": {
+                        "vcs": "vcs",
+                        "composer": "composer",
+                        "path": "kaust",
+                        "artifact": ""
+                    },
+                    "type_help": {
+                        "vcs": "GitHub, GitLab, Bitbucket või mõni Git host",
+                        "composer": "",
+                        "path": ""
+                    },
+                    "placeholders": {
+                        "vcs": "https://github.com/sina/sinu-lisaprogramm",
+                        "composer": "https://hoidla.sait.com",
+                        "path": "/home/sina/lisaprogramm/sinu-lisaprogramm"
+                    },
+                    "add_modal": {
+                        "name_label": "Nimi",
+                        "type_label": "Liik",
+                        "url": "URL",
+                        "submit_button": "OK"
+                    }
+                },
+                "minimum_stability": {
+                    "label": "Minimaalne stabiilsus",
+                    "help": "Seda liiki pakette pole lubatud paigaldada. Muuda seda ainult siis kui sa tõesti tead, mida sa teed.",
+                    "stat": "",
+                    "recommended": "soovitatud",
+                    "prefer_stable": "",
+                    "prefer_stable_help": "",
+                    "options": {
+                        "stable": "Stabiilne (soovitatud)",
+                        "rc": "Väljalaske kandidaat",
+                        "beta": "Beeta",
+                        "alpha": "Alfa",
+                        "dev": "Arendusversioon"
+                    },
+                    "short": {
+                        "stable": "ainult lõpetatud",
+                        "rc": "Väljalaske kandidaadid",
+                        "alpha": "varased eelvaated",
+                        "dev": "avaldamata kood"
+                    },
+                    "means": {
+                        "stable": "",
+                        "rc": "",
+                        "beta": "",
+                        "alpha": "",
+                        "dev": ""
+                    }
+                },
+                "delete_repository_confirmation": "Oled sa kindel, et soovid seda hoidlat kustutada? Kõik laiendused, mis on sellest hoidlast paigaldatud eemaldatakse.",
+                "delete_repository_label": "Kustuta hoidla",
+                "edit_repository_label": "Muuda hoidlat"
+            },
+            "auth_config": {
+                "title": "Autentimiseviisid",
+                "help": "",
+                "no_auth_methods_configured": "Ühtegi autentimisviisi pole seadistatud. See on valikuline funktsioon edasijõudnutele, mis võimaldab paigaldada privaatsetest hoidlatest.",
+                "stat": "",
+                "add_label": "Uus autentimisviis",
+                "edit_label": "Muuda autentimisviisi",
+                "remove_host_label": "Eemalda {name}",
+                "remove_q": "Eemaldada?",
+                "submit_button": "Salvesta kasutajaandmed",
+                "token_stored": "",
+                "username_stored": "kasutajanimi {username}",
+                "show": "Näita",
+                "hide": "Peida",
+                "fields": {
+                    "host": "Host",
+                    "username": "Kasutajanimi",
+                    "password": "Parool",
+                    "token": "Kontrollkood"
+                },
+                "add_modal": {
+                    "host_placeholder": "Näidis: bearer.flarum.org",
+                    "username_placeholder": "kasutajanimi",
+                    "secret_placeholder": "kontrollkood või parool",
+                    "host_label": "Host",
+                    "submit_button": "Saada",
+                    "token_label": "Kontrollkood",
+                    "type_label": "Liik",
+                    "unchanged_token_placeholder": "(muutmata)"
+                },
+                "types": {
+                    "github-oauth": "GitHub OAuth",
+                    "gitlab-token": "GitLab kontrollkood",
+                    "bearer": "HTTP Bearer",
+                    "http-basic": "Kasutajanimi ja parool",
+                    "gitlab-oauth": "GitLab OAuth"
+                },
+                "type_help": {
+                    "github-oauth": "Privaatsed GitHubi hoidlad",
+                    "gitlab-token": "GitLab.com või sinu enda GitLab",
+                    "bearer": "",
+                    "http-basic": ""
+                },
+                "create_github_token": "",
+                "create_gitlab_token": "",
+                "github_token_note": "",
+                "write_only": "",
+                "delete_confirmation": "Oled sa kindel, et soovid seda autentimisviisi kustutada?",
+                "delete_label": "Kustuta autentimisviis",
+                "remove_button_label": "Eemalda autentimisviis"
             },
             "trash": {
                 "title": "",
@@ -505,6 +463,41 @@
                 "php_setting_clear": "Tühjenda",
                 "php_setting_saved": "Salvestatud. Lisaprogrammide haldur kasutab seda PHP-d.",
                 "php_setting_cleared": ""
+            },
+            "exceptions": {
+                "composer_command_failure": "Käivitamine ebaõnnestus. Heida pilk composeri logidele kaustas storage/logs/composer.",
+                "extension_already_installed": "Laiendus on juba paigaldatud.",
+                "extension_not_directly_dependency": "Laiendus on paigaldatud kui mõne teise laienduse sõltuvus. Seda ei saa otse eemaldada.",
+                "extension_not_installed": "Laiendust ei leitud.",
+                "guessed_cause": {
+                    "extension_incompatible_with_instance": "Lisa tõenäoliselt ühildub sinu Flarumi versiooniga.",
+                    "extension_not_found": "Seda lisa ei leitud või seda pole olemas.",
+                    "extensions_incompatible_with_new_major": "Mõned paigaldatud lisaprogrammid pole uusima versiooniga ühilduvad. Oota, kuni arendajad on oma lisaprogramme uuendanud või eemalda need lisaprogrammid enne jätkamist.\n"
+                }
+            },
+            "file_permissions": "Lisaprogrammide haldur vajab kirjutusõigust järgnevates failides ja kaustades: composer.json, composer.lock, vendor, storage, storage/.composer\n",
+            "major_updater": {
+                "description": "Peamised Flarumi uuendused pole tagasiühilduvad, mis tähendab, et sinu praegu paigaldatud lisaprogrammid ja käsitsi tehtud muudatused ei pruugi selle uue versiooniga töötada. Palun veendu, et oled teinud varukoopia oma andmebaasist ja failidest enne, kui sa jätkad.\n",
+                "dry_run": "Prooviuuendus",
+                "dry_run_help": "Prooviuuendus emuleerib uuendamise protsessi, et näha, kas uuendus toimiks turvaliselt. See ei tähenda, et käsitsi tehtud kohendused töötaksid uuema versiooniga.",
+                "failure": {
+                    "desc": "Viimane suurem uuendus ebaõnnestus. Mõned paigaldatud lisaprogrammid ei ühildu uue peamise versiooniga.",
+                    "why": "Otsi lisainfot"
+                },
+                "title": "Suur Flarumi {version} uuendus on saadaval",
+                "update": "Uuenda"
+            },
+            "settings": {
+                "title": "Seaded",
+                "access_warning": "Palun ole ettevaatlik, kui annad ligipääsu adminiliidesele, kuna lisaprogrammide haldurit on võimalik kasutada ka pahatahtlikult ning see võib viia turvaprobleemideni.",
+                "debug_mode_warning": "Sa töötad veatuvastusrežiimis. Lisaprogrammide haldur ei saa kohalikke pakke korrektselt paigaldada ja uuendada. Palun kasuta selle asemel käsurida.",
+                "queue_jobs": "Käivita toimingud järjekorras taustal",
+                "task_retention_days": "Ülesande säilitamise aeg päevades",
+                "task_retention_days_help": "Päevade arv, mil lõpetatud ülesandeid hoitakse andmebaasis alles. Vanemad ülesanded kustutatakse. Kõikide ülesannete alleshoidmiseks sisesta 0.\n"
+            },
+            "update_successful": "Flarum on uuendatud.",
+            "why_not_modal": {
+                "title": "Mis see ei uuenda"
             }
         },
         "api": {

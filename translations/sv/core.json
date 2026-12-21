@@ -101,7 +101,6 @@
                     "min_length_label": "",
                     "min_length_help": ""
                 },
-                "title": "Avancerad",
                 "sessions": {
                     "section_label": "",
                     "lifetime_label": "",
@@ -135,7 +134,8 @@
                         "label": "",
                         "help": ""
                     }
-                }
+                },
+                "title": "Avancerad"
             },
             "appearance": {
                 "allow_user_color_scheme_label": "Låt användarna välja sitt eget färgschema",
@@ -158,23 +158,6 @@
                 "email_logo_heading": "",
                 "email_logo_text": "",
                 "enter_hex_message": "Ange en hexadecimal färgkod.",
-                "favicon_heading": "Favikon",
-                "favicon_text": "Ladda upp en bild som kommer att visas som forumets bokmärkesikon.",
-                "logo_heading": "Logotyp",
-                "logo_text": "Ladda upp en bild som kommer att visas istället för forumets titel.",
-                "logo_dark_mode_heading": "Logotyp för mörkt läge",
-                "logo_dark_mode_text": "Ladda upp en alternativ logotyp som ska visas när mörkt läge är aktiverat.",
-                "show_theme_selector_help": "Låt användare växla mellan tillgängliga färgscheman via ett reglage i sidhuvudet.",
-                "show_theme_selector_label": "Visa temaväljare",
-                "title": "Utseende",
-                "color_scheme_label": "Färgschema (standard)",
-                "color_schemes": {
-                    "auto_mode_label": "Användarsystem eller konfigurerad preferens",
-                    "dark_hc_mode_label": "=> core.ref.dark_hc_mode_label",
-                    "dark_mode_label": "=> core.ref.dark_mode_label",
-                    "light_hc_mode_label": "=> core.ref.light_hc_mode_label",
-                    "light_mode_label": "=> core.ref.light_mode_label"
-                },
                 "app_icon_background_help": "",
                 "app_icon_background_label": "",
                 "app_icon_heading": "",
@@ -186,6 +169,12 @@
                 "app_start_page_options": {
                     "home_page": ""
                 },
+                "favicon_heading": "Favikon",
+                "favicon_text": "Ladda upp en bild som kommer att visas som forumets bokmärkesikon.",
+                "logo_heading": "Logotyp",
+                "logo_text": "Ladda upp en bild som kommer att visas istället för forumets titel.",
+                "logo_dark_mode_heading": "Logotyp för mörkt läge",
+                "logo_dark_mode_text": "Ladda upp en alternativ logotyp som ska visas när mörkt läge är aktiverat.",
                 "open_as_app_help": "",
                 "open_as_app_label": "",
                 "sections": {
@@ -198,8 +187,19 @@
                         "label": ""
                     }
                 },
+                "show_theme_selector_help": "Låt användare växla mellan tillgängliga färgscheman via ett reglage i sidhuvudet.",
+                "show_theme_selector_label": "Visa temaväljare",
                 "splash_screen_background_help": "",
-                "splash_screen_background_label": ""
+                "splash_screen_background_label": "",
+                "title": "Utseende",
+                "color_scheme_label": "Färgschema (standard)",
+                "color_schemes": {
+                    "auto_mode_label": "Användarsystem eller konfigurerad preferens",
+                    "dark_hc_mode_label": "=> core.ref.dark_hc_mode_label",
+                    "dark_mode_label": "=> core.ref.dark_mode_label",
+                    "light_hc_mode_label": "=> core.ref.light_hc_mode_label",
+                    "light_mode_label": "=> core.ref.light_mode_label"
+                }
             },
             "basics": {
                 "all_discussions_label": "=> core.ref.all_discussions",
@@ -217,34 +217,11 @@
                 "avatar_driver_text": "Välj en drivrutin som ska användas för användaravatarer när ingen användaruppladdad avatar finns tillgänglig. Som standard visas ingen avatar om användaren inte har laddat upp någon.",
                 "forum_description_heading": "Forumbeskrivning",
                 "forum_description_text": "Beskriv ditt forum med en kort mening eller två. Det här kommer att synas i metataggarna och dyka upp i sökmotorer.",
+                "forum_short_name_heading": "",
+                "forum_short_name_text": "",
                 "forum_title_heading": "Forumtitel",
                 "home_page_heading": "Startsida",
                 "home_page_text": "Välj den sida som användarna ser först när de besöker ditt forum.",
-                "show_language_selector_label": "Visa språkväljare",
-                "slug_driver_options": {
-                    "discussions": {
-                        "default": "ID med slug",
-                        "utf8": "ID med UTF-8-slug"
-                    },
-                    "users": {
-                        "default": "Användarnamn",
-                        "id": "ID",
-                        "id_with_display_name": "ID med visningsnamn"
-                    }
-                },
-                "slug_driver_heading": "Slug-drivrutin: {model}",
-                "slug_driver_text": "Välj en drivrutin som ska användas för slugs i den här modellen.",
-                "title": "Grundläggande",
-                "welcome_banner_heading": "Välkomstbanner",
-                "welcome_banner_text": "Konfigurera texten som visas i bannern på sidan för alla diskussioner. Använd den för att välkomna gäster till ditt forum.",
-                "abandoned_extensions_heading": "Övergivna tillägg",
-                "abandoned_extensions_text": "Flarum upprätthåller en <a>communitylista över övergivna tillägg</a>. När ett installerat tillägg förekommer på listan markeras det i administrationspanelen.",
-                "abandoned_extensions_sync_button": "Kontrollera nu",
-                "abandoned_extensions_sync_success": "Listan över övergivna tillägg har uppdaterats. {count} matchande installerade tillägg hittades.",
-                "abandoned_extensions_sync_error": "Det gick inte att hämta listan över övergivna tillägg. Försök igen senare.",
-                "abandoned_extensions_notify_admins_label": "Skicka e-post till administratörer när ett nyligen övergivet tillägg upptäcks under den veckovisa kontrollen",
-                "forum_short_name_heading": "",
-                "forum_short_name_text": "",
                 "sections": {
                     "extensions": {
                         "description": "",
@@ -271,8 +248,31 @@
                         "label": ""
                     }
                 },
+                "show_language_selector_label": "Visa språkväljare",
                 "show_post_source_label": "",
-                "show_post_source_text": ""
+                "show_post_source_text": "",
+                "slug_driver_options": {
+                    "discussions": {
+                        "default": "ID med slug",
+                        "utf8": "ID med UTF-8-slug"
+                    },
+                    "users": {
+                        "default": "Användarnamn",
+                        "id": "ID",
+                        "id_with_display_name": "ID med visningsnamn"
+                    }
+                },
+                "slug_driver_heading": "Slug-drivrutin: {model}",
+                "slug_driver_text": "Välj en drivrutin som ska användas för slugs i den här modellen.",
+                "title": "Grundläggande",
+                "welcome_banner_heading": "Välkomstbanner",
+                "welcome_banner_text": "Konfigurera texten som visas i bannern på sidan för alla diskussioner. Använd den för att välkomna gäster till ditt forum.",
+                "abandoned_extensions_heading": "Övergivna tillägg",
+                "abandoned_extensions_text": "Flarum upprätthåller en <a>communitylista över övergivna tillägg</a>. När ett installerat tillägg förekommer på listan markeras det i administrationspanelen.",
+                "abandoned_extensions_sync_button": "Kontrollera nu",
+                "abandoned_extensions_sync_success": "Listan över övergivna tillägg har uppdaterats. {count} matchande installerade tillägg hittades.",
+                "abandoned_extensions_sync_error": "Det gick inte att hämta listan över övergivna tillägg. Försök igen senare.",
+                "abandoned_extensions_notify_admins_label": "Skicka e-post till administratörer när ett nyligen övergivet tillägg upptäcks under den veckovisa kontrollen"
             },
             "create_user": {
                 "email_placeholder": "=> core.ref.email",
@@ -387,6 +387,11 @@
                 "detail": "När <code>debug</code>-läget är aktiverat återskapar Flarum sina <code>JavaScript</code>- och <code>CSS</code>-resurser vid varje anrop, och kan även potentiellt läcka annan information, såsom databasuppgifter, miljövariabler med mera.\n\nDet rekommenderas starkt att inaktivera <code>debug</code> i filen <code>config.php</code> i produktionsmiljö. Se <link>Flarums dokumentation</link> för mer information.\n",
                 "label": "Debug-läge aktivt"
             },
+            "streaming-warning": {
+                "check_again_button": "",
+                "detail": "",
+                "label": ""
+            },
             "edit_css": {
                 "customize_text": "Anpassa forumets utseende genom att lägga till egen Less- eller CSS-kod som tillämpas ovanpå Flarums <a>standardstilar</a>.",
                 "submit_button": "=> core.ref.save_changes",
@@ -403,15 +408,15 @@
                 "delete_confirmation": "Är du säker på att du vill radera denna grupp? Gruppens medlemmar kommer INTE att raderas.",
                 "hide_label": "Göm på forumet",
                 "icon_label": "=> core.ref.icon",
+                "icon_image_label": "",
+                "icon_image_animated_webp_text": "",
+                "icon_image_text": "",
                 "icon_text": "=> core.ref.icon_text",
                 "name_label": "Namn",
                 "plural_placeholder": "Plural (t.ex. Moderatorer)",
                 "singular_placeholder": "Singular (t.ex. Moderator)",
                 "submit_button": "=> core.ref.save_changes",
-                "title": "Skapa grupp",
-                "icon_image_label": "",
-                "icon_image_animated_webp_text": "",
-                "icon_image_text": ""
+                "title": "Skapa grupp"
             },
             "edit_header": {
                 "customize_text": "=> core.ref.custom_header_text",
@@ -420,6 +425,8 @@
             },
             "email": {
                 "addresses_heading": "Adresser",
+                "bounce_handling_heading": "",
+                "bounce_handling_text": "",
                 "description": "Konfigurera drivrutin, inställningar och adresser som forumet ska använda för att skicka e-post.",
                 "driver_heading": "Välj drivrutin",
                 "driver_label": "Drivrutin",
@@ -439,6 +446,8 @@
                 "mail_mailgun_domain_label": "Domän",
                 "mail_mailgun_region_label": "Region",
                 "mail_mailgun_secret_label": "Hemlig nyckel",
+                "mail_mailgun_webhook_signing_key_label": "",
+                "mail_mailgun_webhook_signing_key_help": "",
                 "mail_password_label": "=> core.ref.password",
                 "mail_port_label": "Port",
                 "mail_postmark_message_stream_label": "Meddelandeflöde",
@@ -447,21 +456,10 @@
                 "mail_smtp_verify_peer_help": "Verifiera serverns SSL-certifikat vid användning av TLS- eller SSL-kryptering. Inaktivera endast om e-postservern använder ett självsignerat certifikat.",
                 "mail_username_label": "=> core.ref.username",
                 "mailgun_heading": "Mailgun-inställningar",
+                "mailgun_description": "",
                 "postmark_heading": "Postmark-inställningar",
                 "postmark_description": "Skicka e-post via Postmarks HTTP-API. Ange en specifik meddelandeström om du inte vill använda standardströmmen.",
                 "not_sending_message": "Flarum skickar för närvarande inga e-postmeddelanden. Detta kan bero på den valda drivrutinen eller fel i konfigurationen.",
-                "send_test_mail_button": "Skicka",
-                "send_test_mail_heading": "Skicka testmeddelande",
-                "send_test_mail_success": "Testmeddelandet har skickats!",
-                "send_test_mail_text": "Detta skickar ett e-postmeddelande till din e-postadress, {email}, med ovanstående konfiguration.",
-                "smtp_heading": "SMTP-inställningar",
-                "smtp_description": "Konfigurera inställningar för SMTP-anslutning. Vanliga konfigurationer: port 587 med TLS eller port 465 med SSL.",
-                "title": "=> core.ref.email",
-                "bounce_handling_heading": "",
-                "bounce_handling_text": "",
-                "mail_mailgun_webhook_signing_key_label": "",
-                "mail_mailgun_webhook_signing_key_help": "",
-                "mailgun_description": "",
                 "sections": {
                     "sending": {
                         "description": "",
@@ -472,14 +470,35 @@
                 "register_webhook_success": "",
                 "unregister_webhook_button": "",
                 "unregister_webhook_success": "",
+                "send_test_mail_button": "Skicka",
+                "send_test_mail_heading": "Skicka testmeddelande",
+                "send_test_mail_success": "Testmeddelandet har skickats!",
+                "send_test_mail_text": "Detta skickar ett e-postmeddelande till din e-postadress, {email}, med ovanstående konfiguration.",
+                "smtp_heading": "SMTP-inställningar",
+                "smtp_description": "Konfigurera inställningar för SMTP-anslutning. Vanliga konfigurationer: port 587 med TLS eller port 465 med SSL.",
                 "suppress_bounced_label": "",
                 "suppress_bounced_help": "",
+                "title": "=> core.ref.email",
                 "webhook_password_label": "",
                 "webhook_url_label": "",
                 "webhook_url_help": "",
                 "webhook_url_provision_help": "",
                 "webhook_username_label": "",
                 "webhook_username_help": ""
+            },
+            "email_bounces": {
+                "title": "",
+                "about": "",
+                "refresh": "",
+                "load_error": "",
+                "period_hour": "",
+                "period_week": "",
+                "period_month": "",
+                "period_total": "",
+                "affected": "",
+                "recovered": "",
+                "not_configured": "",
+                "view_affected": ""
             },
             "extension": {
                 "abandoned_no_replacement": "Detta tillägg underhålls inte längre av sin upphovsman och kommer kanske inte att få några uppdateringar.",
@@ -491,6 +510,7 @@
                 "disabled": "Inaktiverat",
                 "enable_to_see": "Aktivera tillägget för att visa och ändra inställningar.",
                 "enabled": "Aktiverat",
+                "general_tab": "",
                 "info_links": {
                     "discuss": "Diskutera",
                     "documentation": "Dokumentation",
@@ -501,6 +521,7 @@
                 },
                 "no_permissions": "Tillägget har inga behörigheter.",
                 "no_settings": "Tillägget har inga inställningar.",
+                "no_settings_or_permissions": "",
                 "open_modal": "Öppna inställningar",
                 "permissions_title": "Behörigheter",
                 "purge_button": "Rensa",
@@ -519,8 +540,6 @@
                     "title_extension": "Återställ inställningarna för {extensionTitle}"
                 },
                 "safe_mode_warning": "Säkert läge är för närvarande aktiverat. Tillägg läses inte in, och deras inställningar är därför otillgängliga.",
-                "general_tab": "",
-                "no_settings_or_permissions": "",
                 "unsaved_changes": ""
             },
             "header": {
@@ -591,6 +610,7 @@
                 "participate_heading": "Delta",
                 "post_without_throttle_label": "Svara flera gånger utan att vänta",
                 "read_heading": "Läs",
+                "remove_scope_button": "",
                 "remove_scope_label": "Ta bort scope för {scope}",
                 "remove_scope_confirmation": "Är du säker på att du vill ta bort scopet {scope}?",
                 "rename_discussions_label": "Byt namn på diskussioner",
@@ -602,8 +622,7 @@
                 "view_forum_label": "Visa forum (diskussioner och användare)",
                 "view_hidden_groups_label": "Visa dolda gruppmärken",
                 "view_last_seen_at_label": "Visa alltid tidpunkten då användaren senast var aktiv",
-                "view_post_ips_label": "Visa IP-adresser för inlägg",
-                "remove_scope_button": ""
+                "view_post_ips_label": "Visa IP-adresser för inlägg"
             },
             "permissions_controls": {
                 "allow_indefinitely_button": "Obegränsat",
@@ -628,13 +647,14 @@
             },
             "upload_image": {
                 "remove_button": "=> core.ref.remove",
-                "upload_button": "Välj en bild...",
                 "set_by_extension_text": "",
-                "set_in_code_text": ""
+                "set_in_code_text": "",
+                "upload_button": "Välj en bild..."
             },
             "users": {
                 "create_user_button": "Ny användare",
                 "description": "En sidindelad lista över alla användare på ditt forum.",
+                "filters_label": "",
                 "grid": {
                     "columns": {
                         "display_name": {
@@ -644,6 +664,10 @@
                             "title": "=> core.ref.email",
                             "visibility_hide": "Dölj e-postadress",
                             "visibility_show": "Visa e-postadress"
+                        },
+                        "email_bounced": {
+                            "title": "",
+                            "bounced": ""
                         },
                         "group_badges": {
                             "no_badges": "Ingen",
@@ -665,37 +689,13 @@
                         "username": {
                             "profile_link_tooltip": "Besök {username}'s profil",
                             "title": "Användarnamn"
-                        },
-                        "email_bounced": {
-                            "title": "",
-                            "bounced": ""
                         }
                     },
                     "invalid_column_content": "Ogiltig"
                 },
                 "search_placeholder": "=> core.ref.search_users",
                 "title": "=> core.ref.users",
-                "total_users": "Totalt antal användare: {count}",
-                "filters_label": ""
-            },
-            "streaming-warning": {
-                "check_again_button": "",
-                "detail": "",
-                "label": ""
-            },
-            "email_bounces": {
-                "title": "",
-                "about": "",
-                "refresh": "",
-                "load_error": "",
-                "period_hour": "",
-                "period_week": "",
-                "period_month": "",
-                "period_total": "",
-                "affected": "",
-                "recovered": "",
-                "not_configured": "",
-                "view_affected": ""
+                "total_users": "Totalt antal användare: {count}"
             }
         },
         "forum": {
@@ -714,12 +714,12 @@
             },
             "composer": {
                 "close_tooltip": "Stäng",
+                "discard_button": "",
                 "exit_full_screen_tooltip": "Avsluta helskärm",
                 "full_screen_tooltip": "Helskärm",
+                "keep_writing_button": "",
                 "minimize_tooltip": "Minimera",
                 "preview_tooltip": "Förhandsgranska",
-                "discard_button": "",
-                "keep_writing_button": "",
                 "restore_tooltip": ""
             },
             "composer_discussion": {
@@ -790,16 +790,16 @@
             "index": {
                 "all_discussions_link": "=> core.ref.all_discussions",
                 "cannot_start_discussion_button": "Kan inte starta diskussion",
+                "mark_all_as_read_button": "",
                 "mark_all_as_read_confirmation": "Är du säker på att du vill markera alla diskussioner som lästa?",
                 "mark_all_as_read_tooltip": "=> core.ref.mark_all_as_read",
+                "mark_filtered_as_read_button": "",
+                "mark_filtered_as_read_confirmation": "",
                 "meta_title_text": "=> core.ref.all_discussions",
                 "refresh_tooltip": "=> core.ref.refresh",
                 "start_discussion_button": "=> core.ref.start_a_discussion",
                 "skip_to_main_content": "Hoppa till huvudinnehåll",
-                "toggle_sidenav_dropdown_accessible_label": "Visa/dölj dropdownmeny för navigering",
-                "mark_all_as_read_button": "",
-                "mark_filtered_as_read_button": "",
-                "mark_filtered_as_read_confirmation": ""
+                "toggle_sidenav_dropdown_accessible_label": "Visa/dölj dropdownmeny för navigering"
             },
             "index_sort": {
                 "az_button": "=> core.ref.title_az",
@@ -823,6 +823,7 @@
                 "username_or_email_placeholder": "=> core.ref.username_or_email_placeholder"
             },
             "notifications": {
+                "delete_all_button": "",
                 "delete_all_confirm": "Är du säker på att du vill ta bort alla aviseringar? Denna åtgärd går inte att ångra",
                 "delete_all_tooltip": "Ta bort alla aviseringar",
                 "discussion_renamed_text": "{username} ändrade rubriken",
@@ -831,8 +832,7 @@
                 "mark_as_read_tooltip": "Markera som läst",
                 "title": "=> core.ref.notifications",
                 "toggle_dropdown_accessible_label": "Visa aviseringar",
-                "tooltip": "=> core.ref.notifications",
-                "delete_all_button": ""
+                "tooltip": "=> core.ref.notifications"
             },
             "post": {
                 "edited_text": "Redigerad",
@@ -977,6 +977,10 @@
                 "edit_button": "=> core.ref.edit",
                 "toggle_dropdown_accessible_label": "Visa/dölj dropdownmeny för användarkontroller"
             },
+            "user_email_bounced": {
+                "alert_message": "",
+                "update_button": ""
+            },
             "user_email_confirmation": {
                 "alert_message": "=> core.ref.confirmation_email_sent",
                 "resend_button": "Skicka bekräftelsemailet igen",
@@ -984,10 +988,6 @@
             },
             "welcome_hero": {
                 "hide": "Dölj välkomstmeddelande"
-            },
-            "user_email_bounced": {
-                "alert_message": "",
-                "update_button": ""
             }
         },
         "lib": {
@@ -1003,6 +1003,10 @@
             "badge": {
                 "hidden_tooltip": "Dold"
             },
+            "confirm_modal": {
+                "cancel_button": "",
+                "confirm_button": ""
+            },
             "dropdown": {
                 "toggle_dropdown_accessible_label": "Visa/dölj dropdownmeny"
             },
@@ -1010,6 +1014,7 @@
                 "label": "{label}:"
             },
             "edit_user": {
+                "clear_email_bounce_label": "",
                 "activate_button": "Aktivera användare",
                 "email_heading": "=> core.ref.email",
                 "email_label": "=> core.ref.email",
@@ -1021,8 +1026,7 @@
                 "title": "=> core.ref.edit_user",
                 "username_heading": "=> core.ref.username",
                 "username_label": "=> core.ref.username",
-                "nothing_available": "Du har inte behörighet att redigera den här användaren.",
-                "clear_email_bounce_label": ""
+                "nothing_available": "Du har inte behörighet att redigera den här användaren."
             },
             "error": {
                 "circular_dependencies_message": "Cirkulära beroenden upptäcktes: {extensions}. Avbryter. Inaktivera ett av tilläggen och försök igen.",
@@ -1074,6 +1078,9 @@
                     }
                 },
                 "users": {
+                    "bounced": {
+                        "key": ""
+                    },
                     "email": {
                         "key": "e-mail",
                         "hint": "example@machine.local"
@@ -1081,14 +1088,42 @@
                     "group": {
                         "key": "grupp",
                         "hint": "gruppnamn i singular eller plural"
-                    },
-                    "bounced": {
-                        "key": ""
                     }
                 }
             },
             "group_selector": {
                 "placeholder": ""
+            },
+            "icon_image_input": {
+                "remove_button": "",
+                "replace_button": "",
+                "upload_button": ""
+            },
+            "icon_picker": {
+                "count_text": "",
+                "families": {
+                    "brands": "",
+                    "classic": "",
+                    "duotone": "",
+                    "sharp": "",
+                    "sharp_duotone": ""
+                },
+                "family_label": "",
+                "forced_style_text": "",
+                "label": "",
+                "more_text": "",
+                "no_results_text": "",
+                "open_button": "",
+                "remove_button": "",
+                "search_placeholder": "",
+                "unreadable_text": "",
+                "use_button": "",
+                "weights": {
+                    "light": "",
+                    "regular": "",
+                    "solid": "",
+                    "thin": ""
+                }
             },
             "input": {
                 "clear_button": "Rensa indata"
@@ -1186,41 +1221,6 @@
                 "humanTimeLong": "ll",
                 "scrubber": "MMMM YYYY",
                 "userListJoinDate": "LLL"
-            },
-            "confirm_modal": {
-                "cancel_button": "",
-                "confirm_button": ""
-            },
-            "icon_image_input": {
-                "remove_button": "",
-                "replace_button": "",
-                "upload_button": ""
-            },
-            "icon_picker": {
-                "count_text": "",
-                "families": {
-                    "brands": "",
-                    "classic": "",
-                    "duotone": "",
-                    "sharp": "",
-                    "sharp_duotone": ""
-                },
-                "family_label": "",
-                "forced_style_text": "",
-                "label": "",
-                "more_text": "",
-                "no_results_text": "",
-                "open_button": "",
-                "remove_button": "",
-                "search_placeholder": "",
-                "unreadable_text": "",
-                "use_button": "",
-                "weights": {
-                    "light": "",
-                    "regular": "",
-                    "solid": "",
-                    "thin": ""
-                }
             }
         },
         "views": {
@@ -1263,9 +1263,6 @@
                 "method_not_allowed": "Den här sidan stöder inte begärandemetoden.",
                 "not_authenticated": "Du har inte behörighet att komma åt den här sidan. Logga in och försök igen.",
                 "not_found": "Sidan du efterfrågade kunde inte hittas.",
-                "not_found_return_link": "Tillbaka till {forum}",
-                "permission_denied": "Du har inte behörighet att komma åt den här sidan.",
-                "unknown": "Ett fel inträffade vid hämtning av denna sida.",
                 "not_found_actions_label": "",
                 "not_found_description": "",
                 "not_found_discussions_link": "",
@@ -1273,7 +1270,10 @@
                 "not_found_search_button": "",
                 "not_found_search_label": "",
                 "not_found_search_placeholder": "",
-                "not_found_title": ""
+                "not_found_title": "",
+                "not_found_return_link": "Tillbaka till {forum}",
+                "permission_denied": "Du har inte behörighet att komma åt den här sidan.",
+                "unknown": "Ett fel inträffade vid hämtning av denna sida."
             },
             "index": {
                 "all_discussions_heading": "=> core.ref.all_discussions",
@@ -1297,6 +1297,10 @@
                 "title": "=> core.ref.log_in",
                 "too_many_attempts_message": ""
             },
+            "offline": {
+                "text": "",
+                "title": ""
+            },
             "reset_password": {
                 "confirm_password_label": "Bekräfta nytt lösenord",
                 "new_password_label": "Nytt lösenord",
@@ -1312,24 +1316,20 @@
                 "success_message": "Du har avbrutit prenumerationen på aviseringar av typen ”{type}” från {forumTitle}. Om du vill börja ta emot dem igen kan du [uppdatera dina inställningar]({settingsLink}).",
                 "invalid_message": "Denna länk för avregistrering är ogiltig eller har redan använts. Om du vill ändra dina e-postaviseringar från {forumTitle}, vänligen [kontrollera dina inställningar]({settingsLink})."
             },
-            "offline": {
-                "text": "",
-                "title": ""
-            },
             "unsubscribe_email_error": {
                 "title": ""
             }
         },
         "api": {
+            "app_icon_too_small_message": "",
+            "image_set_by_code_message": "",
+            "image_set_by_theme_message": "",
             "invalid_username_message": "Användarnamnet får endast innehålla bokstäver, siffror och bindestreck (minst en bokstav).",
             "invalid_filter_type": {
                 "must_be_numeric_message": "Filter {filter} måste vara numeriskt.",
                 "must_not_be_array_message": "Filter {filter} får inte vara en array.",
                 "must_not_be_multidimensional_array_message": "Filter {filter} får inte vara en flerdimensionell array."
-            },
-            "app_icon_too_small_message": "",
-            "image_set_by_code_message": "",
-            "image_set_by_theme_message": ""
+            }
         },
         "email": {
             "greeting": "Hej {displayName},",
@@ -1344,12 +1344,12 @@
                 "footer": {
                     "main_text": "Detta e-postmeddelande skickades till {email} eftersom du prenumererar på aviseringar av typen ”{type}” på [{forumTitle}]({forumUrl}).",
                     "main_text_plain": "Detta e-postmeddelande skickades till {email} eftersom du prenumererar på aviseringar av typen ”{type}” på {forumTitle}.",
+                    "main_text_generic": "",
+                    "main_text_generic_plain": "",
                     "unsubscribe_text": "Om du inte längre vill ta emot denna typ av aviseringar kan du [avregistrera dig här]({unsubscribeLink}).",
                     "unsubscribe_text_plain": "Om du inte längre vill ta emot denna typ av aviseringar kan du avregistrera dig här: {unsubscribeLink}",
                     "settings_text": "Hantera dina aviseringsinställningar [här]({settingsLink}).",
-                    "settings_text_plain": "Hantera dina aviseringsinställningar här: {settingsLink}",
-                    "main_text_generic": "",
-                    "main_text_generic_plain": ""
+                    "settings_text_plain": "Hantera dina aviseringsinställningar här: {settingsLink}"
                 }
             },
             "activate_account": {
@@ -1400,6 +1400,9 @@
             "generic_confirmation_message": "Är du säker på att du vill fortsätta? Denna åtgärd kan inte ångras.",
             "icon": "Ikon",
             "icon_text": "Ange namnet på valfri <a>FontAwesome</a>-ikonklass, <em>inklusive</em> prefixet (t.ex. <code>fas fa-flag</code> eller <code>fa-solid fa-flag</code>).",
+            "icon_image": "",
+            "icon_image_text": "",
+            "icon_image_animated_webp_text": "",
             "invalid_login_message": "Dina inloggningsuppgifter var felaktiga.",
             "light_hc_mode_label": "Ljust läge med hög kontrast",
             "light_mode_label": "Ljust läge",
@@ -1443,10 +1446,7 @@
             "users": "Användare",
             "view": "Visa",
             "write_a_reply": "Skriv ett svar...",
-            "you": "Du",
-            "icon_image": "",
-            "icon_image_text": "",
-            "icon_image_animated_webp_text": ""
+            "you": "Du"
         },
         "group": {
             "admin": "Administratör",

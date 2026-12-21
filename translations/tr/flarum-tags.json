@@ -19,15 +19,15 @@
                 "description_label": "Açıklama",
                 "hide_label": "Tüm Tartışmalardan Gizle",
                 "icon_label": "=> core.ref.icon",
+                "icon_image_label": "",
+                "icon_image_animated_webp_text": "",
+                "icon_image_text": "",
                 "icon_text": "=> core.ref.icon_text",
                 "name_label": "=> flarum-tags.ref.name",
                 "name_placeholder": "=> flarum-tags.ref.name",
                 "slug_label": "Adres Kısa Adı",
                 "submit_button": "=> core.ref.save_changes",
-                "title": "Etiket Oluştur",
-                "icon_image_label": "",
-                "icon_image_animated_webp_text": "",
-                "icon_image_text": ""
+                "title": "Etiket Oluştur"
             },
             "nav": {
                 "tags_button": "=> flarum-tags.ref.tags",
@@ -39,8 +39,18 @@
                 "restrict_by_tag_heading": "Etikete Göre Sınırla",
                 "tag_discussions_label": "Etiket tartışmaları"
             },
+            "sections": {
+                "requirements": {
+                    "label": "",
+                    "description": ""
+                }
+            },
             "settings": {
                 "button_text": "=> flarum-tags.ref.choose_tags"
+            },
+            "tabs": {
+                "settings": "",
+                "tags": ""
             },
             "tag_settings": {
                 "range_separator_text": " to ",
@@ -58,17 +68,11 @@
                 "primary_heading": "Birincil Etiketler",
                 "secondary_heading": "İkincil Etiketler",
                 "settings_heading": "Ayarlar"
-            },
-            "sections": {
-                "requirements": {
-                    "label": "",
-                    "description": ""
-                }
-            },
-            "tabs": {
-                "settings": "",
-                "tags": ""
             }
+        },
+        "api": {
+            "cannot_change_is_primary_message": "",
+            "parent_must_be_primary_message": ""
         },
         "forum": {
             "all_tags": {
@@ -132,9 +136,6 @@
             "choose_tags_placeholder": "{count, plural, one {1 etiket daha seçin} other {# etiket daha seçin}}",
             "name": "İsim",
             "tags": "Etiketler"
-        },
-        "api": {
-            "cannot_change_is_primary_message": ""
         }
     },
     "flarum-audit": {

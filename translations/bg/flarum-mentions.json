@@ -4,15 +4,15 @@
             "permissions": {
                 "mention_groups_label": "Споменаване на групи"
             },
-            "settings": {
-                "allow_username_format_label": "Разрешаване на формат за споменаване на потребителско име (@Username)",
-                "allow_username_format_text": "Текущият формат за потребителски споменавания е @\"Показвано име\"#ID.\nТази настройка позволява използването на стария формат на @Username, но той все пак ще бъде преобразуван в новия формат при запазване.\n"
-            },
             "sections": {
                 "format": {
                     "description": "",
                     "label": ""
                 }
+            },
+            "settings": {
+                "allow_username_format_label": "Разрешаване на формат за споменаване на потребителско име (@Username)",
+                "allow_username_format_text": "Текущият формат за потребителски споменавания е @\"Показвано име\"#ID.\nТази настройка позволява използването на стария формат на @Username, но той все пак ще бъде преобразуван в новия формат при запазване.\n"
             }
         },
         "forum": {
@@ -32,13 +32,13 @@
             },
             "post": {
                 "mentioned_by_more_text": "Още {count} отговора.",
+                "mentioned_by_self_only_text": "",
                 "mentioned_by_self_text": "{users} отговориха на това.",
                 "mentioned_by_text": "{users} отговориха на това.",
                 "others_text": "=> core.ref.some_others",
                 "quote_button": "Цитат",
                 "reply_link": "=> core.ref.reply",
-                "you_text": "=> core.ref.you",
-                "mentioned_by_self_only_text": ""
+                "you_text": "=> core.ref.you"
             },
             "settings": {
                 "notify_post_mentioned_label": "Някой отговаря на един от постовете ми",

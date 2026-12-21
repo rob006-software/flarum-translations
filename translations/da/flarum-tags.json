@@ -19,15 +19,15 @@
                 "description_label": "Beskrivelse",
                 "hide_label": "Skjul fra alle diskussioner",
                 "icon_label": "Ikon",
+                "icon_image_label": "",
+                "icon_image_animated_webp_text": "",
+                "icon_image_text": "",
                 "icon_text": "Ikon tekst",
                 "name_label": "Navn",
                 "name_placeholder": "Navn",
                 "slug_label": "URL-navn",
                 "submit_button": "Gem ændringer",
-                "title": "Opret mærkat",
-                "icon_image_label": "",
-                "icon_image_animated_webp_text": "",
-                "icon_image_text": ""
+                "title": "Opret mærkat"
             },
             "nav": {
                 "tags_button": "Mærkater",
@@ -39,8 +39,18 @@
                 "restrict_by_tag_heading": "Begræns til mærkat",
                 "tag_discussions_label": "Tildel mærkater til diskussioner"
             },
+            "sections": {
+                "requirements": {
+                    "label": "",
+                    "description": ""
+                }
+            },
             "settings": {
                 "button_text": ""
+            },
+            "tabs": {
+                "settings": "",
+                "tags": ""
             },
             "tag_settings": {
                 "range_separator_text": " til ",
@@ -58,17 +68,11 @@
                 "primary_heading": "Primære mærkater",
                 "secondary_heading": "Sekundære mærkater",
                 "settings_heading": "Indstillinger"
-            },
-            "sections": {
-                "requirements": {
-                    "label": "",
-                    "description": ""
-                }
-            },
-            "tabs": {
-                "settings": "",
-                "tags": ""
             }
+        },
+        "api": {
+            "cannot_change_is_primary_message": "",
+            "parent_must_be_primary_message": ""
         },
         "forum": {
             "all_tags": {
@@ -132,9 +136,6 @@
             "choose_tags_placeholder": "{count, plural, one {Vælg 1 mærkat mere} other {Vælg # mærkater mere}}",
             "name": "Navn",
             "tags": "Mærkater"
-        },
-        "api": {
-            "cannot_change_is_primary_message": ""
         }
     },
     "flarum-audit": {

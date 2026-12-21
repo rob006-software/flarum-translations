@@ -8,6 +8,8 @@
         "alpha": ":attribute может содержать только буквы.",
         "alpha_dash": ":attribute может содержать только буквы, цифры, дефисы и подчёркивания.",
         "alpha_num": ":attribute может содержать только буквы и цифры.",
+        "animated_webp": "",
+        "animation_resolution": "",
         "array": ":attribute должно быть массивом.",
         "ascii": ":attribute может содержать только однобайтные буквы, цифры и символы.",
         "before": ":attribute должно быть датой до :date.",
@@ -41,6 +43,8 @@
         "exists": "Выбранное значение для :attribute некорректно.",
         "extensions": ":attribute должно иметь одно из следующих расширений: :values.",
         "file": ":attribute должно быть файлом.",
+        "file_too_large": ":attribute слишком большой.",
+        "file_upload_failed": ":attribute не удалось загрузить.",
         "filled": ":attribute обязательно к заполнению.",
         "gt": {
             "array": ":attribute должно содержать больше :value элементов.",
@@ -154,10 +158,6 @@
             "name_plural": "множественное имя",
             "tag_count_primary": "количество основных тегов",
             "tag_count_secondary": "количество дополнительных тегов"
-        },
-        "animated_webp": "",
-        "animation_resolution": "",
-        "file_too_large": ":attribute слишком большой.",
-        "file_upload_failed": ":attribute не удалось загрузить."
+        }
     }
 }

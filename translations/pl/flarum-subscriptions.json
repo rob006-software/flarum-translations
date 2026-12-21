@@ -28,16 +28,16 @@
             "sub_controls": {
                 "follow_button": "=> flarum-subscriptions.ref.follow",
                 "following_button": "=> flarum-subscriptions.ref.following",
+                "following_option": "=> flarum-subscriptions.ref.following",
                 "following_text": "Będziesz powiadamiany o wszystkich odpowiedziach.",
                 "ignoring_button": "=> flarum-subscriptions.ref.ignoring",
+                "ignoring_option": "=> flarum-subscriptions.ref.ignoring",
                 "ignoring_text": "Nigdy nie będziesz powiadamiany o odpowiedziach. Dodatkowo dyskusja ta zniknie z listy dyskusji.",
                 "not_following_button": "Nie obserwujesz",
+                "not_following_option": "=> flarum-subscriptions.forum.sub_controls.not_following_button",
                 "not_following_text": "Będziesz powiadamiany tylko wtedy, kiedy zostaniesz @wspomniany.",
                 "notify_alert_tooltip": "Otrzymuj powiadomienia na forum, kiedy pojawią się nowe posty",
-                "notify_email_tooltip": "Otrzymuj powiadomienia e-mail, kiedy pojawią się nowe posty",
-                "following_option": "=> flarum-subscriptions.ref.following",
-                "ignoring_option": "=> flarum-subscriptions.ref.ignoring",
-                "not_following_option": "=> flarum-subscriptions.forum.sub_controls.not_following_button"
+                "notify_email_tooltip": "Otrzymuj powiadomienia e-mail, kiedy pojawią się nowe posty"
             }
         },
         "email": {

@@ -4,17 +4,17 @@
             "permissions": {
                 "use_deck_label": ""
             },
-            "settings": {
-                "max_columns_help": "",
-                "max_columns_label": "",
-                "poll_interval_help": "",
-                "poll_interval_label": "Värskenduse intervall (sekundites)"
-            },
             "sections": {
                 "columns": {
                     "description": "",
                     "label": "Veergu"
                 }
+            },
+            "settings": {
+                "max_columns_help": "",
+                "max_columns_label": "",
+                "poll_interval_help": "",
+                "poll_interval_label": "Värskenduse intervall (sekundites)"
             }
         },
         "forum": {
@@ -32,16 +32,17 @@
                 "in_deck_badge": "",
                 "in_deck_count_badge": "",
                 "filter_placeholder": "",
+                "filter_unknown_message": "",
                 "invalid_value_message": "",
                 "pick_a_result_message": "",
                 "submit_button": "Lisa veerg",
                 "title": "Lisa veerg",
-                "use_filters_button": "Kasuta neid filtreid",
-                "filter_unknown_message": ""
+                "use_filters_button": "Kasuta neid filtreid"
             },
             "column": {
                 "controls_label": "",
                 "drag_handle_label": "",
+                "edit_button": "Muuda veergu",
                 "move_left_button": "Liiguta vasakule",
                 "move_right_button": "Liiguta paremale",
                 "move_to_bottom_row_button": "Liiguta alumisse ritta",
@@ -54,8 +55,7 @@
                 "refresh_button": "Värskenda",
                 "remove_button": "Eemalda veerg",
                 "reset_width_button": "Nulli laius",
-                "resize_label": "",
-                "edit_button": "Muuda veergu"
+                "resize_label": ""
             },
             "column_types": {
                 "all": "Kõik vestlused",
@@ -73,6 +73,11 @@
             "discussion_controls": {
                 "add_to_deck_button": "",
                 "added_message": ""
+            },
+            "edit_column": {
+                "name_label": "Nimi",
+                "submit_button": "Salvesta",
+                "title": "Muuda veergu"
             },
             "index": {
                 "deck_link": ""
@@ -107,11 +112,6 @@
                 "scroll_left_label": "Keri vasakule",
                 "scroll_right_label": "Keri paremale",
                 "title": ""
-            },
-            "edit_column": {
-                "name_label": "Nimi",
-                "submit_button": "Salvesta",
-                "title": "Muuda veergu"
             }
         }
     }

@@ -4,15 +4,15 @@
             "permissions": {
                 "mention_groups_label": ""
             },
-            "settings": {
-                "allow_username_format_label": "السماح بتنسيق ذكر اسم المستخدم (@اسم المستخدم)",
-                "allow_username_format_text": "التنسيق الحالي المستخدَم لإشارات هو @ \"الاسم المعروض\" #ID.\nيسمح هذا الإعداد باستخدام التنسيق القديم لـUsername، ولكن سيظل يتم تحويله إلى التنسيق الجديد عند الحفظ.\n"
-            },
             "sections": {
                 "format": {
                     "description": "",
                     "label": ""
                 }
+            },
+            "settings": {
+                "allow_username_format_label": "السماح بتنسيق ذكر اسم المستخدم (@اسم المستخدم)",
+                "allow_username_format_text": "التنسيق الحالي المستخدَم لإشارات هو @ \"الاسم المعروض\" #ID.\nيسمح هذا الإعداد باستخدام التنسيق القديم لـUsername، ولكن سيظل يتم تحويله إلى التنسيق الجديد عند الحفظ.\n"
             }
         },
         "forum": {
@@ -32,13 +32,13 @@
             },
             "post": {
                 "mentioned_by_more_text": "{count} ردود إضافية.",
+                "mentioned_by_self_only_text": "",
                 "mentioned_by_self_text": "رد {users} على هذا.",
                 "mentioned_by_text": "رد {users} على هذا.",
                 "others_text": "{count, plural, one {# آخر} other {# آخرون}}",
                 "quote_button": "إقتباس",
                 "reply_link": "رّد",
-                "you_text": "أنت",
-                "mentioned_by_self_only_text": ""
+                "you_text": "أنت"
             },
             "settings": {
                 "notify_post_mentioned_label": "رد شخص ما على إحدى مشاركاتي",

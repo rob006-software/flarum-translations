@@ -4,17 +4,17 @@
             "permissions": {
                 "use_deck_label": "Korzystanie z pulpitu"
             },
-            "settings": {
-                "max_columns_help": "Każda kolumna wysyła osobne żądanie przy każdym odświeżeniu. Wybierz wartość od 1 do 12.",
-                "max_columns_label": "Maksymalna liczba kolumn na użytkownika",
-                "poll_interval_help": "Jak często kolumny sprawdzają nową aktywność, gdy nie ma połączenia z Realtime. Wartość 0 wyłącza sprawdzanie, a najmniejsza dodatnia wartość to 15.",
-                "poll_interval_label": "Częstotliwość odświeżania (w sekundach)"
-            },
             "sections": {
                 "columns": {
                     "description": "Ile kolumn użytkownicy mogą dodać do swojego pulpitu i jak często są one odświeżane.",
                     "label": "Kolumny"
                 }
+            },
+            "settings": {
+                "max_columns_help": "Każda kolumna wysyła osobne żądanie przy każdym odświeżeniu. Wybierz wartość od 1 do 12.",
+                "max_columns_label": "Maksymalna liczba kolumn na użytkownika",
+                "poll_interval_help": "Jak często kolumny sprawdzają nową aktywność, gdy nie ma połączenia z Realtime. Wartość 0 wyłącza sprawdzanie, a najmniejsza dodatnia wartość to 15.",
+                "poll_interval_label": "Częstotliwość odświeżania (w sekundach)"
             }
         },
         "forum": {
@@ -32,16 +32,17 @@
                 "in_deck_badge": "Na pulpicie",
                 "in_deck_count_badge": "Na pulpicie ×{count}",
                 "filter_placeholder": "np. tag:support jest:nieodczytana",
+                "filter_unknown_message": "{count, plural, one {{parts} nie jest filtrem dyskusji.} other {{parts} nie są filtrami dyskusji.}} Użyj filtrów, np. tag:support lub jest:nieodczytana.",
                 "invalid_value_message": "Podaj prawidłową wartość pola „{field}”.",
                 "pick_a_result_message": "Wybierz podpowiedź z listy dla pola „{field}”.",
                 "submit_button": "Dodaj kolumnę",
                 "title": "Dodaj kolumnę",
-                "use_filters_button": "Użyj tych filtrów",
-                "filter_unknown_message": "{count, plural, one {{parts} nie jest filtrem dyskusji.} other {{parts} nie są filtrami dyskusji.}} Użyj filtrów, np. tag:support lub jest:nieodczytana."
+                "use_filters_button": "Użyj tych filtrów"
             },
             "column": {
                 "controls_label": "Opcje kolumny „{title}”",
                 "drag_handle_label": "Przeciągnij, aby przenieść kolumnę „{title}”",
+                "edit_button": "Edytuj kolumnę",
                 "move_left_button": "Przenieś w lewo",
                 "move_right_button": "Przenieś w prawo",
                 "move_to_bottom_row_button": "Przenieś do dolnego rzędu",
@@ -54,8 +55,7 @@
                 "refresh_button": "Odśwież",
                 "remove_button": "Usuń kolumnę",
                 "reset_width_button": "Przywróć domyślną szerokość",
-                "resize_label": "Zmień szerokość kolumny „{title}”",
-                "edit_button": "Edytuj kolumnę"
+                "resize_label": "Zmień szerokość kolumny „{title}”"
             },
             "column_types": {
                 "all": "Wszystkie dyskusje",
@@ -73,6 +73,11 @@
             "discussion_controls": {
                 "add_to_deck_button": "Dodaj do pulpitu",
                 "added_message": "Dyskusja została dodana do pulpitu jako osobna kolumna."
+            },
+            "edit_column": {
+                "name_label": "Nazwa",
+                "submit_button": "Zapisz",
+                "title": "Edytuj kolumnę"
             },
             "index": {
                 "deck_link": "Pulpit"
@@ -107,11 +112,6 @@
                 "scroll_left_label": "Przewiń w lewo",
                 "scroll_right_label": "Przewiń w prawo",
                 "title": "Pulpit"
-            },
-            "edit_column": {
-                "name_label": "Nazwa",
-                "submit_button": "Zapisz",
-                "title": "Edytuj kolumnę"
             }
         }
     }

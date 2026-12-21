@@ -4,15 +4,15 @@
             "permissions": {
                 "mention_groups_label": "Grupos mencionados"
             },
-            "settings": {
-                "allow_username_format_label": "Permitir menção de nome de utilizador (@Username)",
-                "allow_username_format_text": "O formato atual para menções do utilizador é @\"Nome\"#ID.\nEsta configuração permite utilizar o formato antigo de @Username, no entanto, ele ainda será convertido para o novo formato ao guardar.\n"
-            },
             "sections": {
                 "format": {
                     "description": "",
                     "label": ""
                 }
+            },
+            "settings": {
+                "allow_username_format_label": "Permitir menção de nome de utilizador (@Username)",
+                "allow_username_format_text": "O formato atual para menções do utilizador é @\"Nome\"#ID.\nEsta configuração permite utilizar o formato antigo de @Username, no entanto, ele ainda será convertido para o novo formato ao guardar.\n"
             }
         },
         "forum": {
@@ -32,13 +32,13 @@
             },
             "post": {
                 "mentioned_by_more_text": "{count} respostas.",
+                "mentioned_by_self_only_text": "",
                 "mentioned_by_self_text": "Responderam a isso {users}.",
                 "mentioned_by_text": "Responderam a isso {users}.",
                 "others_text": "=> core.ref.some_others",
                 "quote_button": "Citar",
                 "reply_link": "=> core.ref.reply",
-                "you_text": "=> core.ref.you",
-                "mentioned_by_self_only_text": ""
+                "you_text": "=> core.ref.you"
             },
             "settings": {
                 "notify_post_mentioned_label": "Alguém responde a um de meus posts",

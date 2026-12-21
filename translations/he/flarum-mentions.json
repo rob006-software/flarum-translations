@@ -4,15 +4,15 @@
             "permissions": {
                 "mention_groups_label": ""
             },
-            "settings": {
-                "allow_username_format_label": "אפשר פורמט לתיוג משתמש (@שם_משתמש)",
-                "allow_username_format_text": "פורמט נוכחי הוא @\"שם_משתמש\"#ID.\nההגדרה מאפשרת להשתמש בפורמט ישן של @שם_משתמש, בכל מקרה, זה ישונה באופן אוטומטי לפורמט החדש לאחר שמירה.\n"
-            },
             "sections": {
                 "format": {
                     "description": "",
                     "label": ""
                 }
+            },
+            "settings": {
+                "allow_username_format_label": "אפשר פורמט לתיוג משתמש (@שם_משתמש)",
+                "allow_username_format_text": "פורמט נוכחי הוא @\"שם_משתמש\"#ID.\nההגדרה מאפשרת להשתמש בפורמט ישן של @שם_משתמש, בכל מקרה, זה ישונה באופן אוטומטי לפורמט החדש לאחר שמירה.\n"
             }
         },
         "forum": {
@@ -32,13 +32,13 @@
             },
             "post": {
                 "mentioned_by_more_text": "",
+                "mentioned_by_self_only_text": "",
                 "mentioned_by_self_text": "{users} הגיבו לזה.",
                 "mentioned_by_text": "{users} הגיבו לזה.",
                 "others_text": "=> core.ref.some_others",
                 "quote_button": "ציטוט",
                 "reply_link": "=> core.ref.reply",
-                "you_text": "=> core.ref.you",
-                "mentioned_by_self_only_text": ""
+                "you_text": "=> core.ref.you"
             },
             "settings": {
                 "notify_post_mentioned_label": "מישהו הגיב לאחד הפוסטים שלי",

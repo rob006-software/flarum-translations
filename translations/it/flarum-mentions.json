@@ -4,15 +4,15 @@
             "permissions": {
                 "mention_groups_label": "Menziona gruppi"
             },
-            "settings": {
-                "allow_username_format_label": "Consenti menzioni nome utente (@Nomeutente)",
-                "allow_username_format_text": "Il formato corrente per menzionare un utente è @\"Display Name\"#ID.\nQuesta impostazione consente di utilizzare il vecchio formato di @Username, tuttavia verrà comunque convertito nel nuovo formato al momento del salvataggio.\n"
-            },
             "sections": {
                 "format": {
                     "description": "",
                     "label": ""
                 }
+            },
+            "settings": {
+                "allow_username_format_label": "Consenti menzioni nome utente (@Nomeutente)",
+                "allow_username_format_text": "Il formato corrente per menzionare un utente è @\"Display Name\"#ID.\nQuesta impostazione consente di utilizzare il vecchio formato di @Username, tuttavia verrà comunque convertito nel nuovo formato al momento del salvataggio.\n"
             }
         },
         "forum": {
@@ -32,13 +32,13 @@
             },
             "post": {
                 "mentioned_by_more_text": "altre {count} risposte.",
+                "mentioned_by_self_only_text": "",
                 "mentioned_by_self_text": "{count, plural, one {{users} hai risposto a questo messaggio} other {{users} hanno risposto a questo messaggio}}",
                 "mentioned_by_text": "{count, plural, one {{users} ha risposto a questo messaggio} other {{users} hanno risposto a questo messaggio}}",
                 "others_text": "=> core.ref.some_others",
                 "quote_button": "Cita",
                 "reply_link": "=> core.ref.reply",
-                "you_text": "=> core.ref.you",
-                "mentioned_by_self_only_text": ""
+                "you_text": "=> core.ref.you"
             },
             "settings": {
                 "notify_post_mentioned_label": "Qualcuno ha risposto a un mio messaggio",

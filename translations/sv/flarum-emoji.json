@@ -1,15 +1,15 @@
 {
     "flarum-emoji": {
         "admin": {
-            "settings": {
-                "cdn_label": "CDN-spegeladress",
-                "cdn_help": "t.ex. https://cdn.jsdelivr.net/gh/jdecked/twemoji@[version]/assets/, aktuell version är: {version}"
-            },
             "sections": {
                 "images": {
                     "description": "",
                     "label": ""
                 }
+            },
+            "settings": {
+                "cdn_label": "CDN-spegeladress",
+                "cdn_help": "t.ex. https://cdn.jsdelivr.net/gh/jdecked/twemoji@[version]/assets/, aktuell version är: {version}"
             }
         },
         "forum": {

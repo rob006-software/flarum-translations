@@ -1,193 +1,47 @@
 {
     "flarum-extension-manager": {
         "admin": {
-            "auth_config": {
-                "add_label": "Nuevo método de autenticación",
-                "add_modal": {
-                    "host_label": "Host",
-                    "host_placeholder": "ejemplo: bearer.flarum.org",
-                    "submit_button": "Enviar",
-                    "token_label": "Token",
-                    "type_label": "Tipo",
-                    "unchanged_token_placeholder": "(sin cambios)",
-                    "username_placeholder": "",
-                    "secret_placeholder": ""
-                },
-                "delete_confirmation": "¿Está seguro de que desea eliminar este método de autenticación?",
-                "delete_label": "Borrar método de autenticación",
-                "edit_label": "Editar método de autenticación",
-                "fields": {
-                    "host": "Host",
-                    "token": "Token",
-                    "username": "",
-                    "password": ""
-                },
-                "no_auth_methods_configured": "No hay métodos de autenticación configurados. Esta es una característica avanzada opcional para permitir la instalación desde repositorios privados.",
-                "remove_button_label": "Eliminar método de autenticación",
-                "title": "Métodos de autenticación",
-                "types": {
-                    "github-oauth": "GitHub OAuth",
-                    "gitlab-oauth": "GitLab OAuth",
-                    "gitlab-token": "GitLab Token",
-                    "bearer": "HTTP Bearer",
-                    "http-basic": ""
-                },
-                "help": "",
-                "stat": "",
-                "remove_host_label": "",
-                "remove_q": "",
-                "submit_button": "",
-                "token_stored": "",
-                "username_stored": "",
-                "show": "",
-                "hide": "",
-                "type_help": {
-                    "github-oauth": "",
-                    "gitlab-token": "",
-                    "bearer": "",
-                    "http-basic": ""
-                },
-                "create_github_token": "",
-                "create_gitlab_token": "",
-                "github_token_note": "",
-                "write_only": ""
+            "actions": {
+                "add": "",
+                "cancel": "",
+                "remove": "",
+                "save": ""
             },
-            "composer": {
-                "add_repository_label": "Añadir repositorio",
-                "delete_repository_confirmation": "¿Está seguro de que desea eliminar este repositorio? Todas las extensiones instaladas desde este repositorio serán eliminadas.",
-                "delete_repository_label": "Eliminar repositorio",
-                "edit_repository_label": "Editar repositorio",
-                "title": "Composer",
-                "minimum_stability": {
-                    "label": "Estabilidad mínima",
-                    "help": "El tipo de paquetes que se permite instalar. No cambie esto a menos que sepa lo que está haciendo.",
-                    "options": {
-                        "stable": "Estable (Recomendado)",
-                        "rc": "Versión candidata",
-                        "beta": "Beta",
-                        "alpha": "Alpha",
-                        "dev": "Dev"
-                    },
-                    "stat": "",
-                    "recommended": "",
-                    "prefer_stable": "",
-                    "prefer_stable_help": "",
-                    "short": {
-                        "stable": "",
-                        "rc": "",
-                        "alpha": "",
-                        "dev": ""
-                    },
-                    "means": {
-                        "stable": "",
-                        "rc": "",
-                        "beta": "",
-                        "alpha": "",
-                        "dev": ""
-                    }
-                },
-                "repositories": {
-                    "label": "Repositorios",
-                    "help": "Añada repositorios adicionales desde los que instalar paquetes. Esta es una característica avanzada, no añada repositorios que no sean de confianza, ya que pueden ser utilizados para ejecutar código malicioso en su servidor.\n",
-                    "types": {
-                        "composer": "composer",
-                        "vcs": "vcs",
-                        "path": "ruta",
-                        "artifact": ""
-                    },
-                    "add_modal": {
-                        "name_label": "Nombre",
-                        "type_label": "Tipo",
-                        "url": "URL",
-                        "submit_button": "Enviar"
-                    },
-                    "none": "",
-                    "stat": "",
-                    "filter": "",
-                    "no_match": "",
-                    "open": "",
-                    "remove_named": "",
-                    "duplicate": "",
-                    "will_add": "",
-                    "type_help": {
-                        "vcs": "",
-                        "composer": "",
-                        "path": ""
-                    },
-                    "placeholders": {
-                        "vcs": "",
-                        "composer": "",
-                        "path": ""
-                    }
-                },
-                "config_failed": "",
-                "remove_repository_label": ""
+            "page": {
+                "load_failed": "",
+                "load_timeout": "",
+                "try_again": ""
             },
-            "exceptions": {
-                "composer_command_failure": "Error de ejecución. Compruebe los registros de composer en storage/logs/composer.",
-                "extension_already_installed": "La extensión ya está instalada.",
-                "extension_not_directly_dependency": "La extensión se instaló como dependencia de otra extensión, por lo que no puede eliminarse directamente.",
-                "extension_not_installed": "Extensión no encontrada.",
-                "guessed_cause": {
-                    "extension_incompatible_with_instance": "Lo más probable es que la extensión sea incompatible con su instancia actual de Flarum.",
-                    "extension_not_found": "La extensión no se ha encontrado o no existe.",
-                    "extensions_incompatible_with_new_major": "Algunas extensiones instaladas no son compatibles con la versión principal más reciente. Espere a que los autores actualicen las extensiones para que sean compatibles o elimínelas antes de continuar.\n"
-                }
-            },
-            "extensions": {
-                "already_installed": "Extensión ya instalada",
-                "check_why_it_failed_updating": "Mostrar por qué no se actualizó a la última.",
-                "install": "Instalar una nueva extensión",
-                "install_help": "Complete el nombre del paquete de extensión para continuar. Puede especificar una <semantic_link>versión semántica</semantic_link> utilizando el formato <code>vendor/nombre-del-paquete:versión</code>. Visite {link} para explorar extensiones.\n",
-                "proceed": "Proceder",
-                "remove": "Desinstalar",
-                "successful_install": "{extension} fue instalada con éxito, redirigiendo..",
-                "successful_remove": "Extensión eliminada con éxito.",
-                "successful_update": "{extension} fue actualizada con éxito, redirigiendo..",
-                "update": "Actualizar",
-                "update_soft_label": "Actualización suave",
-                "update_hard_label": "Actualización forzada",
-                "update_one": "",
-                "repin_confirm": "",
-                "remove_files": "",
-                "remove_confirm": "",
-                "enabled": "",
-                "disabled": "",
-                "version_unknown": "",
-                "library": "",
-                "library_why": "",
-                "path_install": "",
-                "path_install_why": "",
-                "open_settings": "",
-                "learn_more": ""
-            },
-            "file_permissions": "El gestor de extensiones requiere permisos de lectura y escritura en los siguientes archivos y directorios: composer.json, composer.lock, vendor, storage, storage/.composer.\n",
-            "major_updater": {
-                "description": "Las actualizaciones mayores de Flarum no son compatibles con versiones anteriores, lo que significa que algunas de sus extensiones instaladas actualmente y las modificaciones realizadas manualmente podrían no funcionar con esta nueva versión. Por favor, asegúrese de hacer una copia de seguridad de su base de datos y archivos antes de proceder.\n",
-                "dry_run": "Ejecución de prueba",
-                "dry_run_help": "Una ejecución de prueba emula la actualización para ver si su configuración actual puede actualizarse de manera segura, esto no significa que las modificaciones personalizadas que haya hecho manualmente funcionen en la nueva versión.",
-                "failure": {
-                    "desc": "La última actualización mayor falló, algunas extensiones instaladas no son compatibles con la nueva versión mayor.",
-                    "why": "Más información"
-                },
-                "title": "Flarum {version} Actualización mayor disponible",
-                "update": "Actualizar"
-            },
-            "minor_update_confirmation": {
-                "content": "Esto también actualizará cualquier otra extensión o paquete con las actualizaciones disponibles."
-            },
-            "required_php_functions": "El gestor de extensiones requiere que se habiliten las siguientes funciones de PHP: <code>{functions}</code>. Si no tiene acceso a la configuración de PHP, póngase en contacto con su proveedor de hosting.\n",
             "sections": {
                 "discover": {
-                    "description": "Añade nuevas funciones e integraciones a tu foro Flarum con extensiones.",
+                    "title": "Extensiones",
+                    "search": "Buscar...",
+                    "search_button": "",
+                    "searching": "",
+                    "hint": "",
+                    "against": "",
+                    "no_match": "",
                     "empty_results": "Parece que no hay extensiones disponibles.",
+                    "server_error": "El servicio no está disponible actualmente. Inténtelo de nuevo más tarde.",
+                    "show_more": "",
+                    "loading_more": "",
+                    "open_packagist": "",
+                    "tabs": {
+                        "label": "",
+                        "all": "",
+                        "themes": "Temas",
+                        "languages": "Idiomas",
+                        "widgets": "",
+                        "discover": "Descubre",
+                        "extensions": "Extensiones"
+                    },
                     "extension": {
+                        "downloads": "{count, plural, one {{formattedCount} download} other {{formattedCount} downloads}}",
                         "badges": {
                             "abandoned": "Abandonadas",
                             "fof": "Friends Of Flarum",
                             "flarum": "Flarum"
                         },
-                        "downloads": "{count, plural, one {{formattedCount} download} other {{formattedCount} downloads}}",
                         "abandoned_why": "",
                         "abandoned_for": "",
                         "replaced": "",
@@ -197,29 +51,6 @@
                         "installed_as": "",
                         "replacement_installed": ""
                     },
-                    "search": "Buscar...",
-                    "server_error": "El servicio no está disponible actualmente. Inténtelo de nuevo más tarde.",
-                    "sort": {
-                        "top": "Más descargado"
-                    },
-                    "tabs": {
-                        "discover": "Descubre",
-                        "extensions": "Extensiones",
-                        "languages": "Idiomas",
-                        "themes": "Temas",
-                        "label": "",
-                        "all": "",
-                        "widgets": ""
-                    },
-                    "title": "Extensiones",
-                    "search_button": "",
-                    "searching": "",
-                    "hint": "",
-                    "against": "",
-                    "no_match": "",
-                    "show_more": "",
-                    "loading_more": "",
-                    "open_packagist": "",
                     "compat": {
                         "incompatible": "",
                         "incompatible_why": "",
@@ -227,17 +58,18 @@
                         "needs_stability": "",
                         "prerelease": "",
                         "checking": ""
+                    },
+                    "description": "Añade nuevas funciones e integraciones a tu foro Flarum con extensiones.",
+                    "sort": {
+                        "top": "Más descargado"
                     }
                 },
+                "installed": {
+                    "title": ""
+                },
                 "queue": {
-                    "columns": {
-                        "details": "Detalles",
-                        "elapsed_time": "Finalizado en",
-                        "peak_memory_used": "Uso máximo de memoria",
-                        "operation": "Operación",
-                        "package": "Paquete",
-                        "status": "Estado"
-                    },
+                    "title": "Cola",
+                    "flarum": "",
                     "none": "Todavía no hay tareas pendientes.",
                     "operations": {
                         "extension_install": "Instalar extensión",
@@ -249,6 +81,25 @@
                         "update_minor": "Actualización menor",
                         "why_not": "Analizar por qué no se puede actualizar un paquete"
                     },
+                    "statuses": {
+                        "failure": "Fallido",
+                        "rolled_back": "",
+                        "success": "Éxito",
+                        "pending": "Pendiente",
+                        "running": "Ejecutando"
+                    },
+                    "new_version": "",
+                    "removed_version": "",
+                    "nothing": "",
+                    "migrations": "",
+                    "columns": {
+                        "details": "Detalles",
+                        "elapsed_time": "Finalizado en",
+                        "peak_memory_used": "Uso máximo de memoria",
+                        "operation": "Operación",
+                        "package": "Paquete",
+                        "status": "Estado"
+                    },
                     "output_modal": {
                         "cause_unknown": "Desconocido",
                         "command": "Comando de composer",
@@ -256,52 +107,48 @@
                         "output": "Salida"
                     },
                     "refresh": "Refrescar la lista de tareas",
-                    "statuses": {
-                        "success": "Éxito",
-                        "failure": "Fallido",
-                        "pending": "Pendiente",
-                        "running": "Ejecutando",
-                        "rolled_back": ""
-                    },
-                    "task_just_started": "La tarea acaba de empezar",
-                    "title": "Cola",
-                    "flarum": "",
-                    "new_version": "",
-                    "removed_version": "",
-                    "nothing": "",
-                    "migrations": ""
+                    "task_just_started": "La tarea acaba de empezar"
                 },
                 "settings": {
                     "title": "Opciones y cola",
                     "description": "Configure el gestor de extensiones y compruebe las operaciones en la cola."
-                },
-                "installed": {
-                    "title": ""
                 }
             },
-            "settings": {
-                "title": "=> core.ref.settings",
-                "access_warning": "Por favor, tenga cuidado a quién le da acceso al área de administración, el gestor de extensiones podría ser mal utilizado por personas malintencionadas para instalar paquetes que pueden conducir a brechas de seguridad.",
-                "debug_mode_warning": "Está ejecutando en modo de depuración, el gestor de extensiones no puede instalar y actualizar correctamente los paquetes de desarrollo locales. Para ello, utilice la interfaz de línea de comandos.",
-                "queue_jobs": "Ejecutar operaciones en la cola de fondo",
-                "queue_jobs_help": "Puedes leer sobre la implementación <basic_impl_link>basic queue</basic_impl_link> o una <adv_impl_link>más avanzada</adv_impl_link>. Asegurate que tu versión de PHP usadas en que es {php_version}. Asegurate que los <folder_perms_link>permisos de la carpeta</folder_perms_link> fueron correctamente configurados.\n",
-                "task_retention_days": "Días de retención de la tarea",
-                "task_retention_days_help": "El número de días para mantener las tareas completadas en la base de datos. Las tareas más antiguas se eliminarán. Establezca 0 para mantener todas las tareas.\n"
+            "extensions": {
+                "install": "Instalar una nueva extensión",
+                "already_installed": "Extensión ya instalada",
+                "update": "Actualizar",
+                "update_one": "",
+                "repin_confirm": "",
+                "remove": "Desinstalar",
+                "remove_files": "",
+                "remove_confirm": "",
+                "enabled": "",
+                "disabled": "",
+                "version_unknown": "",
+                "library": "",
+                "library_why": "",
+                "path_install": "",
+                "path_install_why": "",
+                "open_settings": "",
+                "learn_more": "",
+                "check_why_it_failed_updating": "Mostrar por qué no se actualizó a la última.",
+                "install_help": "Complete el nombre del paquete de extensión para continuar. Puede especificar una <semantic_link>versión semántica</semantic_link> utilizando el formato <code>vendor/nombre-del-paquete:versión</code>. Visite {link} para explorar extensiones.\n",
+                "proceed": "Proceder",
+                "successful_install": "{extension} fue instalada con éxito, redirigiendo..",
+                "successful_remove": "Extensión eliminada con éxito.",
+                "successful_update": "{extension} fue actualizada con éxito, redirigiendo..",
+                "update_soft_label": "Actualización suave",
+                "update_hard_label": "Actualización forzada"
             },
             "updater": {
                 "up_to_date": "Sin actualizaciones pendientes.",
-                "check_for_updates": "Buscar actualizaciones",
-                "flarum": "Flarum Core",
-                "global_update_successful": "Actualizados correctamente todos los paquetes.",
-                "last_update_checked_at": "Última comprobación de actualización: ",
-                "run_global_update": "Ejecutar actualización global",
-                "updater_title": "Actualizaciones",
-                "updater_help": "Compruebe si hay nuevas extensiones y actualizaciones de Flarum.",
                 "some_newer": "",
                 "core_newer": "",
                 "some_newer_and_core": "",
                 "check_line": "",
                 "check_now": "",
+                "check_for_updates": "Buscar actualizaciones",
                 "check_overdue": "",
                 "checking": "",
                 "update_all": "",
@@ -318,6 +165,7 @@
                     "open": "",
                     "dismiss": ""
                 },
+                "flarum": "Flarum Core",
                 "core": {
                     "loading": "",
                     "running": "",
@@ -341,22 +189,12 @@
                         "button": "",
                         "confirm": ""
                     }
-                }
-            },
-            "update_successful": "Flarum actualizado con éxito.",
-            "why_not_modal": {
-                "title": "¿Por qué no se actualiza?"
-            },
-            "actions": {
-                "add": "",
-                "cancel": "",
-                "remove": "",
-                "save": ""
-            },
-            "page": {
-                "load_failed": "",
-                "load_timeout": "",
-                "try_again": ""
+                },
+                "global_update_successful": "Actualizados correctamente todos los paquetes.",
+                "last_update_checked_at": "Última comprobación de actualización: ",
+                "run_global_update": "Ejecutar actualización global",
+                "updater_title": "Actualizaciones",
+                "updater_help": "Compruebe si hay nuevas extensiones y actualizaciones de Flarum."
             },
             "release_notes": {
                 "title": "",
@@ -429,6 +267,128 @@
                 "stop_confirm": "",
                 "stopping": "",
                 "stop_failed": ""
+            },
+            "composer": {
+                "title": "Composer",
+                "config_failed": "",
+                "add_repository_label": "Añadir repositorio",
+                "remove_repository_label": "",
+                "repositories": {
+                    "label": "Repositorios",
+                    "help": "Añada repositorios adicionales desde los que instalar paquetes. Esta es una característica avanzada, no añada repositorios que no sean de confianza, ya que pueden ser utilizados para ejecutar código malicioso en su servidor.\n",
+                    "none": "",
+                    "stat": "",
+                    "filter": "",
+                    "no_match": "",
+                    "open": "",
+                    "remove_named": "",
+                    "duplicate": "",
+                    "will_add": "",
+                    "types": {
+                        "vcs": "vcs",
+                        "composer": "composer",
+                        "path": "ruta",
+                        "artifact": ""
+                    },
+                    "type_help": {
+                        "vcs": "",
+                        "composer": "",
+                        "path": ""
+                    },
+                    "placeholders": {
+                        "vcs": "",
+                        "composer": "",
+                        "path": ""
+                    },
+                    "add_modal": {
+                        "name_label": "Nombre",
+                        "type_label": "Tipo",
+                        "url": "URL",
+                        "submit_button": "Enviar"
+                    }
+                },
+                "minimum_stability": {
+                    "label": "Estabilidad mínima",
+                    "help": "El tipo de paquetes que se permite instalar. No cambie esto a menos que sepa lo que está haciendo.",
+                    "stat": "",
+                    "recommended": "",
+                    "prefer_stable": "",
+                    "prefer_stable_help": "",
+                    "options": {
+                        "stable": "Estable (Recomendado)",
+                        "rc": "Versión candidata",
+                        "beta": "Beta",
+                        "alpha": "Alpha",
+                        "dev": "Dev"
+                    },
+                    "short": {
+                        "stable": "",
+                        "rc": "",
+                        "alpha": "",
+                        "dev": ""
+                    },
+                    "means": {
+                        "stable": "",
+                        "rc": "",
+                        "beta": "",
+                        "alpha": "",
+                        "dev": ""
+                    }
+                },
+                "delete_repository_confirmation": "¿Está seguro de que desea eliminar este repositorio? Todas las extensiones instaladas desde este repositorio serán eliminadas.",
+                "delete_repository_label": "Eliminar repositorio",
+                "edit_repository_label": "Editar repositorio"
+            },
+            "auth_config": {
+                "title": "Métodos de autenticación",
+                "help": "",
+                "no_auth_methods_configured": "No hay métodos de autenticación configurados. Esta es una característica avanzada opcional para permitir la instalación desde repositorios privados.",
+                "stat": "",
+                "add_label": "Nuevo método de autenticación",
+                "edit_label": "Editar método de autenticación",
+                "remove_host_label": "",
+                "remove_q": "",
+                "submit_button": "",
+                "token_stored": "",
+                "username_stored": "",
+                "show": "",
+                "hide": "",
+                "fields": {
+                    "host": "Host",
+                    "username": "",
+                    "password": "",
+                    "token": "Token"
+                },
+                "add_modal": {
+                    "host_placeholder": "ejemplo: bearer.flarum.org",
+                    "username_placeholder": "",
+                    "secret_placeholder": "",
+                    "host_label": "Host",
+                    "submit_button": "Enviar",
+                    "token_label": "Token",
+                    "type_label": "Tipo",
+                    "unchanged_token_placeholder": "(sin cambios)"
+                },
+                "types": {
+                    "github-oauth": "GitHub OAuth",
+                    "gitlab-token": "GitLab Token",
+                    "bearer": "HTTP Bearer",
+                    "http-basic": "",
+                    "gitlab-oauth": "GitLab OAuth"
+                },
+                "type_help": {
+                    "github-oauth": "",
+                    "gitlab-token": "",
+                    "bearer": "",
+                    "http-basic": ""
+                },
+                "create_github_token": "",
+                "create_gitlab_token": "",
+                "github_token_note": "",
+                "write_only": "",
+                "delete_confirmation": "¿Está seguro de que desea eliminar este método de autenticación?",
+                "delete_label": "Borrar método de autenticación",
+                "remove_button_label": "Eliminar método de autenticación"
             },
             "trash": {
                 "title": "",
@@ -505,6 +465,46 @@
                 "php_setting_clear": "",
                 "php_setting_saved": "",
                 "php_setting_cleared": ""
+            },
+            "exceptions": {
+                "composer_command_failure": "Error de ejecución. Compruebe los registros de composer en storage/logs/composer.",
+                "extension_already_installed": "La extensión ya está instalada.",
+                "extension_not_directly_dependency": "La extensión se instaló como dependencia de otra extensión, por lo que no puede eliminarse directamente.",
+                "extension_not_installed": "Extensión no encontrada.",
+                "guessed_cause": {
+                    "extension_incompatible_with_instance": "Lo más probable es que la extensión sea incompatible con su instancia actual de Flarum.",
+                    "extension_not_found": "La extensión no se ha encontrado o no existe.",
+                    "extensions_incompatible_with_new_major": "Algunas extensiones instaladas no son compatibles con la versión principal más reciente. Espere a que los autores actualicen las extensiones para que sean compatibles o elimínelas antes de continuar.\n"
+                }
+            },
+            "file_permissions": "El gestor de extensiones requiere permisos de lectura y escritura en los siguientes archivos y directorios: composer.json, composer.lock, vendor, storage, storage/.composer.\n",
+            "major_updater": {
+                "description": "Las actualizaciones mayores de Flarum no son compatibles con versiones anteriores, lo que significa que algunas de sus extensiones instaladas actualmente y las modificaciones realizadas manualmente podrían no funcionar con esta nueva versión. Por favor, asegúrese de hacer una copia de seguridad de su base de datos y archivos antes de proceder.\n",
+                "dry_run": "Ejecución de prueba",
+                "dry_run_help": "Una ejecución de prueba emula la actualización para ver si su configuración actual puede actualizarse de manera segura, esto no significa que las modificaciones personalizadas que haya hecho manualmente funcionen en la nueva versión.",
+                "failure": {
+                    "desc": "La última actualización mayor falló, algunas extensiones instaladas no son compatibles con la nueva versión mayor.",
+                    "why": "Más información"
+                },
+                "title": "Flarum {version} Actualización mayor disponible",
+                "update": "Actualizar"
+            },
+            "minor_update_confirmation": {
+                "content": "Esto también actualizará cualquier otra extensión o paquete con las actualizaciones disponibles."
+            },
+            "required_php_functions": "El gestor de extensiones requiere que se habiliten las siguientes funciones de PHP: <code>{functions}</code>. Si no tiene acceso a la configuración de PHP, póngase en contacto con su proveedor de hosting.\n",
+            "settings": {
+                "title": "=> core.ref.settings",
+                "access_warning": "Por favor, tenga cuidado a quién le da acceso al área de administración, el gestor de extensiones podría ser mal utilizado por personas malintencionadas para instalar paquetes que pueden conducir a brechas de seguridad.",
+                "debug_mode_warning": "Está ejecutando en modo de depuración, el gestor de extensiones no puede instalar y actualizar correctamente los paquetes de desarrollo locales. Para ello, utilice la interfaz de línea de comandos.",
+                "queue_jobs": "Ejecutar operaciones en la cola de fondo",
+                "queue_jobs_help": "Puedes leer sobre la implementación <basic_impl_link>basic queue</basic_impl_link> o una <adv_impl_link>más avanzada</adv_impl_link>. Asegurate que tu versión de PHP usadas en que es {php_version}. Asegurate que los <folder_perms_link>permisos de la carpeta</folder_perms_link> fueron correctamente configurados.\n",
+                "task_retention_days": "Días de retención de la tarea",
+                "task_retention_days_help": "El número de días para mantener las tareas completadas en la base de datos. Las tareas más antiguas se eliminarán. Establezca 0 para mantener todas las tareas.\n"
+            },
+            "update_successful": "Flarum actualizado con éxito.",
+            "why_not_modal": {
+                "title": "¿Por qué no se actualiza?"
             }
         },
         "api": {

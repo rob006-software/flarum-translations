@@ -65,6 +65,7 @@
                     "tag": "Тег #{id}",
                     "user": "Пользователь #{id}"
                 },
+                "unknownPostUser": "",
                 "genericResource": {
                     "comment": "Сообщение",
                     "post": "Сообщение"
@@ -80,9 +81,9 @@
                     "session": "Сессия",
                     "api_key": "API-ключ",
                     "access_token": "Токен доступа",
+                    "mcp": "",
                     "cli": "Командная строка",
-                    "unknown": "Неизвестный клиент",
-                    "mcp": ""
+                    "unknown": "Неизвестный клиент"
                 },
                 "controls": {
                     "title": "Управления",
@@ -146,25 +147,25 @@
                     "avatar_removed": "Удалён аватар пользователя {username}",
                     "created": "Создан аккаунт {username}",
                     "deleted": "Удалён пользователь {username}",
+                    "email_bounced": "",
+                    "email_bounced_unmatched": "",
                     "email_changed": "Изменён email пользователя {username} с {old_email} на {new_email}",
                     "email_change_requested": "Запрошено изменение email пользователя {username} на {new_email}",
+                    "email_complained": "",
+                    "email_complained_unmatched": "",
                     "groups_changed": "Группы пользователя {username} изменены с {old_groups} на {new_groups}",
                     "logged_in": "Выполнен вход в аккаунт пользователя {username}",
                     "logged_in_with_provider": "Выполнен вход в аккаунт пользователя {username} через {provider}",
                     "logged_out": "Выполнен выход из аккаунта пользователя {username}",
+                    "logged_out_everywhere": "",
+                    "login_failed": "",
+                    "login_failed_unmatched": "",
                     "password_changed": "Изменён пароль пользователя {username}",
                     "password_change_requested": "Запрошено изменение пароля пользователя {username}",
                     "password_reset_attempted": "Запрошено изменение пароля пользователя {username}",
                     "password_reset_attempted_unmatched": "Запрошено изменение пароля для {email} — аккаунт не найден",
                     "provider_connected": "Провайдер {provider} привязан к аккаунту пользователя {username}",
                     "username_changed": "Изменено имя пользователя {username} с {old_username} на {new_username}",
-                    "email_bounced": "",
-                    "email_bounced_unmatched": "",
-                    "email_complained": "",
-                    "email_complained_unmatched": "",
-                    "logged_out_everywhere": "",
-                    "login_failed": "",
-                    "login_failed_unmatched": "",
                     "bio_changed": "Изменена биография пользователя {username}",
                     "impersonated": "Выполнен вход от имени пользователя {username}",
                     "nickname_requested": "Запрошен новый псевдоним {new_nickname} для пользователя {username}",
@@ -174,7 +175,6 @@
                     "username_request_approved": "Одобрено изменение имени пользователя {username} с {old_username} на {new_username}",
                     "username_request_rejected": "Отклонено изменение имени пользователя {username}"
                 },
-                "unknownPostUser": "",
                 "fof_ban_ips": {
                     "banned": "Заблокирован IP-адрес {ip}",
                     "unbanned": "Разблокирован IP-адрес {ip}"

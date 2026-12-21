@@ -4,15 +4,15 @@
             "permissions": {
                 "mention_groups_label": "グループをメンション"
             },
-            "settings": {
-                "allow_username_format_label": "ユーザー名でのメンションを許可する (@Username)",
-                "allow_username_format_text": "現在、ユーザーをメンションする時の構文は @\"表示名\"#ID です。\nこの設定は、古い構文である @ユーザー名 を許可しますが、保存時に上記の新しい構文に変換されます。\n"
-            },
             "sections": {
                 "format": {
                     "description": "",
                     "label": ""
                 }
+            },
+            "settings": {
+                "allow_username_format_label": "ユーザー名でのメンションを許可する (@Username)",
+                "allow_username_format_text": "現在、ユーザーをメンションする時の構文は @\"表示名\"#ID です。\nこの設定は、古い構文である @ユーザー名 を許可しますが、保存時に上記の新しい構文に変換されます。\n"
             }
         },
         "forum": {
@@ -32,13 +32,13 @@
             },
             "post": {
                 "mentioned_by_more_text": "{count} 件以上の返信。",
+                "mentioned_by_self_only_text": "",
                 "mentioned_by_self_text": "{users} がこの投稿に返信しました。",
                 "mentioned_by_text": "{users} がこの投稿に返信しました。",
                 "others_text": "=> core.ref.some_others",
                 "quote_button": "引用",
                 "reply_link": "=> core.ref.reply",
-                "you_text": "=> core.ref.you",
-                "mentioned_by_self_only_text": ""
+                "you_text": "=> core.ref.you"
             },
             "settings": {
                 "notify_post_mentioned_label": "誰かがあなたの投稿に返信した時",

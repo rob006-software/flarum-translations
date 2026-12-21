@@ -1,187 +1,42 @@
 {
     "flarum-extension-manager": {
         "admin": {
-            "auth_config": {
-                "add_label": "Новый метод аутентификации",
-                "add_modal": {
-                    "host_label": "Хост",
-                    "host_placeholder": "пример: bearer.flarum.org",
-                    "submit_button": "Отправить",
-                    "token_label": "Токен",
-                    "type_label": "Тип",
-                    "unchanged_token_placeholder": "(без изменений)",
-                    "username_placeholder": "",
-                    "secret_placeholder": ""
-                },
-                "delete_confirmation": "Вы уверены, что хотите удалить этот метод аутентификации?",
-                "delete_label": "Удалить метод аутентификации",
-                "edit_label": "Править метод аутентификации",
-                "fields": {
-                    "host": "Хост",
-                    "token": "Токен",
-                    "username": "",
-                    "password": ""
-                },
-                "no_auth_methods_configured": "Не настроены методы аутентификации. Это дополнительный функция, позволяющая устанавливать расширения из частных репозиториев.",
-                "remove_button_label": "Удалить метод аутентификации",
-                "title": "Методы аутентификации",
-                "types": {
-                    "github-oauth": "GitHub OAuth",
-                    "gitlab-oauth": "GitLab OAuth",
-                    "gitlab-token": "GitLab Token",
-                    "bearer": "HTTP Bearer",
-                    "http-basic": ""
-                },
-                "help": "",
-                "stat": "",
-                "remove_host_label": "",
-                "remove_q": "",
-                "submit_button": "",
-                "token_stored": "",
-                "username_stored": "",
-                "show": "",
-                "hide": "",
-                "type_help": {
-                    "github-oauth": "",
-                    "gitlab-token": "",
-                    "bearer": "",
-                    "http-basic": ""
-                },
-                "create_github_token": "",
-                "create_gitlab_token": "",
-                "github_token_note": "",
-                "write_only": ""
+            "actions": {
+                "add": "",
+                "cancel": "",
+                "remove": "",
+                "save": ""
             },
-            "composer": {
-                "add_repository_label": "Добавить репозиторий",
-                "delete_repository_confirmation": "Вы уверены, что хотите удалить этот репозиторий? Все расширения, установленные из этого репозитория, будут удалены.",
-                "delete_repository_label": "Удалить репозиторий",
-                "edit_repository_label": "Править репозиторий",
-                "title": "Composer",
-                "minimum_stability": {
-                    "label": "Минимальная версия",
-                    "help": "Тип пакетов, разрешённых для установки. Не изменяйте значение, если не уверены в том, что делаете.",
-                    "options": {
-                        "stable": "Стабильная (рекомендуется)",
-                        "rc": "Кандидат в релизы",
-                        "beta": "Бета-версия",
-                        "alpha": "Альфа-версия",
-                        "dev": "В разработке"
-                    },
-                    "stat": "",
-                    "recommended": "",
-                    "prefer_stable": "",
-                    "prefer_stable_help": "",
-                    "short": {
-                        "stable": "",
-                        "rc": "",
-                        "alpha": "",
-                        "dev": ""
-                    },
-                    "means": {
-                        "stable": "",
-                        "rc": "",
-                        "beta": "",
-                        "alpha": "",
-                        "dev": ""
-                    }
-                },
-                "repositories": {
-                    "label": "Репозитории",
-                    "help": "Добавление дополнительных репозиториев. Это расширенная функция, не добавляйте ненадёжные репозитории. Подобные репозитории могут быть использованы для проникновения вредоносного кода на Ваш сервер.\n",
-                    "types": {
-                        "composer": "composer",
-                        "vcs": "vcs",
-                        "path": "путь",
-                        "artifact": ""
-                    },
-                    "add_modal": {
-                        "name_label": "Имя",
-                        "type_label": "Тип",
-                        "url": "URL",
-                        "submit_button": "Отправить"
-                    },
-                    "none": "",
-                    "stat": "",
-                    "filter": "",
-                    "no_match": "",
-                    "open": "",
-                    "remove_named": "",
-                    "duplicate": "",
-                    "will_add": "",
-                    "type_help": {
-                        "vcs": "",
-                        "composer": "",
-                        "path": ""
-                    },
-                    "placeholders": {
-                        "vcs": "",
-                        "composer": "",
-                        "path": ""
-                    }
-                },
-                "config_failed": "",
-                "remove_repository_label": ""
+            "page": {
+                "load_failed": "",
+                "load_timeout": "",
+                "try_again": ""
             },
-            "exceptions": {
-                "composer_command_failure": "Не удалось запустить команду. Проверьте журнал работы Composer в storage/logs/composer.",
-                "extension_already_installed": "Расширение уже установлено.",
-                "extension_not_directly_dependency": "Расширение установлено как зависимость от другого расширения, оно не может быть удалено напрямую.",
-                "extension_not_installed": "Расширение не найдено.",
-                "guessed_cause": {
-                    "extension_incompatible_with_instance": "Расширение, скорее всего, несовместимо с вашей версией Flarum.",
-                    "extension_not_found": "Расширение не найдено или не существует.",
-                    "extensions_incompatible_with_new_major": "Некоторые установленные расширения несовместимы с новой основной версией Flarum. Пожалуйста, подождите, пока авторы обновят расширения до уровня совместимости, или удалите расширения, прежде чем продолжить.\n"
-                }
-            },
-            "extensions": {
-                "already_installed": "",
-                "check_why_it_failed_updating": "Показать, почему обновление до актуальной версии не выполнено.",
-                "install": "Установить новое расширение",
-                "install_help": "Введите название пакета расширения. Вы можете указать <semantic_link>семантическую версию</semantic_link>, используя формат <code>vendor/package-name:version</code>. Перейдите по ссылке {link}, чтобы просмотреть доступные пакеты.\n",
-                "proceed": "Продолжить",
-                "remove": "Удалить",
-                "successful_install": "{extension} установлено, переадресация...",
-                "successful_remove": "Расширение удалено.",
-                "successful_update": "{extension} обновлено, переадресация...",
-                "update": "Обновить",
-                "update_soft_label": "Обновить до совместимой версии",
-                "update_hard_label": "Обновить до последней версии",
-                "update_one": "",
-                "repin_confirm": "",
-                "remove_files": "",
-                "remove_confirm": "",
-                "enabled": "",
-                "disabled": "",
-                "version_unknown": "",
-                "library": "",
-                "library_why": "",
-                "path_install": "",
-                "path_install_why": "",
-                "open_settings": "",
-                "learn_more": ""
-            },
-            "file_permissions": "Менеджеру расширений требуются права на чтение и запись для следующих файлов и директорий: \"composer.json\", \"composer.lock\", \"vendor\", \"storage\", \"storage/.composer\".\n",
-            "major_updater": {
-                "description": "Основные версии Flarum не имеют обратной совместимости. Это означает, что некоторые установленные расширения и вручную внесённые изменения могут не работать с новой версией Flarum. Прежде чем продолжить, обязательно сделайте резервную копию базы данных и файлов.\n",
-                "dry_run": "Пробный запуск",
-                "dry_run_help": "Пробный запуск эмулирует шаги для проверки успешности обновления текущей установки Flarum. Это не означает, что вручную внесённые изменения будут совместимы с новой версией Flarum.",
-                "failure": {
-                    "desc": "Проверка обновления завершилась с ошибкой, некоторые расширения несовместимы с новой версией Flarum.",
-                    "why": "Описание ошибки"
-                },
-                "title": "Доступна версия Flarum: {version}",
-                "update": "Обновить"
-            },
-            "minor_update_confirmation": {
-                "content": "Это также обновит другие расширения и пакеты, для которых доступны обновления."
-            },
-            "required_php_functions": "Менеджеру расширений требуются следующие функции PHP: <code>{functions}</code>. Если у вас нет доступа к настройкам PHP, обратитесь к вашему хостинг-провайдеру.\n",
             "sections": {
                 "discover": {
-                    "description": "Добавляйте новые функции и возможности на форум с помощью расширений.",
+                    "title": "Расширения",
+                    "search": "Поиск…",
+                    "search_button": "",
+                    "searching": "",
+                    "hint": "",
+                    "against": "",
+                    "no_match": "",
                     "empty_results": "Похоже, доступных расширений нет.",
+                    "server_error": "Сервис временно недоступен. Попробуйте позже.",
+                    "show_more": "",
+                    "loading_more": "",
+                    "open_packagist": "",
+                    "tabs": {
+                        "label": "",
+                        "all": "",
+                        "themes": "Темы",
+                        "languages": "Языки",
+                        "widgets": "",
+                        "discover": "Обзор",
+                        "extensions": "Расширения"
+                    },
                     "extension": {
+                        "downloads": "{count, plural, one {{formattedCount} загрузка} few {{formattedCount} загрузки} many {{formattedCount} загрузок} other {{formattedCount} загрузки}}",
                         "badges": {
                             "abandoned": "Заброшено",
                             "fof": "Friends of Flarum",
@@ -191,7 +46,6 @@
                             "premium": "Премиум",
                             "unstable": "Нестабильно"
                         },
-                        "downloads": "{count, plural, one {{formattedCount} загрузка} few {{formattedCount} загрузки} many {{formattedCount} загрузок} other {{formattedCount} загрузки}}",
                         "abandoned_why": "",
                         "abandoned_for": "",
                         "replaced": "",
@@ -201,31 +55,6 @@
                         "installed_as": "",
                         "replacement_installed": ""
                     },
-                    "search": "Поиск…",
-                    "server_error": "Сервис временно недоступен. Попробуйте позже.",
-                    "sort": {
-                        "top": "Самые скачиваемые",
-                        "toggle_dropdown_accessible_label": "Переключить параметры сортировки",
-                        "latest": "Новые"
-                    },
-                    "tabs": {
-                        "discover": "Обзор",
-                        "extensions": "Расширения",
-                        "languages": "Языки",
-                        "themes": "Темы",
-                        "label": "",
-                        "all": "",
-                        "widgets": ""
-                    },
-                    "title": "Расширения",
-                    "search_button": "",
-                    "searching": "",
-                    "hint": "",
-                    "against": "",
-                    "no_match": "",
-                    "show_more": "",
-                    "loading_more": "",
-                    "open_packagist": "",
                     "compat": {
                         "incompatible": "",
                         "incompatible_why": "",
@@ -234,6 +63,12 @@
                         "prerelease": "",
                         "checking": ""
                     },
+                    "description": "Добавляйте новые функции и возможности на форум с помощью расширений.",
+                    "sort": {
+                        "top": "Самые скачиваемые",
+                        "toggle_dropdown_accessible_label": "Переключить параметры сортировки",
+                        "latest": "Новые"
+                    },
                     "premium_extension_terms": "Условия премиум-расширения",
                     "party_filter": {
                         "all": "Все",
@@ -241,15 +76,12 @@
                         "toggle_dropdown_accessible_label": "Переключить фильтр источника"
                     }
                 },
+                "installed": {
+                    "title": ""
+                },
                 "queue": {
-                    "columns": {
-                        "details": "Подробности",
-                        "elapsed_time": "Завершено в",
-                        "peak_memory_used": "Пиковое использование памяти",
-                        "operation": "Операция",
-                        "package": "Пакет",
-                        "status": "Статус"
-                    },
+                    "title": "Очередь",
+                    "flarum": "",
                     "none": "Задачи отсутствуют.",
                     "operations": {
                         "extension_install": "Установить расширение",
@@ -261,6 +93,25 @@
                         "update_minor": "Обновление дополнительной версии",
                         "why_not": "Проверить, почему пакет не может быть обновлён"
                     },
+                    "statuses": {
+                        "failure": "Ошибка",
+                        "rolled_back": "",
+                        "success": "Успешно",
+                        "pending": "Ожидание",
+                        "running": "Выполняется"
+                    },
+                    "new_version": "",
+                    "removed_version": "",
+                    "nothing": "",
+                    "migrations": "",
+                    "columns": {
+                        "details": "Подробности",
+                        "elapsed_time": "Завершено в",
+                        "peak_memory_used": "Пиковое использование памяти",
+                        "operation": "Операция",
+                        "package": "Пакет",
+                        "status": "Статус"
+                    },
                     "output_modal": {
                         "cause_unknown": "Неизвестно",
                         "command": "Команда Composer",
@@ -268,52 +119,48 @@
                         "output": "Вывод"
                     },
                     "refresh": "Обновить список задач",
-                    "statuses": {
-                        "success": "Успешно",
-                        "failure": "Ошибка",
-                        "pending": "Ожидание",
-                        "running": "Выполняется",
-                        "rolled_back": ""
-                    },
-                    "task_just_started": "Задача запущена",
-                    "title": "Очередь",
-                    "flarum": "",
-                    "new_version": "",
-                    "removed_version": "",
-                    "nothing": "",
-                    "migrations": ""
+                    "task_just_started": "Задача запущена"
                 },
                 "settings": {
                     "title": "Параметры и очередь",
                     "description": "Настройте менеджер расширений и проверьте операции в очереди."
-                },
-                "installed": {
-                    "title": ""
                 }
             },
-            "settings": {
-                "title": "=> core.ref.settings",
-                "access_warning": "Пожалуйста, будьте внимательны в отношении лиц, имеющих доступ к администрированию. Менеджер расширений может быть использован злоумышленниками для установки вредоносных пакетов, что может привести к нарушениям безопасности.",
-                "debug_mode_warning": "Вы работаете в режиме отладки. Менеджер расширений не может корректно устанавливать и обновлять локальные пакеты разработки. Для этой цели используйте интерфейс командной строки.",
-                "queue_jobs": "Запуск операций в фоне",
-                "queue_jobs_help": "Подробнее о <basic_impl_link>базовой реализации очереди</basic_impl_link> или о <adv_impl_link>более продвинутой</adv_impl_link>. Убедитесь, что для очереди используется PHP версии {php_version}. Также проверьте, что <folder_perms_link>права доступа к папкам</folder_perms_link> настроены правильно.\n",
-                "task_retention_days": "Дни хранения задачи",
-                "task_retention_days_help": "Число дней, в течение которых выполненная задача хранится в базе данных. По истечении этого срока, задачи удаляются. Укажите 0 для сохранения всех задач.\n"
+            "extensions": {
+                "install": "Установить новое расширение",
+                "already_installed": "",
+                "update": "Обновить",
+                "update_one": "",
+                "repin_confirm": "",
+                "remove": "Удалить",
+                "remove_files": "",
+                "remove_confirm": "",
+                "enabled": "",
+                "disabled": "",
+                "version_unknown": "",
+                "library": "",
+                "library_why": "",
+                "path_install": "",
+                "path_install_why": "",
+                "open_settings": "",
+                "learn_more": "",
+                "check_why_it_failed_updating": "Показать, почему обновление до актуальной версии не выполнено.",
+                "install_help": "Введите название пакета расширения. Вы можете указать <semantic_link>семантическую версию</semantic_link>, используя формат <code>vendor/package-name:version</code>. Перейдите по ссылке {link}, чтобы просмотреть доступные пакеты.\n",
+                "proceed": "Продолжить",
+                "successful_install": "{extension} установлено, переадресация...",
+                "successful_remove": "Расширение удалено.",
+                "successful_update": "{extension} обновлено, переадресация...",
+                "update_soft_label": "Обновить до совместимой версии",
+                "update_hard_label": "Обновить до последней версии"
             },
             "updater": {
                 "up_to_date": "Нет ожидающих обновлений.",
-                "check_for_updates": "Проверить обновления",
-                "flarum": "Ядро Flarum",
-                "global_update_successful": "Все пакеты успешно обновлены.",
-                "last_update_checked_at": "Последняя проверка: ",
-                "run_global_update": "Запустить глобальное обновление",
-                "updater_title": "Обновления",
-                "updater_help": "Запуск проверки наличия новых расширений и обновлений Flarum.",
                 "some_newer": "",
                 "core_newer": "",
                 "some_newer_and_core": "",
                 "check_line": "",
                 "check_now": "",
+                "check_for_updates": "Проверить обновления",
                 "check_overdue": "",
                 "checking": "",
                 "update_all": "",
@@ -330,6 +177,7 @@
                     "open": "",
                     "dismiss": ""
                 },
+                "flarum": "Ядро Flarum",
                 "core": {
                     "loading": "",
                     "running": "",
@@ -353,22 +201,12 @@
                         "button": "",
                         "confirm": ""
                     }
-                }
-            },
-            "update_successful": "Flarum успешно обновлён.",
-            "why_not_modal": {
-                "title": "Почему не обновляется?"
-            },
-            "actions": {
-                "add": "",
-                "cancel": "",
-                "remove": "",
-                "save": ""
-            },
-            "page": {
-                "load_failed": "",
-                "load_timeout": "",
-                "try_again": ""
+                },
+                "global_update_successful": "Все пакеты успешно обновлены.",
+                "last_update_checked_at": "Последняя проверка: ",
+                "run_global_update": "Запустить глобальное обновление",
+                "updater_title": "Обновления",
+                "updater_help": "Запуск проверки наличия новых расширений и обновлений Flarum."
             },
             "release_notes": {
                 "title": "",
@@ -441,6 +279,128 @@
                 "stop_confirm": "",
                 "stopping": "",
                 "stop_failed": ""
+            },
+            "composer": {
+                "title": "Composer",
+                "config_failed": "",
+                "add_repository_label": "Добавить репозиторий",
+                "remove_repository_label": "",
+                "repositories": {
+                    "label": "Репозитории",
+                    "help": "Добавление дополнительных репозиториев. Это расширенная функция, не добавляйте ненадёжные репозитории. Подобные репозитории могут быть использованы для проникновения вредоносного кода на Ваш сервер.\n",
+                    "none": "",
+                    "stat": "",
+                    "filter": "",
+                    "no_match": "",
+                    "open": "",
+                    "remove_named": "",
+                    "duplicate": "",
+                    "will_add": "",
+                    "types": {
+                        "vcs": "vcs",
+                        "composer": "composer",
+                        "path": "путь",
+                        "artifact": ""
+                    },
+                    "type_help": {
+                        "vcs": "",
+                        "composer": "",
+                        "path": ""
+                    },
+                    "placeholders": {
+                        "vcs": "",
+                        "composer": "",
+                        "path": ""
+                    },
+                    "add_modal": {
+                        "name_label": "Имя",
+                        "type_label": "Тип",
+                        "url": "URL",
+                        "submit_button": "Отправить"
+                    }
+                },
+                "minimum_stability": {
+                    "label": "Минимальная версия",
+                    "help": "Тип пакетов, разрешённых для установки. Не изменяйте значение, если не уверены в том, что делаете.",
+                    "stat": "",
+                    "recommended": "",
+                    "prefer_stable": "",
+                    "prefer_stable_help": "",
+                    "options": {
+                        "stable": "Стабильная (рекомендуется)",
+                        "rc": "Кандидат в релизы",
+                        "beta": "Бета-версия",
+                        "alpha": "Альфа-версия",
+                        "dev": "В разработке"
+                    },
+                    "short": {
+                        "stable": "",
+                        "rc": "",
+                        "alpha": "",
+                        "dev": ""
+                    },
+                    "means": {
+                        "stable": "",
+                        "rc": "",
+                        "beta": "",
+                        "alpha": "",
+                        "dev": ""
+                    }
+                },
+                "delete_repository_confirmation": "Вы уверены, что хотите удалить этот репозиторий? Все расширения, установленные из этого репозитория, будут удалены.",
+                "delete_repository_label": "Удалить репозиторий",
+                "edit_repository_label": "Править репозиторий"
+            },
+            "auth_config": {
+                "title": "Методы аутентификации",
+                "help": "",
+                "no_auth_methods_configured": "Не настроены методы аутентификации. Это дополнительный функция, позволяющая устанавливать расширения из частных репозиториев.",
+                "stat": "",
+                "add_label": "Новый метод аутентификации",
+                "edit_label": "Править метод аутентификации",
+                "remove_host_label": "",
+                "remove_q": "",
+                "submit_button": "",
+                "token_stored": "",
+                "username_stored": "",
+                "show": "",
+                "hide": "",
+                "fields": {
+                    "host": "Хост",
+                    "username": "",
+                    "password": "",
+                    "token": "Токен"
+                },
+                "add_modal": {
+                    "host_placeholder": "пример: bearer.flarum.org",
+                    "username_placeholder": "",
+                    "secret_placeholder": "",
+                    "host_label": "Хост",
+                    "submit_button": "Отправить",
+                    "token_label": "Токен",
+                    "type_label": "Тип",
+                    "unchanged_token_placeholder": "(без изменений)"
+                },
+                "types": {
+                    "github-oauth": "GitHub OAuth",
+                    "gitlab-token": "GitLab Token",
+                    "bearer": "HTTP Bearer",
+                    "http-basic": "",
+                    "gitlab-oauth": "GitLab OAuth"
+                },
+                "type_help": {
+                    "github-oauth": "",
+                    "gitlab-token": "",
+                    "bearer": "",
+                    "http-basic": ""
+                },
+                "create_github_token": "",
+                "create_gitlab_token": "",
+                "github_token_note": "",
+                "write_only": "",
+                "delete_confirmation": "Вы уверены, что хотите удалить этот метод аутентификации?",
+                "delete_label": "Удалить метод аутентификации",
+                "remove_button_label": "Удалить метод аутентификации"
             },
             "trash": {
                 "title": "",
@@ -517,6 +477,46 @@
                 "php_setting_clear": "",
                 "php_setting_saved": "",
                 "php_setting_cleared": ""
+            },
+            "exceptions": {
+                "composer_command_failure": "Не удалось запустить команду. Проверьте журнал работы Composer в storage/logs/composer.",
+                "extension_already_installed": "Расширение уже установлено.",
+                "extension_not_directly_dependency": "Расширение установлено как зависимость от другого расширения, оно не может быть удалено напрямую.",
+                "extension_not_installed": "Расширение не найдено.",
+                "guessed_cause": {
+                    "extension_incompatible_with_instance": "Расширение, скорее всего, несовместимо с вашей версией Flarum.",
+                    "extension_not_found": "Расширение не найдено или не существует.",
+                    "extensions_incompatible_with_new_major": "Некоторые установленные расширения несовместимы с новой основной версией Flarum. Пожалуйста, подождите, пока авторы обновят расширения до уровня совместимости, или удалите расширения, прежде чем продолжить.\n"
+                }
+            },
+            "file_permissions": "Менеджеру расширений требуются права на чтение и запись для следующих файлов и директорий: \"composer.json\", \"composer.lock\", \"vendor\", \"storage\", \"storage/.composer\".\n",
+            "major_updater": {
+                "description": "Основные версии Flarum не имеют обратной совместимости. Это означает, что некоторые установленные расширения и вручную внесённые изменения могут не работать с новой версией Flarum. Прежде чем продолжить, обязательно сделайте резервную копию базы данных и файлов.\n",
+                "dry_run": "Пробный запуск",
+                "dry_run_help": "Пробный запуск эмулирует шаги для проверки успешности обновления текущей установки Flarum. Это не означает, что вручную внесённые изменения будут совместимы с новой версией Flarum.",
+                "failure": {
+                    "desc": "Проверка обновления завершилась с ошибкой, некоторые расширения несовместимы с новой версией Flarum.",
+                    "why": "Описание ошибки"
+                },
+                "title": "Доступна версия Flarum: {version}",
+                "update": "Обновить"
+            },
+            "minor_update_confirmation": {
+                "content": "Это также обновит другие расширения и пакеты, для которых доступны обновления."
+            },
+            "required_php_functions": "Менеджеру расширений требуются следующие функции PHP: <code>{functions}</code>. Если у вас нет доступа к настройкам PHP, обратитесь к вашему хостинг-провайдеру.\n",
+            "settings": {
+                "title": "=> core.ref.settings",
+                "access_warning": "Пожалуйста, будьте внимательны в отношении лиц, имеющих доступ к администрированию. Менеджер расширений может быть использован злоумышленниками для установки вредоносных пакетов, что может привести к нарушениям безопасности.",
+                "debug_mode_warning": "Вы работаете в режиме отладки. Менеджер расширений не может корректно устанавливать и обновлять локальные пакеты разработки. Для этой цели используйте интерфейс командной строки.",
+                "queue_jobs": "Запуск операций в фоне",
+                "queue_jobs_help": "Подробнее о <basic_impl_link>базовой реализации очереди</basic_impl_link> или о <adv_impl_link>более продвинутой</adv_impl_link>. Убедитесь, что для очереди используется PHP версии {php_version}. Также проверьте, что <folder_perms_link>права доступа к папкам</folder_perms_link> настроены правильно.\n",
+                "task_retention_days": "Дни хранения задачи",
+                "task_retention_days_help": "Число дней, в течение которых выполненная задача хранится в базе данных. По истечении этого срока, задачи удаляются. Укажите 0 для сохранения всех задач.\n"
+            },
+            "update_successful": "Flarum успешно обновлён.",
+            "why_not_modal": {
+                "title": "Почему не обновляется?"
             }
         },
         "api": {

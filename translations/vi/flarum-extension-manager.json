@@ -1,193 +1,47 @@
 {
     "flarum-extension-manager": {
         "admin": {
-            "auth_config": {
-                "add_label": "Phương thức xác thực mới",
-                "add_modal": {
-                    "host_label": "Máy chủ",
-                    "host_placeholder": "ví dụ: bearer.flarum.org",
-                    "submit_button": "Gửi",
-                    "token_label": "Mã token",
-                    "type_label": "Kiểu",
-                    "unchanged_token_placeholder": "(không thay đổi)",
-                    "username_placeholder": "",
-                    "secret_placeholder": ""
-                },
-                "delete_confirmation": "Bạn có chắc chắn muốn xoá phương thức xác thực này?",
-                "delete_label": "Xoá phương thức xác thực",
-                "edit_label": "Chỉnh sửa phương thức xác thực",
-                "fields": {
-                    "host": "Máy chủ",
-                    "token": "Mã token",
-                    "username": "",
-                    "password": ""
-                },
-                "no_auth_methods_configured": "Không có phương thức xác thực nào được cấu hình. Đây là một tính năng nâng cao tùy chọn để cho phép cài đặt từ các kho lưu trữ riêng tư.",
-                "remove_button_label": "Xoá phương thức xác thực",
-                "title": "Phương thức xác thực",
-                "types": {
-                    "github-oauth": "GitHub OAuth",
-                    "gitlab-oauth": "GitLab OAuth",
-                    "gitlab-token": "Mã token GitLab",
-                    "bearer": "HTTP Bearer",
-                    "http-basic": ""
-                },
-                "help": "",
-                "stat": "",
-                "remove_host_label": "",
-                "remove_q": "",
-                "submit_button": "",
-                "token_stored": "",
-                "username_stored": "",
-                "show": "",
-                "hide": "",
-                "type_help": {
-                    "github-oauth": "",
-                    "gitlab-token": "",
-                    "bearer": "",
-                    "http-basic": ""
-                },
-                "create_github_token": "",
-                "create_gitlab_token": "",
-                "github_token_note": "",
-                "write_only": ""
+            "actions": {
+                "add": "",
+                "cancel": "",
+                "remove": "",
+                "save": ""
             },
-            "composer": {
-                "add_repository_label": "Thêm kho lưu trữ",
-                "delete_repository_confirmation": "Bạn có chắc chắn muốn xóa kho lưu trữ này không? Tất cả các tiện ích mở rộng được cài đặt từ kho lưu trữ này sẽ bị xóa.",
-                "delete_repository_label": "Xoá kho lưu trữ",
-                "edit_repository_label": "Chỉnh sửa kho lưu trữ",
-                "title": "Composer",
-                "minimum_stability": {
-                    "label": "Độ ổn định tối thiểu",
-                    "help": "Loại gói được phép cài đặt. Đừng thay đổi tuỳ chọn này trừ khi bạn biết bạn đang làm gì.",
-                    "options": {
-                        "stable": "Stable - Khuyến nghị",
-                        "rc": "Release Candidate",
-                        "beta": "Beta",
-                        "alpha": "Alpha",
-                        "dev": "Dev"
-                    },
-                    "stat": "",
-                    "recommended": "",
-                    "prefer_stable": "",
-                    "prefer_stable_help": "",
-                    "short": {
-                        "stable": "",
-                        "rc": "",
-                        "alpha": "",
-                        "dev": ""
-                    },
-                    "means": {
-                        "stable": "",
-                        "rc": "",
-                        "beta": "",
-                        "alpha": "",
-                        "dev": ""
-                    }
-                },
-                "repositories": {
-                    "label": "Kho lưu trữ",
-                    "help": "Thêm kho lưu trữ bổ sung để cài đặt các gói từ đó. Đây là tính năng nâng cao, không thêm các kho lưu trữ không đáng tin cậy vì chúng có thể được sử dụng để thực thi mã độc trên máy chủ của bạn.\n",
-                    "types": {
-                        "composer": "composer",
-                        "vcs": "vcs",
-                        "path": "path",
-                        "artifact": ""
-                    },
-                    "add_modal": {
-                        "name_label": "Tên",
-                        "type_label": "Kiểu",
-                        "url": "URL",
-                        "submit_button": "Gửi"
-                    },
-                    "none": "",
-                    "stat": "",
-                    "filter": "",
-                    "no_match": "",
-                    "open": "",
-                    "remove_named": "",
-                    "duplicate": "",
-                    "will_add": "",
-                    "type_help": {
-                        "vcs": "",
-                        "composer": "",
-                        "path": ""
-                    },
-                    "placeholders": {
-                        "vcs": "",
-                        "composer": "",
-                        "path": ""
-                    }
-                },
-                "config_failed": "",
-                "remove_repository_label": ""
+            "page": {
+                "load_failed": "",
+                "load_timeout": "",
+                "try_again": ""
             },
-            "exceptions": {
-                "composer_command_failure": "Không thực hiện được. Kiểm tra nhật ký của composer trong storage/logs/composer.",
-                "extension_already_installed": "Tiện ích mở rộng đã được cài đặt.",
-                "extension_not_directly_dependency": "Tiện ích mở rộng được cài đặt dưới dạng phần phụ thuộc của tiện ích mở rộng khác, không thể xóa trực tiếp tiện ích này.",
-                "extension_not_installed": "Không tìm thấy tiện ích mở rộng.",
-                "guessed_cause": {
-                    "extension_incompatible_with_instance": "Tiện ích mở rộng này rất có thể không tương thích với phiên bản Flarum hiện tại của bạn.",
-                    "extension_not_found": "Không tìm thấy tiện ích mở rộng hoặc không tồn tại.",
-                    "extensions_incompatible_with_new_major": "Một số tiện ích mở rộng đã cài đặt không tương thích với bản phát hành chính mới nhất. Vui lòng đợi cho đến khi các tiện ích mở rộng được tác giả cập nhật để tương thích hoặc xóa chúng trước khi tiếp tục.\n"
-                }
-            },
-            "extensions": {
-                "already_installed": "Tiện ích này đã được cài đặt",
-                "check_why_it_failed_updating": "Xem lý do tại sao nó không cập nhật lên phiên bản mới nhất.",
-                "install": "Cài tiện ích mở rộng mới",
-                "install_help": "Điền tên gói tiện ích mở rộng để tiếp tục. Bạn có thể nhập <semantic_link>semantic version</semantic_link> bằng định dạng <code>vendor/package-name:version</code>. Truy cập {link} để xem các tiện ích mở rộng.\n",
-                "proceed": "Thực hiện",
-                "remove": "Gỡ cài đặt",
-                "successful_install": "{extension} đã được cài đặt thành công, đang chuyển hướng..",
-                "successful_remove": "Đã xóa thành công tiện ích mở rộng.",
-                "successful_update": "{extension} đã được cập nhật thành công, đang chuyển hướng..",
-                "update": "Cập nhật",
-                "update_soft_label": "Cập nhật mềm",
-                "update_hard_label": "Cập nhật cứng",
-                "update_one": "",
-                "repin_confirm": "",
-                "remove_files": "",
-                "remove_confirm": "",
-                "enabled": "",
-                "disabled": "",
-                "version_unknown": "",
-                "library": "",
-                "library_why": "",
-                "path_install": "",
-                "path_install_why": "",
-                "open_settings": "",
-                "learn_more": ""
-            },
-            "file_permissions": "Trình quản lý tiện ích mở rộng yêu cầu quyền đọc và ghi trên các tệp và thư mục sau: composer.json, composer.lock, vendor, storage, storage/.composer\n",
-            "major_updater": {
-                "description": "Các bản cập nhật chính của Flarum không tương thích ngược, nghĩa là một số tiện ích mở rộng hiện được cài đặt của bạn và các sửa đổi được thực hiện thủ công có thể không hoạt động với phiên bản mới này. Vui lòng đảm bảo tạo bản sao lưu cơ sở dữ liệu và tệp của bạn trước khi tiếp tục.\n",
-                "dry_run": "Chạy thử",
-                "dry_run_help": "Chạy thử mô phỏng bản cập nhật để xem liệu thiết lập hiện tại của bạn có thể cập nhật an toàn hay không, điều này không có nghĩa là các sửa đổi tùy chỉnh được thực hiện thủ công của bạn sẽ hoạt động trong phiên bản mới hơn.",
-                "failure": {
-                    "desc": "Bản cập nhật lớn gần đây nhất không thành công, một số tiện ích mở rộng đã cài đặt không tương thích với bản phát hành chính mới.",
-                    "why": "Tìm hiểu thêm"
-                },
-                "title": "Đã có bản cập nhật chính của Flarum {version}",
-                "update": "Cập nhật"
-            },
-            "minor_update_confirmation": {
-                "content": "Thao tác này cũng sẽ cập nhật mọi tiện ích/gói khác đang có bản cập nhật."
-            },
-            "required_php_functions": "Trình quản lý tiện ích cần những hàm PHP sau được bật: <code>{functions}</code>. Nếu bạn không truy cập được cấu hình PHP, vui lòng liên hệ nhà cung cấp dịch vụ lưu trữ.\n",
             "sections": {
                 "discover": {
-                    "description": "Hãy thêm tính năng và tích hợp mới cho diễn đàn Flarum của bạn bằng các tiện ích.",
+                    "title": "Tiện ích mở rộng",
+                    "search": "Tìm kiếm...",
+                    "search_button": "",
+                    "searching": "",
+                    "hint": "",
+                    "against": "",
+                    "no_match": "",
                     "empty_results": "Có vẻ như không có tiện ích nào.",
+                    "server_error": "Dịch vụ hiện không khả dụng, vui lòng thử lại sau.",
+                    "show_more": "",
+                    "loading_more": "",
+                    "open_packagist": "",
+                    "tabs": {
+                        "label": "",
+                        "all": "",
+                        "themes": "Giao diện",
+                        "languages": "Ngôn ngữ",
+                        "widgets": "",
+                        "discover": "Khám phá",
+                        "extensions": "Tiện ích mở rộng"
+                    },
                     "extension": {
+                        "downloads": "{count, plural, one {{formattedCount} lượt tải} other {{formattedCount} lượt tải}}",
                         "badges": {
                             "abandoned": "Đã bỏ hoang",
                             "fof": "Friends Of Flarum",
                             "flarum": "Flarum"
                         },
-                        "downloads": "{count, plural, one {{formattedCount} lượt tải} other {{formattedCount} lượt tải}}",
                         "abandoned_why": "",
                         "abandoned_for": "",
                         "replaced": "",
@@ -197,29 +51,6 @@
                         "installed_as": "",
                         "replacement_installed": ""
                     },
-                    "search": "Tìm kiếm...",
-                    "server_error": "Dịch vụ hiện không khả dụng, vui lòng thử lại sau.",
-                    "sort": {
-                        "top": "Tải nhiều nhất"
-                    },
-                    "tabs": {
-                        "discover": "Khám phá",
-                        "extensions": "Tiện ích mở rộng",
-                        "languages": "Ngôn ngữ",
-                        "themes": "Giao diện",
-                        "label": "",
-                        "all": "",
-                        "widgets": ""
-                    },
-                    "title": "Tiện ích mở rộng",
-                    "search_button": "",
-                    "searching": "",
-                    "hint": "",
-                    "against": "",
-                    "no_match": "",
-                    "show_more": "",
-                    "loading_more": "",
-                    "open_packagist": "",
                     "compat": {
                         "incompatible": "",
                         "incompatible_why": "",
@@ -227,17 +58,18 @@
                         "needs_stability": "",
                         "prerelease": "",
                         "checking": ""
+                    },
+                    "description": "Hãy thêm tính năng và tích hợp mới cho diễn đàn Flarum của bạn bằng các tiện ích.",
+                    "sort": {
+                        "top": "Tải nhiều nhất"
                     }
                 },
+                "installed": {
+                    "title": ""
+                },
                 "queue": {
-                    "columns": {
-                        "details": "Chi tiết",
-                        "elapsed_time": "Đã hoàn thành trong",
-                        "peak_memory_used": "Mức sử dụng bộ nhớ cao nhất",
-                        "operation": "Hành động",
-                        "package": "Gói",
-                        "status": "Trạng thái"
-                    },
+                    "title": "Hàng đợi",
+                    "flarum": "",
                     "none": "Chưa có nhiệm vụ nào.",
                     "operations": {
                         "extension_install": "Cài tiện ích mở rộng",
@@ -249,6 +81,25 @@
                         "update_minor": "Cập nhật nhỏ",
                         "why_not": "Phân tích lý do tại sao một gói không thể được cập nhật"
                     },
+                    "statuses": {
+                        "failure": "Thất bại",
+                        "rolled_back": "",
+                        "success": "Thành công",
+                        "pending": "Đang chờ",
+                        "running": "Đang chạy"
+                    },
+                    "new_version": "",
+                    "removed_version": "",
+                    "nothing": "",
+                    "migrations": "",
+                    "columns": {
+                        "details": "Chi tiết",
+                        "elapsed_time": "Đã hoàn thành trong",
+                        "peak_memory_used": "Mức sử dụng bộ nhớ cao nhất",
+                        "operation": "Hành động",
+                        "package": "Gói",
+                        "status": "Trạng thái"
+                    },
                     "output_modal": {
                         "cause_unknown": "Không xác định",
                         "command": "Lệnh Composer",
@@ -256,52 +107,48 @@
                         "output": "Đầu ra"
                     },
                     "refresh": "Tải lại danh sách nhiệm vụ",
-                    "statuses": {
-                        "success": "Thành công",
-                        "failure": "Thất bại",
-                        "pending": "Đang chờ",
-                        "running": "Đang chạy",
-                        "rolled_back": ""
-                    },
-                    "task_just_started": "Nhiệm vụ vừa được bắt đầu",
-                    "title": "Hàng đợi",
-                    "flarum": "",
-                    "new_version": "",
-                    "removed_version": "",
-                    "nothing": "",
-                    "migrations": ""
+                    "task_just_started": "Nhiệm vụ vừa được bắt đầu"
                 },
                 "settings": {
                     "title": "Tùy chọn và hàng đợi",
                     "description": "Cấu hình trình quản lý tiện ích và kiểm tra các thao tác trong hàng đợi."
-                },
-                "installed": {
-                    "title": ""
                 }
             },
-            "settings": {
-                "title": "=> core.ref.settings",
-                "access_warning": "Hãy cẩn thận với người mà bạn cấp quyền truy cập vào khu vực quản trị, trình quản lý tiện ích mở rộng có thể bị kẻ xấu lạm dụng để cài đặt các gói có thể dẫn đến vi phạm bảo mật.",
-                "debug_mode_warning": "Bạn đang chạy ở chế độ gỡ lỗi, trình quản lý tiện ích mở rộng không thể cài đặt và cập nhật các gói phát triển cục bộ đúng cách. Vui lòng sử dụng giao diện dòng lệnh thay thế cho các mục đích như vậy.",
-                "queue_jobs": "Chạy các hành động trong hàng đợi nền",
-                "queue_jobs_help": "Bạn có thể đọc về cách triển khai <basic_impl_link>hàng đợi cơ bản</basic_impl_link> hoặc <adv_impl_link>nâng cao hơn</adv_impl_link>. Hãy chắc chắn phiên bản PHP dùng cho hàng đợi là {php_version}. Hãy chắc chắn <folder_perms_link>quyền thư mục</folder_perms_link> được cấu hình đúng.\n",
-                "task_retention_days": "Số ngày lưu giữ nhiệm vụ",
-                "task_retention_days_help": "Số ngày lưu giữ các nhiệm vụ đã hoàn thành trong cơ sở dữ liệu. Nhiệm vụ cũ hơn này sẽ bị xóa. Đặt thành 0 để giữ tất cả các nhiệm vụ.\n"
+            "extensions": {
+                "install": "Cài tiện ích mở rộng mới",
+                "already_installed": "Tiện ích này đã được cài đặt",
+                "update": "Cập nhật",
+                "update_one": "",
+                "repin_confirm": "",
+                "remove": "Gỡ cài đặt",
+                "remove_files": "",
+                "remove_confirm": "",
+                "enabled": "",
+                "disabled": "",
+                "version_unknown": "",
+                "library": "",
+                "library_why": "",
+                "path_install": "",
+                "path_install_why": "",
+                "open_settings": "",
+                "learn_more": "",
+                "check_why_it_failed_updating": "Xem lý do tại sao nó không cập nhật lên phiên bản mới nhất.",
+                "install_help": "Điền tên gói tiện ích mở rộng để tiếp tục. Bạn có thể nhập <semantic_link>semantic version</semantic_link> bằng định dạng <code>vendor/package-name:version</code>. Truy cập {link} để xem các tiện ích mở rộng.\n",
+                "proceed": "Thực hiện",
+                "successful_install": "{extension} đã được cài đặt thành công, đang chuyển hướng..",
+                "successful_remove": "Đã xóa thành công tiện ích mở rộng.",
+                "successful_update": "{extension} đã được cập nhật thành công, đang chuyển hướng..",
+                "update_soft_label": "Cập nhật mềm",
+                "update_hard_label": "Cập nhật cứng"
             },
             "updater": {
                 "up_to_date": "Không có bản cập nhật nào đang chờ.",
-                "check_for_updates": "Kiểm tra cập nhật",
-                "flarum": "Flarum Core",
-                "global_update_successful": "Đã cập nhật thành công tất cả các gói.",
-                "last_update_checked_at": "Lần cuối kiểm tra cập nhật: ",
-                "run_global_update": "Chạy cập nhật toàn cục",
-                "updater_title": "Cập nhật",
-                "updater_help": "Kiểm tra các bản cập nhật mới cho tiện ích mở rộng và Flarum.",
                 "some_newer": "",
                 "core_newer": "",
                 "some_newer_and_core": "",
                 "check_line": "",
                 "check_now": "",
+                "check_for_updates": "Kiểm tra cập nhật",
                 "check_overdue": "",
                 "checking": "",
                 "update_all": "",
@@ -318,6 +165,7 @@
                     "open": "",
                     "dismiss": ""
                 },
+                "flarum": "Flarum Core",
                 "core": {
                     "loading": "",
                     "running": "",
@@ -341,22 +189,12 @@
                         "button": "",
                         "confirm": ""
                     }
-                }
-            },
-            "update_successful": "Cập nhật Flarum thành công.",
-            "why_not_modal": {
-                "title": "Tại sao không thể cập nhật"
-            },
-            "actions": {
-                "add": "",
-                "cancel": "",
-                "remove": "",
-                "save": ""
-            },
-            "page": {
-                "load_failed": "",
-                "load_timeout": "",
-                "try_again": ""
+                },
+                "global_update_successful": "Đã cập nhật thành công tất cả các gói.",
+                "last_update_checked_at": "Lần cuối kiểm tra cập nhật: ",
+                "run_global_update": "Chạy cập nhật toàn cục",
+                "updater_title": "Cập nhật",
+                "updater_help": "Kiểm tra các bản cập nhật mới cho tiện ích mở rộng và Flarum."
             },
             "release_notes": {
                 "title": "",
@@ -429,6 +267,128 @@
                 "stop_confirm": "",
                 "stopping": "",
                 "stop_failed": ""
+            },
+            "composer": {
+                "title": "Composer",
+                "config_failed": "",
+                "add_repository_label": "Thêm kho lưu trữ",
+                "remove_repository_label": "",
+                "repositories": {
+                    "label": "Kho lưu trữ",
+                    "help": "Thêm kho lưu trữ bổ sung để cài đặt các gói từ đó. Đây là tính năng nâng cao, không thêm các kho lưu trữ không đáng tin cậy vì chúng có thể được sử dụng để thực thi mã độc trên máy chủ của bạn.\n",
+                    "none": "",
+                    "stat": "",
+                    "filter": "",
+                    "no_match": "",
+                    "open": "",
+                    "remove_named": "",
+                    "duplicate": "",
+                    "will_add": "",
+                    "types": {
+                        "vcs": "vcs",
+                        "composer": "composer",
+                        "path": "path",
+                        "artifact": ""
+                    },
+                    "type_help": {
+                        "vcs": "",
+                        "composer": "",
+                        "path": ""
+                    },
+                    "placeholders": {
+                        "vcs": "",
+                        "composer": "",
+                        "path": ""
+                    },
+                    "add_modal": {
+                        "name_label": "Tên",
+                        "type_label": "Kiểu",
+                        "url": "URL",
+                        "submit_button": "Gửi"
+                    }
+                },
+                "minimum_stability": {
+                    "label": "Độ ổn định tối thiểu",
+                    "help": "Loại gói được phép cài đặt. Đừng thay đổi tuỳ chọn này trừ khi bạn biết bạn đang làm gì.",
+                    "stat": "",
+                    "recommended": "",
+                    "prefer_stable": "",
+                    "prefer_stable_help": "",
+                    "options": {
+                        "stable": "Stable - Khuyến nghị",
+                        "rc": "Release Candidate",
+                        "beta": "Beta",
+                        "alpha": "Alpha",
+                        "dev": "Dev"
+                    },
+                    "short": {
+                        "stable": "",
+                        "rc": "",
+                        "alpha": "",
+                        "dev": ""
+                    },
+                    "means": {
+                        "stable": "",
+                        "rc": "",
+                        "beta": "",
+                        "alpha": "",
+                        "dev": ""
+                    }
+                },
+                "delete_repository_confirmation": "Bạn có chắc chắn muốn xóa kho lưu trữ này không? Tất cả các tiện ích mở rộng được cài đặt từ kho lưu trữ này sẽ bị xóa.",
+                "delete_repository_label": "Xoá kho lưu trữ",
+                "edit_repository_label": "Chỉnh sửa kho lưu trữ"
+            },
+            "auth_config": {
+                "title": "Phương thức xác thực",
+                "help": "",
+                "no_auth_methods_configured": "Không có phương thức xác thực nào được cấu hình. Đây là một tính năng nâng cao tùy chọn để cho phép cài đặt từ các kho lưu trữ riêng tư.",
+                "stat": "",
+                "add_label": "Phương thức xác thực mới",
+                "edit_label": "Chỉnh sửa phương thức xác thực",
+                "remove_host_label": "",
+                "remove_q": "",
+                "submit_button": "",
+                "token_stored": "",
+                "username_stored": "",
+                "show": "",
+                "hide": "",
+                "fields": {
+                    "host": "Máy chủ",
+                    "username": "",
+                    "password": "",
+                    "token": "Mã token"
+                },
+                "add_modal": {
+                    "host_placeholder": "ví dụ: bearer.flarum.org",
+                    "username_placeholder": "",
+                    "secret_placeholder": "",
+                    "host_label": "Máy chủ",
+                    "submit_button": "Gửi",
+                    "token_label": "Mã token",
+                    "type_label": "Kiểu",
+                    "unchanged_token_placeholder": "(không thay đổi)"
+                },
+                "types": {
+                    "github-oauth": "GitHub OAuth",
+                    "gitlab-token": "Mã token GitLab",
+                    "bearer": "HTTP Bearer",
+                    "http-basic": "",
+                    "gitlab-oauth": "GitLab OAuth"
+                },
+                "type_help": {
+                    "github-oauth": "",
+                    "gitlab-token": "",
+                    "bearer": "",
+                    "http-basic": ""
+                },
+                "create_github_token": "",
+                "create_gitlab_token": "",
+                "github_token_note": "",
+                "write_only": "",
+                "delete_confirmation": "Bạn có chắc chắn muốn xoá phương thức xác thực này?",
+                "delete_label": "Xoá phương thức xác thực",
+                "remove_button_label": "Xoá phương thức xác thực"
             },
             "trash": {
                 "title": "",
@@ -505,6 +465,46 @@
                 "php_setting_clear": "",
                 "php_setting_saved": "",
                 "php_setting_cleared": ""
+            },
+            "exceptions": {
+                "composer_command_failure": "Không thực hiện được. Kiểm tra nhật ký của composer trong storage/logs/composer.",
+                "extension_already_installed": "Tiện ích mở rộng đã được cài đặt.",
+                "extension_not_directly_dependency": "Tiện ích mở rộng được cài đặt dưới dạng phần phụ thuộc của tiện ích mở rộng khác, không thể xóa trực tiếp tiện ích này.",
+                "extension_not_installed": "Không tìm thấy tiện ích mở rộng.",
+                "guessed_cause": {
+                    "extension_incompatible_with_instance": "Tiện ích mở rộng này rất có thể không tương thích với phiên bản Flarum hiện tại của bạn.",
+                    "extension_not_found": "Không tìm thấy tiện ích mở rộng hoặc không tồn tại.",
+                    "extensions_incompatible_with_new_major": "Một số tiện ích mở rộng đã cài đặt không tương thích với bản phát hành chính mới nhất. Vui lòng đợi cho đến khi các tiện ích mở rộng được tác giả cập nhật để tương thích hoặc xóa chúng trước khi tiếp tục.\n"
+                }
+            },
+            "file_permissions": "Trình quản lý tiện ích mở rộng yêu cầu quyền đọc và ghi trên các tệp và thư mục sau: composer.json, composer.lock, vendor, storage, storage/.composer\n",
+            "major_updater": {
+                "description": "Các bản cập nhật chính của Flarum không tương thích ngược, nghĩa là một số tiện ích mở rộng hiện được cài đặt của bạn và các sửa đổi được thực hiện thủ công có thể không hoạt động với phiên bản mới này. Vui lòng đảm bảo tạo bản sao lưu cơ sở dữ liệu và tệp của bạn trước khi tiếp tục.\n",
+                "dry_run": "Chạy thử",
+                "dry_run_help": "Chạy thử mô phỏng bản cập nhật để xem liệu thiết lập hiện tại của bạn có thể cập nhật an toàn hay không, điều này không có nghĩa là các sửa đổi tùy chỉnh được thực hiện thủ công của bạn sẽ hoạt động trong phiên bản mới hơn.",
+                "failure": {
+                    "desc": "Bản cập nhật lớn gần đây nhất không thành công, một số tiện ích mở rộng đã cài đặt không tương thích với bản phát hành chính mới.",
+                    "why": "Tìm hiểu thêm"
+                },
+                "title": "Đã có bản cập nhật chính của Flarum {version}",
+                "update": "Cập nhật"
+            },
+            "minor_update_confirmation": {
+                "content": "Thao tác này cũng sẽ cập nhật mọi tiện ích/gói khác đang có bản cập nhật."
+            },
+            "required_php_functions": "Trình quản lý tiện ích cần những hàm PHP sau được bật: <code>{functions}</code>. Nếu bạn không truy cập được cấu hình PHP, vui lòng liên hệ nhà cung cấp dịch vụ lưu trữ.\n",
+            "settings": {
+                "title": "=> core.ref.settings",
+                "access_warning": "Hãy cẩn thận với người mà bạn cấp quyền truy cập vào khu vực quản trị, trình quản lý tiện ích mở rộng có thể bị kẻ xấu lạm dụng để cài đặt các gói có thể dẫn đến vi phạm bảo mật.",
+                "debug_mode_warning": "Bạn đang chạy ở chế độ gỡ lỗi, trình quản lý tiện ích mở rộng không thể cài đặt và cập nhật các gói phát triển cục bộ đúng cách. Vui lòng sử dụng giao diện dòng lệnh thay thế cho các mục đích như vậy.",
+                "queue_jobs": "Chạy các hành động trong hàng đợi nền",
+                "queue_jobs_help": "Bạn có thể đọc về cách triển khai <basic_impl_link>hàng đợi cơ bản</basic_impl_link> hoặc <adv_impl_link>nâng cao hơn</adv_impl_link>. Hãy chắc chắn phiên bản PHP dùng cho hàng đợi là {php_version}. Hãy chắc chắn <folder_perms_link>quyền thư mục</folder_perms_link> được cấu hình đúng.\n",
+                "task_retention_days": "Số ngày lưu giữ nhiệm vụ",
+                "task_retention_days_help": "Số ngày lưu giữ các nhiệm vụ đã hoàn thành trong cơ sở dữ liệu. Nhiệm vụ cũ hơn này sẽ bị xóa. Đặt thành 0 để giữ tất cả các nhiệm vụ.\n"
+            },
+            "update_successful": "Cập nhật Flarum thành công.",
+            "why_not_modal": {
+                "title": "Tại sao không thể cập nhật"
             }
         },
         "api": {

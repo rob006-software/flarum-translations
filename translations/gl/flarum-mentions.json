@@ -4,15 +4,15 @@
             "permissions": {
                 "mention_groups_label": ""
             },
-            "settings": {
-                "allow_username_format_label": "",
-                "allow_username_format_text": ""
-            },
             "sections": {
                 "format": {
                     "description": "",
                     "label": ""
                 }
+            },
+            "settings": {
+                "allow_username_format_label": "",
+                "allow_username_format_text": ""
             }
         },
         "forum": {
@@ -32,13 +32,13 @@
             },
             "post": {
                 "mentioned_by_more_text": "",
+                "mentioned_by_self_only_text": "",
                 "mentioned_by_self_text": "{users} respondeu a isto.",
                 "mentioned_by_text": "{users} respondeu a isto.",
                 "others_text": "=> core.ref.some_others",
                 "quote_button": "Citar",
                 "reply_link": "=> core.ref.reply",
-                "you_text": "=> core.ref.you",
-                "mentioned_by_self_only_text": ""
+                "you_text": "=> core.ref.you"
             },
             "settings": {
                 "notify_post_mentioned_label": "Alguén respondeu a un dos meus posts",

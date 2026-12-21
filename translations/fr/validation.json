@@ -8,6 +8,8 @@
         "alpha": "Le :attribute ne doit contenir que des lettres.",
         "alpha_dash": "Le :attribute ne doit contenir que des lettres, des chiffres, des tirets et des tirets bas.",
         "alpha_num": "Le :attribute ne doit contenir que des lettres et des chiffres.",
+        "animated_webp": "Les images WebP animées ne sont pas prises en charge. Utilisez plutôt un GIF ou une image fixe.",
+        "animation_resolution": "L'animation est trop volumineuse. Utilisez des dimensions plus petites ou moins d'images.",
         "array": "Le :attribute doit être un tableau.",
         "ascii": "Le :attribute ne doit contenir que des caractères alphanumériques et des symboles à un seul octet.",
         "before": "Le :attribute doit être une date antérieure au :date.",
@@ -41,6 +43,8 @@
         "exists": "Le :attribute sélectionné est invalide.",
         "extensions": "Le :attribute doit avoir l'une des extensions suivantes : :values.",
         "file": "Le :attribute doit être un fichier.",
+        "file_too_large": "Le :attribute est trop volumineux.",
+        "file_upload_failed": "La transfert de :attribute a échoué.",
         "filled": "Le champ du :attribute doit contenir une valeur.",
         "gt": {
             "array": "Le tableau :attribute doit contenir plus de :value éléments.",
@@ -154,10 +158,6 @@
             "name_plural": "nom pluriel",
             "tag_count_primary": "nombre d'étiquettes primaires",
             "tag_count_secondary": "nombre d'étiquettes secondaires"
-        },
-        "animated_webp": "Les images WebP animées ne sont pas prises en charge. Utilisez plutôt un GIF ou une image fixe.",
-        "animation_resolution": "L'animation est trop volumineuse. Utilisez des dimensions plus petites ou moins d'images.",
-        "file_too_large": "Le :attribute est trop volumineux.",
-        "file_upload_failed": "La transfert de :attribute a échoué."
+        }
     }
 }

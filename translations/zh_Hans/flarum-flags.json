@@ -15,6 +15,7 @@
             "flag_post": {
                 "confirmation_message": "感谢举报，我们会尽快处理。",
                 "dismiss_button": "=> core.ref.okay",
+                "reason_details_label": "",
                 "reason_details_placeholder": "详细描述（可选）",
                 "reason_inappropriate_label": "不当内容",
                 "reason_inappropriate_text": "此帖包含冒犯、辱骂内容，或违反了<a>社区规范</a>。",
@@ -26,8 +27,7 @@
                 "reason_spam_label": "垃圾内容",
                 "reason_spam_text": "此帖包含广告。",
                 "submit_button": "=> flarum-flags.ref.flag_post",
-                "title": "=> flarum-flags.ref.flag_post",
-                "reason_details_label": ""
+                "title": "=> flarum-flags.ref.flag_post"
             },
             "flagged_posts": {
                 "empty_text": "暂无举报",

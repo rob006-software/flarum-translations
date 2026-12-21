@@ -4,15 +4,15 @@
             "permissions": {
                 "mention_groups_label": "Gruplardan bahsetme"
             },
-            "settings": {
-                "allow_username_format_label": "Kullanıcı adıyla bahsetmeye izin ver (@Kullanıcı)",
-                "allow_username_format_text": "Kullanıcının bahsedildiği mevcut format @\"Görünen Ad\"#ID şeklindedir.\nBu ayar eski @Kullanıcı formatının kullanılmasına izin verir, ancak yine de kaydedildikten sonra yeni formata dönüştürecektir.\n"
-            },
             "sections": {
                 "format": {
                     "description": "",
                     "label": ""
                 }
+            },
+            "settings": {
+                "allow_username_format_label": "Kullanıcı adıyla bahsetmeye izin ver (@Kullanıcı)",
+                "allow_username_format_text": "Kullanıcının bahsedildiği mevcut format @\"Görünen Ad\"#ID şeklindedir.\nBu ayar eski @Kullanıcı formatının kullanılmasına izin verir, ancak yine de kaydedildikten sonra yeni formata dönüştürecektir.\n"
             }
         },
         "forum": {
@@ -32,13 +32,13 @@
             },
             "post": {
                 "mentioned_by_more_text": "{count} yanıt daha.",
+                "mentioned_by_self_only_text": "",
                 "mentioned_by_self_text": "{users} bunu yanıtladın.",
                 "mentioned_by_text": "{users} bunu yanıtladı.",
                 "others_text": "=> core.ref.some_others",
                 "quote_button": "Alıntı",
                 "reply_link": "=> core.ref.reply",
-                "you_text": "=> core.ref.you",
-                "mentioned_by_self_only_text": ""
+                "you_text": "=> core.ref.you"
             },
             "settings": {
                 "notify_post_mentioned_label": "Birisi gönderimi yanıtladığında",

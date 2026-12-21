@@ -101,7 +101,6 @@
                     "min_length_label": "",
                     "min_length_help": ""
                 },
-                "title": "",
                 "sessions": {
                     "section_label": "",
                     "lifetime_label": "",
@@ -135,7 +134,8 @@
                         "label": "",
                         "help": ""
                     }
-                }
+                },
+                "title": ""
             },
             "appearance": {
                 "allow_user_color_scheme_label": "",
@@ -158,23 +158,6 @@
                 "email_logo_heading": "",
                 "email_logo_text": "",
                 "enter_hex_message": "Γράψε εδώ τον δεκαεξαδικό κωδικό χρώματος.",
-                "favicon_heading": "Favicon",
-                "favicon_text": "Ανέβασε μια εικόνα που θα χρησημοποιηθεί σαν εικονίδιο του forum.",
-                "logo_heading": "Λογότυπο",
-                "logo_text": "Ανέβασε μια εικόνα που θα εμφανίζεται στην θέση του τίτλου.",
-                "logo_dark_mode_heading": "",
-                "logo_dark_mode_text": "",
-                "show_theme_selector_help": "",
-                "show_theme_selector_label": "",
-                "title": "Εμφάνιση",
-                "color_scheme_label": "",
-                "color_schemes": {
-                    "auto_mode_label": "",
-                    "dark_hc_mode_label": "",
-                    "dark_mode_label": "",
-                    "light_hc_mode_label": "",
-                    "light_mode_label": ""
-                },
                 "app_icon_background_help": "",
                 "app_icon_background_label": "",
                 "app_icon_heading": "",
@@ -186,6 +169,12 @@
                 "app_start_page_options": {
                     "home_page": ""
                 },
+                "favicon_heading": "Favicon",
+                "favicon_text": "Ανέβασε μια εικόνα που θα χρησημοποιηθεί σαν εικονίδιο του forum.",
+                "logo_heading": "Λογότυπο",
+                "logo_text": "Ανέβασε μια εικόνα που θα εμφανίζεται στην θέση του τίτλου.",
+                "logo_dark_mode_heading": "",
+                "logo_dark_mode_text": "",
                 "open_as_app_help": "",
                 "open_as_app_label": "",
                 "sections": {
@@ -198,8 +187,19 @@
                         "label": ""
                     }
                 },
+                "show_theme_selector_help": "",
+                "show_theme_selector_label": "",
                 "splash_screen_background_help": "",
-                "splash_screen_background_label": ""
+                "splash_screen_background_label": "",
+                "title": "Εμφάνιση",
+                "color_scheme_label": "",
+                "color_schemes": {
+                    "auto_mode_label": "",
+                    "dark_hc_mode_label": "",
+                    "dark_mode_label": "",
+                    "light_hc_mode_label": "",
+                    "light_mode_label": ""
+                }
             },
             "basics": {
                 "all_discussions_label": "=> core.ref.all_discussions",
@@ -217,34 +217,11 @@
                 "avatar_driver_text": "",
                 "forum_description_heading": "Περιγραφή forum",
                 "forum_description_text": "Γράψε μία ή δύο σύντομες φράσεις για να περιγράψεις την κοινώτητα του forum σου. Το κείμενο αυτό θα εμφανιστεί στην περιγραφή meta και στις μηχανές αναζήτησης.",
+                "forum_short_name_heading": "",
+                "forum_short_name_text": "",
                 "forum_title_heading": "Τίτλος του forum",
                 "home_page_heading": "Αρχική σελίδα",
                 "home_page_text": "Επίλεξε την σελίδα που θα βλέπουν οι χρήστες όταν επισκεφτούν το forum σου.",
-                "show_language_selector_label": "Εμφάνιση του επιλογέα της γλώσσας",
-                "slug_driver_options": {
-                    "discussions": {
-                        "default": "",
-                        "utf8": ""
-                    },
-                    "users": {
-                        "default": "",
-                        "id": "",
-                        "id_with_display_name": ""
-                    }
-                },
-                "slug_driver_heading": "Πρόγραμμα οδήγησης Slug: {model}",
-                "slug_driver_text": "Επίλεξε ένα πρόγραμμα οδήγησης για τα Slugs αυτού του Model.",
-                "title": "Βασικές ρυθμίσεις",
-                "welcome_banner_heading": "Banner καλωσορίσματος",
-                "welcome_banner_text": "Διαμόρφωσε το κείμενο που εμφανίζεται στο Banner στην σελίδα Όλα τα θέματα. Χρησιμοποιήσέ το για να καλωσορίσεις του επισκέπτες του forum σου.",
-                "abandoned_extensions_heading": "",
-                "abandoned_extensions_text": "",
-                "abandoned_extensions_sync_button": "",
-                "abandoned_extensions_sync_success": "",
-                "abandoned_extensions_sync_error": "",
-                "abandoned_extensions_notify_admins_label": "",
-                "forum_short_name_heading": "",
-                "forum_short_name_text": "",
                 "sections": {
                     "extensions": {
                         "description": "",
@@ -271,8 +248,31 @@
                         "label": ""
                     }
                 },
+                "show_language_selector_label": "Εμφάνιση του επιλογέα της γλώσσας",
                 "show_post_source_label": "",
-                "show_post_source_text": ""
+                "show_post_source_text": "",
+                "slug_driver_options": {
+                    "discussions": {
+                        "default": "",
+                        "utf8": ""
+                    },
+                    "users": {
+                        "default": "",
+                        "id": "",
+                        "id_with_display_name": ""
+                    }
+                },
+                "slug_driver_heading": "Πρόγραμμα οδήγησης Slug: {model}",
+                "slug_driver_text": "Επίλεξε ένα πρόγραμμα οδήγησης για τα Slugs αυτού του Model.",
+                "title": "Βασικές ρυθμίσεις",
+                "welcome_banner_heading": "Banner καλωσορίσματος",
+                "welcome_banner_text": "Διαμόρφωσε το κείμενο που εμφανίζεται στο Banner στην σελίδα Όλα τα θέματα. Χρησιμοποιήσέ το για να καλωσορίσεις του επισκέπτες του forum σου.",
+                "abandoned_extensions_heading": "",
+                "abandoned_extensions_text": "",
+                "abandoned_extensions_sync_button": "",
+                "abandoned_extensions_sync_success": "",
+                "abandoned_extensions_sync_error": "",
+                "abandoned_extensions_notify_admins_label": ""
             },
             "create_user": {
                 "email_placeholder": "",
@@ -387,6 +387,11 @@
                 "detail": "Όταν η λειτουργία εντοπισμού σφαλμάτων (<code>debug</code>) είναι ενεργή, το Flarum θα ανακατασκευάζει τα στοιχεία <code>JavaScript</code> και <code>CSS</code> σε κάθε αίτηση και θα μπορούσε επίσης δυνητικά να διαρρεύσει άλλες πληροφορίες, όπως ευαίσθητα στοιχεία βάσης δεδομένων, μεταβλητές περιβάλλοντος κ.λπ.\n\nΣυνιστάται ιδιαίτερα να απενεργοποιήσετε την αποσφαλμάτωση (<code>debug</code>) στο αρχείο <code>config.php</code> στην παραγωγή. Δείτε τα <link>έγγραφα του Flarum</link> για περισσότερες πληροφορίες.\n",
                 "label": "Λειτουργία αποσφαλμάτωσης ενεργή"
             },
+            "streaming-warning": {
+                "check_again_button": "",
+                "detail": "",
+                "label": ""
+            },
             "edit_css": {
                 "customize_text": "Διαμόρφωσε την εμφάνιση του forum σου, προσθέτοντας τον δικό σου LESS/CSS κώδικα που θα προστεθεί στα <a>προκαθορισμένα styles</a> του Flarum.",
                 "submit_button": "=> core.ref.save_changes",
@@ -403,15 +408,15 @@
                 "delete_confirmation": "Είσαι σίγουρος ότι θέλεις να διαγράψεις αυτή την ομάδα; Τα μέλη της ΔΕΝ θα διαγραφούν.",
                 "hide_label": "Απόκρυψη στο forum",
                 "icon_label": "=> core.ref.icon",
+                "icon_image_label": "",
+                "icon_image_animated_webp_text": "",
+                "icon_image_text": "",
                 "icon_text": "=> core.ref.icon_text",
                 "name_label": "Όνομα",
                 "plural_placeholder": "Πληθυντικός (π.χ. Συντονιστές)",
                 "singular_placeholder": "Ενικός (π.χ. Συντονιστής)",
                 "submit_button": "=> core.ref.save_changes",
-                "title": "Δημιουργία ομάδας",
-                "icon_image_label": "",
-                "icon_image_animated_webp_text": "",
-                "icon_image_text": ""
+                "title": "Δημιουργία ομάδας"
             },
             "edit_header": {
                 "customize_text": "=> core.ref.custom_header_text",
@@ -420,6 +425,8 @@
             },
             "email": {
                 "addresses_heading": "Διευθύνσεις",
+                "bounce_handling_heading": "",
+                "bounce_handling_text": "",
                 "description": "Διαμόρφωση του προγράμματος οδήγησης, ρυθμίσεις και διευθύνσεις που θα χρησιμοποιηθούν από το forum για την αποστολή e-mail.",
                 "driver_heading": "Επιλογή προγράμματος οδήγησης",
                 "driver_label": "Πρόγραμμα οδήγησης",
@@ -439,6 +446,8 @@
                 "mail_mailgun_domain_label": "Domain",
                 "mail_mailgun_region_label": "Περιοχή",
                 "mail_mailgun_secret_label": "Secret key",
+                "mail_mailgun_webhook_signing_key_label": "",
+                "mail_mailgun_webhook_signing_key_help": "",
                 "mail_password_label": "=> core.ref.password",
                 "mail_port_label": "Port",
                 "mail_postmark_message_stream_label": "",
@@ -447,21 +456,10 @@
                 "mail_smtp_verify_peer_help": "",
                 "mail_username_label": "=> core.ref.username",
                 "mailgun_heading": "Ρυθμίσεις Mailgun",
+                "mailgun_description": "",
                 "postmark_heading": "",
                 "postmark_description": "",
                 "not_sending_message": "Η αποστολή e-mail δεν λειτουργεί. Αυτό μπορεί να οφείλεται στο επιλεγμένο πρόγραμμα οδήγησης ή σε εσφαλμένες ρυθμίσεις αυτού.",
-                "send_test_mail_button": "Αποστολή",
-                "send_test_mail_heading": "Αποστολή δοκιμαστικού e-mail",
-                "send_test_mail_success": "Η αποστολή δοκιμαστικού e-mail ήταν επιτυχής!",
-                "send_test_mail_text": "Αυτό θα στείλει ένα e-mail με τη χρήση της παραπάνω ρύθμισης στο email σας, {email}.",
-                "smtp_heading": "Ρυθμίσεις SMTP",
-                "smtp_description": "",
-                "title": "=> core.ref.email",
-                "bounce_handling_heading": "",
-                "bounce_handling_text": "",
-                "mail_mailgun_webhook_signing_key_label": "",
-                "mail_mailgun_webhook_signing_key_help": "",
-                "mailgun_description": "",
                 "sections": {
                     "sending": {
                         "description": "",
@@ -472,14 +470,35 @@
                 "register_webhook_success": "",
                 "unregister_webhook_button": "",
                 "unregister_webhook_success": "",
+                "send_test_mail_button": "Αποστολή",
+                "send_test_mail_heading": "Αποστολή δοκιμαστικού e-mail",
+                "send_test_mail_success": "Η αποστολή δοκιμαστικού e-mail ήταν επιτυχής!",
+                "send_test_mail_text": "Αυτό θα στείλει ένα e-mail με τη χρήση της παραπάνω ρύθμισης στο email σας, {email}.",
+                "smtp_heading": "Ρυθμίσεις SMTP",
+                "smtp_description": "",
                 "suppress_bounced_label": "",
                 "suppress_bounced_help": "",
+                "title": "=> core.ref.email",
                 "webhook_password_label": "",
                 "webhook_url_label": "",
                 "webhook_url_help": "",
                 "webhook_url_provision_help": "",
                 "webhook_username_label": "",
                 "webhook_username_help": ""
+            },
+            "email_bounces": {
+                "title": "",
+                "about": "",
+                "refresh": "",
+                "load_error": "",
+                "period_hour": "",
+                "period_week": "",
+                "period_month": "",
+                "period_total": "",
+                "affected": "",
+                "recovered": "",
+                "not_configured": "",
+                "view_affected": ""
             },
             "extension": {
                 "abandoned_no_replacement": "",
@@ -491,6 +510,7 @@
                 "disabled": "Απενεργοποιημένο",
                 "enable_to_see": "Ενεργοποίησε αυτό το πρόσθετο για να μπορείς να δείς και να αλλάξεις τις ρυθμίσιες του.",
                 "enabled": "Ενεργοποιημένο",
+                "general_tab": "",
                 "info_links": {
                     "discuss": "Συζήτησε",
                     "documentation": "Documentation",
@@ -501,6 +521,7 @@
                 },
                 "no_permissions": "Αυτό το πρόθετο δεν έχει τα απαραίτητα δικαιώματα.",
                 "no_settings": "Αυτό το πρόθετο δεν έχει ρυθμίσεις.",
+                "no_settings_or_permissions": "",
                 "open_modal": "Άνοιγμα ρυθμίσεων",
                 "permissions_title": "Δικαιώματα",
                 "purge_button": "Εκκαθάριση",
@@ -519,8 +540,6 @@
                     "title_extension": ""
                 },
                 "safe_mode_warning": "",
-                "general_tab": "",
-                "no_settings_or_permissions": "",
                 "unsaved_changes": ""
             },
             "header": {
@@ -591,6 +610,7 @@
                 "participate_heading": "Συμμετοχή",
                 "post_without_throttle_label": "Απάντηση πολλές φορές χωρίς αναμονή",
                 "read_heading": "Ανάγνωση",
+                "remove_scope_button": "",
                 "remove_scope_label": "",
                 "remove_scope_confirmation": "",
                 "rename_discussions_label": "Μετονομασία συζητήσεων",
@@ -602,8 +622,7 @@
                 "view_forum_label": "Προβολή forum (συζητήσεις και χρήστες)",
                 "view_hidden_groups_label": "Εμφάνιση εμβλημάτων κρυφών ομάδων",
                 "view_last_seen_at_label": "Πάντα να εμφανίζεται πότε ήταν ο χρήστης ενεργός τελευταία φορά",
-                "view_post_ips_label": "Εμφάνιση την IP διεύθυνση της δημοσίευσης",
-                "remove_scope_button": ""
+                "view_post_ips_label": "Εμφάνιση την IP διεύθυνση της δημοσίευσης"
             },
             "permissions_controls": {
                 "allow_indefinitely_button": "Επ 'αόριστον",
@@ -628,13 +647,14 @@
             },
             "upload_image": {
                 "remove_button": "=> core.ref.remove",
-                "upload_button": "Επίλεξε μια εικόνα...",
                 "set_by_extension_text": "",
-                "set_in_code_text": ""
+                "set_in_code_text": "",
+                "upload_button": "Επίλεξε μια εικόνα..."
             },
             "users": {
                 "create_user_button": "",
                 "description": "Μια σελιδοποιημένη λίστα όλων των χρηστών στο forum σας.",
+                "filters_label": "",
                 "grid": {
                     "columns": {
                         "display_name": {
@@ -644,6 +664,10 @@
                             "title": "=> core.ref.email",
                             "visibility_hide": "Απόκρυψη διεύθυνσης email",
                             "visibility_show": "Εμφάνιση διεύθυνσης email"
+                        },
+                        "email_bounced": {
+                            "title": "",
+                            "bounced": ""
                         },
                         "group_badges": {
                             "no_badges": "Κανένα",
@@ -665,37 +689,13 @@
                         "username": {
                             "profile_link_tooltip": "Επισκεφθείτε το προφίλ του {username}",
                             "title": "=> core.ref.username"
-                        },
-                        "email_bounced": {
-                            "title": "",
-                            "bounced": ""
                         }
                     },
                     "invalid_column_content": "Μη έγκυρο"
                 },
                 "search_placeholder": "",
                 "title": "=> core.ref.users",
-                "total_users": "Σύνολο χρηστών: {count}",
-                "filters_label": ""
-            },
-            "streaming-warning": {
-                "check_again_button": "",
-                "detail": "",
-                "label": ""
-            },
-            "email_bounces": {
-                "title": "",
-                "about": "",
-                "refresh": "",
-                "load_error": "",
-                "period_hour": "",
-                "period_week": "",
-                "period_month": "",
-                "period_total": "",
-                "affected": "",
-                "recovered": "",
-                "not_configured": "",
-                "view_affected": ""
+                "total_users": "Σύνολο χρηστών: {count}"
             }
         },
         "forum": {
@@ -714,12 +714,12 @@
             },
             "composer": {
                 "close_tooltip": "Κλείσιμο",
+                "discard_button": "",
                 "exit_full_screen_tooltip": "Έξοδος από την Πλήρης Οθόνη",
                 "full_screen_tooltip": "Πλήρης Οθόνη",
+                "keep_writing_button": "",
                 "minimize_tooltip": "Ελαχιστοποίηση",
                 "preview_tooltip": "Προεπισκόπηση",
-                "discard_button": "",
-                "keep_writing_button": "",
                 "restore_tooltip": ""
             },
             "composer_discussion": {
@@ -790,16 +790,16 @@
             "index": {
                 "all_discussions_link": "=> core.ref.all_discussions",
                 "cannot_start_discussion_button": "Δεν μπορείτε να ξεκινήσετε μια συζήτηση",
+                "mark_all_as_read_button": "",
                 "mark_all_as_read_confirmation": "Είστε βέβαιοι ότι θέλετε να επισημάνετε όλες τις συζητήσεις ως αναγνωσμένες;",
                 "mark_all_as_read_tooltip": "=> core.ref.mark_all_as_read",
+                "mark_filtered_as_read_button": "",
+                "mark_filtered_as_read_confirmation": "",
                 "meta_title_text": "=> core.ref.all_discussions",
                 "refresh_tooltip": "",
                 "start_discussion_button": "=> core.ref.start_a_discussion",
                 "skip_to_main_content": "",
-                "toggle_sidenav_dropdown_accessible_label": "Εναλλαγή πτυσσόμενου μενού πλοήγησης",
-                "mark_all_as_read_button": "",
-                "mark_filtered_as_read_button": "",
-                "mark_filtered_as_read_confirmation": ""
+                "toggle_sidenav_dropdown_accessible_label": "Εναλλαγή πτυσσόμενου μενού πλοήγησης"
             },
             "index_sort": {
                 "az_button": "",
@@ -823,6 +823,7 @@
                 "username_or_email_placeholder": ""
             },
             "notifications": {
+                "delete_all_button": "",
                 "delete_all_confirm": "",
                 "delete_all_tooltip": "Διαγραφή όλων των ειδοποιήσεων",
                 "discussion_renamed_text": "{username} άλλαξε αυτόν τον τίτλο",
@@ -831,8 +832,7 @@
                 "mark_as_read_tooltip": "Επισήμανση ως αναγνωσμένο",
                 "title": "=> core.ref.notifications",
                 "toggle_dropdown_accessible_label": "Προβολή ειδοποιήσεων",
-                "tooltip": "=> core.ref.notifications",
-                "delete_all_button": ""
+                "tooltip": "=> core.ref.notifications"
             },
             "post": {
                 "edited_text": "Επεξεργάστηκε",
@@ -977,6 +977,10 @@
                 "edit_button": "=> core.ref.edit",
                 "toggle_dropdown_accessible_label": ""
             },
+            "user_email_bounced": {
+                "alert_message": "",
+                "update_button": ""
+            },
             "user_email_confirmation": {
                 "alert_message": "=> core.ref.confirmation_email_sent",
                 "resend_button": "Αποστολή ξανά του e-mail επιβεβαίωσης",
@@ -984,10 +988,6 @@
             },
             "welcome_hero": {
                 "hide": ""
-            },
-            "user_email_bounced": {
-                "alert_message": "",
-                "update_button": ""
             }
         },
         "lib": {
@@ -1003,6 +1003,10 @@
             "badge": {
                 "hidden_tooltip": "Κρυφό"
             },
+            "confirm_modal": {
+                "cancel_button": "",
+                "confirm_button": ""
+            },
             "dropdown": {
                 "toggle_dropdown_accessible_label": ""
             },
@@ -1010,6 +1014,7 @@
                 "label": ""
             },
             "edit_user": {
+                "clear_email_bounce_label": "",
                 "activate_button": "Ενεργοποίηση χρήστη",
                 "email_heading": "=> core.ref.email",
                 "email_label": "=> core.ref.email",
@@ -1021,8 +1026,7 @@
                 "title": "Επεξεργασία χρήστη",
                 "username_heading": "=> core.ref.username",
                 "username_label": "=> core.ref.username",
-                "nothing_available": "",
-                "clear_email_bounce_label": ""
+                "nothing_available": ""
             },
             "error": {
                 "circular_dependencies_message": "",
@@ -1074,6 +1078,9 @@
                     }
                 },
                 "users": {
+                    "bounced": {
+                        "key": ""
+                    },
                     "email": {
                         "key": "",
                         "hint": ""
@@ -1081,14 +1088,42 @@
                     "group": {
                         "key": "",
                         "hint": ""
-                    },
-                    "bounced": {
-                        "key": ""
                     }
                 }
             },
             "group_selector": {
                 "placeholder": ""
+            },
+            "icon_image_input": {
+                "remove_button": "",
+                "replace_button": "",
+                "upload_button": ""
+            },
+            "icon_picker": {
+                "count_text": "",
+                "families": {
+                    "brands": "",
+                    "classic": "",
+                    "duotone": "",
+                    "sharp": "",
+                    "sharp_duotone": ""
+                },
+                "family_label": "",
+                "forced_style_text": "",
+                "label": "",
+                "more_text": "",
+                "no_results_text": "",
+                "open_button": "",
+                "remove_button": "",
+                "search_placeholder": "",
+                "unreadable_text": "",
+                "use_button": "",
+                "weights": {
+                    "light": "",
+                    "regular": "",
+                    "solid": "",
+                    "thin": ""
+                }
             },
             "input": {
                 "clear_button": ""
@@ -1186,41 +1221,6 @@
                 "humanTimeLong": "",
                 "scrubber": "",
                 "userListJoinDate": ""
-            },
-            "confirm_modal": {
-                "cancel_button": "",
-                "confirm_button": ""
-            },
-            "icon_image_input": {
-                "remove_button": "",
-                "replace_button": "",
-                "upload_button": ""
-            },
-            "icon_picker": {
-                "count_text": "",
-                "families": {
-                    "brands": "",
-                    "classic": "",
-                    "duotone": "",
-                    "sharp": "",
-                    "sharp_duotone": ""
-                },
-                "family_label": "",
-                "forced_style_text": "",
-                "label": "",
-                "more_text": "",
-                "no_results_text": "",
-                "open_button": "",
-                "remove_button": "",
-                "search_placeholder": "",
-                "unreadable_text": "",
-                "use_button": "",
-                "weights": {
-                    "light": "",
-                    "regular": "",
-                    "solid": "",
-                    "thin": ""
-                }
             }
         },
         "views": {
@@ -1263,9 +1263,6 @@
                 "method_not_allowed": "",
                 "not_authenticated": "Δεν έχετε πρόσβαση σε αυτή την σελίδα. Παρακαλώ συνδεθείτε και ξαναδοκιμάστε.",
                 "not_found": "Δεν ήταν δυνατή η εύρεση της σελίδας που ζητήσατε.",
-                "not_found_return_link": "Επιστροφή στο {forum}",
-                "permission_denied": "Δεν έχετε πρόσβαση σε αυτή την σελίδα.",
-                "unknown": "Παρουσιάστηκε σφάλμα κατά την προσπάθεια φόρτωσης αυτής της σελίδας.",
                 "not_found_actions_label": "",
                 "not_found_description": "",
                 "not_found_discussions_link": "",
@@ -1273,7 +1270,10 @@
                 "not_found_search_button": "",
                 "not_found_search_label": "",
                 "not_found_search_placeholder": "",
-                "not_found_title": ""
+                "not_found_title": "",
+                "not_found_return_link": "Επιστροφή στο {forum}",
+                "permission_denied": "Δεν έχετε πρόσβαση σε αυτή την σελίδα.",
+                "unknown": "Παρουσιάστηκε σφάλμα κατά την προσπάθεια φόρτωσης αυτής της σελίδας."
             },
             "index": {
                 "all_discussions_heading": "=> core.ref.all_discussions",
@@ -1297,6 +1297,10 @@
                 "title": "",
                 "too_many_attempts_message": ""
             },
+            "offline": {
+                "text": "",
+                "title": ""
+            },
             "reset_password": {
                 "confirm_password_label": "Επιβεβαίωση του κωδικού πρόσβασης",
                 "new_password_label": "Νέος κωδικός πρόσβασης",
@@ -1312,24 +1316,20 @@
                 "success_message": "",
                 "invalid_message": ""
             },
-            "offline": {
-                "text": "",
-                "title": ""
-            },
             "unsubscribe_email_error": {
                 "title": ""
             }
         },
         "api": {
+            "app_icon_too_small_message": "",
+            "image_set_by_code_message": "",
+            "image_set_by_theme_message": "",
             "invalid_username_message": "",
             "invalid_filter_type": {
                 "must_be_numeric_message": "",
                 "must_not_be_array_message": "",
                 "must_not_be_multidimensional_array_message": ""
-            },
-            "app_icon_too_small_message": "",
-            "image_set_by_code_message": "",
-            "image_set_by_theme_message": ""
+            }
         },
         "email": {
             "greeting": "",
@@ -1344,12 +1344,12 @@
                 "footer": {
                     "main_text": "",
                     "main_text_plain": "",
+                    "main_text_generic": "",
+                    "main_text_generic_plain": "",
                     "unsubscribe_text": "",
                     "unsubscribe_text_plain": "",
                     "settings_text": "",
-                    "settings_text_plain": "",
-                    "main_text_generic": "",
-                    "main_text_generic_plain": ""
+                    "settings_text_plain": ""
                 }
             },
             "activate_account": {
@@ -1400,6 +1400,9 @@
             "generic_confirmation_message": "",
             "icon": "Εικονίδιο",
             "icon_text": "Εισάγετε το όνομα οποιασδήποτε κλάσης εικονιδίου <a>FontAwesome</a>, <em>εισάγοντας</em> επίσης <code>fas fa-</code> μπροστά. Π.χ. <code>fas fa-envelope</code>",
+            "icon_image": "",
+            "icon_image_text": "",
+            "icon_image_animated_webp_text": "",
             "invalid_login_message": "",
             "light_hc_mode_label": "",
             "light_mode_label": "",
@@ -1443,10 +1446,7 @@
             "users": "Χρήστες",
             "view": "Προβολή",
             "write_a_reply": "Γράψτε μία απάντηση...",
-            "you": "Εσείς",
-            "icon_image": "",
-            "icon_image_text": "",
-            "icon_image_animated_webp_text": ""
+            "you": "Εσείς"
         },
         "group": {
             "admin": "Διαχειριστής",

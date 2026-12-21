@@ -2,6 +2,10 @@
     "flarum-realtime": {
         "forum": {
             "discussion-removed": "Ta dyskusja została usunięta.",
+            "session-ended": {
+                "log-in": "=> core.ref.log_in",
+                "message": "Twoja sesja zakończyła się, więc ta strona nie jest już aktualizowana. Zaloguj się ponownie, aby kontynuować."
+            },
             "push": {
                 "discussion-list-new-activity": "{count, plural, one {Pokaż # zaktualizowaną dyskusję} few {Pokaż # zaktualizowane dyskusje} many {Pokaż # zaktualizowanych dyskusji} other {Pokaż # zaktualizowanej dyskusji}}",
                 "discussion-list-new-activity-with-auto-release": "{count, plural, one {# dyskusja ma} few {# dyskusje mają} many {# dyskusji ma} other {# dyskusji ma}} nową aktywność. Zmiany pojawią się za {releaseTimeout, plural, one {# sekundę} few {# sekundy} many {# sekund} other {# sekundy}}. Kliknij, by zobaczyć je teraz."
@@ -25,30 +29,12 @@
                         "label": "Pokazuj, kto pisze"
                     }
                 }
-            },
-            "session-ended": {
-                "log-in": "=> core.ref.log_in",
-                "message": "Twoja sesja zakończyła się, więc ta strona nie jest już aktualizowana. Zaloguj się ponownie, aby kontynuować."
             }
         },
         "admin": {
             "permission": {
                 "view-all-typing": "Wyświetlanie, kto pisze na całym forum",
                 "view-who-types": "Wyświetlanie, kto pisze"
-            },
-            "settings": {
-                "release-discussion-updates": "Aktualizacje listy dyskusji",
-                "release-discussion-updates-help": "Gdy ta opcja jest włączona, nowe dyskusje będą pojawiać się na liście <code>DiscussionList</code> zgodnie z poniższym interwałem.",
-                "release-discussion-updates-interval": "Interwał automatycznego odświeżania aktywności w dyskusjach",
-                "release-discussion-updates-interval-help": "Czas w sekundach. Wartość 0 oznacza brak automatycznego odświeżania.",
-                "notification-toast-dismiss-after": "Czas wyświetlania wyskakujących powiadomień",
-                "notification-toast-dismiss-after-help": "Jak długo (w sekundach) wyskakujące powiadomienie pozostaje na ekranie, zanim automatycznie zniknie. Ustaw wartość 0, aby wyłączyć takie powiadomienia.",
-                "typing-indicator": "Wskaźnik pisania",
-                "typing-indicator-help": "Gdy ta opcja jest włączona, użytkownicy z odpowiednimi uprawnieniami będą widzieć liczbę osób aktualnie piszących w dyskusji. Gdy jest wyłączona, aktywność pisania jest całkowicie usuwana – zarówno z interfejsu, jak i z komunikacji websocket.",
-                "index-typing-indicator": "Wskaźniki pisania na liście dyskusji",
-                "index-typing-indicator-help": "Po włączeniu na liście dyskusji pojawi się kropka przy każdej publicznej dyskusji, w której ktoś aktualnie pisze. Nazwy użytkowników nie będą wyświetlane.",
-                "index-typing-indicator-restricted": "Wskaźniki pisania w tagach z ograniczonym dostępem",
-                "index-typing-indicator-restricted-help": "Pokazuj wskaźniki pisania również przy dyskusjach w tagach z ograniczonym dostępem, ale tylko użytkownikom, którzy mają dostęp do tych tagów. Wymaga rozszerzenia Tags. Domyślnie wyłączone."
             },
             "sections": {
                 "discussion-list": {
@@ -63,6 +49,20 @@
                     "description": "Pokazuj użytkownikom, że ktoś inny pisze odpowiedź.",
                     "label": "Wskaźniki pisania"
                 }
+            },
+            "settings": {
+                "release-discussion-updates": "Aktualizacje listy dyskusji",
+                "release-discussion-updates-help": "Gdy ta opcja jest włączona, nowe dyskusje będą pojawiać się na liście <code>DiscussionList</code> zgodnie z poniższym interwałem.",
+                "release-discussion-updates-interval": "Interwał automatycznego odświeżania aktywności w dyskusjach",
+                "release-discussion-updates-interval-help": "Czas w sekundach. Wartość 0 oznacza brak automatycznego odświeżania.",
+                "notification-toast-dismiss-after": "Czas wyświetlania wyskakujących powiadomień",
+                "notification-toast-dismiss-after-help": "Jak długo (w sekundach) wyskakujące powiadomienie pozostaje na ekranie, zanim automatycznie zniknie. Ustaw wartość 0, aby wyłączyć takie powiadomienia.",
+                "typing-indicator": "Wskaźnik pisania",
+                "typing-indicator-help": "Gdy ta opcja jest włączona, użytkownicy z odpowiednimi uprawnieniami będą widzieć liczbę osób aktualnie piszących w dyskusji. Gdy jest wyłączona, aktywność pisania jest całkowicie usuwana – zarówno z interfejsu, jak i z komunikacji websocket.",
+                "index-typing-indicator": "Wskaźniki pisania na liście dyskusji",
+                "index-typing-indicator-help": "Po włączeniu na liście dyskusji pojawi się kropka przy każdej publicznej dyskusji, w której ktoś aktualnie pisze. Nazwy użytkowników nie będą wyświetlane.",
+                "index-typing-indicator-restricted": "Wskaźniki pisania w tagach z ograniczonym dostępem",
+                "index-typing-indicator-restricted-help": "Pokazuj wskaźniki pisania również przy dyskusjach w tagach z ograniczonym dostępem, ale tylko użytkownikom, którzy mają dostęp do tych tagów. Wymaga rozszerzenia Tags. Domyślnie wyłączone."
             }
         }
     }

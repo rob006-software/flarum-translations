@@ -4,15 +4,15 @@
             "permissions": {
                 "mention_groups_label": "Mainitse ryhmiä"
             },
-            "settings": {
-                "allow_username_format_label": "Salli käyttäjätunnuksen maininta muoto (@tunnus)",
-                "allow_username_format_text": "Tämän hetkinen muoto käyttäjän maininnalle on @\"Display Name\"#ID.\nTämä asetus sallii vanhan muodon käyttämisen @tunnus , se kuitenkin muunnetaan uuteen muotoon tallennettaessa.\n"
-            },
             "sections": {
                 "format": {
                     "description": "",
                     "label": ""
                 }
+            },
+            "settings": {
+                "allow_username_format_label": "Salli käyttäjätunnuksen maininta muoto (@tunnus)",
+                "allow_username_format_text": "Tämän hetkinen muoto käyttäjän maininnalle on @\"Display Name\"#ID.\nTämä asetus sallii vanhan muodon käyttämisen @tunnus , se kuitenkin muunnetaan uuteen muotoon tallennettaessa.\n"
             }
         },
         "forum": {
@@ -32,13 +32,13 @@
             },
             "post": {
                 "mentioned_by_more_text": "{count} lisää vastausta.",
+                "mentioned_by_self_only_text": "",
                 "mentioned_by_self_text": "{users} vastasit tähän.",
                 "mentioned_by_text": "{users} vastasi tähän.",
                 "others_text": "=> core.ref.some_others",
                 "quote_button": "Lainaa",
                 "reply_link": "=> core.ref.reply",
-                "you_text": "=> core.ref.you",
-                "mentioned_by_self_only_text": ""
+                "you_text": "=> core.ref.you"
             },
             "settings": {
                 "notify_post_mentioned_label": "Joku vastaa johonkin viestiini",

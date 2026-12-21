@@ -2,9 +2,11 @@
     "fof-username-request": {
         "admin": {
             "permissions": {
+                "clear_history": "",
                 "moderate_requests": "Menyetujui permohonan perubahan username/nickname",
                 "request_nickname": "Meminta perubahan nickname (nama panggilan)",
-                "request_username": "Meminta perubahan username"
+                "request_username": "Meminta perubahan username",
+                "view_history": ""
             }
         },
         "forum": {
@@ -36,7 +38,8 @@
                     "delete_button": "Hapus Pengajuan",
                     "confirmation_message": "Permohonan perubahan nickname Anda telah diajukan dan sedang menunggu persetujuan.",
                     "dismiss_button": "=> core.ref.okay",
-                    "deleted": "Permohonan perubahan nickname telah dihapus."
+                    "deleted": "Permohonan perubahan nickname telah dihapus.",
+                    "unchanged_message": ""
                 }
             },
             "username_modals": {
@@ -67,7 +70,8 @@
                     "delete_button": "Hapus Permohonan",
                     "confirmation_message": "Permohonan perubahan username Anda telah diajukan dan sedang menunggu persetujuan.",
                     "dismiss_button": "=> core.ref.okay",
-                    "deleted": "Permohonan username dihapus."
+                    "deleted": "Permohonan username dihapus.",
+                    "unchanged_message": ""
                 }
             },
             "pending_requests": {
@@ -85,7 +89,9 @@
                 "username_request_button": "Ganti Username"
             },
             "user": {
-                "name_history_link": "History"
+                "name_history_link": "History",
+                "clear_history_button": "",
+                "clear_history_confirmation": ""
             }
         },
         "ref": {
@@ -117,6 +123,7 @@
                     "nickname_request_rejected": "",
                     "username_requested": "",
                     "username_request_approved": "",
+                    "username_history_cleared": "",
                     "username_request_rejected": ""
                 }
             }

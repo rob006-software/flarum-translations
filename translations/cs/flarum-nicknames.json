@@ -9,16 +9,6 @@
             "permissions": {
                 "edit_own_nickname_label": "Upravit svou přezdívku"
             },
-            "settings": {
-                "max_label": "Maximální délka přezdívky",
-                "min_label": "Minimální délka přezdívky",
-                "random_username_label": "Náhodný výběr uživatelských jmen",
-                "random_username_help": "Tím se při registraci skryje vstup `username` a místo něj se použije náhodné číslo. Pole `nickname` bude také povinné. Toto se projeví pouze v případě, že je povoleno \"Povolit nastavení přezdívky při registraci\".",
-                "regex_label": "Regulární výraz pro validaci",
-                "set_on_registration_label": "Povolit nastavení přezdívky při registraci",
-                "unique_label": "Vyžadovat jedinečné přezdívky"
-            },
-            "wrong_driver": "Aby toto rozšíření fungovalo, musíte na stránce <a><strong>Základní nastavení</strong></a> jako ovladač pro zobrazování uživatelských jmen vybrat \"nickname\".",
             "sections": {
                 "registration": {
                     "description": "",
@@ -28,7 +18,17 @@
                     "description": "",
                     "label": ""
                 }
-            }
+            },
+            "settings": {
+                "max_label": "Maximální délka přezdívky",
+                "min_label": "Minimální délka přezdívky",
+                "random_username_label": "Náhodný výběr uživatelských jmen",
+                "random_username_help": "Tím se při registraci skryje vstup `username` a místo něj se použije náhodné číslo. Pole `nickname` bude také povinné. Toto se projeví pouze v případě, že je povoleno \"Povolit nastavení přezdívky při registraci\".",
+                "regex_label": "Regulární výraz pro validaci",
+                "set_on_registration_label": "Povolit nastavení přezdívky při registraci",
+                "unique_label": "Vyžadovat jedinečné přezdívky"
+            },
+            "wrong_driver": "Aby toto rozšíření fungovalo, musíte na stránce <a><strong>Základní nastavení</strong></a> jako ovladač pro zobrazování uživatelských jmen vybrat \"nickname\"."
         },
         "api": {
             "invalid_nickname_message": "Tato přezdívka je neplatná. Další informace o pravidlech pro přezdívky získáte od správce fóra."

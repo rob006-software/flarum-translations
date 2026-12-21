@@ -42,6 +42,20 @@
                 "process_export_for_others": "Yêu cầu và nhận bản xuất dữ liệu cho người dùng khác",
                 "see_anonymized_user_badges": "Xem huy hiệu người dùng ẩn danh"
             },
+            "sections": {
+                "anonymization": {
+                    "description": "",
+                    "label": ""
+                },
+                "erasure": {
+                    "description": "",
+                    "label": ""
+                },
+                "overview": {
+                    "description": "",
+                    "label": ""
+                }
+            },
             "settings": {
                 "allow_anonymization": "Cho phép ẩn danh cho các yêu cầu xóa",
                 "allow_anonymization_help": "Tùy chọn mặc định và được khuyến nghị cho hầu hết các cộng đồng. Ở chế độ này, bài viết/bình luận sẽ được giữ lại ở mức tối đa mà GDPR cho phép, nhưng mọi thông tin nhận dạng người dùng đều bị xóa.",
@@ -69,20 +83,6 @@
                         }
                     }
                 }
-            },
-            "sections": {
-                "anonymization": {
-                    "description": "",
-                    "label": ""
-                },
-                "erasure": {
-                    "description": "",
-                    "label": ""
-                },
-                "overview": {
-                    "description": "",
-                    "label": ""
-                }
             }
         },
         "lib": {
@@ -93,6 +93,11 @@
                 },
                 "discussions": {
                     "export_description": "Xuất tất cả cuộc thảo luận mà người dùng đã bắt đầu. Dữ liệu giới hạn ở tiêu đề và ngày tạo."
+                },
+                "emailbounceevents": {
+                    "anonymize_description": "",
+                    "delete_description": "",
+                    "export_description": ""
                 },
                 "forum": {
                     "export_description": "Xuất tiêu đề diễn đàn, url, tên người dùng, email và ngày hiện tại."
@@ -112,11 +117,6 @@
                     "anonymize_description": "Đặt tất cả các cột trên bảng người dùng thành null. Các cột không thể null được đặt thành giá trị mặc định hoặc giá trị đặc biệt. Mật khẩu được thay đổi, tùy chọn được đặt thành mặc định và tất cả các nhóm được xóa.",
                     "delete_description": "Xóa người dùng khỏi cơ sở dữ liệu.",
                     "export_description": "Xuất dữ liệu từ bảng người dùng. Tất cả các cột ngoại trừ id, mật khẩu."
-                },
-                "emailbounceevents": {
-                    "anonymize_description": "",
-                    "delete_description": "",
-                    "export_description": ""
                 }
             },
             "request_data": {
@@ -157,8 +157,8 @@
                 "title": "Xóa tài khoản của {username}",
                 "text": "Bạn có chắc chắn muốn xóa tài khoản của {username}?\n\nHành động này không thể hoàn tác.\n",
                 "modal_delete_button": "Xóa bằng hành động mặc định",
-                "delete_button": "Xóa bỏ",
-                "no_method_enabled": ""
+                "no_method_enabled": "",
+                "delete_button": "Xóa bỏ"
             },
             "erasure_requests": {
                 "empty_text": "Không có yêu cầu xóa tài khoản đang chờ xử lý",

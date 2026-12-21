@@ -15,6 +15,7 @@
             "flag_post": {
                 "confirmation_message": "Obrigado por sinalizar este post. Nossos moderadores vão analisar.",
                 "dismiss_button": "=> core.ref.okay",
+                "reason_details_label": "",
                 "reason_details_placeholder": "Detalhes adicionais (opcional)",
                 "reason_inappropriate_label": "Inapropriado",
                 "reason_inappropriate_text": "Este post é ofensivo, abusivo ou viola as <a>regras da comunidade</a>.",
@@ -26,8 +27,7 @@
                 "reason_spam_label": "Spam",
                 "reason_spam_text": "Este post é uma propaganda.",
                 "submit_button": "=> flarum-flags.ref.flag_post",
-                "title": "=> flarum-flags.ref.flag_post",
-                "reason_details_label": ""
+                "title": "=> flarum-flags.ref.flag_post"
             },
             "flagged_posts": {
                 "empty_text": "Sem Sinalizações",

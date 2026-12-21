@@ -15,6 +15,7 @@
             "flag_post": {
                 "confirmation_message": "報告ありがとうございます。モデレーターが確認します。",
                 "dismiss_button": "=> core.ref.okay",
+                "reason_details_label": "",
                 "reason_details_placeholder": "詳細情報 (任意)",
                 "reason_inappropriate_label": "不適切な内容",
                 "reason_inappropriate_text": "この投稿は悪意のある表現や暴力的表現、あるいは<a>コミュニティガイドライン</a>に違反した内容を含んでいます。",
@@ -26,8 +27,7 @@
                 "reason_spam_label": "スパム",
                 "reason_spam_text": "この投稿は宣伝目的に該当する内容を含んでいます。",
                 "submit_button": "=> flarum-flags.ref.flag_post",
-                "title": "=> flarum-flags.ref.flag_post",
-                "reason_details_label": ""
+                "title": "=> flarum-flags.ref.flag_post"
             },
             "flagged_posts": {
                 "empty_text": "報告された投稿はありません",

@@ -101,7 +101,6 @@
                     "min_length_label": "",
                     "min_length_help": ""
                 },
-                "title": "Geavanceerd",
                 "sessions": {
                     "section_label": "",
                     "lifetime_label": "",
@@ -135,7 +134,8 @@
                         "label": "",
                         "help": ""
                     }
-                }
+                },
+                "title": "Geavanceerd"
             },
             "appearance": {
                 "allow_user_color_scheme_label": "Gebruikers toestaan hun eigen kleurenschema te kiezen",
@@ -158,23 +158,6 @@
                 "email_logo_heading": "",
                 "email_logo_text": "",
                 "enter_hex_message": "Kies a.u.b. een hexadecimale kleurcode.",
-                "favicon_heading": "Favicon",
-                "favicon_text": "Upload een afbeelding om weergegeven te worden als snelkoppeling.",
-                "logo_heading": "Logo",
-                "logo_text": "Upload een afbeelding om weergegeven te worden i.p.v. de forum titel.",
-                "logo_dark_mode_heading": "Logo donkere modus",
-                "logo_dark_mode_text": "Upload een alternatief logo om te tonen wanneer de donkere modus is ingeschakeld.",
-                "show_theme_selector_help": "",
-                "show_theme_selector_label": "",
-                "title": "Vormgeving",
-                "color_scheme_label": "Kleurenschema (standaard)",
-                "color_schemes": {
-                    "auto_mode_label": "Systeemvoorkeur of geconfigureerde voorkeur van gebruiker",
-                    "dark_hc_mode_label": "=> core.ref.dark_hc_mode_label",
-                    "dark_mode_label": "=> core.ref.dark_mode_label",
-                    "light_hc_mode_label": "=> core.ref.light_hc_mode_label",
-                    "light_mode_label": "=> core.ref.light_mode_label"
-                },
                 "app_icon_background_help": "",
                 "app_icon_background_label": "",
                 "app_icon_heading": "",
@@ -186,6 +169,12 @@
                 "app_start_page_options": {
                     "home_page": ""
                 },
+                "favicon_heading": "Favicon",
+                "favicon_text": "Upload een afbeelding om weergegeven te worden als snelkoppeling.",
+                "logo_heading": "Logo",
+                "logo_text": "Upload een afbeelding om weergegeven te worden i.p.v. de forum titel.",
+                "logo_dark_mode_heading": "Logo donkere modus",
+                "logo_dark_mode_text": "Upload een alternatief logo om te tonen wanneer de donkere modus is ingeschakeld.",
                 "open_as_app_help": "",
                 "open_as_app_label": "",
                 "sections": {
@@ -198,8 +187,19 @@
                         "label": ""
                     }
                 },
+                "show_theme_selector_help": "",
+                "show_theme_selector_label": "",
                 "splash_screen_background_help": "",
-                "splash_screen_background_label": ""
+                "splash_screen_background_label": "",
+                "title": "Vormgeving",
+                "color_scheme_label": "Kleurenschema (standaard)",
+                "color_schemes": {
+                    "auto_mode_label": "Systeemvoorkeur of geconfigureerde voorkeur van gebruiker",
+                    "dark_hc_mode_label": "=> core.ref.dark_hc_mode_label",
+                    "dark_mode_label": "=> core.ref.dark_mode_label",
+                    "light_hc_mode_label": "=> core.ref.light_hc_mode_label",
+                    "light_mode_label": "=> core.ref.light_mode_label"
+                }
             },
             "basics": {
                 "all_discussions_label": "=> core.ref.all_discussions",
@@ -217,34 +217,11 @@
                 "avatar_driver_text": "Selecteer een driver voor gebruikersavatars wanneer er geen door de gebruiker geüploade avatar beschikbaar is. Standaard wordt er geen avatar weergegeven.",
                 "forum_description_heading": "Forum beschrijving",
                 "forum_description_text": "Schrijf een zin of twee die je forum omschrijft. Deze zal staan in de meta tag en verschijnen in zoekmachines.",
+                "forum_short_name_heading": "",
+                "forum_short_name_text": "",
                 "forum_title_heading": "Forum titel",
                 "home_page_heading": "Homepage",
                 "home_page_text": "Kies de pagina die gebruikers voor het eerst te zien krijgen wanneer ze je forum bezoeken. Als je zelf een waarde typt, gebruik dan het path relatief aan de forum root.",
-                "show_language_selector_label": "Toon taalkiezer",
-                "slug_driver_options": {
-                    "discussions": {
-                        "default": "ID met slug",
-                        "utf8": "ID met UTF-8-slug"
-                    },
-                    "users": {
-                        "default": "Gebruikersnaam",
-                        "id": "ID",
-                        "id_with_display_name": "ID met weergavenaam"
-                    }
-                },
-                "slug_driver_heading": "Slug Driver: {model}",
-                "slug_driver_text": "Selecteer een driver dat moet worden gebruikt om dit model te sluggen.",
-                "title": "Basis",
-                "welcome_banner_heading": "Welkom banner",
-                "welcome_banner_text": "Configureer de tekst die wordt weergegeven in de banner op de 'Alle discussies' pagina. Gebruik dit om je gasten welkom te heten.",
-                "abandoned_extensions_heading": "Opgegeven extensies",
-                "abandoned_extensions_text": "Flarum houdt een <a>communitylijst bij van extensies die niet meer worden onderhouden</a>. Wanneer een geïnstalleerde extensie op deze lijst verschijnt, wordt deze gemarkeerd in het beheerderspaneel.",
-                "abandoned_extensions_sync_button": "Nu controleren",
-                "abandoned_extensions_sync_success": "Lijst met niet actieve extensies bijgewerkt. {count} overeenkomende geïnstalleerde extensie(s) gevonden.",
-                "abandoned_extensions_sync_error": "Het ophalen van de lijst met niet meer gebruikte extensies is mislukt. Probeer het later opnieuw.",
-                "abandoned_extensions_notify_admins_label": "Stuur een e-mail naar de beheerders wanneer tijdens de wekelijkse controle een nieuwe, niet actieve extensie wordt gedetecteerd",
-                "forum_short_name_heading": "",
-                "forum_short_name_text": "",
                 "sections": {
                     "extensions": {
                         "description": "",
@@ -271,8 +248,31 @@
                         "label": ""
                     }
                 },
+                "show_language_selector_label": "Toon taalkiezer",
                 "show_post_source_label": "",
-                "show_post_source_text": ""
+                "show_post_source_text": "",
+                "slug_driver_options": {
+                    "discussions": {
+                        "default": "ID met slug",
+                        "utf8": "ID met UTF-8-slug"
+                    },
+                    "users": {
+                        "default": "Gebruikersnaam",
+                        "id": "ID",
+                        "id_with_display_name": "ID met weergavenaam"
+                    }
+                },
+                "slug_driver_heading": "Slug Driver: {model}",
+                "slug_driver_text": "Selecteer een driver dat moet worden gebruikt om dit model te sluggen.",
+                "title": "Basis",
+                "welcome_banner_heading": "Welkom banner",
+                "welcome_banner_text": "Configureer de tekst die wordt weergegeven in de banner op de 'Alle discussies' pagina. Gebruik dit om je gasten welkom te heten.",
+                "abandoned_extensions_heading": "Opgegeven extensies",
+                "abandoned_extensions_text": "Flarum houdt een <a>communitylijst bij van extensies die niet meer worden onderhouden</a>. Wanneer een geïnstalleerde extensie op deze lijst verschijnt, wordt deze gemarkeerd in het beheerderspaneel.",
+                "abandoned_extensions_sync_button": "Nu controleren",
+                "abandoned_extensions_sync_success": "Lijst met niet actieve extensies bijgewerkt. {count} overeenkomende geïnstalleerde extensie(s) gevonden.",
+                "abandoned_extensions_sync_error": "Het ophalen van de lijst met niet meer gebruikte extensies is mislukt. Probeer het later opnieuw.",
+                "abandoned_extensions_notify_admins_label": "Stuur een e-mail naar de beheerders wanneer tijdens de wekelijkse controle een nieuwe, niet actieve extensie wordt gedetecteerd"
             },
             "create_user": {
                 "email_placeholder": "=> core.ref.email",
@@ -387,6 +387,11 @@
                 "detail": "Wanneer de <code>debug</code>-modus actief is, zal Flarum zijn <code>JavaScript</code>- en <code>CSS</code>-assets bij elk verzoek opnieuw opbouwen en kan mogelijk ook andere informatie lekken, zoals database geheimen, omgevingsvariabelen, enz.\n\nHet wordt ten sterkste aanbevolen om <code>debug</code> uit te schakelen in uw <code>config.php</code>-bestand in productie. Zie <link>Flarum-documenten</link> voor meer informatie.\n",
                 "label": "Debug modus actief"
             },
+            "streaming-warning": {
+                "check_again_button": "",
+                "detail": "",
+                "label": ""
+            },
             "edit_css": {
                 "customize_text": "Pas je forum's uiterlijk aan doormiddel van eigen LESS/CSS code bovenop Flarum's <a>standaard stijl</a>.",
                 "submit_button": "=> core.ref.save_changes",
@@ -403,15 +408,15 @@
                 "delete_confirmation": "Weet je zeker dat je deze groep wilt verwijderen? De groepsleden worden NIET verwijdert.",
                 "hide_label": "Verbergen op forum",
                 "icon_label": "=> core.ref.icon",
+                "icon_image_label": "",
+                "icon_image_animated_webp_text": "",
+                "icon_image_text": "",
                 "icon_text": "=> core.ref.icon_text",
                 "name_label": "Naam",
                 "plural_placeholder": "Meervoud (bijv. Moderators)",
                 "singular_placeholder": "Enkelvoud (bijv. Moderator)",
                 "submit_button": "=> core.ref.save_changes",
-                "title": "Maak groep",
-                "icon_image_label": "",
-                "icon_image_animated_webp_text": "",
-                "icon_image_text": ""
+                "title": "Maak groep"
             },
             "edit_header": {
                 "customize_text": "=> core.ref.custom_header_text",
@@ -420,6 +425,8 @@
             },
             "email": {
                 "addresses_heading": "Adressen",
+                "bounce_handling_heading": "",
+                "bounce_handling_text": "",
                 "description": "Configureer de driver, instellingen en adressen die uw forum zal gebruiken om e-mail te verzenden.",
                 "driver_heading": "Kies een driver",
                 "driver_label": "Driver",
@@ -439,6 +446,8 @@
                 "mail_mailgun_domain_label": "Domein",
                 "mail_mailgun_region_label": "Regio",
                 "mail_mailgun_secret_label": "Privésleutel",
+                "mail_mailgun_webhook_signing_key_label": "",
+                "mail_mailgun_webhook_signing_key_help": "",
                 "mail_password_label": "=> core.ref.password",
                 "mail_port_label": "Poort",
                 "mail_postmark_message_stream_label": "Berichtstroom",
@@ -447,21 +456,10 @@
                 "mail_smtp_verify_peer_help": "Verifieer het SSL-certificaat van de server bij gebruik van TLS- of SSL-encryptie. Schakel alleen uit als uw mailserver een zelfondertekend certificaat gebruikt.",
                 "mail_username_label": "=> core.ref.username",
                 "mailgun_heading": "Mailgun instellingen",
+                "mailgun_description": "",
                 "postmark_heading": "Postmark-instellingen",
                 "postmark_description": "Verzend e-mail via de HTTP-API van Postmark. Geef optioneel een berichtstroom op voor een niet-standaard stroom.",
                 "not_sending_message": "Flarum verzendt momenteel geen e-mails. Dit kan komen door de geselecteerde driver of door fouten in de configuratie.",
-                "send_test_mail_button": "Verstuur",
-                "send_test_mail_heading": "Verstuur testmail",
-                "send_test_mail_success": "Testmail succesvol verzonden!",
-                "send_test_mail_text": "Hiermee wordt een e-mail met de bovenstaande configuratie naar uw e-mailadres gestuurd, {email}.",
-                "smtp_heading": "SMTP instellingen",
-                "smtp_description": "Configureer SMTP-verbindingsinstellingen. Veelgebruikte configuraties: poort 587 met TLS of poort 465 met SSL.",
-                "title": "=> core.ref.email",
-                "bounce_handling_heading": "",
-                "bounce_handling_text": "",
-                "mail_mailgun_webhook_signing_key_label": "",
-                "mail_mailgun_webhook_signing_key_help": "",
-                "mailgun_description": "",
                 "sections": {
                     "sending": {
                         "description": "",
@@ -472,14 +470,35 @@
                 "register_webhook_success": "",
                 "unregister_webhook_button": "",
                 "unregister_webhook_success": "",
+                "send_test_mail_button": "Verstuur",
+                "send_test_mail_heading": "Verstuur testmail",
+                "send_test_mail_success": "Testmail succesvol verzonden!",
+                "send_test_mail_text": "Hiermee wordt een e-mail met de bovenstaande configuratie naar uw e-mailadres gestuurd, {email}.",
+                "smtp_heading": "SMTP instellingen",
+                "smtp_description": "Configureer SMTP-verbindingsinstellingen. Veelgebruikte configuraties: poort 587 met TLS of poort 465 met SSL.",
                 "suppress_bounced_label": "",
                 "suppress_bounced_help": "",
+                "title": "=> core.ref.email",
                 "webhook_password_label": "",
                 "webhook_url_label": "",
                 "webhook_url_help": "",
                 "webhook_url_provision_help": "",
                 "webhook_username_label": "",
                 "webhook_username_help": ""
+            },
+            "email_bounces": {
+                "title": "",
+                "about": "",
+                "refresh": "",
+                "load_error": "",
+                "period_hour": "",
+                "period_week": "",
+                "period_month": "",
+                "period_total": "",
+                "affected": "",
+                "recovered": "",
+                "not_configured": "",
+                "view_affected": ""
             },
             "extension": {
                 "abandoned_no_replacement": "Deze extensie wordt niet langer onderhouden door de auteur en ontvangt mogelijk geen updates meer.",
@@ -491,6 +510,7 @@
                 "disabled": "Uitgeschakeld",
                 "enable_to_see": "Schakel de extensie in om instellingen te bekijken en te wijzigen.",
                 "enabled": "Ingeschakeld",
+                "general_tab": "",
                 "info_links": {
                     "discuss": "Discussiëren",
                     "documentation": "Documentatie",
@@ -501,6 +521,7 @@
                 },
                 "no_permissions": "Deze extensie heeft geen rechten.",
                 "no_settings": "Deze extensie heeft geen instellingen.",
+                "no_settings_or_permissions": "",
                 "open_modal": "Open instellingen",
                 "permissions_title": "Rechten",
                 "purge_button": "Opschonen",
@@ -519,8 +540,6 @@
                     "title_extension": "{extensionTitle}-instellingen resetten"
                 },
                 "safe_mode_warning": "Veilige modus is momenteel ingeschakeld. Extensies worden niet geladen en hun instellingen zijn daarom niet toegankelijk.",
-                "general_tab": "",
-                "no_settings_or_permissions": "",
                 "unsaved_changes": ""
             },
             "header": {
@@ -591,6 +610,7 @@
                 "participate_heading": "Meedoen",
                 "post_without_throttle_label": "Reageer meerdere keren zonder te wachten",
                 "read_heading": "Lezen",
+                "remove_scope_button": "",
                 "remove_scope_label": "Verwijder de omvang van {scope}",
                 "remove_scope_confirmation": "Weet u zeker dat u het {scope}-bereik wilt verwijderen?",
                 "rename_discussions_label": "Discussies hernoemen",
@@ -602,8 +622,7 @@
                 "view_forum_label": "Bekijk forum (discussies en gebruikers)",
                 "view_hidden_groups_label": "Bekijk verborgen groepsbadges",
                 "view_last_seen_at_label": "Bekijk gebruiker laatst gezien",
-                "view_post_ips_label": "Bekijk IP adressen van bericht",
-                "remove_scope_button": ""
+                "view_post_ips_label": "Bekijk IP adressen van bericht"
             },
             "permissions_controls": {
                 "allow_indefinitely_button": "Voor onbepaalde tijd",
@@ -628,13 +647,14 @@
             },
             "upload_image": {
                 "remove_button": "Verwijderen",
-                "upload_button": "Afbeelding kiezen...",
                 "set_by_extension_text": "",
-                "set_in_code_text": ""
+                "set_in_code_text": "",
+                "upload_button": "Afbeelding kiezen..."
             },
             "users": {
                 "create_user_button": "Nieuwe gebruiker",
                 "description": "Een gepagineerde lijst van alle gebruikers op je forum.",
+                "filters_label": "",
                 "grid": {
                     "columns": {
                         "display_name": {
@@ -644,6 +664,10 @@
                             "title": "=> core.ref.email",
                             "visibility_hide": "E-mailadres verbergen",
                             "visibility_show": "Toon e-mailadres"
+                        },
+                        "email_bounced": {
+                            "title": "",
+                            "bounced": ""
                         },
                         "group_badges": {
                             "no_badges": "Geen",
@@ -665,37 +689,13 @@
                         "username": {
                             "profile_link_tooltip": "Bezoek het profiel van {username}",
                             "title": "=> core.ref.username"
-                        },
-                        "email_bounced": {
-                            "title": "",
-                            "bounced": ""
                         }
                     },
                     "invalid_column_content": "Ongeldig"
                 },
                 "search_placeholder": "=> core.ref.search_users",
                 "title": "=> core.ref.users",
-                "total_users": "Aantal gebruikers: {count}",
-                "filters_label": ""
-            },
-            "streaming-warning": {
-                "check_again_button": "",
-                "detail": "",
-                "label": ""
-            },
-            "email_bounces": {
-                "title": "",
-                "about": "",
-                "refresh": "",
-                "load_error": "",
-                "period_hour": "",
-                "period_week": "",
-                "period_month": "",
-                "period_total": "",
-                "affected": "",
-                "recovered": "",
-                "not_configured": "",
-                "view_affected": ""
+                "total_users": "Aantal gebruikers: {count}"
             }
         },
         "forum": {
@@ -714,12 +714,12 @@
             },
             "composer": {
                 "close_tooltip": "Sluiten",
+                "discard_button": "",
                 "exit_full_screen_tooltip": "Sluit volledig scherm",
                 "full_screen_tooltip": "Volledig scherm",
+                "keep_writing_button": "Blijf schrijven",
                 "minimize_tooltip": "Minimaliseren",
                 "preview_tooltip": "Voorvertoning",
-                "discard_button": "",
-                "keep_writing_button": "Blijf schrijven",
                 "restore_tooltip": ""
             },
             "composer_discussion": {
@@ -790,16 +790,16 @@
             "index": {
                 "all_discussions_link": "=> core.ref.all_discussions",
                 "cannot_start_discussion_button": "Kan Discussie Niet Starten",
+                "mark_all_as_read_button": "",
                 "mark_all_as_read_confirmation": "Weet je zeker dat je alle discussies als gelezen wilt markeren?",
                 "mark_all_as_read_tooltip": "=> core.ref.mark_all_as_read",
+                "mark_filtered_as_read_button": "Markeer als gelezen",
+                "mark_filtered_as_read_confirmation": "",
                 "meta_title_text": "=> core.ref.all_discussions",
                 "refresh_tooltip": "=> core.ref.refresh",
                 "start_discussion_button": "=> core.ref.start_a_discussion",
                 "skip_to_main_content": "Naar hoofdinhoud gaan",
-                "toggle_sidenav_dropdown_accessible_label": "Toggle navigatie dropdown menu",
-                "mark_all_as_read_button": "",
-                "mark_filtered_as_read_button": "Markeer als gelezen",
-                "mark_filtered_as_read_confirmation": ""
+                "toggle_sidenav_dropdown_accessible_label": "Toggle navigatie dropdown menu"
             },
             "index_sort": {
                 "az_button": "",
@@ -823,6 +823,7 @@
                 "username_or_email_placeholder": "=> core.ref.username_or_email_placeholder"
             },
             "notifications": {
+                "delete_all_button": "Alles verwijderen",
                 "delete_all_confirm": "Weet u zeker dat u alle meldingen wilt verwijderen? Deze actie is niet ongedaan te maken",
                 "delete_all_tooltip": "Alle meldingen verwijderen",
                 "discussion_renamed_text": "{username} heeft de titel veranderd",
@@ -831,8 +832,7 @@
                 "mark_as_read_tooltip": "Markeren als gelezen",
                 "title": "=> core.ref.notifications",
                 "toggle_dropdown_accessible_label": "Bekijk meldingen",
-                "tooltip": "=> core.ref.notifications",
-                "delete_all_button": "Alles verwijderen"
+                "tooltip": "=> core.ref.notifications"
             },
             "post": {
                 "edited_text": "Bijgewerkt",
@@ -977,6 +977,10 @@
                 "edit_button": "=> core.ref.edit",
                 "toggle_dropdown_accessible_label": "Toggle actiemenu van gebruiker"
             },
+            "user_email_bounced": {
+                "alert_message": "",
+                "update_button": ""
+            },
             "user_email_confirmation": {
                 "alert_message": "=> core.ref.confirmation_email_sent",
                 "resend_button": "Bevestigings e-mail opnieuw sturen",
@@ -984,10 +988,6 @@
             },
             "welcome_hero": {
                 "hide": "Welkomstbericht verbergen"
-            },
-            "user_email_bounced": {
-                "alert_message": "",
-                "update_button": ""
             }
         },
         "lib": {
@@ -1003,6 +1003,10 @@
             "badge": {
                 "hidden_tooltip": "Verborgen"
             },
+            "confirm_modal": {
+                "cancel_button": "Annuleren",
+                "confirm_button": "Bevestigen"
+            },
             "dropdown": {
                 "toggle_dropdown_accessible_label": "Toggle menu"
             },
@@ -1010,6 +1014,7 @@
                 "label": "{label}:"
             },
             "edit_user": {
+                "clear_email_bounce_label": "",
                 "activate_button": "Activeer gebruiker",
                 "email_heading": "=> core.ref.email",
                 "email_label": "=> core.ref.email",
@@ -1021,8 +1026,7 @@
                 "title": "=> core.ref.edit_user",
                 "username_heading": "=> core.ref.username",
                 "username_label": "=> core.ref.username",
-                "nothing_available": "Je hebt geen rechten om deze gebruiker te bewerken.",
-                "clear_email_bounce_label": ""
+                "nothing_available": "Je hebt geen rechten om deze gebruiker te bewerken."
             },
             "error": {
                 "circular_dependencies_message": "Circulaire afhankelijkheden gedetecteerd: {extensions}. Afbreken. Schakel één van de extensies uit en probeer het opnieuw.",
@@ -1074,6 +1078,9 @@
                     }
                 },
                 "users": {
+                    "bounced": {
+                        "key": ""
+                    },
                     "email": {
                         "key": "e-mail",
                         "hint": "voorbeeld@machine.local"
@@ -1081,14 +1088,42 @@
                     "group": {
                         "key": "groep",
                         "hint": "enkelvoudige of meervoudige groepsnamen"
-                    },
-                    "bounced": {
-                        "key": ""
                     }
                 }
             },
             "group_selector": {
                 "placeholder": "Selecteer een groep"
+            },
+            "icon_image_input": {
+                "remove_button": "Verwijder",
+                "replace_button": "Afbeelding vervangen",
+                "upload_button": "Upload afbeelding"
+            },
+            "icon_picker": {
+                "count_text": "",
+                "families": {
+                    "brands": "",
+                    "classic": "",
+                    "duotone": "",
+                    "sharp": "",
+                    "sharp_duotone": ""
+                },
+                "family_label": "",
+                "forced_style_text": "",
+                "label": "",
+                "more_text": "",
+                "no_results_text": "",
+                "open_button": "",
+                "remove_button": "",
+                "search_placeholder": "",
+                "unreadable_text": "",
+                "use_button": "",
+                "weights": {
+                    "light": "",
+                    "regular": "",
+                    "solid": "",
+                    "thin": ""
+                }
             },
             "input": {
                 "clear_button": "Invoer wissen"
@@ -1186,41 +1221,6 @@
                 "humanTimeLong": "ll",
                 "scrubber": "MMMM YYYY",
                 "userListJoinDate": "LLL"
-            },
-            "confirm_modal": {
-                "cancel_button": "Annuleren",
-                "confirm_button": "Bevestigen"
-            },
-            "icon_image_input": {
-                "remove_button": "Verwijder",
-                "replace_button": "Afbeelding vervangen",
-                "upload_button": "Upload afbeelding"
-            },
-            "icon_picker": {
-                "count_text": "",
-                "families": {
-                    "brands": "",
-                    "classic": "",
-                    "duotone": "",
-                    "sharp": "",
-                    "sharp_duotone": ""
-                },
-                "family_label": "",
-                "forced_style_text": "",
-                "label": "",
-                "more_text": "",
-                "no_results_text": "",
-                "open_button": "",
-                "remove_button": "",
-                "search_placeholder": "",
-                "unreadable_text": "",
-                "use_button": "",
-                "weights": {
-                    "light": "",
-                    "regular": "",
-                    "solid": "",
-                    "thin": ""
-                }
             }
         },
         "views": {
@@ -1263,9 +1263,6 @@
                 "method_not_allowed": "Deze pagina ondersteunt die aanvraagmethode niet.",
                 "not_authenticated": "U hebt geen toestemming om deze pagina te openen. Probeer het opnieuw na het inloggen.",
                 "not_found": "De door u opgevraagde pagina kon niet worden gevonden.",
-                "not_found_return_link": "Terug naar {forum}",
-                "permission_denied": "U hebt geen toestemming om deze pagina te openen.",
-                "unknown": "Er is een fout opgetreden bij het laden van deze pagina.",
                 "not_found_actions_label": "Waar naartoe te gaan",
                 "not_found_description": "Deze pagina konden we niet vinden. Misschien is deze verplaatst, of moet je ingelogd zijn om deze te bekijken. Hier zijn enkele opties om terug te keren.",
                 "not_found_discussions_link": "Blader door alle discussies",
@@ -1273,7 +1270,10 @@
                 "not_found_search_button": "Zoeken",
                 "not_found_search_label": "Zoek het forum",
                 "not_found_search_placeholder": "Zoek discussies",
-                "not_found_title": "Pagina niet gevonden"
+                "not_found_title": "Pagina niet gevonden",
+                "not_found_return_link": "Terug naar {forum}",
+                "permission_denied": "U hebt geen toestemming om deze pagina te openen.",
+                "unknown": "Er is een fout opgetreden bij het laden van deze pagina."
             },
             "index": {
                 "all_discussions_heading": "=> core.ref.all_discussions",
@@ -1297,6 +1297,10 @@
                 "title": "=> core.ref.log_in",
                 "too_many_attempts_message": "=> core.ref.too_many_login_attempts_message"
             },
+            "offline": {
+                "text": "{forum} kan niet worden bereikt. Controleer je internetconnectie: de pagina zal geladen worden zodra de verbinding terug is.",
+                "title": "Geen connectie"
+            },
             "reset_password": {
                 "confirm_password_label": "Bevestig nieuw wachtwoord",
                 "new_password_label": "Nieuw wachtwoord",
@@ -1312,24 +1316,20 @@
                 "success_message": "U heeft zich succesvol afgemeld van \"{type}\"-meldingen van {forumTitle}. Als u ze opnieuw wilt ontvangen, [update uw instellingen]({settingsLink}).",
                 "invalid_message": "Deze afmeldlink is ongeldig of is al gebruikt. Raadpleeg voor wijzigingen in uw e-mailmeldingen van {forumTitle} [uw instellingen]({settingsLink})."
             },
-            "offline": {
-                "text": "{forum} kan niet worden bereikt. Controleer je internetconnectie: de pagina zal geladen worden zodra de verbinding terug is.",
-                "title": "Geen connectie"
-            },
             "unsubscribe_email_error": {
                 "title": ""
             }
         },
         "api": {
+            "app_icon_too_small_message": "",
+            "image_set_by_code_message": "",
+            "image_set_by_theme_message": "",
             "invalid_username_message": "De gebruikersnaam mag alleen letters, cijfers en koppeltekens bevatten, met ten minste één letter.",
             "invalid_filter_type": {
                 "must_be_numeric_message": "Filter {filter} moet numeriek zijn.",
                 "must_not_be_array_message": "Filter {filter} mag geen array zijn.",
                 "must_not_be_multidimensional_array_message": "Filter {filter} mag geen multidimensionale array zijn."
-            },
-            "app_icon_too_small_message": "",
-            "image_set_by_code_message": "",
-            "image_set_by_theme_message": ""
+            }
         },
         "email": {
             "greeting": "Hallo {displayName},",
@@ -1344,12 +1344,12 @@
                 "footer": {
                     "main_text": "Deze e-mail is verzonden naar {email} omdat u bent geabonneerd op \"{type}\"-meldingen op [{forumTitle}]({forumUrl}).",
                     "main_text_plain": "Deze e-mail is verzonden naar {email} omdat u bent geabonneerd op \"{type}\"-meldingen op {forumTitle}.",
+                    "main_text_generic": "",
+                    "main_text_generic_plain": "",
                     "unsubscribe_text": "Als u dit type meldingen niet meer wilt ontvangen, [meld u hier af]({unsubscribeLink}).",
                     "unsubscribe_text_plain": "Als u dit type meldingen niet meer wilt ontvangen, meld u hier af: {unsubscribeLink}",
                     "settings_text": "Beheer uw meldingsinstellingen [hier]({settingsLink}).",
-                    "settings_text_plain": "Beheer uw meldingsinstellingen hier: {settingsLink}",
-                    "main_text_generic": "",
-                    "main_text_generic_plain": ""
+                    "settings_text_plain": "Beheer uw meldingsinstellingen hier: {settingsLink}"
                 }
             },
             "activate_account": {
@@ -1400,6 +1400,9 @@
             "generic_confirmation_message": "Weet je zeker dat je verder wilt gaan? Deze actie kan niet ongedaan gemaakt worden.",
             "icon": "Icoon",
             "icon_text": "Kies een <a>FontAwesome</a> icon class, <em>inclusief</em> het voorvoegsel (bijv. <code>fas fa-flag</code> of <code>fa-solid fa-flag</code>).",
+            "icon_image": "",
+            "icon_image_text": "",
+            "icon_image_animated_webp_text": "",
             "invalid_login_message": "Uw aanmeldgegevens zijn onjuist.",
             "light_hc_mode_label": "Licht hoog contrastmodus",
             "light_mode_label": "Lichte modus",
@@ -1443,10 +1446,7 @@
             "users": "Gebruikers",
             "view": "Bekijk",
             "write_a_reply": "Schrijf een reactie...",
-            "you": "Jij",
-            "icon_image": "",
-            "icon_image_text": "",
-            "icon_image_animated_webp_text": ""
+            "you": "Jij"
         },
         "group": {
             "admin": "Administrator",

@@ -65,6 +65,7 @@
                     "tag": "Tag #{id}",
                     "user": "Användare #{id}"
                 },
+                "unknownPostUser": "",
                 "genericResource": {
                     "comment": "Kommentar",
                     "post": "Inlägg"
@@ -80,9 +81,9 @@
                     "session": "Webbsession",
                     "api_key": "API-nyckel",
                     "access_token": "Åtkomsttoken",
+                    "mcp": "",
                     "cli": "Kommandorad",
-                    "unknown": "Okänd klient",
-                    "mcp": ""
+                    "unknown": "Okänd klient"
                 },
                 "controls": {
                     "title": "Kontroller",
@@ -137,27 +138,26 @@
                     "avatar_removed": "Tog bort {username}s avatar",
                     "created": "Skapade {username}s konto",
                     "deleted": "Raderade {username}",
+                    "email_bounced": "",
+                    "email_bounced_unmatched": "",
                     "email_changed": "Ändrade {username}s e-postadress från {old_email} till {new_email}",
                     "email_change_requested": "Begärde att ändra {username}s e-postadress till {new_email}",
+                    "email_complained": "",
+                    "email_complained_unmatched": "",
                     "groups_changed": "Ändrade {username}s grupper från {old_groups} till {new_groups}",
                     "logged_in": "Loggade in på kontot {username}",
                     "logged_in_with_provider": "Loggade in på kontot {username} med {provider}",
                     "logged_out": "Loggade ut från kontot {username}",
+                    "logged_out_everywhere": "",
+                    "login_failed": "",
+                    "login_failed_unmatched": "",
                     "password_changed": "Ändrade {username}s lösenord",
                     "password_change_requested": "Begärde att ändra {username}s lösenord",
                     "password_reset_attempted": "Begärde lösenordsåterställning för {username}",
                     "password_reset_attempted_unmatched": "Begärde lösenordsåterställning för {email} (inget matchande konto)",
                     "provider_connected": "Anslöt leverantören {provider} till kontot {username}",
-                    "username_changed": "Ändrade {username}s användarnamn från {old_username} till {new_username}",
-                    "email_bounced": "",
-                    "email_bounced_unmatched": "",
-                    "email_complained": "",
-                    "email_complained_unmatched": "",
-                    "logged_out_everywhere": "",
-                    "login_failed": "",
-                    "login_failed_unmatched": ""
-                },
-                "unknownPostUser": ""
+                    "username_changed": "Ändrade {username}s användarnamn från {old_username} till {new_username}"
+                }
             }
         }
     }

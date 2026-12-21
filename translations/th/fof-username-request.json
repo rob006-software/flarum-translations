@@ -2,9 +2,11 @@
     "fof-username-request": {
         "admin": {
             "permissions": {
+                "clear_history": "",
                 "moderate_requests": "อนุมัติคำขอเปลี่ยนชื่อผู้ใช้/ชื่อเล่น",
                 "request_nickname": "ขอเปลี่ยนชื่อเล่น",
-                "request_username": "ขอเปลี่ยนชื่อผู้ใช้"
+                "request_username": "ขอเปลี่ยนชื่อผู้ใช้",
+                "view_history": ""
             }
         },
         "forum": {
@@ -36,7 +38,8 @@
                     "delete_button": "ลบคำขอ",
                     "confirmation_message": "ส่งคำขอเปลี่ยนชื่อเล่นแล้ว รอการอนุมัติ",
                     "dismiss_button": "=> core.ref.okay",
-                    "deleted": "ลบคำขอชื่อเล่นแล้ว"
+                    "deleted": "ลบคำขอชื่อเล่นแล้ว",
+                    "unchanged_message": ""
                 }
             },
             "username_modals": {
@@ -67,7 +70,8 @@
                     "delete_button": "ลบคำขอ",
                     "confirmation_message": "ส่งคำขอเปลี่ยนชื่อผู้ใช้แล้ว รอการอนุมัติ",
                     "dismiss_button": "=> core.ref.okay",
-                    "deleted": "ลบคำขอเปลี่ยนชื่อผู้ใช้แล้ว"
+                    "deleted": "ลบคำขอเปลี่ยนชื่อผู้ใช้แล้ว",
+                    "unchanged_message": ""
                 }
             },
             "pending_requests": {
@@ -85,7 +89,9 @@
                 "username_request_button": "เปลี่ยนชื่อผู้ใช้"
             },
             "user": {
-                "name_history_link": "ประวัติชื่อ"
+                "name_history_link": "ประวัติชื่อ",
+                "clear_history_button": "",
+                "clear_history_confirmation": ""
             }
         },
         "ref": {
@@ -117,6 +123,7 @@
                     "nickname_request_rejected": "",
                     "username_requested": "",
                     "username_request_approved": "",
+                    "username_history_cleared": "",
                     "username_request_rejected": ""
                 }
             }

@@ -42,6 +42,20 @@
                 "process_export_for_others": "Richiedi e ricevi esportazioni di dati per altri utenti",
                 "see_anonymized_user_badges": "Visualizza i badge utente anonimizzati"
             },
+            "sections": {
+                "anonymization": {
+                    "description": "",
+                    "label": ""
+                },
+                "erasure": {
+                    "description": "",
+                    "label": ""
+                },
+                "overview": {
+                    "description": "",
+                    "label": ""
+                }
+            },
             "settings": {
                 "allow_anonymization": "Consenti anonimizzazione per richieste di cancellazione",
                 "allow_anonymization_help": "L'opzione predefinita e consigliata per la maggior parte delle comunità. In questa modalità, i post/commenti verranno conservati il più possibile, come consentito dal GDPR, ma qualsiasi informazione identificabile dall'utente verrà rimossa.",
@@ -69,20 +83,6 @@
                         }
                     }
                 }
-            },
-            "sections": {
-                "anonymization": {
-                    "description": "",
-                    "label": ""
-                },
-                "erasure": {
-                    "description": "",
-                    "label": ""
-                },
-                "overview": {
-                    "description": "",
-                    "label": ""
-                }
             }
         },
         "lib": {
@@ -93,6 +93,11 @@
                 },
                 "discussions": {
                     "export_description": "Esporta tutte le discussioni avviate dall'utente. Dati limitati al titolo e alla data di creazione."
+                },
+                "emailbounceevents": {
+                    "anonymize_description": "",
+                    "delete_description": "",
+                    "export_description": ""
                 },
                 "forum": {
                     "export_description": "Esporta il titolo del forum, l'URL, il nome utente, l'e-mail e la data corrente."
@@ -112,11 +117,6 @@
                     "anonymize_description": "Imposta tutte le colonne della tabella utente su null. Le colonne non annullabili vengono impostate sui valori predefiniti o sui valori speciali. La password viene modificata, le preferenze vengono impostate su quelle predefinite e tutti i gruppi vengono rimossi.",
                     "delete_description": "Elimina l'utente dal database.",
                     "export_description": "Esporta i dati dalla tabella utente. Tutte le colonne tranne ID e password."
-                },
-                "emailbounceevents": {
-                    "anonymize_description": "",
-                    "delete_description": "",
-                    "export_description": ""
                 }
             },
             "request_data": {
@@ -157,8 +157,8 @@
                 "title": "Elimina account di {username}",
                 "text": "Sei sicuro di voler cancellare l'account di {username}?\n\nQuesta azione è irreversibile.\n",
                 "modal_delete_button": "Cancella utilizzando l'azione predefinita",
-                "delete_button": "Cancella",
-                "no_method_enabled": ""
+                "no_method_enabled": "",
+                "delete_button": "Cancella"
             },
             "erasure_requests": {
                 "empty_text": "Nessuna richiesta di eliminazione in pending",

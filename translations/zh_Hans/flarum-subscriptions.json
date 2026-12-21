@@ -28,16 +28,16 @@
             "sub_controls": {
                 "follow_button": "=> flarum-subscriptions.ref.follow",
                 "following_button": "=> flarum-subscriptions.ref.following",
+                "following_option": "",
                 "following_text": "接收所有回复通知。",
                 "ignoring_button": "=> flarum-subscriptions.ref.ignoring",
+                "ignoring_option": "",
                 "ignoring_text": "不接收任何通知，并从讨论列表中隐藏。",
                 "not_following_button": "不关注",
+                "not_following_option": "",
                 "not_following_text": "仅当有人提及我时通知。",
                 "notify_alert_tooltip": "有新回复时接收站内通知",
-                "notify_email_tooltip": "有新回复时接收邮件通知",
-                "following_option": "",
-                "ignoring_option": "",
-                "not_following_option": ""
+                "notify_email_tooltip": "有新回复时接收邮件通知"
             }
         },
         "email": {

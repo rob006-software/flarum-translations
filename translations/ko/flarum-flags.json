@@ -15,6 +15,7 @@
             "flag_post": {
                 "confirmation_message": "이 게시물을 신고해 주셔서 감사합니다. 중재자가 조사를 곧 시작할 것입니다.",
                 "dismiss_button": "=> core.ref.okay",
+                "reason_details_label": "",
                 "reason_details_placeholder": "추가 세부사항 (선택 사항)",
                 "reason_inappropriate_label": "부적합",
                 "reason_inappropriate_text": "이 게시물은 모욕적, 폭력적이거나 <a>커뮤니티 가이드라인</a>을 위반합니다.",
@@ -26,8 +27,7 @@
                 "reason_spam_label": "스팸",
                 "reason_spam_text": "이 게시물은 광고입니다.",
                 "submit_button": "=> flarum-flags.ref.flag_post",
-                "title": "=> flarum-flags.ref.flag_post",
-                "reason_details_label": ""
+                "title": "=> flarum-flags.ref.flag_post"
             },
             "flagged_posts": {
                 "empty_text": "신고 없음",

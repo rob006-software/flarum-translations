@@ -2,6 +2,10 @@
     "flarum-realtime": {
         "forum": {
             "discussion-removed": "",
+            "session-ended": {
+                "log-in": "",
+                "message": ""
+            },
             "push": {
                 "discussion-list-new-activity": "",
                 "discussion-list-new-activity-with-auto-release": ""
@@ -25,30 +29,12 @@
                         "label": ""
                     }
                 }
-            },
-            "session-ended": {
-                "log-in": "",
-                "message": ""
             }
         },
         "admin": {
             "permission": {
                 "view-all-typing": "",
                 "view-who-types": ""
-            },
-            "settings": {
-                "release-discussion-updates": "",
-                "release-discussion-updates-help": "",
-                "release-discussion-updates-interval": "",
-                "release-discussion-updates-interval-help": "",
-                "notification-toast-dismiss-after": "",
-                "notification-toast-dismiss-after-help": "",
-                "typing-indicator": "",
-                "typing-indicator-help": "",
-                "index-typing-indicator": "",
-                "index-typing-indicator-help": "",
-                "index-typing-indicator-restricted": "",
-                "index-typing-indicator-restricted-help": ""
             },
             "sections": {
                 "discussion-list": {
@@ -63,6 +49,20 @@
                     "description": "",
                     "label": ""
                 }
+            },
+            "settings": {
+                "release-discussion-updates": "",
+                "release-discussion-updates-help": "",
+                "release-discussion-updates-interval": "",
+                "release-discussion-updates-interval-help": "",
+                "notification-toast-dismiss-after": "",
+                "notification-toast-dismiss-after-help": "",
+                "typing-indicator": "",
+                "typing-indicator-help": "",
+                "index-typing-indicator": "",
+                "index-typing-indicator-help": "",
+                "index-typing-indicator-restricted": "",
+                "index-typing-indicator-restricted-help": ""
             }
         }
     }

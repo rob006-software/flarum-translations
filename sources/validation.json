@@ -8,6 +8,8 @@
         "alpha": "The :attribute field must only contain letters.",
         "alpha_dash": "The :attribute field must only contain letters, numbers, dashes, and underscores.",
         "alpha_num": "The :attribute field must only contain letters and numbers.",
+        "animated_webp": "Animated WebP images aren't supported. Use a GIF or a still image instead.",
+        "animation_resolution": "The animation is too large. Use smaller dimensions or fewer frames.",
         "array": "The :attribute field must be an array.",
         "ascii": "The :attribute field must only contain single-byte alphanumeric characters and symbols.",
         "before": "The :attribute field must be a date before :date.",
@@ -41,6 +43,8 @@
         "exists": "The selected :attribute is invalid.",
         "extensions": "The :attribute field must have one of the following extensions: :values.",
         "file": "The :attribute field must be a file.",
+        "file_too_large": "The :attribute is too large.",
+        "file_upload_failed": "The :attribute failed to upload.",
         "filled": "The :attribute field must have a value.",
         "gt": {
             "array": "The :attribute field must have more than :value items.",
@@ -154,10 +158,6 @@
             "name_plural": "plural name",
             "tag_count_primary": "number of primary tags",
             "tag_count_secondary": "number of secondary tags"
-        },
-        "animated_webp": "Animated WebP images aren't supported. Use a GIF or a still image instead.",
-        "animation_resolution": "The animation is too large. Use smaller dimensions or fewer frames.",
-        "file_too_large": "The :attribute is too large.",
-        "file_upload_failed": "The :attribute failed to upload."
+        }
     }
 }

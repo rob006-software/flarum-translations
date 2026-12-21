@@ -4,17 +4,17 @@
             "permissions": {
                 "use_deck_label": "Panoyu kullan"
             },
-            "settings": {
-                "max_columns_help": "Her sütun, yenilendiğinde ayrı bir istek gönderir. 1 ile 12 arasında bir değer belirleyin.",
-                "max_columns_label": "Üye başına en fazla sütun sayısı",
-                "poll_interval_help": "Gerçek zamanlı bağlantı (Realtime) olmadığında sütunların yeni etkinlikleri ne sıklıkla kontrol edeceğini belirleyin. Devre dışı bırakmak için 0 girin. En düşük değer 15 saniyedir.",
-                "poll_interval_label": "Yenileme aralığı (saniye)"
-            },
             "sections": {
                 "columns": {
                     "description": "",
                     "label": ""
                 }
+            },
+            "settings": {
+                "max_columns_help": "Her sütun, yenilendiğinde ayrı bir istek gönderir. 1 ile 12 arasında bir değer belirleyin.",
+                "max_columns_label": "Üye başına en fazla sütun sayısı",
+                "poll_interval_help": "Gerçek zamanlı bağlantı (Realtime) olmadığında sütunların yeni etkinlikleri ne sıklıkla kontrol edeceğini belirleyin. Devre dışı bırakmak için 0 girin. En düşük değer 15 saniyedir.",
+                "poll_interval_label": "Yenileme aralığı (saniye)"
             }
         },
         "forum": {
@@ -32,16 +32,17 @@
                 "in_deck_badge": "Panonda",
                 "in_deck_count_badge": "Panonda ×{count}",
                 "filter_placeholder": "Örn. tag:support is:unread",
+                "filter_unknown_message": "",
                 "invalid_value_message": "{field} alanına geçerli bir değer girin.",
                 "pick_a_result_message": "{field} alanı için önerilerden bir sonuç seçin.",
                 "submit_button": "Sütun ekle",
                 "title": "Sütun ekle",
-                "use_filters_button": "Bu filtreleri kullan",
-                "filter_unknown_message": ""
+                "use_filters_button": "Bu filtreleri kullan"
             },
             "column": {
                 "controls_label": "{title} sütununun seçenekleri",
                 "drag_handle_label": "{title} sütununu taşımak için sürükleyin",
+                "edit_button": "",
                 "move_left_button": "Sola taşı",
                 "move_right_button": "Sağa taşı",
                 "move_to_bottom_row_button": "Alt satıra taşı",
@@ -54,8 +55,7 @@
                 "refresh_button": "Yenile",
                 "remove_button": "Sütunu kaldır",
                 "reset_width_button": "Genişliği sıfırla",
-                "resize_label": "{title} sütununun boyutunu değiştir",
-                "edit_button": ""
+                "resize_label": "{title} sütununun boyutunu değiştir"
             },
             "column_types": {
                 "all": "Tüm tartışmalar",
@@ -73,6 +73,11 @@
             "discussion_controls": {
                 "add_to_deck_button": "Panoya ekle",
                 "added_message": "Bu tartışma panona sütun olarak eklendi."
+            },
+            "edit_column": {
+                "name_label": "",
+                "submit_button": "",
+                "title": ""
             },
             "index": {
                 "deck_link": "Pano"
@@ -107,11 +112,6 @@
                 "scroll_left_label": "Sola kaydır",
                 "scroll_right_label": "Sağa kaydır",
                 "title": "Pano"
-            },
-            "edit_column": {
-                "name_label": "",
-                "submit_button": "",
-                "title": ""
             }
         }
     }

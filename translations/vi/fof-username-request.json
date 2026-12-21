@@ -2,9 +2,11 @@
     "fof-username-request": {
         "admin": {
             "permissions": {
+                "clear_history": "",
                 "moderate_requests": "Phê duyệt yêu cầu đổi tên người dùng/biệt hiệu",
                 "request_nickname": "Yêu cầu đổi biệt hiệu",
-                "request_username": "Yêu cầu đổi tên người dùng"
+                "request_username": "Yêu cầu đổi tên người dùng",
+                "view_history": ""
             }
         },
         "forum": {
@@ -36,7 +38,8 @@
                     "delete_button": "Xóa yêu cầu",
                     "confirmation_message": "Yêu cầu thay đổi biệt hiệu của bạn đã được gửi và đang chờ phê duyệt.",
                     "dismiss_button": "=> core.ref.okay",
-                    "deleted": "Yêu cầu biệt hiệu đã bị xóa."
+                    "deleted": "Yêu cầu biệt hiệu đã bị xóa.",
+                    "unchanged_message": ""
                 }
             },
             "username_modals": {
@@ -67,7 +70,8 @@
                     "delete_button": "Xóa yêu cầu",
                     "confirmation_message": "Yêu cầu thay đổi tên người dùng của bạn đã được gửi và đang chờ phê duyệt.",
                     "dismiss_button": "=> core.ref.okay",
-                    "deleted": "Yêu cầu tên người dùng đã bị xóa."
+                    "deleted": "Yêu cầu tên người dùng đã bị xóa.",
+                    "unchanged_message": ""
                 }
             },
             "pending_requests": {
@@ -85,7 +89,9 @@
                 "username_request_button": "Đổi tên người dùng"
             },
             "user": {
-                "name_history_link": "Lịch sử đổi tên"
+                "name_history_link": "Lịch sử đổi tên",
+                "clear_history_button": "",
+                "clear_history_confirmation": ""
             }
         },
         "ref": {
@@ -117,6 +123,7 @@
                     "nickname_request_rejected": "Đã từ chối việc {username} đổi biệt danh",
                     "username_requested": "Đã yêu cầu tên người dùng mới {new_username} cho người dùng {username}",
                     "username_request_approved": "Đã chấp thuận việc {username} đổi tên người dùng từ {old_username} thành {new_username}",
+                    "username_history_cleared": "",
                     "username_request_rejected": "Đã từ chối việc {username} đổi tên người dùng"
                 }
             }

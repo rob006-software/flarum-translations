@@ -101,7 +101,6 @@
                     "min_length_label": "",
                     "min_length_help": ""
                 },
-                "title": "",
                 "sessions": {
                     "section_label": "",
                     "lifetime_label": "",
@@ -135,7 +134,8 @@
                         "label": "",
                         "help": ""
                     }
-                }
+                },
+                "title": ""
             },
             "appearance": {
                 "allow_user_color_scheme_label": "",
@@ -158,23 +158,6 @@
                 "email_logo_heading": "",
                 "email_logo_text": "",
                 "enter_hex_message": "Моля, въведете шестнадесетичен код на цвят.",
-                "favicon_heading": "Фавикон",
-                "favicon_text": "Качете изображение, което да бъде показвано като иконка на бърз достъп за форума.",
-                "logo_heading": "Лого",
-                "logo_text": "Качете изображение, което да бъде показвано вместо заглавието на форума.",
-                "logo_dark_mode_heading": "",
-                "logo_dark_mode_text": "",
-                "show_theme_selector_help": "",
-                "show_theme_selector_label": "",
-                "title": "Външен вид",
-                "color_scheme_label": "",
-                "color_schemes": {
-                    "auto_mode_label": "",
-                    "dark_hc_mode_label": "",
-                    "dark_mode_label": "",
-                    "light_hc_mode_label": "",
-                    "light_mode_label": ""
-                },
                 "app_icon_background_help": "",
                 "app_icon_background_label": "",
                 "app_icon_heading": "",
@@ -186,6 +169,12 @@
                 "app_start_page_options": {
                     "home_page": ""
                 },
+                "favicon_heading": "Фавикон",
+                "favicon_text": "Качете изображение, което да бъде показвано като иконка на бърз достъп за форума.",
+                "logo_heading": "Лого",
+                "logo_text": "Качете изображение, което да бъде показвано вместо заглавието на форума.",
+                "logo_dark_mode_heading": "",
+                "logo_dark_mode_text": "",
                 "open_as_app_help": "",
                 "open_as_app_label": "",
                 "sections": {
@@ -198,8 +187,19 @@
                         "label": ""
                     }
                 },
+                "show_theme_selector_help": "",
+                "show_theme_selector_label": "",
                 "splash_screen_background_help": "",
-                "splash_screen_background_label": ""
+                "splash_screen_background_label": "",
+                "title": "Външен вид",
+                "color_scheme_label": "",
+                "color_schemes": {
+                    "auto_mode_label": "",
+                    "dark_hc_mode_label": "",
+                    "dark_mode_label": "",
+                    "light_hc_mode_label": "",
+                    "light_mode_label": ""
+                }
             },
             "basics": {
                 "all_discussions_label": "=> core.ref.all_discussions",
@@ -217,34 +217,11 @@
                 "avatar_driver_text": "",
                 "forum_description_heading": "Описание на форума",
                 "forum_description_text": "Въведете кратко изречение или две, които описват вашата общност. Това ще се появи в мета тага и ще се показва в търсачките.",
+                "forum_short_name_heading": "",
+                "forum_short_name_text": "",
                 "forum_title_heading": "Заглавие на форума",
                 "home_page_heading": "Начална страница",
                 "home_page_text": "Изберете страницата, която потребителите ще видят първо, когато посетят вашия форум.",
-                "show_language_selector_label": "Показване на избор на език",
-                "slug_driver_options": {
-                    "discussions": {
-                        "default": "",
-                        "utf8": ""
-                    },
-                    "users": {
-                        "default": "",
-                        "id": "",
-                        "id_with_display_name": ""
-                    }
-                },
-                "slug_driver_heading": "Slug Драйвър: {model}",
-                "slug_driver_text": "Изберете драйвър, който да се използва за създаване на Slug за този модел.",
-                "title": "Основни настройки",
-                "welcome_banner_heading": "Банер за посрещане",
-                "welcome_banner_text": "Конфигуриране на текста, който се показва в банера на страницата с всички дискусии. Използвайте това, за да приветствате гостите на вашия форум.",
-                "abandoned_extensions_heading": "",
-                "abandoned_extensions_text": "",
-                "abandoned_extensions_sync_button": "",
-                "abandoned_extensions_sync_success": "",
-                "abandoned_extensions_sync_error": "",
-                "abandoned_extensions_notify_admins_label": "",
-                "forum_short_name_heading": "",
-                "forum_short_name_text": "",
                 "sections": {
                     "extensions": {
                         "description": "",
@@ -271,8 +248,31 @@
                         "label": ""
                     }
                 },
+                "show_language_selector_label": "Показване на избор на език",
                 "show_post_source_label": "",
-                "show_post_source_text": ""
+                "show_post_source_text": "",
+                "slug_driver_options": {
+                    "discussions": {
+                        "default": "",
+                        "utf8": ""
+                    },
+                    "users": {
+                        "default": "",
+                        "id": "",
+                        "id_with_display_name": ""
+                    }
+                },
+                "slug_driver_heading": "Slug Драйвър: {model}",
+                "slug_driver_text": "Изберете драйвър, който да се използва за създаване на Slug за този модел.",
+                "title": "Основни настройки",
+                "welcome_banner_heading": "Банер за посрещане",
+                "welcome_banner_text": "Конфигуриране на текста, който се показва в банера на страницата с всички дискусии. Използвайте това, за да приветствате гостите на вашия форум.",
+                "abandoned_extensions_heading": "",
+                "abandoned_extensions_text": "",
+                "abandoned_extensions_sync_button": "",
+                "abandoned_extensions_sync_success": "",
+                "abandoned_extensions_sync_error": "",
+                "abandoned_extensions_notify_admins_label": ""
             },
             "create_user": {
                 "email_placeholder": "=> core.ref.email",
@@ -387,6 +387,11 @@
                 "detail": "Когато режимът <code>debug</code> е активен, Flarum ще престроява своите <code>JavaScript</code> и <code>CSS</code> ресурси при всеки заявка и може да изтекат друга информация, като например базови пароли, променливи на средата и др.\n\nПрепоръчва се да деактивирате <code>debug</code> във вашия файл <code>config.php</code> в прод средата. Вижте <link>Flarum документацията</link> за повече информация.\n",
                 "label": "Режимът за отстраняване на грешки е активен"
             },
+            "streaming-warning": {
+                "check_again_button": "",
+                "detail": "",
+                "label": ""
+            },
             "edit_css": {
                 "customize_text": "Персонализирайте външния вид на вашия форум, като добавите свой Less/CSS код, който да се прилага върху <a>default styles</a> на Flarum.",
                 "submit_button": "=> core.ref.save_changes",
@@ -403,15 +408,15 @@
                 "delete_confirmation": "Сигурни ли сте, че искате да изтриете тази група? Членовете на групата НЯМА да бъдат изтрити.",
                 "hide_label": "Скриване във форума",
                 "icon_label": "=> core.ref.icon",
+                "icon_image_label": "",
+                "icon_image_animated_webp_text": "",
+                "icon_image_text": "",
                 "icon_text": "=> core.ref.icon_text",
                 "name_label": "Име",
                 "plural_placeholder": "Множествено число (например Модератори)",
                 "singular_placeholder": "Единствено число (например Модератор)",
                 "submit_button": "=> core.ref.save_changes",
-                "title": "Създай Група",
-                "icon_image_label": "",
-                "icon_image_animated_webp_text": "",
-                "icon_image_text": ""
+                "title": "Създай Група"
             },
             "edit_header": {
                 "customize_text": "=> core.ref.custom_header_text",
@@ -420,6 +425,8 @@
             },
             "email": {
                 "addresses_heading": "Адреси",
+                "bounce_handling_heading": "",
+                "bounce_handling_text": "",
                 "description": "Конфигурирайте драйвъра, настройките и адресите, които вашият форум ще използва за изпращане на електронни писма.",
                 "driver_heading": "Изберете Драйвър",
                 "driver_label": "Драйвър",
@@ -439,6 +446,8 @@
                 "mail_mailgun_domain_label": "Домейн",
                 "mail_mailgun_region_label": "Регион",
                 "mail_mailgun_secret_label": "Таен ключ",
+                "mail_mailgun_webhook_signing_key_label": "",
+                "mail_mailgun_webhook_signing_key_help": "",
                 "mail_password_label": "=> core.ref.password",
                 "mail_port_label": "Порт",
                 "mail_postmark_message_stream_label": "",
@@ -447,21 +456,10 @@
                 "mail_smtp_verify_peer_help": "",
                 "mail_username_label": "=> core.ref.username",
                 "mailgun_heading": "Настройки за Mailgun",
+                "mailgun_description": "",
                 "postmark_heading": "",
                 "postmark_description": "",
                 "not_sending_message": "В момента Flarum не изпраща имейли. Това може да се дължи на избрания драйвър или грешки в неговата конфигурация.",
-                "send_test_mail_button": "Изпрати",
-                "send_test_mail_heading": "Изпрати тестов имейл",
-                "send_test_mail_success": "Тестовият имейл е изпратен успешно!",
-                "send_test_mail_text": "Това ще изпрати имейл, използвайки горната конфигурация, до вашия имейл {email}.",
-                "smtp_heading": "SMTP настройки",
-                "smtp_description": "",
-                "title": "=> core.ref.email",
-                "bounce_handling_heading": "",
-                "bounce_handling_text": "",
-                "mail_mailgun_webhook_signing_key_label": "",
-                "mail_mailgun_webhook_signing_key_help": "",
-                "mailgun_description": "",
                 "sections": {
                     "sending": {
                         "description": "",
@@ -472,14 +470,35 @@
                 "register_webhook_success": "",
                 "unregister_webhook_button": "",
                 "unregister_webhook_success": "",
+                "send_test_mail_button": "Изпрати",
+                "send_test_mail_heading": "Изпрати тестов имейл",
+                "send_test_mail_success": "Тестовият имейл е изпратен успешно!",
+                "send_test_mail_text": "Това ще изпрати имейл, използвайки горната конфигурация, до вашия имейл {email}.",
+                "smtp_heading": "SMTP настройки",
+                "smtp_description": "",
                 "suppress_bounced_label": "",
                 "suppress_bounced_help": "",
+                "title": "=> core.ref.email",
                 "webhook_password_label": "",
                 "webhook_url_label": "",
                 "webhook_url_help": "",
                 "webhook_url_provision_help": "",
                 "webhook_username_label": "",
                 "webhook_username_help": ""
+            },
+            "email_bounces": {
+                "title": "",
+                "about": "",
+                "refresh": "",
+                "load_error": "",
+                "period_hour": "",
+                "period_week": "",
+                "period_month": "",
+                "period_total": "",
+                "affected": "",
+                "recovered": "",
+                "not_configured": "",
+                "view_affected": ""
             },
             "extension": {
                 "abandoned_no_replacement": "",
@@ -491,6 +510,7 @@
                 "disabled": "Деактивирано",
                 "enable_to_see": "Активирайте разширението, за да видите и промените настройките.",
                 "enabled": "Активирано",
+                "general_tab": "",
                 "info_links": {
                     "discuss": "Обсъждане",
                     "documentation": "Документация",
@@ -501,6 +521,7 @@
                 },
                 "no_permissions": "Това разширение няма права.",
                 "no_settings": "Това разширение няма настройки.",
+                "no_settings_or_permissions": "",
                 "open_modal": "Отвори настройките",
                 "permissions_title": "Права",
                 "purge_button": "Изчистване",
@@ -519,8 +540,6 @@
                     "title_extension": ""
                 },
                 "safe_mode_warning": "",
-                "general_tab": "",
-                "no_settings_or_permissions": "",
                 "unsaved_changes": ""
             },
             "header": {
@@ -591,6 +610,7 @@
                 "participate_heading": "Участие",
                 "post_without_throttle_label": "Отговори множество пъти без да чакаш",
                 "read_heading": "Прочети",
+                "remove_scope_button": "",
                 "remove_scope_label": "",
                 "remove_scope_confirmation": "",
                 "rename_discussions_label": "Преименувай дискусиите",
@@ -602,8 +622,7 @@
                 "view_forum_label": "Прегледай форума (дискусии и потребители)",
                 "view_hidden_groups_label": "Прегледай скритите групови значки",
                 "view_last_seen_at_label": "Винаги виждай времето на последно посещение на потребителя",
-                "view_post_ips_label": "Прегледай IP адресите на публикациите",
-                "remove_scope_button": ""
+                "view_post_ips_label": "Прегледай IP адресите на публикациите"
             },
             "permissions_controls": {
                 "allow_indefinitely_button": "Неограничено",
@@ -628,13 +647,14 @@
             },
             "upload_image": {
                 "remove_button": "=> core.ref.remove",
-                "upload_button": "Изберете изображение...",
                 "set_by_extension_text": "",
-                "set_in_code_text": ""
+                "set_in_code_text": "",
+                "upload_button": "Изберете изображение..."
             },
             "users": {
                 "create_user_button": "Нов Потребител",
                 "description": "Разделен на страници списък с всички потребители на вашия форум.",
+                "filters_label": "",
                 "grid": {
                     "columns": {
                         "display_name": {
@@ -644,6 +664,10 @@
                             "title": "=> core.ref.email",
                             "visibility_hide": "Скриване на имейл адреса",
                             "visibility_show": "Показване на имейл адреса"
+                        },
+                        "email_bounced": {
+                            "title": "",
+                            "bounced": ""
                         },
                         "group_badges": {
                             "no_badges": "Нито един",
@@ -665,37 +689,13 @@
                         "username": {
                             "profile_link_tooltip": "Посети профила на {username}",
                             "title": "=> core.ref.username"
-                        },
-                        "email_bounced": {
-                            "title": "",
-                            "bounced": ""
                         }
                     },
                     "invalid_column_content": "Невалидно"
                 },
                 "search_placeholder": "=> core.ref.search_users",
                 "title": "=> core.ref.users",
-                "total_users": "Общо потребители: {count}",
-                "filters_label": ""
-            },
-            "streaming-warning": {
-                "check_again_button": "",
-                "detail": "",
-                "label": ""
-            },
-            "email_bounces": {
-                "title": "",
-                "about": "",
-                "refresh": "",
-                "load_error": "",
-                "period_hour": "",
-                "period_week": "",
-                "period_month": "",
-                "period_total": "",
-                "affected": "",
-                "recovered": "",
-                "not_configured": "",
-                "view_affected": ""
+                "total_users": "Общо потребители: {count}"
             }
         },
         "forum": {
@@ -714,12 +714,12 @@
             },
             "composer": {
                 "close_tooltip": "Затвори",
+                "discard_button": "",
                 "exit_full_screen_tooltip": "Изход от пълен екран",
                 "full_screen_tooltip": "Пълен екран",
+                "keep_writing_button": "",
                 "minimize_tooltip": "Минимизиране",
                 "preview_tooltip": "Преглед",
-                "discard_button": "",
-                "keep_writing_button": "",
                 "restore_tooltip": ""
             },
             "composer_discussion": {
@@ -790,16 +790,16 @@
             "index": {
                 "all_discussions_link": "=> core.ref.all_discussions",
                 "cannot_start_discussion_button": "Не можете да започнете дискусия",
+                "mark_all_as_read_button": "",
                 "mark_all_as_read_confirmation": "Сигурни ли сте, че искате да отбележите всички дискусии като прочетени?",
                 "mark_all_as_read_tooltip": "=> core.ref.mark_all_as_read",
+                "mark_filtered_as_read_button": "",
+                "mark_filtered_as_read_confirmation": "",
                 "meta_title_text": "=> core.ref.all_discussions",
                 "refresh_tooltip": "",
                 "start_discussion_button": "=> core.ref.start_a_discussion",
                 "skip_to_main_content": "",
-                "toggle_sidenav_dropdown_accessible_label": "Превключете падащото меню за навигация",
-                "mark_all_as_read_button": "",
-                "mark_filtered_as_read_button": "",
-                "mark_filtered_as_read_confirmation": ""
+                "toggle_sidenav_dropdown_accessible_label": "Превключете падащото меню за навигация"
             },
             "index_sort": {
                 "az_button": "",
@@ -823,6 +823,7 @@
                 "username_or_email_placeholder": ""
             },
             "notifications": {
+                "delete_all_button": "",
                 "delete_all_confirm": "",
                 "delete_all_tooltip": "Изтриване на всички уведомления",
                 "discussion_renamed_text": "{username} промени заглавието",
@@ -831,8 +832,7 @@
                 "mark_as_read_tooltip": "Маркиране като прочетено",
                 "title": "=> core.ref.notifications",
                 "toggle_dropdown_accessible_label": "Преглед на уведомления",
-                "tooltip": "=> core.ref.notifications",
-                "delete_all_button": ""
+                "tooltip": "=> core.ref.notifications"
             },
             "post": {
                 "edited_text": "Редактирано",
@@ -977,6 +977,10 @@
                 "edit_button": "=> core.ref.edit",
                 "toggle_dropdown_accessible_label": "Превключи падащото меню за контрол на потребителя"
             },
+            "user_email_bounced": {
+                "alert_message": "",
+                "update_button": ""
+            },
             "user_email_confirmation": {
                 "alert_message": "=> core.ref.confirmation_email_sent",
                 "resend_button": "Изпрати отново имейл за потвърждение",
@@ -984,10 +988,6 @@
             },
             "welcome_hero": {
                 "hide": "Скрийте съобщението за добре дошли"
-            },
-            "user_email_bounced": {
-                "alert_message": "",
-                "update_button": ""
             }
         },
         "lib": {
@@ -1003,6 +1003,10 @@
             "badge": {
                 "hidden_tooltip": "Скрито"
             },
+            "confirm_modal": {
+                "cancel_button": "",
+                "confirm_button": ""
+            },
             "dropdown": {
                 "toggle_dropdown_accessible_label": "Превключване на падащо меню"
             },
@@ -1010,6 +1014,7 @@
                 "label": "{label}:"
             },
             "edit_user": {
+                "clear_email_bounce_label": "",
                 "activate_button": "Активиране на потребител",
                 "email_heading": "=> core.ref.email",
                 "email_label": "=> core.ref.email",
@@ -1021,8 +1026,7 @@
                 "title": "=> core.ref.edit_user",
                 "username_heading": "=> core.ref.username",
                 "username_label": "=> core.ref.username",
-                "nothing_available": "Не ви е разрешено да редактирате този потребител.",
-                "clear_email_bounce_label": ""
+                "nothing_available": "Не ви е разрешено да редактирате този потребител."
             },
             "error": {
                 "circular_dependencies_message": "Засечени са циклични зависимости: {extensions}. Прекратяване. Моля, деактивирайте едно от разширенията и опитайте отново.",
@@ -1074,6 +1078,9 @@
                     }
                 },
                 "users": {
+                    "bounced": {
+                        "key": ""
+                    },
                     "email": {
                         "key": "",
                         "hint": ""
@@ -1081,14 +1088,42 @@
                     "group": {
                         "key": "",
                         "hint": ""
-                    },
-                    "bounced": {
-                        "key": ""
                     }
                 }
             },
             "group_selector": {
                 "placeholder": ""
+            },
+            "icon_image_input": {
+                "remove_button": "",
+                "replace_button": "",
+                "upload_button": ""
+            },
+            "icon_picker": {
+                "count_text": "",
+                "families": {
+                    "brands": "",
+                    "classic": "",
+                    "duotone": "",
+                    "sharp": "",
+                    "sharp_duotone": ""
+                },
+                "family_label": "",
+                "forced_style_text": "",
+                "label": "",
+                "more_text": "",
+                "no_results_text": "",
+                "open_button": "",
+                "remove_button": "",
+                "search_placeholder": "",
+                "unreadable_text": "",
+                "use_button": "",
+                "weights": {
+                    "light": "",
+                    "regular": "",
+                    "solid": "",
+                    "thin": ""
+                }
             },
             "input": {
                 "clear_button": ""
@@ -1186,41 +1221,6 @@
                 "humanTimeLong": "",
                 "scrubber": "",
                 "userListJoinDate": ""
-            },
-            "confirm_modal": {
-                "cancel_button": "",
-                "confirm_button": ""
-            },
-            "icon_image_input": {
-                "remove_button": "",
-                "replace_button": "",
-                "upload_button": ""
-            },
-            "icon_picker": {
-                "count_text": "",
-                "families": {
-                    "brands": "",
-                    "classic": "",
-                    "duotone": "",
-                    "sharp": "",
-                    "sharp_duotone": ""
-                },
-                "family_label": "",
-                "forced_style_text": "",
-                "label": "",
-                "more_text": "",
-                "no_results_text": "",
-                "open_button": "",
-                "remove_button": "",
-                "search_placeholder": "",
-                "unreadable_text": "",
-                "use_button": "",
-                "weights": {
-                    "light": "",
-                    "regular": "",
-                    "solid": "",
-                    "thin": ""
-                }
             }
         },
         "views": {
@@ -1263,9 +1263,6 @@
                 "method_not_allowed": "",
                 "not_authenticated": "Нямате права да достъпите тази страница. Опитайте отново след като влезете в профила си.",
                 "not_found": "Страницата, която търсите, не може да бъде намерена.",
-                "not_found_return_link": "Върнете се към {forum}",
-                "permission_denied": "Нямате право да достъпите тази страница.",
-                "unknown": "Възникна грешка при опита за зареждане на тази страница.",
                 "not_found_actions_label": "",
                 "not_found_description": "",
                 "not_found_discussions_link": "",
@@ -1273,7 +1270,10 @@
                 "not_found_search_button": "",
                 "not_found_search_label": "",
                 "not_found_search_placeholder": "",
-                "not_found_title": ""
+                "not_found_title": "",
+                "not_found_return_link": "Върнете се към {forum}",
+                "permission_denied": "Нямате право да достъпите тази страница.",
+                "unknown": "Възникна грешка при опита за зареждане на тази страница."
             },
             "index": {
                 "all_discussions_heading": "=> core.ref.all_discussions",
@@ -1297,6 +1297,10 @@
                 "title": "",
                 "too_many_attempts_message": ""
             },
+            "offline": {
+                "text": "",
+                "title": ""
+            },
             "reset_password": {
                 "confirm_password_label": "Потвърдете новата парола",
                 "new_password_label": "Нова парола",
@@ -1312,24 +1316,20 @@
                 "success_message": "",
                 "invalid_message": ""
             },
-            "offline": {
-                "text": "",
-                "title": ""
-            },
             "unsubscribe_email_error": {
                 "title": ""
             }
         },
         "api": {
+            "app_icon_too_small_message": "",
+            "image_set_by_code_message": "",
+            "image_set_by_theme_message": "",
             "invalid_username_message": "",
             "invalid_filter_type": {
                 "must_be_numeric_message": "Филтърът {filter} трябва да бъде само числа.",
                 "must_not_be_array_message": "Филтърът {filter} не трябва да бъде масив.",
                 "must_not_be_multidimensional_array_message": "Филтърът {filter} не трябва да бъде многомерен масив."
-            },
-            "app_icon_too_small_message": "",
-            "image_set_by_code_message": "",
-            "image_set_by_theme_message": ""
+            }
         },
         "email": {
             "greeting": "",
@@ -1344,12 +1344,12 @@
                 "footer": {
                     "main_text": "",
                     "main_text_plain": "",
+                    "main_text_generic": "",
+                    "main_text_generic_plain": "",
                     "unsubscribe_text": "",
                     "unsubscribe_text_plain": "",
                     "settings_text": "",
-                    "settings_text_plain": "",
-                    "main_text_generic": "",
-                    "main_text_generic_plain": ""
+                    "settings_text_plain": ""
                 }
             },
             "activate_account": {
@@ -1400,6 +1400,9 @@
             "generic_confirmation_message": "Сигурни ли сте, че искате да продължите? Това действие не може да бъде отменено.",
             "icon": "Иконка",
             "icon_text": "Въведете името на който и да е <a>FontAwesome</a>, <em>включително</em> префикса <code>fas fa-</code>.",
+            "icon_image": "",
+            "icon_image_text": "",
+            "icon_image_animated_webp_text": "",
             "invalid_login_message": "",
             "light_hc_mode_label": "",
             "light_mode_label": "",
@@ -1443,10 +1446,7 @@
             "users": "Потребители",
             "view": "Преглед",
             "write_a_reply": "Напиши отговор...",
-            "you": "Вие",
-            "icon_image": "",
-            "icon_image_text": "",
-            "icon_image_animated_webp_text": ""
+            "you": "Вие"
         },
         "group": {
             "admin": "Администратор",

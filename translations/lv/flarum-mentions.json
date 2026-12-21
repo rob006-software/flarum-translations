@@ -4,15 +4,15 @@
             "permissions": {
                 "mention_groups_label": "Miniet grupas"
             },
-            "settings": {
-                "allow_username_format_label": "Atļaut lietotājvārda pieminēšanas formātu (@username)",
-                "allow_username_format_text": "Pašreizējais lietotāju pieminēšanas formāts ir @\"Redāmais nosaukums\"#ID.\nŠis iestatījums ļauj izmantot veco @Username formātu, taču saglabāšanas laikā tas joprojām tiks pārveidots jaunajā formātā.\n"
-            },
             "sections": {
                 "format": {
                     "description": "",
                     "label": ""
                 }
+            },
+            "settings": {
+                "allow_username_format_label": "Atļaut lietotājvārda pieminēšanas formātu (@username)",
+                "allow_username_format_text": "Pašreizējais lietotāju pieminēšanas formāts ir @\"Redāmais nosaukums\"#ID.\nŠis iestatījums ļauj izmantot veco @Username formātu, taču saglabāšanas laikā tas joprojām tiks pārveidots jaunajā formātā.\n"
             }
         },
         "forum": {
@@ -32,13 +32,13 @@
             },
             "post": {
                 "mentioned_by_more_text": "Vēl {count} atbildes.",
+                "mentioned_by_self_only_text": "",
                 "mentioned_by_self_text": "{users} atbildēja uz šo.",
                 "mentioned_by_text": "{users} atbildēja uz šo.",
                 "others_text": "=> core.ref.some_others",
                 "quote_button": "Citāts",
                 "reply_link": "=> core.ref.reply",
-                "you_text": "=> core.ref.you",
-                "mentioned_by_self_only_text": ""
+                "you_text": "=> core.ref.you"
             },
             "settings": {
                 "notify_post_mentioned_label": "Kāds atbild uz vienu no maniem ierakstiem",

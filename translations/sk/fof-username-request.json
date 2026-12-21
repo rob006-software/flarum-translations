@@ -2,9 +2,11 @@
     "fof-username-request": {
         "admin": {
             "permissions": {
+                "clear_history": "",
                 "moderate_requests": "Schvaľovať žiadosti o zmenu používateľského mena/prezývky",
                 "request_nickname": "Požiadať o zmenu prezývky",
-                "request_username": "Požiadať o zmenu mena"
+                "request_username": "Požiadať o zmenu mena",
+                "view_history": ""
             }
         },
         "forum": {
@@ -36,7 +38,8 @@
                     "delete_button": "Vymazať požiadavku",
                     "confirmation_message": "Vaša žiadosť o zmenu prezývky bola odoslaná a čaká na akceptovanie.",
                     "dismiss_button": "=> core.ref.okay",
-                    "deleted": "Požiadavka o zmenu prezývky odstránená."
+                    "deleted": "Požiadavka o zmenu prezývky odstránená.",
+                    "unchanged_message": ""
                 }
             },
             "username_modals": {
@@ -67,7 +70,8 @@
                     "delete_button": "Odstrániť požiadavku",
                     "confirmation_message": "Vaša žiadosť o zmenu mena bola odoslaná a čaká na schválenie.",
                     "dismiss_button": "=> core.ref.okay",
-                    "deleted": "Žiadosť o zmenu mena odstránená."
+                    "deleted": "Žiadosť o zmenu mena odstránená.",
+                    "unchanged_message": ""
                 }
             },
             "pending_requests": {
@@ -85,7 +89,9 @@
                 "username_request_button": "Zmeniť meno"
             },
             "user": {
-                "name_history_link": "História mien"
+                "name_history_link": "História mien",
+                "clear_history_button": "",
+                "clear_history_confirmation": ""
             }
         },
         "ref": {
@@ -117,6 +123,7 @@
                     "nickname_request_rejected": "",
                     "username_requested": "",
                     "username_request_approved": "",
+                    "username_history_cleared": "",
                     "username_request_rejected": ""
                 }
             }

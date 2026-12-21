@@ -4,15 +4,15 @@
             "permissions": {
                 "mention_groups_label": "समूहों का उल्लेख करें"
             },
-            "settings": {
-                "allow_username_format_label": "उपयोगकर्ता नाम उल्लेख प्रारूप की अनुमति दें (@username)",
-                "allow_username_format_text": "उपयोगकर्ता उल्लेखों के लिए वर्तमान प्रारूप @\"प्रदर्शन नाम\"#ID है।\nयह सेटिंग @Username के पुराने प्रारूप का उपयोग करने की अनुमति देती है, हालाँकि इसे सहेजने पर यह अभी भी नए प्रारूप में परिवर्तित हो जाएगा।\n"
-            },
             "sections": {
                 "format": {
                     "description": "",
                     "label": ""
                 }
+            },
+            "settings": {
+                "allow_username_format_label": "उपयोगकर्ता नाम उल्लेख प्रारूप की अनुमति दें (@username)",
+                "allow_username_format_text": "उपयोगकर्ता उल्लेखों के लिए वर्तमान प्रारूप @\"प्रदर्शन नाम\"#ID है।\nयह सेटिंग @Username के पुराने प्रारूप का उपयोग करने की अनुमति देती है, हालाँकि इसे सहेजने पर यह अभी भी नए प्रारूप में परिवर्तित हो जाएगा।\n"
             }
         },
         "forum": {
@@ -32,13 +32,13 @@
             },
             "post": {
                 "mentioned_by_more_text": "अधिक उत्तर {count} करें।",
+                "mentioned_by_self_only_text": "",
                 "mentioned_by_self_text": "इस पर {users} ने जवाब दिया।",
                 "mentioned_by_text": "इस पर {users} ने जवाब दिया।",
                 "others_text": "=> core.ref.some_others",
                 "quote_button": "उद्धरण",
                 "reply_link": "=> core.ref.reply",
-                "you_text": "=> core.ref.you",
-                "mentioned_by_self_only_text": ""
+                "you_text": "=> core.ref.you"
             },
             "settings": {
                 "notify_post_mentioned_label": "कोई मेरी पोस्ट का उत्तर देता है",

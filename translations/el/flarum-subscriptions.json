@@ -28,16 +28,16 @@
             "sub_controls": {
                 "follow_button": "=> flarum-subscriptions.ref.follow",
                 "following_button": "=> flarum-subscriptions.ref.following",
+                "following_option": "",
                 "following_text": "Να ειδοποιούμαι για όλες τις απαντήσεις.",
                 "ignoring_button": "=> flarum-subscriptions.ref.ignoring",
+                "ignoring_option": "",
                 "ignoring_text": "Να μην ειδοποιούμαι ποτέ. Απόκρυψη από την λίστα συζητήσεων.",
                 "not_following_button": "Δεν ακολουθώ",
+                "not_following_option": "",
                 "not_following_text": "Να ειδοποιούμαι μόνο όταν κάποιος με κάνει @tag.",
                 "notify_alert_tooltip": "Λάβετε μια ειδοποίηση στο forum όταν υπάρχουν νέες δημοσιεύσεις",
-                "notify_email_tooltip": "Λάβετε ένα e-mail όταν υπάρχουν νέες δημοσιεύσεις",
-                "following_option": "",
-                "ignoring_option": "",
-                "not_following_option": ""
+                "notify_email_tooltip": "Λάβετε ένα e-mail όταν υπάρχουν νέες δημοσιεύσεις"
             }
         },
         "email": {

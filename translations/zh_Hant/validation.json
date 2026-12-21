@@ -8,6 +8,8 @@
         "alpha": ":attribute 只能包含英文字母。",
         "alpha_dash": ":attribute 只能包含英文字母、數字、連字號（-）及底線（_）。",
         "alpha_num": ":attribute 只能包含英文字母與數字。",
+        "animated_webp": "",
+        "animation_resolution": "",
         "array": ":attribute 必須為陣列。",
         "ascii": ":attribute 只能包含 ASCII 字元。",
         "before": ":attribute 必須是 :date 之前的日期。",
@@ -41,6 +43,8 @@
         "exists": "所選的 :attribute 無效。",
         "extensions": ":attribute 的副檔名必須為：:values。",
         "file": ":attribute 必須為檔案。",
+        "file_too_large": ":attribute 過大。",
+        "file_upload_failed": ":attribute 上傳失敗。",
         "filled": ":attribute 不可為空。",
         "gt": {
             "array": ":attribute 必須超過 :value 個項目。",
@@ -154,10 +158,6 @@
             "name_plural": "複數名稱",
             "tag_count_primary": "主要標籤數量",
             "tag_count_secondary": "次要標籤數量"
-        },
-        "animated_webp": "",
-        "animation_resolution": "",
-        "file_too_large": ":attribute 過大。",
-        "file_upload_failed": ":attribute 上傳失敗。"
+        }
     }
 }

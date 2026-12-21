@@ -65,6 +65,7 @@
                     "tag": "标签 #{id}",
                     "user": "用户 #{id}"
                 },
+                "unknownPostUser": "",
                 "genericResource": {
                     "comment": "回复",
                     "post": "帖子"
@@ -80,9 +81,9 @@
                     "session": "网页会话",
                     "api_key": "API 密钥",
                     "access_token": "访问令牌",
+                    "mcp": "",
                     "cli": "命令行",
-                    "unknown": "未知客户端",
-                    "mcp": ""
+                    "unknown": "未知客户端"
                 },
                 "controls": {
                     "title": "操作",
@@ -146,25 +147,25 @@
                     "avatar_removed": "移除了 {username} 的头像",
                     "created": "为 {username} 创建了账号",
                     "deleted": "删除了用户 {username}",
+                    "email_bounced": "",
+                    "email_bounced_unmatched": "",
                     "email_changed": "修改了 {username} 的邮箱：{old_email} → {new_email}",
                     "email_change_requested": "请求将 {username} 的邮箱变更为 {new_email}",
+                    "email_complained": "",
+                    "email_complained_unmatched": "",
                     "groups_changed": "修改了 {username} 的用户组：{old_groups} → {new_groups}",
                     "logged_in": "登录了 {username} 的账号",
                     "logged_in_with_provider": "通过 {provider} 登录了 {username} 的账号",
                     "logged_out": "登出了 {username} 的账号",
+                    "logged_out_everywhere": "",
+                    "login_failed": "",
+                    "login_failed_unmatched": "",
                     "password_changed": "修改了 {username} 的密码",
                     "password_change_requested": "请求修改 {username} 的密码",
                     "password_reset_attempted": "请求重置 {username} 的密码",
                     "password_reset_attempted_unmatched": "请求重置未注册邮箱 {email} 的密码",
                     "provider_connected": "为 {username} 的账号绑定了 {provider}",
                     "username_changed": "修改了 {username} 的用户名：{old_username} → {new_username}",
-                    "email_bounced": "",
-                    "email_bounced_unmatched": "",
-                    "email_complained": "",
-                    "email_complained_unmatched": "",
-                    "logged_out_everywhere": "",
-                    "login_failed": "",
-                    "login_failed_unmatched": "",
                     "bio_changed": "已编辑{username}的个人简介",
                     "impersonated": "作为 {username} 登录",
                     "nickname_requested": "已为用户 {username} 请求为新昵称 {new_nickname}",
@@ -174,7 +175,6 @@
                     "username_request_approved": "已批准 {username} 的用户名从 {old_username} 更改为 {new_username}",
                     "username_request_rejected": "已驳回{username}的用户名更改请求"
                 },
-                "unknownPostUser": "",
                 "fof_ban_ips": {
                     "banned": "封禁IP{ip}",
                     "unbanned": "解封IP{ip}"

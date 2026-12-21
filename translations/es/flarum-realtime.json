@@ -2,6 +2,10 @@
     "flarum-realtime": {
         "forum": {
             "discussion-removed": "",
+            "session-ended": {
+                "log-in": "",
+                "message": ""
+            },
             "push": {
                 "discussion-list-new-activity": "{count, plural, one {Mostrar # discusión actualizada} other {Mostrar # discusiones actualizadas}}",
                 "discussion-list-new-activity-with-auto-release": "{count, plural, one {# discusión tiene actividad actualizada y se mostrará en {releaseTimeout} segundos.} other {# discusiones tienen actividad actualizada y se mostrarán en {releaseTimeout} segundos.}} Haz clic para mostrar ahora."
@@ -25,30 +29,12 @@
                         "label": "Mostrar quién está escribiendo"
                     }
                 }
-            },
-            "session-ended": {
-                "log-in": "",
-                "message": ""
             }
         },
         "admin": {
             "permission": {
                 "view-all-typing": "",
                 "view-who-types": "Ver quién está escribiendo"
-            },
-            "settings": {
-                "release-discussion-updates": "Actualizaciones de DiscussionList",
-                "release-discussion-updates-help": "Cuando se habilita, nuevas discusiones serán enviadas hacia el <code>DiscussionList</code> en el intervalo definido a continuación.",
-                "release-discussion-updates-interval": "Intervalo para enviar automáticamente nuevas actividades de discusión",
-                "release-discussion-updates-interval-help": "En segundos. 0 significa que no hay envío automático.",
-                "notification-toast-dismiss-after": "Duración de la notificación emergente",
-                "notification-toast-dismiss-after-help": "Cuánto tiempo (en segundos) permanece en pantalla una notificación emergente en tiempo real antes de que se descarte automáticamente. Establezca el valor en 0 para desactivar las notificaciones emergentes.",
-                "typing-indicator": "Indicador de escritura",
-                "typing-indicator-help": "Cuando está habilitada, sujeto a permisos, los usuarios pueden ver el número de otros usuarios que están escribiendo en una conversación. Cuando está deshabilitada, la actividad de escritura se elimina tanto de la interfaz de usuario como de la carga útil del websocket.",
-                "index-typing-indicator": "",
-                "index-typing-indicator-help": "",
-                "index-typing-indicator-restricted": "",
-                "index-typing-indicator-restricted-help": ""
             },
             "sections": {
                 "discussion-list": {
@@ -63,6 +49,20 @@
                     "description": "",
                     "label": ""
                 }
+            },
+            "settings": {
+                "release-discussion-updates": "Actualizaciones de DiscussionList",
+                "release-discussion-updates-help": "Cuando se habilita, nuevas discusiones serán enviadas hacia el <code>DiscussionList</code> en el intervalo definido a continuación.",
+                "release-discussion-updates-interval": "Intervalo para enviar automáticamente nuevas actividades de discusión",
+                "release-discussion-updates-interval-help": "En segundos. 0 significa que no hay envío automático.",
+                "notification-toast-dismiss-after": "Duración de la notificación emergente",
+                "notification-toast-dismiss-after-help": "Cuánto tiempo (en segundos) permanece en pantalla una notificación emergente en tiempo real antes de que se descarte automáticamente. Establezca el valor en 0 para desactivar las notificaciones emergentes.",
+                "typing-indicator": "Indicador de escritura",
+                "typing-indicator-help": "Cuando está habilitada, sujeto a permisos, los usuarios pueden ver el número de otros usuarios que están escribiendo en una conversación. Cuando está deshabilitada, la actividad de escritura se elimina tanto de la interfaz de usuario como de la carga útil del websocket.",
+                "index-typing-indicator": "",
+                "index-typing-indicator-help": "",
+                "index-typing-indicator-restricted": "",
+                "index-typing-indicator-restricted-help": ""
             }
         }
     }

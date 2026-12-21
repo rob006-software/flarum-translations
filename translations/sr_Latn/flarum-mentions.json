@@ -4,15 +4,15 @@
             "permissions": {
                 "mention_groups_label": ""
             },
-            "settings": {
-                "allow_username_format_label": "Dozvoli format pominjanja korisničkog imena (@korisničkoime)",
-                "allow_username_format_text": "Trenutni format za pominjanje korisnika je @\"Prikazano ime\"#ID.\nOvo podešavanje dozvoljava korišćenje starog formata @korisničkoime, ali će i dalje biti konvertovano u novi format nakon čuvanja.\n"
-            },
             "sections": {
                 "format": {
                     "description": "",
                     "label": ""
                 }
+            },
+            "settings": {
+                "allow_username_format_label": "Dozvoli format pominjanja korisničkog imena (@korisničkoime)",
+                "allow_username_format_text": "Trenutni format za pominjanje korisnika je @\"Prikazano ime\"#ID.\nOvo podešavanje dozvoljava korišćenje starog formata @korisničkoime, ali će i dalje biti konvertovano u novi format nakon čuvanja.\n"
             }
         },
         "forum": {
@@ -32,13 +32,13 @@
             },
             "post": {
                 "mentioned_by_more_text": "",
+                "mentioned_by_self_only_text": "",
                 "mentioned_by_self_text": "{users} ste odgovorili na ovo.",
                 "mentioned_by_text": "{users} je odgovorio/la na ovo.",
                 "others_text": "=> core.ref.some_others",
                 "quote_button": "Citirajte",
                 "reply_link": "=> core.ref.reply",
-                "you_text": "=> core.ref.you",
-                "mentioned_by_self_only_text": ""
+                "you_text": "=> core.ref.you"
             },
             "settings": {
                 "notify_post_mentioned_label": "Ako neko odgovori na neki od mojih odgovora",

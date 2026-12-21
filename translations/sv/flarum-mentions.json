@@ -4,15 +4,15 @@
             "permissions": {
                 "mention_groups_label": "Nämn grupper"
             },
-            "settings": {
-                "allow_username_format_label": "Tillåt format för omnämnande av användarnamn (@Användarnamn)",
-                "allow_username_format_text": "Det nuvarande formatet för omnämnanden av användare är @\"Visningsnamn\"#ID.\nDenna inställning gör det möjligt att använda det gamla formatet @Användarnamn, men det kommer ändå att konverteras till det nya formatet vid sparande.\n"
-            },
             "sections": {
                 "format": {
                     "description": "",
                     "label": ""
                 }
+            },
+            "settings": {
+                "allow_username_format_label": "Tillåt format för omnämnande av användarnamn (@Användarnamn)",
+                "allow_username_format_text": "Det nuvarande formatet för omnämnanden av användare är @\"Visningsnamn\"#ID.\nDenna inställning gör det möjligt att använda det gamla formatet @Användarnamn, men det kommer ändå att konverteras till det nya formatet vid sparande.\n"
             }
         },
         "forum": {
@@ -32,13 +32,13 @@
             },
             "post": {
                 "mentioned_by_more_text": "{count} fler inlägg.",
+                "mentioned_by_self_only_text": "",
                 "mentioned_by_self_text": "{users} svarade på detta.",
                 "mentioned_by_text": "{users} svarade på detta.",
                 "others_text": "=> core.ref.some_others",
                 "quote_button": "Citera",
                 "reply_link": "=> core.ref.reply",
-                "you_text": "=> core.ref.you",
-                "mentioned_by_self_only_text": ""
+                "you_text": "=> core.ref.you"
             },
             "settings": {
                 "notify_post_mentioned_label": "Någon svarar på ett av mina inlägg",

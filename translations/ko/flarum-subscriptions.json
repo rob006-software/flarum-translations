@@ -28,16 +28,16 @@
             "sub_controls": {
                 "follow_button": "=> flarum-subscriptions.ref.follow",
                 "following_button": "팔로우 됨",
+                "following_option": "",
                 "following_text": "모든 답장에 대해 알림을 받습니다.",
                 "ignoring_button": "=> flarum-subscriptions.ref.ignoring",
+                "ignoring_option": "",
                 "ignoring_text": "알림을 받지 않고 토의 목록에서도 숨깁니다.",
                 "not_following_button": "팔로우 안함",
+                "not_following_option": "",
                 "not_following_text": "언급된 경우에만 알림을 받습니다.",
                 "notify_alert_tooltip": "새로운 게시물이 있을 때 포럼 통지를 받습니다",
-                "notify_email_tooltip": "새로운 게시물이 있을 때 이메일을 받습니다",
-                "following_option": "",
-                "ignoring_option": "",
-                "not_following_option": ""
+                "notify_email_tooltip": "새로운 게시물이 있을 때 이메일을 받습니다"
             }
         },
         "email": {

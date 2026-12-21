@@ -20,7 +20,7 @@
                 },
                 "user_table_data": {
                     "title": "User Table Data",
-                    "help_text": "On the most part, any columns added to the <code>user</code> table will be handled automatically, both for exporting data and for erasure.\nHowever, there are some special cases, which are listed below.\n",
+                    "help_text": "Columns added to the <code>user</code> table are exported automatically, and nullable columns are cleared automatically when a user is anonymized.\nNon-nullable columns keep their value when a user is anonymized, so an extension that stores personal data in one must anonymize it with its own data type.\nHowever, there are some special cases, which are listed below.\n",
                     "column": "Column",
                     "type": "Type",
                     "nullable": "Nullable",
@@ -41,6 +41,20 @@
                 "process_erasure": "Process erasure requests",
                 "process_export_for_others": "Request and receive data exports for other users",
                 "see_anonymized_user_badges": "See anonymized user badges"
+            },
+            "sections": {
+                "anonymization": {
+                    "description": "How anonymized members are named once their data has been erased.",
+                    "label": "Anonymization"
+                },
+                "erasure": {
+                    "description": "Which erasure methods members can request and which one is used by default.",
+                    "label": "Erasure requests"
+                },
+                "overview": {
+                    "description": "Which data is exported and erased, including data registered by other extensions.",
+                    "label": "Data overview"
+                }
             },
             "settings": {
                 "allow_anonymization": "Allow anonymization for erasure requests",
@@ -69,20 +83,6 @@
                         }
                     }
                 }
-            },
-            "sections": {
-                "anonymization": {
-                    "description": "How anonymized members are named once their data has been erased.",
-                    "label": "Anonymization"
-                },
-                "erasure": {
-                    "description": "Which erasure methods members can request and which one is used by default.",
-                    "label": "Erasure requests"
-                },
-                "overview": {
-                    "description": "Which data is exported and erased, including data registered by other extensions.",
-                    "label": "Data overview"
-                }
             }
         },
         "lib": {
@@ -93,6 +93,11 @@
                 },
                 "discussions": {
                     "export_description": "Exports all discussions the user has started. Data restricted to title and creation date."
+                },
+                "emailbounceevents": {
+                    "anonymize_description": "Removes the email address from the user's email bounce history, keeping anonymous records for statistics.",
+                    "delete_description": "Deletes the user's email bounce history.",
+                    "export_description": "Exports the user's email bounce and spam-complaint history."
                 },
                 "forum": {
                     "export_description": "Exports the forum title, url, username, email and the current date."
@@ -109,14 +114,9 @@
                     "export_description": "Exports all tokens the user has created. Data restricted to creation date and token type."
                 },
                 "user": {
-                    "anonymize_description": "Sets all columns on the user table to null. Non-nullable columns are set to their default values or special values. Password is changed, preferences set to default and all groups are removed.",
+                    "anonymize_description": "Sets all nullable columns on the user table to null. Username and email are replaced, password is changed, preferences set to default, join date and avatar flags reset and all groups are removed. Other non-nullable columns, such as post counts and columns added by extensions, keep their value.",
                     "delete_description": "Deletes the user from the database.",
                     "export_description": "Exports data from the user table. All columns except id, password."
-                },
-                "emailbounceevents": {
-                    "anonymize_description": "Removes the email address from the user's email bounce history, keeping anonymous records for statistics.",
-                    "delete_description": "Deletes the user's email bounce history.",
-                    "export_description": "Exports the user's email bounce and spam-complaint history."
                 }
             },
             "request_data": {
@@ -157,8 +157,8 @@
                 "title": "Erase {username}'s account",
                 "text": "Are you sure you want to erase {username}'s account?\n\nThis action is irreversible.\n",
                 "modal_delete_button": "Erase using default action",
-                "delete_button": "Erase",
-                "no_method_enabled": "No erasure method is enabled."
+                "no_method_enabled": "No erasure method is enabled.",
+                "delete_button": "Erase"
             },
             "erasure_requests": {
                 "empty_text": "No pending account erasure requests",

@@ -1,193 +1,47 @@
 {
     "flarum-extension-manager": {
         "admin": {
-            "auth_config": {
-                "add_label": "Új hitelesítési módszer",
-                "add_modal": {
-                    "host_label": "Kiszolgáló",
-                    "host_placeholder": "példa: bearer.flarum.org",
-                    "submit_button": "Beküldés",
-                    "token_label": "Token",
-                    "type_label": "Típus",
-                    "unchanged_token_placeholder": "(változatlan)",
-                    "username_placeholder": "",
-                    "secret_placeholder": ""
-                },
-                "delete_confirmation": "Biztos, hogy törli ezt a hitelesítési módszert?",
-                "delete_label": "Hitelesítési módszer törlése",
-                "edit_label": "Hitelesítési módszer szerkesztése",
-                "fields": {
-                    "host": "Kiszolgáló",
-                    "token": "Token",
-                    "username": "",
-                    "password": ""
-                },
-                "no_auth_methods_configured": "Nincs hitelesítési módszer beállítva. Ez egy választható lehetőség, amely lehetővé teszi a privát tárolókból való telepítést.",
-                "remove_button_label": "Hitelesítési módszer törlése",
-                "title": "Hitelesítési módszerek",
-                "types": {
-                    "github-oauth": "GitHub OAuth",
-                    "gitlab-oauth": "GitLab OAuth",
-                    "gitlab-token": "GitLab token",
-                    "bearer": "HTTP Bearer",
-                    "http-basic": ""
-                },
-                "help": "",
-                "stat": "",
-                "remove_host_label": "",
-                "remove_q": "",
-                "submit_button": "",
-                "token_stored": "",
-                "username_stored": "",
-                "show": "",
-                "hide": "",
-                "type_help": {
-                    "github-oauth": "",
-                    "gitlab-token": "",
-                    "bearer": "",
-                    "http-basic": ""
-                },
-                "create_github_token": "",
-                "create_gitlab_token": "",
-                "github_token_note": "",
-                "write_only": ""
+            "actions": {
+                "add": "",
+                "cancel": "",
+                "remove": "",
+                "save": ""
             },
-            "composer": {
-                "add_repository_label": "Tároló hozzáadása",
-                "delete_repository_confirmation": "Biztos, hogy törli ezt a tárolót? Az összes ebből a tárolóból telepített bővítmény törlésre kerül.",
-                "delete_repository_label": "Tároló törlése",
-                "edit_repository_label": "Tároló szerkesztése",
-                "title": "Composer",
-                "minimum_stability": {
-                    "label": "Minimális stabilitás",
-                    "help": "Telepíthető csomagok típusa. Ne változtassa meg, hacsak nem tudja mit csinál.",
-                    "options": {
-                        "stable": "Stabil (ajánlott)",
-                        "rc": "Kiadásra jelölt (RC)",
-                        "beta": "Béta",
-                        "alpha": "Alfa",
-                        "dev": "Fejlesztői verzió"
-                    },
-                    "stat": "",
-                    "recommended": "",
-                    "prefer_stable": "",
-                    "prefer_stable_help": "",
-                    "short": {
-                        "stable": "",
-                        "rc": "",
-                        "alpha": "",
-                        "dev": ""
-                    },
-                    "means": {
-                        "stable": "",
-                        "rc": "",
-                        "beta": "",
-                        "alpha": "",
-                        "dev": ""
-                    }
-                },
-                "repositories": {
-                    "label": "Tárolók",
-                    "help": "További tárolók hozzáadása, hogy csomagokat telepítéssen. Ez egy haladó felhasználóknak szánt funkció, ne adjon hozzá olyan tárolókat, amelyek nem megbízhatóak, mivel arra használhatják őket, hogy rosszindulatú kódokat futtassanak a kiszolgálón.\n",
-                    "types": {
-                        "composer": "composer",
-                        "vcs": "vcs",
-                        "path": "útvonal",
-                        "artifact": ""
-                    },
-                    "add_modal": {
-                        "name_label": "Név",
-                        "type_label": "Típus",
-                        "url": "Webcím",
-                        "submit_button": "Beküldés"
-                    },
-                    "none": "",
-                    "stat": "",
-                    "filter": "",
-                    "no_match": "",
-                    "open": "",
-                    "remove_named": "",
-                    "duplicate": "",
-                    "will_add": "",
-                    "type_help": {
-                        "vcs": "",
-                        "composer": "",
-                        "path": ""
-                    },
-                    "placeholders": {
-                        "vcs": "",
-                        "composer": "",
-                        "path": ""
-                    }
-                },
-                "config_failed": "",
-                "remove_repository_label": ""
+            "page": {
+                "load_failed": "",
+                "load_timeout": "",
+                "try_again": ""
             },
-            "exceptions": {
-                "composer_command_failure": "A végrehajtás sikertelen. Ellenőrizze a composer naplóit a storage/logs/composer könyvtárban.",
-                "extension_already_installed": "A bővítmény már telepítve van.",
-                "extension_not_directly_dependency": "A bővítmény egy másik bővítmény függőségeként van telepítve, nem lehet közvetlenül eltávolítani.",
-                "extension_not_installed": "A bővítmény nem található.",
-                "guessed_cause": {
-                    "extension_incompatible_with_instance": "A bővítmény valószínűleg nem kompatibilis a jelenlegi Flarum példányával.",
-                    "extension_not_found": "A bővítmény nem található vagy nem létezik.",
-                    "extensions_incompatible_with_new_major": "Néhány telepített bővítmény nem kompatibilis a legújabb főverzióval. Várja meg amíg a szerzők kompatibilissé frissítik a bővítnényeket, vagy távolítsa el őket a folytatás előtt.\n"
-                }
-            },
-            "extensions": {
-                "already_installed": "Ez a bővítmény már telepítve van",
-                "check_why_it_failed_updating": "Megjelenítés, hogy miért nem frissült a legújabb verzióra.",
-                "install": "Új bővítmény telepítése",
-                "install_help": "A folytatáshoz adja meg a bővítmény csomagjának nevét. Megadhat egy <semantic_link>szemantikus verziót</semantic_link> a következő formátumban: <code>vendor/package-name:version</code>. Látogassa meg az {link} oldalt a bővítmények böngészéséhez.\n",
-                "proceed": "Tovább",
-                "remove": "Eltávolítás",
-                "successful_install": "{extension} sikeresen telepítve, átirányítás..",
-                "successful_remove": "Bővítmény sikeresen törölve.",
-                "successful_update": "{extension} sikeresen frissítve, átirányítás..",
-                "update": "Frissítés",
-                "update_soft_label": "Frissítés",
-                "update_hard_label": "Kényszerített frissítés",
-                "update_one": "",
-                "repin_confirm": "",
-                "remove_files": "",
-                "remove_confirm": "",
-                "enabled": "",
-                "disabled": "",
-                "version_unknown": "",
-                "library": "",
-                "library_why": "",
-                "path_install": "",
-                "path_install_why": "",
-                "open_settings": "",
-                "learn_more": ""
-            },
-            "file_permissions": "A bővítménykezelő a következő fájlok és könyvtárak olvasási és írási jogosultságait igényli: composer.json, composer.lock, vendor, storage, storage/.composer.\n",
-            "major_updater": {
-                "description": "A nagyobb Flarum-frissítések nem kompatibilisek visszafelé, ami azt jelenti, hogy a jelenleg telepített bővítmények és kézzel végzett módosítások egy része nem feltétlenül működik az új verzióval. A folytatás előtt készítsen biztonsági mentést az adatbázisáról és a fájljairól.\n",
-                "dry_run": "Próbaüzem",
-                "dry_run_help": "A próbaüzem emulálja a frissítést, hogy lássa, hogy a jelenlegi beállítások biztonságosan frissíthetők-e. Ez nem jelenti azt, hogy a kézzel készített egyéni módosítások működni fognak az újabb verzióban.",
-                "failure": {
-                    "desc": "A legutóbbi főverzió-frissítés nem sikerült, néhány telepített bővítmény nem kompatibilis az új főverzióval.",
-                    "why": "Tudjon meg többet"
-                },
-                "title": "Flarum {version} főverzió-frissítés érhető el",
-                "update": "Frissítés"
-            },
-            "minor_update_confirmation": {
-                "content": "Ez minden más bővítményt/csomagot is frissít a rendelkezésre álló frissítésekkel."
-            },
-            "required_php_functions": "A bővítménykezelőhöz a következő PHP függvények engedélyezése szükséges: <code>{functions}</code>. Ha nincs hozzáférése a PHP konfigurációhoz, akkor lépjen kapcsolatba a kiszolgáló üzemeltetőjével.\n",
             "sections": {
                 "discover": {
-                    "description": "Új funkciók és integrációk hozzáadása a Flarum fórumhoz bővítményekkel.",
+                    "title": "Bővítmények",
+                    "search": "Keresés…",
+                    "search_button": "",
+                    "searching": "",
+                    "hint": "",
+                    "against": "",
+                    "no_match": "",
                     "empty_results": "Úgy tűnik, hogy nem érhetők el bővítmények.",
+                    "server_error": "A szolgáltatás jelenleg nem érhető el, próbálja újra később.",
+                    "show_more": "",
+                    "loading_more": "",
+                    "open_packagist": "",
+                    "tabs": {
+                        "label": "",
+                        "all": "",
+                        "themes": "Témák",
+                        "languages": "Nyelvek",
+                        "widgets": "",
+                        "discover": "Felfedezés",
+                        "extensions": "Bővítmények"
+                    },
                     "extension": {
+                        "downloads": "{count, plural, one {{formattedCount} letöltés} other {{formattedCount} letöltés}}",
                         "badges": {
                             "abandoned": "Abbahagyva",
                             "fof": "Friends Of Flarum",
                             "flarum": "Flarum"
                         },
-                        "downloads": "{count, plural, one {{formattedCount} letöltés} other {{formattedCount} letöltés}}",
                         "abandoned_why": "",
                         "abandoned_for": "",
                         "replaced": "",
@@ -197,29 +51,6 @@
                         "installed_as": "",
                         "replacement_installed": ""
                     },
-                    "search": "Keresés…",
-                    "server_error": "A szolgáltatás jelenleg nem érhető el, próbálja újra később.",
-                    "sort": {
-                        "top": "Legtöbbször letöltve"
-                    },
-                    "tabs": {
-                        "discover": "Felfedezés",
-                        "extensions": "Bővítmények",
-                        "languages": "Nyelvek",
-                        "themes": "Témák",
-                        "label": "",
-                        "all": "",
-                        "widgets": ""
-                    },
-                    "title": "Bővítmények",
-                    "search_button": "",
-                    "searching": "",
-                    "hint": "",
-                    "against": "",
-                    "no_match": "",
-                    "show_more": "",
-                    "loading_more": "",
-                    "open_packagist": "",
                     "compat": {
                         "incompatible": "",
                         "incompatible_why": "",
@@ -227,17 +58,18 @@
                         "needs_stability": "",
                         "prerelease": "",
                         "checking": ""
+                    },
+                    "description": "Új funkciók és integrációk hozzáadása a Flarum fórumhoz bővítményekkel.",
+                    "sort": {
+                        "top": "Legtöbbször letöltve"
                     }
                 },
+                "installed": {
+                    "title": ""
+                },
                 "queue": {
-                    "columns": {
-                        "details": "Részletek",
-                        "elapsed_time": "Befejeződött:",
-                        "peak_memory_used": "Memóriahasználat csúcsa",
-                        "operation": "Művelet",
-                        "package": "Csomag",
-                        "status": "Állapot"
-                    },
+                    "title": "Várólista",
+                    "flarum": "",
                     "none": "Még nincsenek feladatok.",
                     "operations": {
                         "extension_install": "Bővítmény telepítése",
@@ -249,6 +81,25 @@
                         "update_minor": "Alverzió-frissítés",
                         "why_not": "Elemzés, hogy a csomag miért nem frissíthető"
                     },
+                    "statuses": {
+                        "failure": "Sikertelen",
+                        "rolled_back": "",
+                        "success": "Sikeres",
+                        "pending": "Függőben",
+                        "running": "Folyamatban"
+                    },
+                    "new_version": "",
+                    "removed_version": "",
+                    "nothing": "",
+                    "migrations": "",
+                    "columns": {
+                        "details": "Részletek",
+                        "elapsed_time": "Befejeződött:",
+                        "peak_memory_used": "Memóriahasználat csúcsa",
+                        "operation": "Művelet",
+                        "package": "Csomag",
+                        "status": "Állapot"
+                    },
                     "output_modal": {
                         "cause_unknown": "Ismeretlen",
                         "command": "Composer parancs",
@@ -256,52 +107,48 @@
                         "output": "Kimenet"
                     },
                     "refresh": "Feladatok listájának frissítése",
-                    "statuses": {
-                        "success": "Sikeres",
-                        "failure": "Sikertelen",
-                        "pending": "Függőben",
-                        "running": "Folyamatban",
-                        "rolled_back": ""
-                    },
-                    "task_just_started": "A feladat épp most indult el",
-                    "title": "Várólista",
-                    "flarum": "",
-                    "new_version": "",
-                    "removed_version": "",
-                    "nothing": "",
-                    "migrations": ""
+                    "task_just_started": "A feladat épp most indult el"
                 },
                 "settings": {
                     "title": "Beállítások és várólista",
                     "description": "A bővítménykezelő beállítása és a várólistában lévő műveletek ellenőrzése."
-                },
-                "installed": {
-                    "title": ""
                 }
             },
-            "settings": {
-                "title": "=> core.ref.settings",
-                "access_warning": "Legyen óvatos, hogy kinek ad hozzáférést az admin területhez, a bővítménykezelővel visszaélhetnek, és olyan csomagokat telepíthetnek, melyek biztonsági incidensekhez vezethetnek.",
-                "debug_mode_warning": "Hibakeresési módban futtatja, a bővítménykezelő nem tudja megfelelően telepíteni és frissíteni a helyi fejlesztői csomagokat. Ilyen célokra használja inkább a parancssoros felületet.",
-                "queue_jobs": "Műveletek futtatása a háttérben lévő várólistán",
-                "queue_jobs_help": "Olvashat az <basic_impl_link>alapvető</basic_impl_link> vagy a <adv_impl_link>fejlettebb</adv_impl_link> várólista-megvalósításról. Győződjön meg róla, hogy a várólista ezt a PHP-verziót használja: {php_version}. Biztosítsa, hogy a <folder_perms_link>mappajogosultságok</folder_perms_link> helyesen vannak beállítva.\n",
-                "task_retention_days": "Feladatok megőrzési napjai",
-                "task_retention_days_help": "A befejezett feladatok adatbázisban való tárolásának napjainak száma. Az ennél régebbi feladatok törlésre kerülnek. 0 értékre állítva az összes feladatot megtartja.\n"
+            "extensions": {
+                "install": "Új bővítmény telepítése",
+                "already_installed": "Ez a bővítmény már telepítve van",
+                "update": "Frissítés",
+                "update_one": "",
+                "repin_confirm": "",
+                "remove": "Eltávolítás",
+                "remove_files": "",
+                "remove_confirm": "",
+                "enabled": "",
+                "disabled": "",
+                "version_unknown": "",
+                "library": "",
+                "library_why": "",
+                "path_install": "",
+                "path_install_why": "",
+                "open_settings": "",
+                "learn_more": "",
+                "check_why_it_failed_updating": "Megjelenítés, hogy miért nem frissült a legújabb verzióra.",
+                "install_help": "A folytatáshoz adja meg a bővítmény csomagjának nevét. Megadhat egy <semantic_link>szemantikus verziót</semantic_link> a következő formátumban: <code>vendor/package-name:version</code>. Látogassa meg az {link} oldalt a bővítmények böngészéséhez.\n",
+                "proceed": "Tovább",
+                "successful_install": "{extension} sikeresen telepítve, átirányítás..",
+                "successful_remove": "Bővítmény sikeresen törölve.",
+                "successful_update": "{extension} sikeresen frissítve, átirányítás..",
+                "update_soft_label": "Frissítés",
+                "update_hard_label": "Kényszerített frissítés"
             },
             "updater": {
                 "up_to_date": "Nincs függőben lévő frissítés.",
-                "check_for_updates": "Frissítések keresése",
-                "flarum": "Flarum Core",
-                "global_update_successful": "Minden csomag sikeresen frissítve.",
-                "last_update_checked_at": "A legutóbbi frissítéskeresés: ",
-                "run_global_update": "Globális frissítés futtatása",
-                "updater_title": "Frissítések",
-                "updater_help": "Ellenőrzi az új bővítmény- és Flarum frissítéseket.",
                 "some_newer": "",
                 "core_newer": "",
                 "some_newer_and_core": "",
                 "check_line": "",
                 "check_now": "",
+                "check_for_updates": "Frissítések keresése",
                 "check_overdue": "",
                 "checking": "",
                 "update_all": "",
@@ -318,6 +165,7 @@
                     "open": "",
                     "dismiss": ""
                 },
+                "flarum": "Flarum Core",
                 "core": {
                     "loading": "",
                     "running": "",
@@ -341,22 +189,12 @@
                         "button": "",
                         "confirm": ""
                     }
-                }
-            },
-            "update_successful": "A Flarum sikeresen frissítve.",
-            "why_not_modal": {
-                "title": "Miért nem frissül?"
-            },
-            "actions": {
-                "add": "",
-                "cancel": "",
-                "remove": "",
-                "save": ""
-            },
-            "page": {
-                "load_failed": "",
-                "load_timeout": "",
-                "try_again": ""
+                },
+                "global_update_successful": "Minden csomag sikeresen frissítve.",
+                "last_update_checked_at": "A legutóbbi frissítéskeresés: ",
+                "run_global_update": "Globális frissítés futtatása",
+                "updater_title": "Frissítések",
+                "updater_help": "Ellenőrzi az új bővítmény- és Flarum frissítéseket."
             },
             "release_notes": {
                 "title": "",
@@ -429,6 +267,128 @@
                 "stop_confirm": "",
                 "stopping": "",
                 "stop_failed": ""
+            },
+            "composer": {
+                "title": "Composer",
+                "config_failed": "",
+                "add_repository_label": "Tároló hozzáadása",
+                "remove_repository_label": "",
+                "repositories": {
+                    "label": "Tárolók",
+                    "help": "További tárolók hozzáadása, hogy csomagokat telepítéssen. Ez egy haladó felhasználóknak szánt funkció, ne adjon hozzá olyan tárolókat, amelyek nem megbízhatóak, mivel arra használhatják őket, hogy rosszindulatú kódokat futtassanak a kiszolgálón.\n",
+                    "none": "",
+                    "stat": "",
+                    "filter": "",
+                    "no_match": "",
+                    "open": "",
+                    "remove_named": "",
+                    "duplicate": "",
+                    "will_add": "",
+                    "types": {
+                        "vcs": "vcs",
+                        "composer": "composer",
+                        "path": "útvonal",
+                        "artifact": ""
+                    },
+                    "type_help": {
+                        "vcs": "",
+                        "composer": "",
+                        "path": ""
+                    },
+                    "placeholders": {
+                        "vcs": "",
+                        "composer": "",
+                        "path": ""
+                    },
+                    "add_modal": {
+                        "name_label": "Név",
+                        "type_label": "Típus",
+                        "url": "Webcím",
+                        "submit_button": "Beküldés"
+                    }
+                },
+                "minimum_stability": {
+                    "label": "Minimális stabilitás",
+                    "help": "Telepíthető csomagok típusa. Ne változtassa meg, hacsak nem tudja mit csinál.",
+                    "stat": "",
+                    "recommended": "",
+                    "prefer_stable": "",
+                    "prefer_stable_help": "",
+                    "options": {
+                        "stable": "Stabil (ajánlott)",
+                        "rc": "Kiadásra jelölt (RC)",
+                        "beta": "Béta",
+                        "alpha": "Alfa",
+                        "dev": "Fejlesztői verzió"
+                    },
+                    "short": {
+                        "stable": "",
+                        "rc": "",
+                        "alpha": "",
+                        "dev": ""
+                    },
+                    "means": {
+                        "stable": "",
+                        "rc": "",
+                        "beta": "",
+                        "alpha": "",
+                        "dev": ""
+                    }
+                },
+                "delete_repository_confirmation": "Biztos, hogy törli ezt a tárolót? Az összes ebből a tárolóból telepített bővítmény törlésre kerül.",
+                "delete_repository_label": "Tároló törlése",
+                "edit_repository_label": "Tároló szerkesztése"
+            },
+            "auth_config": {
+                "title": "Hitelesítési módszerek",
+                "help": "",
+                "no_auth_methods_configured": "Nincs hitelesítési módszer beállítva. Ez egy választható lehetőség, amely lehetővé teszi a privát tárolókból való telepítést.",
+                "stat": "",
+                "add_label": "Új hitelesítési módszer",
+                "edit_label": "Hitelesítési módszer szerkesztése",
+                "remove_host_label": "",
+                "remove_q": "",
+                "submit_button": "",
+                "token_stored": "",
+                "username_stored": "",
+                "show": "",
+                "hide": "",
+                "fields": {
+                    "host": "Kiszolgáló",
+                    "username": "",
+                    "password": "",
+                    "token": "Token"
+                },
+                "add_modal": {
+                    "host_placeholder": "példa: bearer.flarum.org",
+                    "username_placeholder": "",
+                    "secret_placeholder": "",
+                    "host_label": "Kiszolgáló",
+                    "submit_button": "Beküldés",
+                    "token_label": "Token",
+                    "type_label": "Típus",
+                    "unchanged_token_placeholder": "(változatlan)"
+                },
+                "types": {
+                    "github-oauth": "GitHub OAuth",
+                    "gitlab-token": "GitLab token",
+                    "bearer": "HTTP Bearer",
+                    "http-basic": "",
+                    "gitlab-oauth": "GitLab OAuth"
+                },
+                "type_help": {
+                    "github-oauth": "",
+                    "gitlab-token": "",
+                    "bearer": "",
+                    "http-basic": ""
+                },
+                "create_github_token": "",
+                "create_gitlab_token": "",
+                "github_token_note": "",
+                "write_only": "",
+                "delete_confirmation": "Biztos, hogy törli ezt a hitelesítési módszert?",
+                "delete_label": "Hitelesítési módszer törlése",
+                "remove_button_label": "Hitelesítési módszer törlése"
             },
             "trash": {
                 "title": "",
@@ -505,6 +465,46 @@
                 "php_setting_clear": "",
                 "php_setting_saved": "",
                 "php_setting_cleared": ""
+            },
+            "exceptions": {
+                "composer_command_failure": "A végrehajtás sikertelen. Ellenőrizze a composer naplóit a storage/logs/composer könyvtárban.",
+                "extension_already_installed": "A bővítmény már telepítve van.",
+                "extension_not_directly_dependency": "A bővítmény egy másik bővítmény függőségeként van telepítve, nem lehet közvetlenül eltávolítani.",
+                "extension_not_installed": "A bővítmény nem található.",
+                "guessed_cause": {
+                    "extension_incompatible_with_instance": "A bővítmény valószínűleg nem kompatibilis a jelenlegi Flarum példányával.",
+                    "extension_not_found": "A bővítmény nem található vagy nem létezik.",
+                    "extensions_incompatible_with_new_major": "Néhány telepített bővítmény nem kompatibilis a legújabb főverzióval. Várja meg amíg a szerzők kompatibilissé frissítik a bővítnényeket, vagy távolítsa el őket a folytatás előtt.\n"
+                }
+            },
+            "file_permissions": "A bővítménykezelő a következő fájlok és könyvtárak olvasási és írási jogosultságait igényli: composer.json, composer.lock, vendor, storage, storage/.composer.\n",
+            "major_updater": {
+                "description": "A nagyobb Flarum-frissítések nem kompatibilisek visszafelé, ami azt jelenti, hogy a jelenleg telepített bővítmények és kézzel végzett módosítások egy része nem feltétlenül működik az új verzióval. A folytatás előtt készítsen biztonsági mentést az adatbázisáról és a fájljairól.\n",
+                "dry_run": "Próbaüzem",
+                "dry_run_help": "A próbaüzem emulálja a frissítést, hogy lássa, hogy a jelenlegi beállítások biztonságosan frissíthetők-e. Ez nem jelenti azt, hogy a kézzel készített egyéni módosítások működni fognak az újabb verzióban.",
+                "failure": {
+                    "desc": "A legutóbbi főverzió-frissítés nem sikerült, néhány telepített bővítmény nem kompatibilis az új főverzióval.",
+                    "why": "Tudjon meg többet"
+                },
+                "title": "Flarum {version} főverzió-frissítés érhető el",
+                "update": "Frissítés"
+            },
+            "minor_update_confirmation": {
+                "content": "Ez minden más bővítményt/csomagot is frissít a rendelkezésre álló frissítésekkel."
+            },
+            "required_php_functions": "A bővítménykezelőhöz a következő PHP függvények engedélyezése szükséges: <code>{functions}</code>. Ha nincs hozzáférése a PHP konfigurációhoz, akkor lépjen kapcsolatba a kiszolgáló üzemeltetőjével.\n",
+            "settings": {
+                "title": "=> core.ref.settings",
+                "access_warning": "Legyen óvatos, hogy kinek ad hozzáférést az admin területhez, a bővítménykezelővel visszaélhetnek, és olyan csomagokat telepíthetnek, melyek biztonsági incidensekhez vezethetnek.",
+                "debug_mode_warning": "Hibakeresési módban futtatja, a bővítménykezelő nem tudja megfelelően telepíteni és frissíteni a helyi fejlesztői csomagokat. Ilyen célokra használja inkább a parancssoros felületet.",
+                "queue_jobs": "Műveletek futtatása a háttérben lévő várólistán",
+                "queue_jobs_help": "Olvashat az <basic_impl_link>alapvető</basic_impl_link> vagy a <adv_impl_link>fejlettebb</adv_impl_link> várólista-megvalósításról. Győződjön meg róla, hogy a várólista ezt a PHP-verziót használja: {php_version}. Biztosítsa, hogy a <folder_perms_link>mappajogosultságok</folder_perms_link> helyesen vannak beállítva.\n",
+                "task_retention_days": "Feladatok megőrzési napjai",
+                "task_retention_days_help": "A befejezett feladatok adatbázisban való tárolásának napjainak száma. Az ennél régebbi feladatok törlésre kerülnek. 0 értékre állítva az összes feladatot megtartja.\n"
+            },
+            "update_successful": "A Flarum sikeresen frissítve.",
+            "why_not_modal": {
+                "title": "Miért nem frissül?"
             }
         },
         "api": {

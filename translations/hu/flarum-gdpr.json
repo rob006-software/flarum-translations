@@ -42,6 +42,20 @@
                 "process_export_for_others": "Adatexportálás kérése és fogadása más felhasználókhoz",
                 "see_anonymized_user_badges": "Anonimizált felhasználói jelvények megtekintése"
             },
+            "sections": {
+                "anonymization": {
+                    "description": "",
+                    "label": ""
+                },
+                "erasure": {
+                    "description": "",
+                    "label": ""
+                },
+                "overview": {
+                    "description": "",
+                    "label": ""
+                }
+            },
             "settings": {
                 "allow_anonymization": "Az anonimizálás engedélyezése a törlési kérésekre",
                 "allow_anonymization_help": "Az alapértelmezett lehetőség, amely a legtöbb közösség számára ajánlott. Ebben a módban a bejegyzések/hozzászólások a GDPR által megengedett módon megőrzésre kerülnek, de a felhasználót azonosító információk eltávolításra kerülnek.",
@@ -69,20 +83,6 @@
                         }
                     }
                 }
-            },
-            "sections": {
-                "anonymization": {
-                    "description": "",
-                    "label": ""
-                },
-                "erasure": {
-                    "description": "",
-                    "label": ""
-                },
-                "overview": {
-                    "description": "",
-                    "label": ""
-                }
             }
         },
         "lib": {
@@ -93,6 +93,11 @@
                 },
                 "discussions": {
                     "export_description": "Exportálja az összes, a felhasználó által indított témát. Az adatok a címre és a létrehozás idejére vannak korlátozva."
+                },
+                "emailbounceevents": {
+                    "anonymize_description": "",
+                    "delete_description": "",
+                    "export_description": ""
                 },
                 "forum": {
                     "export_description": "Exportálja a fórum címét, a webcímet, a felhasználónevet, az e-mail-címet és a jelenlegi dátumot."
@@ -112,11 +117,6 @@
                     "anonymize_description": "A user tábla összes oszlopát nullra állítja. A nem nullozható oszlopok az alapértelmezett értékükre vagy speciális értékekre lesznek állítva. A jelszó megváltozik, a beállítások alapértelmezettre lesznek állítva, és a csoportjai el lesznek távolítva.",
                     "delete_description": "Törli a felhasználót az adatbázisból.",
                     "export_description": "Exportálja az adatokat a user táblából. Az összeset, kivéve az id és a password oszlopot."
-                },
-                "emailbounceevents": {
-                    "anonymize_description": "",
-                    "delete_description": "",
-                    "export_description": ""
                 }
             },
             "request_data": {
@@ -157,8 +157,8 @@
                 "title": "{username} fiókjának törlése",
                 "text": "Biztos, hogy törli {username} fiókját?\n\nEz a művelet végleges.\n",
                 "modal_delete_button": "Törlés az alapértelmezett művelettel",
-                "delete_button": "Törlés",
-                "no_method_enabled": ""
+                "no_method_enabled": "",
+                "delete_button": "Törlés"
             },
             "erasure_requests": {
                 "empty_text": "Nincsenek függőben lévő fióktörlési kérések",

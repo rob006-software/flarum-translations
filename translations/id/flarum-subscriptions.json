@@ -28,16 +28,16 @@
             "sub_controls": {
                 "follow_button": "=> flarum-subscriptions.ref.follow",
                 "following_button": "=> flarum-subscriptions.ref.following",
+                "following_option": "",
                 "following_text": "Terima notifikasi dari semua balasan.",
                 "ignoring_button": "=> flarum-subscriptions.ref.ignoring",
+                "ignoring_option": "",
                 "ignoring_text": "Tidak ada notifikasi. Sembunyikan dari daftar diskusi.",
                 "not_following_button": "Tidak Mengikuti",
+                "not_following_option": "",
                 "not_following_text": "Terima notifikasi hanya jika @disebutkan.",
                 "notify_alert_tooltip": "Dapatkan notifikasi forum ketika ada postingan baru",
-                "notify_email_tooltip": "Dapatkan email saat ada postingan baru",
-                "following_option": "",
-                "ignoring_option": "",
-                "not_following_option": ""
+                "notify_email_tooltip": "Dapatkan email saat ada postingan baru"
             }
         },
         "email": {

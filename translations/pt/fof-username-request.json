@@ -2,9 +2,11 @@
     "fof-username-request": {
         "admin": {
             "permissions": {
+                "clear_history": "",
                 "moderate_requests": "Aprovar pedidos de alteração de nome de utilizador/alcunha",
                 "request_nickname": "Pedir alteração do nickname",
-                "request_username": "Pedir alteração de nome de utilizador"
+                "request_username": "Pedir alteração de nome de utilizador",
+                "view_history": ""
             }
         },
         "forum": {
@@ -36,7 +38,8 @@
                     "delete_button": "Eliminar Pedido",
                     "confirmation_message": "O seu pedido de alteração de alcunha foi enviado e aguarda aprovação.",
                     "dismiss_button": "=> core.ref.okay",
-                    "deleted": "Pedido de alcunha eliminada."
+                    "deleted": "Pedido de alcunha eliminada.",
+                    "unchanged_message": ""
                 }
             },
             "username_modals": {
@@ -67,7 +70,8 @@
                     "delete_button": "Eliminar Pedido",
                     "confirmation_message": "O seu pedido de alteração de nome de utilizador foi enviado e aguarda aprovação.",
                     "dismiss_button": "=> core.ref.okay",
-                    "deleted": "Pedido de nome de utilizador eliminada."
+                    "deleted": "Pedido de nome de utilizador eliminada.",
+                    "unchanged_message": ""
                 }
             },
             "pending_requests": {
@@ -85,7 +89,9 @@
                 "username_request_button": "Alterar Nome de Utilizador"
             },
             "user": {
-                "name_history_link": "Histórico de Nomes"
+                "name_history_link": "Histórico de Nomes",
+                "clear_history_button": "",
+                "clear_history_confirmation": ""
             }
         },
         "ref": {
@@ -117,6 +123,7 @@
                     "nickname_request_rejected": "Rejeitou a alteração do alcunha de {username}",
                     "username_requested": "Pediu o novo nome de utilizador {new_username} para o utilizador {username}",
                     "username_request_approved": "Aprovou a alteração do nome de utilizador de {username} de {old_username} para {new_username}",
+                    "username_history_cleared": "",
                     "username_request_rejected": "Rejeitou a alteração do nome de utilizador de {username}"
                 }
             }

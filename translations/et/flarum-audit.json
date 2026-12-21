@@ -65,6 +65,7 @@
                     "tag": "Silt #{id}",
                     "user": "Kasutaja #{id}"
                 },
+                "unknownPostUser": "tundmatu kasutaja",
                 "genericResource": {
                     "comment": "Kommentaar",
                     "post": "Postitus"
@@ -80,9 +81,9 @@
                     "session": "Veebisessioon",
                     "api_key": "API võti",
                     "access_token": "Ligipääsu kontrollkood",
+                    "mcp": "MCP",
                     "cli": "Käsurida",
-                    "unknown": "Tundmatu klient",
-                    "mcp": "MCP"
+                    "unknown": "Tundmatu klient"
                 },
                 "controls": {
                     "title": "Juhtnupud",
@@ -137,27 +138,26 @@
                     "avatar_removed": "Kasutaja {username} avatar eemaldati",
                     "created": "Loodi kasutaja {username} konto",
                     "deleted": "Kustutati {username}",
+                    "email_bounced": "Kiri kasutajale {username} põrkas tagasi: {reason}",
+                    "email_bounced_unmatched": "",
                     "email_changed": "",
                     "email_change_requested": "",
+                    "email_complained": "{username} märkis meili foorumist rämpspostiks",
+                    "email_complained_unmatched": "",
                     "groups_changed": "",
                     "logged_in": "Logis sisse kasutaja {username} konto",
                     "logged_in_with_provider": "",
                     "logged_out": "Logis välja kasutaja {username} konto",
+                    "logged_out_everywhere": "Kasutaja {username} konto logiti kõikjalt välja",
+                    "login_failed": "Kasutaja {username} kontoga sisselogimine ebaõnnestus",
+                    "login_failed_unmatched": "Tundmatu kasutajanime või e-posti aadressiga sisselogimine ebaõnnestus",
                     "password_changed": "Muutis kasutaja {username} parooli",
                     "password_change_requested": "",
                     "password_reset_attempted": "",
                     "password_reset_attempted_unmatched": "",
                     "provider_connected": "",
-                    "username_changed": "",
-                    "email_bounced": "Kiri kasutajale {username} põrkas tagasi: {reason}",
-                    "email_bounced_unmatched": "",
-                    "email_complained": "{username} märkis meili foorumist rämpspostiks",
-                    "email_complained_unmatched": "",
-                    "logged_out_everywhere": "Kasutaja {username} konto logiti kõikjalt välja",
-                    "login_failed": "Kasutaja {username} kontoga sisselogimine ebaõnnestus",
-                    "login_failed_unmatched": "Tundmatu kasutajanime või e-posti aadressiga sisselogimine ebaõnnestus"
-                },
-                "unknownPostUser": "tundmatu kasutaja"
+                    "username_changed": ""
+                }
             }
         }
     }

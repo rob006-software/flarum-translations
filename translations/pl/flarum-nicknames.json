@@ -9,16 +9,6 @@
             "permissions": {
                 "edit_own_nickname_label": "Edytowanie własnego pseudonimu"
             },
-            "settings": {
-                "max_label": "Maksymalna długość pseudonimu",
-                "min_label": "Minimalna długość pseudonimu",
-                "random_username_label": "Użyj losowych nazw użytkownika",
-                "random_username_help": "To ukryje pole „Nazwa użytkownika” podczas rejestracji i zamiast tego użyje losowego numeru. To także sprawi, że pole „Pseudonim” stanie się obowiązkowe. Te ustawienia zadziałają tylko wtedy, gdy „Pozwól ustawić pseudonim podczas rejestracji” jest włączone.",
-                "regex_label": "Wyrażenie regularne dla walidacji",
-                "set_on_registration_label": "Pozwól ustawić pseudonim podczas rejestracji",
-                "unique_label": "Wymagaj unikalnych pseudonimów"
-            },
-            "wrong_driver": "Aby to rozszerzenie działało, wybierz „Pseudonim” w ustawieniu „Wyświetlana nazwa użytkownika” na stronie <a><strong>podstawowych ustawień</strong></a>.",
             "sections": {
                 "registration": {
                     "description": "O co są proszeni nowi użytkownicy podczas rejestracji.",
@@ -28,7 +18,17 @@
                     "description": "Zasady, które musi spełniać każdy pseudonim.",
                     "label": "Walidacja"
                 }
-            }
+            },
+            "settings": {
+                "max_label": "Maksymalna długość pseudonimu",
+                "min_label": "Minimalna długość pseudonimu",
+                "random_username_label": "Użyj losowych nazw użytkownika",
+                "random_username_help": "To ukryje pole „Nazwa użytkownika” podczas rejestracji i zamiast tego użyje losowego numeru. To także sprawi, że pole „Pseudonim” stanie się obowiązkowe. Te ustawienia zadziałają tylko wtedy, gdy „Pozwól ustawić pseudonim podczas rejestracji” jest włączone.",
+                "regex_label": "Wyrażenie regularne dla walidacji",
+                "set_on_registration_label": "Pozwól ustawić pseudonim podczas rejestracji",
+                "unique_label": "Wymagaj unikalnych pseudonimów"
+            },
+            "wrong_driver": "Aby to rozszerzenie działało, wybierz „Pseudonim” w ustawieniu „Wyświetlana nazwa użytkownika” na stronie <a><strong>podstawowych ustawień</strong></a>."
         },
         "api": {
             "invalid_nickname_message": "Ten pseudonim jest nieprawidłowy. Skontaktuj się z administratorem forum, aby uzyskać więcej informacji na temat reguł dotyczących pseudonimów."

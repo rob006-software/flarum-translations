@@ -42,6 +42,20 @@
                 "process_export_for_others": "Wnioskowanie o eksport i pobieranie danych innych użytkowników",
                 "see_anonymized_user_badges": "Wyświetlanie zanonimizowanych odznak użytkowników"
             },
+            "sections": {
+                "anonymization": {
+                    "description": "Jak nazywani są zanonimizowani użytkownicy po usunięciu ich danych.",
+                    "label": "Anonimizacja"
+                },
+                "erasure": {
+                    "description": "Które metody usunięcia danych mogą wybrać użytkownicy i która jest używana domyślnie.",
+                    "label": "Wnioski o usunięcie danych"
+                },
+                "overview": {
+                    "description": "Które dane są eksportowane i usuwane, w tym dane zarejestrowane przez inne rozszerzenia.",
+                    "label": "Przegląd danych"
+                }
+            },
             "settings": {
                 "allow_anonymization": "Zezwalaj na anonimizację przy wnioskach o usunięcie konta",
                 "allow_anonymization_help": "Domyślna opcja, zalecana dla większości społeczności. W tym trybie posty/komentarze są zachowywane w jak największym stopniu, na ile pozwala na to RODO, ale wszelkie informacje identyfikujące użytkownika są usuwane.",
@@ -69,20 +83,6 @@
                         }
                     }
                 }
-            },
-            "sections": {
-                "anonymization": {
-                    "description": "Jak nazywani są zanonimizowani użytkownicy po usunięciu ich danych.",
-                    "label": "Anonimizacja"
-                },
-                "erasure": {
-                    "description": "Które metody usunięcia danych mogą wybrać użytkownicy i która jest używana domyślnie.",
-                    "label": "Wnioski o usunięcie danych"
-                },
-                "overview": {
-                    "description": "Które dane są eksportowane i usuwane, w tym dane zarejestrowane przez inne rozszerzenia.",
-                    "label": "Przegląd danych"
-                }
             }
         },
         "lib": {
@@ -93,6 +93,11 @@
                 },
                 "discussions": {
                     "export_description": "Eksportuje wszystkie dyskusje rozpoczęte przez użytkownika. Dane ograniczone do tytułu i daty utworzenia."
+                },
+                "emailbounceevents": {
+                    "anonymize_description": "Usuwa adres e-mail z historii zwrotów wiadomości użytkownika, zachowując anonimowe wpisy na potrzeby statystyk.",
+                    "delete_description": "Usuwa historię zwrotów wiadomości e-mail użytkownika.",
+                    "export_description": "Eksportuje historię zwrotów wiadomości e-mail i zgłoszeń spamu użytkownika."
                 },
                 "forum": {
                     "export_description": "Eksportuje tytuł forum, URL, nazwę użytkownika, e-mail i bieżącą datę."
@@ -112,11 +117,6 @@
                     "anonymize_description": "Ustawia wszystkie kolumny w tabeli użytkownika na null. Kolumny, które nie mogą być puste, są ustawiane na ich domyślne wartości lub specjalne wartości. Hasło jest zmieniane, preferencje są resetowane, a wszystkie grupy są usuwane.",
                     "delete_description": "Usuwa użytkownika z bazy danych.",
                     "export_description": "Eksportuje dane z tabeli użytkownika. Wszystkie kolumny oprócz id, hasła."
-                },
-                "emailbounceevents": {
-                    "anonymize_description": "Usuwa adres e-mail z historii zwrotów wiadomości użytkownika, zachowując anonimowe wpisy na potrzeby statystyk.",
-                    "delete_description": "Usuwa historię zwrotów wiadomości e-mail użytkownika.",
-                    "export_description": "Eksportuje historię zwrotów wiadomości e-mail i zgłoszeń spamu użytkownika."
                 }
             },
             "request_data": {
@@ -157,8 +157,8 @@
                 "title": "Usuń konto {username}",
                 "text": "Czy na pewno chcesz usunąć konto {username}?\n\nTa akcja jest nieodwracalna.\n",
                 "modal_delete_button": "Usuń przy użyciu domyślnego działania",
-                "delete_button": "Usuń",
-                "no_method_enabled": "Nie włączono żadnej metody usuwania konta."
+                "no_method_enabled": "Nie włączono żadnej metody usuwania konta.",
+                "delete_button": "Usuń"
             },
             "erasure_requests": {
                 "empty_text": "Brak oczekujących wniosków o usunięcie konta",

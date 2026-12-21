@@ -65,6 +65,7 @@
                     "tag": "Tag #{id}",
                     "user": "Benutzer #{id}"
                 },
+                "unknownPostUser": "einen unbekannten Benutzer",
                 "genericResource": {
                     "comment": "Kommentar",
                     "post": "Beitrag"
@@ -80,9 +81,9 @@
                     "session": "Websitzung",
                     "api_key": "API-Schlüssel",
                     "access_token": "Zugriffstoken",
+                    "mcp": "MCP",
                     "cli": "Befehlszeile",
-                    "unknown": "Unbekannter Client",
-                    "mcp": "MCP"
+                    "unknown": "Unbekannter Client"
                 },
                 "controls": {
                     "title": "Kontrollen",
@@ -146,25 +147,25 @@
                     "avatar_removed": "Hat Avatar von {username} entfernt",
                     "created": "Konto {username} erstellt",
                     "deleted": "Hat {username} gelöscht",
+                    "email_bounced": "Mail an {username} wurde zurückgewiesen: {reason}",
+                    "email_bounced_unmatched": "Mail an {email} (kein dazugehöriges Konto gefunden) wurde zurückgewiesen: {reason}",
                     "email_changed": "E-Mail von {username} geändert von {old_email} zu {new_email}",
                     "email_change_requested": "Hat beantragt, die E-Mail von {username} in {new_email} zu ändern",
+                    "email_complained": "{username} hat eine Mail des Forums als Spam markiert",
+                    "email_complained_unmatched": "Mail an {email} wurde als Spam markiert (kein dazugehöriges Konto)",
                     "groups_changed": "Hat die Gruppen von {username} von {old_groups} in {new_groups} geändert",
                     "logged_in": "Im Konto von {username} angemeldet",
                     "logged_in_with_provider": "Im Konto von {username} angemeldet mit {provider}",
                     "logged_out": "Aus Konto von {username} abgemeldet",
+                    "logged_out_everywhere": "Konto {username} überall abgemeldet",
+                    "login_failed": "Anmeldung beim Konto von {username} fehlgeschlagen",
+                    "login_failed_unmatched": "Anmeldung mit einem unbekannten Benutzernamen oder einer unbekannten E-Mail-Adresse fehlgeschlagen",
                     "password_changed": "Hat Passwort von {username} geändert",
                     "password_change_requested": "Änderung des Passworts von {username} beantragt",
                     "password_reset_attempted": "Passwortzurücksetzung für {username} angefordert",
                     "password_reset_attempted_unmatched": "Passwortzurücksetzung für {email} angefordert (kein dazugehöriges Konto)",
                     "provider_connected": "Hat Provider {provider} mit Konto {username} verbunden",
                     "username_changed": "{username}s Benutzernamen von {old_username} zu {new_username} geändert",
-                    "email_bounced": "Mail an {username} wurde zurückgewiesen: {reason}",
-                    "email_bounced_unmatched": "Mail an {email} (kein dazugehöriges Konto gefunden) wurde zurückgewiesen: {reason}",
-                    "email_complained": "{username} hat eine Mail des Forums als Spam markiert",
-                    "email_complained_unmatched": "Mail an {email} wurde als Spam markiert (kein dazugehöriges Konto)",
-                    "logged_out_everywhere": "Konto {username} überall abgemeldet",
-                    "login_failed": "Anmeldung beim Konto von {username} fehlgeschlagen",
-                    "login_failed_unmatched": "Anmeldung mit einem unbekannten Benutzernamen oder einer unbekannten E-Mail-Adresse fehlgeschlagen",
                     "bio_changed": "{username}s Bio bearbeitet",
                     "impersonated": "Hat sich als {username} ausgegeben",
                     "nickname_requested": "Neuen Spitznamen {new_nickname} für Benutzer {username} beantragt",
@@ -174,7 +175,6 @@
                     "username_request_approved": "Änderung des Benutzernamens für {username} von {old_username} in {new_username} genehmigt",
                     "username_request_rejected": "Änderung des Benutzernamens für {username} abgelehnt"
                 },
-                "unknownPostUser": "einen unbekannten Benutzer",
                 "fof_ban_ips": {
                     "banned": "IP {ip} gesperrt",
                     "unbanned": "IP {ip} entsperrt"

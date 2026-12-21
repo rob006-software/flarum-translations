@@ -28,16 +28,16 @@
             "sub_controls": {
                 "follow_button": "=> flarum-subscriptions.ref.follow",
                 "following_button": "=> flarum-subscriptions.ref.following",
+                "following_option": "",
                 "following_text": "Notificați-mi oridecâteori se răspunde.",
                 "ignoring_button": "=> flarum-subscriptions.ref.ignoring",
+                "ignoring_option": "",
                 "ignoring_text": "Nu mă notificați niciodată. Ascundeți din lista de discuții.",
                 "not_following_button": "Neabonat",
+                "not_following_option": "",
                 "not_following_text": "Notificați-mi doar când sunt @menționat.",
                 "notify_alert_tooltip": "Primiți o notificare atunci când apar postări noi",
-                "notify_email_tooltip": "Primiți un e-mail atunci când apar postări noi",
-                "following_option": "",
-                "ignoring_option": "",
-                "not_following_option": ""
+                "notify_email_tooltip": "Primiți un e-mail atunci când apar postări noi"
             }
         },
         "email": {

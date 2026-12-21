@@ -42,6 +42,20 @@
                 "process_export_for_others": "Meminta dan menerima ekspor data untuk pengguna lain",
                 "see_anonymized_user_badges": "Lihat badge pengguna yang dianonimkan"
             },
+            "sections": {
+                "anonymization": {
+                    "description": "",
+                    "label": ""
+                },
+                "erasure": {
+                    "description": "",
+                    "label": ""
+                },
+                "overview": {
+                    "description": "",
+                    "label": ""
+                }
+            },
             "settings": {
                 "allow_anonymization": "Izinkan anonimisasi untuk permintaan penghapusan",
                 "allow_anonymization_help": "Opsi default, dan direkomendasikan untuk sebagian besar komunitas. Dalam mode ini, postingan/komentar akan dipertahankan semaksimal mungkin seperti yang diizinkan oleh GDPR, tetapi semua informasi yang dapat diidentifikasi pengguna akan dihapus.",
@@ -69,20 +83,6 @@
                         }
                     }
                 }
-            },
-            "sections": {
-                "anonymization": {
-                    "description": "",
-                    "label": ""
-                },
-                "erasure": {
-                    "description": "",
-                    "label": ""
-                },
-                "overview": {
-                    "description": "",
-                    "label": ""
-                }
             }
         },
         "lib": {
@@ -93,6 +93,11 @@
                 },
                 "discussions": {
                     "export_description": "Mengekspor semua diskusi yang telah dimulai oleh pengguna. Data dibatasi pada judul dan tanggal pembuatan."
+                },
+                "emailbounceevents": {
+                    "anonymize_description": "",
+                    "delete_description": "",
+                    "export_description": ""
                 },
                 "forum": {
                     "export_description": "Mengekspor judul forum, url, username, email, dan tanggal saat ini."
@@ -112,11 +117,6 @@
                     "anonymize_description": "Mengatur semua kolom pada tabel pengguna menjadi null. Kolom yang tidak dapat diatur ke dalam nilai null akan diatur ke nilai default atau nilai khusus. Kata sandi diubah, preferensi diatur ke default dan semua grup dihapus.",
                     "delete_description": "Menghapus pengguna dari database.",
                     "export_description": "Mengekspor data dari tabel user. Semua kolom kecuali id, kata sandi."
-                },
-                "emailbounceevents": {
-                    "anonymize_description": "",
-                    "delete_description": "",
-                    "export_description": ""
                 }
             },
             "request_data": {
@@ -157,8 +157,8 @@
                 "title": "Menghapus akun {username}",
                 "text": "Apakah Anda yakin ingin menghapus akun {username}?\n\nTindakan ini tidak dapat dibatalkan.\n",
                 "modal_delete_button": "Menghapus dengan menggunakan tindakan default",
-                "delete_button": "Hapus",
-                "no_method_enabled": ""
+                "no_method_enabled": "",
+                "delete_button": "Hapus"
             },
             "erasure_requests": {
                 "empty_text": "Tidak ada permintaan penghapusan akun yang tertunda",

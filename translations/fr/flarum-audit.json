@@ -65,6 +65,7 @@
                     "tag": "Étiquette #{id}",
                     "user": "Utilisateur #{id}"
                 },
+                "unknownPostUser": "un utilisateur inconnu",
                 "genericResource": {
                     "comment": "Commentaire",
                     "post": "Message"
@@ -80,9 +81,9 @@
                     "session": "Session en ligne",
                     "api_key": "Clé API",
                     "access_token": "Jeton d'accès",
+                    "mcp": "MCP",
                     "cli": "Ligne de commande",
-                    "unknown": "Client inconnu",
-                    "mcp": "MCP"
+                    "unknown": "Client inconnu"
                 },
                 "controls": {
                     "title": "Commandes",
@@ -146,25 +147,25 @@
                     "avatar_removed": "A supprimé l'avatar de {username}",
                     "created": "A créé le compte de {username}",
                     "deleted": "A supprimé {username}",
+                    "email_bounced": "Courriel envoyé à {username} rejeté : {reason}",
+                    "email_bounced_unmatched": "Courriel envoyé à {email} rejeté (aucun compte correspondant) : {reason}",
                     "email_changed": "A modifié l'adresse de courriel de {username}, {old_email} par {new_email}",
                     "email_change_requested": "A demandé à modifier l'adresse de courriel de {username} par {new_email}",
+                    "email_complained": "{username} a marqué un courriel du forum comme indésirable",
+                    "email_complained_unmatched": "Le courriel envoyé à {email} a été marqué comme indésirable (aucun compte correspondant)",
                     "groups_changed": "A modifié les groupes de {username}, {old_groups} par {new_groups}",
                     "logged_in": "S'est connecté au compte de {username}",
                     "logged_in_with_provider": "S'est connecté au compte de {username} en utilisant {provider}",
                     "logged_out": "S'est déconnecté au compte de {username}",
+                    "logged_out_everywhere": "Déconnexion du compte {username} sur tous les appareils",
+                    "login_failed": "A échoué à se connecter au compte de {username}",
+                    "login_failed_unmatched": "A échoué à se connecter avec un nom d'utilisateur ou une adresse courriel inconnu(e)",
                     "password_changed": "A modifié le mot de passe de {username}",
                     "password_change_requested": "A demandé la modification du mot de passe de {username}",
                     "password_reset_attempted": "A demandé la réinitialisation du mot de passe pour {username}",
                     "password_reset_attempted_unmatched": "A demandé une réinitialisation du mot de passe pour {email} (aucun compte correspondant)",
                     "provider_connected": "A connecté le fournisseur {provider} au compte de {username}",
                     "username_changed": "A modifié le nom d'utilisateur de {username}, {old_username} en {new_username}",
-                    "email_bounced": "Courriel envoyé à {username} rejeté : {reason}",
-                    "email_bounced_unmatched": "Courriel envoyé à {email} rejeté (aucun compte correspondant) : {reason}",
-                    "email_complained": "{username} a marqué un courriel du forum comme indésirable",
-                    "email_complained_unmatched": "Le courriel envoyé à {email} a été marqué comme indésirable (aucun compte correspondant)",
-                    "logged_out_everywhere": "Déconnexion du compte {username} sur tous les appareils",
-                    "login_failed": "A échoué à se connecter au compte de {username}",
-                    "login_failed_unmatched": "A échoué à se connecter avec un nom d'utilisateur ou une adresse courriel inconnu(e)",
                     "bio_changed": "A modifié la biographie de {username}",
                     "impersonated": "A usurpé l'identité de {username}",
                     "nickname_requested": "A demandé un nouveau pseudonyme {new_nickname} pour l'utilisateur {username}",
@@ -174,7 +175,6 @@
                     "username_request_approved": "A approuvé la demande de modification du nom d'utilisateur de {username} de {old_username} en {new_username}",
                     "username_request_rejected": "A refusé la demande de modification du nom d'utilisateur de {username}"
                 },
-                "unknownPostUser": "un utilisateur inconnu",
                 "fof_ban_ips": {
                     "banned": "A banni l'adresse IP {ip}",
                     "unbanned": "A débanni l'adresse IP {ip}"

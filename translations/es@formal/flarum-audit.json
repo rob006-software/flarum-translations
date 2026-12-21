@@ -65,6 +65,7 @@
                     "tag": "Etiqueta #{id}",
                     "user": "Usuario #{id}"
                 },
+                "unknownPostUser": "",
                 "genericResource": {
                     "comment": "Comentario",
                     "post": "Publicación"
@@ -80,9 +81,9 @@
                     "session": "Sesión web",
                     "api_key": "Clave API",
                     "access_token": "Token de acceso",
+                    "mcp": "",
                     "cli": "Línea de comandos",
-                    "unknown": "Cliente desconocido",
-                    "mcp": ""
+                    "unknown": "Cliente desconocido"
                 },
                 "controls": {
                     "title": "Controles",
@@ -146,25 +147,25 @@
                     "avatar_removed": "Eliminó el avatar de {username}",
                     "created": "Creó la cuenta de {username}",
                     "deleted": "Eliminó a {username}",
+                    "email_bounced": "El correo a {username} fue rechazado: {reason}",
+                    "email_bounced_unmatched": "El correo a {email} fue rechazado (no existe una cuenta asociada): {reason}",
                     "email_changed": "Cambió el correo electrónico de {username} de {old_email} a {new_email}",
                     "email_change_requested": "Solicitó cambiar el correo electrónico de {username} a {new_email}",
+                    "email_complained": "{username} marcó correos del foro como spam",
+                    "email_complained_unmatched": "El correo a {email} fue marcado como spam (no existe una cuenta asociada)",
                     "groups_changed": "Cambió los grupos de {username} de {old_groups} a {new_groups}",
                     "logged_in": "Inició sesión en la cuenta de {username}",
                     "logged_in_with_provider": "Inició sesión en la cuenta de {username} usando {provider}",
                     "logged_out": "Cerró sesión en la cuenta de {username}",
+                    "logged_out_everywhere": "Sesión de {username} cerrada en todos los dispositivos",
+                    "login_failed": "",
+                    "login_failed_unmatched": "",
                     "password_changed": "Cambió la contraseña de {username}",
                     "password_change_requested": "Solicitó cambiar la contraseña de {username}",
                     "password_reset_attempted": "Solicitó un restablecimiento de contraseña para {username}",
                     "password_reset_attempted_unmatched": "Solicitó un restablecimiento de contraseña para {email} (sin cuenta coincidente)",
                     "provider_connected": "Conectó el proveedor {provider} a la cuenta de {username}",
                     "username_changed": "Cambió el nombre de usuario de {username} de {old_username} a {new_username}",
-                    "email_bounced": "El correo a {username} fue rechazado: {reason}",
-                    "email_bounced_unmatched": "El correo a {email} fue rechazado (no existe una cuenta asociada): {reason}",
-                    "email_complained": "{username} marcó correos del foro como spam",
-                    "email_complained_unmatched": "El correo a {email} fue marcado como spam (no existe una cuenta asociada)",
-                    "logged_out_everywhere": "Sesión de {username} cerrada en todos los dispositivos",
-                    "login_failed": "",
-                    "login_failed_unmatched": "",
                     "bio_changed": "Editó la biografía de {username}",
                     "impersonated": "Suplantó a {username}",
                     "nickname_requested": "Solicitó un nuevo apodo {new_nickname} para el usuario {username}",
@@ -174,7 +175,6 @@
                     "username_request_approved": "Aprobó el cambio de nombre de usuario de {username} de {old_username} a {new_username}",
                     "username_request_rejected": "Rechazó el cambio de nombre de usuario de {username}"
                 },
-                "unknownPostUser": "",
                 "fof_ban_ips": {
                     "banned": "Bloqueó la IP {ip}",
                     "unbanned": "Desbloqueó la IP {ip}"

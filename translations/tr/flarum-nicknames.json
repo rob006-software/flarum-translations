@@ -9,16 +9,6 @@
             "permissions": {
                 "edit_own_nickname_label": "Kullanıcı adını düzenle"
             },
-            "settings": {
-                "max_label": "Maksimum kullanıcı adı uzunluğu",
-                "min_label": "Minimum kullanıcı adı uzunluğu",
-                "random_username_label": "Rastgele Kullanıcı Adları",
-                "random_username_help": "Bu, kayıt sırasında \"kullanıcı adı\" girişini gizler ve bunun yerine rastgele bir sayı kullanır. Ayrıca 'takma ad' alanını zorunlu hale getirecektir. Bu, yalnızca \"Kayıt sırasında takma adların ayarlanmasına izin ver\" etkinleştirildiğinde geçerli olacaktır.",
-                "regex_label": "Doğrulama için normal ifade",
-                "set_on_registration_label": "Kayıt sırasında kullanıcı adlarının ayarlanmasına izin ver",
-                "unique_label": "Benzersiz kullanıcı adları gerektir"
-            },
-            "wrong_driver": "Bu uzantının çalışabilmesi için <a><strong>Temel Öğeler</strong></a> sayfasındaki görünen ad sürücüsünü \"kullanıcı adı\" olarak seçmelisiniz.",
             "sections": {
                 "registration": {
                     "description": "",
@@ -28,7 +18,17 @@
                     "description": "",
                     "label": ""
                 }
-            }
+            },
+            "settings": {
+                "max_label": "Maksimum kullanıcı adı uzunluğu",
+                "min_label": "Minimum kullanıcı adı uzunluğu",
+                "random_username_label": "Rastgele Kullanıcı Adları",
+                "random_username_help": "Bu, kayıt sırasında \"kullanıcı adı\" girişini gizler ve bunun yerine rastgele bir sayı kullanır. Ayrıca 'takma ad' alanını zorunlu hale getirecektir. Bu, yalnızca \"Kayıt sırasında takma adların ayarlanmasına izin ver\" etkinleştirildiğinde geçerli olacaktır.",
+                "regex_label": "Doğrulama için normal ifade",
+                "set_on_registration_label": "Kayıt sırasında kullanıcı adlarının ayarlanmasına izin ver",
+                "unique_label": "Benzersiz kullanıcı adları gerektir"
+            },
+            "wrong_driver": "Bu uzantının çalışabilmesi için <a><strong>Temel Öğeler</strong></a> sayfasındaki görünen ad sürücüsünü \"kullanıcı adı\" olarak seçmelisiniz."
         },
         "api": {
             "invalid_nickname_message": "Bu kullanıcı adı geçerli değildir. Lütfen forum yöneticisi ile iletişime geçerek kullanıcı adı kuralları hakkında daha fazla bilgi edinin."

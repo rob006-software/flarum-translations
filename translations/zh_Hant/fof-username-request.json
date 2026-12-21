@@ -2,9 +2,11 @@
     "fof-username-request": {
         "admin": {
             "permissions": {
+                "clear_history": "",
                 "moderate_requests": "核準更改用戶名/暱稱",
                 "request_nickname": "申請變更暱稱",
-                "request_username": "申請變更用戶名"
+                "request_username": "申請變更用戶名",
+                "view_history": ""
             }
         },
         "forum": {
@@ -36,7 +38,8 @@
                     "delete_button": "刪除請求",
                     "confirmation_message": "您的變更暱稱申請已收到並將在稍後進行審核。",
                     "dismiss_button": "=> core.ref.okay",
-                    "deleted": "申請已刪除。"
+                    "deleted": "申請已刪除。",
+                    "unchanged_message": ""
                 }
             },
             "username_modals": {
@@ -67,7 +70,8 @@
                     "delete_button": "刪除申請",
                     "confirmation_message": "您的變更用戶名申請已收到並將在稍後進行審核。",
                     "dismiss_button": "=> core.ref.okay",
-                    "deleted": "請申已刪除。"
+                    "deleted": "請申已刪除。",
+                    "unchanged_message": ""
                 }
             },
             "pending_requests": {
@@ -85,7 +89,9 @@
                 "username_request_button": "更改用戶名"
             },
             "user": {
-                "name_history_link": "用戶名歷史"
+                "name_history_link": "用戶名歷史",
+                "clear_history_button": "",
+                "clear_history_confirmation": ""
             }
         },
         "ref": {
@@ -117,6 +123,7 @@
                     "nickname_request_rejected": "",
                     "username_requested": "",
                     "username_request_approved": "",
+                    "username_history_cleared": "",
                     "username_request_rejected": ""
                 }
             }

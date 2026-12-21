@@ -28,16 +28,16 @@
             "sub_controls": {
                 "follow_button": "=> flarum-subscriptions.ref.follow",
                 "following_button": "=> flarum-subscriptions.ref.following",
+                "following_option": "",
                 "following_text": "Ser notificado de todas as respostas.",
                 "ignoring_button": "=> flarum-subscriptions.ref.ignoring",
+                "ignoring_option": "",
                 "ignoring_text": "Nunca ser notificado. Ocultar da lista de discussões.",
                 "not_following_button": "Não está a seguir",
+                "not_following_option": "",
                 "not_following_text": "Ser notificado apenas quando @mencionado.",
                 "notify_alert_tooltip": "Receber uma notificação no fórum quando existirem novas publicações",
-                "notify_email_tooltip": "Receber um email quando existirem novas publicações",
-                "following_option": "",
-                "ignoring_option": "",
-                "not_following_option": ""
+                "notify_email_tooltip": "Receber um email quando existirem novas publicações"
             }
         },
         "email": {

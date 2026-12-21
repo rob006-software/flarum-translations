@@ -1,15 +1,15 @@
 {
     "flarum-emoji": {
         "admin": {
-            "settings": {
-                "cdn_label": "CDN yansıma adresi",
-                "cdn_help": "Örn. https://cdn.jsdelivr.net/gh/jdecked/twemoji@[version]/assets/, Güncel sürüm: {version}"
-            },
             "sections": {
                 "images": {
                     "description": "",
                     "label": ""
                 }
+            },
+            "settings": {
+                "cdn_label": "CDN yansıma adresi",
+                "cdn_help": "Örn. https://cdn.jsdelivr.net/gh/jdecked/twemoji@[version]/assets/, Güncel sürüm: {version}"
             }
         },
         "forum": {

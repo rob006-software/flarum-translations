@@ -1,154 +1,90 @@
 {
     "flarum-extension-manager": {
         "admin": {
-            "auth_config": {
-                "add_label": "New authentication method",
-                "add_modal": {
-                    "host_label": "Host",
-                    "host_placeholder": "example: bearer.flarum.org",
-                    "submit_button": "Submit",
-                    "token_label": "Token",
-                    "type_label": "Type",
-                    "unchanged_token_placeholder": "(unchanged)",
-                    "username_placeholder": "username",
-                    "secret_placeholder": "token or password"
-                },
-                "delete_confirmation": "Are you sure you want to delete this authentication method?",
-                "delete_label": "Delete authentication method",
-                "edit_label": "Edit authentication method",
-                "fields": {
-                    "host": "Host",
-                    "token": "Token",
-                    "username": "Username",
-                    "password": "Password"
-                },
-                "no_auth_methods_configured": "No authentication methods configured. This is an optional advanced feature to allow installing from private repositories.",
-                "remove_button_label": "Remove authentication method",
-                "title": "Authentication Methods",
-                "types": {
-                    "github-oauth": "GitHub OAuth",
-                    "gitlab-oauth": "GitLab OAuth",
-                    "gitlab-token": "GitLab Token",
-                    "bearer": "HTTP Bearer",
-                    "http-basic": "Username & password"
-                },
-                "help": "For private repositories and paid marketplaces. Stored in auth.json, which Composer reads and which sits outside the web root.",
-                "stat": "{count, plural, one {host can sign in} other {hosts can sign in}}",
-                "remove_host_label": "Remove {name}",
-                "remove_q": "Remove?",
-                "submit_button": "Save credential",
-                "token_stored": "token stored",
-                "username_stored": "username {username}",
-                "show": "Show",
-                "hide": "Hide",
-                "type_help": {
-                    "github-oauth": "Private GitHub repositories",
-                    "gitlab-token": "GitLab.com or your own GitLab",
-                    "bearer": "Marketplaces that give you an API token",
-                    "http-basic": "Private Packagist and older repositories"
-                },
-                "create_github_token": "Create a GitHub token (repo scope)",
-                "create_gitlab_token": "Create a GitLab access token",
-                "github_token_note": "Composer on {forum}",
-                "write_only": "The Extension Manager never shows a stored credential — not even to you. It shows which hosts have one. To change a credential, enter the new value; it replaces the old one."
+            "actions": {
+                "add": "Add",
+                "cancel": "Cancel",
+                "remove": "Remove",
+                "save": "Save"
             },
-            "composer": {
-                "add_repository_label": "Add Repository",
-                "delete_repository_confirmation": "Are you sure you want to delete this repository? All extensions installed from this repository will be removed.",
-                "delete_repository_label": "Delete repository",
-                "edit_repository_label": "Edit repository",
-                "title": "Composer",
-                "minimum_stability": {
-                    "label": "Minimum Stability",
-                    "help": "The type of packages allowed to be installed. Do not change this unless you know what you are doing.",
-                    "options": {
-                        "stable": "Stable (Recommended)",
-                        "rc": "Release Candidate",
-                        "beta": "Beta",
-                        "alpha": "Alpha",
-                        "dev": "Dev"
+            "page": {
+                "load_failed": "The Extension Manager could not load. Its API did not answer — check the browser console and your forum's error log for what went wrong.",
+                "load_timeout": "The Extension Manager's own page did not finish loading. Nothing is wrong with your site or your extensions; something is stopping this page talking to the forum. The browser console will say what.",
+                "try_again": "Try again"
+            },
+            "sections": {
+                "discover": {
+                    "title": "Find extensions",
+                    "search": "Search Packagist for a Flarum extension",
+                    "search_button": "Search",
+                    "searching": "Searching…",
+                    "hint": "Flarum extensions published on Packagist, most widely used first. Abandoned ones only appear when you search.",
+                    "against": "Checked against the Flarum {version} this forum runs.",
+                    "no_match": "Nothing on Packagist matches “{query}”.",
+                    "empty_results": "Packagist returned nothing. That is unusual — it may be having a moment.",
+                    "server_error": "The search could not be run. Packagist may be unreachable from this server.",
+                    "show_more": "Show more",
+                    "loading_more": "Loading…",
+                    "open_packagist": "{name} on Packagist",
+                    "tabs": {
+                        "label": "Show",
+                        "all": "All",
+                        "themes": "Themes",
+                        "languages": "Languages",
+                        "widgets": "Widgets"
                     },
-                    "stat": "lowest release accepted",
-                    "recommended": "recommended",
-                    "prefer_stable": "Still prefer a stable release when one exists",
-                    "prefer_stable_help": "When an extension has both a beta and a finished release that would work, take the finished one.",
-                    "short": {
-                        "stable": "finished only",
-                        "rc": "release candidates",
-                        "alpha": "early previews",
-                        "dev": "unreleased code"
+                    "extension": {
+                        "downloads": "{count, plural, one {{formattedCount} download} other {{formattedCount} downloads}}",
+                        "badges": {
+                            "abandoned": "abandoned"
+                        },
+                        "abandoned_why": "Its author, or Flarum's list of abandoned extensions, says it is no longer maintained. It may still work.",
+                        "abandoned_for": "No longer maintained: use {replacement} instead.",
+                        "replaced": "replaced",
+                        "replaced_by": "replaced by {replacement}",
+                        "replaced_why": "This name is an old one. The extension moved to a new package, and installing the old name gives you the new extension under the wrong id, which then cannot be enabled.",
+                        "install_replacement": "Install {replacement}",
+                        "installed_as": "installed as {replacement}",
+                        "replacement_installed": "{replacement} is installed"
                     },
-                    "means": {
-                        "stable": "Only finished releases. Flarum 2 itself is stable, but many of its extensions are still betas or release candidates, and this cannot install those.",
-                        "rc": "Release candidates as well as finished releases.",
-                        "beta": "Betas too. Many Flarum 2 extensions are still published as betas or release candidates, so this is the usual choice.",
-                        "alpha": "Alphas as well — early code that is expected to change.",
-                        "dev": "Unreleased code straight from a branch, which can change under you without a version number changing."
+                    "compat": {
+                        "incompatible": "not for this Flarum",
+                        "incompatible_why": "Its newest release asks for flarum/core {requires}.",
+                        "unknown": "could not check",
+                        "needs_stability": "needs {level} in Sources",
+                        "prerelease": "{version} — a pre-release",
+                        "checking": "Checking…"
                     }
                 },
-                "repositories": {
-                    "label": "Repositories",
-                    "help": "Add additional repositories to install packages from. This is an advanced feature, do not add repositories that are not trusted, as they can be used to execute malicious code on your server.\n",
-                    "types": {
-                        "composer": "composer",
-                        "vcs": "vcs",
-                        "path": "path",
-                        "artifact": "Folder of package archives"
-                    },
-                    "add_modal": {
-                        "name_label": "Name",
-                        "type_label": "Type",
-                        "url": "URL",
-                        "submit_button": "Submit"
-                    },
-                    "none": "Only Packagist. Nothing private or paid can be installed.",
-                    "stat": "{count, plural, one {repository} other {repositories}}",
-                    "filter": "Filter repositories",
-                    "no_match": "No repository matches “{query}”.",
-                    "open": "Open in a new tab",
-                    "remove_named": "Remove {name}?",
-                    "duplicate": "That repository is already listed.",
-                    "will_add": "Adds {name} from {where}.",
-                    "type_help": {
-                        "vcs": "GitHub, GitLab, Bitbucket or any Git host",
-                        "composer": "Private Packagist or a paid marketplace",
-                        "path": "A local checkout, for development"
-                    },
-                    "placeholders": {
-                        "vcs": "https://github.com/you/your-extension",
-                        "composer": "https://repo.example.com",
-                        "path": "/home/you/extensions/your-extension"
-                    }
+                "installed": {
+                    "title": "Installed ({count})"
                 },
-                "config_failed": "The Extension Manager could not read composer.json. Nothing has been changed.",
-                "remove_repository_label": "Remove {name}"
-            },
-            "exceptions": {
-                "composer_command_failure": "Failed to execute. Check the composer logs in storage/logs/composer.",
-                "extension_already_installed": "Extension is already installed.",
-                "extension_not_directly_dependency": "Extension is installed as a dependency of another extension, it cannot be directly removed.",
-                "extension_not_installed": "Extension not found.",
-                "guessed_cause": {
-                    "extension_incompatible_with_instance": "The extension is most likely incompatible with your current Flarum instance.",
-                    "extension_not_found": "The extension was not found or does not exist.",
-                    "extensions_incompatible_with_new_major": "Some installed extensions are not compatible with the newest major release. Please wait until the extensions are updated to be compatible by the authors, or remove them before proceeding.\n"
+                "queue": {
+                    "title": "Recent updates",
+                    "flarum": "Flarum",
+                    "none": "Nothing has been updated, installed or removed with the Extension Manager on this forum yet.",
+                    "operations": {
+                        "extension_install": "Installed",
+                        "extension_remove": "Removed",
+                        "extension_update": "Updated"
+                    },
+                    "statuses": {
+                        "failure": "Stopped",
+                        "rolled_back": "Undone"
+                    },
+                    "new_version": "{version} (new)",
+                    "removed_version": "{version} (removed)",
+                    "nothing": "Nothing changed",
+                    "migrations": "Changed the database ({count, plural, one {# change} other {# changes}})."
                 }
             },
             "extensions": {
-                "already_installed": "This extension is already installed",
-                "check_why_it_failed_updating": "Show why it did not update to the latest.",
-                "install": "Install a new extension",
-                "install_help": "Fill in the extension package name to proceed. You can specify a <semantic_link>semantic version</semantic_link> using the format <code>vendor/package-name:version</code>. Visit {link} to browse available packages.\n",
-                "proceed": "Proceed",
-                "remove": "Uninstall",
-                "successful_install": "{extension} was installed successfully, redirecting..",
-                "successful_remove": "Extension removed successfully.",
-                "successful_update": "{extension} was updated successfully, redirecting..",
+                "install": "Install",
+                "already_installed": "installed",
                 "update": "Update",
-                "update_soft_label": "Soft update",
-                "update_hard_label": "Hard update",
                 "update_one": "Update {name}",
                 "repin_confirm": "This forum requires an exact version of {count, plural, one {# extension} other {# extensions}}, so a newer one cannot be installed until that requirement is changed. Continue, and composer.json will be updated to require the new version before anything is downloaded. A rollback puts the requirement back too.",
+                "remove": "Remove",
                 "remove_files": "Remove files",
                 "remove_confirm": "Remove {name}'s files from this server? This is the part Composer would do. The old files are kept, so it can be undone. Its database tables and settings are left alone — Flarum's own Purge button is what removes those, and doing that first is worth considering if you are not coming back.",
                 "enabled": "enabled",
@@ -161,147 +97,14 @@
                 "open_settings": "Open the {name} settings",
                 "learn_more": "Learn more"
             },
-            "file_permissions": "The extension manager requires read and write permissions on the following files and directories: composer.json, composer.lock, vendor, storage, storage/.composer\n",
-            "major_updater": {
-                "description": "Major Flarum updates are not backwards compatible, meaning that some of your currently installed extensions, and manually made modifications might not work with this new version. Please make sure to make a backup of your database and files before proceeding.\n",
-                "dry_run": "Dry Run",
-                "dry_run_help": "A dry run emulates the update to see if your current setup can safely update, this does not mean that your manual made custom modifications will work in the newer version.",
-                "failure": {
-                    "desc": "The last major update failed, some installed extensions are not compatible with the new major release.",
-                    "why": "Find out more"
-                },
-                "title": "Flarum {version} Major Update Available",
-                "update": "Update"
-            },
-            "minor_update_confirmation": {
-                "content": "This will also update any other extensions/packages with available updates."
-            },
-            "required_php_functions": "The extension manager requires the following PHP functions to be enabled: <code>{functions}</code>. If you do not have access to the PHP configuration, please contact your hosting provider.\n",
-            "sections": {
-                "discover": {
-                    "description": "Add new features and integrations to your Flarum forum with extensions.",
-                    "empty_results": "Looks like there are no extensions available.",
-                    "extension": {
-                        "badges": {
-                            "abandoned": "Abandoned",
-                            "fof": "Friends Of Flarum",
-                            "flarum": "Flarum"
-                        },
-                        "downloads": "{count, plural, one {{formattedCount} download} other {{formattedCount} downloads}}",
-                        "abandoned_why": "Its author, or Flarum's list of abandoned extensions, says it is no longer maintained. It may still work.",
-                        "abandoned_for": "No longer maintained: use {replacement} instead.",
-                        "replaced": "replaced",
-                        "replaced_by": "replaced by {replacement}",
-                        "replaced_why": "This name is an old one. The extension moved to a new package, and installing the old name gives you the new extension under the wrong id, which then cannot be enabled.",
-                        "install_replacement": "Install {replacement}",
-                        "installed_as": "installed as {replacement}",
-                        "replacement_installed": "{replacement} is installed"
-                    },
-                    "search": "Search...",
-                    "server_error": "Service currently unavailable, please try again later.",
-                    "sort": {
-                        "top": "Most Downloads"
-                    },
-                    "tabs": {
-                        "discover": "Discover",
-                        "extensions": "Extensions",
-                        "languages": "Languages",
-                        "themes": "Themes",
-                        "label": "Show",
-                        "all": "All",
-                        "widgets": "Widgets"
-                    },
-                    "title": "Extensions",
-                    "search_button": "Search",
-                    "searching": "Searching…",
-                    "hint": "Flarum extensions published on Packagist, most widely used first. Abandoned ones only appear when you search.",
-                    "against": "Checked against the Flarum {version} this forum runs.",
-                    "no_match": "Nothing on Packagist matches “{query}”.",
-                    "show_more": "Show more",
-                    "loading_more": "Loading…",
-                    "open_packagist": "{name} on Packagist",
-                    "compat": {
-                        "incompatible": "not for this Flarum",
-                        "incompatible_why": "Its newest release asks for flarum/core {requires}.",
-                        "unknown": "could not check",
-                        "needs_stability": "needs {level} in Sources",
-                        "prerelease": "{version} — a pre-release",
-                        "checking": "Checking…"
-                    }
-                },
-                "queue": {
-                    "columns": {
-                        "details": "Details",
-                        "elapsed_time": "Completed in",
-                        "peak_memory_used": "Peak Memory Usage",
-                        "operation": "Operation",
-                        "package": "Package",
-                        "status": "Status"
-                    },
-                    "none": "There are no tasks yet.",
-                    "operations": {
-                        "extension_install": "Install extension",
-                        "extension_remove": "Remove extension",
-                        "extension_update": "Update extension",
-                        "update_check": "Check for updates",
-                        "update_global": "Update all software packages",
-                        "update_major": "Major update",
-                        "update_minor": "Minor update",
-                        "why_not": "Analyze why a package cannot be updated"
-                    },
-                    "output_modal": {
-                        "cause_unknown": "Unknown",
-                        "command": "Composer Command",
-                        "guessed_cause": "Cause",
-                        "output": "Output"
-                    },
-                    "refresh": "Refresh tasks list",
-                    "statuses": {
-                        "success": "Success",
-                        "failure": "Failed",
-                        "pending": "Pending",
-                        "running": "Running",
-                        "rolled_back": "Undone"
-                    },
-                    "task_just_started": "Task just started",
-                    "title": "Queue",
-                    "flarum": "Flarum",
-                    "new_version": "{version} (new)",
-                    "removed_version": "{version} (removed)",
-                    "nothing": "Nothing changed",
-                    "migrations": "Changed the database ({count, plural, one {# change} other {# changes}})."
-                },
-                "settings": {
-                    "title": "Options and Queue",
-                    "description": "Configure the extension manager and check operations in the queue."
-                },
-                "installed": {
-                    "title": "Installed ({count})"
-                }
-            },
-            "settings": {
-                "title": "=> core.ref.settings",
-                "access_warning": "Please be careful to who you give access to the admin area, the extension manager could be misused by bad actors to install packages that can lead to security breaches.",
-                "debug_mode_warning": "You are running in debug mode, the extension manager cannot properly install and update local development packages. Please use the command line interface instead for such purposes.",
-                "queue_jobs": "Run operations in the background queue",
-                "queue_jobs_help": "You can read about a <basic_impl_link>basic queue</basic_impl_link> implementation or a <adv_impl_link>more advanced</adv_impl_link> one. Make sure the PHP version used for the queue is {php_version}. Make sure <folder_perms_link>folder permissions</folder_perms_link> are correctly configured.\n",
-                "task_retention_days": "Task retention days",
-                "task_retention_days_help": "The number of days to keep completed tasks in the database. Tasks older than this will be deleted. Set to 0 to keep all tasks.\n"
-            },
             "updater": {
-                "up_to_date": "No pending updates.",
-                "check_for_updates": "Check for updates",
-                "flarum": "Flarum Core",
-                "global_update_successful": "Successfully updated all packages.",
-                "last_update_checked_at": "Last Update Check: ",
-                "run_global_update": "Run Global Update",
-                "updater_title": "Updates",
-                "updater_help": "Runs a check for new extension and Flarum updates.",
+                "up_to_date": "Everything checkable is up to date.",
                 "some_newer": "{count, plural, one {# extension has} other {# extensions have}} a newer version.",
                 "core_newer": "Flarum itself has a newer version.",
                 "some_newer_and_core": "{count, plural, one {# extension has} other {# extensions have}} a newer version. So does Flarum itself.",
                 "check_line": "<b>{summary}</b> Checked {when}.{uncheckable, plural, =0 {} other { # could not be checked — no repository this forum knows about lists them.}}{tracking, plural, =0 {} other { # track a branch, so there is no version to compare.}}",
                 "check_now": "Check now",
+                "check_for_updates": "Check for updates",
                 "check_overdue": "Check for updates to get the latest security fixes and features for your extensions.",
                 "checking": "Checking…",
                 "update_all": "Update all {count}",
@@ -318,6 +121,7 @@
                     "open": "Take a look",
                     "dismiss": "Not now"
                 },
+                "flarum": "Flarum itself",
                 "core": {
                     "loading": "Checking Flarum…",
                     "running": "This forum runs Flarum {version}.",
@@ -342,21 +146,6 @@
                         "confirm": "Move Flarum and its bundled extensions to the nightly development build? Its database changes are recorded, and \"Undo this update\" returns the forum to the release it is on now."
                     }
                 }
-            },
-            "update_successful": "Flarum successfully updated.",
-            "why_not_modal": {
-                "title": "Why Won't it Update"
-            },
-            "actions": {
-                "add": "Add",
-                "cancel": "Cancel",
-                "remove": "Remove",
-                "save": "Save"
-            },
-            "page": {
-                "load_failed": "The Extension Manager could not load. Its API did not answer — check the browser console and your forum's error log for what went wrong.",
-                "load_timeout": "The Extension Manager's own page did not finish loading. Nothing is wrong with your site or your extensions; something is stopping this page talking to the forum. The browser console will say what.",
-                "try_again": "Try again"
             },
             "release_notes": {
                 "title": "{name}: what's new since {from}",
@@ -429,6 +218,110 @@
                 "stop_confirm": "Stop this update? It has not changed any of the forum's files yet, and composer.json and composer.lock go back to how they were.",
                 "stopping": "Stopping…",
                 "stop_failed": "The update could not be stopped."
+            },
+            "composer": {
+                "title": "Sources",
+                "config_failed": "The Extension Manager could not read composer.json. Nothing has been changed.",
+                "add_repository_label": "Add a repository",
+                "remove_repository_label": "Remove {name}",
+                "repositories": {
+                    "label": "Where Composer looks",
+                    "help": "Extensions that are not on Packagist — your own private repositories, or a paid marketplace — have to be listed here before Composer can find them.",
+                    "none": "Only Packagist. Nothing private or paid can be installed.",
+                    "stat": "{count, plural, one {repository} other {repositories}}",
+                    "filter": "Filter repositories",
+                    "no_match": "No repository matches “{query}”.",
+                    "open": "Open in a new tab",
+                    "remove_named": "Remove {name}?",
+                    "duplicate": "That repository is already listed.",
+                    "will_add": "Adds {name} from {where}.",
+                    "types": {
+                        "vcs": "Git repository",
+                        "composer": "Composer repository",
+                        "path": "Folder on this server",
+                        "artifact": "Folder of package archives"
+                    },
+                    "type_help": {
+                        "vcs": "GitHub, GitLab, Bitbucket or any Git host",
+                        "composer": "Private Packagist or a paid marketplace",
+                        "path": "A local checkout, for development"
+                    },
+                    "placeholders": {
+                        "vcs": "https://github.com/you/your-extension",
+                        "composer": "https://repo.example.com",
+                        "path": "/home/you/extensions/your-extension"
+                    }
+                },
+                "minimum_stability": {
+                    "label": "How finished a release has to be",
+                    "help": "Composer refuses anything less finished than this. The error it gives when the setting is too strict says the package \"could not be found in any version\", which sounds like the package is missing rather than like a setting is wrong.",
+                    "stat": "lowest release accepted",
+                    "recommended": "recommended",
+                    "prefer_stable": "Still prefer a stable release when one exists",
+                    "prefer_stable_help": "When an extension has both a beta and a finished release that would work, take the finished one.",
+                    "options": {
+                        "stable": "Stable",
+                        "rc": "RC",
+                        "beta": "Beta",
+                        "alpha": "Alpha",
+                        "dev": "Dev"
+                    },
+                    "short": {
+                        "stable": "finished only",
+                        "rc": "release candidates",
+                        "alpha": "early previews",
+                        "dev": "unreleased code"
+                    },
+                    "means": {
+                        "stable": "Only finished releases. Flarum 2 itself is stable, but many of its extensions are still betas or release candidates, and this cannot install those.",
+                        "rc": "Release candidates as well as finished releases.",
+                        "beta": "Betas too. Many Flarum 2 extensions are still published as betas or release candidates, so this is the usual choice.",
+                        "alpha": "Alphas as well — early code that is expected to change.",
+                        "dev": "Unreleased code straight from a branch, which can change under you without a version number changing."
+                    }
+                }
+            },
+            "auth_config": {
+                "title": "Credentials",
+                "help": "For private repositories and paid marketplaces. Stored in auth.json, which Composer reads and which sits outside the web root.",
+                "no_auth_methods_configured": "None stored. Private and paid repositories will fail to download.",
+                "stat": "{count, plural, one {host can sign in} other {hosts can sign in}}",
+                "add_label": "Add a credential",
+                "edit_label": "Replace",
+                "remove_host_label": "Remove {name}",
+                "remove_q": "Remove?",
+                "submit_button": "Save credential",
+                "token_stored": "token stored",
+                "username_stored": "username {username}",
+                "show": "Show",
+                "hide": "Hide",
+                "fields": {
+                    "host": "Host",
+                    "username": "Username",
+                    "password": "Password",
+                    "token": "Token"
+                },
+                "add_modal": {
+                    "host_placeholder": "github.com",
+                    "username_placeholder": "username",
+                    "secret_placeholder": "token or password"
+                },
+                "types": {
+                    "github-oauth": "GitHub token",
+                    "gitlab-token": "GitLab token",
+                    "bearer": "Bearer token",
+                    "http-basic": "Username & password"
+                },
+                "type_help": {
+                    "github-oauth": "Private GitHub repositories",
+                    "gitlab-token": "GitLab.com or your own GitLab",
+                    "bearer": "Marketplaces that give you an API token",
+                    "http-basic": "Private Packagist and older repositories"
+                },
+                "create_github_token": "Create a GitHub token (repo scope)",
+                "create_gitlab_token": "Create a GitLab access token",
+                "github_token_note": "Composer on {forum}",
+                "write_only": "The Extension Manager never shows a stored credential — not even to you. It shows which hosts have one. To change a credential, enter the new value; it replaces the old one."
             },
             "trash": {
                 "title": "Rollback copies",

@@ -4,15 +4,15 @@
             "permissions": {
                 "mention_groups_label": "Qruplar haqqında bəhs et"
             },
-            "settings": {
-                "allow_username_format_label": "İstifadəçi adı bəhs etmə formatına icazə ver (@Username)",
-                "allow_username_format_text": "Hazırda, istifadəçilərin bəhs edilmə formatı @\"Display Name\"#ID - dir.\nBu parametr @Username adının köhnə formatından istifadə etməyə imkan verir, lakin saxlandıqdan sonra yenə də yeni formata çevriləcək.\n"
-            },
             "sections": {
                 "format": {
                     "description": "",
                     "label": ""
                 }
+            },
+            "settings": {
+                "allow_username_format_label": "İstifadəçi adı bəhs etmə formatına icazə ver (@Username)",
+                "allow_username_format_text": "Hazırda, istifadəçilərin bəhs edilmə formatı @\"Display Name\"#ID - dir.\nBu parametr @Username adının köhnə formatından istifadə etməyə imkan verir, lakin saxlandıqdan sonra yenə də yeni formata çevriləcək.\n"
             }
         },
         "forum": {
@@ -32,13 +32,13 @@
             },
             "post": {
                 "mentioned_by_more_text": "Daha {count} cavab.",
+                "mentioned_by_self_only_text": "",
                 "mentioned_by_self_text": "{users} buna cavab verdi.",
                 "mentioned_by_text": "{users} buna cavab verdi.",
                 "others_text": "=> core.ref.some_others",
                 "quote_button": "Sitat",
                 "reply_link": "=> core.ref.reply",
-                "you_text": "=> core.ref.you",
-                "mentioned_by_self_only_text": ""
+                "you_text": "=> core.ref.you"
             },
             "settings": {
                 "notify_post_mentioned_label": "Kimsə paylaşımlarımdan birinə cavab verir",

@@ -8,6 +8,8 @@
         "alpha": "Feltet :attribute må kun indeholde bogstaver.",
         "alpha_dash": "Feltet :attribute må kun indeholde bogstaver, tal, bindestreger og understreger.",
         "alpha_num": "Feltet :attribute må kun indeholde bogstaver og tal.",
+        "animated_webp": "",
+        "animation_resolution": "",
         "array": "Feltet :attribute skal være en liste.",
         "ascii": "Feltet :attribute må kun indeholde enkeltbyte-tegn som bogstaver, tal og symboler.",
         "before": "Feltet :attribute skal være en dato før :date.",
@@ -41,6 +43,8 @@
         "exists": "Den valgte :attribute er ugyldig.",
         "extensions": "Feltet :attribute skal have en af disse filendelser: :values.",
         "file": "Feltet :attribute skal være en fil.",
+        "file_too_large": ":attribute er for stor.",
+        "file_upload_failed": ":attribute kunne ikke uploades.",
         "filled": ":attribute-feltet skal have en værdi.",
         "gt": {
             "array": "Feltet :attribute skal have mere end :value elementer.",
@@ -154,10 +158,6 @@
             "name_plural": "navn i flertal",
             "tag_count_primary": "antal primære mærkater",
             "tag_count_secondary": "antal sekundære mærkater"
-        },
-        "animated_webp": "",
-        "animation_resolution": "",
-        "file_too_large": ":attribute er for stor.",
-        "file_upload_failed": ":attribute kunne ikke uploades."
+        }
     }
 }

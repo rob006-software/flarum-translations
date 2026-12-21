@@ -2,6 +2,10 @@
     "flarum-realtime": {
         "forum": {
             "discussion-removed": "Deze discussie is verwijderd.",
+            "session-ended": {
+                "log-in": "=> core.ref.log_in",
+                "message": "Je sessie is verlopen, dus deze pagina wordt niet meer bijgewerkt. Log opnieuw in om verder te gaan."
+            },
             "push": {
                 "discussion-list-new-activity": "{count, plural, one {Toon # bijgewerkte discussie} other {Toon # bijgewerkte discussies}}",
                 "discussion-list-new-activity-with-auto-release": "{count, plural, one {# discussie heeft} other {# discussies hebben}} nieuwe activiteit en {count, plural, one {wordt} other {worden}} over {releaseTimeout} seconden getoond. Klik om nu te tonen."
@@ -25,30 +29,12 @@
                         "label": "Toon wie er typt"
                     }
                 }
-            },
-            "session-ended": {
-                "log-in": "=> core.ref.log_in",
-                "message": "Je sessie is verlopen, dus deze pagina wordt niet meer bijgewerkt. Log opnieuw in om verder te gaan."
             }
         },
         "admin": {
             "permission": {
                 "view-all-typing": "Zien wie er overal op het forum typt",
                 "view-who-types": "Zien wie er typt"
-            },
-            "settings": {
-                "release-discussion-updates": "Updates van de discussielijst",
-                "release-discussion-updates-help": "Als dit aan staat, worden nieuwe discussies met het hieronder ingestelde interval in de <code>DiscussionList</code> geplaatst.",
-                "release-discussion-updates-interval": "Interval om nieuwe discussieactiviteit automatisch te tonen",
-                "release-discussion-updates-interval-help": "In seconden. 0 betekent dat er niet automatisch wordt getoond.",
-                "notification-toast-dismiss-after": "Duur van meldingsberichten",
-                "notification-toast-dismiss-after-help": "Hoe lang (in seconden) een realtime melding in beeld blijft voordat die vanzelf verdwijnt. Vul 0 in om meldingsberichten uit te zetten.",
-                "typing-indicator": "Typindicator",
-                "typing-indicator-help": "Als dit aan staat, kunnen gebruikers met het juiste recht zien hoeveel anderen er in een discussie typen. Als het uit staat, verdwijnt typactiviteit uit de weergave en uit de websocketdata.",
-                "index-typing-indicator": "Typpuntjes in de discussielijst",
-                "index-typing-indicator-help": "Als dit aan staat, verschijnt er in de discussielijst een icoontje bij elke openbaar zichtbare discussie waarin iemand typt. Er worden geen namen getoond.",
-                "index-typing-indicator-restricted": "Typpuntjes in de discussielijst bij afgeschermde tags",
-                "index-typing-indicator-restricted-help": "Toon de typpuntjes ook voor discussies in afgeschermde tags, aan gebruikers die deze tags kunnen zien. Vereist de Tags-extensie. Staat standaard uit."
             },
             "sections": {
                 "discussion-list": {
@@ -63,6 +49,20 @@
                     "description": "Laat gebruikers zien wanneer iemand anders een reactie schrijft.",
                     "label": "Typindicatoren"
                 }
+            },
+            "settings": {
+                "release-discussion-updates": "Updates van de discussielijst",
+                "release-discussion-updates-help": "Als dit aan staat, worden nieuwe discussies met het hieronder ingestelde interval in de <code>DiscussionList</code> geplaatst.",
+                "release-discussion-updates-interval": "Interval om nieuwe discussieactiviteit automatisch te tonen",
+                "release-discussion-updates-interval-help": "In seconden. 0 betekent dat er niet automatisch wordt getoond.",
+                "notification-toast-dismiss-after": "Duur van meldingsberichten",
+                "notification-toast-dismiss-after-help": "Hoe lang (in seconden) een realtime melding in beeld blijft voordat die vanzelf verdwijnt. Vul 0 in om meldingsberichten uit te zetten.",
+                "typing-indicator": "Typindicator",
+                "typing-indicator-help": "Als dit aan staat, kunnen gebruikers met het juiste recht zien hoeveel anderen er in een discussie typen. Als het uit staat, verdwijnt typactiviteit uit de weergave en uit de websocketdata.",
+                "index-typing-indicator": "Typpuntjes in de discussielijst",
+                "index-typing-indicator-help": "Als dit aan staat, verschijnt er in de discussielijst een icoontje bij elke openbaar zichtbare discussie waarin iemand typt. Er worden geen namen getoond.",
+                "index-typing-indicator-restricted": "Typpuntjes in de discussielijst bij afgeschermde tags",
+                "index-typing-indicator-restricted-help": "Toon de typpuntjes ook voor discussies in afgeschermde tags, aan gebruikers die deze tags kunnen zien. Vereist de Tags-extensie. Staat standaard uit."
             }
         }
     }

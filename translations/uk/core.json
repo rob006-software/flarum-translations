@@ -101,7 +101,6 @@
                     "min_length_label": "Мінімальна довжина пошукового запиту",
                     "min_length_help": "Мінімальна кількість символів для завантаження результатів пошуку. Типове значення — 3. Менші значення підходять для мов із короткими словами, як-от китайська, японська чи корейська, але дають менш точні збіги. За типового пошуку за словами в MySQL/MariaDB пошук обговорень і дописів не знаходить слів, коротших за встановлений у базі даних мінімум (типово 3 символи), якщо пошук CJK вимкнено."
                 },
-                "title": "Просунутий",
                 "sessions": {
                     "section_label": "Сеанси",
                     "lifetime_label": "Тривалість сеансу (хвилини)",
@@ -135,7 +134,8 @@
                         "label": "Налаштовано у файлі config.php",
                         "help": "Тривалість сеансів задано у файлі config.php. Змінити її тут неможливо."
                     }
-                }
+                },
+                "title": "Просунутий"
             },
             "appearance": {
                 "allow_user_color_scheme_label": "Дозволити користувачам вибирати власну колірну схему",
@@ -158,23 +158,6 @@
                 "email_logo_heading": "Логотип для електронних листів",
                 "email_logo_text": "Завантажте зображення для верхньої частини електронних листів. Воно зберігається у форматі, який підтримують усі поштові клієнти. Якщо ви не завантажите окреме зображення, у листах використовуватиметься копія вашого логотипа. Якщо замість логотипа відображається назва форуму, завантажте логотип повторно.",
                 "enter_hex_message": "Будь ласка, введіть код кольору в HEX-форматі.",
-                "favicon_heading": "Іконка Favicon",
-                "favicon_text": "Завантажте зображення, яке буде відображатися як значок форуму.",
-                "logo_heading": "Логотип",
-                "logo_text": "Завантаження зображення, яке буде відображатися замість заголовка форуму.",
-                "logo_dark_mode_heading": "Логотип для темного режиму",
-                "logo_dark_mode_text": "Завантажте інший логотип, який відображатиметься в темному режимі.",
-                "show_theme_selector_help": "Дозволити користувачам перемикати доступні колірні схеми за допомогою елемента керування в шапці.",
-                "show_theme_selector_label": "Показувати перемикач тем",
-                "title": "Зовнішній вигляд",
-                "color_scheme_label": "Типова колірна схема",
-                "color_schemes": {
-                    "auto_mode_label": "Налаштування системи користувача або вибрана схема",
-                    "dark_hc_mode_label": "=> core.ref.dark_hc_mode_label",
-                    "dark_mode_label": "=> core.ref.dark_mode_label",
-                    "light_hc_mode_label": "=> core.ref.light_hc_mode_label",
-                    "light_mode_label": "=> core.ref.light_mode_label"
-                },
                 "app_icon_background_help": "Заповнює прозорі ділянки піктограми застосунку на iPhone та iPad і простір довкола неї на Android. Також використовується на екрані запуску.",
                 "app_icon_background_label": "Тло піктограми застосунку",
                 "app_icon_heading": "Піктограма застосунку",
@@ -186,6 +169,12 @@
                 "app_start_page_options": {
                     "home_page": "Як на головній сторінці"
                 },
+                "favicon_heading": "Іконка Favicon",
+                "favicon_text": "Завантажте зображення, яке буде відображатися як значок форуму.",
+                "logo_heading": "Логотип",
+                "logo_text": "Завантаження зображення, яке буде відображатися замість заголовка форуму.",
+                "logo_dark_mode_heading": "Логотип для темного режиму",
+                "logo_dark_mode_text": "Завантажте інший логотип, який відображатиметься в темному режимі.",
                 "open_as_app_help": "Під час запуску з початкового екрана форум відкривається в окремому вікні без панелі браузера. Під час завантаження на iPhone, iPad та Android відображається екран запуску з піктограмою застосунку. Для цього потрібна піктограма застосунку.",
                 "open_as_app_label": "Відкривати з початкового екрана як застосунок",
                 "sections": {
@@ -198,8 +187,19 @@
                         "label": "Логотипи та піктограми"
                     }
                 },
+                "show_theme_selector_help": "Дозволити користувачам перемикати доступні колірні схеми за допомогою елемента керування в шапці.",
+                "show_theme_selector_label": "Показувати перемикач тем",
                 "splash_screen_background_help": "Заповнює простір навколо піктограми застосунку на iPhone, iPad та Android. Залиште поле порожнім, щоб використати тло піктограми застосунку.",
-                "splash_screen_background_label": "Тло екрана запуску"
+                "splash_screen_background_label": "Тло екрана запуску",
+                "title": "Зовнішній вигляд",
+                "color_scheme_label": "Типова колірна схема",
+                "color_schemes": {
+                    "auto_mode_label": "Налаштування системи користувача або вибрана схема",
+                    "dark_hc_mode_label": "=> core.ref.dark_hc_mode_label",
+                    "dark_mode_label": "=> core.ref.dark_mode_label",
+                    "light_hc_mode_label": "=> core.ref.light_hc_mode_label",
+                    "light_mode_label": "=> core.ref.light_mode_label"
+                }
             },
             "basics": {
                 "all_discussions_label": "=> core.ref.all_discussions",
@@ -217,34 +217,11 @@
                 "avatar_driver_text": "Виберіть драйвер для аватарів користувачів, які не завантажили власне зображення. Типово, якщо користувач не завантажив аватар, він не відображається.",
                 "forum_description_heading": "Опис форуму",
                 "forum_description_text": "Введіть короткий опис спільноти. Опис з'явиться в meta-тегу і буде відображатися в пошукових системах.",
+                "forum_short_name_heading": "Коротка назва",
+                "forum_short_name_text": "До 16 символів. Коротка назва відображається там, де повна не вміщується, наприклад під піктограмою форуму на початковому екрані телефона або після додавання форуму як пошукової системи в браузері. Якщо поле порожнє, використовується назва форуму, за потреби скорочена до цілого слова.",
                 "forum_title_heading": "Назва форуму",
                 "home_page_heading": "Головна сторінка",
                 "home_page_text": "Оберіть сторінку, яку користувачі бачитимуть першою, коли зайдуть на ваш форум.",
-                "show_language_selector_label": "Показувати вибір мови",
-                "slug_driver_options": {
-                    "discussions": {
-                        "default": "ID із текстовим ідентифікатором",
-                        "utf8": "ID із текстовим ідентифікатором UTF-8"
-                    },
-                    "users": {
-                        "default": "Ім'я користувача",
-                        "id": "ID",
-                        "id_with_display_name": "ID із відображуваним ім’ям"
-                    }
-                },
-                "slug_driver_heading": "Драйвер URL: {model}",
-                "slug_driver_text": "Оберіть драйвер для використання дружнього URL.",
-                "title": "Налаштування",
-                "welcome_banner_heading": "Банер вітання",
-                "welcome_banner_text": "Введіть текст, який буде відображатися на всіх сторінках форуму. Використовуйте цей елемент для того, щоб вітати гостей форуму.",
-                "abandoned_extensions_heading": "Розширення, які більше не підтримуються",
-                "abandoned_extensions_text": "Flarum веде <a>спільнотний список розширень, які більше не підтримуються</a>. Якщо встановлене розширення потрапить до списку, його буде позначено в панелі адміністратора.",
-                "abandoned_extensions_sync_button": "Перевірити зараз",
-                "abandoned_extensions_sync_success": "Список розширень, які більше не підтримуються, оновлено. Збігів зі встановленими розширеннями: {count}.",
-                "abandoned_extensions_sync_error": "Не вдалося отримати список розширень, які більше не підтримуються. Спробуйте пізніше.",
-                "abandoned_extensions_notify_admins_label": "Сповіщати адміністраторів електронною поштою, якщо щотижнева перевірка виявить нове розширення, підтримку якого припинено",
-                "forum_short_name_heading": "Коротка назва",
-                "forum_short_name_text": "До 16 символів. Коротка назва відображається там, де повна не вміщується, наприклад під піктограмою форуму на початковому екрані телефона або після додавання форуму як пошукової системи в браузері. Якщо поле порожнє, використовується назва форуму, за потреби скорочена до цілого слова.",
                 "sections": {
                     "extensions": {
                         "description": "Стежте за розширеннями, які автори більше не підтримують.",
@@ -271,8 +248,31 @@
                         "label": "Посилання"
                     }
                 },
+                "show_language_selector_label": "Показувати вибір мови",
                 "show_post_source_label": "Показувати джерело публікації дописів",
-                "show_post_source_text": "Додає підпис «через …» поруч з іменем автора допису, опублікованого через API або підключений застосунок, і вмикає фільтр за джерелом у пошуку дописів."
+                "show_post_source_text": "Додає підпис «через …» поруч з іменем автора допису, опублікованого через API або підключений застосунок, і вмикає фільтр за джерелом у пошуку дописів.",
+                "slug_driver_options": {
+                    "discussions": {
+                        "default": "ID із текстовим ідентифікатором",
+                        "utf8": "ID із текстовим ідентифікатором UTF-8"
+                    },
+                    "users": {
+                        "default": "Ім'я користувача",
+                        "id": "ID",
+                        "id_with_display_name": "ID із відображуваним ім’ям"
+                    }
+                },
+                "slug_driver_heading": "Драйвер URL: {model}",
+                "slug_driver_text": "Оберіть драйвер для використання дружнього URL.",
+                "title": "Налаштування",
+                "welcome_banner_heading": "Банер вітання",
+                "welcome_banner_text": "Введіть текст, який буде відображатися на всіх сторінках форуму. Використовуйте цей елемент для того, щоб вітати гостей форуму.",
+                "abandoned_extensions_heading": "Розширення, які більше не підтримуються",
+                "abandoned_extensions_text": "Flarum веде <a>спільнотний список розширень, які більше не підтримуються</a>. Якщо встановлене розширення потрапить до списку, його буде позначено в панелі адміністратора.",
+                "abandoned_extensions_sync_button": "Перевірити зараз",
+                "abandoned_extensions_sync_success": "Список розширень, які більше не підтримуються, оновлено. Збігів зі встановленими розширеннями: {count}.",
+                "abandoned_extensions_sync_error": "Не вдалося отримати список розширень, які більше не підтримуються. Спробуйте пізніше.",
+                "abandoned_extensions_notify_admins_label": "Сповіщати адміністраторів електронною поштою, якщо щотижнева перевірка виявить нове розширення, підтримку якого припинено"
             },
             "create_user": {
                 "email_placeholder": "=> core.ref.email",
@@ -387,6 +387,11 @@
                 "detail": "Коли включено режим <code>debug</code>, Flarum буде перебудовувати свої <code>JavaScript</code> і <code>CSS</code> ресурси при кожному запиті, а також може потенційно витікати інша інформація, така як секрети бази даних, змінні середовища і т.д.\n\nНастійно рекомендується відключити <code>debug</code> у вашому файлі <code>config.php</code> у виробництві. Для отримання додаткової інформації див. <link>Документація Flarum</link>.\n",
                 "label": "Режим налагодження активовано"
             },
+            "streaming-warning": {
+                "check_again_button": "Перевірити ще раз",
+                "detail": "Сервер накопичує відповіді й надсилає їх браузеру лише після повного формування. Через це перебіг дій, зокрема очищення кешу, і відповіді, що формуються поступово, показуються лише наприкінці. Вимкніть буферизацію для цього сайту там, де її ввімкнено: output_buffering або zlib.output_compression у PHP, mod_deflate в Apache (або налаштуйте flushpackets=on для PHP-FPM за mod_proxy_fcgi), fastcgi_buffering чи proxy_buffering у nginx або на проксі чи CDN перед сайтом.",
+                "label": "Сервер буферизує відповіді"
+            },
             "edit_css": {
                 "customize_text": "Налаштування зовнішнього вигляду форуму за допомогою вашого коду LESS/CSS, який перекриває <a>стандартні стильові конструкції </a> Flarum.",
                 "submit_button": "=> core.ref.save_changes",
@@ -403,15 +408,15 @@
                 "delete_confirmation": "Ви впевнені, що бажаєте видалити групу? Користувачі, що знаходяться в цій групі, не будуть видалені.",
                 "hide_label": "Приховати на форумі",
                 "icon_label": "=> core.ref.icon",
+                "icon_image_label": "=> core.ref.icon_image",
+                "icon_image_animated_webp_text": "=> core.ref.icon_image_animated_webp_text",
+                "icon_image_text": "=> core.ref.icon_image_text",
                 "icon_text": "=> core.ref.icon_text",
                 "name_label": "Назва",
                 "plural_placeholder": "Множина (наприклад: модератори)",
                 "singular_placeholder": "Однина (наприклад: модератор)",
                 "submit_button": "=> core.ref.save_changes",
-                "title": "Створити групу",
-                "icon_image_label": "=> core.ref.icon_image",
-                "icon_image_animated_webp_text": "=> core.ref.icon_image_animated_webp_text",
-                "icon_image_text": "=> core.ref.icon_image_text"
+                "title": "Створити групу"
             },
             "edit_header": {
                 "customize_text": "=> core.ref.custom_header_text",
@@ -420,6 +425,8 @@
             },
             "email": {
                 "addresses_heading": "Адреси",
+                "bounce_handling_heading": "Обробка недоставлених листів",
+                "bounce_handling_text": "Коли поштовий сервіс повідомляє, що лист на певну адресу остаточно відхилено або позначено як спам, Flarum може позначити відповідного користувача й за потреби припинити надсилання листів на цю адресу. Це допомагає зберегти репутацію відправника.",
                 "description": "Налаштуйте драйвер, параметри та адреси, на які ваш форум буде надсилати електронну пошту.",
                 "driver_heading": "Обрати драйвер",
                 "driver_label": "Драйвер",
@@ -439,6 +446,8 @@
                 "mail_mailgun_domain_label": "Домен",
                 "mail_mailgun_region_label": "Регіон",
                 "mail_mailgun_secret_label": "Секретний ключ",
+                "mail_mailgun_webhook_signing_key_label": "Ключ підпису вебхука",
+                "mail_mailgun_webhook_signing_key_help": "Ключ підпису вебхуків HTTP від Mailgun для перевірки вхідних повідомлень про недоставлені листи та скарги на спам. Його можна знайти в панелі Mailgun у розділі Settings → Webhooks. Ключ потрібен для обробки недоставлених листів.",
                 "mail_password_label": "=> core.ref.password",
                 "mail_port_label": "Порт",
                 "mail_postmark_message_stream_label": "Потік повідомлень",
@@ -447,21 +456,10 @@
                 "mail_smtp_verify_peer_help": "Перевіряти сертифікат SSL сервера під час використання шифрування TLS або SSL. Вимикайте лише тоді, коли поштовий сервер використовує самопідписаний сертифікат.",
                 "mail_username_label": "=> core.ref.username",
                 "mailgun_heading": "Налаштування Mailgun",
+                "mailgun_description": "Надсилайте листи через HTTP API Mailgun. Укажіть домен і секретний ключ з облікового запису Mailgun та виберіть регіон вашого домену.",
                 "postmark_heading": "Налаштування Postmark",
                 "postmark_description": "Надсилати листи через HTTP API Postmark. За потреби вкажіть потік повідомлень, щоб використовувати інший потік замість типового.",
                 "not_sending_message": "Наразі Flarum не надсилає електронні листи. Це може бути пов’язано з обраним драйвером або помилками в його конфігурації.",
-                "send_test_mail_button": "Надіслати",
-                "send_test_mail_heading": "Надіслати тестовий лист",
-                "send_test_mail_success": "Тестовий лист надіслано успішно!",
-                "send_test_mail_text": "Електронний лист із вказаною вище конфігурацією буде відправлено на вашу адресу, {email}.",
-                "smtp_heading": "Налаштування SMTP",
-                "smtp_description": "Налаштуйте з’єднання SMTP. Поширені конфігурації: порт 587 із TLS або порт 465 із SSL.",
-                "title": "=> core.ref.email",
-                "bounce_handling_heading": "Обробка недоставлених листів",
-                "bounce_handling_text": "Коли поштовий сервіс повідомляє, що лист на певну адресу остаточно відхилено або позначено як спам, Flarum може позначити відповідного користувача й за потреби припинити надсилання листів на цю адресу. Це допомагає зберегти репутацію відправника.",
-                "mail_mailgun_webhook_signing_key_label": "Ключ підпису вебхука",
-                "mail_mailgun_webhook_signing_key_help": "Ключ підпису вебхуків HTTP від Mailgun для перевірки вхідних повідомлень про недоставлені листи та скарги на спам. Його можна знайти в панелі Mailgun у розділі Settings → Webhooks. Ключ потрібен для обробки недоставлених листів.",
-                "mailgun_description": "Надсилайте листи через HTTP API Mailgun. Укажіть домен і секретний ключ з облікового запису Mailgun та виберіть регіон вашого домену.",
                 "sections": {
                     "sending": {
                         "description": "Від кого й у який спосіб надсилаються листи форуму.",
@@ -472,14 +470,35 @@
                 "register_webhook_success": "Вебхук зареєстровано в поштовому сервісі.",
                 "unregister_webhook_button": "Видалити вебхук із поштового сервісу",
                 "unregister_webhook_success": "Вебхук видалено з поштового сервісу.",
+                "send_test_mail_button": "Надіслати",
+                "send_test_mail_heading": "Надіслати тестовий лист",
+                "send_test_mail_success": "Тестовий лист надіслано успішно!",
+                "send_test_mail_text": "Електронний лист із вказаною вище конфігурацією буде відправлено на вашу адресу, {email}.",
+                "smtp_heading": "Налаштування SMTP",
+                "smtp_description": "Налаштуйте з’єднання SMTP. Поширені конфігурації: порт 587 із TLS або порт 465 із SSL.",
                 "suppress_bounced_label": "Припиняти надсилання на адреси з помилками доставки",
                 "suppress_bounced_help": "Якщо ввімкнено, сповіщення електронною поштою не надсилатимуться користувачам, на чиї адреси листи не доставлено або від яких надійшла скарга на спам. Надсилання відновиться, коли вони оновлять і підтвердять свої адреси.",
+                "title": "=> core.ref.email",
                 "webhook_password_label": "Пароль вебхука",
                 "webhook_url_label": "URL-адреса вебхука",
                 "webhook_url_help": "Додайте цю URL-адресу як вебхук у панелі поштового сервісу й увімкніть події недоставлення та скарг на спам.",
                 "webhook_url_provision_help": "Кнопка «Зареєструвати вебхук у поштовому сервісі» автоматично додає цю URL-адресу до поштового сервісу.",
                 "webhook_username_label": "Ім’я користувача вебхука",
                 "webhook_username_help": "Виберіть ім’я користувача без двокрапок і надійний пароль. Вони потрібні драйверам, що автентифікують вебхуки за іменем користувача й паролем, а також форумам із базовою автентифікацією HTTP. Ці дані включено до URL-адреси вебхука. Після зміни знову зареєструйте вебхук або оновіть його URL-адресу в панелі поштового сервісу."
+            },
+            "email_bounces": {
+                "title": "Недоставлені листи",
+                "about": "Події недоставлення листів і скарги на спам, про які повідомив поштовий сервіс, за кожен період. Враховуються також події користувачів, які вже виправили свої адреси.",
+                "refresh": "Оновити",
+                "load_error": "Не вдалося завантажити статистику недоставлених листів. Спробуйте пізніше.",
+                "period_hour": "За останню годину",
+                "period_week": "За останній тиждень",
+                "period_month": "За останній місяць",
+                "period_total": "За весь час",
+                "affected": "{count, plural, =0 {Проблемних адрес наразі немає} one {Наразі проблемна # адреса} few {Наразі проблемні # адреси} many {Наразі проблемних адрес: #} other {Наразі проблемних адрес: #}}",
+                "recovered": "{count, plural, =0 {Жодної адреси не відновлено} one {Відновлено # адресу} few {Відновлено # адреси} many {Відновлено # адрес} other {Відновлено адрес: #}}",
+                "not_configured": "Обробку недоставлених листів налаштовано не повністю, тому повідомлення про недоставлення не надходитимуть. <a>Перевірте налаштування пошти.</a>",
+                "view_affected": "Переглянути користувачів із проблемами доставки"
             },
             "extension": {
                 "abandoned_no_replacement": "Це розширення більше не підтримується його автором і, можливо, не отримуватиме оновлень.",
@@ -491,6 +510,7 @@
                 "disabled": "Вимкнено",
                 "enable_to_see": "Увімкніть розширення для перегляду і зміни налаштувань.",
                 "enabled": "Увімкнено",
+                "general_tab": "Загальні",
                 "info_links": {
                     "discuss": "Дискусія",
                     "documentation": "Документація",
@@ -501,6 +521,7 @@
                 },
                 "no_permissions": "Це розширення не має дозволів.",
                 "no_settings": "Це розширення не має налаштувань.",
+                "no_settings_or_permissions": "У цього розширення немає налаштувань і дозволів.",
                 "open_modal": "Відкрити налаштування",
                 "permissions_title": "Дозволи",
                 "purge_button": "Очищення",
@@ -519,8 +540,6 @@
                     "title_extension": "Скинути налаштування {extensionTitle}"
                 },
                 "safe_mode_warning": "Зараз увімкнено безпечний режим. Розширення не завантажуються, тому їхні налаштування недоступні.",
-                "general_tab": "Загальні",
-                "no_settings_or_permissions": "У цього розширення немає налаштувань і дозволів.",
                 "unsaved_changes": "Незбережені зміни"
             },
             "header": {
@@ -591,6 +610,7 @@
                 "participate_heading": "Участь",
                 "post_without_throttle_label": "Відповідайте кілька разів без очікування",
                 "read_heading": "Читати",
+                "remove_scope_button": "=> core.ref.remove",
                 "remove_scope_label": "Видалити область дії {scope}",
                 "remove_scope_confirmation": "Ви впевнені, що хочете видалити область доступу {scope}?",
                 "rename_discussions_label": "Перейменовувати обговорення",
@@ -602,8 +622,7 @@
                 "view_forum_label": "Переглядати форум (обговорення та користувачів)",
                 "view_hidden_groups_label": "Перегляд прихованих бейджів груп",
                 "view_last_seen_at_label": "Завжди переглядати час останнього відвідування користувача",
-                "view_post_ips_label": "Переглядати IP-адреси",
-                "remove_scope_button": "=> core.ref.remove"
+                "view_post_ips_label": "Переглядати IP-адреси"
             },
             "permissions_controls": {
                 "allow_indefinitely_button": "Необмежено",
@@ -628,13 +647,14 @@
             },
             "upload_image": {
                 "remove_button": "=> core.ref.remove",
-                "upload_button": "Обрати зображення...",
                 "set_by_extension_text": "Зображення задає розширення {extension}. Змінити його тут неможливо.",
-                "set_in_code_text": "Зображення задано в коді форуму. Змінити його тут неможливо."
+                "set_in_code_text": "Зображення задано в коді форуму. Змінити його тут неможливо.",
+                "upload_button": "Обрати зображення..."
             },
             "users": {
                 "create_user_button": "Новий користувач",
                 "description": "Список усіх користувачів вашого форуму.",
+                "filters_label": "Фільтрувати за:",
                 "grid": {
                     "columns": {
                         "display_name": {
@@ -644,6 +664,10 @@
                             "title": "=> core.ref.email",
                             "visibility_hide": "Приховати адреси електронної пошти",
                             "visibility_show": "Показати адреси електронної пошти"
+                        },
+                        "email_bounced": {
+                            "title": "Доставка пошти",
+                            "bounced": "Не доставлено"
                         },
                         "group_badges": {
                             "no_badges": "Жодна",
@@ -665,37 +689,13 @@
                         "username": {
                             "profile_link_tooltip": "Відвідати обліковий запис користувача {username}",
                             "title": "=> core.ref.username"
-                        },
-                        "email_bounced": {
-                            "title": "Доставка пошти",
-                            "bounced": "Не доставлено"
                         }
                     },
                     "invalid_column_content": "Недійсний"
                 },
                 "search_placeholder": "=> core.ref.search_users",
                 "title": "=> core.ref.users",
-                "total_users": "Усього користувачів: {count}",
-                "filters_label": "Фільтрувати за:"
-            },
-            "streaming-warning": {
-                "check_again_button": "Перевірити ще раз",
-                "detail": "Сервер накопичує відповіді й надсилає їх браузеру лише після повного формування. Через це перебіг дій, зокрема очищення кешу, і відповіді, що формуються поступово, показуються лише наприкінці. Вимкніть буферизацію для цього сайту там, де її ввімкнено: output_buffering або zlib.output_compression у PHP, mod_deflate в Apache (або налаштуйте flushpackets=on для PHP-FPM за mod_proxy_fcgi), fastcgi_buffering чи proxy_buffering у nginx або на проксі чи CDN перед сайтом.",
-                "label": "Сервер буферизує відповіді"
-            },
-            "email_bounces": {
-                "title": "Недоставлені листи",
-                "about": "Події недоставлення листів і скарги на спам, про які повідомив поштовий сервіс, за кожен період. Враховуються також події користувачів, які вже виправили свої адреси.",
-                "refresh": "Оновити",
-                "load_error": "Не вдалося завантажити статистику недоставлених листів. Спробуйте пізніше.",
-                "period_hour": "За останню годину",
-                "period_week": "За останній тиждень",
-                "period_month": "За останній місяць",
-                "period_total": "За весь час",
-                "affected": "{count, plural, =0 {Проблемних адрес наразі немає} one {Наразі проблемна # адреса} few {Наразі проблемні # адреси} many {Наразі проблемних адрес: #} other {Наразі проблемних адрес: #}}",
-                "recovered": "{count, plural, =0 {Жодної адреси не відновлено} one {Відновлено # адресу} few {Відновлено # адреси} many {Відновлено # адрес} other {Відновлено адрес: #}}",
-                "not_configured": "Обробку недоставлених листів налаштовано не повністю, тому повідомлення про недоставлення не надходитимуть. <a>Перевірте налаштування пошти.</a>",
-                "view_affected": "Переглянути користувачів із проблемами доставки"
+                "total_users": "Усього користувачів: {count}"
             }
         },
         "forum": {
@@ -714,12 +714,12 @@
             },
             "composer": {
                 "close_tooltip": "Закрити",
+                "discard_button": "Відкинути",
                 "exit_full_screen_tooltip": "Вихід з повноекранного режиму",
                 "full_screen_tooltip": "Повноекранний режим",
+                "keep_writing_button": "Продовжити редагування",
                 "minimize_tooltip": "Згорнути",
                 "preview_tooltip": "Попередній перегляд",
-                "discard_button": "Відкинути",
-                "keep_writing_button": "Продовжити редагування",
                 "restore_tooltip": "Відновити"
             },
             "composer_discussion": {
@@ -790,16 +790,16 @@
             "index": {
                 "all_discussions_link": "=> core.ref.all_discussions",
                 "cannot_start_discussion_button": "Неможливо створити обговорення",
+                "mark_all_as_read_button": "=> core.ref.mark_all_as_read",
                 "mark_all_as_read_confirmation": "Ви впевнені, що бажаєте позначити всі обговорення як прочитані?",
                 "mark_all_as_read_tooltip": "=> core.ref.mark_all_as_read",
+                "mark_filtered_as_read_button": "Позначити як прочитані",
+                "mark_filtered_as_read_confirmation": "Позначити обговорення, які відповідають поточним фільтрам, як прочитані?",
                 "meta_title_text": "=> core.ref.all_discussions",
                 "refresh_tooltip": "=> core.ref.refresh",
                 "start_discussion_button": "=> core.ref.start_a_discussion",
                 "skip_to_main_content": "Перейти до основного вмісту",
-                "toggle_sidenav_dropdown_accessible_label": "Перемкнути спадне меню навігації",
-                "mark_all_as_read_button": "=> core.ref.mark_all_as_read",
-                "mark_filtered_as_read_button": "Позначити як прочитані",
-                "mark_filtered_as_read_confirmation": "Позначити обговорення, які відповідають поточним фільтрам, як прочитані?"
+                "toggle_sidenav_dropdown_accessible_label": "Перемкнути спадне меню навігації"
             },
             "index_sort": {
                 "az_button": "=> core.ref.title_az",
@@ -823,6 +823,7 @@
                 "username_or_email_placeholder": "=> core.ref.username_or_email_placeholder"
             },
             "notifications": {
+                "delete_all_button": "Видалити всі",
                 "delete_all_confirm": "Ви впевнені, що хочете видалити всі сповіщення? Цю дію неможливо скасувати",
                 "delete_all_tooltip": "Видалити всі сповіщення",
                 "discussion_renamed_text": "Користувач {username} змінив заголовок",
@@ -831,8 +832,7 @@
                 "mark_as_read_tooltip": "Позначити як прочитане",
                 "title": "=> core.ref.notifications",
                 "toggle_dropdown_accessible_label": "Переглянути сповіщення",
-                "tooltip": "=> core.ref.notifications",
-                "delete_all_button": "Видалити всі"
+                "tooltip": "=> core.ref.notifications"
             },
             "post": {
                 "edited_text": "Змінено",
@@ -977,6 +977,10 @@
                 "edit_button": "=> core.ref.edit",
                 "toggle_dropdown_accessible_label": "Перемикання спадного меню елементів керування користувачами"
             },
+            "user_email_bounced": {
+                "alert_message": "Лист на {email} не доставлено або позначено як спам. Перевірте адресу електронної пошти або зверніться до адміністратора.",
+                "update_button": "Оновити електронну адресу"
+            },
             "user_email_confirmation": {
                 "alert_message": "=> core.ref.confirmation_email_sent",
                 "resend_button": "Повторно відправити підтвердження на електронну пошту",
@@ -984,10 +988,6 @@
             },
             "welcome_hero": {
                 "hide": "Приховати привітання"
-            },
-            "user_email_bounced": {
-                "alert_message": "Лист на {email} не доставлено або позначено як спам. Перевірте адресу електронної пошти або зверніться до адміністратора.",
-                "update_button": "Оновити електронну адресу"
             }
         },
         "lib": {
@@ -1003,6 +1003,10 @@
             "badge": {
                 "hidden_tooltip": "Приховано"
             },
+            "confirm_modal": {
+                "cancel_button": "Скасувати",
+                "confirm_button": "Підтвердити"
+            },
             "dropdown": {
                 "toggle_dropdown_accessible_label": "Перемкнути спадне меню"
             },
@@ -1010,6 +1014,7 @@
                 "label": "{label}:"
             },
             "edit_user": {
+                "clear_email_bounce_label": "Зняти позначку про недоставлення листів або скаргу на спам",
                 "activate_button": "Активувати користувача",
                 "email_heading": "=> core.ref.email",
                 "email_label": "=> core.ref.email",
@@ -1021,8 +1026,7 @@
                 "title": "=> core.ref.edit_user",
                 "username_heading": "=> core.ref.username",
                 "username_label": "=> core.ref.username",
-                "nothing_available": "Вам не дозволено редагувати цього користувача.",
-                "clear_email_bounce_label": "Зняти позначку про недоставлення листів або скаргу на спам"
+                "nothing_available": "Вам не дозволено редагувати цього користувача."
             },
             "error": {
                 "circular_dependencies_message": "Виявлено циклічні залежності: {extensions}. Переривання. Будь ласка, вимкніть одне з розширень і спробуйте ще раз.",
@@ -1074,6 +1078,9 @@
                     }
                 },
                 "users": {
+                    "bounced": {
+                        "key": "bounced"
+                    },
                     "email": {
                         "key": "електронна адреса",
                         "hint": "example@machine.local"
@@ -1081,14 +1088,42 @@
                     "group": {
                         "key": "group",
                         "hint": "Назви груп в однині або множині"
-                    },
-                    "bounced": {
-                        "key": "bounced"
                     }
                 }
             },
             "group_selector": {
                 "placeholder": "Виберіть групу"
+            },
+            "icon_image_input": {
+                "remove_button": "Видалити",
+                "replace_button": "Замінити зображення",
+                "upload_button": "Завантажити зображення"
+            },
+            "icon_picker": {
+                "count_text": "{count, plural, one {# піктограма} few {# піктограми} many {# піктограм} other {# піктограми}}",
+                "families": {
+                    "brands": "Бренди",
+                    "classic": "Класичні",
+                    "duotone": "Двотонові",
+                    "sharp": "Кутасті",
+                    "sharp_duotone": "Кутасті двотонові"
+                },
+                "family_label": "Родина піктограм",
+                "forced_style_text": "Усі піктограми форуму показуються в стилі, заданому в розширених налаштуваннях. Поки це налаштування ввімкнено, вибраний тут стиль не відображатиметься.",
+                "label": "Виберіть піктограму",
+                "more_text": "Показано {shown} із {count}. Скористайтеся пошуком, щоб звузити список.",
+                "no_results_text": "Піктограм не знайдено.",
+                "open_button": "Вибрати піктограму",
+                "remove_button": "Вилучити піктограму",
+                "search_placeholder": "Знайдіть піктограму або введіть клас",
+                "unreadable_text": "Список піктограм недоступний, оскільки стилі форуму завантажуються з іншого сайту, який не дозволяє їх зчитувати. Введіть клас піктограми, наприклад {example}.",
+                "use_button": "Використати {value}",
+                "weights": {
+                    "light": "Легкий",
+                    "regular": "Звичайний",
+                    "solid": "Суцільний",
+                    "thin": "Тонкий"
+                }
             },
             "input": {
                 "clear_button": "Очистити поле"
@@ -1186,41 +1221,6 @@
                 "humanTimeLong": "ll",
                 "scrubber": "MMMM YYYY",
                 "userListJoinDate": "LLL"
-            },
-            "confirm_modal": {
-                "cancel_button": "Скасувати",
-                "confirm_button": "Підтвердити"
-            },
-            "icon_image_input": {
-                "remove_button": "Видалити",
-                "replace_button": "Замінити зображення",
-                "upload_button": "Завантажити зображення"
-            },
-            "icon_picker": {
-                "count_text": "{count, plural, one {# піктограма} few {# піктограми} many {# піктограм} other {# піктограми}}",
-                "families": {
-                    "brands": "Бренди",
-                    "classic": "Класичні",
-                    "duotone": "Двотонові",
-                    "sharp": "Кутасті",
-                    "sharp_duotone": "Кутасті двотонові"
-                },
-                "family_label": "Родина піктограм",
-                "forced_style_text": "Усі піктограми форуму показуються в стилі, заданому в розширених налаштуваннях. Поки це налаштування ввімкнено, вибраний тут стиль не відображатиметься.",
-                "label": "Виберіть піктограму",
-                "more_text": "Показано {shown} із {count}. Скористайтеся пошуком, щоб звузити список.",
-                "no_results_text": "Піктограм не знайдено.",
-                "open_button": "Вибрати піктограму",
-                "remove_button": "Вилучити піктограму",
-                "search_placeholder": "Знайдіть піктограму або введіть клас",
-                "unreadable_text": "Список піктограм недоступний, оскільки стилі форуму завантажуються з іншого сайту, який не дозволяє їх зчитувати. Введіть клас піктограми, наприклад {example}.",
-                "use_button": "Використати {value}",
-                "weights": {
-                    "light": "Легкий",
-                    "regular": "Звичайний",
-                    "solid": "Суцільний",
-                    "thin": "Тонкий"
-                }
             }
         },
         "views": {
@@ -1263,9 +1263,6 @@
                 "method_not_allowed": "Ця сторінка не підтримує цей метод запиту.",
                 "not_authenticated": "У вас немає прав доступу до цієї сторінки. Спробуйте ще раз після входу в свій аккаунт.",
                 "not_found": "Сторінку за вашим запитом не знайдено.",
-                "not_found_return_link": "Повернутися на {forum}",
-                "permission_denied": "У вас немає доступу до цієї сторінки.",
-                "unknown": "Під час завантаження цієї сторінки сталася помилка.",
                 "not_found_actions_label": "Куди перейти далі",
                 "not_found_description": "Не вдалося знайти цю сторінку. Можливо, її переміщено або для перегляду потрібно увійти на форум. Скористайтеся одним із варіантів нижче.",
                 "not_found_discussions_link": "Переглянути всі обговорення",
@@ -1273,7 +1270,10 @@
                 "not_found_search_button": "Пошук",
                 "not_found_search_label": "Шукати на форумі",
                 "not_found_search_placeholder": "Шукати обговорення",
-                "not_found_title": "Сторінку не знайдено"
+                "not_found_title": "Сторінку не знайдено",
+                "not_found_return_link": "Повернутися на {forum}",
+                "permission_denied": "У вас немає доступу до цієї сторінки.",
+                "unknown": "Під час завантаження цієї сторінки сталася помилка."
             },
             "index": {
                 "all_discussions_heading": "=> core.ref.all_discussions",
@@ -1297,6 +1297,10 @@
                 "title": "=> core.ref.log_in",
                 "too_many_attempts_message": "=> core.ref.too_many_login_attempts_message"
             },
+            "offline": {
+                "text": "Не вдалося підключитися до {forum}. Перевірте з’єднання. Сторінка завантажиться, щойно зв’язок відновиться.",
+                "title": "Немає з’єднання"
+            },
             "reset_password": {
                 "confirm_password_label": "Підтвердити новий пароль",
                 "new_password_label": "Новий пароль",
@@ -1312,24 +1316,20 @@
                 "success_message": "Ви успішно відписалися від сповіщень «{type}» від {forumTitle}. Щоб отримувати їх знову, [оновіть налаштування]({settingsLink}).",
                 "invalid_message": "Це посилання для відписки недійсне або вже використане. Щоб змінити сповіщення електронною поштою від {forumTitle}, [перевірте налаштування]({settingsLink})."
             },
-            "offline": {
-                "text": "Не вдалося підключитися до {forum}. Перевірте з’єднання. Сторінка завантажиться, щойно зв’язок відновиться.",
-                "title": "Немає з’єднання"
-            },
             "unsubscribe_email_error": {
                 "title": ""
             }
         },
         "api": {
+            "app_icon_too_small_message": "Ширина й висота піктограми застосунку мають бути щонайменше {size} пікселів, щоб вона чітко відображалася на початкових екранах.",
+            "image_set_by_code_message": "Це зображення задано в коді форуму. Змінити його тут неможливо.",
+            "image_set_by_theme_message": "Це зображення задає розширення {extension}. Змінити його тут неможливо.",
             "invalid_username_message": "Ім’я користувача може містити лише літери, цифри й дефіси та має містити принаймні одну літеру.",
             "invalid_filter_type": {
                 "must_be_numeric_message": "Фільтр {filter} повинен бути числовим.",
                 "must_not_be_array_message": "Фільтр {filter} не повинен бути масивом.",
                 "must_not_be_multidimensional_array_message": "Фільтр {filter} не повинен бути багатовимірним масивом."
-            },
-            "app_icon_too_small_message": "Ширина й висота піктограми застосунку мають бути щонайменше {size} пікселів, щоб вона чітко відображалася на початкових екранах.",
-            "image_set_by_code_message": "Це зображення задано в коді форуму. Змінити його тут неможливо.",
-            "image_set_by_theme_message": "Це зображення задає розширення {extension}. Змінити його тут неможливо."
+            }
         },
         "email": {
             "greeting": "Вітаємо, {displayName}!",
@@ -1344,12 +1344,12 @@
                 "footer": {
                     "main_text": "Цей лист надіслано на {email}, оскільки ви підписані на сповіщення «{type}» на [{forumTitle}]({forumUrl}).",
                     "main_text_plain": "Цей лист надіслано на {email}, оскільки ви підписані на сповіщення «{type}» на {forumTitle}.",
+                    "main_text_generic": "Цей лист надіслано на {email}, оскільки для вашого облікового запису на форумі [{forumTitle}]({forumUrl}) ввімкнено сповіщення електронною поштою.",
+                    "main_text_generic_plain": "Цей лист надіслано на {email}, оскільки для вашого облікового запису на форумі {forumTitle} ввімкнено сповіщення електронною поштою.",
                     "unsubscribe_text": "Якщо ви більше не хочете отримувати такі сповіщення, [відпишіться тут]({unsubscribeLink}).",
                     "unsubscribe_text_plain": "Якщо ви більше не хочете отримувати такі сповіщення, відпишіться тут: {unsubscribeLink}",
                     "settings_text": "Керуйте налаштуваннями сповіщень [тут]({settingsLink}).",
-                    "settings_text_plain": "Керуйте налаштуваннями сповіщень тут: {settingsLink}",
-                    "main_text_generic": "Цей лист надіслано на {email}, оскільки для вашого облікового запису на форумі [{forumTitle}]({forumUrl}) ввімкнено сповіщення електронною поштою.",
-                    "main_text_generic_plain": "Цей лист надіслано на {email}, оскільки для вашого облікового запису на форумі {forumTitle} ввімкнено сповіщення електронною поштою."
+                    "settings_text_plain": "Керуйте налаштуваннями сповіщень тут: {settingsLink}"
                 }
             },
             "activate_account": {
@@ -1400,6 +1400,9 @@
             "generic_confirmation_message": "Ви впевнені, що хочете продовжити? Ця дія не може бути скасована.",
             "icon": "Іконка",
             "icon_text": "Введіть назву класу значка <a>FontAwesome</a> <em>разом</em> із префіксом (наприклад, <code>fas fa-flag</code> або <code>fa-solid fa-flag</code>).",
+            "icon_image": "Зображення піктограми",
+            "icon_image_text": "Зображення, яке показується замість піктограми. Якщо зображення неможливо показати, використовується піктограма. Підтримуються PNG, JPEG, GIF, WebP і BMP. Для анімованих зображень показується перший кадр.",
+            "icon_image_animated_webp_text": "Для анімованого WebP потрібен драйвер зображень Imagick.",
             "invalid_login_message": "Неправильні дані для входу.",
             "light_hc_mode_label": "Світлий режим із високою контрастністю",
             "light_mode_label": "Світлий режим",
@@ -1443,10 +1446,7 @@
             "users": "Користувачі",
             "view": "Перегляд",
             "write_a_reply": "Написати відповідь...",
-            "you": "Ви",
-            "icon_image": "Зображення піктограми",
-            "icon_image_text": "Зображення, яке показується замість піктограми. Якщо зображення неможливо показати, використовується піктограма. Підтримуються PNG, JPEG, GIF, WebP і BMP. Для анімованих зображень показується перший кадр.",
-            "icon_image_animated_webp_text": "Для анімованого WebP потрібен драйвер зображень Imagick."
+            "you": "Ви"
         },
         "group": {
             "admin": "Адміністратор",

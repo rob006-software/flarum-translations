@@ -101,7 +101,6 @@
                     "min_length_label": "",
                     "min_length_help": ""
                 },
-                "title": "",
                 "sessions": {
                     "section_label": "",
                     "lifetime_label": "",
@@ -135,7 +134,8 @@
                         "label": "",
                         "help": ""
                     }
-                }
+                },
+                "title": ""
             },
             "appearance": {
                 "allow_user_color_scheme_label": "",
@@ -158,23 +158,6 @@
                 "email_logo_heading": "",
                 "email_logo_text": "",
                 "enter_hex_message": "الرّجاء إدخال رمز اللّون (السّتّة عشريّة).",
-                "favicon_heading": "فافيكون",
-                "favicon_text": "قم بتحميل صورة لعرضها كأيقونة اختصار للمنتدى.",
-                "logo_heading": "شعار",
-                "logo_text": "قم بتحميل صورة لعرضها مكان عنوان المنتدى.",
-                "logo_dark_mode_heading": "",
-                "logo_dark_mode_text": "",
-                "show_theme_selector_help": "",
-                "show_theme_selector_label": "",
-                "title": "المظهر",
-                "color_scheme_label": "",
-                "color_schemes": {
-                    "auto_mode_label": "",
-                    "dark_hc_mode_label": "",
-                    "dark_mode_label": "",
-                    "light_hc_mode_label": "",
-                    "light_mode_label": ""
-                },
                 "app_icon_background_help": "",
                 "app_icon_background_label": "",
                 "app_icon_heading": "",
@@ -186,6 +169,12 @@
                 "app_start_page_options": {
                     "home_page": ""
                 },
+                "favicon_heading": "فافيكون",
+                "favicon_text": "قم بتحميل صورة لعرضها كأيقونة اختصار للمنتدى.",
+                "logo_heading": "شعار",
+                "logo_text": "قم بتحميل صورة لعرضها مكان عنوان المنتدى.",
+                "logo_dark_mode_heading": "",
+                "logo_dark_mode_text": "",
                 "open_as_app_help": "",
                 "open_as_app_label": "",
                 "sections": {
@@ -198,8 +187,19 @@
                         "label": ""
                     }
                 },
+                "show_theme_selector_help": "",
+                "show_theme_selector_label": "",
                 "splash_screen_background_help": "",
-                "splash_screen_background_label": ""
+                "splash_screen_background_label": "",
+                "title": "المظهر",
+                "color_scheme_label": "",
+                "color_schemes": {
+                    "auto_mode_label": "",
+                    "dark_hc_mode_label": "",
+                    "dark_mode_label": "",
+                    "light_hc_mode_label": "",
+                    "light_mode_label": ""
+                }
             },
             "basics": {
                 "all_discussions_label": "الرئيسية",
@@ -217,34 +217,11 @@
                 "avatar_driver_text": "",
                 "forum_description_heading": "وصف المنتدى",
                 "forum_description_text": "أدخل جملة قصيرة أو جملتين تصف مجتمعك. سيظهر النّصّ في العلامة الوصفيّة وسيظهر في محركات البحث.",
+                "forum_short_name_heading": "",
+                "forum_short_name_text": "",
                 "forum_title_heading": "عنوان المنتدى",
                 "home_page_heading": "الصفحة الرئيسية",
                 "home_page_text": "اختر أوّل صفحة سيشاهدها المستخدمون عندما يزورون منتداك.",
-                "show_language_selector_label": "إظهار محدد اللّغة",
-                "slug_driver_options": {
-                    "discussions": {
-                        "default": "",
-                        "utf8": ""
-                    },
-                    "users": {
-                        "default": "",
-                        "id": "",
-                        "id_with_display_name": ""
-                    }
-                },
-                "slug_driver_heading": "",
-                "slug_driver_text": "حدد برنامج تشغيل لاستخدامه في تباطؤ هذا النموذج.",
-                "title": "الأساسيّات",
-                "welcome_banner_heading": "بانر ترحيبى",
-                "welcome_banner_text": "قم بتكوين النّص الذي يتمّ عرضه في الشّعار في صفحة \"كافّة المناقشات\". استخدم هذا للتّرحيب بالضّيوف في منتداك.",
-                "abandoned_extensions_heading": "",
-                "abandoned_extensions_text": "",
-                "abandoned_extensions_sync_button": "",
-                "abandoned_extensions_sync_success": "",
-                "abandoned_extensions_sync_error": "",
-                "abandoned_extensions_notify_admins_label": "",
-                "forum_short_name_heading": "",
-                "forum_short_name_text": "",
                 "sections": {
                     "extensions": {
                         "description": "",
@@ -271,8 +248,31 @@
                         "label": ""
                     }
                 },
+                "show_language_selector_label": "إظهار محدد اللّغة",
                 "show_post_source_label": "",
-                "show_post_source_text": ""
+                "show_post_source_text": "",
+                "slug_driver_options": {
+                    "discussions": {
+                        "default": "",
+                        "utf8": ""
+                    },
+                    "users": {
+                        "default": "",
+                        "id": "",
+                        "id_with_display_name": ""
+                    }
+                },
+                "slug_driver_heading": "",
+                "slug_driver_text": "حدد برنامج تشغيل لاستخدامه في تباطؤ هذا النموذج.",
+                "title": "الأساسيّات",
+                "welcome_banner_heading": "بانر ترحيبى",
+                "welcome_banner_text": "قم بتكوين النّص الذي يتمّ عرضه في الشّعار في صفحة \"كافّة المناقشات\". استخدم هذا للتّرحيب بالضّيوف في منتداك.",
+                "abandoned_extensions_heading": "",
+                "abandoned_extensions_text": "",
+                "abandoned_extensions_sync_button": "",
+                "abandoned_extensions_sync_success": "",
+                "abandoned_extensions_sync_error": "",
+                "abandoned_extensions_notify_admins_label": ""
             },
             "create_user": {
                 "email_placeholder": "",
@@ -387,6 +387,11 @@
                 "detail": "عندما يكون وضع <code>التّصحيح</code> نشطًا، سيعيد فلاروم إنشاء أصول <code>JavaScript</code> و<code>CSS</code> الخاصّة به عند كل طلب، ويمكن أيضًا أن يؤدّي إلى تسريب معلومات أخرى، مثل أسرار قاعدة البيانات، ومتغيّرات البيئة، وما إلى ذلك.\n\nيوصَى بشدّة بتعطيل <code>التصحيح</code> في ملف <code>config.php</code> في الإنتاج. انظر <link>مستندات فلاروم</link> لمزيد من المعلومات.\n",
                 "label": "وضعُ التّصحيح نشطٌ"
             },
+            "streaming-warning": {
+                "check_again_button": "",
+                "detail": "",
+                "label": ""
+            },
             "edit_css": {
                 "customize_text": "قم بتخصيص مظهر المنتدى الخاص بك عن طريق إضافة رمز Less / CSS الخاص بك ليتم تطبيقه أعلى <a>الأنماط الافتراضيّة</a> لفلاروم.",
                 "submit_button": "حفظ التغييرات",
@@ -403,15 +408,15 @@
                 "delete_confirmation": "هل أنت متأكد من حذف هذه المجموعة ؟ اعضاء المجموعة لن يتم حذفهم.",
                 "hide_label": "إخفاء في المنتدى",
                 "icon_label": "",
+                "icon_image_label": "",
+                "icon_image_animated_webp_text": "",
+                "icon_image_text": "",
                 "icon_text": "",
                 "name_label": "اسم المجموعة",
                 "plural_placeholder": "الجمع (مثال مشرفين)",
                 "singular_placeholder": "المفرد (مثال: المشرف)",
                 "submit_button": "حفظ التغييرات",
-                "title": "إنشاء مجموعة",
-                "icon_image_label": "",
-                "icon_image_animated_webp_text": "",
-                "icon_image_text": ""
+                "title": "إنشاء مجموعة"
             },
             "edit_header": {
                 "customize_text": "أضف رمز HTML ليتم عرضه في أعلى الصفحة، فوق رأس فلاروم الخاص.",
@@ -420,6 +425,8 @@
             },
             "email": {
                 "addresses_heading": "العناوين",
+                "bounce_handling_heading": "",
+                "bounce_handling_text": "",
                 "description": "قم بتكوين برنامج التشغيل والإعدادات والعناوين التي سيستخدمها منتداك لإرسال البريد الإلكتروني.",
                 "driver_heading": "",
                 "driver_label": "",
@@ -439,6 +446,8 @@
                 "mail_mailgun_domain_label": "‏‏مجال",
                 "mail_mailgun_region_label": "المنطقة",
                 "mail_mailgun_secret_label": "المفتاح السري",
+                "mail_mailgun_webhook_signing_key_label": "",
+                "mail_mailgun_webhook_signing_key_help": "",
                 "mail_password_label": "كلمة المرور",
                 "mail_port_label": "المنفذ",
                 "mail_postmark_message_stream_label": "",
@@ -447,21 +456,10 @@
                 "mail_smtp_verify_peer_help": "",
                 "mail_username_label": "اسم المستخدِم",
                 "mailgun_heading": "",
+                "mailgun_description": "",
                 "postmark_heading": "",
                 "postmark_description": "",
                 "not_sending_message": "لا يرسل فلاروم حاليًا رسائل بريد إلكتروني. يمكن أن يكون هذا بسبب برنامج التشغيل المحدد، أو أخطاء في تكوينه.",
-                "send_test_mail_button": "إرسال",
-                "send_test_mail_heading": "إرسال بريد إلكتروني كاختبار",
-                "send_test_mail_success": "تمّ إرسال البريد الإلكتروني التّجريبي بنجاح !",
-                "send_test_mail_text": "سيؤدي هذا إلى إرسال بريد إلكتروني باستخدام التكوين أعلاه إلى بريدك الإلكتروني، {email}.",
-                "smtp_heading": "SMTP إعدادات",
-                "smtp_description": "",
-                "title": "البريد الإلكتروني",
-                "bounce_handling_heading": "",
-                "bounce_handling_text": "",
-                "mail_mailgun_webhook_signing_key_label": "",
-                "mail_mailgun_webhook_signing_key_help": "",
-                "mailgun_description": "",
                 "sections": {
                     "sending": {
                         "description": "",
@@ -472,14 +470,35 @@
                 "register_webhook_success": "",
                 "unregister_webhook_button": "",
                 "unregister_webhook_success": "",
+                "send_test_mail_button": "إرسال",
+                "send_test_mail_heading": "إرسال بريد إلكتروني كاختبار",
+                "send_test_mail_success": "تمّ إرسال البريد الإلكتروني التّجريبي بنجاح !",
+                "send_test_mail_text": "سيؤدي هذا إلى إرسال بريد إلكتروني باستخدام التكوين أعلاه إلى بريدك الإلكتروني، {email}.",
+                "smtp_heading": "SMTP إعدادات",
+                "smtp_description": "",
                 "suppress_bounced_label": "",
                 "suppress_bounced_help": "",
+                "title": "البريد الإلكتروني",
                 "webhook_password_label": "",
                 "webhook_url_label": "",
                 "webhook_url_help": "",
                 "webhook_url_provision_help": "",
                 "webhook_username_label": "",
                 "webhook_username_help": ""
+            },
+            "email_bounces": {
+                "title": "",
+                "about": "",
+                "refresh": "",
+                "load_error": "",
+                "period_hour": "",
+                "period_week": "",
+                "period_month": "",
+                "period_total": "",
+                "affected": "",
+                "recovered": "",
+                "not_configured": "",
+                "view_affected": ""
             },
             "extension": {
                 "abandoned_no_replacement": "",
@@ -491,6 +510,7 @@
                 "disabled": "مُعطل",
                 "enable_to_see": "قم بتمكين الإضافة لعرض الإعدادات وتغييرها.",
                 "enabled": "مُمَكَّن",
+                "general_tab": "",
                 "info_links": {
                     "discuss": "مناقشات",
                     "documentation": "توثيق",
@@ -501,6 +521,7 @@
                 },
                 "no_permissions": "هذا الامتداد ليس لديه أذونات.",
                 "no_settings": "هذا الامتداد ليس له إعدادات.",
+                "no_settings_or_permissions": "",
                 "open_modal": "فتح الإعدادات",
                 "permissions_title": "أذونات",
                 "purge_button": "تطهير",
@@ -519,8 +540,6 @@
                     "title_extension": ""
                 },
                 "safe_mode_warning": "",
-                "general_tab": "",
-                "no_settings_or_permissions": "",
                 "unsaved_changes": ""
             },
             "header": {
@@ -591,6 +610,7 @@
                 "participate_heading": "المشاركة",
                 "post_without_throttle_label": "الرّدّ عدّة مرّات دون انتظار",
                 "read_heading": "القراءة",
+                "remove_scope_button": "",
                 "remove_scope_label": "",
                 "remove_scope_confirmation": "",
                 "rename_discussions_label": "إعادة تسمية المواضيع",
@@ -602,8 +622,7 @@
                 "view_forum_label": "عرض المنتدى (المناقشات والمستخدمون)",
                 "view_hidden_groups_label": "عرض شارات المجموعات المخفيّة",
                 "view_last_seen_at_label": "دائما عرض آخر مرّة شُوهِد فيها المستخدم نشطا",
-                "view_post_ips_label": "عرض عناوين IP للمنشور",
-                "remove_scope_button": ""
+                "view_post_ips_label": "عرض عناوين IP للمنشور"
             },
             "permissions_controls": {
                 "allow_indefinitely_button": "إلى أجل غير مسمّى",
@@ -628,13 +647,14 @@
             },
             "upload_image": {
                 "remove_button": "",
-                "upload_button": "اختيار صورة ...",
                 "set_by_extension_text": "",
-                "set_in_code_text": ""
+                "set_in_code_text": "",
+                "upload_button": "اختيار صورة ..."
             },
             "users": {
                 "create_user_button": "",
                 "description": "قائمة مرقّمة الصّفحات لجميع المستخدمين في المنتدى الخاصّ بك.",
+                "filters_label": "",
                 "grid": {
                     "columns": {
                         "display_name": {
@@ -644,6 +664,10 @@
                             "title": "",
                             "visibility_hide": "إخفاء عنوان البريد الإلكتروني",
                             "visibility_show": "إظهار عنوان البريد الإلكتروني"
+                        },
+                        "email_bounced": {
+                            "title": "",
+                            "bounced": ""
                         },
                         "group_badges": {
                             "no_badges": "لا توجد",
@@ -665,37 +689,13 @@
                         "username": {
                             "profile_link_tooltip": "زيارة ملف {username} الشّخصيّ",
                             "title": ""
-                        },
-                        "email_bounced": {
-                            "title": "",
-                            "bounced": ""
                         }
                     },
                     "invalid_column_content": "غير صالح"
                 },
                 "search_placeholder": "",
                 "title": "",
-                "total_users": "إجمالي المستخدمين: {count}",
-                "filters_label": ""
-            },
-            "streaming-warning": {
-                "check_again_button": "",
-                "detail": "",
-                "label": ""
-            },
-            "email_bounces": {
-                "title": "",
-                "about": "",
-                "refresh": "",
-                "load_error": "",
-                "period_hour": "",
-                "period_week": "",
-                "period_month": "",
-                "period_total": "",
-                "affected": "",
-                "recovered": "",
-                "not_configured": "",
-                "view_affected": ""
+                "total_users": "إجمالي المستخدمين: {count}"
             }
         },
         "forum": {
@@ -714,12 +714,12 @@
             },
             "composer": {
                 "close_tooltip": "إغلاق",
+                "discard_button": "",
                 "exit_full_screen_tooltip": "الخروج من وضع ملء الشّاشة",
                 "full_screen_tooltip": "ملء الشّاشة",
+                "keep_writing_button": "",
                 "minimize_tooltip": "تصغير",
                 "preview_tooltip": "معايَنة",
-                "discard_button": "",
-                "keep_writing_button": "",
                 "restore_tooltip": ""
             },
             "composer_discussion": {
@@ -790,16 +790,16 @@
             "index": {
                 "all_discussions_link": "الرئيسية",
                 "cannot_start_discussion_button": "لا يُمكنك بدء موضوع",
+                "mark_all_as_read_button": "",
                 "mark_all_as_read_confirmation": "هل أنت متأكد من وضع علامة \"مقروءة\" على كافّة المناقشات؟",
                 "mark_all_as_read_tooltip": "وضع علامة على الكل كمقروء",
+                "mark_filtered_as_read_button": "",
+                "mark_filtered_as_read_confirmation": "",
                 "meta_title_text": "الرئيسية",
                 "refresh_tooltip": "",
                 "start_discussion_button": "أنشئ موضوع",
                 "skip_to_main_content": "",
-                "toggle_sidenav_dropdown_accessible_label": "تبديل قائمة التّنقّل المنسدلة",
-                "mark_all_as_read_button": "",
-                "mark_filtered_as_read_button": "",
-                "mark_filtered_as_read_confirmation": ""
+                "toggle_sidenav_dropdown_accessible_label": "تبديل قائمة التّنقّل المنسدلة"
             },
             "index_sort": {
                 "az_button": "",
@@ -823,6 +823,7 @@
                 "username_or_email_placeholder": ""
             },
             "notifications": {
+                "delete_all_button": "",
                 "delete_all_confirm": "",
                 "delete_all_tooltip": "حذف جميع الإشعارات",
                 "discussion_renamed_text": "{username} غيّر العنوان",
@@ -831,8 +832,7 @@
                 "mark_as_read_tooltip": "وضع علامة كمقروء",
                 "title": "الإشعارات",
                 "toggle_dropdown_accessible_label": "عرض الإشعارات",
-                "tooltip": "الإشعارات",
-                "delete_all_button": ""
+                "tooltip": "الإشعارات"
             },
             "post": {
                 "edited_text": "تم التحرير",
@@ -977,6 +977,10 @@
                 "edit_button": "تعديل",
                 "toggle_dropdown_accessible_label": "تبديل القائمة المنسدلة عناصر تحكّم المستخدم"
             },
+            "user_email_bounced": {
+                "alert_message": "",
+                "update_button": ""
+            },
             "user_email_confirmation": {
                 "alert_message": "لقد أرسلنا رسالة تأكيد إلى {email}. إذا لم تصلك قريبًا، يُرجى التحقق من مجلد البريد العشوائي.",
                 "resend_button": "إعادة إرسال البريد الإلكتروني للتّأكيد",
@@ -984,10 +988,6 @@
             },
             "welcome_hero": {
                 "hide": "إخفاء الرّسالة التّرحيبيّة"
-            },
-            "user_email_bounced": {
-                "alert_message": "",
-                "update_button": ""
             }
         },
         "lib": {
@@ -1003,6 +1003,10 @@
             "badge": {
                 "hidden_tooltip": "مخفيّ"
             },
+            "confirm_modal": {
+                "cancel_button": "",
+                "confirm_button": ""
+            },
             "dropdown": {
                 "toggle_dropdown_accessible_label": "تبديل القائمة المنسدلة"
             },
@@ -1010,6 +1014,7 @@
                 "label": ""
             },
             "edit_user": {
+                "clear_email_bounce_label": "",
                 "activate_button": "تفعيل عضويّة العضو",
                 "email_heading": "البريد الإلكتروني",
                 "email_label": "البريد الإلكتروني",
@@ -1021,8 +1026,7 @@
                 "title": "تعديل المستخدم",
                 "username_heading": "اسم المستخدم",
                 "username_label": "اسم المستخدم",
-                "nothing_available": "ليس لديك إذن من الإدارة لتحرير هذا العضو.",
-                "clear_email_bounce_label": ""
+                "nothing_available": "ليس لديك إذن من الإدارة لتحرير هذا العضو."
             },
             "error": {
                 "circular_dependencies_message": "تم اكتشاف تبعيات دائرية: {extensions}. جاري الإلغاء. يُرجى تعطيل أحد الامتدادات والمحاولة مرة أخرى.",
@@ -1074,6 +1078,9 @@
                     }
                 },
                 "users": {
+                    "bounced": {
+                        "key": ""
+                    },
                     "email": {
                         "key": "",
                         "hint": ""
@@ -1081,14 +1088,42 @@
                     "group": {
                         "key": "",
                         "hint": ""
-                    },
-                    "bounced": {
-                        "key": ""
                     }
                 }
             },
             "group_selector": {
                 "placeholder": ""
+            },
+            "icon_image_input": {
+                "remove_button": "",
+                "replace_button": "",
+                "upload_button": ""
+            },
+            "icon_picker": {
+                "count_text": "",
+                "families": {
+                    "brands": "",
+                    "classic": "",
+                    "duotone": "",
+                    "sharp": "",
+                    "sharp_duotone": ""
+                },
+                "family_label": "",
+                "forced_style_text": "",
+                "label": "",
+                "more_text": "",
+                "no_results_text": "",
+                "open_button": "",
+                "remove_button": "",
+                "search_placeholder": "",
+                "unreadable_text": "",
+                "use_button": "",
+                "weights": {
+                    "light": "",
+                    "regular": "",
+                    "solid": "",
+                    "thin": ""
+                }
             },
             "input": {
                 "clear_button": ""
@@ -1186,41 +1221,6 @@
                 "humanTimeLong": "",
                 "scrubber": "",
                 "userListJoinDate": ""
-            },
-            "confirm_modal": {
-                "cancel_button": "",
-                "confirm_button": ""
-            },
-            "icon_image_input": {
-                "remove_button": "",
-                "replace_button": "",
-                "upload_button": ""
-            },
-            "icon_picker": {
-                "count_text": "",
-                "families": {
-                    "brands": "",
-                    "classic": "",
-                    "duotone": "",
-                    "sharp": "",
-                    "sharp_duotone": ""
-                },
-                "family_label": "",
-                "forced_style_text": "",
-                "label": "",
-                "more_text": "",
-                "no_results_text": "",
-                "open_button": "",
-                "remove_button": "",
-                "search_placeholder": "",
-                "unreadable_text": "",
-                "use_button": "",
-                "weights": {
-                    "light": "",
-                    "regular": "",
-                    "solid": "",
-                    "thin": ""
-                }
             }
         },
         "views": {
@@ -1263,9 +1263,6 @@
                 "method_not_allowed": "",
                 "not_authenticated": "ليست لديك الصّلاحية لدخول هذه الصفحة. حاول مرّة أخرى بعد تسجيل الدّخول.",
                 "not_found": "لا يُمكن العثور على الصّفحة المطلوبة.",
-                "not_found_return_link": "العودة إلى {forum}",
-                "permission_denied": "ليست لديك الصّلاحية للوصول إلى هذه الصفحة.",
-                "unknown": "حدث خطأ أثناء محاولة تحميل هذه الصّفحة.",
                 "not_found_actions_label": "",
                 "not_found_description": "",
                 "not_found_discussions_link": "",
@@ -1273,7 +1270,10 @@
                 "not_found_search_button": "",
                 "not_found_search_label": "",
                 "not_found_search_placeholder": "",
-                "not_found_title": ""
+                "not_found_title": "",
+                "not_found_return_link": "العودة إلى {forum}",
+                "permission_denied": "ليست لديك الصّلاحية للوصول إلى هذه الصفحة.",
+                "unknown": "حدث خطأ أثناء محاولة تحميل هذه الصّفحة."
             },
             "index": {
                 "all_discussions_heading": "كل المواضيع",
@@ -1297,6 +1297,10 @@
                 "title": "",
                 "too_many_attempts_message": ""
             },
+            "offline": {
+                "text": "",
+                "title": ""
+            },
             "reset_password": {
                 "confirm_password_label": "تأكيد كلمة المرور الجديدة",
                 "new_password_label": "كلمة المرور الجديدة",
@@ -1312,24 +1316,20 @@
                 "success_message": "",
                 "invalid_message": ""
             },
-            "offline": {
-                "text": "",
-                "title": ""
-            },
             "unsubscribe_email_error": {
                 "title": ""
             }
         },
         "api": {
+            "app_icon_too_small_message": "",
+            "image_set_by_code_message": "",
+            "image_set_by_theme_message": "",
             "invalid_username_message": "",
             "invalid_filter_type": {
                 "must_be_numeric_message": "يجب أن يكون الفلتر {filter} رقميًا.",
                 "must_not_be_array_message": "لا يجب أن يكون الفلتر {filter} عبارة عن مصفوفة.",
                 "must_not_be_multidimensional_array_message": "لا يجب أن يكون الفلتر {filter} عبارة عن مصفوفة متعددة الأبعاد."
-            },
-            "app_icon_too_small_message": "",
-            "image_set_by_code_message": "",
-            "image_set_by_theme_message": ""
+            }
         },
         "email": {
             "greeting": "",
@@ -1344,12 +1344,12 @@
                 "footer": {
                     "main_text": "",
                     "main_text_plain": "",
+                    "main_text_generic": "",
+                    "main_text_generic_plain": "",
                     "unsubscribe_text": "",
                     "unsubscribe_text_plain": "",
                     "settings_text": "",
-                    "settings_text_plain": "",
-                    "main_text_generic": "",
-                    "main_text_generic_plain": ""
+                    "settings_text_plain": ""
                 }
             },
             "activate_account": {
@@ -1400,6 +1400,9 @@
             "generic_confirmation_message": "هل أنت متأكد من رغبتك في المتابعة؟ لا يمكن التراجع عن هذا الإجراء.",
             "icon": "الأيقونة",
             "icon_text": "أدخل اسم أيّ أيقونة من أيقونات <a>FontAwesome</a>، مع <em>إضافة</em> الرّمز <code>fas fa-</code> في البادئة.",
+            "icon_image": "",
+            "icon_image_text": "",
+            "icon_image_animated_webp_text": "",
             "invalid_login_message": "",
             "light_hc_mode_label": "",
             "light_mode_label": "",
@@ -1443,10 +1446,7 @@
             "users": "المستخدمون",
             "view": "عرض",
             "write_a_reply": "كتابة ردّ...",
-            "you": "أنت",
-            "icon_image": "",
-            "icon_image_text": "",
-            "icon_image_animated_webp_text": ""
+            "you": "أنت"
         },
         "group": {
             "admin": "إداري",

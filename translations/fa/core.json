@@ -101,7 +101,6 @@
                     "min_length_label": "",
                     "min_length_help": ""
                 },
-                "title": "پیشرفته",
                 "sessions": {
                     "section_label": "",
                     "lifetime_label": "",
@@ -135,7 +134,8 @@
                         "label": "",
                         "help": ""
                     }
-                }
+                },
+                "title": "پیشرفته"
             },
             "appearance": {
                 "allow_user_color_scheme_label": "",
@@ -158,23 +158,6 @@
                 "email_logo_heading": "",
                 "email_logo_text": "",
                 "enter_hex_message": "لطفا کد هگزادسیمال رنگ را وارد کنید.",
-                "favicon_heading": "نقشک کاره",
-                "favicon_text": "تصویری را برای نمایش به عنوان نقشک میانبر انجمن بارگذاری کنید.",
-                "logo_heading": "نشان‌واره",
-                "logo_text": "تصویری را برای نمایش به‌جای عنوان انجمن بارگذاری کنید.",
-                "logo_dark_mode_heading": "",
-                "logo_dark_mode_text": "",
-                "show_theme_selector_help": "",
-                "show_theme_selector_label": "",
-                "title": "ظاهر",
-                "color_scheme_label": "",
-                "color_schemes": {
-                    "auto_mode_label": "",
-                    "dark_hc_mode_label": "=> core.ref.dark_hc_mode_label",
-                    "dark_mode_label": "=> core.ref.dark_mode_label",
-                    "light_hc_mode_label": "=> core.ref.light_hc_mode_label",
-                    "light_mode_label": "=> core.ref.light_mode_label"
-                },
                 "app_icon_background_help": "",
                 "app_icon_background_label": "",
                 "app_icon_heading": "",
@@ -186,6 +169,12 @@
                 "app_start_page_options": {
                     "home_page": ""
                 },
+                "favicon_heading": "نقشک کاره",
+                "favicon_text": "تصویری را برای نمایش به عنوان نقشک میانبر انجمن بارگذاری کنید.",
+                "logo_heading": "نشان‌واره",
+                "logo_text": "تصویری را برای نمایش به‌جای عنوان انجمن بارگذاری کنید.",
+                "logo_dark_mode_heading": "",
+                "logo_dark_mode_text": "",
                 "open_as_app_help": "",
                 "open_as_app_label": "",
                 "sections": {
@@ -198,8 +187,19 @@
                         "label": ""
                     }
                 },
+                "show_theme_selector_help": "",
+                "show_theme_selector_label": "",
                 "splash_screen_background_help": "",
-                "splash_screen_background_label": ""
+                "splash_screen_background_label": "",
+                "title": "ظاهر",
+                "color_scheme_label": "",
+                "color_schemes": {
+                    "auto_mode_label": "",
+                    "dark_hc_mode_label": "=> core.ref.dark_hc_mode_label",
+                    "dark_mode_label": "=> core.ref.dark_mode_label",
+                    "light_hc_mode_label": "=> core.ref.light_hc_mode_label",
+                    "light_mode_label": "=> core.ref.light_mode_label"
+                }
             },
             "basics": {
                 "all_discussions_label": "=> core.ref.all_discussions",
@@ -217,34 +217,11 @@
                 "avatar_driver_text": "",
                 "forum_description_heading": "توضیحات انجمن",
                 "forum_description_text": "یک یا دو جمله کوتاه وارد کنید که انجمن شما را توصیف کند. این در تگ متا ظاهر می شود و در موتورهای جستجو نشان داده می شود.",
+                "forum_short_name_heading": "",
+                "forum_short_name_text": "",
                 "forum_title_heading": "عنوان انجمن",
                 "home_page_heading": "صفحهٔ اصلی",
                 "home_page_text": "صفحه‌ای را انتخاب کنید که کاربران هنگام بازدید از انجمن شما، ابتدا می‌بینند.",
-                "show_language_selector_label": "نمایش انتخابگر زبان",
-                "slug_driver_options": {
-                    "discussions": {
-                        "default": "",
-                        "utf8": ""
-                    },
-                    "users": {
-                        "default": "نام کاربری",
-                        "id": "شناسه",
-                        "id_with_display_name": ""
-                    }
-                },
-                "slug_driver_heading": "درایور اسلاگ : {model}",
-                "slug_driver_text": "یک راه‌انداز برای نامک‌سازی این مدل انتخاب کنید.",
-                "title": "پایه‌ای",
-                "welcome_banner_heading": "برنمای خوش‌آمد",
-                "welcome_banner_text": "متنی را که در برنمای صفحهٔ «همهٔ گفت‌وگوها» نمایش داده می‌شود، پیکربندی کنید. از این متن برای خوش‌آمدگویی به مهمانان انجمن خود استفاده کنید.",
-                "abandoned_extensions_heading": "افزونه‌های رهاشده",
-                "abandoned_extensions_text": "فلاروم یک <a>سیاههٔ اجتماعی از افزونه‌های رهاشده</a> نگه‌داری می‌کند. هنگامی که یک افزونهٔ نصب‌شده در این سیاهه ظاهر شود، در پنل مدیریت نشان‌گذاری خواهد شد.",
-                "abandoned_extensions_sync_button": "بررسی کن",
-                "abandoned_extensions_sync_success": "سیاههٔ افزونه‌های رهاشده به‌روز شد. {count} افزونهٔ نصب‌شدهٔ منطبق یافت شد.",
-                "abandoned_extensions_sync_error": "واکشی سیاههٔ افزونه‌های رهاشده شکست خورد. لطفاً بعداً دوباره تلاش کنید.",
-                "abandoned_extensions_notify_admins_label": "هنگامی که یک افزونهٔ به‌تازگی رهاشده در طول بررسی هفتگی شناسایی شد، به مدیران ریانامه فرستاده شود",
-                "forum_short_name_heading": "",
-                "forum_short_name_text": "",
                 "sections": {
                     "extensions": {
                         "description": "",
@@ -271,8 +248,31 @@
                         "label": "پیوندها"
                     }
                 },
+                "show_language_selector_label": "نمایش انتخابگر زبان",
                 "show_post_source_label": "",
-                "show_post_source_text": ""
+                "show_post_source_text": "",
+                "slug_driver_options": {
+                    "discussions": {
+                        "default": "",
+                        "utf8": ""
+                    },
+                    "users": {
+                        "default": "نام کاربری",
+                        "id": "شناسه",
+                        "id_with_display_name": ""
+                    }
+                },
+                "slug_driver_heading": "درایور اسلاگ : {model}",
+                "slug_driver_text": "یک راه‌انداز برای نامک‌سازی این مدل انتخاب کنید.",
+                "title": "پایه‌ای",
+                "welcome_banner_heading": "برنمای خوش‌آمد",
+                "welcome_banner_text": "متنی را که در برنمای صفحهٔ «همهٔ گفت‌وگوها» نمایش داده می‌شود، پیکربندی کنید. از این متن برای خوش‌آمدگویی به مهمانان انجمن خود استفاده کنید.",
+                "abandoned_extensions_heading": "افزونه‌های رهاشده",
+                "abandoned_extensions_text": "فلاروم یک <a>سیاههٔ اجتماعی از افزونه‌های رهاشده</a> نگه‌داری می‌کند. هنگامی که یک افزونهٔ نصب‌شده در این سیاهه ظاهر شود، در پنل مدیریت نشان‌گذاری خواهد شد.",
+                "abandoned_extensions_sync_button": "بررسی کن",
+                "abandoned_extensions_sync_success": "سیاههٔ افزونه‌های رهاشده به‌روز شد. {count} افزونهٔ نصب‌شدهٔ منطبق یافت شد.",
+                "abandoned_extensions_sync_error": "واکشی سیاههٔ افزونه‌های رهاشده شکست خورد. لطفاً بعداً دوباره تلاش کنید.",
+                "abandoned_extensions_notify_admins_label": "هنگامی که یک افزونهٔ به‌تازگی رهاشده در طول بررسی هفتگی شناسایی شد، به مدیران ریانامه فرستاده شود"
             },
             "create_user": {
                 "email_placeholder": "=> core.ref.email",
@@ -387,6 +387,11 @@
                 "detail": "وقتی حالت <code>اشکال‌زدایی</code> فعال است، Flarum دارایی‌های <code>JavaScript</code> و <code>CSS</code> خود را در هر درخواست بازسازی می‌کند، و همچنین ممکن است اطلاعات دیگری مانند پایگاه داده را به بیرون درز کند. اسرار، متغیرهای محیطی و غیره\n\nبه شدت توصیه می شود که <code>debug</code> را در فایل <code>config.php</code> خود در حال تولید غیرفعال کنید. برای اطلاعات بیشتر به <link>اسناد فلاروم</link> مراجعه کنید.\n",
                 "label": "حالت اشکال‌زدایی فعال است"
             },
+            "streaming-warning": {
+                "check_again_button": "",
+                "detail": "",
+                "label": ""
+            },
             "edit_css": {
                 "customize_text": "ظاهر انجمن خود را با افزودن کد LESS/CSS خود که در بالای <a>استایل های پیشفرض</a> Flarum اعمال می شود ، سفارشی کنید .",
                 "submit_button": "=> core.ref.save_changes",
@@ -403,15 +408,15 @@
                 "delete_confirmation": "آیا اطمینان دارید که می خواهید این گروه را حذف کنید ؟ اعضای این گروه حذف نخواهند شد .",
                 "hide_label": "پنهان کردن در انجمن",
                 "icon_label": "=> core.ref.icon",
+                "icon_image_label": "",
+                "icon_image_animated_webp_text": "",
+                "icon_image_text": "",
                 "icon_text": "=> core.ref.icon_text",
                 "name_label": "نام",
                 "plural_placeholder": "جمع (برای مثال: مد ها)",
                 "singular_placeholder": "تکی (برای مثال: مد)",
                 "submit_button": "=> core.ref.save_changes",
-                "title": "ساخت گروه",
-                "icon_image_label": "",
-                "icon_image_animated_webp_text": "",
-                "icon_image_text": ""
+                "title": "ساخت گروه"
             },
             "edit_header": {
                 "customize_text": "=> core.ref.custom_header_text",
@@ -420,6 +425,8 @@
             },
             "email": {
                 "addresses_heading": "آدرس ها",
+                "bounce_handling_heading": "",
+                "bounce_handling_text": "",
                 "description": "درایور ، تنظیمات و آدرس‌هایی را که انجمن شما برای ارسال ایمیل استفاده می‌کند ، پیکربندی کنید .",
                 "driver_heading": "یک درایور انتخاب کنید",
                 "driver_label": "درایور",
@@ -439,6 +446,8 @@
                 "mail_mailgun_domain_label": "دامنه",
                 "mail_mailgun_region_label": "منطقه",
                 "mail_mailgun_secret_label": "کلید مخفی",
+                "mail_mailgun_webhook_signing_key_label": "",
+                "mail_mailgun_webhook_signing_key_help": "",
                 "mail_password_label": "=> core.ref.password",
                 "mail_port_label": "پورت",
                 "mail_postmark_message_stream_label": "",
@@ -447,21 +456,10 @@
                 "mail_smtp_verify_peer_help": "",
                 "mail_username_label": "=> core.ref.username",
                 "mailgun_heading": "تنظیمات میل گان",
+                "mailgun_description": "",
                 "postmark_heading": "",
                 "postmark_description": "",
                 "not_sending_message": "Flarum در حال حاضر ایمیل ارسال نمی کند . این می تواند به دلیل درایور انتخاب شده یا خطا در پیکربندی آن باشد .",
-                "send_test_mail_button": "ارسال",
-                "send_test_mail_heading": "ارسال ایمیل تست",
-                "send_test_mail_success": "ایمیل تستی با موفقیت ارسال شد !",
-                "send_test_mail_text": "این مورد یک ایمیل با استفاده از پیکربندی بالا به ایمیل شما ، {email} ارسال می کند .",
-                "smtp_heading": "تنظیمات SMTP",
-                "smtp_description": "",
-                "title": "=> core.ref.email",
-                "bounce_handling_heading": "",
-                "bounce_handling_text": "",
-                "mail_mailgun_webhook_signing_key_label": "",
-                "mail_mailgun_webhook_signing_key_help": "",
-                "mailgun_description": "",
                 "sections": {
                     "sending": {
                         "description": "",
@@ -472,14 +470,35 @@
                 "register_webhook_success": "",
                 "unregister_webhook_button": "",
                 "unregister_webhook_success": "",
+                "send_test_mail_button": "ارسال",
+                "send_test_mail_heading": "ارسال ایمیل تست",
+                "send_test_mail_success": "ایمیل تستی با موفقیت ارسال شد !",
+                "send_test_mail_text": "این مورد یک ایمیل با استفاده از پیکربندی بالا به ایمیل شما ، {email} ارسال می کند .",
+                "smtp_heading": "تنظیمات SMTP",
+                "smtp_description": "",
                 "suppress_bounced_label": "",
                 "suppress_bounced_help": "",
+                "title": "=> core.ref.email",
                 "webhook_password_label": "",
                 "webhook_url_label": "",
                 "webhook_url_help": "",
                 "webhook_url_provision_help": "",
                 "webhook_username_label": "",
                 "webhook_username_help": ""
+            },
+            "email_bounces": {
+                "title": "",
+                "about": "",
+                "refresh": "",
+                "load_error": "",
+                "period_hour": "",
+                "period_week": "",
+                "period_month": "",
+                "period_total": "",
+                "affected": "",
+                "recovered": "",
+                "not_configured": "",
+                "view_affected": ""
             },
             "extension": {
                 "abandoned_no_replacement": "این افزونه دیگر توسط نویسنده‌اش نگه‌داری نمی‌شود و ممکن است به‌روز رسانی دریافت نکند.",
@@ -491,6 +510,7 @@
                 "disabled": "غیرفعال شد",
                 "enable_to_see": "افزونه را برای مشاهده و تغییر تنظیمات فعال کنید .",
                 "enabled": "فعال شد",
+                "general_tab": "",
                 "info_links": {
                     "discuss": "بحث و گفتگو",
                     "documentation": "مستندات",
@@ -501,6 +521,7 @@
                 },
                 "no_permissions": "این افزونه هیچ مجوزی ندارد .",
                 "no_settings": "این افزونه هیچ تنظیماتی ندارد .",
+                "no_settings_or_permissions": "",
                 "open_modal": "بازکردن تنظیمات",
                 "permissions_title": "مجوز ها",
                 "purge_button": "پاکسازی",
@@ -519,8 +540,6 @@
                     "title_extension": "بازنشانی تنظیمات {extensionTitle}"
                 },
                 "safe_mode_warning": "",
-                "general_tab": "",
-                "no_settings_or_permissions": "",
                 "unsaved_changes": ""
             },
             "header": {
@@ -591,6 +610,7 @@
                 "participate_heading": "مشارکت",
                 "post_without_throttle_label": "چندین بار بدون انتظار پاسخ دهید",
                 "read_heading": "خواندن",
+                "remove_scope_button": "",
                 "remove_scope_label": "گستره {scope} را پاک کن",
                 "remove_scope_confirmation": "",
                 "rename_discussions_label": "تغییر نام مباحث",
@@ -602,8 +622,7 @@
                 "view_forum_label": "مشاهده انجمن (بحث ها و کاربران)",
                 "view_hidden_groups_label": "نشان های گروه پنهان را مشاهده کنید",
                 "view_last_seen_at_label": "View user last seen time",
-                "view_post_ips_label": "نمایش آدرس IP نوشته‌ها",
-                "remove_scope_button": ""
+                "view_post_ips_label": "نمایش آدرس IP نوشته‌ها"
             },
             "permissions_controls": {
                 "allow_indefinitely_button": "برای همیشه",
@@ -628,13 +647,14 @@
             },
             "upload_image": {
                 "remove_button": "=> core.ref.remove",
-                "upload_button": "انتخاب تصویر...",
                 "set_by_extension_text": "",
-                "set_in_code_text": ""
+                "set_in_code_text": "",
+                "upload_button": "انتخاب تصویر..."
             },
             "users": {
                 "create_user_button": "کاربر جدید",
                 "description": "یک لیست صفحه بندی شده از همه کاربران در انجمن شما.",
+                "filters_label": "",
                 "grid": {
                     "columns": {
                         "display_name": {
@@ -644,6 +664,10 @@
                             "title": "=> core.ref.email",
                             "visibility_hide": "مخفی کردن آدرس ایمیل",
                             "visibility_show": "نمایش آدرس ایمیل"
+                        },
+                        "email_bounced": {
+                            "title": "",
+                            "bounced": ""
                         },
                         "group_badges": {
                             "no_badges": "هیچ یک",
@@ -665,37 +689,13 @@
                         "username": {
                             "profile_link_tooltip": "مشاهده پروفایل {username}",
                             "title": "=> core.ref.username"
-                        },
-                        "email_bounced": {
-                            "title": "",
-                            "bounced": ""
                         }
                     },
                     "invalid_column_content": "نامعتبر"
                 },
                 "search_placeholder": "=> core.ref.search_users",
                 "title": "=> core.ref.users",
-                "total_users": "کل کاربران: {count}",
-                "filters_label": ""
-            },
-            "streaming-warning": {
-                "check_again_button": "",
-                "detail": "",
-                "label": ""
-            },
-            "email_bounces": {
-                "title": "",
-                "about": "",
-                "refresh": "",
-                "load_error": "",
-                "period_hour": "",
-                "period_week": "",
-                "period_month": "",
-                "period_total": "",
-                "affected": "",
-                "recovered": "",
-                "not_configured": "",
-                "view_affected": ""
+                "total_users": "کل کاربران: {count}"
             }
         },
         "forum": {
@@ -714,12 +714,12 @@
             },
             "composer": {
                 "close_tooltip": "بستن",
+                "discard_button": "",
                 "exit_full_screen_tooltip": "خروج از حالت تمام صفحه",
                 "full_screen_tooltip": "تمام صفحه",
+                "keep_writing_button": "",
                 "minimize_tooltip": "کوچک کردن",
                 "preview_tooltip": "پیشنمایش",
-                "discard_button": "",
-                "keep_writing_button": "",
                 "restore_tooltip": ""
             },
             "composer_discussion": {
@@ -790,16 +790,16 @@
             "index": {
                 "all_discussions_link": "=> core.ref.all_discussions",
                 "cannot_start_discussion_button": "نمی‌توان بحثی را آغاز کرد",
+                "mark_all_as_read_button": "",
                 "mark_all_as_read_confirmation": "برای علامت تمامی مباحث به‌عنوان خوانده‌شده اطمینان دارید؟",
                 "mark_all_as_read_tooltip": "=> core.ref.mark_all_as_read",
+                "mark_filtered_as_read_button": "",
+                "mark_filtered_as_read_confirmation": "",
                 "meta_title_text": "=> core.ref.all_discussions",
                 "refresh_tooltip": "=> core.ref.refresh",
                 "start_discussion_button": "=> core.ref.start_a_discussion",
                 "skip_to_main_content": "رفتن به محتوای اصلی",
-                "toggle_sidenav_dropdown_accessible_label": "تغییر منوی کشویی پیمایش",
-                "mark_all_as_read_button": "",
-                "mark_filtered_as_read_button": "",
-                "mark_filtered_as_read_confirmation": ""
+                "toggle_sidenav_dropdown_accessible_label": "تغییر منوی کشویی پیمایش"
             },
             "index_sort": {
                 "az_button": "=> core.ref.title_az",
@@ -823,6 +823,7 @@
                 "username_or_email_placeholder": "=> core.ref.username_or_email_placeholder"
             },
             "notifications": {
+                "delete_all_button": "",
                 "delete_all_confirm": "",
                 "delete_all_tooltip": "حذف تمامی آگاهی‌ها",
                 "discussion_renamed_text": "{username} عنوان را تغییر داد",
@@ -831,8 +832,7 @@
                 "mark_as_read_tooltip": "علامت گذاری به عنوان خوانده شده",
                 "title": "=> core.ref.notifications",
                 "toggle_dropdown_accessible_label": "مشاهده اطلاعیه ها",
-                "tooltip": "=> core.ref.notifications",
-                "delete_all_button": ""
+                "tooltip": "=> core.ref.notifications"
             },
             "post": {
                 "edited_text": "ویرایش شده",
@@ -977,6 +977,10 @@
                 "edit_button": "=> core.ref.edit",
                 "toggle_dropdown_accessible_label": "تغییر منوی کشویی کنترل های کاربر"
             },
+            "user_email_bounced": {
+                "alert_message": "",
+                "update_button": ""
+            },
             "user_email_confirmation": {
                 "alert_message": "=> core.ref.confirmation_email_sent",
                 "resend_button": "ارسال دوباره تأییدیه",
@@ -984,10 +988,6 @@
             },
             "welcome_hero": {
                 "hide": "مخفی کردن پیام خوش آمد گویی"
-            },
-            "user_email_bounced": {
-                "alert_message": "",
-                "update_button": ""
             }
         },
         "lib": {
@@ -1003,6 +1003,10 @@
             "badge": {
                 "hidden_tooltip": "پنهان"
             },
+            "confirm_modal": {
+                "cancel_button": "",
+                "confirm_button": ""
+            },
             "dropdown": {
                 "toggle_dropdown_accessible_label": "تغییر منوی کشویی"
             },
@@ -1010,6 +1014,7 @@
                 "label": "{label}:"
             },
             "edit_user": {
+                "clear_email_bounce_label": "",
                 "activate_button": "فعالسازی کاربر",
                 "email_heading": "=> core.ref.email",
                 "email_label": "=> core.ref.email",
@@ -1021,8 +1026,7 @@
                 "title": "=> core.ref.edit_user",
                 "username_heading": "=> core.ref.username",
                 "username_label": "=> core.ref.username",
-                "nothing_available": "شما مجاز به ویرایش این کاربر نیستید.",
-                "clear_email_bounce_label": ""
+                "nothing_available": "شما مجاز به ویرایش این کاربر نیستید."
             },
             "error": {
                 "circular_dependencies_message": "وابستگی آن یافت شد: {extensions}. لطفا\" یکی از افزونه ها را غیرفعال کنید و مجددا\" تلاش کنید.",
@@ -1074,6 +1078,9 @@
                     }
                 },
                 "users": {
+                    "bounced": {
+                        "key": ""
+                    },
                     "email": {
                         "key": "ایمیل",
                         "hint": ""
@@ -1081,14 +1088,42 @@
                     "group": {
                         "key": "گروه",
                         "hint": ""
-                    },
-                    "bounced": {
-                        "key": ""
                     }
                 }
             },
             "group_selector": {
                 "placeholder": ""
+            },
+            "icon_image_input": {
+                "remove_button": "",
+                "replace_button": "",
+                "upload_button": ""
+            },
+            "icon_picker": {
+                "count_text": "",
+                "families": {
+                    "brands": "",
+                    "classic": "",
+                    "duotone": "",
+                    "sharp": "",
+                    "sharp_duotone": ""
+                },
+                "family_label": "",
+                "forced_style_text": "",
+                "label": "",
+                "more_text": "",
+                "no_results_text": "",
+                "open_button": "",
+                "remove_button": "",
+                "search_placeholder": "",
+                "unreadable_text": "",
+                "use_button": "",
+                "weights": {
+                    "light": "",
+                    "regular": "",
+                    "solid": "",
+                    "thin": ""
+                }
             },
             "input": {
                 "clear_button": ""
@@ -1186,41 +1221,6 @@
                 "humanTimeLong": "ll",
                 "scrubber": "MMMM YYYY",
                 "userListJoinDate": ""
-            },
-            "confirm_modal": {
-                "cancel_button": "",
-                "confirm_button": ""
-            },
-            "icon_image_input": {
-                "remove_button": "",
-                "replace_button": "",
-                "upload_button": ""
-            },
-            "icon_picker": {
-                "count_text": "",
-                "families": {
-                    "brands": "",
-                    "classic": "",
-                    "duotone": "",
-                    "sharp": "",
-                    "sharp_duotone": ""
-                },
-                "family_label": "",
-                "forced_style_text": "",
-                "label": "",
-                "more_text": "",
-                "no_results_text": "",
-                "open_button": "",
-                "remove_button": "",
-                "search_placeholder": "",
-                "unreadable_text": "",
-                "use_button": "",
-                "weights": {
-                    "light": "",
-                    "regular": "",
-                    "solid": "",
-                    "thin": ""
-                }
             }
         },
         "views": {
@@ -1263,9 +1263,6 @@
                 "method_not_allowed": "این صفحه از آن روش درخواست پشتیبانی نمی‌کند.",
                 "not_authenticated": "شما اجازه دسترسی به این صفحه را ندارید. بعد از ورود دوباره امتحان کنید.",
                 "not_found": "صفحه مورد نظر شما یافت نشد.",
-                "not_found_return_link": "بازگشت به {forum}",
-                "permission_denied": "شما اجازه دسترسی به این صفحه را ندارید.",
-                "unknown": "هنگام تلاش برای بارگیری این صفحه خطایی روی داد.",
                 "not_found_actions_label": "",
                 "not_found_description": "",
                 "not_found_discussions_link": "",
@@ -1273,7 +1270,10 @@
                 "not_found_search_button": "",
                 "not_found_search_label": "",
                 "not_found_search_placeholder": "",
-                "not_found_title": ""
+                "not_found_title": "",
+                "not_found_return_link": "بازگشت به {forum}",
+                "permission_denied": "شما اجازه دسترسی به این صفحه را ندارید.",
+                "unknown": "هنگام تلاش برای بارگیری این صفحه خطایی روی داد."
             },
             "index": {
                 "all_discussions_heading": "=> core.ref.all_discussions",
@@ -1297,6 +1297,10 @@
                 "title": "=> core.ref.log_in",
                 "too_many_attempts_message": ""
             },
+            "offline": {
+                "text": "",
+                "title": ""
+            },
             "reset_password": {
                 "confirm_password_label": "تائید رمزعبور جدید",
                 "new_password_label": "رمزعبور جدید",
@@ -1312,24 +1316,20 @@
                 "success_message": "",
                 "invalid_message": ""
             },
-            "offline": {
-                "text": "",
-                "title": ""
-            },
             "unsubscribe_email_error": {
                 "title": ""
             }
         },
         "api": {
+            "app_icon_too_small_message": "",
+            "image_set_by_code_message": "",
+            "image_set_by_theme_message": "",
             "invalid_username_message": "",
             "invalid_filter_type": {
                 "must_be_numeric_message": "{filter} بایدفقط شامل اعداد باشد.",
                 "must_not_be_array_message": "{filter} نمیتواند شامل آرایه باشد.",
                 "must_not_be_multidimensional_array_message": "{filter} نمی تواند شامل آرایه های چند بعدی باشد."
-            },
-            "app_icon_too_small_message": "",
-            "image_set_by_code_message": "",
-            "image_set_by_theme_message": ""
+            }
         },
         "email": {
             "greeting": "سلام {displayName}،",
@@ -1344,12 +1344,12 @@
                 "footer": {
                     "main_text": "",
                     "main_text_plain": "",
+                    "main_text_generic": "",
+                    "main_text_generic_plain": "",
                     "unsubscribe_text": "",
                     "unsubscribe_text_plain": "",
                     "settings_text": "",
-                    "settings_text_plain": "",
-                    "main_text_generic": "",
-                    "main_text_generic_plain": ""
+                    "settings_text_plain": ""
                 }
             },
             "activate_account": {
@@ -1400,6 +1400,9 @@
             "generic_confirmation_message": "آیا مطمئن هستید که می خواهید ادامه دهید؟ این عمل قابل لغو نیست.",
             "icon": "آیکون",
             "icon_text": "نام هر یک از کلاس آیکون های <a>FontAwesome</a> را وارد کنید که <em>شامل</em> پیشوند <code>fas fa-flag</code> یا <code>fa-solid fa-flag</code> باشد.",
+            "icon_image": "",
+            "icon_image_text": "",
+            "icon_image_animated_webp_text": "",
             "invalid_login_message": "",
             "light_hc_mode_label": "",
             "light_mode_label": "",
@@ -1443,10 +1446,7 @@
             "users": "کاربران",
             "view": "دیدن",
             "write_a_reply": "نوشتن پاسخ ...",
-            "you": "شما",
-            "icon_image": "",
-            "icon_image_text": "",
-            "icon_image_animated_webp_text": ""
+            "you": "شما"
         },
         "group": {
             "admin": "مدیر کل",

@@ -2,9 +2,11 @@
     "fof-username-request": {
         "admin": {
             "permissions": {
+                "clear_history": "Clear name history",
                 "moderate_requests": "Approve username/nickname change requests",
                 "request_nickname": "Request nickname change",
-                "request_username": "Request username change"
+                "request_username": "Request username change",
+                "view_history": "View name history"
             }
         },
         "forum": {
@@ -36,7 +38,8 @@
                     "delete_button": "Delete Request",
                     "confirmation_message": "Your nickname change request has been submitted and is pending approval.",
                     "dismiss_button": "=> core.ref.okay",
-                    "deleted": "Nickname request deleted."
+                    "deleted": "Nickname request deleted.",
+                    "unchanged_message": "That is already your nickname. Enter a new one to request a change."
                 }
             },
             "username_modals": {
@@ -67,7 +70,8 @@
                     "delete_button": "Delete Request",
                     "confirmation_message": "Your username change request has been submitted and is pending approval.",
                     "dismiss_button": "=> core.ref.okay",
-                    "deleted": "Username request deleted."
+                    "deleted": "Username request deleted.",
+                    "unchanged_message": "That is already your username. Enter a new one to request a change."
                 }
             },
             "pending_requests": {
@@ -85,7 +89,9 @@
                 "username_request_button": "Change Username"
             },
             "user": {
-                "name_history_link": "Name History"
+                "name_history_link": "Name History",
+                "clear_history_button": "Clear History",
+                "clear_history_confirmation": "Clear {username}'s name history? This can't be undone."
             }
         },
         "ref": {
@@ -117,6 +123,7 @@
                     "nickname_request_rejected": "Rejected {username}'s nickname change",
                     "username_requested": "Requested new username {new_username} for user {username}",
                     "username_request_approved": "Approved {username}'s username change from {old_username} to {new_username}",
+                    "username_history_cleared": "Cleared {username}'s name history",
                     "username_request_rejected": "Rejected {username}'s username change"
                 }
             }

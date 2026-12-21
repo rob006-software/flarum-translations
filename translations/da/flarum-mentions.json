@@ -4,15 +4,15 @@
             "permissions": {
                 "mention_groups_label": ""
             },
-            "settings": {
-                "allow_username_format_label": "Tillad omtale af brugernavn (@brugernavn)",
-                "allow_username_format_text": "Det aktuelle format for brugeromtaler er @\"Visningsnavn\"#ID.\nDenne indstilling tillader brug af det gamle format af @Brugernavn, men det vil stadig blive konverteret til det nye format ved lagring.\n"
-            },
             "sections": {
                 "format": {
                     "description": "",
                     "label": ""
                 }
+            },
+            "settings": {
+                "allow_username_format_label": "Tillad omtale af brugernavn (@brugernavn)",
+                "allow_username_format_text": "Det aktuelle format for brugeromtaler er @\"Visningsnavn\"#ID.\nDenne indstilling tillader brug af det gamle format af @Brugernavn, men det vil stadig blive konverteret til det nye format ved lagring.\n"
             }
         },
         "forum": {
@@ -32,13 +32,13 @@
             },
             "post": {
                 "mentioned_by_more_text": "{count} svar mere.",
+                "mentioned_by_self_only_text": "",
                 "mentioned_by_self_text": "{users} svarede på dette.",
                 "mentioned_by_text": "{users} svarede på dette.",
                 "others_text": "=> core.ref.some_others",
                 "quote_button": "Citér",
                 "reply_link": "=> core.ref.reply",
-                "you_text": "=> core.ref.you",
-                "mentioned_by_self_only_text": ""
+                "you_text": "=> core.ref.you"
             },
             "settings": {
                 "notify_post_mentioned_label": "Der er en der svarer på et af mine indlæg",

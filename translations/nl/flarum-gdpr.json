@@ -42,6 +42,20 @@
                 "process_export_for_others": "Gegevensexports voor andere gebruikers aanvragen en ontvangen",
                 "see_anonymized_user_badges": "Bekijk geanonimiseerde gebruikersbadges"
             },
+            "sections": {
+                "anonymization": {
+                    "description": "",
+                    "label": ""
+                },
+                "erasure": {
+                    "description": "",
+                    "label": ""
+                },
+                "overview": {
+                    "description": "",
+                    "label": ""
+                }
+            },
             "settings": {
                 "allow_anonymization": "Anonimiseren toestaan voor wisverzoeken",
                 "allow_anonymization_help": "De standaardoptie en aanbevolen voor de meeste gemeenschappen. In deze modus worden berichten/commentaren zoveel mogelijk behouden, zoals toegestaan door de AVG/GDPR, maar alle gebruiker identificeerbare informatie wordt verwijderd.",
@@ -69,20 +83,6 @@
                         }
                     }
                 }
-            },
-            "sections": {
-                "anonymization": {
-                    "description": "",
-                    "label": ""
-                },
-                "erasure": {
-                    "description": "",
-                    "label": ""
-                },
-                "overview": {
-                    "description": "",
-                    "label": ""
-                }
             }
         },
         "lib": {
@@ -93,6 +93,11 @@
                 },
                 "discussions": {
                     "export_description": "Exporteert alle discussies die de gebruiker is gestart. Gegevens zijn beperkt tot de titel en aanmaakdatum."
+                },
+                "emailbounceevents": {
+                    "anonymize_description": "",
+                    "delete_description": "",
+                    "export_description": ""
                 },
                 "forum": {
                     "export_description": "Exporteert de forumtitel, url, gebruikersnaam, e-mail en de huidige datum."
@@ -112,11 +117,6 @@
                     "anonymize_description": "Leegt alle kolommen in de gebruikerstabel. Kolommen die niet geleegd kunnen worden zullen op hun standaardwaarde worden gezet of op speciale waarden. Wachtwoord wordt veranderd, voorkeursinstellingen worden teruggezet naar de standaardwaarden en alle groepen worden verwijderd.",
                     "delete_description": "Verwijdert de gebruiker van de database.",
                     "export_description": "Exporteert gegevens van de gebruikerstabel. Alle kolommen, behalve het ID en wachtwoord."
-                },
-                "emailbounceevents": {
-                    "anonymize_description": "",
-                    "delete_description": "",
-                    "export_description": ""
                 }
             },
             "request_data": {
@@ -157,8 +157,8 @@
                 "title": "Wis {username}'s account",
                 "text": "Weet je zeker dat je {username}'s account wilt wissen?\n\nDeze actie kan niet ongedaan worden gemaakt.\n",
                 "modal_delete_button": "Wis met de standaard actie",
-                "delete_button": "Wissen",
-                "no_method_enabled": ""
+                "no_method_enabled": "",
+                "delete_button": "Wissen"
             },
             "erasure_requests": {
                 "empty_text": "Er zijn geen account wisverzoeken",

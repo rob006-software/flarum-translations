@@ -9,16 +9,6 @@
             "permissions": {
                 "edit_own_nickname_label": "Modifier son pseudonyme"
             },
-            "settings": {
-                "max_label": "Longueur maximale du pseudonyme",
-                "min_label": "Longueur minimale du pseudonyme",
-                "random_username_label": "Rendre les noms d'utilisateur aléatoires",
-                "random_username_help": "Cela masquera le champ `username` lors de l'inscription et utilisera un nombre aléatoire à la place. Cela rendra également le champ `nickname` obligatoire. Cette option ne prendra effet que si le réglage « Autoriser à définir des pseudonymes lors de l'inscription » est activé.",
-                "regex_label": "Expression régulière pour la validation",
-                "set_on_registration_label": "Autoriser de définir des pseudonymes lors de l'inscription",
-                "unique_label": "Exiger des pseudonymes uniques"
-            },
-            "wrong_driver": "Vous devez sélectionner « nickname » comme pilote de nom d'affichage sur la page <a><strong>Essentiels</strong></a> pour que cette extension prenne effet.",
             "sections": {
                 "registration": {
                     "description": "Ce qui est demandé aux nouveaux membres lors de leur inscription.",
@@ -28,7 +18,17 @@
                     "description": "Règles que tout pseudonyme doit respecter.",
                     "label": "Validation"
                 }
-            }
+            },
+            "settings": {
+                "max_label": "Longueur maximale du pseudonyme",
+                "min_label": "Longueur minimale du pseudonyme",
+                "random_username_label": "Rendre les noms d'utilisateur aléatoires",
+                "random_username_help": "Cela masquera le champ `username` lors de l'inscription et utilisera un nombre aléatoire à la place. Cela rendra également le champ `nickname` obligatoire. Cette option ne prendra effet que si le réglage « Autoriser à définir des pseudonymes lors de l'inscription » est activé.",
+                "regex_label": "Expression régulière pour la validation",
+                "set_on_registration_label": "Autoriser de définir des pseudonymes lors de l'inscription",
+                "unique_label": "Exiger des pseudonymes uniques"
+            },
+            "wrong_driver": "Vous devez sélectionner « nickname » comme pilote de nom d'affichage sur la page <a><strong>Essentiels</strong></a> pour que cette extension prenne effet."
         },
         "api": {
             "invalid_nickname_message": "Ce pseudonyme n'est pas valide. Veuillez contacter l'administrateur de votre forum pour plus d'informations sur les règles relatives aux pseudonymes."

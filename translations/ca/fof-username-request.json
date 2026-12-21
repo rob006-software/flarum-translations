@@ -2,9 +2,11 @@
     "fof-username-request": {
         "admin": {
             "permissions": {
+                "clear_history": "",
                 "moderate_requests": "Aprovar les peticions de canvi de nom/sobrenom",
                 "request_nickname": "Sol·licitar canvi de sobrenom",
-                "request_username": "Sol·licitar canvi de nom"
+                "request_username": "Sol·licitar canvi de nom",
+                "view_history": ""
             }
         },
         "forum": {
@@ -36,7 +38,8 @@
                     "delete_button": "Esborrar petició",
                     "confirmation_message": "La teva petició de canvi de sobrenom ha estat enviada i està pendent d'aprovació.",
                     "dismiss_button": "=> core.ref.okay",
-                    "deleted": "Petició de sobrenom esborrada."
+                    "deleted": "Petició de sobrenom esborrada.",
+                    "unchanged_message": ""
                 }
             },
             "username_modals": {
@@ -67,7 +70,8 @@
                     "delete_button": "Esborrar petició",
                     "confirmation_message": "La teva petició de canvi de nom d'usuari ha estat enviada i està pendent d'aprovació.",
                     "dismiss_button": "=> core.ref.okay",
-                    "deleted": "Petició de canvi de nom d'usuari esborrada."
+                    "deleted": "Petició de canvi de nom d'usuari esborrada.",
+                    "unchanged_message": ""
                 }
             },
             "pending_requests": {
@@ -85,7 +89,9 @@
                 "username_request_button": "Canviar nom d'usuari"
             },
             "user": {
-                "name_history_link": "Històric de noms"
+                "name_history_link": "Històric de noms",
+                "clear_history_button": "",
+                "clear_history_confirmation": ""
             }
         },
         "ref": {
@@ -117,6 +123,7 @@
                     "nickname_request_rejected": "",
                     "username_requested": "",
                     "username_request_approved": "",
+                    "username_history_cleared": "",
                     "username_request_rejected": ""
                 }
             }

@@ -28,16 +28,16 @@
             "sub_controls": {
                 "follow_button": "=> flarum-subscriptions.ref.follow",
                 "following_button": "=> flarum-subscriptions.ref.following",
+                "following_option": "",
                 "following_text": "Бъдете уведомени за всички отговори.",
                 "ignoring_button": "=> flarum-subscriptions.ref.ignoring",
+                "ignoring_option": "",
                 "ignoring_text": "Никога не получавайте известия. Скриване от списъка за дискусии.",
                 "not_following_button": "Не следвам",
+                "not_following_option": "",
                 "not_following_text": "Получавайте известия само при @споменаване.",
                 "notify_alert_tooltip": "Получавайте известие във форума, когато има нови публикации",
-                "notify_email_tooltip": "Получаване на имейл, когато има нови публикации",
-                "following_option": "",
-                "ignoring_option": "",
-                "not_following_option": ""
+                "notify_email_tooltip": "Получаване на имейл, когато има нови публикации"
             }
         },
         "email": {

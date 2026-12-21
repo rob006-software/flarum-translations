@@ -2,6 +2,10 @@
     "flarum-realtime": {
         "forum": {
             "discussion-removed": "Esta discussão foi removida.",
+            "session-ended": {
+                "log-in": "",
+                "message": ""
+            },
             "push": {
                 "discussion-list-new-activity": "{count, plural, one {Mostrar # discussão actualizada} other {Mostrar # discussões actualizadas}}",
                 "discussion-list-new-activity-with-auto-release": "{count, plural, one {# discussão com atividade recente será apresentada} other {# discussões com atividade recente serão apresentadas}} dentro de {releaseTimeout} segundos. Clique para as mostrar agora."
@@ -25,30 +29,12 @@
                         "label": "Mostrar quem está a escrever"
                     }
                 }
-            },
-            "session-ended": {
-                "log-in": "",
-                "message": ""
             }
         },
         "admin": {
             "permission": {
                 "view-all-typing": "Ver quem está a escrever em qualquer lugar do fórum",
                 "view-who-types": "Ver quem está a escrever"
-            },
-            "settings": {
-                "release-discussion-updates": "Atualizações da DiscussionList",
-                "release-discussion-updates-help": "Quando ativado, novas discussões serão enviadas para a <code>DiscussionList</code> no intervalo definido abaixo.",
-                "release-discussion-updates-interval": "Intervalo para envio automático de nova atividade de discussão",
-                "release-discussion-updates-interval-help": "Em segundos. 0 significa sem envio automático.",
-                "notification-toast-dismiss-after": "Duração do toast de notificação",
-                "notification-toast-dismiss-after-help": "Por quanto tempo (em segundos) um toast de notificação em tempo real fica na ecrã antes de ser dispensado automaticamente. Defina 0 para desativar toasts de notificação.",
-                "typing-indicator": "Indicador de escrita",
-                "typing-indicator-help": "Quando ativado, sujeito a permissão, os utilizadores podem ver o número de outros utilizadores a escrever numa discussão. Quando desativado, a atividade de escrita é removida tanto da UI quanto do payload do websocket.",
-                "index-typing-indicator": "Pontos de escrita na lista de discussões",
-                "index-typing-indicator-help": "Quando ativado, um ícone discreto aparece na lista de discussões em qualquer discussão publicamente visível em que alguém esteja a escrever. Nenhum nome é apresentado.",
-                "index-typing-indicator-restricted": "Pontos de escrita na lista de discussões em etiquetas restritas",
-                "index-typing-indicator-restricted-help": "Também mostra os pontos de escrita para discussões em etiquetas restritas, aos utilizadores que podem ver essas etiquetas. Requer a extensão Etiquetas. Desativado por omissão."
             },
             "sections": {
                 "discussion-list": {
@@ -63,6 +49,20 @@
                     "description": "",
                     "label": ""
                 }
+            },
+            "settings": {
+                "release-discussion-updates": "Atualizações da DiscussionList",
+                "release-discussion-updates-help": "Quando ativado, novas discussões serão enviadas para a <code>DiscussionList</code> no intervalo definido abaixo.",
+                "release-discussion-updates-interval": "Intervalo para envio automático de nova atividade de discussão",
+                "release-discussion-updates-interval-help": "Em segundos. 0 significa sem envio automático.",
+                "notification-toast-dismiss-after": "Duração do toast de notificação",
+                "notification-toast-dismiss-after-help": "Por quanto tempo (em segundos) um toast de notificação em tempo real fica na ecrã antes de ser dispensado automaticamente. Defina 0 para desativar toasts de notificação.",
+                "typing-indicator": "Indicador de escrita",
+                "typing-indicator-help": "Quando ativado, sujeito a permissão, os utilizadores podem ver o número de outros utilizadores a escrever numa discussão. Quando desativado, a atividade de escrita é removida tanto da UI quanto do payload do websocket.",
+                "index-typing-indicator": "Pontos de escrita na lista de discussões",
+                "index-typing-indicator-help": "Quando ativado, um ícone discreto aparece na lista de discussões em qualquer discussão publicamente visível em que alguém esteja a escrever. Nenhum nome é apresentado.",
+                "index-typing-indicator-restricted": "Pontos de escrita na lista de discussões em etiquetas restritas",
+                "index-typing-indicator-restricted-help": "Também mostra os pontos de escrita para discussões em etiquetas restritas, aos utilizadores que podem ver essas etiquetas. Requer a extensão Etiquetas. Desativado por omissão."
             }
         }
     }

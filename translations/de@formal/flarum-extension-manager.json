@@ -1,187 +1,42 @@
 {
     "flarum-extension-manager": {
         "admin": {
-            "auth_config": {
-                "add_label": "Neue Authentifizierungsmethode",
-                "add_modal": {
-                    "host_label": "Host",
-                    "host_placeholder": "Beispiel: bearer.flarum.org",
-                    "submit_button": "Senden",
-                    "token_label": "Token",
-                    "type_label": "Typ",
-                    "unchanged_token_placeholder": "(unverändert)",
-                    "username_placeholder": "Benutzername",
-                    "secret_placeholder": "Token oder Passwort"
-                },
-                "delete_confirmation": "Sind sie sicher, dass sie diese Authentifizierungsmethode löschen möchten?",
-                "delete_label": "Authentifizierungsmethode löschen",
-                "edit_label": "Authentifizierungsmethode bearbeiten",
-                "fields": {
-                    "host": "Host",
-                    "token": "Token",
-                    "username": "Benutzername",
-                    "password": "Passwort"
-                },
-                "no_auth_methods_configured": "Keine Authentifizierungsmethoden konfiguriert. Dies ist eine optionale fortgeschrittene Funktion, um die Installation aus privaten Repositories zu ermöglichen.",
-                "remove_button_label": "Authentifizierungsmethode entfernen",
-                "title": "Authentifizierungsmethoden",
-                "types": {
-                    "github-oauth": "GitHub OAuth",
-                    "gitlab-oauth": "GitLab OAuth",
-                    "gitlab-token": "GitLab Token",
-                    "bearer": "HTTP-Bearer",
-                    "http-basic": "Benutzername & Passwort"
-                },
-                "help": "Für private Repositorys und kostenpflichtige Marktplätze. Die Daten werden in der Datei „auth.json“ gespeichert, die von Composer gelesen wird und sich außerhalb des Web-Stammverzeichnisses befindet.",
-                "stat": "{count, plural, one {Host kann sich anmelden} other {Hosts können sich anmelden}}",
-                "remove_host_label": "{name} entfernen",
-                "remove_q": "Entfernen?",
-                "submit_button": "Anmeldedaten speichern",
-                "token_stored": "Token gespeichert",
-                "username_stored": "Benutzername {username}",
-                "show": "Anzeigen",
-                "hide": "Ausblenden",
-                "type_help": {
-                    "github-oauth": "Private GitHub-Repositories",
-                    "gitlab-token": "GitLab.com oder dein eigenes GitLab",
-                    "bearer": "Marktplätze, die dir einen API-Token zum Zugriff geben",
-                    "http-basic": "Private Packagist und ältere Repositorys"
-                },
-                "create_github_token": "GitHub-Token mit Repo-Scope erstellen",
-                "create_gitlab_token": "GitLab-Zugangstoken erstellen",
-                "github_token_note": "Composer auf {forum}",
-                "write_only": "Der Extension Manager zeigt gespeicherte Anmeldedaten niemals an – auch dir nicht. Er zeigt lediglich an, für welche Hosts Anmeldedaten vorhanden sind. Um Anmeldedaten zu ändern, gib den neuen Wert ein; dieser ersetzt den alten."
+            "actions": {
+                "add": "Hinzufügen",
+                "cancel": "Abbrechen",
+                "remove": "Entfernen",
+                "save": "Speichern"
             },
-            "composer": {
-                "add_repository_label": "Repository hinzufügen",
-                "delete_repository_confirmation": "Sind sie sicher, dass sie dieses Repository löschen wollen? Alle daraus installierten Erweiterungen werden entfernt.",
-                "delete_repository_label": "Repository löschen",
-                "edit_repository_label": "Repository bearbeiten",
-                "title": "Composer",
-                "minimum_stability": {
-                    "label": "Minimale Stabilität",
-                    "help": "Die Art von Paketen, die installiert werden dürfen. Ändern sie dies nur, wenn sie wissen, was sie tun.",
-                    "options": {
-                        "stable": "Stabil (Empfohlen)",
-                        "rc": "Release-Kandidat",
-                        "beta": "Beta",
-                        "alpha": "Alpha",
-                        "dev": "Entwickler"
-                    },
-                    "stat": "niedrigste akzeptierte Version",
-                    "recommended": "empfohlen",
-                    "prefer_stable": "Stabile Version bevorzugen, sofern eine verfügbar ist",
-                    "prefer_stable_help": "Wenn für eine Erweiterung sowohl eine Beta- als auch eine fertige Version verfügbar ist, die funktionieren würde, solltest du die fertige Version wählen.",
-                    "short": {
-                        "stable": "nur fertige",
-                        "rc": "Release-Kandidaten",
-                        "alpha": "Vorschauversionen",
-                        "dev": "Unveröffentlichter Code"
-                    },
-                    "means": {
-                        "stable": "Nur fertige Versionen. Flarum 2 selbst ist stabil, aber viele der Erweiterungen befinden sich noch in der Beta-Phase oder sind Release-Kandidaten, und diese können hier nicht installiert werden.",
-                        "rc": "Release-Kandidaten sowie fertige Versionen.",
-                        "beta": "Auch Beta-Versionen. Viele Flarum-2-Erweiterungen werden nach wie vor als Beta-Versionen oder Release-Kandidaten veröffentlicht, daher ist dies die übliche Wahl.",
-                        "alpha": "Auch Alpha-Versionen – frühe Programmcode-Versionen, bei denen Änderungen zu erwarten sind.",
-                        "dev": "Unveröffentlichter Code direkt aus einem Entwicklungszweig, der sich ändern kann, ohne dass sich die Versionsnummer ändert."
-                    }
-                },
-                "repositories": {
-                    "label": "Repositories",
-                    "help": "Fügen sie zusätzliche Repositories hinzu, um Pakete daraus zu installieren. Dies ist eine fortgeschrittene Funktion, fügen sie keine Repositories hinzu, denen sie nicht vertrauen, da sie genutzt werden können, um schädlichen Code auf ihrem Server auszuführen.\n",
-                    "types": {
-                        "composer": "composer",
-                        "vcs": "vcs",
-                        "path": "pfad",
-                        "artifact": "Ordner mit Paketarchiven"
-                    },
-                    "add_modal": {
-                        "name_label": "Name",
-                        "type_label": "Typ",
-                        "url": "URL",
-                        "submit_button": "Senden"
-                    },
-                    "none": "Nur Packagist. Es können keine privaten oder kostenpflichtigen Pakete installiert werden.",
-                    "stat": "{count, plural, one {Repository} other {Repositorys}}",
-                    "filter": "Repositorys filtern",
-                    "no_match": "Kein Repository gefunden, das mit „{query}“ übereinstimmt.",
-                    "open": "In neuem Tab öffnen",
-                    "remove_named": "{name} entfernen?",
-                    "duplicate": "Dieses Repository wurde bereits eingetragen.",
-                    "will_add": "Fügt {name} von {where} hinzu.",
-                    "type_help": {
-                        "vcs": "GitHub, GitLab, Bitbucket oder einem beliebigen Git-Host",
-                        "composer": "Private Packagist oder ein bezahlter Marktplatz",
-                        "path": "Ein lokaler Checkout, zu Entwicklungszwecken"
-                    },
-                    "placeholders": {
-                        "vcs": "https://github.com/du/deine-erweiterung",
-                        "composer": "https://repo.beispiel.de",
-                        "path": "/home/du/extensions/deine-erweiterung"
-                    }
-                },
-                "config_failed": "Der Extension Manager konnte die Datei „composer.json“ nicht lesen. Es wurden keine Änderungen vorgenommen.",
-                "remove_repository_label": "{name} entfernen"
+            "page": {
+                "load_failed": "Der Extension Manager konnte nicht geladen werden. Seine API hat nicht geantwortet – überprüfe die Browserkonsole und das Fehlerprotokoll deines Forums, um festzustellen, was schiefgelaufen ist.",
+                "load_timeout": "Die Seite des Extension Managers wurde nicht vollständig geladen. An deiner Website oder deinen Erweiterungen liegt kein Fehler vor; irgendetwas verhindert, dass diese Seite mit dem Forum kommunizieren kann. In der Browserkonsole kannst du nachsehen, woran das liegt.",
+                "try_again": "Erneut versuchen"
             },
-            "exceptions": {
-                "composer_command_failure": "Ausführung fehlgeschlagen. Überprüfen sie die Composer-Logs in storage/logs/composer.",
-                "extension_already_installed": "Erweiterung ist bereits installiert.",
-                "extension_not_directly_dependency": "Die Erweiterung ist als Abhängigkeit einer anderen Erweiterung installiert und kann nicht direkt entfernt werden.",
-                "extension_not_installed": "Erweiterung nicht gefunden.",
-                "guessed_cause": {
-                    "extension_incompatible_with_instance": "Die Erweiterung ist wahrscheinlich nicht mit deiner aktuellen Flarum-Instanz kompatibel.",
-                    "extension_not_found": "Die Erweiterung wurde nicht gefunden oder existiert nicht.",
-                    "extensions_incompatible_with_new_major": "Einige installierte Erweiterungen sind nicht mit dem neuesten Major-Release kompatibel. Bitte warte, bis die Erweiterungen von den Autoren aktualisiert wurden, oder entferne sie, bevor du fortfährst.\n"
-                }
-            },
-            "extensions": {
-                "already_installed": "Diese Erweiterung ist bereits installiert",
-                "check_why_it_failed_updating": "Zeige, warum sie nicht auf die neueste Version aktualisiert wurde.",
-                "install": "Neue Erweiterung installieren",
-                "install_help": "Geben Sie den Paketnamen der Erweiterung ein, um fortzufahren. Sie können eine <semantic_link>semantische Version</semantic_link> angeben, indem Sie das Format <code>vendor/package-name:version</code> verwenden. Besuchen Sie {link}, um Pakete zu durchsuchen.\n",
-                "proceed": "Fortfahren",
-                "remove": "Deinstallieren",
-                "successful_install": "{extension} wurde erfolgreich installiert, leite weiter...",
-                "successful_remove": "Erweiterung wurde erfolgreich entfernt.",
-                "successful_update": "{extension} wurde erfolgreich aktualisiert, leite weiter...",
-                "update": "Aktualisieren",
-                "update_soft_label": "Soft-Aktualisierung",
-                "update_hard_label": "Hard-Aktualisierung",
-                "update_one": "{name} aktualisieren",
-                "repin_confirm": "Dieses Forum erfordert eine bestimmte Version {count, plural, one {einer Erweiterung} other {von # Erweiterungen}}; daher kann eine neuere Version erst installiert werden, wenn diese Anforderung geändert wird. Wenn du fortfährst, wird die Datei „composer.json“ aktualisiert, sodass die neue Version vorausgesetzt wird, bevor etwas heruntergeladen wird. Durch ein Rollback wird die Anforderung wieder auf den ursprünglichen Stand zurückgesetzt.",
-                "remove_files": "Dateien entfernen",
-                "remove_confirm": "Sollen die Dateien von {name} von diesem Server entfernt werden? Dies ist der Schritt, den Composer übernehmen würde. Die alten Dateien bleiben erhalten, sodass der Vorgang rückgängig gemacht werden kann. Die Datenbanktabellen und Einstellungen bleiben unberührt – diese werden über die Flarum-eigene Schaltfläche „Purge“ entfernt. Es lohnt sich, diesen Schritt zuerst durchzuführen, wenn du nicht vorhast, zurückzukommen.",
-                "enabled": "aktiviert",
-                "disabled": "deaktiviert",
-                "version_unknown": "unbekannte Version",
-                "library": "Composer-Paket",
-                "library_why": "Eine Bibliothek, die dieses Forum in seiner eigenen composer.json-Datei benötigt. Du verfügst über keine Einstellungsseite, und der Extension Manager bietet nie an, sie zu entfernen.",
-                "path_install": "lokaler Checkout",
-                "path_install_why": "Diese Erweiterung ist ein symbolischer Link zu einem Verzeichnis auf diesem Server, es handelt sich also wahrscheinlich um eine Erweiterung, an der du gerade arbeitest. Der Extension Manager wird sie nicht ersetzen – aktualisiere sie stattdessen mittels Git.",
-                "open_settings": "Einstellungen von {name} öffnen",
-                "learn_more": "Mehr erfahren"
-            },
-            "file_permissions": "Der Erweiterungsmanager benötigt Lese- und Schreibrechte auf den folgenden Dateien und Verzeichnissen: composer.json, composer.lock, vendor, storage, storage/.composer\n",
-            "major_updater": {
-                "description": "Große Flarum-Updates sind nicht rückwärtskompatibel, was bedeutet, dass einige ihrer derzeit installierten Erweiterungen und manuell durchgeführten Änderungen möglicherweise nicht mit dieser neuen Version funktionieren. Bitte stellen sie sicher, dass sie ein Backup Ihrer Datenbank und Dateien erstellen, bevor sie fortfahren.\n",
-                "dry_run": "Testlauf",
-                "dry_run_help": "Ein Testlauf simuliert das Update, um zu sehen, ob ihr aktuelles Setup sicher aktualisiert werden kann. Das bedeutet nicht, dass ihre manuell vorgenommenen Anpassungen in der neueren Version funktionieren.",
-                "failure": {
-                    "desc": "Das letzte große Update ist fehlgeschlagen, einige installierte Erweiterungen sind nicht mit dem neuen Major-Release kompatibel.",
-                    "why": "Mehr Informationen"
-                },
-                "title": "Großes Update für Flarum {version} verfügbar",
-                "update": "Aktualisieren"
-            },
-            "minor_update_confirmation": {
-                "content": "Dadurch werden auch alle anderen Erweiterungen/Pakete aktualisiert, für die Aktualisierungen verfügbar sind."
-            },
-            "required_php_functions": "Der Erweiterungsmanager erfordert, dass die folgenden PHP-Funktionen aktiviert sind: <code>{functions}</code>. Wenn du keinen Zugriff auf die PHP-Konfiguration hast, wende dich bitte an deinen Hosting-Anbieter.\n",
             "sections": {
                 "discover": {
-                    "description": "Füge deinem Flarum-Forum mit Erweiterungen neue Funktionen und Integrationen hinzu.",
+                    "title": "Erweiterungen",
+                    "search": "Suchen",
+                    "search_button": "Suchen",
+                    "searching": "Wird gesucht…",
+                    "hint": "Auf Packagist veröffentlichte Flarum-Erweiterungen, sortiert nach der häufigsten Nutzung. Nicht mehr gepflegte Erweiterungen werden nur bei der Suche angezeigt.",
+                    "against": "Mit der Flarum-Version {version} abgeglichen, auf der dieses Forum läuft.",
+                    "no_match": "Auf Packagist gibt es keine Treffer für „{query}“.",
                     "empty_results": "Es sieht so aus, als wären keine Erweiterungen verfügbar.",
+                    "server_error": "Der Dienst ist derzeit nicht verfügbar. Bitte versuche es später erneut.",
+                    "show_more": "Mehr anzeigen",
+                    "loading_more": "Wird geladen…",
+                    "open_packagist": "{name} auf Packagist",
+                    "tabs": {
+                        "label": "Anzeigen",
+                        "all": "Alle",
+                        "themes": "Themen",
+                        "languages": "Sprachen",
+                        "widgets": "Widgets",
+                        "discover": "Entdecken",
+                        "extensions": "Erweiterungen"
+                    },
                     "extension": {
+                        "downloads": "{count, plural, one {{formattedCount} Download} other {{formattedCount} Downloads}}",
                         "badges": {
                             "abandoned": "Aufgegeben",
                             "fof": "Friends Of Flarum",
@@ -191,7 +46,6 @@
                             "premium": "Premium",
                             "unstable": "Instabil"
                         },
-                        "downloads": "{count, plural, one {{formattedCount} Download} other {{formattedCount} Downloads}}",
                         "abandoned_why": "Dem Autor zufolge – oder laut Flarums Liste der eingestellten Erweiterungen – wird sie nicht mehr gepflegt. Möglicherweise funktioniert sie aber noch.",
                         "abandoned_for": "Wird nicht mehr gepflegt: Verwende stattdessen {replacement}.",
                         "replaced": "ersetzt",
@@ -201,31 +55,6 @@
                         "installed_as": "als {replacement} installiert",
                         "replacement_installed": "{replacement} ist installiert"
                     },
-                    "search": "Suchen",
-                    "server_error": "Der Dienst ist derzeit nicht verfügbar. Bitte versuche es später erneut.",
-                    "sort": {
-                        "top": "Meistgeladen",
-                        "toggle_dropdown_accessible_label": "Sortieroptionen umschalten",
-                        "latest": "Neueste"
-                    },
-                    "tabs": {
-                        "discover": "Entdecken",
-                        "extensions": "Erweiterungen",
-                        "languages": "Sprachen",
-                        "themes": "Themen",
-                        "label": "Anzeigen",
-                        "all": "Alle",
-                        "widgets": "Widgets"
-                    },
-                    "title": "Erweiterungen",
-                    "search_button": "Suchen",
-                    "searching": "Wird gesucht…",
-                    "hint": "Auf Packagist veröffentlichte Flarum-Erweiterungen, sortiert nach der häufigsten Nutzung. Nicht mehr gepflegte Erweiterungen werden nur bei der Suche angezeigt.",
-                    "against": "Mit der Flarum-Version {version} abgeglichen, auf der dieses Forum läuft.",
-                    "no_match": "Auf Packagist gibt es keine Treffer für „{query}“.",
-                    "show_more": "Mehr anzeigen",
-                    "loading_more": "Wird geladen…",
-                    "open_packagist": "{name} auf Packagist",
                     "compat": {
                         "incompatible": "nicht für dieses Flarum",
                         "incompatible_why": "Die neueste Version erfordert „flarum/core“ {requires}.",
@@ -234,6 +63,12 @@
                         "prerelease": "{version} – eine Vorabversion",
                         "checking": "Wird geprüft…"
                     },
+                    "description": "Füge deinem Flarum-Forum mit Erweiterungen neue Funktionen und Integrationen hinzu.",
+                    "sort": {
+                        "top": "Meistgeladen",
+                        "toggle_dropdown_accessible_label": "Sortieroptionen umschalten",
+                        "latest": "Neueste"
+                    },
                     "premium_extension_terms": "Bedingungen für Premium-Erweiterungen",
                     "party_filter": {
                         "all": "Alle",
@@ -241,15 +76,12 @@
                         "toggle_dropdown_accessible_label": "Party-Filter umschalten"
                     }
                 },
+                "installed": {
+                    "title": "Installiert ({count})"
+                },
                 "queue": {
-                    "columns": {
-                        "details": "Details",
-                        "elapsed_time": "Fertig in",
-                        "peak_memory_used": "Höchste Speichernutzung",
-                        "operation": "Aktion",
-                        "package": "Paket",
-                        "status": "Status"
-                    },
+                    "title": "Warteschlange",
+                    "flarum": "Flarum",
                     "none": "Es gibt noch keine Aufgaben.",
                     "operations": {
                         "extension_install": "Erweiterung installieren",
@@ -261,6 +93,25 @@
                         "update_minor": "Kleines Update",
                         "why_not": "Analysieren, warum ein Paket nicht aktualisiert werden kann"
                     },
+                    "statuses": {
+                        "failure": "Fehlgeschlagen",
+                        "rolled_back": "Rückgängig gemacht",
+                        "success": "Erfolgreich",
+                        "pending": "Ausstehend",
+                        "running": "In Bearbeitung"
+                    },
+                    "new_version": "{version} (neu)",
+                    "removed_version": "{version} (entfernt)",
+                    "nothing": "Nichts wurde geändert",
+                    "migrations": "Datenbank geändert ({count, plural, one {# Änderung} other {# Änderungen}}).",
+                    "columns": {
+                        "details": "Details",
+                        "elapsed_time": "Fertig in",
+                        "peak_memory_used": "Höchste Speichernutzung",
+                        "operation": "Aktion",
+                        "package": "Paket",
+                        "status": "Status"
+                    },
                     "output_modal": {
                         "cause_unknown": "Unbekannt",
                         "command": "Composer-Befehl",
@@ -268,52 +119,48 @@
                         "output": "Ausgabe"
                     },
                     "refresh": "Aufgabenliste aktualisieren",
-                    "statuses": {
-                        "success": "Erfolgreich",
-                        "failure": "Fehlgeschlagen",
-                        "pending": "Ausstehend",
-                        "running": "In Bearbeitung",
-                        "rolled_back": "Rückgängig gemacht"
-                    },
-                    "task_just_started": "Aufgabe hat gerade begonnen",
-                    "title": "Warteschlange",
-                    "flarum": "Flarum",
-                    "new_version": "{version} (neu)",
-                    "removed_version": "{version} (entfernt)",
-                    "nothing": "Nichts wurde geändert",
-                    "migrations": "Datenbank geändert ({count, plural, one {# Änderung} other {# Änderungen}})."
+                    "task_just_started": "Aufgabe hat gerade begonnen"
                 },
                 "settings": {
                     "title": "Optionen und Warteschlange",
                     "description": "Konfiguriere den Erweiterungsmanager und überprüfe die Vorgänge in der Warteschlange."
-                },
-                "installed": {
-                    "title": "Installiert ({count})"
                 }
             },
-            "settings": {
-                "title": "=> core.ref.settings",
-                "access_warning": "Bitte seien sie vorsichtig, wem sie Zugang zum Admin-Bereich geben, der Erweiterungs-Manager könnte von bösartigen Akteuren missbraucht werden, um Pakete zu installieren, die zu Sicherheitslücken führen können.",
-                "debug_mode_warning": "Sie sind im Debug-Modus, der Erweiterungs-Manager kann lokale Entwicklungs-Pakete nicht richtig installieren und aktualisieren. Bitte benutzen sie für solche Zwecke stattdessen die Kommandozeilen-Schnittstelle.",
-                "queue_jobs": "Operationen in der Hintergrundwarteschlange ausführen",
-                "queue_jobs_help": "Sie können sich über eine <basic_impl_link>einfache Warteschlangen-Implementierung</basic_impl_link> oder eine <adv_impl_link>fortgeschrittenere</adv_impl_link> Variante informieren. Stellen Sie sicher, dass die für die Warteschlange verwendete PHP-Version {php_version} ist. Stellen Sie ausserdem sicher, dass die <folder_perms_link>Ordnerberechtigungen</folder_perms_link> korrekt konfiguriert sind.\n",
-                "task_retention_days": "Aufbewahrungstage für Aufgaben",
-                "task_retention_days_help": "Die Anzahl der Tage, die abgeschlossene Aufgaben in der Datenbank aufbewahrt werden. Ältere Aufgaben werden gelöscht. Setze auf 0, um alle zu behalten.\n"
+            "extensions": {
+                "install": "Neue Erweiterung installieren",
+                "already_installed": "Diese Erweiterung ist bereits installiert",
+                "update": "Aktualisieren",
+                "update_one": "{name} aktualisieren",
+                "repin_confirm": "Dieses Forum erfordert eine bestimmte Version {count, plural, one {einer Erweiterung} other {von # Erweiterungen}}; daher kann eine neuere Version erst installiert werden, wenn diese Anforderung geändert wird. Wenn du fortfährst, wird die Datei „composer.json“ aktualisiert, sodass die neue Version vorausgesetzt wird, bevor etwas heruntergeladen wird. Durch ein Rollback wird die Anforderung wieder auf den ursprünglichen Stand zurückgesetzt.",
+                "remove": "Deinstallieren",
+                "remove_files": "Dateien entfernen",
+                "remove_confirm": "Sollen die Dateien von {name} von diesem Server entfernt werden? Dies ist der Schritt, den Composer übernehmen würde. Die alten Dateien bleiben erhalten, sodass der Vorgang rückgängig gemacht werden kann. Die Datenbanktabellen und Einstellungen bleiben unberührt – diese werden über die Flarum-eigene Schaltfläche „Purge“ entfernt. Es lohnt sich, diesen Schritt zuerst durchzuführen, wenn du nicht vorhast, zurückzukommen.",
+                "enabled": "aktiviert",
+                "disabled": "deaktiviert",
+                "version_unknown": "unbekannte Version",
+                "library": "Composer-Paket",
+                "library_why": "Eine Bibliothek, die dieses Forum in seiner eigenen composer.json-Datei benötigt. Du verfügst über keine Einstellungsseite, und der Extension Manager bietet nie an, sie zu entfernen.",
+                "path_install": "lokaler Checkout",
+                "path_install_why": "Diese Erweiterung ist ein symbolischer Link zu einem Verzeichnis auf diesem Server, es handelt sich also wahrscheinlich um eine Erweiterung, an der du gerade arbeitest. Der Extension Manager wird sie nicht ersetzen – aktualisiere sie stattdessen mittels Git.",
+                "open_settings": "Einstellungen von {name} öffnen",
+                "learn_more": "Mehr erfahren",
+                "check_why_it_failed_updating": "Zeige, warum sie nicht auf die neueste Version aktualisiert wurde.",
+                "install_help": "Geben Sie den Paketnamen der Erweiterung ein, um fortzufahren. Sie können eine <semantic_link>semantische Version</semantic_link> angeben, indem Sie das Format <code>vendor/package-name:version</code> verwenden. Besuchen Sie {link}, um Pakete zu durchsuchen.\n",
+                "proceed": "Fortfahren",
+                "successful_install": "{extension} wurde erfolgreich installiert, leite weiter...",
+                "successful_remove": "Erweiterung wurde erfolgreich entfernt.",
+                "successful_update": "{extension} wurde erfolgreich aktualisiert, leite weiter...",
+                "update_soft_label": "Soft-Aktualisierung",
+                "update_hard_label": "Hard-Aktualisierung"
             },
             "updater": {
                 "up_to_date": "Keine ausstehenden Aktualisierungen.",
-                "check_for_updates": "Nach Updates suchen",
-                "flarum": "Flarum Core",
-                "global_update_successful": "Alle Pakete erfolgreich aktualisiert.",
-                "last_update_checked_at": "Letzte Überprüfung auf Updates: ",
-                "run_global_update": "Globale Aktualisierung starten",
-                "updater_title": "Aktualisierungen",
-                "updater_help": "Führt eine Überprüfung auf neue Erweiterungen und Flarum-Updates durch.",
                 "some_newer": "{count, plural, one {# Erweiterung hat} other {# Erweiterungen haben}} eine neuere Version.",
                 "core_newer": "Von Flarum selbst gibt es eine neuere Version.",
                 "some_newer_and_core": "{count, plural, one {# Erweiterung hat} other {# Erweiterungen haben}} eine neuere Version und von Flarum auch.",
                 "check_line": "<b>{summary}</b> Geprüft am {when}.{uncheckable, plural, =0 {} other { # konnte nicht geprüft werden – kein diesem Forum bekanntes Repository listet diese auf.}}{tracking, plural, =0 {} other { # verfolgen einen Zweig, daher gibt es keine Version zum Vergleich.}}",
                 "check_now": "Jetzt prüfen",
+                "check_for_updates": "Nach Updates suchen",
                 "check_overdue": "Suche nach Aktualisierungen, um die neuesten Sicherheitskorrekturen und Funktionen für deine Erweiterungen zu erhalten.",
                 "checking": "Wird geprüft…",
                 "update_all": "Alle {count} aktualisieren",
@@ -330,6 +177,7 @@
                     "open": "Näher ansehen",
                     "dismiss": "Nicht jetzt"
                 },
+                "flarum": "Flarum Core",
                 "core": {
                     "loading": "Flarum wird geprüft…",
                     "running": "Dieses Forum verwendet Flarum {version}.",
@@ -353,22 +201,12 @@
                         "button": "Nightly Build ausprobieren",
                         "confirm": "Flarum und die darin enthaltenen Erweiterungen in den nächtlichen Entwicklungs-Build verschieben? Die Datenbankänderungen werden protokolliert, und mit „Aktualisierung rückgängig machen“ wird das Forum auf die aktuelle Version zurückgesetzt."
                     }
-                }
-            },
-            "update_successful": "Flarum erfolgreich aktualisiert.",
-            "why_not_modal": {
-                "title": "Warum wird es nicht aktualisiert"
-            },
-            "actions": {
-                "add": "Hinzufügen",
-                "cancel": "Abbrechen",
-                "remove": "Entfernen",
-                "save": "Speichern"
-            },
-            "page": {
-                "load_failed": "Der Extension Manager konnte nicht geladen werden. Seine API hat nicht geantwortet – überprüfe die Browserkonsole und das Fehlerprotokoll deines Forums, um festzustellen, was schiefgelaufen ist.",
-                "load_timeout": "Die Seite des Extension Managers wurde nicht vollständig geladen. An deiner Website oder deinen Erweiterungen liegt kein Fehler vor; irgendetwas verhindert, dass diese Seite mit dem Forum kommunizieren kann. In der Browserkonsole kannst du nachsehen, woran das liegt.",
-                "try_again": "Erneut versuchen"
+                },
+                "global_update_successful": "Alle Pakete erfolgreich aktualisiert.",
+                "last_update_checked_at": "Letzte Überprüfung auf Updates: ",
+                "run_global_update": "Globale Aktualisierung starten",
+                "updater_title": "Aktualisierungen",
+                "updater_help": "Führt eine Überprüfung auf neue Erweiterungen und Flarum-Updates durch."
             },
             "release_notes": {
                 "title": "{name}: was ist neu seit {from}",
@@ -441,6 +279,128 @@
                 "stop_confirm": "",
                 "stopping": "",
                 "stop_failed": ""
+            },
+            "composer": {
+                "title": "Composer",
+                "config_failed": "Der Extension Manager konnte die Datei „composer.json“ nicht lesen. Es wurden keine Änderungen vorgenommen.",
+                "add_repository_label": "Repository hinzufügen",
+                "remove_repository_label": "{name} entfernen",
+                "repositories": {
+                    "label": "Repositories",
+                    "help": "Fügen sie zusätzliche Repositories hinzu, um Pakete daraus zu installieren. Dies ist eine fortgeschrittene Funktion, fügen sie keine Repositories hinzu, denen sie nicht vertrauen, da sie genutzt werden können, um schädlichen Code auf ihrem Server auszuführen.\n",
+                    "none": "Nur Packagist. Es können keine privaten oder kostenpflichtigen Pakete installiert werden.",
+                    "stat": "{count, plural, one {Repository} other {Repositorys}}",
+                    "filter": "Repositorys filtern",
+                    "no_match": "Kein Repository gefunden, das mit „{query}“ übereinstimmt.",
+                    "open": "In neuem Tab öffnen",
+                    "remove_named": "{name} entfernen?",
+                    "duplicate": "Dieses Repository wurde bereits eingetragen.",
+                    "will_add": "Fügt {name} von {where} hinzu.",
+                    "types": {
+                        "vcs": "vcs",
+                        "composer": "composer",
+                        "path": "pfad",
+                        "artifact": "Ordner mit Paketarchiven"
+                    },
+                    "type_help": {
+                        "vcs": "GitHub, GitLab, Bitbucket oder einem beliebigen Git-Host",
+                        "composer": "Private Packagist oder ein bezahlter Marktplatz",
+                        "path": "Ein lokaler Checkout, zu Entwicklungszwecken"
+                    },
+                    "placeholders": {
+                        "vcs": "https://github.com/du/deine-erweiterung",
+                        "composer": "https://repo.beispiel.de",
+                        "path": "/home/du/extensions/deine-erweiterung"
+                    },
+                    "add_modal": {
+                        "name_label": "Name",
+                        "type_label": "Typ",
+                        "url": "URL",
+                        "submit_button": "Senden"
+                    }
+                },
+                "minimum_stability": {
+                    "label": "Minimale Stabilität",
+                    "help": "Die Art von Paketen, die installiert werden dürfen. Ändern sie dies nur, wenn sie wissen, was sie tun.",
+                    "stat": "niedrigste akzeptierte Version",
+                    "recommended": "empfohlen",
+                    "prefer_stable": "Stabile Version bevorzugen, sofern eine verfügbar ist",
+                    "prefer_stable_help": "Wenn für eine Erweiterung sowohl eine Beta- als auch eine fertige Version verfügbar ist, die funktionieren würde, solltest du die fertige Version wählen.",
+                    "options": {
+                        "stable": "Stabil (Empfohlen)",
+                        "rc": "Release-Kandidat",
+                        "beta": "Beta",
+                        "alpha": "Alpha",
+                        "dev": "Entwickler"
+                    },
+                    "short": {
+                        "stable": "nur fertige",
+                        "rc": "Release-Kandidaten",
+                        "alpha": "Vorschauversionen",
+                        "dev": "Unveröffentlichter Code"
+                    },
+                    "means": {
+                        "stable": "Nur fertige Versionen. Flarum 2 selbst ist stabil, aber viele der Erweiterungen befinden sich noch in der Beta-Phase oder sind Release-Kandidaten, und diese können hier nicht installiert werden.",
+                        "rc": "Release-Kandidaten sowie fertige Versionen.",
+                        "beta": "Auch Beta-Versionen. Viele Flarum-2-Erweiterungen werden nach wie vor als Beta-Versionen oder Release-Kandidaten veröffentlicht, daher ist dies die übliche Wahl.",
+                        "alpha": "Auch Alpha-Versionen – frühe Programmcode-Versionen, bei denen Änderungen zu erwarten sind.",
+                        "dev": "Unveröffentlichter Code direkt aus einem Entwicklungszweig, der sich ändern kann, ohne dass sich die Versionsnummer ändert."
+                    }
+                },
+                "delete_repository_confirmation": "Sind sie sicher, dass sie dieses Repository löschen wollen? Alle daraus installierten Erweiterungen werden entfernt.",
+                "delete_repository_label": "Repository löschen",
+                "edit_repository_label": "Repository bearbeiten"
+            },
+            "auth_config": {
+                "title": "Authentifizierungsmethoden",
+                "help": "Für private Repositorys und kostenpflichtige Marktplätze. Die Daten werden in der Datei „auth.json“ gespeichert, die von Composer gelesen wird und sich außerhalb des Web-Stammverzeichnisses befindet.",
+                "no_auth_methods_configured": "Keine Authentifizierungsmethoden konfiguriert. Dies ist eine optionale fortgeschrittene Funktion, um die Installation aus privaten Repositories zu ermöglichen.",
+                "stat": "{count, plural, one {Host kann sich anmelden} other {Hosts können sich anmelden}}",
+                "add_label": "Neue Authentifizierungsmethode",
+                "edit_label": "Authentifizierungsmethode bearbeiten",
+                "remove_host_label": "{name} entfernen",
+                "remove_q": "Entfernen?",
+                "submit_button": "Anmeldedaten speichern",
+                "token_stored": "Token gespeichert",
+                "username_stored": "Benutzername {username}",
+                "show": "Anzeigen",
+                "hide": "Ausblenden",
+                "fields": {
+                    "host": "Host",
+                    "username": "Benutzername",
+                    "password": "Passwort",
+                    "token": "Token"
+                },
+                "add_modal": {
+                    "host_placeholder": "Beispiel: bearer.flarum.org",
+                    "username_placeholder": "Benutzername",
+                    "secret_placeholder": "Token oder Passwort",
+                    "host_label": "Host",
+                    "submit_button": "Senden",
+                    "token_label": "Token",
+                    "type_label": "Typ",
+                    "unchanged_token_placeholder": "(unverändert)"
+                },
+                "types": {
+                    "github-oauth": "GitHub OAuth",
+                    "gitlab-token": "GitLab Token",
+                    "bearer": "HTTP-Bearer",
+                    "http-basic": "Benutzername & Passwort",
+                    "gitlab-oauth": "GitLab OAuth"
+                },
+                "type_help": {
+                    "github-oauth": "Private GitHub-Repositories",
+                    "gitlab-token": "GitLab.com oder dein eigenes GitLab",
+                    "bearer": "Marktplätze, die dir einen API-Token zum Zugriff geben",
+                    "http-basic": "Private Packagist und ältere Repositorys"
+                },
+                "create_github_token": "GitHub-Token mit Repo-Scope erstellen",
+                "create_gitlab_token": "GitLab-Zugangstoken erstellen",
+                "github_token_note": "Composer auf {forum}",
+                "write_only": "Der Extension Manager zeigt gespeicherte Anmeldedaten niemals an – auch dir nicht. Er zeigt lediglich an, für welche Hosts Anmeldedaten vorhanden sind. Um Anmeldedaten zu ändern, gib den neuen Wert ein; dieser ersetzt den alten.",
+                "delete_confirmation": "Sind sie sicher, dass sie diese Authentifizierungsmethode löschen möchten?",
+                "delete_label": "Authentifizierungsmethode löschen",
+                "remove_button_label": "Authentifizierungsmethode entfernen"
             },
             "trash": {
                 "title": "Rollback-Kopien",
@@ -517,6 +477,46 @@
                 "php_setting_clear": "Löschen",
                 "php_setting_saved": "Gespeichert. Der Extension Manager wird dieses PHP verwenden.",
                 "php_setting_cleared": ""
+            },
+            "exceptions": {
+                "composer_command_failure": "Ausführung fehlgeschlagen. Überprüfen sie die Composer-Logs in storage/logs/composer.",
+                "extension_already_installed": "Erweiterung ist bereits installiert.",
+                "extension_not_directly_dependency": "Die Erweiterung ist als Abhängigkeit einer anderen Erweiterung installiert und kann nicht direkt entfernt werden.",
+                "extension_not_installed": "Erweiterung nicht gefunden.",
+                "guessed_cause": {
+                    "extension_incompatible_with_instance": "Die Erweiterung ist wahrscheinlich nicht mit deiner aktuellen Flarum-Instanz kompatibel.",
+                    "extension_not_found": "Die Erweiterung wurde nicht gefunden oder existiert nicht.",
+                    "extensions_incompatible_with_new_major": "Einige installierte Erweiterungen sind nicht mit dem neuesten Major-Release kompatibel. Bitte warte, bis die Erweiterungen von den Autoren aktualisiert wurden, oder entferne sie, bevor du fortfährst.\n"
+                }
+            },
+            "file_permissions": "Der Erweiterungsmanager benötigt Lese- und Schreibrechte auf den folgenden Dateien und Verzeichnissen: composer.json, composer.lock, vendor, storage, storage/.composer\n",
+            "major_updater": {
+                "description": "Große Flarum-Updates sind nicht rückwärtskompatibel, was bedeutet, dass einige ihrer derzeit installierten Erweiterungen und manuell durchgeführten Änderungen möglicherweise nicht mit dieser neuen Version funktionieren. Bitte stellen sie sicher, dass sie ein Backup Ihrer Datenbank und Dateien erstellen, bevor sie fortfahren.\n",
+                "dry_run": "Testlauf",
+                "dry_run_help": "Ein Testlauf simuliert das Update, um zu sehen, ob ihr aktuelles Setup sicher aktualisiert werden kann. Das bedeutet nicht, dass ihre manuell vorgenommenen Anpassungen in der neueren Version funktionieren.",
+                "failure": {
+                    "desc": "Das letzte große Update ist fehlgeschlagen, einige installierte Erweiterungen sind nicht mit dem neuen Major-Release kompatibel.",
+                    "why": "Mehr Informationen"
+                },
+                "title": "Großes Update für Flarum {version} verfügbar",
+                "update": "Aktualisieren"
+            },
+            "minor_update_confirmation": {
+                "content": "Dadurch werden auch alle anderen Erweiterungen/Pakete aktualisiert, für die Aktualisierungen verfügbar sind."
+            },
+            "required_php_functions": "Der Erweiterungsmanager erfordert, dass die folgenden PHP-Funktionen aktiviert sind: <code>{functions}</code>. Wenn du keinen Zugriff auf die PHP-Konfiguration hast, wende dich bitte an deinen Hosting-Anbieter.\n",
+            "settings": {
+                "title": "=> core.ref.settings",
+                "access_warning": "Bitte seien sie vorsichtig, wem sie Zugang zum Admin-Bereich geben, der Erweiterungs-Manager könnte von bösartigen Akteuren missbraucht werden, um Pakete zu installieren, die zu Sicherheitslücken führen können.",
+                "debug_mode_warning": "Sie sind im Debug-Modus, der Erweiterungs-Manager kann lokale Entwicklungs-Pakete nicht richtig installieren und aktualisieren. Bitte benutzen sie für solche Zwecke stattdessen die Kommandozeilen-Schnittstelle.",
+                "queue_jobs": "Operationen in der Hintergrundwarteschlange ausführen",
+                "queue_jobs_help": "Sie können sich über eine <basic_impl_link>einfache Warteschlangen-Implementierung</basic_impl_link> oder eine <adv_impl_link>fortgeschrittenere</adv_impl_link> Variante informieren. Stellen Sie sicher, dass die für die Warteschlange verwendete PHP-Version {php_version} ist. Stellen Sie ausserdem sicher, dass die <folder_perms_link>Ordnerberechtigungen</folder_perms_link> korrekt konfiguriert sind.\n",
+                "task_retention_days": "Aufbewahrungstage für Aufgaben",
+                "task_retention_days_help": "Die Anzahl der Tage, die abgeschlossene Aufgaben in der Datenbank aufbewahrt werden. Ältere Aufgaben werden gelöscht. Setze auf 0, um alle zu behalten.\n"
+            },
+            "update_successful": "Flarum erfolgreich aktualisiert.",
+            "why_not_modal": {
+                "title": "Warum wird es nicht aktualisiert"
             }
         },
         "api": {

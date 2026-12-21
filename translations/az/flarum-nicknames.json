@@ -9,16 +9,6 @@
             "permissions": {
                 "edit_own_nickname_label": "loqini redaktə edin"
             },
-            "settings": {
-                "max_label": "Maksimum loqin uzunluğu",
-                "min_label": "Minimum loqin uzunluğu",
-                "random_username_label": "",
-                "random_username_help": "",
-                "regex_label": "Doğrulama üçün müntəzəm ifadə",
-                "set_on_registration_label": "",
-                "unique_label": "Unikal ləqəblər tələb olunur?"
-            },
-            "wrong_driver": "Bu uzantının qüvvəyə minməsi üçün <a> <strong> Əsas səhifə </strong> </a> də görünən ad sürücüsü olaraq \"loqin\" seçməlisiniz.",
             "sections": {
                 "registration": {
                     "description": "",
@@ -28,7 +18,17 @@
                     "description": "",
                     "label": ""
                 }
-            }
+            },
+            "settings": {
+                "max_label": "Maksimum loqin uzunluğu",
+                "min_label": "Minimum loqin uzunluğu",
+                "random_username_label": "",
+                "random_username_help": "",
+                "regex_label": "Doğrulama üçün müntəzəm ifadə",
+                "set_on_registration_label": "",
+                "unique_label": "Unikal ləqəblər tələb olunur?"
+            },
+            "wrong_driver": "Bu uzantının qüvvəyə minməsi üçün <a> <strong> Əsas səhifə </strong> </a> də görünən ad sürücüsü olaraq \"loqin\" seçməlisiniz."
         },
         "api": {
             "invalid_nickname_message": "Bu ləqəb etibarsızdır. Ləqəb qaydaları haqqında daha ətraflı məlumat üçün forum idarəçinizlə əlaqə saxlayın."

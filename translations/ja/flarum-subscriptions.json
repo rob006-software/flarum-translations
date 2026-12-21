@@ -28,16 +28,16 @@
             "sub_controls": {
                 "follow_button": "=> flarum-subscriptions.ref.follow",
                 "following_button": "=> flarum-subscriptions.ref.following",
+                "following_option": "",
                 "following_text": "すべての返信を通知する。",
                 "ignoring_button": "=> flarum-subscriptions.ref.ignoring",
+                "ignoring_option": "",
                 "ignoring_text": "通知を停止し、スレッド一覧に表示しない。",
                 "not_following_button": "フォローしない",
+                "not_following_option": "",
                 "not_following_text": "@メンション された時のみ通知する。",
                 "notify_alert_tooltip": "新しい投稿があった時にフォーラム内で通知する",
-                "notify_email_tooltip": "新しい投稿があった時にメールで通知する",
-                "following_option": "",
-                "ignoring_option": "",
-                "not_following_option": ""
+                "notify_email_tooltip": "新しい投稿があった時にメールで通知する"
             }
         },
         "email": {

@@ -2,6 +2,10 @@
     "flarum-realtime": {
         "forum": {
             "discussion-removed": "See vestlus on kustutatud.",
+            "session-ended": {
+                "log-in": "=> core.ref.log_in",
+                "message": "Sinu sessioon on lõppenud ning seega seda lehte enam ei uuendata. Jätkamiseks logi uuesti sisse."
+            },
             "push": {
                 "discussion-list-new-activity": "{count, plural, one {Näitab # uuendatud vestlust} other {Näitab # uuendatud vestlust}}",
                 "discussion-list-new-activity-with-auto-release": ""
@@ -25,30 +29,12 @@
                         "label": "Näita, kes kirjutab"
                     }
                 }
-            },
-            "session-ended": {
-                "log-in": "=> core.ref.log_in",
-                "message": "Sinu sessioon on lõppenud ning seega seda lehte enam ei uuendata. Jätkamiseks logi uuesti sisse."
             }
         },
         "admin": {
             "permission": {
                 "view-all-typing": "Näe, kes kirjutab ükskõik kus foorumis",
                 "view-who-types": "Vaata, kes kirjutab"
-            },
-            "settings": {
-                "release-discussion-updates": "Vestluste nimekirja uuendused",
-                "release-discussion-updates-help": "",
-                "release-discussion-updates-interval": "",
-                "release-discussion-updates-interval-help": "Sekundites. 0 tähendab, et automaatset uuendamist ei toimu.",
-                "notification-toast-dismiss-after": "Teavituse näitamise pikkus",
-                "notification-toast-dismiss-after-help": "Kui kauaks (sekundites) jääb reaalaja teavitus ekraanile enne, kui see automaatselt suletakse. Sisesta 0, et teavitused välja lülitada.",
-                "typing-indicator": "Trükkimise indikaator",
-                "typing-indicator-help": "",
-                "index-typing-indicator": "Vestluste nimekiri trükkimise täpid",
-                "index-typing-indicator-help": "Kui see on sisse lülitatud, siis näidatakse vestluste nimekirjas tagasihoidlikku ikooni iga avalikult nähtava vestluse juures, kuhu keegi parasjagu kirjutab. Nimesid ei näidata.",
-                "index-typing-indicator-restricted": "Kirjutamise täpid vestluste nimekirjas piiratud ligipääsuga siltides",
-                "index-typing-indicator-restricted-help": ""
             },
             "sections": {
                 "discussion-list": {
@@ -63,6 +49,20 @@
                     "description": "Näita liikmetele, kui keegi teine kirjutab vastust.",
                     "label": "Kirjutamise indikaatorid"
                 }
+            },
+            "settings": {
+                "release-discussion-updates": "Vestluste nimekirja uuendused",
+                "release-discussion-updates-help": "",
+                "release-discussion-updates-interval": "",
+                "release-discussion-updates-interval-help": "Sekundites. 0 tähendab, et automaatset uuendamist ei toimu.",
+                "notification-toast-dismiss-after": "Teavituse näitamise pikkus",
+                "notification-toast-dismiss-after-help": "Kui kauaks (sekundites) jääb reaalaja teavitus ekraanile enne, kui see automaatselt suletakse. Sisesta 0, et teavitused välja lülitada.",
+                "typing-indicator": "Trükkimise indikaator",
+                "typing-indicator-help": "",
+                "index-typing-indicator": "Vestluste nimekiri trükkimise täpid",
+                "index-typing-indicator-help": "Kui see on sisse lülitatud, siis näidatakse vestluste nimekirjas tagasihoidlikku ikooni iga avalikult nähtava vestluse juures, kuhu keegi parasjagu kirjutab. Nimesid ei näidata.",
+                "index-typing-indicator-restricted": "Kirjutamise täpid vestluste nimekirjas piiratud ligipääsuga siltides",
+                "index-typing-indicator-restricted-help": ""
             }
         }
     }

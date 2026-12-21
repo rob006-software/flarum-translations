@@ -2,9 +2,11 @@
     "fof-username-request": {
         "admin": {
             "permissions": {
+                "clear_history": "",
                 "moderate_requests": "Kullanıcı adı/takma ad değişikliği isteklerini onaylayın",
                 "request_nickname": "Takma ad değişikliği isteyin",
-                "request_username": "Kullanıcı adı değişikliği isteyin"
+                "request_username": "Kullanıcı adı değişikliği isteyin",
+                "view_history": ""
             }
         },
         "forum": {
@@ -36,7 +38,8 @@
                     "delete_button": "İsteği sil",
                     "confirmation_message": "Takma ad değişikliği isteğiniz gönderildi ve onay bekliyor.",
                     "dismiss_button": "=> core.ref.okay",
-                    "deleted": "Takma ad isteği silindi."
+                    "deleted": "Takma ad isteği silindi.",
+                    "unchanged_message": ""
                 }
             },
             "username_modals": {
@@ -67,7 +70,8 @@
                     "delete_button": "İsteği sil",
                     "confirmation_message": "Kullanıcı adı değişikliği talebiniz gönderildi ve onay bekliyor.",
                     "dismiss_button": "=> core.ref.okay",
-                    "deleted": "Kullanıcı adı isteği silindi."
+                    "deleted": "Kullanıcı adı isteği silindi.",
+                    "unchanged_message": ""
                 }
             },
             "pending_requests": {
@@ -85,7 +89,9 @@
                 "username_request_button": "Kullanıcı adını değiştir"
             },
             "user": {
-                "name_history_link": "İsim Geçmişi"
+                "name_history_link": "İsim Geçmişi",
+                "clear_history_button": "",
+                "clear_history_confirmation": ""
             }
         },
         "ref": {
@@ -117,6 +123,7 @@
                     "nickname_request_rejected": "{username} adlı kullanıcının takma ad değiştirme isteğini reddetti",
                     "username_requested": "{username} adlı kullanıcı için {new_username} kullanıcı adı istendi",
                     "username_request_approved": "{username} adlı kullanıcının kullanıcı adını {old_username} yerine {new_username} olarak değiştirme isteğini onayladı",
+                    "username_history_cleared": "",
                     "username_request_rejected": "{username} adlı kullanıcının kullanıcı adını değiştirme isteğini reddetti"
                 }
             }
