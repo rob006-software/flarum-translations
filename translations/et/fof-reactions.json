@@ -4,10 +4,10 @@
             "disabled-reaction": "Sa ei saa hetkel seda reaktsiooni kasutada. Palun värskenda lehekülge",
             "warning": "Sinu reaktsioon on teisendatud",
             "notification": "{username} reageeris ({reaction}) sinu postitusele",
-            "message_notification": "",
+            "message_notification": "{username} reageeris sinu sõnumile ikooniga {reaction}",
             "settings": {
                 "notify_post_reacted_label": "Keegi reageeris minu postitusele",
-                "notify_message_reacted_label": ""
+                "notify_message_reacted_label": "Keegi reageerib minu sõnumile"
             },
             "reacting-own-post": "Sa ei saa reageerida omaenda postitusele",
             "modal": {
@@ -32,7 +32,7 @@
                 "react_posts_label": "Reageeri postitustele",
                 "see_reactions_label": "Vaata, kes reageerisid postitustele",
                 "delete_post_reactions_label": "Kustuta reageeringud postitustele",
-                "react_messages_label": ""
+                "react_messages_label": "Sõnumitele reageerimine"
             },
             "page": {
                 "cdn": {
@@ -69,7 +69,7 @@
                     "converted": "Kõik {number} reaktsiooni on teisendatud"
                 },
                 "settings": {
-                    "react_own_posts_help": "Kui see on sisse lülitatud, siis võib kasutaja (sõltuvalt õigustest) reageerida nende endi postitustele. Kui sa ei soovi, et kasutajad saaksid omaenda postitustele reageerida, siis lülita see valik välja.",
+                    "react_own_posts_help": "Kui see on sisse lülitatud, siis võib kasutaja (sõltuvalt õigustest) reageerida omaenda postitustele. Kui sa ei soovi, et kasutajad saaksid omaenda postitustele reageerida, siis lülita see valik välja.",
                     "react_own_posts_label": "Kasutajad võivad reageerida omaenda postitustele,",
                     "allow-anonymous": "Luba anonüümsetel kasutajatel (külalistel) reageerida",
                     "allow-anonymous-help": "Kui see on sisse lülitatud, siis saavad anonüümsed kasutajad postitustele reageerida. Pea meeles, et anonüümseid reaktsoone ei seostata kasutajaga ning koondatakse reaktsioonide nimekirjas.",
