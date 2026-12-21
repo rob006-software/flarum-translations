@@ -2,35 +2,35 @@
     "fof-sitemap": {
         "admin": {
             "tabs": {
-                "advanced": ""
+                "advanced": "Zaawansowane"
             },
             "sections": {
-                "profiles": "",
-                "tags": "",
-                "build": "",
-                "hints": "",
-                "performance": ""
+                "profiles": "Profile użytkowników",
+                "tags": "Tagi",
+                "build": "Budowanie mapy witryny",
+                "hints": "Opcjonalne wskazówki",
+                "performance": "Wydajność"
             },
             "settings": {
                 "listed": {
-                    "heading": "",
-                    "exclude_users": "",
-                    "exclude_users_help": "",
-                    "user_minimum": "",
-                    "user_minimum_help": "",
-                    "exclude_tags": "",
-                    "exclude_tags_help": "",
-                    "tag_minimum": "",
-                    "tag_minimum_help": ""
+                    "heading": "Co jest uwzględniane",
+                    "exclude_users": "Pomijaj profile użytkowników",
+                    "exclude_users_help": "Profile zostaną pominięte w mapie witryny, a plik robots.txt poprosi wyszukiwarki, aby ich nie odwiedzały.",
+                    "user_minimum": "Minimalna liczba komentarzy, aby profil został uwzględniony",
+                    "user_minimum_help": "Profile z mniejszą liczbą komentarzy zostaną pominięte, aby wyszukiwarki nie zgłaszały prawie pustych stron jako błędów soft 404.",
+                    "exclude_tags": "Pomijaj strony tagów",
+                    "exclude_tags_help": "Strony tagów i lista tagów zostaną pominięte w mapie witryny, a plik robots.txt poprosi wyszukiwarki, aby ich nie odwiedzały.",
+                    "tag_minimum": "Minimalna liczba dyskusji, aby tag został uwzględniony",
+                    "tag_minimum_help": "Tagi z mniejszą liczbą dyskusji zostaną pominięte, aby wyszukiwarki nie zgłaszały prawie pustych stron jako błędów soft 404."
                 },
                 "build": {
-                    "heading": "",
-                    "mode_label": "",
-                    "mode_help": "",
-                    "frequency_label": "",
-                    "last_build_time": "",
-                    "button": "",
-                    "button_help": ""
+                    "heading": "Sposób budowania",
+                    "mode_label": "Tryb działania",
+                    "mode_help": "Tryb „W locie” buduje mapę witryny przy każdym żądaniu – dla forów, które mają łącznie mniej niż 10 000 dyskusji, użytkowników, tagów i stron. Tryb „Wiele plików” buduje według harmonogramu skompresowane pliki w katalogu publicznym – dla większych forów. Wymaga on skonfigurowania <a>harmonogramu zadań Flarum</a>.",
+                    "frequency_label": "Przebudowuj mapę witryny",
+                    "last_build_time": "Ostatnia przebudowa",
+                    "button": "Przebuduj teraz",
+                    "button_help": "Przebudowuje wszystkie pliki mapy witryny. Jeśli skonfigurowano kolejkę, zadanie trafia do kolejki, w przeciwnym razie jest wykonywane od razu."
                 },
                 "build_success": "Zadanie przebudowy mapy witryny zostało pomyślnie dodane do kolejki. Sprawdź logi, aby monitorować postęp.",
                 "build_error": "Nie udało się dodać zadania przebudowy mapy witryny do kolejki. Sprawdź logi i konfigurację kolejki.",

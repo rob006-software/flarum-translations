@@ -97,7 +97,7 @@
                     },
                     "no_other_drivers": "Brak dodatkowych sterowników wyszukiwania. Zainstaluj rozszerzenie udostępniające taki sterownik, aby móc go skonfigurować.",
                     "cjk_mode_label": "Optymalizuj wyszukiwanie dla języków CJK",
-                    "cjk_mode_help": "Włącz, jeśli na forum przeważa język chiński, japoński lub koreański. Wyszukiwanie oparte na słowach nie pozwala dopasowywać fragmentów tekstu w tych językach, dlatego ta opcja włącza wyszukiwanie ciągów znaków. Na bardzo dużych forach może ono działać wolniej. Szybszym rozwiązaniem jest wtedy skonfigurowanie w bazie danych parsera wyszukiwania pełnotekstowego obsługującego te języki, np. parsera ngram w MySQL/MariaDB.",
+                    "cjk_mode_help": "Włącz, jeśli na forum przeważa język chiński, japoński lub koreański. Wyszukiwanie oparte na słowach nie pozwala dopasowywać fragmentów tekstu w tych językach, dlatego ta opcja włącza wyszukiwanie ciągów znaków. Na bardzo dużych forach może ono działać wolniej. Szybszym rozwiązaniem jest wtedy skonfigurowanie w bazie danych parsera wyszukiwania pełnotekstowego obsługującego te języki, np. parsera ngram w MySQL/MariaDB. Pojedynczy znak w tych językach często stanowi całe słowo, dlatego warto też zmniejszyć minimalną długość wyszukiwanej frazy.",
                     "min_length_label": "Minimalna długość wyszukiwanej frazy",
                     "min_length_help": "Liczba znaków, jaką musi zawierać wyszukiwana fraza, zanim zostaną wczytane wyniki. Domyślnie 3. Niższe wartości sprawdzają się w językach z krótkimi słowami, takich jak chiński, japoński czy koreański, ale dają mniej precyzyjne dopasowania. W domyślnym wyszukiwaniu MySQL/MariaDB opartym na słowach wyszukiwanie dyskusji i postów nie znajduje słów krótszych niż minimalna długość słowa ustawiona w bazie danych (domyślnie 3), chyba że włączono wyszukiwanie CJK."
                 },
@@ -170,7 +170,7 @@
                     "home_page": "Taka sama jak strona główna"
                 },
                 "favicon_heading": "Ikona (favicon)",
-                "favicon_text": "Prześlij obraz, który będzie wyświetlany jako ikona forum.",
+                "favicon_text": "Prześlij obraz, który będzie wyświetlany jako ikona forum na kartach przeglądarki i w zakładkach. Kwadratowy obraz o boku co najmniej 48 pikseli pozostanie ostry. Można też użyć pliku .ico.",
                 "logo_heading": "Logo",
                 "logo_text": "Prześlij obraz, który będzie wyświetlany jako logo w miejscu nazwy forum.",
                 "logo_dark_mode_heading": "Logo w trybie ciemnym",
@@ -1342,8 +1342,8 @@
             "notification": {
                 "default_title": "Powiadomienie",
                 "footer": {
-                    "main_text": "Ta wiadomość została wysłana na adres {email}, ponieważ masz włączone powiadomienia typu „{type}” na forum [{forumTitle}]({forumUrl}).",
-                    "main_text_plain": "Ta wiadomość została wysłana na adres {email}, ponieważ masz włączone powiadomienia typu „{type}” na forum {forumTitle}.",
+                    "main_text": "Ta wiadomość została wysłana na adres {email}, ponieważ na forum [{forumTitle}]({forumUrl}) masz włączone powiadomienia e-mail typu „{type}”.",
+                    "main_text_plain": "Ta wiadomość została wysłana na adres {email}, ponieważ na forum {forumTitle} masz włączone powiadomienia e-mail typu „{type}”.",
                     "main_text_generic": "Ta wiadomość została wysłana na adres {email}, ponieważ na forum [{forumTitle}]({forumUrl}) masz włączone powiadomienia e-mail.",
                     "main_text_generic_plain": "Ta wiadomość została wysłana na adres {email}, ponieważ na forum {forumTitle} masz włączone powiadomienia e-mail.",
                     "unsubscribe_text": "Jeśli nie chcesz już otrzymywać takich powiadomień, [wyłącz je tutaj]({unsubscribeLink}).",
