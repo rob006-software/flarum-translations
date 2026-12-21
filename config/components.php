@@ -573,6 +573,9 @@ return [
 	'ernestdefoe-slow-mail' => [
 		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/slow-mail/1.0.3/locale/en.yml',
 	],
+	'ernestdefoe-showcase' => [
+		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/flarum-showcase/2.0.8/locale/en.yml',
+	],
 	'ernestdefoe-social-groups' => [
 		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/social-groups/v2.16.1/locale/en.yml',
 	],
