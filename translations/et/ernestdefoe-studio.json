@@ -5,66 +5,66 @@
             "accent_help": "",
             "ground_label": "Lehe taust (hele režiim)",
             "ground_help": "",
-            "fonts_label": "",
+            "fonts_label": "Kasuta Studio fonte",
             "fonts_help": "",
-            "rail_label": "",
+            "rail_label": "Tume režiim galerii režiimis",
             "rail_help": "",
             "chips_label": "",
             "chips_help": "",
-            "toggle_label": "",
+            "toggle_label": "Näita galeriirežiimi nuppu",
             "toggle_help": "",
-            "counts_label": "",
+            "counts_label": "Näita kaartidel vastuste arvu",
             "counts_help": ""
         },
         "forum": {
-            "share": "",
+            "share": "Jaga oma tööd",
             "chips": {
                 "label": "",
-                "everything": ""
+                "everything": "Kõik"
             },
             "mode": {
-                "gallery": "",
-                "light": ""
+                "gallery": "Galeriirežiim",
+                "light": "Hele režiim"
             },
             "card": {
-                "replies": "",
-                "views": "",
-                "pictures": "",
-                "new": ""
+                "replies": "{count, plural, one {# vastus} other {# vastust}}",
+                "views": "{count, plural, one {# vaatamine} other {# vaatamist}}",
+                "pictures": "{count, plural, one {# pilt} other {# pilt}}",
+                "new": "Uus"
             },
             "stage": {
-                "thumbnails": "",
-                "show": "",
+                "thumbnails": "Pildid",
+                "show": "Näita pilti {number}. Pilte kokku {count}",
                 "label": "",
-                "previous": "",
-                "next": ""
+                "previous": "Eelmine pilt",
+                "next": "Järgmine pilt"
             },
             "creator": {
-                "label": "",
-                "works": "",
-                "followers": "",
-                "follow": "",
-                "following": "",
+                "label": "Selle töö kohta",
+                "works": "{count, plural, one {# töö} other {# tööd}}",
+                "followers": "{count, plural, one {# jälgija} other {# jälgijat}}",
+                "follow": "Jälgi {name}",
+                "following": "Jälgimine",
                 "appreciate": "",
                 "appreciated": "",
                 "links_label": "",
                 "builds": "",
-                "projects": "",
-                "gallery": ""
+                "projects": "Projektid",
+                "gallery": "Galerii"
             },
             "spec": {
-                "label": "",
-                "medium": "",
-                "pictures": "",
-                "posted": "",
-                "replies": "",
-                "views": ""
+                "label": "Üksikasjad",
+                "medium": "Keskmine",
+                "pictures": "Pildid",
+                "posted": "Postitatud",
+                "replies": "Vastued",
+                "views": "Vaatamised"
             },
             "more": {
-                "title": ""
+                "title": "Rohkem kasutajalt {name}"
             },
             "work": {
-                "replies": ""
+                "replies": "{count, plural, =0 {Vastuseid pole} one {# vastus} other {# vastust}}"
             }
         }
     }
