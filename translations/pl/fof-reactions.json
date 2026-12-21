@@ -4,10 +4,10 @@
             "disabled-reaction": "Nie możesz użyć tej reakcji w tym momencie, spróbuj odświeżyć stronę",
             "warning": "Twoja reakcja została przekonwertowana",
             "notification": "{username} zareagował {reaction} na Twój post",
-            "message_notification": "",
+            "message_notification": "{username} zareagował {reaction} na Twoją wiadomość",
             "settings": {
                 "notify_post_reacted_label": "Ktoś zareagował na mój post",
-                "notify_message_reacted_label": ""
+                "notify_message_reacted_label": "Ktoś zareagował na moją wiadomość"
             },
             "reacting-own-post": "Nie możesz zareagować na swój własny post",
             "modal": {
@@ -32,7 +32,7 @@
                 "react_posts_label": "Reagowanie na posty",
                 "see_reactions_label": "Przeglądanie kto zareagował na dany post",
                 "delete_post_reactions_label": "Usuwanie reakcji pod postami",
-                "react_messages_label": ""
+                "react_messages_label": "Reagowanie na wiadomości"
             },
             "page": {
                 "cdn": {
@@ -69,7 +69,7 @@
                     "converted": "Pomyślnie przekonwertowano wszystkie {number} polubień"
                 },
                 "settings": {
-                    "react_own_posts_help": "Po włączeniu tej opcji, w zależności od uprawnień, użytkownicy mogą reagować na swoje własne posty na forum. Wyłącz tę opcję, jeśli chcesz uniknąć reakcji użytkowników na swoje własne posty.",
+                    "react_own_posts_help": "Po włączeniu tej opcji, w zależności od uprawnień, użytkownicy mogą reagować na swoje własne posty na forum oraz na swoje wiadomości. Wyłącz tę opcję, jeśli chcesz uniknąć reakcji użytkowników na swoje własne posty.",
                     "react_own_posts_label": "Użytkownicy mogą reagować na swoje własne posty",
                     "allow-anonymous": "Zezwalaj na anonimowe reakcje (gości)",
                     "allow-anonymous-help": "Po włączeniu tej opcji goście i anonimowi użytkownicy będą mogli reagować na posty. Anonimowe reakcje nie są powiązane z profilem użytkownika i są sumowane na liście reakcji.",
