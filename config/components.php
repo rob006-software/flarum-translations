@@ -1070,7 +1070,7 @@ return [
 		'__builtInLanguages' => ['ru'],
 	],
 	'forumfortress-flarum' => [
-		'tag' => 'https://raw.githubusercontent.com/Forum-Fortress/flarum/v1.4.12/locale/en.yml',
+		'tag' => 'https://raw.githubusercontent.com/Forum-Fortress/flarum/v1.4.13/locale/en.yml',
 	],
 	'gitzaai-cnsearch' => [
 		'tag' => 'https://raw.githubusercontent.com/gitzaai/cnsearch/v0.2.0/locale/en.yml',
