@@ -12,7 +12,7 @@
             },
             "settings": {
                 "allow_username_format_label": "Luba kasutajanimele viitamise formaat (@kasutajanimi)",
-                "allow_username_format_text": "Hetkel on kasutajanimele viitamise formaadiks @\"kuvatav nimi\"#ID.\nLubatud on kasutada ka vana formaati @kasutajanimi, kuid salvestamisel teisendatakse see ikkagi uude formaati.\n"
+                "allow_username_format_text": "Hetkel on kasutajanimele viitamise formaadiks @\"kuvatav nimi\"#ID.\nLubatud on kasutada ka vana formaati @kasutajanimi, kuid salvestamisel teisendatakse see ikkagi uude formaati.\nSoovituse sisestamine sisestab alati praeguse vormingu.\n"
             }
         },
         "forum": {
@@ -52,7 +52,7 @@
                 "deleted_text": "[tundmatu]"
             },
             "group_mention": {
-                "deleted_text": "[tundmatu grupp]"
+                "deleted_text": "[pole saadaval]"
             },
             "tag_mention": {
                 "unavailable_text": "[pole saadaval]"
