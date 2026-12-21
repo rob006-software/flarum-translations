@@ -1279,6 +1279,10 @@ return [
 		'tag' => 'https://raw.githubusercontent.com/Lcoy2004/Flarum-cipher/1.2.4/resources/locale/en.yml',
 		'__builtInLanguages' => ['zh_Hans'],
 	],
+	'lcoy-retention-mail' => [
+		'tag' => 'https://raw.githubusercontent.com/Lcoy2004/Flarum-retention-mail/v1.0.2/locale/en.yml',
+		'__builtInLanguages' => ['zh_Hans'],
+	],
 	'maicol07-sso' => [
 		'tag' => 'https://raw.githubusercontent.com/maicol07/flarum-ext-sso/2.0.1/locale/en.yml',
 		'__builtInLanguages' => ['it'],
