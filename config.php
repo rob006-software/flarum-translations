@@ -24,6 +24,7 @@ return [
 	],
 	'supportedVersions' => [
 		'2.0.0',
+		'2.1.0',
 		'2.99.99', // automatically support minor and patch releases
 	],
 ];
