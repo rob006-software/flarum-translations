@@ -780,7 +780,7 @@ return [
 		'tag' => 'https://raw.githubusercontent.com/FriendsOfFlarum/author-change/2.1.0/resources/locale/en.yml',
 	],
 	'fof-badges' => [
-		'tag' => 'https://raw.githubusercontent.com/FriendsOfFlarum/badges/2.0.0/locale/en.yml',
+		'tag' => 'https://raw.githubusercontent.com/FriendsOfFlarum/badges/2.0.1/locale/en.yml',
 	],
 	'fof-ban-ips' => [
 		'tag' => 'https://raw.githubusercontent.com/FriendsOfFlarum/ban-ips/2.1.0/resources/locale/en.yml',
