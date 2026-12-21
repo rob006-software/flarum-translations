@@ -1,7 +1,7 @@
 {
     "huseyinfiliz-theme-transitions": {
         "admin": {
-            "navigation": "",
+            "navigation": "Abschnitte der Design-Übergänge",
             "tabs": {
                 "effects": "Effekte",
                 "customization": "Anpassung",
@@ -9,26 +9,26 @@
                 "integrations": "Integrationen"
             },
             "tab_descriptions": {
-                "effects": "",
-                "effects_info": "",
-                "customization": "",
+                "effects": "Wähle die visuelle Animation aus, die angezeigt wird, wenn Besucher zwischen dem hellen und dem dunklen Design wechseln.",
+                "effects_info": "Nur der JavaScript-Code des aktiven Effekts wird von den Besuchern verzögert geladen. Klicke auf eine beliebige Karte, um ihn auszuwählen, oder drücke die Wiedergabetaste, um eine Live-Vorschau anzuzeigen.",
+                "customization": "Passe die Animationsdauer, die Zeitverläufe und die effektspezifischen Bewegungsparameter genau an.",
                 "customization_info": "Es wird gerade {effect} angepasst: {description}",
-                "settings": "",
-                "settings_info": "",
-                "integrations": "",
-                "integrations_info": ""
+                "settings": "Lege fest, wo Übergänge ausgeführt werden und wie Barrierefreiheit und mobile Einstellungen behandelt werden.",
+                "settings_info": "Theme Transitions klinken sich in die Benutzerinteraktionen der Funktion `app.setColorScheme()` von Flarum 2ein, während das Laden der Seiten und Änderungen der vom Betriebssystem bevorzugten Farbschemas weiterhin sofort erfolgen. Nicht unterstützte Browser werden nahtlos umgeleitet.",
+                "integrations": "Läuft nahtlos mit dem integrierten Schema-Umschalter von Flarum 2, den Einstellungen unter „Erscheinungsbild“ und den zugehörigen Design-Erweiterungen zusammen.",
+                "integrations_info": "Jede Erweiterung, die über die Funktion `app.setColorScheme()` von Flarum 2 das Design wechselt, übernimmt automatisch den von dir konfigurierten Übergangseffekt und die Auslösekoordinaten."
             },
             "integrations": {
                 "status_active": "Aktiv",
                 "status_disabled": "Installiert (Deaktiviert)",
                 "status_not_installed": "Nicht installiert",
                 "simple_dark_mode": {
-                    "title": "",
+                    "title": "Simple Dark Mode",
                     "package": "huseyinfiliz/simple-dark-mode",
-                    "description": "",
-                    "active_note": "",
-                    "disabled_note": "",
-                    "install_note": "",
+                    "description": "Fügt direkt in der Kopfzeile des Forums eine Schaltfläche hinzu, mit der Gäste und Mitglieder per Mausklick zwischen einem dunklen und einem hellen Design wechseln können. Durch Klicken auf die Schaltfläche wird die von dir konfigurierte „Theme Transitions“-Animation direkt von der Position der Schaltfläche aus ausgelöst.",
+                    "active_note": "In diesem Forum erkannt und aktiv. Klicks auf die Kopfzeilen-Umschaltfunktion lösen automatisch den von dir ausgewählten Übergangseffekt aus.",
+                    "disabled_note": "In diesem Forum installiert, aber derzeit deaktiviert. Aktiviere es, um eine Ein-Klick-Umschaltfunktion für das Header-Theme in Verbindung mit „Theme Transitions“ hinzuzufügen.",
+                    "install_note": "Noch nicht installiert. Installiere die Erweiterung über Composer, um Gästen und Mitgliedern eine schnelle Umschaltfunktion für die Kopfzeile zu bieten, die mit Theme Transitions animiert wird.",
                     "open_settings": "Einstellungen öffnen",
                     "open_extension": "Erweiterung öffnen",
                     "github": "GitHub",
@@ -38,8 +38,8 @@
                 }
             },
             "preview": {
-                "title": "",
-                "help": "",
+                "title": "Live-Vorschau des Übergangs",
+                "help": "Testet deinen aktuellen Konfigurationsentwurf direkt auf dieser Seite, ohne deine gespeicherten Benutzereinstellungen für das Design zu ändern.",
                 "button": "Vorschau des Übergangs",
                 "card_button": "Vorschau für {effect}"
             },
@@ -54,17 +54,17 @@
                 "behavior": "Verhalten & Kompatibilität"
             },
             "validation": {
-                "valid_easing": "",
-                "invalid_easing": ""
+                "valid_easing": "Gültige Zeitverlaufskurve",
+                "invalid_easing": "Ungültige Kurve (Telegram wird als Rückfalloption verwendet)"
             },
             "effects": {
                 "circle": {
                     "name": "Kreis-Erscheinen (Telegram)",
-                    "description": ""
+                    "description": "Erweitert das neue Design von der angeklickten Schaltfläche aus in einem scharfen Kreis nach außen."
                 },
                 "circle-shrink": {
                     "name": "Kreis-Verkleinerung",
-                    "description": ""
+                    "description": "Schrumpft das vorherige Design nach innen in Richtung des Auslösepunkts zusammen."
                 },
                 "circle-blur": {
                     "name": "Kreis-Weichzeichner",
@@ -111,51 +111,51 @@
                     "description": ""
                 },
                 "flip": {
-                    "name": "",
-                    "description": ""
+                    "name": "3D-Kartendreher",
+                    "description": "Dreht den Ansichtsbereich in der 3D-Perspektive zwischen den Designs."
                 }
             },
             "options": {
                 "easing": {
-                    "telegram": "",
+                    "telegram": "Telegram-Kurve (Standard)",
                     "smooth": "",
                     "ease-out": "",
                     "ease-in-out": "",
                     "spring": "",
-                    "linear": "",
+                    "linear": "Linear",
                     "custom": ""
                 },
                 "origin": {
                     "trigger": "",
-                    "center": "",
-                    "top-left": "",
-                    "top-right": "",
-                    "bottom-left": "",
-                    "bottom-right": ""
+                    "center": "Mitte des Fensters",
+                    "top-left": "Obere linke Ecke",
+                    "top-right": "Obere rechte Ecke",
+                    "bottom-left": "Untere linke Ecke",
+                    "bottom-right": "Untere rechte Ecke"
                 },
                 "direction": {
-                    "left-to-right": "",
-                    "right-to-left": "",
-                    "top-to-bottom": "",
-                    "bottom-to-top": ""
+                    "left-to-right": "Von links nach rechts",
+                    "right-to-left": "Von rechts nach links",
+                    "top-to-bottom": "Von oben nach unten",
+                    "bottom-to-top": "Von unten nach oben"
                 },
                 "reverse_mode": {
-                    "none": "",
-                    "on-light": "",
-                    "on-dark": "",
-                    "alternate": ""
+                    "none": "Niemals umkehren",
+                    "on-light": "Beim Umschalten zu Hell umkehren",
+                    "on-dark": "Beim Umschalten zu Dunkel umkehren",
+                    "alternate": "Bei jedem Umschalten wechseln"
                 }
             },
             "settings": {
-                "enabled_label": "",
-                "enabled_help": "",
-                "effect_label": "",
-                "effect_help": "",
-                "duration_label": "",
-                "duration_help": "",
-                "easing_label": "",
-                "easing_help": "",
-                "custom_easing_label": "",
+                "enabled_label": "Übergangsanimationen für Designs aktivieren",
+                "enabled_help": "Animiert vom Benutzer ausgelöste Designwechsel im gesamten Forum mithilfe der „View Transitions“-API.",
+                "effect_label": "Übergangseffekt",
+                "effect_help": "Nur der JavaScript-Code des aktiven Effekts wird von den Besuchern verzögert geladen.",
+                "duration_label": "Dauer (ms)",
+                "duration_help": "Gesamtdauer der Übergangsanimation zwischen 100 ms und 2000 ms.",
+                "easing_label": "Zeitverlaufskurve (Easing)",
+                "easing_help": "Steuert das Beschleunigungsprofil des Übergangs.",
+                "custom_easing_label": "Benutzerdefinierte CSS-Zeitverlaufsfunktion",
                 "custom_easing_help": "",
                 "origin_label": "",
                 "origin_help": "",
@@ -167,12 +167,12 @@
                 "blinds_count_help": "",
                 "blur_amount_label": "",
                 "blur_amount_help": "",
-                "enable_admin_label": "",
-                "enable_admin_help": "",
-                "disable_on_mobile_label": "",
-                "disable_on_mobile_help": "",
-                "respect_reduced_motion_label": "",
-                "respect_reduced_motion_help": ""
+                "enable_admin_label": "Übergänge im Adminbereich aktivieren",
+                "enable_admin_help": "Animiert auch die Farbwechsel im Flarum-Admin-Dashboard.",
+                "disable_on_mobile_label": "Animationen auf Mobilgeräten deaktivieren",
+                "disable_on_mobile_help": "Überspringt die Ansichtsübergänge auf Geräten mit Touch-Steuerung oder kleinen Bildschirmen für einen sofortigen Wechsel.",
+                "respect_reduced_motion_label": "„prefer-reduced-motion“ berücksichtigen",
+                "respect_reduced_motion_help": "Animationen für Besucher, die auf Betriebssystem- oder Browserebene weniger Bewegung bevorzugen, automatisch deaktivieren."
             }
         }
     }
