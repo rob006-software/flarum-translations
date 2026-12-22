@@ -1577,7 +1577,7 @@ return [
 		'__builtInLanguages' => ['zh_Hans'],
 	],
 	'songnguxyz-oauth-mediawiki' => [
-		'tag' => 'https://raw.githubusercontent.com/songnguxyz/flarum-ext-oauth-mediawiki/v1.3/locale/en.yml',
+		'tag' => 'https://raw.githubusercontent.com/songnguxyz/flarum-ext-oauth-mediawiki/v1.4.0/locale/en.yml',
 		'__builtInLanguages' => ['vi'],
 	],
 	'sonsuzus-engagement-money' => [
