@@ -3,9 +3,10 @@
         "admin": {
             "settings": {
                 "display_mode_label": "发帖设备展示",
-                "display_mode_help": "设置每篇帖子的显示信息，完整详情始终可在悬浮提示中查看。",
+                "display_mode_text": "",
                 "display_mode_os_only": "仅操作系统（例如 Windows 11）",
                 "display_mode_os_browser": "操作系统和浏览器（例如 Windows 11 · Chrome 121）",
+                "display_mode_help": "设置每篇帖子的显示信息，完整详情始终可在悬浮提示中查看。",
                 "skip_guests_label": "不记录未登录用户",
                 "skip_guests_help": "开启后，不会记录未登录用户所发帖子的系统、浏览器和设备信息。"
             }
@@ -26,17 +27,22 @@
                 "desktop": "桌面设备",
                 "smartphone": "手机",
                 "tablet": "平板",
-                "feature phone": "功能机",
+                "feature_phone": "",
                 "console": "游戏主机",
                 "tv": "电视",
+                "car_browser": "",
+                "smart_display": "",
+                "camera": "相机",
+                "portable_media_player": "",
+                "phablet": "大屏手机",
+                "smart_speaker": "",
+                "wearable": "可穿戴设备",
+                "peripheral": "外设",
+                "feature phone": "功能机",
                 "car browser": "车载设备",
                 "smart display": "智能显示屏",
-                "camera": "相机",
                 "portable media player": "便携式媒体播放器",
-                "phablet": "大屏手机",
-                "smart speaker": "智能音箱",
-                "wearable": "可穿戴设备",
-                "peripheral": "外设"
+                "smart speaker": "智能音箱"
             }
         }
     }

@@ -3,9 +3,10 @@
         "admin": {
             "settings": {
                 "display_mode_label": "Що показувати поруч із дописом",
-                "display_mode_help": "Рівень деталізації для кожного допису. Усі відомості завжди доступні в підказці.",
+                "display_mode_text": "",
                 "display_mode_os_only": "Лише ОС (наприклад, Windows 11)",
                 "display_mode_os_browser": "ОС і браузер (наприклад, Windows 11 · Chrome 121)",
+                "display_mode_help": "Рівень деталізації для кожного допису. Усі відомості завжди доступні в підказці.",
                 "skip_guests_label": "Не збирати дані про пристрої гостей",
                 "skip_guests_help": "Якщо ввімкнено, відомості про пристрій не зберігаються для дописів із гостьових облікових записів."
             }
@@ -26,17 +27,22 @@
                 "desktop": "Комп’ютер",
                 "smartphone": "Телефон",
                 "tablet": "Планшет",
-                "feature phone": "Телефон",
+                "feature_phone": "",
                 "console": "Ігрова консоль",
                 "tv": "Телевізор",
+                "car_browser": "",
+                "smart_display": "",
+                "camera": "Камера",
+                "portable_media_player": "",
+                "phablet": "Фаблет",
+                "smart_speaker": "",
+                "wearable": "Носимий пристрій",
+                "peripheral": "Периферійний пристрій",
+                "feature phone": "Телефон",
                 "car browser": "Автомобіль",
                 "smart display": "Розумний дисплей",
-                "camera": "Камера",
                 "portable media player": "Медіаплеєр",
-                "phablet": "Фаблет",
-                "smart speaker": "Розумна колонка",
-                "wearable": "Носимий пристрій",
-                "peripheral": "Периферійний пристрій"
+                "smart speaker": "Розумна колонка"
             }
         }
     }

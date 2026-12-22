@@ -7,14 +7,19 @@
             }
         },
         "forum": {
+            "composer": {
+                "hide_like_tooltip": "",
+                "hide_login_tooltip": "",
+                "hide_reply_tooltip": ""
+            },
+            "post": {
+                "like_required_text": "",
+                "login_required_text": "",
+                "reply_required_text": ""
+            },
             "must_be_logged_in": "คุณต้อง login เพื่อดูเนื้อหานี้",
             "must_liked": "คุณต้อง like เนื้อหานี้ก่อนจึงจะดูได้",
-            "must_replied": "คุณต้องตอบกลับเนื้อหานี้ก่อนจึงจะดูได้",
-            "composer": {
-                "hide_login_tooltip": "",
-                "hide_like_tooltip": "",
-                "hide_reply_tooltip": ""
-            }
+            "must_replied": "คุณต้องตอบกลับเนื้อหานี้ก่อนจึงจะดูได้"
         }
     }
 }

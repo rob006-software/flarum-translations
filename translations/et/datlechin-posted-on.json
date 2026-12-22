@@ -3,9 +3,10 @@
         "admin": {
             "settings": {
                 "display_mode_label": "Mida näidata postituse kõrval",
-                "display_mode_help": "Postitusepõhised üksikasjad. Täielik info on alati näha hiirekursoriga info kohale minnes.",
+                "display_mode_text": "",
                 "display_mode_os_only": "Ainult OS (nt. Windows 11)",
                 "display_mode_os_browser": "OS ja brauser (nt. Windows 11 · Chrome 121)",
+                "display_mode_help": "Postitusepõhised üksikasjad. Täielik info on alati näha hiirekursoriga info kohale minnes.",
                 "skip_guests_label": "Ära säilita külaliste jaoks",
                 "skip_guests_help": "Kui see on sisse lülitatud, siis külaliste kontode kohta ei näidata platformi infot."
             }
@@ -26,17 +27,22 @@
                 "desktop": "Arvuti",
                 "smartphone": "Telefon",
                 "tablet": "Tahvel",
-                "feature phone": "Telefon",
+                "feature_phone": "",
                 "console": "Konsool",
                 "tv": "TV",
+                "car_browser": "",
+                "smart_display": "",
+                "camera": "Kaamera",
+                "portable_media_player": "",
+                "phablet": "Suur nutitelefon",
+                "smart_speaker": "",
+                "wearable": "Kantav tehnika",
+                "peripheral": "Lisaseade",
+                "feature phone": "Telefon",
                 "car browser": "Auto",
                 "smart display": "Nutiekraan",
-                "camera": "Kaamera",
                 "portable media player": "Meediapleier",
-                "phablet": "Suur nutitelefon",
-                "smart speaker": "Nutikõlar",
-                "wearable": "Kantav tehnika",
-                "peripheral": "Lisaseade"
+                "smart speaker": "Nutikõlar"
             }
         }
     }

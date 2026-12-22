@@ -119,7 +119,17 @@
                     "move_discussions_to_tags_help": "This will move all discussions started by this user to the tag(s) you specified. Clear the tag selection to leave discussions in their original tag(s). Discussions that are deleted are not moved."
                 },
                 "stopforumspam": {
-                    "introduction": "Checks new user registrations against the <a>StopForumSpam</a> database. If either the <code>confidence</code> or <code>frequency</code> thresholds are reached, the user is prevented from completing their registration on your forum.\n\nSSO register via <code>fof/oauth</code> and <code>fof/passport</code> is also supported. Other SSO providers should work, but are untested.\n",
+                    "introduction": "Choose how to check new registrations against <a>StopForumSpam</a>. Disabling the integration turns off both checks and reports.\n\nSSO register via <code>fof/oauth</code> and <code>fof/passport</code> is also supported. Other SSO providers should work, but are untested.\n",
+                    "mode_label": "Mode",
+                    "mode_online": "Online API",
+                    "mode_offline": "Offline blocklists",
+                    "mode_disabled": "Disabled",
+                    "offline_help": "The forum downloads four blocklists daily. A match on any enabled field blocks registration. No user data is sent to StopForumSpam, even if an API key is saved.",
+                    "lists_missing": "No blocklists are available yet. After you save offline mode, Flarum's scheduler downloads them automatically. Checks start after the first successful download.",
+                    "lists_updated": "Blocklists last updated {when}.",
+                    "lists_stale": " The lists are over two days old. Check the Flarum scheduler and logs.",
+                    "lists_refresh": "Refresh status",
+                    "domain_label": "Email Domain Spam Check",
                     "username_label": "Username Spam Check",
                     "ip_label": "IP Address Spam Check",
                     "email_label": "Email Spam Check",

@@ -15,6 +15,8 @@
                     "help-mediaembed": "Product cards always use your configured tag, so the \"keep existing tags\" setting only applies to plain links.",
                     "remove-tag-if-unhandled": "Remove Amazon Affiliate Tags on Amazon links that aren't covered",
                     "remove-tag-if-unhandled-help": "By default links that aren't covered are left as-it, including their tag if any.",
+                    "disable-locale-redirect": "Prevent Amazon from redirecting visitors to their local marketplace",
+                    "disable-locale-redirect-help": "Appends <code>creatorsDisableRedirect=true</code> to links and product cards for the marketplaces below, so that e.g. a link to amazon.com stays on amazon.com instead of redirecting visitors from Germany to amazon.de.",
                     "tag": "{name} (amazon.{domain})",
                     "tag-placeholder": "Leave empty to not cover those links"
                 }

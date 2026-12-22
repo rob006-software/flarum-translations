@@ -2,21 +2,20 @@
     "datlechin-more-discussions": {
         "admin": {
             "settings": {
-                "block_name_label": "Block name",
-                "block_name_help": "The name of the block (default <code>Latest Discussions</code>)",
-                "discussion_limit_label": "Discussion limit",
-                "discussion_limit_help": "The number of discussions to display (default <code>5</code>)",
-                "discussion_related_label": "Related results",
-                "discussion_related_help": "Search for related results by discussion title. <b>Warning:</b> this can impact a lot your site performance, specially if it's a big site. To solve it use this option in combination with <b>clarkwinkelmann/flarum-ext-scout</b> extension.",
-                "filter_by_label": "Filter by",
-                "filter_by_help": "Filter discussions (default: <code>latest</code>)",
+                "block_name_label": "Heading",
+                "block_name_help": "Leave empty to use \"Latest Discussions\".",
+                "discussion_limit_label": "Number of discussions",
+                "discussion_related_label": "Related discussions",
+                "discussion_related_help": "Only show discussions that match this discussion's title in a search. This can be slow on large forums.",
+                "filter_by_label": "Sort by",
+                "filter_by_help": "Trending and Most votes require FoF Gamification.",
                 "filter_dropdown": {
                     "latest": "Latest",
                     "top": "Top",
                     "newest": "Newest",
                     "oldest": "Oldest",
-                    "hot": "Trending (required fof/gamification)",
-                    "votes": "Upvotes (required fof/gamification)"
+                    "hot": "Trending",
+                    "votes": "Most votes"
                 }
             }
         },

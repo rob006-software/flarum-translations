@@ -7,14 +7,19 @@
             }
         },
         "forum": {
+            "composer": {
+                "hide_like_tooltip": "Piilota kunnes tykätty",
+                "hide_login_tooltip": "Piilota vierailta",
+                "hide_reply_tooltip": "Piilota kunnes vastattu"
+            },
+            "post": {
+                "like_required_text": "",
+                "login_required_text": "",
+                "reply_required_text": ""
+            },
             "must_be_logged_in": "Sinun täytyy olla kirjautuneena nähdäksesi tämän sisällön",
             "must_liked": "Sinun täytyy tykästä tästä viestistä nähdäksesi sisältö",
-            "must_replied": "Sinun täytyy vastata tähän viestiin nähdäksesi sisältö",
-            "composer": {
-                "hide_login_tooltip": "Piilota vierailta",
-                "hide_like_tooltip": "Piilota kunnes tykätty",
-                "hide_reply_tooltip": "Piilota kunnes vastattu"
-            }
+            "must_replied": "Sinun täytyy vastata tähän viestiin nähdäksesi sisältö"
         }
     }
 }

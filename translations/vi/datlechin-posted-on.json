@@ -3,9 +3,10 @@
         "admin": {
             "settings": {
                 "display_mode_label": "Hiển thị gì bên cạnh một bài viết",
-                "display_mode_help": "Mức chi tiết cho từng bài viết. Thông tin đầy đủ luôn có trong phần chú thích khi di chuột.",
+                "display_mode_text": "",
                 "display_mode_os_only": "Chỉ hệ điều hành (ví dụ Windows 11)",
                 "display_mode_os_browser": "Hệ điều hành và trình duyệt (ví dụ Windows 11 · Chrome 121)",
+                "display_mode_help": "Mức chi tiết cho từng bài viết. Thông tin đầy đủ luôn có trong phần chú thích khi di chuột.",
                 "skip_guests_label": "Không thu thập với khách",
                 "skip_guests_help": "Khi bật, những bài viết do tài khoản khách đăng sẽ không có dữ liệu nền tảng nào."
             }
@@ -26,17 +27,22 @@
                 "desktop": "Máy tính",
                 "smartphone": "Điện thoại",
                 "tablet": "Máy tính bảng",
-                "feature phone": "Điện thoại",
+                "feature_phone": "",
                 "console": "Máy chơi game",
                 "tv": "TV",
+                "car_browser": "",
+                "smart_display": "",
+                "camera": "Máy ảnh",
+                "portable_media_player": "",
+                "phablet": "Phablet",
+                "smart_speaker": "",
+                "wearable": "Thiết bị đeo",
+                "peripheral": "Thiết bị ngoại vi",
+                "feature phone": "Điện thoại",
                 "car browser": "Ô tô",
                 "smart display": "Màn hình thông minh",
-                "camera": "Máy ảnh",
                 "portable media player": "Máy nghe nhạc",
-                "phablet": "Phablet",
-                "smart speaker": "Loa thông minh",
-                "wearable": "Thiết bị đeo",
-                "peripheral": "Thiết bị ngoại vi"
+                "smart speaker": "Loa thông minh"
             }
         }
     }

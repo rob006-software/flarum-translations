@@ -3,9 +3,10 @@
         "admin": {
             "settings": {
                 "display_mode_label": "Ce qui doit s'afficher à côté d'un message",
-                "display_mode_help": "Détails par publication. Le détail complet est toujours disponible dans l'info-bulle.",
+                "display_mode_text": "",
                 "display_mode_os_only": "Système d'exploitation uniquement (p. ex. Windows 11)",
                 "display_mode_os_browser": "Système d'exploitation et navigateur (p. ex. Windows 11 · Chrome 121)",
+                "display_mode_help": "Détails par publication. Le détail complet est toujours disponible dans l'info-bulle.",
                 "skip_guests_label": "Ne pas collecter pour les invités",
                 "skip_guests_help": "Lorsque cette option est activée, les messages rédigées par des comptes invités ne contiennent aucune métadonnée de la plateforme."
             }
@@ -26,17 +27,22 @@
                 "desktop": "Ordinateur de bureau",
                 "smartphone": "Téléphone",
                 "tablet": "Tablette",
-                "feature phone": "Téléphone",
+                "feature_phone": "",
                 "console": "Console",
                 "tv": "TV",
+                "car_browser": "",
+                "smart_display": "",
+                "camera": "Caméra",
+                "portable_media_player": "",
+                "phablet": "Phablette",
+                "smart_speaker": "",
+                "wearable": "Portable",
+                "peripheral": "Périphérique",
+                "feature phone": "Téléphone",
                 "car browser": "Voiture",
                 "smart display": "Écran connecté",
-                "camera": "Caméra",
                 "portable media player": "Lecteur multimédia",
-                "phablet": "Phablette",
-                "smart speaker": "Enceinte connectée",
-                "wearable": "Portable",
-                "peripheral": "Périphérique"
+                "smart speaker": "Enceinte connectée"
             }
         }
     }

@@ -1,12 +1,14 @@
 {
     "datlechin-discussion-overview": {
         "forum": {
-            "created": "Created",
-            "last_reply": "Last reply",
-            "replies": "Replies",
-            "views": "Views",
-            "users": "Users",
-            "likes": "Likes"
+            "overview": {
+                "created_label": "Created",
+                "last_reply_label": "Last reply",
+                "likes_label": "{count, plural, one {Like} other {Likes}}",
+                "participants_text": "{count, plural, one {# user} other {# users}}",
+                "replies_label": "{count, plural, one {Reply} other {Replies}}",
+                "views_label": "{count, plural, one {View} other {Views}}"
+            }
         }
     }
 }

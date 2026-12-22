@@ -5,7 +5,6 @@
                 "block_name_label": "Blokeeri nimi",
                 "block_name_help": "Bloki nimi (vaikimisi <code>Viimased vestlused</code>)",
                 "discussion_limit_label": "Vestluse limiit",
-                "discussion_limit_help": "Näidatavate vestluste arv (vaikimisi <code>5</code>)",
                 "discussion_related_label": "Seotud tulemused",
                 "discussion_related_help": "Otsi seotud tulemusi vestluse pealkirjade järgi. <b>Hoiatus:</b> see võib mõjutada sinu saidi kiirust, eriti, kui sul on suur foorum. Selle lahendamiseks võid kasutada seda valikut koos lisaprogrammiga <b>clarkwinkelmann/flarum-ext-scout</b>.",
                 "filter_by_label": "Filtreeri",
@@ -17,7 +16,8 @@
                     "oldest": "Vanimad",
                     "hot": "Trendikas (nõutud lisaprogramm fof/gamification)",
                     "votes": "Ülespoole hääletamised (nõutud lisaprogramm fof/gamification)"
-                }
+                },
+                "discussion_limit_help": "Näidatavate vestluste arv (vaikimisi <code>5</code>)"
             }
         },
         "forum": {

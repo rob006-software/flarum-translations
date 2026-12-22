@@ -3,9 +3,10 @@
         "admin": {
             "settings": {
                 "display_mode_label": "Was neben einem Beitrag angezeigt werden soll",
-                "display_mode_help": "Details pro Beitrag. Die vollständige Aufschlüsselung ist jederzeit im Tooltip einsehbar.",
+                "display_mode_text": "",
                 "display_mode_os_only": "Nur Betriebssystem (z. B. Windows 11)",
                 "display_mode_os_browser": "Betriebssystem und Browser (z. B. Windows 11 · Chrome 147)",
+                "display_mode_help": "Details pro Beitrag. Die vollständige Aufschlüsselung ist jederzeit im Tooltip einsehbar.",
                 "skip_guests_label": "Nicht für Gäste erfassen",
                 "skip_guests_help": "Wenn aktiviert, erhalten Beiträge, die von Gastkonten verfasst wurden, keine Plattform-Metadaten."
             }
@@ -26,17 +27,22 @@
                 "desktop": "Desktop",
                 "smartphone": "Handy",
                 "tablet": "Tablet",
-                "feature phone": "Telefon",
+                "feature_phone": "",
                 "console": "Konsole",
                 "tv": "Fernseher",
+                "car_browser": "",
+                "smart_display": "",
+                "camera": "Kamera",
+                "portable_media_player": "",
+                "phablet": "Phablet",
+                "smart_speaker": "",
+                "wearable": "Wearable",
+                "peripheral": "Peripheral",
+                "feature phone": "Telefon",
                 "car browser": "Auto",
                 "smart display": "Smart-Display",
-                "camera": "Kamera",
                 "portable media player": "Mediaplayer",
-                "phablet": "Phablet",
-                "smart speaker": "Smart-Lautsprecher",
-                "wearable": "Wearable",
-                "peripheral": "Peripheral"
+                "smart speaker": "Smart-Lautsprecher"
             }
         }
     }

@@ -3,9 +3,10 @@
         "admin": {
             "settings": {
                 "display_mode_label": "Что показывать рядом с сообщением",
-                "display_mode_help": "Детализация на уровне каждого сообщения. Полная информация всегда доступна в подсказке.",
+                "display_mode_text": "",
                 "display_mode_os_only": "Только ОС. Например, Windows 11",
                 "display_mode_os_browser": "ОС и браузер. Например, Windows 11 · Chrome 121",
+                "display_mode_help": "Детализация на уровне каждого сообщения. Полная информация всегда доступна в подсказке.",
                 "skip_guests_label": "Не собирать данные для гостей",
                 "skip_guests_help": "Если включено, для сообщений от гостей не сохраняются данные о платформе."
             }
@@ -26,17 +27,22 @@
                 "desktop": "Десктоп",
                 "smartphone": "Смартфон",
                 "tablet": "Планшет",
-                "feature phone": "Кнопочный телефон",
+                "feature_phone": "",
                 "console": "Игровая консоль",
                 "tv": "Телевизор",
+                "car_browser": "",
+                "smart_display": "",
+                "camera": "Камера",
+                "portable_media_player": "",
+                "phablet": "Фаблет",
+                "smart_speaker": "",
+                "wearable": "Носимое устройство",
+                "peripheral": "Периферийное устройство",
+                "feature phone": "Кнопочный телефон",
                 "car browser": "Автомобиль",
                 "smart display": "Умный дисплей",
-                "camera": "Камера",
                 "portable media player": "Медиаплеер",
-                "phablet": "Фаблет",
-                "smart speaker": "Умная колонка",
-                "wearable": "Носимое устройство",
-                "peripheral": "Периферийное устройство"
+                "smart speaker": "Умная колонка"
             }
         }
     }

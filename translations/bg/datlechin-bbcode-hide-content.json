@@ -7,14 +7,19 @@
             }
         },
         "forum": {
+            "composer": {
+                "hide_like_tooltip": "",
+                "hide_login_tooltip": "",
+                "hide_reply_tooltip": ""
+            },
+            "post": {
+                "like_required_text": "",
+                "login_required_text": "",
+                "reply_required_text": ""
+            },
             "must_be_logged_in": "Трябва да сте влезли, за да видите това съдържание",
             "must_liked": "Трябва да харесате това съдържание, за да го видите",
-            "must_replied": "Трябва да отговорите на това съдържание, за да го видите",
-            "composer": {
-                "hide_login_tooltip": "",
-                "hide_like_tooltip": "",
-                "hide_reply_tooltip": ""
-            }
+            "must_replied": "Трябва да отговорите на това съдържание, за да го видите"
         }
     }
 }

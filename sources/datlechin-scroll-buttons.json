@@ -1,10 +1,18 @@
 {
-    "datlechin-flarum-scroll-buttons": {
+    "datlechin-scroll-buttons": {
         "admin": {
-            "scroll_to_top_label": "Scroll to top",
-            "scroll_to_top_help": "Show a button to scroll to the top of the page",
-            "scroll_to_bottom_label": "Scroll to bottom",
-            "scroll_to_bottom_help": "Show a button to scroll to the bottom of the page"
+            "settings": {
+                "scroll_to_top_label": "Scroll to top button",
+                "scroll_to_top_help": "Shows a button that goes to the top of the page, or to the first post in a discussion.",
+                "scroll_to_bottom_label": "Scroll to bottom button",
+                "scroll_to_bottom_help": "Shows a button that goes to the bottom of the page, or to the last post in a discussion."
+            }
+        },
+        "forum": {
+            "scroll_buttons": {
+                "scroll_to_top_button": "Scroll to top",
+                "scroll_to_bottom_button": "Scroll to bottom"
+            }
         }
     }
 }

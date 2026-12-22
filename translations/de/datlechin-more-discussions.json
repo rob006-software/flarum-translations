@@ -5,7 +5,6 @@
                 "block_name_label": "Abschnittsname",
                 "block_name_help": "Name des Abschnitts (Standard <code>Neueste Diskussionen</code>)",
                 "discussion_limit_label": "Diskussionsanzahl",
-                "discussion_limit_help": "Die Anzahl der anzuzeigenden Diskussionen (Standard <code>5</code>)",
                 "discussion_related_label": "Verwandte Ergebnisse",
                 "discussion_related_help": "Suche nach verwandten Ergebnissen anhand des Diskussionstitels. <b>Achtung:</b> Dies kann die Leistung deiner Website erheblich beeinträchtigen, insbesondere wenn es sich um eine großes Forum handelt. Um dieses Problem zu beheben, verwende diese Option in Kombination mit der Erweiterung <b>clarkwinkelmann/flarum-ext-scout</b>.",
                 "filter_by_label": "Filtern nach",
@@ -17,7 +16,8 @@
                     "oldest": "Älteste",
                     "hot": "Im Aufwärtstrend (erfordert fof/Gamification)",
                     "votes": "Upvotes erhalten (erfordert fof/gamification)"
-                }
+                },
+                "discussion_limit_help": "Die Anzahl der anzuzeigenden Diskussionen (Standard <code>5</code>)"
             }
         },
         "forum": {

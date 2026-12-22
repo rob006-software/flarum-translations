@@ -3,9 +3,10 @@
         "admin": {
             "settings": {
                 "display_mode_label": "Mi jelenjen meg egy bejegyzés mellett",
-                "display_mode_help": "Bejegyzésenkénti részletek. A teljes bontás mindig elérhető a buboréksúgóban.",
+                "display_mode_text": "",
                 "display_mode_os_only": "Csak az operációs rendszer (például Windows 11)",
                 "display_mode_os_browser": "Operációs rendszer és böngésző (például Windows 11 · Chrome 121)",
+                "display_mode_help": "Bejegyzésenkénti részletek. A teljes bontás mindig elérhető a buboréksúgóban.",
                 "skip_guests_label": "Ne készítsen adatokat a vendégekről",
                 "skip_guests_help": "Bekapcsolt állapotban a vendégfiókok által írt bejegyzések nem kapnak platform-metaadatokat."
             }
@@ -26,17 +27,22 @@
                 "desktop": "Asztali számítógép",
                 "smartphone": "Telefon",
                 "tablet": "Táblagép",
-                "feature phone": "Telefon",
+                "feature_phone": "",
                 "console": "Konzol",
                 "tv": "TV",
+                "car_browser": "",
+                "smart_display": "",
+                "camera": "Fényképezőgép",
+                "portable_media_player": "",
+                "phablet": "Phablet",
+                "smart_speaker": "",
+                "wearable": "Viselhető eszköz",
+                "peripheral": "Periféria",
+                "feature phone": "Telefon",
                 "car browser": "Autó",
                 "smart display": "Intelligens kijelző",
-                "camera": "Fényképezőgép",
                 "portable media player": "Médialejátszó",
-                "phablet": "Phablet",
-                "smart speaker": "Intelligens hangszóró",
-                "wearable": "Viselhető eszköz",
-                "peripheral": "Periféria"
+                "smart speaker": "Intelligens hangszóró"
             }
         }
     }

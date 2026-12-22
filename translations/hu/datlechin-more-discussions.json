@@ -5,7 +5,6 @@
                 "block_name_label": "Blokk neve",
                 "block_name_help": "A blokk neve (alapértelmezett: <code>Legfrissebb témák</code>)",
                 "discussion_limit_label": "Témakorlát",
-                "discussion_limit_help": "A megjelenítendő témák száma (alapértelmezett: <code>5</code>)",
                 "discussion_related_label": "Kapcsolódó találatok",
                 "discussion_related_help": "Kapcsolódó találatok keresése a témacím alapján. <b>Figyelmeztetés:</b> ez hatással lehet a webhely teljesítményére, különösen akkor, ha az nagy méretű. Ennek elkerülése érdekében, ezt a beállítást a <b>clarkwinkelmann/flarum-ext-scout</b> bővítménnyel együtt használja.",
                 "filter_by_label": "Szűrés",
@@ -17,7 +16,8 @@
                     "oldest": "Legrégebbi",
                     "hot": "Felkapott (fof/gamification szükséges)",
                     "votes": "Felszavazások (fof/gamification szükséges)"
-                }
+                },
+                "discussion_limit_help": "A megjelenítendő témák száma (alapértelmezett: <code>5</code>)"
             }
         },
         "forum": {

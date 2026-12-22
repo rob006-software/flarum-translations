@@ -7,13 +7,15 @@
             }
         },
         "forum": {
-            "must_be_logged_in": "",
-            "must_liked": "",
-            "must_replied": "",
             "composer": {
-                "hide_login_tooltip": "",
                 "hide_like_tooltip": "",
+                "hide_login_tooltip": "",
                 "hide_reply_tooltip": ""
+            },
+            "post": {
+                "like_required_text": "",
+                "login_required_text": "",
+                "reply_required_text": ""
             }
         }
     }

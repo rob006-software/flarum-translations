@@ -7,14 +7,19 @@
             }
         },
         "forum": {
+            "composer": {
+                "hide_like_tooltip": "",
+                "hide_login_tooltip": "",
+                "hide_reply_tooltip": ""
+            },
+            "post": {
+                "like_required_text": "",
+                "login_required_text": "",
+                "reply_required_text": ""
+            },
             "must_be_logged_in": "Bu içeriği görebilmek için giriş yapmalısınız",
             "must_liked": "Bu içeriği görebilmek için beğenmiş olmalısınız",
-            "must_replied": "Bu içeriği görebilmek için yanıtlamış olmalısınız",
-            "composer": {
-                "hide_login_tooltip": "",
-                "hide_like_tooltip": "",
-                "hide_reply_tooltip": ""
-            }
+            "must_replied": "Bu içeriği görebilmek için yanıtlamış olmalısınız"
         }
     }
 }

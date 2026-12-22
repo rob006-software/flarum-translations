@@ -7,14 +7,19 @@
             }
         },
         "forum": {
+            "composer": {
+                "hide_like_tooltip": "Ẩn cho tới khi được thích",
+                "hide_login_tooltip": "Ẩn với khách",
+                "hide_reply_tooltip": "Ẩn cho tới khi có trả lời"
+            },
+            "post": {
+                "like_required_text": "",
+                "login_required_text": "",
+                "reply_required_text": ""
+            },
             "must_be_logged_in": "Bạn cần phải đăng nhập để xem nội dung này",
             "must_liked": "Bạn phải thích nội dung này để xem",
-            "must_replied": "Bạn phải trả lời nội dung này để xem",
-            "composer": {
-                "hide_login_tooltip": "Ẩn với khách",
-                "hide_like_tooltip": "Ẩn cho tới khi được thích",
-                "hide_reply_tooltip": "Ẩn cho tới khi có trả lời"
-            }
+            "must_replied": "Bạn phải trả lời nội dung này để xem"
         }
     }
 }

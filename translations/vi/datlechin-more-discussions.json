@@ -5,7 +5,6 @@
                 "block_name_label": "Tên khối",
                 "block_name_help": "Tên khối (mặc định <code>Cuộc thảo luận mới nhất</code>)",
                 "discussion_limit_label": "Giới hạn cuộc thảo luận",
-                "discussion_limit_help": "Số lượng cuộc thảo luận hiển thị (mặc định <code>5</code>)",
                 "discussion_related_label": "Kết quả liên quan",
                 "discussion_related_help": "Tìm kiếm kết quả liên quan theo tiêu đề thảo luận. <b>Cảnh báo:</b> tính năng này có thể ảnh hưởng nhiều đến hiệu suất trang web của bạn, đặc biệt với trang web lớn. Để khắc phục, hãy dùng tùy chọn này kết hợp với tiện ích mở rộng <b>clarkwinkelmann/flarum-ext-scout</b>.",
                 "filter_by_label": "Lọc theo",
@@ -17,7 +16,8 @@
                     "oldest": "Cũ nhất",
                     "hot": "Xu hướng (yêu cầu fof/gamification)",
                     "votes": "Lượt bình chọn (yêu cầu fof/gamification)"
-                }
+                },
+                "discussion_limit_help": "Số lượng cuộc thảo luận hiển thị (mặc định <code>5</code>)"
             }
         },
         "forum": {

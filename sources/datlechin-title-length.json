@@ -2,13 +2,16 @@
     "datlechin-title-length": {
         "admin": {
             "settings": {
-                "limit_label": "Enable limit title length",
-                "limit_help": "Enable to use custom title length limit. If disabled, the Flarum's default title length limit will be used.",
+                "limit_label": "Use custom title lengths",
+                "limit_help": "If disabled, Flarum's default of 3 to 80 characters is used.",
                 "min_label": "Minimum length",
-                "min_help": "The minimum length of the title, the minimum value is 1.",
+                "min_help": "From 1 to 1000 characters.",
                 "max_label": "Maximum length",
-                "max_help": "The maximum length of the title, the maximum value is 1000."
+                "max_help": "From 1 to 1000 characters, and not less than the minimum length."
             }
+        },
+        "forum": {
+            "title_length_message": "The title must be between {min} and {max} characters."
         }
     }
 }
