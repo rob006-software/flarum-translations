@@ -51,7 +51,7 @@ return [
 		'__builtInLanguages' => ['tr'],
 	],
 	'cengizkemec-google-news' => [
-		'tag' => 'https://raw.githubusercontent.com/cengizkemec/flarum-google-news/v1.0.1/locale/en.yml',
+		'tag' => 'https://raw.githubusercontent.com/cengizkemec/flarum-google-news/v1.1.0/locale/en.yml',
 		'__builtInLanguages' => ['tr'],
 	],
 	'cengizkemec-passkeys' => [
