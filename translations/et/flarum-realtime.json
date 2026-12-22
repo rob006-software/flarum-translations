@@ -8,13 +8,13 @@
             },
             "push": {
                 "discussion-list-new-activity": "{count, plural, one {Näitab # uuendatud vestlust} other {Näitab # uuendatud vestlust}}",
-                "discussion-list-new-activity-with-auto-release": ""
+                "discussion-list-new-activity-with-auto-release": "{count, plural, one {# vestlusel on} other {# vestlusel on}} uuendatud tegevus ja need avaldatakse {releaseTimeout} sekundi pärast. Klõpsa, et kohe näidata."
             },
             "typing-indicator": {
                 "anonymous-user": "[Peidetud]",
                 "hidden-user": "{username} (peidetud)",
                 "people-are-typing": "{number, plural, one {# inimene kirjutab} other {# inimest kirjutavad}}",
-                "users-are-typing": "",
+                "users-are-typing": "{count, plural, one {{users} kirjutab} other {{users}{others, plural, =1 { ja # muu} =0 {} other { ja # muud}} kirjutavad}}",
                 "no-activity": "Keegi ei kirjuta"
             },
             "index-typing": {
@@ -25,7 +25,7 @@
                 "settings": {
                     "heading": "Reaalajas",
                     "typing-indicator-type": {
-                        "help": "",
+                        "help": "Kui see on sisse lülitatud, näitab kirjutamisindikaator kasutajaid, kes parajasti kirjutavad. Keela see, et näidata ainult kirjutavate kasutajate arvu.",
                         "label": "Näita, kes kirjutab"
                     }
                 }
@@ -52,17 +52,17 @@
             },
             "settings": {
                 "release-discussion-updates": "Vestluste nimekirja uuendused",
-                "release-discussion-updates-help": "",
-                "release-discussion-updates-interval": "",
+                "release-discussion-updates-help": "Kui see on sisse lülitatud, lisatakse uued vestlused määratud intervalli järel automaatselt loendisse <code>DiscussionList</code>.",
+                "release-discussion-updates-interval": "Intervall uue vestluse tegevuse automaatseks edastamiseks",
                 "release-discussion-updates-interval-help": "Sekundites. 0 tähendab, et automaatset uuendamist ei toimu.",
                 "notification-toast-dismiss-after": "Teavituse näitamise pikkus",
                 "notification-toast-dismiss-after-help": "Kui kauaks (sekundites) jääb reaalaja teavitus ekraanile enne, kui see automaatselt suletakse. Sisesta 0, et teavitused välja lülitada.",
                 "typing-indicator": "Trükkimise indikaator",
-                "typing-indicator-help": "",
+                "typing-indicator-help": "Kui see on lubatud, näevad kasutajad õiguste olemasolul, kui palju teisi kasutajaid vestluses parajasti kirjutab. Kui see on keelatud, eemaldatakse kirjutamistegevus nii liidesest kui ka WebSocketi andmepaketist.",
                 "index-typing-indicator": "Vestluste nimekiri trükkimise täpid",
                 "index-typing-indicator-help": "Kui see on sisse lülitatud, siis näidatakse vestluste nimekirjas tagasihoidlikku ikooni iga avalikult nähtava vestluse juures, kuhu keegi parasjagu kirjutab. Nimesid ei näidata.",
                 "index-typing-indicator-restricted": "Kirjutamise täpid vestluste nimekirjas piiratud ligipääsuga siltides",
-                "index-typing-indicator-restricted-help": ""
+                "index-typing-indicator-restricted-help": "Näita kirjutamistäppe ka piiratud siltidega aruteludes kasutajatele, kes neid silte näevad. Nõuab laiendust Tags. Vaikimisi väljas."
             }
         }
     }
