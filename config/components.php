@@ -68,7 +68,7 @@ return [
 		'__builtInLanguages' => ['tr'],
 	],
 	'cengizkemec-social' => [
-		'tag' => 'https://raw.githubusercontent.com/cengizkemec/flarum-social/v1.1.19/locale/en.yml',
+		'tag' => 'https://raw.githubusercontent.com/cengizkemec/flarum-social/v1.2.1/locale/en.yml',
 		'__builtInLanguages' => ['tr'],
 	],
 	'cengizkemec-support-tickets' => [
