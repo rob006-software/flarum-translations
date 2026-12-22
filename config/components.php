@@ -1576,6 +1576,10 @@ return [
 		'tag' => 'https://raw.githubusercontent.com/shebaoting/flarum-repost/v0.4.0/locale/en.yml',
 		'__builtInLanguages' => ['zh_Hans'],
 	],
+	'smartteachcn-style-manager' => [
+		'tag' => 'https://raw.githubusercontent.com/SmartTeachCN/flarum-style-manager/v0.1.0/locale/en.yml',
+		'__builtInLanguages' => ['zh_Hans'],
+	],
 	'songnguxyz-oauth-mediawiki' => [
 		'tag' => 'https://raw.githubusercontent.com/songnguxyz/flarum-ext-oauth-mediawiki/v1.3/locale/en.yml',
 		'__builtInLanguages' => ['vi'],
