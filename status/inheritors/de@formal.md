@@ -2,7 +2,7 @@
 
 Translations for German (formal) (`de@formal`) are inherited from German informal variant, but they can be adjusted
 independently after inheritance. This page lists all strings which have the same source string on both
-sides, but do not match between them: **360** are translated differently and **3** are
+sides, but do not match between them: **344** are translated differently and **3** are
 translated only in `de@formal`. Altogether they cover **57** components.
 
 <!-- {% raw %} -->
@@ -13,7 +13,7 @@ translated only in `de@formal`. Altogether they cover **57** components.
 | Component | Different translations | Missing translations |
 | --- | --- | --- |
 | `acpl-my-tags` | [2](#acpl-my-tags) | 0 |
-| `core` | [97](#core) | 0 |
+| `core` | [98](#core) | 0 |
 | `datitisev-backup` | [18](#datitisev-backup) | 0 |
 | `datlechin-bbcode-hide-content` | [3](#datlechin-bbcode-hide-content) | 0 |
 | `datlechin-link-preview` | [1](#datlechin-link-preview) | 0 |
@@ -23,13 +23,13 @@ translated only in `de@formal`. Altogether they cover **57** components.
 | `ernestdefoe-social-groups` | 0 | [3](#ernestdefoe-social-groups-missing) |
 | `flarum-approval` | [2](#flarum-approval) | 0 |
 | `flarum-emoji` | [1](#flarum-emoji) | 0 |
-| `flarum-extension-manager` | [3](#flarum-extension-manager) | 0 |
+| `flarum-extension-manager` | [4](#flarum-extension-manager) | 0 |
 | `flarum-flags` | [5](#flarum-flags) | 0 |
 | `flarum-gdpr` | [14](#flarum-gdpr) | 0 |
 | `flarum-likes` | [4](#flarum-likes) | 0 |
 | `flarum-lock` | [1](#flarum-lock) | 0 |
-| `flarum-mentions` | [10](#flarum-mentions) | 0 |
-| `flarum-messages` | [2](#flarum-messages) | 0 |
+| `flarum-mentions` | [11](#flarum-mentions) | 0 |
+| `flarum-messages` | [3](#flarum-messages) | 0 |
 | `flarum-nicknames` | [2](#flarum-nicknames) | 0 |
 | `flarum-statistics` | [1](#flarum-statistics) | 0 |
 | `flarum-subscriptions` | [3](#flarum-subscriptions) | 0 |
@@ -55,13 +55,13 @@ translated only in `de@formal`. Altogether they cover **57** components.
 | `fof-prevent-necrobumping` | [5](#fof-prevent-necrobumping) | 0 |
 | `fof-profile-image-crop` | [2](#fof-profile-image-crop) | 0 |
 | `fof-reactions` | [4](#fof-reactions) | 0 |
-| `fof-seo` | [27](#fof-seo) | 0 |
+| `fof-seo` | [7](#fof-seo) | 0 |
 | `fof-signature` | [2](#fof-signature) | 0 |
-| `fof-sitemap` | [1](#fof-sitemap) | 0 |
 | `fof-socialprofile` | [2](#fof-socialprofile) | 0 |
 | `fof-upload` | [19](#fof-upload) | 0 |
 | `fof-username-request` | [20](#fof-username-request) | 0 |
 | `forumaker-magicbb` | [1](#forumaker-magicbb) | 0 |
+| `forumaker-yandex-smartcaptcha` | [1](#forumaker-yandex-smartcaptcha) | 0 |
 | `ianm-follow-users` | [6](#ianm-follow-users) | 0 |
 | `ralkage-hcaptcha` | [1](#ralkage-hcaptcha) | 0 |
 | `ramon-canela` | [10](#ramon-canela) | 0 |
@@ -198,11 +198,11 @@ Das Forum befindet sich nicht mehr im Wartungsmodus. Die Erweiterung „Bisect�
 > Enable if your forum is primarily in Chinese, Japanese, or Korean. The database's word-based search cannot match parts of CJK text, so this switches to a substring match that can. It is slower on very large forums, where configuring a CJK-aware fulltext parser at the database level (such as MySQL/MariaDB's ngram parser) is a faster alternative. A single CJK character is often a whole word, so you may also want to lower the minimum search length.
 
 ```diff
--Aktiviere diese Option, wenn dein Forum hauptsächlich auf Chinesisch, Japanisch oder Koreanisch verwendet wird. Die wortbasierte Suche der Datenbank kann keine Teilzeichenfolgen in CJK-Texten finden, daher wird hier auf eine Teilzeichenfolgen-Suche umgeschaltet, die dies ermöglicht. Bei sehr großen Foren ist dieser Vorgang langsamer; in diesem Fall ist die Konfiguration eines CJK-fähigen Volltext-Parsers auf Datenbankebene (wie beispielsweise der ngram-Parser von MySQL/MariaDB) eine schnellere Alternative.
+-Aktiviere diese Option, wenn dein Forum hauptsächlich auf Chinesisch, Japanisch oder Koreanisch verwendet wird. Die wortbasierte Suche der Datenbank kann keine Teilzeichenfolgen in CJK-Texten finden, daher wird hier auf eine Teilzeichenfolgen-Suche umgeschaltet, die dies ermöglicht. Bei sehr großen Foren ist dieser Vorgang langsamer; in diesem Fall ist die Konfiguration eines CJK-fähigen Volltext-Parsers auf Datenbankebene (wie beispielsweise der ngram-Parser von MySQL/MariaDB) eine schnellere Alternative. Ein einzelnes CJK-Zeichen entspricht oft einem ganzen Wort, daher empfiehlt es sich möglicherweise, die minimale Suchlänge zu verringern.
 +Aktivieren Sie diese Option, wenn Ihr Forum hauptsächlich auf Chinesisch, Japanisch oder Koreanisch verwendet wird. Die wortbasierte Suche der Datenbank kann keine Teilzeichenfolgen in CJK-Texten finden, daher wird hier auf eine Teilzeichenfolgen-Suche umgeschaltet, die dies ermöglicht. Bei sehr großen Foren ist dieser Vorgang langsamer; in diesem Fall ist die Konfiguration eines CJK-fähigen Volltext-Parsers auf Datenbankebene (wie beispielsweise der ngram-Parser von MySQL/MariaDB) eine schnellere Alternative.
 ```
 
-<del>Aktiviere</del><ins>Aktivieren Sie</ins> diese Option, wenn <del>dein</del><ins>Ihr</ins> Forum hauptsächlich auf Chinesisch, Japanisch oder Koreanisch verwendet wird. Die wortbasierte Suche der Datenbank kann keine Teilzeichenfolgen in CJK-Texten finden, daher wird hier auf eine Teilzeichenfolgen-Suche umgeschaltet, die dies ermöglicht. Bei sehr großen Foren ist dieser Vorgang langsamer; in diesem Fall ist die Konfiguration eines CJK-fähigen Volltext-Parsers auf Datenbankebene (wie beispielsweise der ngram-Parser von MySQL/MariaDB) eine schnellere Alternative.
+<del>Aktiviere</del><ins>Aktivieren Sie</ins> diese Option, wenn <del>dein</del><ins>Ihr</ins> Forum hauptsächlich auf Chinesisch, Japanisch oder Koreanisch verwendet wird. Die wortbasierte Suche der Datenbank kann keine Teilzeichenfolgen in CJK-Texten finden, daher wird hier auf eine Teilzeichenfolgen-Suche umgeschaltet, die dies ermöglicht. Bei sehr großen Foren ist dieser Vorgang langsamer; in diesem Fall ist die Konfiguration eines CJK-fähigen Volltext-Parsers auf Datenbankebene (wie beispielsweise der ngram-Parser von MySQL/MariaDB) eine schnellere Alternative.<del> Ein einzelnes CJK-Zeichen entspricht oft einem ganzen Wort, daher empfiehlt es sich möglicherweise, die minimale Suchlänge zu verringern.</del>
 
 #### [`core.admin.announcements.load_error`](https://weblate.rob006.net/translate/flarum2/core/de@formal/?q=context%3A%3D%22core.admin.announcements.load_error%22)
 
@@ -253,11 +253,11 @@ Die Ankündigungen konnten nicht geladen werden. Bitte <del>versuche</del><ins>v
 > Upload an image to be displayed as the forum's icon in browser tabs and bookmarks. A square image at least 48 pixels across stays sharp; an .ico file works too.
 
 ```diff
--Lade ein Bild hoch, welches als Favicon für das Forum verwendet wird.
+-Lade ein Bild hoch, das als Favicon-Symbol des Forums in Browser-Registerkarten und Lesezeichen angezeigt werden soll. Ein quadratisches Bild mit einer Breite von mindestens 48 Pixeln funktioniert am besten; eine .ico-Datei ebenfalls.
 +Laden Sie ein Bild hoch, welches als Favicon für das Forum verwendet wird.
 ```
 
-<del>Lade</del><ins>Laden Sie</ins> ein Bild hoch, welches als Favicon für das Forum verwendet wird.
+<del>Lade</del><ins>Laden Sie</ins> ein Bild hoch, <del>das</del><ins>welches</ins> als<del> Favicon-Symbol des Forums in Browser-Registerkarten und Lesezeichen angezeigt werden soll. Ein quadratisches Bild mit einer Breite von mindestens 48 Pixeln</del> <del>funktioniert</del><ins>Favicon</ins> <del>am</del><ins>für</ins> <del>besten;</del><ins>das</ins> <del>eine</del><ins>Forum</ins> <del>.ico-Datei</del><ins>verwendet</ins> <del>ebenfalls.</del><ins>wird.</ins>
 
 #### [`core.admin.appearance.logo_text`](https://weblate.rob006.net/translate/flarum2/core/de@formal/?q=context%3A%3D%22core.admin.appearance.logo_text%22)
 
@@ -458,6 +458,17 @@ Flarum sendet derzeit keine E-Mails. Bitte <del>überprüfe</del><ins>überprüf
 ```
 
 <del>Versende</del><ins>Versenden Sie</ins> eine E-Mail mit der gegebenen Konfiguration an <del>deine</del><ins>Ihre</ins> Adresse, {email}.
+
+#### [`core.admin.email_bounces.not_configured`](https://weblate.rob006.net/translate/flarum2/core/de@formal/?q=context%3A%3D%22core.admin.email_bounces.not_configured%22)
+
+> Bounce handling isn't fully set up, so no bounces will be received. &lt;a&gt;Check your email settings.&lt;/a&gt;
+
+```diff
+-Die Bearbeitung von Rückläufern ist noch nicht vollständig eingerichtet, daher werden keine Rückläufer empfangen. <a>Überprüfe deine E-Mail-Einstellungen</a>.
++Die Bearbeitung von Rückläufern ist noch nicht vollständig eingerichtet, daher werden keine Rückläufer empfangen. <a>Überprüfen Sie Ihre E-Mail-Einstellungen</a>.
+```
+
+Die Bearbeitung von Rückläufern ist noch nicht vollständig eingerichtet, daher werden keine Rückläufer empfangen. <del>&lt;a&gt;Überprüfe</del><ins>&lt;a&gt;Überprüfen</ins> <del>deine</del><ins>Sie Ihre</ins> E-Mail-Einstellungen&lt;/a&gt;.
 
 #### [`core.admin.extension.abandoned_with_replacement`](https://weblate.rob006.net/translate/flarum2/core/de@formal/?q=context%3A%3D%22core.admin.extension.abandoned_with_replacement%22)
 
@@ -1603,11 +1614,11 @@ Auf eine Diskussion <del>antworten </del>ohne Genehmigung<ins> antworten</ins>
 > Composer refuses anything less finished than this. The error it gives when the setting is too strict says the package "could not be found in any version", which sounds like the package is missing rather than like a setting is wrong.
 
 ```diff
--Die Art von Paketen, die installiert werden dürfen. Ändere dies nur, wenn du weißt, was du tust.
+-Composer akzeptiert nichts, was weniger fertiggestellt ist als dies. Die Fehlermeldung, die bei einer zu strengen Einstellung angezeigt wird, besagt, dass das Paket „in keiner Version gefunden werden konnte“ – was eher darauf hindeutet, dass das Paket fehlt, als dass eine Einstellung falsch ist.
 +Die Art von Paketen, die installiert werden dürfen. Ändern sie dies nur, wenn sie wissen, was sie tun.
 ```
 
-Die Art von Paketen, die installiert werden dürfen. <del>Ändere</del><ins>Ändern sie</ins> dies nur, wenn <del>du</del><ins>sie</ins> <del>weißt,</del><ins>wissen,</ins> was <del>du</del><ins>sie</ins> <del>tust.</del><ins>tun.</ins>
+<del>Composer akzeptiert nichts, was weniger fertiggestellt ist als dies. </del>Die<del> Fehlermeldung, die bei einer zu strengen Einstellung angezeigt wird, besagt, dass das</del> <del>Paket</del><ins>Art</ins> <del>„in</del><ins>von</ins> <del>keiner</del><ins>Paketen,</ins> <del>Version</del><ins>die</ins> <del>gefunden</del><ins>installiert</ins> werden<del> konnte“ – was eher darauf</del> <del>hindeutet,</del><ins>dürfen.</ins> <del>dass</del><ins>Ändern</ins> <del>das</del><ins>sie</ins> <del>Paket</del><ins>dies</ins> <del>fehlt,</del><ins>nur,</ins> <del>als</del><ins>wenn</ins> <del>dass</del><ins>sie</ins> <del>eine</del><ins>wissen,</ins> <del>Einstellung</del><ins>was</ins> <del>falsch</del><ins>sie</ins> <del>ist.</del><ins>tun.</ins>
 
 #### [`flarum-extension-manager.admin.composer.minimum_stability.options.dev`](https://weblate.rob006.net/translate/flarum2/flarum-extension-manager/de@formal/?q=context%3A%3D%22flarum-extension-manager.admin.composer.minimum_stability.options.dev%22)
 
@@ -1623,12 +1634,22 @@ Die Art von Paketen, die installiert werden dürfen. <del>Ändere</del><ins>Änd
 > Extensions that are not on Packagist — your own private repositories, or a paid marketplace — have to be listed here before Composer can find them.
 
 ```diff
--Füge zusätzliche Repositories hinzu, um Pakete daraus zu installieren. Das ist eine fortgeschrittene Funktion, füge keine Repositories hinzu, denen du nicht vertraust, da sie genutzt werden können, um schädlichen Code auf deinem Server auszuführen.
-+Fügen sie zusätzliche Repositories hinzu, um Pakete daraus zu installieren. Dies ist eine fortgeschrittene Funktion, fügen sie keine Repositories hinzu, denen sie nicht vertrauen, da sie genutzt werden können, um schädlichen Code auf ihrem Server auszuführen.
-
+-Erweiterungen, die nicht auf Packagist zu finden sind – also in deinen eigenen privaten Repositorys oder auf einem kostenpflichtigen Marktplatz –, müssen hier aufgeführt werden, damit Composer sie finden kann.
++Erweiterungen, die nicht auf Packagist zu finden sind – also in Ihren eigenen privaten Repositorys oder auf einem kostenpflichtigen Marktplatz –, müssen hier aufgeführt werden, damit Composer sie finden kann.
 ```
 
-<del>Füge</del><ins>Fügen sie</ins> zusätzliche Repositories hinzu, um Pakete daraus zu installieren. <del>Das</del><ins>Dies</ins> ist eine fortgeschrittene Funktion, <del>füge</del><ins>fügen sie</ins> keine Repositories hinzu, denen <del>du</del><ins>sie</ins> nicht <del>vertraust,</del><ins>vertrauen,</ins> da sie genutzt werden können, um schädlichen Code auf <del>deinem</del><ins>ihrem</ins> Server auszuführen.<br />
+Erweiterungen, die nicht auf Packagist zu finden sind – also in <del>deinen</del><ins>Ihren</ins> eigenen privaten Repositorys oder auf einem kostenpflichtigen Marktplatz –, müssen hier aufgeführt werden, damit Composer sie finden kann.
+
+#### [`flarum-extension-manager.admin.updater.core.nightly.title`](https://weblate.rob006.net/translate/flarum2/flarum-extension-manager/de@formal/?q=context%3A%3D%22flarum-extension-manager.admin.updater.core.nightly.title%22)
+
+> Nightly build.
+
+```diff
+-Nightly build.
++Nightly Build.
+```
+
+Nightly <del>build.</del><ins>Build.</ins>
 
 
 ### `flarum-flags`
@@ -1954,6 +1975,24 @@ Jemand hat eine <del>Diskussion von</del><ins>Ihrer</ins> <del>dir</del><ins>Dis
 
 ### `flarum-mentions`
 
+#### [`flarum-mentions.admin.settings.allow_username_format_text`](https://weblate.rob006.net/translate/flarum2/flarum-mentions/de@formal/?q=context%3A%3D%22flarum-mentions.admin.settings.allow_username_format_text%22)
+
+> The current format for user mentions is @"Display Name"#ID.
+> This setting allows using the old format of @Username, however it will still be converted to the new format upon saving.
+> Selecting a suggestion always inserts the current format.
+>
+
+```diff
+ Das aktuelle Format für Benutzernamen-Erwähnungen ist @"Anzeigename"#ID.
+-Diese Einstellung erlaubt die Verwendung des alten @Nutzername-Formats, es wird beim Speichern aber trotzdem in das neue Format konvertiert.
+-Wenn du einen Vorschlag auswählst, wird immer das aktuelle Format eingefügt.
++Diese Einstellung erlaubt die Verwendung des alten @Nutzername-Formats, wird beim Speichern aber trotzdem in das neue Format konvertiert.
++Wenn Sie einen Vorschlag auswählen, wird immer das aktuelle Format eingefügt.
+
+```
+
+Das aktuelle Format für Benutzernamen-Erwähnungen ist @"Anzeigename"#ID.<br />Diese Einstellung erlaubt die Verwendung des alten @Nutzername-Formats, <del>es </del>wird beim Speichern aber trotzdem in das neue Format konvertiert.<br />Wenn <del>du</del><ins>Sie</ins> einen Vorschlag <del>auswählst,</del><ins>auswählen,</ins> wird immer das aktuelle Format eingefügt.<br />
+
 #### [`flarum-mentions.email.group_mentioned.subject`](https://weblate.rob006.net/translate/flarum2/flarum-mentions/de@formal/?q=context%3A%3D%22flarum-mentions.email.group_mentioned.subject%22)
 
 > {mentioner\_display\_name} mentioned a group you're a member of in {title}
@@ -2077,6 +2116,17 @@ Jemand hat <del>dich</del><ins>Sie</ins> in einem Beitrag erwähnt
 ```
 
 <del>Du</del><ins>Sie</ins> <del>hast</del><ins>haben</ins> <del>deine</del><ins>Ihre</ins> Nachricht nicht gesendet. <del>Möchtest</del><ins>Möchten</ins> <del>du</del><ins>Sie</ins> sie wirklich verwerfen?
+
+#### [`flarum-messages.forum.message_flag_modal.privacy_text`](https://weblate.rob006.net/translate/flarum2/flarum-messages/de@formal/?q=context%3A%3D%22flarum-messages.forum.message_flag_modal.privacy_text%22)
+
+> You can't open this conversation. These are the messages its reporters chose to share, as they read them when they reported it.
+
+```diff
+-Du kannst diese Unterhaltung nicht öffnen. Dies sind die Nachrichten, die die Meldenden ausgewählt haben, um sie zu teilen – so, wie sie sie beim Verfassen der Meldung gelesen haben.
++Sie können diese Unterhaltung nicht öffnen. Dies sind die Nachrichten, die die Meldenden ausgewählt haben, um sie zu teilen – so, wie sie sie beim Verfassen der Meldung gelesen haben.
+```
+
+<del>Du</del><ins>Sie</ins> <del>kannst</del><ins>können</ins> diese Unterhaltung nicht öffnen. Dies sind die Nachrichten, die die Meldenden ausgewählt haben, um sie zu teilen – so, wie sie sie beim Verfassen der Meldung gelesen haben.
 
 #### [`flarum-messages.forum.messages_page.hero.subtitle`](https://weblate.rob006.net/translate/flarum2/flarum-messages/de@formal/?q=context%3A%3D%22flarum-messages.forum.messages_page.hero.subtitle%22)
 
@@ -3352,17 +3402,6 @@ Wenn <del>du</del><ins>Sie</ins> <del>deine</del><ins>Ihere</ins> Erweiterung ge
 
 Es ist Zeit, <del>deine</del><ins>Ihre</ins> SEO-Einstellungen zu überprüfen!
 
-#### [`fof-seo.admin.modals.dofollow.default_note`](https://weblate.rob006.net/translate/flarum2/fof-seo/de@formal/?q=context%3A%3D%22fof-seo.admin.modals.dofollow.default_note%22)
-
-> The domain you use for your Flarum instance is added to the list by default.
-
-```diff
--Die Domain, die du für deine Flarum-Instanz verwendest, wird standardmäßig zur Liste hinzugefügt.
-+Die Domain, die Sie für Ihre Flarum-Instanz verwenden, wird standardmäßig zur Liste hinzugefügt.
-```
-
-Die Domain, die <del>du</del><ins>Sie</ins> für <del>deine</del><ins>Ihre</ins> Flarum-Instanz <del>verwendest,</del><ins>verwenden,</ins> wird standardmäßig zur Liste hinzugefügt.
-
 #### [`fof-seo.admin.pages.health.checks.review.label`](https://weblate.rob006.net/translate/flarum2/fof-seo/de@formal/?q=context%3A%3D%22fof-seo.admin.pages.health.checks.review.label%22)
 
 > Review your SEO settings every two months. Next review needed on {date}
@@ -3385,20 +3424,9 @@ Die Domain, die <del>du</del><ins>Sie</ins> für <del>deine</del><ins>Ihre</ins>
 
 Es ist an der Zeit, <del>deine</del><ins>Ihre</ins> SEO-Einstellungen noch einmal zu überprüfen.
 
-#### [`fof-seo.admin.pages.health.checks.robots.reason`](https://weblate.rob006.net/translate/flarum2/fof-seo/de@formal/?q=context%3A%3D%22fof-seo.admin.pages.health.checks.robots.reason%22)
-
-> Your robots.txt is provided by the FriendsOfFlarum Sitemap extension. Install and enable it to make a robots.txt available to search engines.
-
-```diff
--Deine robots.txt-Datei wird von der Sitemap-Erweiterung von FriendsOfFlarum bereitgestellt. Installiere und aktiviere sie, um Suchmaschinen eine robots.txt-Datei zur Verfügung zu stellen.
-+Ihre robots.txt-Datei wird von der Sitemap-Erweiterung von FriendsOfFlarum bereitgestellt. Installieren und aktivieren Sie sie, um Suchmaschinen eine robots.txt-Datei zur Verfügung zu stellen.
-```
-
-<del>Deine</del><ins>Ihre</ins> robots.txt-Datei wird von der Sitemap-Erweiterung von FriendsOfFlarum bereitgestellt. <del>Installiere</del><ins>Installieren</ins> und <del>aktiviere</del><ins>aktivieren Sie</ins> sie, um Suchmaschinen eine robots.txt-Datei zur Verfügung zu stellen.
-
 #### [`fof-seo.admin.pages.health.checks.ssl.label`](https://weblate.rob006.net/translate/flarum2/fof-seo/de@formal/?q=context%3A%3D%22fof-seo.admin.pages.health.checks.ssl.label%22)
 
-> Checks whether your site has a secure connection available (SSL/TLS)
+> Checks whether your forum uses a secure connection (HTTPS)
 
 ```diff
 -Prüft, ob deine Website über eine sichere Verbindung (SSL/TLS) verfügt
@@ -3409,7 +3437,7 @@ Prüft, ob <del>deine</del><ins>Ihre</ins> Website über eine sichere Verbindung
 
 #### [`fof-seo.admin.pages.health.checks.ssl.reason`](https://weblate.rob006.net/translate/flarum2/fof-seo/de@formal/?q=context%3A%3D%22fof-seo.admin.pages.health.checks.ssl.reason%22)
 
-> Your forum does not force a SSL/TLS connection (a secure connection to your website). Most search engines won't index your website or lower your ranking if you have no secure connection available.
+> Your forum's address doesn't start with https://. Search engines rank sites without a secure connection lower, and browsers mark them as not secure. Most hosts can add a free certificate, for example from &lt;a&gt;Let's Encrypt&lt;/a&gt;, in their control panel. Then change the &lt;code&gt;url&lt;/code&gt; in your forum's config.php to start with https://.
 
 ```diff
 -Dein Forum erzwingt keine SSL/TLS-Verbindung (eine sichere Verbindung zu deiner Website). Die meisten Suchmaschinen indexieren deine Website nicht oder stufen ihr Ranking herab, wenn keine sichere Verbindung verfügbar ist.
@@ -3418,86 +3446,9 @@ Prüft, ob <del>deine</del><ins>Ihre</ins> Website über eine sichere Verbindung
 
 <del>Dein</del><ins>Ihr</ins> Forum erzwingt keine SSL/TLS-Verbindung (eine sichere Verbindung zu <del>deiner</del><ins>Ihrer</ins> Website). Die meisten Suchmaschinen indexieren <del>deine</del><ins>Ihre</ins> Website nicht oder stufen ihr Ranking herab, wenn keine sichere Verbindung verfügbar ist.
 
-#### [`fof-seo.admin.pages.search_engines.bing_heading`](https://weblate.rob006.net/translate/flarum2/fof-seo/de@formal/?q=context%3A%3D%22fof-seo.admin.pages.search_engines.bing_heading%22)
-
-> Add your website to the Bing search results
-
-```diff
--Füge deine Website zu den Bing-Suchergebnissen hinzu
-+Fügen Sie Ihre Website zu den Bing-Suchergebnissen hinzu
-```
-
-<del>Füge</del><ins>Fügen</ins> <del>deine</del><ins>Sie Ihre</ins> Website zu den Bing-Suchergebnissen hinzu
-
-#### [`fof-seo.admin.pages.search_engines.bing_sitemap`](https://weblate.rob006.net/translate/flarum2/fof-seo/de@formal/?q=context%3A%3D%22fof-seo.admin.pages.search_engines.bing_sitemap%22)
-
-> Don't forget to configure your sitemap URL. After you verified your website you're all set and Bing will now index your website.
-
-```diff
--Vergiss nicht, die URL deiner Sitemap zu konfigurieren. Sobald du deine Website verifiziert hast, ist alles bereit, und Bing wird deine Website nun indizieren.
-+Vergessen Sie nicht, die URL Ihrer Sitemap zu konfigurieren. Sobald Sie Ihre Website verifiziert haben, ist alles bereit, und Bing wird Ihre Website nun indizieren.
-```
-
-<del>Vergiss</del><ins>Vergessen Sie</ins> nicht, die URL <del>deiner</del><ins>Ihrer</ins> Sitemap zu konfigurieren. Sobald <del>du</del><ins>Sie</ins> <del>deine</del><ins>Ihre</ins> Website verifiziert <del>hast,</del><ins>haben,</ins> ist alles bereit, und Bing wird <del>deine</del><ins>Ihre</ins> Website nun indizieren.
-
-#### [`fof-seo.admin.pages.search_engines.bing_visit`](https://weblate.rob006.net/translate/flarum2/fof-seo/de@formal/?q=context%3A%3D%22fof-seo.admin.pages.search_engines.bing_visit%22)
-
-> If you want to add your website to the Bing search results, visit the {link} and complete the given steps. Not all fields are required.
-
-```diff
--Wenn du deine Website zu den Bing-Suchergebnissen hinzufügen möchtest, rufe {link} auf und führe die angegebenen Schritte aus. Nicht alle Felder müssen ausgefüllt werden.
-+Wenn Sie Ihre Website zu den Bing-Suchergebnissen hinzufügen möchten, rufen Sie {link} auf und führen Sie die angegebenen Schritte aus. Nicht alle Felder müssen ausgefüllt werden.
-```
-
-Wenn <del>du</del><ins>Sie</ins> <del>deine</del><ins>Ihre</ins> Website zu den Bing-Suchergebnissen hinzufügen <del>möchtest,</del><ins>möchten,</ins> <del>rufe</del><ins>rufen Sie</ins> {link} auf und <del>führe</del><ins>führen Sie</ins> die angegebenen Schritte aus. Nicht alle Felder müssen ausgefüllt werden.
-
-#### [`fof-seo.admin.pages.search_engines.google_heading`](https://weblate.rob006.net/translate/flarum2/fof-seo/de@formal/?q=context%3A%3D%22fof-seo.admin.pages.search_engines.google_heading%22)
-
-> Add your website to the Google search results
-
-```diff
--Füge deine Website zu den Google-Suchergebnissen hinzu
-+Fügen Sie Ihre Website zu den Google-Suchergebnissen hinzu
-```
-
-<del>Füge</del><ins>Fügen</ins> <del>deine</del><ins>Sie Ihre</ins> Website zu den Google-Suchergebnissen hinzu
-
-#### [`fof-seo.admin.pages.search_engines.google_sitemap`](https://weblate.rob006.net/translate/flarum2/fof-seo/de@formal/?q=context%3A%3D%22fof-seo.admin.pages.search_engines.google_sitemap%22)
-
-> When you completed the registration in the Google Search Console, visit the &lt;b&gt;Sitemaps&lt;/b&gt; page. Pass your &lt;b&gt;sitemap.xml&lt;/b&gt; to Google. Make sure that Google can crawl your sitemap and will keep doing this.
-
-```diff
--Nachdem du die Registrierung in der Google Search Console abgeschlossen hast, rufe die Seite <b>Sitemaps</b> auf. Übermittele deine <b>sitemap.xml</b> an Google. Stelle sicher, dass Google deine Sitemap crawlen kann und dies auch weiterhin tun wird.
-+Nachdem Sie die Registrierung in der Google Search Console abgeschlossen haben, rufen Sie die Seite <b>Sitemaps</b> auf. Übermitteln Sie Ihre <b>sitemap.xml</b> an Google. Stellen Sie sicher, dass Google Ihre Sitemap crawlen kann und dies auch weiterhin tun wird.
-```
-
-Nachdem <del>du</del><ins>Sie</ins> die Registrierung in der Google Search Console abgeschlossen <del>hast,</del><ins>haben,</ins> <del>rufe</del><ins>rufen Sie</ins> die Seite &lt;b&gt;Sitemaps&lt;/b&gt; auf. <del>Übermittele</del><ins>Übermitteln</ins> <del>deine</del><ins>Sie Ihre</ins> &lt;b&gt;sitemap.xml&lt;/b&gt; an Google. <del>Stelle</del><ins>Stellen Sie</ins> sicher, dass Google <del>deine</del><ins>Ihre</ins> Sitemap crawlen kann und dies auch weiterhin tun wird.
-
-#### [`fof-seo.admin.pages.search_engines.google_visit`](https://weblate.rob006.net/translate/flarum2/fof-seo/de@formal/?q=context%3A%3D%22fof-seo.admin.pages.search_engines.google_visit%22)
-
-> If you want to add your website to the Google search results, visit the {link}. You'll need to add your website and verify that you're the owner of the associated domain name.
-
-```diff
--Wenn du deine Website in die Google-Suchergebnisse aufnehmen möchtest, besuche {link}. Du musst deine Website hinzufügen und bestätigen, dass du der Inhaber der zugehörigen Domain bist.
-+Wenn Sie Ihre Website in die Google-Suchergebnisse aufnehmen möchten, besuchen Sie {link}. Sie müssen Ihre Website hinzufügen und bestätigen, dass Sie der Inhaber der zugehörigen Domain sind.
-```
-
-Wenn <del>du</del><ins>Sie</ins> <del>deine</del><ins>Ihre</ins> Website in die Google-Suchergebnisse aufnehmen <del>möchtest,</del><ins>möchten,</ins> <del>besuche</del><ins>besuchen Sie</ins> {link}. <del>Du</del><ins>Sie</ins> <del>musst</del><ins>müssen</ins> <del>deine</del><ins>Ihre</ins> Website hinzufügen und bestätigen, dass <del>du</del><ins>Sie</ins> der Inhaber der zugehörigen Domain <del>bist.</del><ins>sind.</ins>
-
-#### [`fof-seo.admin.pages.search_engines.google_www`](https://weblate.rob006.net/translate/flarum2/fof-seo/de@formal/?q=context%3A%3D%22fof-seo.admin.pages.search_engines.google_www%22)
-
-> When you enter your domain you need to answer the following question for yourself: Do you want to use the 'www' sub-domain in the search results? You can &lt;strong&gt;not&lt;/strong&gt; change this later. Registering your domain in the Google Search Console multiple times won't result in a better ranking.
-
-```diff
--Wenn du deine Domain eingibst, musst du dir folgende Frage stellen: Möchtest du die Subdomain „www“ in den Suchergebnissen verwenden? Du kannst dies später <strong>nicht</strong> ändern. Eine mehrfache Registrierung deiner Domain in der Google Search Console führt nicht zu einem besseren Ranking.
-+Wenn Sie Ihre Domain eingeben, müssen Sie sich folgende Frage stellen: Möchten Sie die Subdomain „www“ in den Suchergebnissen verwenden? Sie können dies später <strong>nicht</strong> ändern. Eine mehrfache Registrierung deiner Domain in der Google Search Console führt nicht zu einem besseren Ranking.
-```
-
-Wenn <del>du</del><ins>Sie</ins> <del>deine</del><ins>Ihre</ins> Domain <del>eingibst,</del><ins>eingeben,</ins> <del>musst</del><ins>müssen</ins> <del>du</del><ins>Sie</ins> <del>dir</del><ins>sich</ins> folgende Frage stellen: <del>Möchtest</del><ins>Möchten</ins> <del>du</del><ins>Sie</ins> die Subdomain „www“ in den Suchergebnissen verwenden? <del>Du</del><ins>Sie</ins> <del>kannst</del><ins>können</ins> dies später &lt;strong&gt;nicht&lt;/strong&gt; ändern. Eine mehrfache Registrierung deiner Domain in der Google Search Console führt nicht zu einem besseren Ranking.
-
 #### [`fof-seo.admin.pages.search_engines.heading`](https://weblate.rob006.net/translate/flarum2/fof-seo/de@formal/?q=context%3A%3D%22fof-seo.admin.pages.search_engines.heading%22)
 
-> Submit your website to Search Engines
+> Submit your forum to search engines
 
 ```diff
 -Deine Website bei Suchmaschinen einreichen
@@ -3508,7 +3459,7 @@ Wenn <del>du</del><ins>Sie</ins> <del>deine</del><ins>Ihre</ins> Domain <del>ein
 
 #### [`fof-seo.admin.pages.search_engines.intro`](https://weblate.rob006.net/translate/flarum2/fof-seo/de@formal/?q=context%3A%3D%22fof-seo.admin.pages.search_engines.intro%22)
 
-> It is good practice to let Search Engines know your site is exists. This page will guide you in doing this succesfully.
+> Search engines find most sites on their own, but submitting your forum and its sitemap gets it crawled sooner, and shows you how it's doing in their results.
 
 ```diff
 -Es empfiehlt sich, Suchmaschinen darüber zu informieren, dass deine Website existiert. Auf dieser Seite erfährst du, wie du dies erfolgreich umsetzen kannst.
@@ -3516,127 +3467,6 @@ Wenn <del>du</del><ins>Sie</ins> <del>deine</del><ins>Ihre</ins> Domain <del>ein
 ```
 
 Es empfiehlt sich, Suchmaschinen darüber zu informieren, dass <del>deine</del><ins>Ihre</ins> Website existiert. Auf dieser Seite <del>erfährst</del><ins>erfahren</ins> <del>du,</del><ins>Sie,</ins> wie <del>du</del><ins>Sie</ins> dies erfolgreich umsetzen <del>kannst.</del><ins>können.</ins>
-
-#### [`fof-seo.admin.pages.search_engines.yahoo_body`](https://weblate.rob006.net/translate/flarum2/fof-seo/de@formal/?q=context%3A%3D%22fof-seo.admin.pages.search_engines.yahoo_body%22)
-
-> If you want to add your website to the Yahoo search results, finish your Bing search results registration. Yahoo will use that data.
-
-```diff
--Wenn du deine Website zu den Yahoo-Suchergebnissen hinzufügen möchtest, schließe bitte die Registrierung für die Bing-Suchergebnisse ab. Yahoo wird diese Daten verwenden.
-+Wenn Sie Ihre Website zu den Yahoo-Suchergebnissen hinzufügen möchten, schließen Sie bitte die Registrierung für die Bing-Suchergebnisse ab. Yahoo wird diese Daten verwenden.
-```
-
-Wenn <del>du</del><ins>Sie</ins> <del>deine</del><ins>Ihre</ins> Website zu den Yahoo-Suchergebnissen hinzufügen <del>möchtest,</del><ins>möchten,</ins> <del>schließe</del><ins>schließen Sie</ins> bitte die Registrierung für die Bing-Suchergebnisse ab. Yahoo wird diese Daten verwenden.
-
-#### [`fof-seo.admin.pages.search_engines.yahoo_heading`](https://weblate.rob006.net/translate/flarum2/fof-seo/de@formal/?q=context%3A%3D%22fof-seo.admin.pages.search_engines.yahoo_heading%22)
-
-> Add your website to the Yahoo search results
-
-```diff
--Füge deine Website zu den Yahoo-Suchergebnissen hinzu
-+Fügen Sie Ihre Website zu den Yahoo-Suchergebnissen hinzu
-```
-
-<del>Füge</del><ins>Fügen</ins> <del>deine</del><ins>Sie Ihre</ins> Website zu den Yahoo-Suchergebnissen hinzu
-
-#### [`fof-seo.admin.pages.search_engines.yandex_heading`](https://weblate.rob006.net/translate/flarum2/fof-seo/de@formal/?q=context%3A%3D%22fof-seo.admin.pages.search_engines.yandex_heading%22)
-
-> Add your website to the Yandex search results
-
-```diff
--Füge deine Website zu den Yandex-Suchergebnissen hinzu
-+Fügen Sie Ihre Website zu den Yandex-Suchergebnissen hinzu
-```
-
-<del>Füge</del><ins>Fügen</ins> <del>deine</del><ins>Sie Ihre</ins> Website zu den Yandex-Suchergebnissen hinzu
-
-#### [`fof-seo.admin.pages.search_engines.yandex_visit`](https://weblate.rob006.net/translate/flarum2/fof-seo/de@formal/?q=context%3A%3D%22fof-seo.admin.pages.search_engines.yandex_visit%22)
-
-> If you want to add your website to the Yandex search results, visit the {link} and follow the given steps.
-
-```diff
--Wenn du deine Website zu den Yandex-Suchergebnissen hinzufügen möchtest, rufe {link} auf und führe die angegebenen Schritte aus.
-+Wenn Sie Ihre Website zu den Yandex-Suchergebnissen hinzufügen möchten, rufen Sie {link} auf und führen Sie die angegebenen Schritte aus.
-```
-
-Wenn <del>du</del><ins>Sie</ins> <del>deine</del><ins>Ihre</ins> Website zu den Yandex-Suchergebnissen hinzufügen <del>möchtest,</del><ins>möchten,</ins> <del>rufe</del><ins>rufen Sie</ins> {link} auf und <del>führe</del><ins>führen Sie</ins> die angegebenen Schritte aus.
-
-#### [`fof-seo.admin.pages.sitemap.which_extension_details`](https://weblate.rob006.net/translate/flarum2/fof-seo/de@formal/?q=context%3A%3D%22fof-seo.admin.pages.sitemap.which_extension_details%22)
-
-> This extension will make sure crawlers will find your forum &lt;b&gt;discussions&lt;/b&gt;, &lt;b&gt;tags&lt;/b&gt; (when extension is enabled) and &lt;b&gt;Pages&lt;/b&gt; extension (when extension is installed and enabled). It will automatically make an sitemap.xml available.
-
-```diff
--Diese Erweiterung sorgt dafür, dass Crawler deine <b>Diskussionen</b>, <b>Tags</b> (sofern die Erweiterung aktiviert ist) und <b>Seiten</b> (sofern die Erweiterung installiert und aktiviert ist) finden. Außerdem wird automatisch eine sitemap.xml bereitgestellt.
-+Diese Erweiterung sorgt dafür, dass Crawler Ihre <b>Diskussionen</b>, <b>Tags</b> (sofern die Erweiterung aktiviert ist) und <b>Seiten</b> (sofern die Erweiterung installiert und aktiviert ist) finden. Außerdem wird automatisch eine sitemap.xml bereitgestellt.
-```
-
-Diese Erweiterung sorgt dafür, dass Crawler <del>deine</del><ins>Ihre</ins> &lt;b&gt;Diskussionen&lt;/b&gt;, &lt;b&gt;Tags&lt;/b&gt; (sofern die Erweiterung aktiviert ist) und &lt;b&gt;Seiten&lt;/b&gt; (sofern die Erweiterung installiert und aktiviert ist) finden. Außerdem wird automatisch eine sitemap.xml bereitgestellt.
-
-#### [`fof-seo.admin.pages.ssl.added_body`](https://weblate.rob006.net/translate/flarum2/fof-seo/de@formal/?q=context%3A%3D%22fof-seo.admin.pages.ssl.added_body%22)
-
-> Great! Now, change your &lt;b&gt;config.php&lt;/b&gt; and change the &lt;b&gt;''url''&lt;/b&gt; to &lt;b&gt;https&lt;/b&gt;!
-
-```diff
--Super! Ändere nun deine <b>config.php</b> und setze den Wert von <b>„url“</b> auf <b>https</b>!
-+Super! Ändern Sie nun Ihre <b>config.php</b> und setzen Sie den Wert von <b>„url“</b> auf <b>https</b>!
-```
-
-Super! <del>Ändere</del><ins>Ändern Sie</ins> nun <del>deine</del><ins>Ihre</ins> &lt;b&gt;config.php&lt;/b&gt; und <del>setze</del><ins>setzen Sie</ins> den Wert von &lt;b&gt;„url“&lt;/b&gt; auf &lt;b&gt;https&lt;/b&gt;!
-
-#### [`fof-seo.admin.pages.ssl.how_body`](https://weblate.rob006.net/translate/flarum2/fof-seo/de@formal/?q=context%3A%3D%22fof-seo.admin.pages.ssl.how_body%22)
-
-> For people who are using a webhosting, the most common way is to enter the webhosting panel, go to the hosting-settings of your website and click SSL. You can follow the steps to add SSL to your website. The most webhosting companies nowadays are supporting the popular certificate issuer {link}.
-
-```diff
--Für Nutzer eines Webhostings ist es am gängigsten, sich im Webhosting-Panel anzumelden, zu den Hosting-Einstellungen der Website zu gehen und auf „SSL“ zu klicken. Befolge die dortigen Anweisungen, um SSL für deine Website hinzuzufügen. Die meisten Webhosting-Anbieter unterstützen heutzutage den beliebten Zertifikatsaussteller {link}.
-+Für Nutzer eines Webhostings ist es am gängigsten, sich im Webhosting-Panel anzumelden, zu den Hosting-Einstellungen der Website zu gehen und auf „SSL“ zu klicken. Befolgen Sie die dortigen Anweisungen, um SSL für Ihre Website hinzuzufügen. Die meisten Webhosting-Anbieter unterstützen heutzutage den beliebten Zertifikatsaussteller {link}.
-```
-
-Für Nutzer eines Webhostings ist es am gängigsten, sich im Webhosting-Panel anzumelden, zu den Hosting-Einstellungen der Website zu gehen und auf „SSL“ zu klicken. <del>Befolge</del><ins>Befolgen Sie</ins> die dortigen Anweisungen, um SSL für <del>deine</del><ins>Ihre</ins> Website hinzuzufügen. Die meisten Webhosting-Anbieter unterstützen heutzutage den beliebten Zertifikatsaussteller {link}.
-
-#### [`fof-seo.admin.pages.ssl.rankings_body`](https://weblate.rob006.net/translate/flarum2/fof-seo/de@formal/?q=context%3A%3D%22fof-seo.admin.pages.ssl.rankings_body%22)
-
-> When you do not have a secure connection to your website, search engines will rank your site much lower then other sites, or even won't index it.
-
-```diff
--Wenn es keine sichere Verbindung zu deiner Website gibt, stufen Suchmaschinen deine Website viel niedriger ein als andere Websites oder nehmen sie gar nicht erst in ihren Index auf.
-+Wenn es keine sichere Verbindung zu Ihrer Website gibt, stufen Suchmaschinen Ihre Website viel niedriger ein als andere Websites oder nehmen sie gar nicht erst in ihren Index auf.
-```
-
-Wenn es keine sichere Verbindung zu <del>deiner</del><ins>Ihrer</ins> Website gibt, stufen Suchmaschinen <del>deine</del><ins>Ihre</ins> Website viel niedriger ein als andere Websites oder nehmen sie gar nicht erst in ihren Index auf.
-
-#### [`fof-seo.admin.pages.ssl.rankings_body_ssl`](https://weblate.rob006.net/translate/flarum2/fof-seo/de@formal/?q=context%3A%3D%22fof-seo.admin.pages.ssl.rankings_body_ssl%22)
-
-> When you have SSL available, your website will get an higher rank and will be indexed.
-
-```diff
--Wenn SSL verfügbar ist, erhält deine Website ein besseres Ranking und wird indexiert.
-+Wenn SSL verfügbar ist, erhält Ihre Website ein besseres Ranking und wird indexiert.
-```
-
-Wenn SSL verfügbar ist, erhält <del>deine</del><ins>Ihre</ins> Website ein besseres Ranking und wird indexiert.
-
-#### [`fof-seo.admin.pages.ssl.what_body`](https://weblate.rob006.net/translate/flarum2/fof-seo/de@formal/?q=context%3A%3D%22fof-seo.admin.pages.ssl.what_body%22)
-
-> The most people know &lt;b&gt;https&lt;/b&gt; that's used for secure connections as SSL: &lt;i&gt;Secure Sockets Layer&lt;/i&gt;. Officially it's called TLS: &lt;i&gt;Transport Layer Security&lt;/i&gt;. This method is used to create a secure connection to your webserver what will prevent attackers or other webservers to impersonate your website and keep your visitors safe. The SSL connection will be broken if that happens and the visitors browsers will warning the user that's it's not trusted.
-
-```diff
--Die meisten Menschen kennen <b>https</b>, das für sichere Verbindungen als SSL verwendet wird: <i>Secure Sockets Layer</i>. Offiziell heißt es TLS: <i>Transport Layer Security</i>. Diese Methode wird verwendet, um eine sichere Verbindung zu deinem Webserver herzustellen, wodurch verhindert wird, dass Angreifer oder andere Webserver sich als deine Website ausgeben, und damit deine Besucher geschützt werden. In diesem Fall wird die SSL-Verbindung unterbrochen und die Browser der Besucher warnen den Nutzer, dass die Seite nicht vertrauenswürdig ist.
-+Die meisten Menschen kennen <b>https</b>, das für sichere Verbindungen als SSL verwendet wird: <i>Secure Sockets Layer</i>. Offiziell heißt es TLS: <i>Transport Layer Security</i>. Diese Methode wird verwendet, um eine sichere Verbindung zu Ihrem Webserver herzustellen, wodurch verhindert wird, dass Angreifer oder andere Webserver sich als Ihre Website ausgeben, und damit Ihre Besucher geschützt werden. In diesem Fall wird die SSL-Verbindung unterbrochen und die Browser der Besucher warnen den Nutzer, dass die Seite nicht vertrauenswürdig ist.
-```
-
-Die meisten Menschen kennen &lt;b&gt;https&lt;/b&gt;, das für sichere Verbindungen als SSL verwendet wird: &lt;i&gt;Secure Sockets Layer&lt;/i&gt;. Offiziell heißt es TLS: &lt;i&gt;Transport Layer Security&lt;/i&gt;. Diese Methode wird verwendet, um eine sichere Verbindung zu <del>deinem</del><ins>Ihrem</ins> Webserver herzustellen, wodurch verhindert wird, dass Angreifer oder andere Webserver sich als <del>deine</del><ins>Ihre</ins> Website ausgeben, und damit <del>deine</del><ins>Ihre</ins> Besucher geschützt werden. In diesem Fall wird die SSL-Verbindung unterbrochen und die Browser der Besucher warnen den Nutzer, dass die Seite nicht vertrauenswürdig ist.
-
-#### [`fof-seo.admin.settings.info.maintain`](https://weblate.rob006.net/translate/flarum2/fof-seo/de@formal/?q=context%3A%3D%22fof-seo.admin.settings.info.maintain%22)
-
-> Check all your settings when you first setup this extensions. Maintain them to get the best search results.
-
-```diff
--Überprüfe bei der Ersteinrichtung dieser Erweiterung alle deine Einstellungen. Passe diese an, um die besten Suchergebnisse zu erhalten.
-+Überprüfen Sie bei der Ersteinrichtung dieser Erweiterung alle Ihre Einstellungen. Passen Sie diese an, um die besten Suchergebnisse zu erhalten.
-```
-
-<del>Überprüfe</del><ins>Überprüfen Sie</ins> bei der Ersteinrichtung dieser Erweiterung alle <del>deine</del><ins>Ihre</ins> Einstellungen. <del>Passe</del><ins>Passen Sie</ins> diese an, um die besten Suchergebnisse zu erhalten.
 
 
 ### `fof-signature`
@@ -3662,20 +3492,6 @@ Die meisten Menschen kennen &lt;b&gt;https&lt;/b&gt;, das für sichere Verbindun
 ```
 
 <del>Klicke</del><ins>Klicken Sie</ins> hier, um <del>deine</del><ins>Ihre</ins> Signatur einzutragen
-
-
-### `fof-sitemap`
-
-#### [`fof-sitemap.admin.settings.mode_help_large`](https://weblate.rob006.net/translate/flarum2/fof-sitemap/de@formal/?q=context%3A%3D%22fof-sitemap.admin.settings.mode_help_large%22)
-
-> 50\.000 is the technical limit for sitemap files. If you have more entries to store, use the following option!
-
-```diff
--50.000 ist das technische Limit für Sitemap-Dateien. Wenn du mehr Einträge zu speichern hast, nutze die folgende Option!
-+50.000 ist das technische Limit für Sitemap-Dateien. Wenn Sie mehr Einträge zu speichern haben, nutzen Sie die folgende Option!
-```
-
-50\.000 ist das technische Limit für Sitemap-Dateien. Wenn <del>du</del><ins>Sie</ins> mehr Einträge zu speichern <del>hast,</del><ins>haben,</ins> <del>nutze</del><ins>nutzen Sie</ins> die folgende Option!
 
 
 ### `fof-socialprofile`
@@ -3830,12 +3646,13 @@ Regeln werden von oben nach unten abgeglichen, und die erste Übereinstimmung ha
 -Wird mit jedem hochgeladenen Objekt gesendet. Lasse das Feld leer, um nichts zu senden: Es gilt die Standardeinstellung des Anbieters oder des Buckets (in der Regel „privat“).
 -Lasse das Feld bei Amazon S3-Buckets mit deaktivierten ACLs leer; dies ist seit April 2023 die Standardeinstellung.
 -Verwende <code>public-read</code>, wenn Dateien direkt aus dem Bucket lesbar sein müssen.
-+Wird auf jedes hochgeladene Objekt angewendet. Lassen Sie das Feld leer, um die Standardeinstellung des Anbieters zu verwenden (in der Regel „private“).
-+Verwenden Sie <code>public-read</code>, wenn Dateien direkt aus dem Bucket gelesen werden können müssen.
++Wird mit jedem hochgeladenen Objekt gesendet. Lassen Sie das Feld leer, um nichts zu senden: Es gilt die Standardeinstellung des Anbieters oder des Buckets (in der Regel „privat“).
++Lassen Sie das Feld bei Amazon S3-Buckets mit deaktivierten ACLs leer; dies ist seit April 2023 die Standardeinstellung.
++Verwenden Sie <code>public-read</code>, wenn Dateien direkt aus dem Bucket lesbar sein müssen.
 
 ```
 
-Wird <del>mit</del><ins>auf</ins> <del>jedem</del><ins>jedes</ins> <del>hochgeladenen</del><ins>hochgeladene</ins> Objekt <del>gesendet.</del><ins>angewendet.</ins> <del>Lasse</del><ins>Lassen Sie</ins> das Feld leer, um<del> nichts zu senden: Es gilt</del> die Standardeinstellung des Anbieters<del> oder</del> <del>des</del><ins>zu</ins> <del>Buckets</del><ins>verwenden</ins> (in der Regel <del>„privat“).</del><ins>„private“).</ins><br /><del>Lasse das Feld bei Amazon S3-Buckets mit deaktivierten ACLs leer; dies ist seit April 2023 die</del><ins>Verwenden</ins> <del>Standardeinstellung.<br />Verwende</del><ins>Sie</ins> &lt;code&gt;public-read&lt;/code&gt;, wenn Dateien direkt aus dem Bucket <del>lesbar</del><ins>gelesen</ins> <del>sein</del><ins>werden können</ins> müssen.<br />
+Wird mit jedem hochgeladenen Objekt gesendet. <del>Lasse</del><ins>Lassen Sie</ins> das Feld leer, um nichts zu senden: Es gilt die Standardeinstellung des Anbieters oder des Buckets (in der Regel „privat“).<br /><del>Lasse</del><ins>Lassen Sie</ins> das Feld bei Amazon S3-Buckets mit deaktivierten ACLs leer; dies ist seit April 2023 die Standardeinstellung.<br /><del>Verwende</del><ins>Verwenden Sie</ins> &lt;code&gt;public-read&lt;/code&gt;, wenn Dateien direkt aus dem Bucket lesbar sein müssen.<br />
 
 #### [`fof-upload.admin.help_texts.s3_acl_unsupported`](https://weblate.rob006.net/translate/flarum2/fof-upload/de@formal/?q=context%3A%3D%22fof-upload.admin.help_texts.s3_acl_unsupported%22)
 
@@ -4218,6 +4035,20 @@ Bitte <del>achte</del><ins>achten Sie</ins> darauf, dass die gewünschte Benutze
 ```
 
 Ermöglicht das Einbetten von iFrames aus beliebigen Quellen. Mit Vorsicht verwenden – eingebettete Inhalte können externe Skripte enthalten. 🧹 Bitte <del>leere</del><ins>leeren Sie</ins> nach dem Ändern dieser Einstellung den Flarum-Cache.
+
+
+### `forumaker-yandex-smartcaptcha`
+
+#### [`forumaker-yandex-smart-captcha.forum.validation.captcha_failed`](https://weblate.rob006.net/translate/flarum2/forumaker-yandex-smartcaptcha/de@formal/?q=context%3A%3D%22forumaker-yandex-smart-captcha.forum.validation.captcha_failed%22)
+
+> The captcha could not be loaded. Please check your connection and try again
+
+```diff
+-Das Captcha konnte nicht geladen werden. Bitte überprüfe deine Internetverbindung und versuche es erneut.
++Das Captcha konnte nicht geladen werden. Bitte überprüfen Sie Ihre Internetverbindung und versuchen Sie es erneut.
+```
+
+Das Captcha konnte nicht geladen werden. Bitte <del>überprüfe</del><ins>überprüfen</ins> <del>deine</del><ins>Sie Ihre</ins> Internetverbindung und <del>versuche</del><ins>versuchen Sie</ins> es erneut.
 
 
 ### `ianm-follow-users`

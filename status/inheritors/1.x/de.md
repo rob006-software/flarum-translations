@@ -2,7 +2,7 @@
 
 Translations for German (`de`) are inherited from Flarum 1.x, but they can be adjusted
 independently after inheritance. This page lists all strings which have the same source string on both
-sides, but do not match between them: **6** are translated differently and **7** are
+sides, but do not match between them: **8** are translated differently and **10** are
 translated only in `de`. Altogether they cover **5** components.
 
 <!-- {% raw %} -->
@@ -15,7 +15,7 @@ translated only in `de`. Altogether they cover **5** components.
 | `core` | [1](#core) | 0 |
 | `fof-drafts` | [2](#fof-drafts) | 0 |
 | `fof-upload` | [2](#fof-upload) | 0 |
-| `forumfortress-flarum` | 0 | [7](#forumfortress-flarum-missing) |
+| `forumfortress-flarum` | [2](#forumfortress-flarum) | [10](#forumfortress-flarum-missing) |
 | `ianm-syndication` | [1](#ianm-syndication) | 0 |
 
 
@@ -84,6 +84,29 @@ Wähle den Treiber, welcher die Foren-URLs mit einem <del>"Slug"</del><ins>„Sl
 <del>Mach </del>„{fileName}“ öffentlich<ins> stellen</ins> (mit öffentlicher URL)
 
 
+### `forumfortress-flarum`
+
+#### [`forumfortress-flarum.admin.dashboard.portal_login`](https://weblate.rob006.net/translate/flarum2/forumfortress-flarum/de/?q=context%3A%3D%22forumfortress-flarum.admin.dashboard.portal_login%22)
+
+> Open Forum Fortress portal ↗
+
+```diff
+-Forum Fortress öffnen
++Forum Fortress Portal öffnen ↗
+```
+
+Forum Fortress <ins>Portal </ins>öffnen<ins> ↗</ins>
+
+#### [`forumfortress-flarum.admin.dashboard.register_success`](https://weblate.rob006.net/translate/flarum2/forumfortress-flarum/de/?q=context%3A%3D%22forumfortress-flarum.admin.dashboard.register_success%22)
+
+> Registration request processed. Refresh account status to confirm registration.
+
+```diff
+-Seitenregistrierung abgeschlossen.
++Die Registrierungsanfrage wurde bearbeitet. Aktualisiere den Kontostatus, um die Registrierung zu bestätigen.
+```
+
+
 ### `ianm-syndication`
 
 #### [`ianm-syndication.admin.settings.forum-link-format.help`](https://weblate.rob006.net/translate/flarum2/ianm-syndication/de/?q=context%3A%3D%22ianm-syndication.admin.settings.forum-link-format.help%22)
@@ -104,6 +127,30 @@ These strings are translated only in `de`, so there is nothing to inherit from F
 
 
 ### `forumfortress-flarum` (missing)
+
+#### [`forumfortress-flarum.admin.dashboard.disabled`](https://weblate.rob006.net/translate/flarum2/forumfortress-flarum/de/?q=context%3A%3D%22forumfortress-flarum.admin.dashboard.disabled%22)
+
+> Disabled
+
+```diff
++Deaktiviert
+```
+
+#### [`forumfortress-flarum.admin.dashboard.limited`](https://weblate.rob006.net/translate/flarum2/forumfortress-flarum/de/?q=context%3A%3D%22forumfortress-flarum.admin.dashboard.limited%22)
+
+> Limited
+
+```diff
++Eingeschränkt
+```
+
+#### [`forumfortress-flarum.admin.dashboard.setup_required`](https://weblate.rob006.net/translate/flarum2/forumfortress-flarum/de/?q=context%3A%3D%22forumfortress-flarum.admin.dashboard.setup_required%22)
+
+> Setup required
+
+```diff
++Einrichtung erforderlich
+```
 
 #### [`forumfortress-flarum.admin.settings.add_detected_proxy`](https://weblate.rob006.net/translate/flarum2/forumfortress-flarum/de/?q=context%3A%3D%22forumfortress-flarum.admin.settings.add_detected_proxy%22)
 

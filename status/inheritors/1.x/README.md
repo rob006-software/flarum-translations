@@ -10,16 +10,16 @@ are fully in sync and are not listed here.
 | [Chinese (Traditional)](zh_Hant.md) (`zh_Hant`) | 3 | 0 | 1 |
 | [Czech](cs.md) (`cs`) | 37 | 128 | 15 |
 | [Danish](da.md) (`da`) | 2 | 346 | 10 |
-| [Dutch](nl.md) (`nl`) | 0 | 147 | 7 |
-| [Estonian](et.md) (`et`) | 7 | 963 | 78 |
+| [Dutch](nl.md) (`nl`) | 0 | 146 | 7 |
+| [Estonian](et.md) (`et`) | 7 | 1160 | 78 |
 | [French](fr.md) (`fr`) | 1 | 0 | 1 |
-| [German](de.md) (`de`) | 6 | 7 | 5 |
-| [German (formal)](de@formal.md) (`de@formal`) | 5 | 7 | 4 |
+| [German](de.md) (`de`) | 8 | 10 | 5 |
+| [German (formal)](de@formal.md) (`de@formal`) | 7 | 10 | 4 |
 | [Hebrew](he.md) (`he`) | 1 | 39 | 2 |
 | [Japanese](ja.md) (`ja`) | 22 | 0 | 2 |
-| [Persian](fa.md) (`fa`) | 0 | 5 | 2 |
+| [Persian](fa.md) (`fa`) | 1 | 5 | 3 |
 | [Polish](pl.md) (`pl`) | 1 | 0 | 1 |
-| [Portuguese](pt.md) (`pt`) | 0 | 1436 | 45 |
+| [Portuguese](pt.md) (`pt`) | 0 | 1327 | 45 |
 | [Spanish](es.md) (`es`) | 3 | 8 | 2 |
 | [Spanish (formal)](es@formal.md) (`es@formal`) | 3 | 8 | 2 |
 | [Ukrainian](uk.md) (`uk`) | 40 | 14 | 6 |

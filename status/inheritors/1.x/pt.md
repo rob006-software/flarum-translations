@@ -2,7 +2,7 @@
 
 Translations for Portuguese (`pt`) are inherited from Flarum 1.x, but they can be adjusted
 independently after inheritance. This page lists all strings which have the same source string on both
-sides, but do not match between them: **0** are translated differently and **1436** are
+sides, but do not match between them: **0** are translated differently and **1327** are
 translated only in `pt`. Altogether they cover **45** components.
 
 <!-- {% raw %} -->
@@ -41,10 +41,10 @@ translated only in `pt`. Altogether they cover **45** components.
 | `fof-polls` | [32](#fof-polls-missing) |
 | `fof-profile-image-crop` | [3](#fof-profile-image-crop-missing) |
 | `fof-pwa` | [17](#fof-pwa-missing) |
-| `fof-seo` | [195](#fof-seo-missing) |
+| `fof-seo` | [97](#fof-seo-missing) |
 | `fof-share-social` | [20](#fof-share-social-missing) |
 | `fof-signature` | [17](#fof-signature-missing) |
-| `fof-sitemap` | [15](#fof-sitemap-missing) |
+| `fof-sitemap` | [4](#fof-sitemap-missing) |
 | `fof-split` | [1](#fof-split-missing) |
 | `fof-terms` | [48](#fof-terms-missing) |
 | `fof-upload` | [144](#fof-upload-missing) |
@@ -5257,30 +5257,6 @@ These strings are translated only in `pt`, so there is nothing to inherit from F
 
 ### `fof-seo` (missing)
 
-#### [`fof-seo.admin.common.close`](https://weblate.rob006.net/translate/flarum2/fof-seo/pt/?q=context%3A%3D%22fof-seo.admin.common.close%22)
-
-> Close
-
-```diff
-+Fechar
-```
-
-#### [`fof-seo.admin.common.learn_more`](https://weblate.rob006.net/translate/flarum2/fof-seo/pt/?q=context%3A%3D%22fof-seo.admin.common.learn_more%22)
-
-> Learn more
-
-```diff
-+Saiba mais
-```
-
-#### [`fof-seo.admin.common.save_changes`](https://weblate.rob006.net/translate/flarum2/fof-seo/pt/?q=context%3A%3D%22fof-seo.admin.common.save_changes%22)
-
-> Save changes
-
-```diff
-+Guardar alterações
-```
-
 #### [`fof-seo.admin.dashboard.widget.cta`](https://weblate.rob006.net/translate/flarum2/fof-seo/pt/?q=context%3A%3D%22fof-seo.admin.dashboard.widget.cta%22)
 
 > Do the health-check!
@@ -5305,38 +5281,6 @@ These strings are translated only in `pt`, so there is nothing to inherit from F
 +Verificação de saúde
 ```
 
-#### [`fof-seo.admin.header.search_engines_info`](https://weblate.rob006.net/translate/flarum2/fof-seo/pt/?q=context%3A%3D%22fof-seo.admin.header.search_engines_info%22)
-
-> Search engine information
-
-```diff
-+Informações sobre motores de pesquisa
-```
-
-#### [`fof-seo.admin.header.seo_settings`](https://weblate.rob006.net/translate/flarum2/fof-seo/pt/?q=context%3A%3D%22fof-seo.admin.header.seo_settings%22)
-
-> SEO settings
-
-```diff
-+Definições de SEO
-```
-
-#### [`fof-seo.admin.header.setup_ssl`](https://weblate.rob006.net/translate/flarum2/fof-seo/pt/?q=context%3A%3D%22fof-seo.admin.header.setup_ssl%22)
-
-> Set up SSL
-
-```diff
-+Configurar SSL
-```
-
-#### [`fof-seo.admin.header.sitemap_info`](https://weblate.rob006.net/translate/flarum2/fof-seo/pt/?q=context%3A%3D%22fof-seo.admin.header.sitemap_info%22)
-
-> Sitemap information
-
-```diff
-+Informações do sitemap
-```
-
 #### [`fof-seo.admin.header.title`](https://weblate.rob006.net/translate/flarum2/fof-seo/pt/?q=context%3A%3D%22fof-seo.admin.header.title%22)
 
 > Search Engine Optimization
@@ -5351,134 +5295,6 @@ These strings are translated only in `pt`, so there is nothing to inherit from F
 
 ```diff
 +Ferramentas
-```
-
-#### [`fof-seo.admin.modals.crawl_post.intro`](https://weblate.rob006.net/translate/flarum2/fof-seo/pt/?q=context%3A%3D%22fof-seo.admin.modals.crawl_post.intro%22)
-
-> &lt;b&gt;Read this dialog carefully.&lt;/b&gt; This function will only be executed on a page refresh on a discussion. You can always change this option later.
-
-```diff
-+<b>Leia este diálogo com atenção.</b> Esta função só será executada ao atualizar a página de uma discussão. Pode alterar esta opção mais tarde.
-```
-
-#### [`fof-seo.admin.modals.crawl_post.mode_all_title`](https://weblate.rob006.net/translate/flarum2/fof-seo/pt/?q=context%3A%3D%22fof-seo.admin.modals.crawl_post.mode_all_title%22)
-
-> Index all posts in a discussion (setting enabled)
-
-```diff
-+Indexar todas as publicações de uma discussão (definição ativada)
-```
-
-#### [`fof-seo.admin.modals.crawl_post.mode_main_help`](https://weblate.rob006.net/translate/flarum2/fof-seo/pt/?q=context%3A%3D%22fof-seo.admin.modals.crawl_post.mode_main_help%22)
-
-> Search engine will only show the main post in the search results. It won't affect loading speed when you navigate to it via forum links.
-
-```diff
-+O motor de pesquisa apresenta apenas a publicação principal nos resultados. Isto não afeta o tempo de carregamento quando acede à publicação através de ligações do fórum.
-```
-
-#### [`fof-seo.admin.modals.crawl_post.mode_main_title`](https://weblate.rob006.net/translate/flarum2/fof-seo/pt/?q=context%3A%3D%22fof-seo.admin.modals.crawl_post.mode_main_title%22)
-
-> Only index the main post (default)
-
-```diff
-+Indexar apenas a publicação principal (predefinição)
-```
-
-#### [`fof-seo.admin.modals.crawl_post.question`](https://weblate.rob006.net/translate/flarum2/fof-seo/pt/?q=context%3A%3D%22fof-seo.admin.modals.crawl_post.question%22)
-
-> Do you want to enable this feature?
-
-```diff
-+Pretende ativar esta funcionalidade?
-```
-
-#### [`fof-seo.admin.modals.crawl_post.switch_label`](https://weblate.rob006.net/translate/flarum2/fof-seo/pt/?q=context%3A%3D%22fof-seo.admin.modals.crawl_post.switch_label%22)
-
-> Crawl all posts (it's slower on page refresh, but search results will be better)
-
-```diff
-+Rastrear todas as publicações (mais lento ao atualizar a página, mas os resultados de pesquisa serão melhores)
-```
-
-#### [`fof-seo.admin.modals.crawl_post.title`](https://weblate.rob006.net/translate/flarum2/fof-seo/pt/?q=context%3A%3D%22fof-seo.admin.modals.crawl_post.title%22)
-
-> Post crawl settings
-
-```diff
-+Definições de rastreamento de publicações
-```
-
-#### [`fof-seo.admin.modals.dofollow.add_placeholder`](https://weblate.rob006.net/translate/flarum2/fof-seo/pt/?q=context%3A%3D%22fof-seo.admin.modals.dofollow.add_placeholder%22)
-
-> Allow a domain
-
-```diff
-+Permitir um domínio
-```
-
-#### [`fof-seo.admin.modals.dofollow.default_note`](https://weblate.rob006.net/translate/flarum2/fof-seo/pt/?q=context%3A%3D%22fof-seo.admin.modals.dofollow.default_note%22)
-
-> The domain you use for your Flarum instance is added to the list by default.
-
-```diff
-+O domínio utilizado pela sua instância do Flarum é adicionado à lista por predefinição.
-```
-
-#### [`fof-seo.admin.modals.dofollow.duplicate_error`](https://weblate.rob006.net/translate/flarum2/fof-seo/pt/?q=context%3A%3D%22fof-seo.admin.modals.dofollow.duplicate_error%22)
-
-> This domain is already present in your do-follow list.
-
-```diff
-+Este domínio já está na sua lista do-follow.
-```
-
-#### [`fof-seo.admin.modals.dofollow.intro`](https://weblate.rob006.net/translate/flarum2/fof-seo/pt/?q=context%3A%3D%22fof-seo.admin.modals.dofollow.intro%22)
-
-> Enter the &lt;b&gt;hostnames&lt;/b&gt; of the domains you want to add to the do-follow list.
-
-```diff
-+Introduza os <b>hostnames</b> dos domínios que pretende adicionar à lista do-follow.
-```
-
-#### [`fof-seo.admin.modals.dofollow.learn_more_line`](https://weblate.rob006.net/translate/flarum2/fof-seo/pt/?q=context%3A%3D%22fof-seo.admin.modals.dofollow.learn_more_line%22)
-
-> &lt;a&gt;Learn more&lt;/a&gt; about the do-follow list.
-
-```diff
-+<a>Saiba mais</a> sobre a lista do-follow.
-```
-
-#### [`fof-seo.admin.modals.dofollow.title`](https://weblate.rob006.net/translate/flarum2/fof-seo/pt/?q=context%3A%3D%22fof-seo.admin.modals.dofollow.title%22)
-
-> Do-follow list
-
-```diff
-+Lista do-follow
-```
-
-#### [`fof-seo.admin.pages.health.checks.crawl.button`](https://weblate.rob006.net/translate/flarum2/fof-seo/pt/?q=context%3A%3D%22fof-seo.admin.pages.health.checks.crawl.button%22)
-
-> Review post settings
-
-```diff
-+Rever definições de publicações
-```
-
-#### [`fof-seo.admin.pages.health.checks.crawl.label`](https://weblate.rob006.net/translate/flarum2/fof-seo/pt/?q=context%3A%3D%22fof-seo.admin.pages.health.checks.crawl.label%22)
-
-> Review discussion post crawl settings
-
-```diff
-+Reveja as definições de rastreamento de publicações
-```
-
-#### [`fof-seo.admin.pages.health.checks.crawl.reason`](https://weblate.rob006.net/translate/flarum2/fof-seo/pt/?q=context%3A%3D%22fof-seo.admin.pages.health.checks.crawl.reason%22)
-
-> You will need to review this setting to pass.
-
-```diff
-+Tem de rever esta definição para que a verificação passe.
 ```
 
 #### [`fof-seo.admin.pages.health.checks.description.button`](https://weblate.rob006.net/translate/flarum2/fof-seo/pt/?q=context%3A%3D%22fof-seo.admin.pages.health.checks.description.button%22)
@@ -5521,38 +5337,6 @@ These strings are translated only in `pt`, so there is nothing to inherit from F
 +A descrição do seu fórum tem menos de 20 caracteres. Amplie-a para obter melhores resultados de pesquisa.
 ```
 
-#### [`fof-seo.admin.pages.health.checks.keywords.button`](https://weblate.rob006.net/translate/flarum2/fof-seo/pt/?q=context%3A%3D%22fof-seo.admin.pages.health.checks.keywords.button%22)
-
-> Update keywords
-
-```diff
-+Atualizar palavras-chave
-```
-
-#### [`fof-seo.admin.pages.health.checks.keywords.label`](https://weblate.rob006.net/translate/flarum2/fof-seo/pt/?q=context%3A%3D%22fof-seo.admin.pages.health.checks.keywords.label%22)
-
-> Checks whether your forum has keywords set up
-
-```diff
-+Verifica se o seu fórum tem palavras-chave definidas
-```
-
-#### [`fof-seo.admin.pages.health.checks.keywords.reason`](https://weblate.rob006.net/translate/flarum2/fof-seo/pt/?q=context%3A%3D%22fof-seo.admin.pages.health.checks.keywords.reason%22)
-
-> You did not set up a forum keywords yet!
-
-```diff
-+Ainda não definiu palavras-chave para o fórum.
-```
-
-#### [`fof-seo.admin.pages.health.checks.meta_tags.label`](https://weblate.rob006.net/translate/flarum2/fof-seo/pt/?q=context%3A%3D%22fof-seo.admin.pages.health.checks.meta_tags.label%22)
-
-> Checks whether your forum has meta tags available (generated by this plugin)
-
-```diff
-+Verifica se o seu fórum tem meta tags disponíveis (geradas por este plugin)
-```
-
 #### [`fof-seo.admin.pages.health.checks.review.button`](https://weblate.rob006.net/translate/flarum2/fof-seo/pt/?q=context%3A%3D%22fof-seo.admin.pages.health.checks.review.button%22)
 
 > Ok! I reviewed them!
@@ -5575,30 +5359,6 @@ These strings are translated only in `pt`, so there is nothing to inherit from F
 
 ```diff
 +Está na altura de rever novamente as suas definições de SEO.
-```
-
-#### [`fof-seo.admin.pages.health.checks.robots.button`](https://weblate.rob006.net/translate/flarum2/fof-seo/pt/?q=context%3A%3D%22fof-seo.admin.pages.health.checks.robots.button%22)
-
-> Read more about adding a robots.txt
-
-```diff
-+Ler mais sobre como adicionar um robots.txt
-```
-
-#### [`fof-seo.admin.pages.health.checks.robots.label`](https://weblate.rob006.net/translate/flarum2/fof-seo/pt/?q=context%3A%3D%22fof-seo.admin.pages.health.checks.robots.label%22)
-
-> Checks whether your forum has a robots.txt available
-
-```diff
-+Verifica se o seu fórum tem um robots.txt disponível
-```
-
-#### [`fof-seo.admin.pages.health.checks.robots.reason`](https://weblate.rob006.net/translate/flarum2/fof-seo/pt/?q=context%3A%3D%22fof-seo.admin.pages.health.checks.robots.reason%22)
-
-> Your robots.txt is provided by the FriendsOfFlarum Sitemap extension. Install and enable it to make a robots.txt available to search engines.
-
-```diff
-+A extensão FriendsOfFlarum Sitemap fornece o ficheiro robots.txt. Instale e ative a extensão para disponibilizar esse ficheiro aos motores de pesquisa.
 ```
 
 #### [`fof-seo.admin.pages.health.checks.search_engines.button`](https://weblate.rob006.net/translate/flarum2/fof-seo/pt/?q=context%3A%3D%22fof-seo.admin.pages.health.checks.search_engines.button%22)
@@ -5625,30 +5385,6 @@ These strings are translated only in `pt`, so there is nothing to inherit from F
 +Tem de rever esta opção para que a verificação passe.
 ```
 
-#### [`fof-seo.admin.pages.health.checks.sitemap.button`](https://weblate.rob006.net/translate/flarum2/fof-seo/pt/?q=context%3A%3D%22fof-seo.admin.pages.health.checks.sitemap.button%22)
-
-> Read more about adding a sitemap
-
-```diff
-+Ler mais sobre como adicionar um sitemap
-```
-
-#### [`fof-seo.admin.pages.health.checks.sitemap.label`](https://weblate.rob006.net/translate/flarum2/fof-seo/pt/?q=context%3A%3D%22fof-seo.admin.pages.health.checks.sitemap.label%22)
-
-> Checks whether your forum has a sitemap available
-
-```diff
-+Verifica se o seu fórum tem um sitemap disponível
-```
-
-#### [`fof-seo.admin.pages.health.checks.sitemap.reason`](https://weblate.rob006.net/translate/flarum2/fof-seo/pt/?q=context%3A%3D%22fof-seo.admin.pages.health.checks.sitemap.reason%22)
-
-> It is highly recommended to install the FriendsOfFlarum Sitemap extension!
-
-```diff
-+É altamente recomendado instalar a extensão FriendsOfFlarum sitemap!
-```
-
 #### [`fof-seo.admin.pages.health.checks.social_media.button`](https://weblate.rob006.net/translate/flarum2/fof-seo/pt/?q=context%3A%3D%22fof-seo.admin.pages.health.checks.social_media.button%22)
 
 > Update image
@@ -5663,46 +5399,6 @@ These strings are translated only in `pt`, so there is nothing to inherit from F
 
 ```diff
 +Configure uma imagem de redes sociais
-```
-
-#### [`fof-seo.admin.pages.health.checks.social_media.reason`](https://weblate.rob006.net/translate/flarum2/fof-seo/pt/?q=context%3A%3D%22fof-seo.admin.pages.health.checks.social_media.reason%22)
-
-> You did not set a social media image for your forum. It is recommended to set one. Your favicon will now be used as preview on social media.
-
-```diff
-+Ainda não definiu uma imagem do fórum para as redes sociais. É aconselhável definir uma. Até lá, o ícone do fórum será usado nas pré-visualizações nas redes sociais.
-```
-
-#### [`fof-seo.admin.pages.health.checks.ssl.button`](https://weblate.rob006.net/translate/flarum2/fof-seo/pt/?q=context%3A%3D%22fof-seo.admin.pages.health.checks.ssl.button%22)
-
-> How to set up SSL
-
-```diff
-+Como configurar SSL
-```
-
-#### [`fof-seo.admin.pages.health.checks.ssl.label`](https://weblate.rob006.net/translate/flarum2/fof-seo/pt/?q=context%3A%3D%22fof-seo.admin.pages.health.checks.ssl.label%22)
-
-> Checks whether your site has a secure connection available (SSL/TLS)
-
-```diff
-+Verifica se o seu site tem uma ligação segura disponível (SSL/TLS)
-```
-
-#### [`fof-seo.admin.pages.health.checks.ssl.reason`](https://weblate.rob006.net/translate/flarum2/fof-seo/pt/?q=context%3A%3D%22fof-seo.admin.pages.health.checks.ssl.reason%22)
-
-> Your forum does not force a SSL/TLS connection (a secure connection to your website). Most search engines won't index your website or lower your ranking if you have no secure connection available.
-
-```diff
-+O fórum não redireciona obrigatoriamente para uma ligação segura SSL/TLS. Sem uma ligação segura, a maioria dos motores de pesquisa não indexa o sítio ou coloca-o mais abaixo nos resultados.
-```
-
-#### [`fof-seo.admin.pages.health.default_button`](https://weblate.rob006.net/translate/flarum2/fof-seo/pt/?q=context%3A%3D%22fof-seo.admin.pages.health.default_button%22)
-
-> Update setting
-
-```diff
-+Atualizar definição
 ```
 
 #### [`fof-seo.admin.pages.health.legend`](https://weblate.rob006.net/translate/flarum2/fof-seo/pt/?q=context%3A%3D%22fof-seo.admin.pages.health.legend%22)
@@ -5745,310 +5441,6 @@ These strings are translated only in `pt`, so there is nothing to inherit from F
 +Técnica
 ```
 
-#### [`fof-seo.admin.pages.search_engines.bing_heading`](https://weblate.rob006.net/translate/flarum2/fof-seo/pt/?q=context%3A%3D%22fof-seo.admin.pages.search_engines.bing_heading%22)
-
-> Add your website to the Bing search results
-
-```diff
-+Bing Webmaster Tools
-```
-
-#### [`fof-seo.admin.pages.search_engines.bing_sitemap`](https://weblate.rob006.net/translate/flarum2/fof-seo/pt/?q=context%3A%3D%22fof-seo.admin.pages.search_engines.bing_sitemap%22)
-
-> Don't forget to configure your sitemap URL. After you verified your website you're all set and Bing will now index your website.
-
-```diff
-+Submeter sitemap ao Bing
-```
-
-#### [`fof-seo.admin.pages.search_engines.bing_visit`](https://weblate.rob006.net/translate/flarum2/fof-seo/pt/?q=context%3A%3D%22fof-seo.admin.pages.search_engines.bing_visit%22)
-
-> If you want to add your website to the Bing search results, visit the {link} and complete the given steps. Not all fields are required.
-
-```diff
-+Se pretende adicionar o seu site aos resultados de pesquisa do Bing, visite o {link} e conclua os passos indicados. Nem todos os campos são obrigatórios.
-```
-
-#### [`fof-seo.admin.pages.search_engines.confirm_button`](https://weblate.rob006.net/translate/flarum2/fof-seo/pt/?q=context%3A%3D%22fof-seo.admin.pages.search_engines.confirm_button%22)
-
-> I have read this
-
-```diff
-+Confirmei que submeti o meu sitemap
-```
-
-#### [`fof-seo.admin.pages.search_engines.google_heading`](https://weblate.rob006.net/translate/flarum2/fof-seo/pt/?q=context%3A%3D%22fof-seo.admin.pages.search_engines.google_heading%22)
-
-> Add your website to the Google search results
-
-```diff
-+Google Search Console
-```
-
-#### [`fof-seo.admin.pages.search_engines.google_sitemap`](https://weblate.rob006.net/translate/flarum2/fof-seo/pt/?q=context%3A%3D%22fof-seo.admin.pages.search_engines.google_sitemap%22)
-
-> When you completed the registration in the Google Search Console, visit the &lt;b&gt;Sitemaps&lt;/b&gt; page. Pass your &lt;b&gt;sitemap.xml&lt;/b&gt; to Google. Make sure that Google can crawl your sitemap and will keep doing this.
-
-```diff
-+Após concluir o registo na Google Search Console, visite a página <b>Sitemaps</b>. Submeta o seu <b>sitemap.xml</b> ao Google. Certifique-se de que o Google consegue rastrear o seu sitemap e continuará a fazê-lo.
-```
-
-#### [`fof-seo.admin.pages.search_engines.google_visit`](https://weblate.rob006.net/translate/flarum2/fof-seo/pt/?q=context%3A%3D%22fof-seo.admin.pages.search_engines.google_visit%22)
-
-> If you want to add your website to the Google search results, visit the {link}. You'll need to add your website and verify that you're the owner of the associated domain name.
-
-```diff
-+Se pretende adicionar o seu site aos resultados de pesquisa do Google, visite o {link}. Terá de adicionar o seu site e verificar que é o proprietário do nome de domínio associado.
-```
-
-#### [`fof-seo.admin.pages.search_engines.google_www`](https://weblate.rob006.net/translate/flarum2/fof-seo/pt/?q=context%3A%3D%22fof-seo.admin.pages.search_engines.google_www%22)
-
-> When you enter your domain you need to answer the following question for yourself: Do you want to use the 'www' sub-domain in the search results? You can &lt;strong&gt;not&lt;/strong&gt; change this later. Registering your domain in the Google Search Console multiple times won't result in a better ranking.
-
-```diff
-+Ao introduzir o seu domínio, precisa de responder à seguinte questão: pretende utilizar o subdomínio 'www' nos resultados de pesquisa? <strong>Não</strong> poderá alterar isto mais tarde. Registar o seu domínio várias vezes na Google Search Console não resultará numa melhor classificação.
-```
-
-#### [`fof-seo.admin.pages.search_engines.heading`](https://weblate.rob006.net/translate/flarum2/fof-seo/pt/?q=context%3A%3D%22fof-seo.admin.pages.search_engines.heading%22)
-
-> Submit your website to Search Engines
-
-```diff
-+Registar o sítio nos motores de pesquisa
-```
-
-#### [`fof-seo.admin.pages.search_engines.intro`](https://weblate.rob006.net/translate/flarum2/fof-seo/pt/?q=context%3A%3D%22fof-seo.admin.pages.search_engines.intro%22)
-
-> It is good practice to let Search Engines know your site is exists. This page will guide you in doing this succesfully.
-
-```diff
-+É útil dar a conhecer o seu sítio aos motores de pesquisa. Esta página explica como o fazer.
-```
-
-#### [`fof-seo.admin.pages.search_engines.sitemap_tip`](https://weblate.rob006.net/translate/flarum2/fof-seo/pt/?q=context%3A%3D%22fof-seo.admin.pages.search_engines.sitemap_tip%22)
-
-> It is recommended to have a sitemap ready before completing this guide. If you don't have a sitemap yet, &lt;a&gt;click here to read more about them&lt;/a&gt;.
-
-```diff
-+Recomenda-se ter um sitemap pronto antes de concluir este guia. Se ainda não tem um sitemap, <a>clique aqui para saber mais sobre eles</a>.
-```
-
-#### [`fof-seo.admin.pages.search_engines.yahoo_body`](https://weblate.rob006.net/translate/flarum2/fof-seo/pt/?q=context%3A%3D%22fof-seo.admin.pages.search_engines.yahoo_body%22)
-
-> If you want to add your website to the Yahoo search results, finish your Bing search results registration. Yahoo will use that data.
-
-```diff
-+O Yahoo utiliza o índice do Bing. Ao submeter ao Bing, também estará a submeter ao Yahoo.
-```
-
-#### [`fof-seo.admin.pages.search_engines.yahoo_heading`](https://weblate.rob006.net/translate/flarum2/fof-seo/pt/?q=context%3A%3D%22fof-seo.admin.pages.search_engines.yahoo_heading%22)
-
-> Add your website to the Yahoo search results
-
-```diff
-+Yahoo
-```
-
-#### [`fof-seo.admin.pages.search_engines.yandex_heading`](https://weblate.rob006.net/translate/flarum2/fof-seo/pt/?q=context%3A%3D%22fof-seo.admin.pages.search_engines.yandex_heading%22)
-
-> Add your website to the Yandex search results
-
-```diff
-+Yandex Webmaster
-```
-
-#### [`fof-seo.admin.pages.search_engines.yandex_sitemap`](https://weblate.rob006.net/translate/flarum2/fof-seo/pt/?q=context%3A%3D%22fof-seo.admin.pages.search_engines.yandex_sitemap%22)
-
-> Don't forget to configure the sitemap in the Yandex.Webmaster.
-
-```diff
-+Submeter sitemap ao Yandex
-```
-
-#### [`fof-seo.admin.pages.search_engines.yandex_visit`](https://weblate.rob006.net/translate/flarum2/fof-seo/pt/?q=context%3A%3D%22fof-seo.admin.pages.search_engines.yandex_visit%22)
-
-> If you want to add your website to the Yandex search results, visit the {link} and follow the given steps.
-
-```diff
-+Se pretende adicionar o seu site aos resultados de pesquisa do Yandex, visite o {link} e siga os passos indicados.
-```
-
-#### [`fof-seo.admin.pages.sitemap.generated_note`](https://weblate.rob006.net/translate/flarum2/fof-seo/pt/?q=context%3A%3D%22fof-seo.admin.pages.sitemap.generated_note%22)
-
-> The sitemap file is automatically generated and does not need any maintenance.
-
-```diff
-+O sitemap é gerado automaticamente por esta extensão.
-```
-
-#### [`fof-seo.admin.pages.sitemap.just_installed_body`](https://weblate.rob006.net/translate/flarum2/fof-seo/pt/?q=context%3A%3D%22fof-seo.admin.pages.sitemap.just_installed_body%22)
-
-> In that case, activate it by clicking the extension in the sidebar at the left . Then this warning will disappear.
-
-```diff
-+Nesse caso, clique na extensão na barra lateral esquerda e ative-a. O aviso desaparecerá.
-```
-
-#### [`fof-seo.admin.pages.sitemap.just_installed_heading`](https://weblate.rob006.net/translate/flarum2/fof-seo/pt/?q=context%3A%3D%22fof-seo.admin.pages.sitemap.just_installed_heading%22)
-
-> I just installed the extension
-
-```diff
-+Acabou de instalar a extensão?
-```
-
-#### [`fof-seo.admin.pages.sitemap.robots_body`](https://weblate.rob006.net/translate/flarum2/fof-seo/pt/?q=context%3A%3D%22fof-seo.admin.pages.sitemap.robots_body%22)
-
-> The same extension also generates a &lt;b&gt;robots.txt&lt;/b&gt; for your forum. This file tells search engines which areas they may crawl and points them to your sitemap, so installing it takes care of both files at once — there is nothing extra to configure.
-
-```diff
-+A mesma extensão também gera um ficheiro <b>robots.txt</b> para o fórum. O ficheiro indica aos motores de pesquisa as áreas que podem rastrear e onde encontrar o mapa do sítio. A instalação da extensão trata dos dois ficheiros sem configuração adicional.
-```
-
-#### [`fof-seo.admin.pages.sitemap.robots_heading`](https://weblate.rob006.net/translate/flarum2/fof-seo/pt/?q=context%3A%3D%22fof-seo.admin.pages.sitemap.robots_heading%22)
-
-> What about robots.txt?
-
-```diff
-+Ficheiro robots.txt
-```
-
-#### [`fof-seo.admin.pages.sitemap.which_extension_body`](https://weblate.rob006.net/translate/flarum2/fof-seo/pt/?q=context%3A%3D%22fof-seo.admin.pages.sitemap.which_extension_body%22)
-
-> {link} is the suggested extension to install for Flarum. We strongly recommend you to install and activate this extension.
-
-```diff
-+{link} é a extensão sugerida para instalar no Flarum. Recomendamos vivamente que instale e ative esta extensão.
-```
-
-#### [`fof-seo.admin.pages.sitemap.which_extension_details`](https://weblate.rob006.net/translate/flarum2/fof-seo/pt/?q=context%3A%3D%22fof-seo.admin.pages.sitemap.which_extension_details%22)
-
-> This extension will make sure crawlers will find your forum &lt;b&gt;discussions&lt;/b&gt;, &lt;b&gt;tags&lt;/b&gt; (when extension is enabled) and &lt;b&gt;Pages&lt;/b&gt; extension (when extension is installed and enabled). It will automatically make an sitemap.xml available.
-
-```diff
-+Esta extensão garante que os rastreadores encontrem as <b>discussões</b> do seu fórum, as <b>etiquetas</b> (quando a extensão está ativada) e a extensão <b>Pages</b> (quando instalada e ativada). Disponibiliza automaticamente um sitemap.xml.
-```
-
-#### [`fof-seo.admin.pages.sitemap.which_extension_heading`](https://weblate.rob006.net/translate/flarum2/fof-seo/pt/?q=context%3A%3D%22fof-seo.admin.pages.sitemap.which_extension_heading%22)
-
-> What extension should I install?
-
-```diff
-+Qual extensão de sitemap devo utilizar?
-```
-
-#### [`fof-seo.admin.pages.sitemap.why_body`](https://weblate.rob006.net/translate/flarum2/fof-seo/pt/?q=context%3A%3D%22fof-seo.admin.pages.sitemap.why_body%22)
-
-> A sitemap is a XML file with a list of all the available pages on your website. It will be used by crawlers and search engines to find pages on your website.
-
-```diff
-+Um mapa do sítio é um ficheiro XML que lista as páginas disponíveis. Os rastreadores e os motores de pesquisa utilizam-no para encontrar as páginas do seu sítio.
-```
-
-#### [`fof-seo.admin.pages.sitemap.why_heading`](https://weblate.rob006.net/translate/flarum2/fof-seo/pt/?q=context%3A%3D%22fof-seo.admin.pages.sitemap.why_heading%22)
-
-> Why should you use a sitemap?
-
-```diff
-+Porquê um sitemap?
-```
-
-#### [`fof-seo.admin.pages.ssl.added_heading`](https://weblate.rob006.net/translate/flarum2/fof-seo/pt/?q=context%3A%3D%22fof-seo.admin.pages.ssl.added_heading%22)
-
-> Okay, I added SSL!
-
-```diff
-+SSL configurado?
-```
-
-#### [`fof-seo.admin.pages.ssl.how_body`](https://weblate.rob006.net/translate/flarum2/fof-seo/pt/?q=context%3A%3D%22fof-seo.admin.pages.ssl.how_body%22)
-
-> For people who are using a webhosting, the most common way is to enter the webhosting panel, go to the hosting-settings of your website and click SSL. You can follow the steps to add SSL to your website. The most webhosting companies nowadays are supporting the popular certificate issuer {link}.
-
-```diff
-+Para quem utiliza um alojamento web, o caminho mais comum é entrar no painel do alojamento, ir às definições de alojamento do seu site e clicar em SSL. Pode seguir os passos para adicionar SSL ao seu site. Hoje em dia, a maioria das empresas de alojamento suporta o popular emissor de certificados {link}.
-```
-
-#### [`fof-seo.admin.pages.ssl.how_heading`](https://weblate.rob006.net/translate/flarum2/fof-seo/pt/?q=context%3A%3D%22fof-seo.admin.pages.ssl.how_heading%22)
-
-> How to add SSL to your website?
-
-```diff
-+Como configurar o SSL?
-```
-
-#### [`fof-seo.admin.pages.ssl.intro_body`](https://weblate.rob006.net/translate/flarum2/fof-seo/pt/?q=context%3A%3D%22fof-seo.admin.pages.ssl.intro_body%22)
-
-> Safety and privacy awareness on the web is on the rise. &lt;b&gt;Almost every&lt;/b&gt; developer/website owner want their website safe to use for their visitors so they won't need to be afraid that their data will be compromised by hackers or website-impersonators.
-
-```diff
-+A consciência sobre segurança e privacidade na web está a crescer. <b>Quase todos</b> os programadores/proprietários de sites querem que o seu site seja seguro para os visitantes, para que não precisem de temer que os seus dados sejam comprometidos por hackers ou por quem se faz passar pelo site.
-```
-
-#### [`fof-seo.admin.pages.ssl.intro_heading`](https://weblate.rob006.net/translate/flarum2/fof-seo/pt/?q=context%3A%3D%22fof-seo.admin.pages.ssl.intro_heading%22)
-
-> Why do I need an secure connection?
-
-```diff
-+SSL e SEO
-```
-
-#### [`fof-seo.admin.pages.ssl.no_ssl_body`](https://weblate.rob006.net/translate/flarum2/fof-seo/pt/?q=context%3A%3D%22fof-seo.admin.pages.ssl.no_ssl_body%22)
-
-> In that case, you can uninstall this extension as search engines &lt;b&gt;won't index your forum&lt;/b&gt; or rank them far below other sites due safety reasons.
-
-```diff
-+Nesse caso, pode desinstalar esta extensão. Por razões de segurança, os motores de pesquisa <b>podem deixar de indexar o fórum</b> ou colocá-lo muito abaixo de outros sítios nos resultados.
-```
-
-#### [`fof-seo.admin.pages.ssl.no_ssl_heading`](https://weblate.rob006.net/translate/flarum2/fof-seo/pt/?q=context%3A%3D%22fof-seo.admin.pages.ssl.no_ssl_heading%22)
-
-> What if I do not want to add SSL?
-
-```diff
-+E se eu não quiser adicionar SSL?
-```
-
-#### [`fof-seo.admin.pages.ssl.rankings_body`](https://weblate.rob006.net/translate/flarum2/fof-seo/pt/?q=context%3A%3D%22fof-seo.admin.pages.ssl.rankings_body%22)
-
-> When you do not have a secure connection to your website, search engines will rank your site much lower then other sites, or even won't index it.
-
-```diff
-+Quando o sítio não usa uma ligação segura, os motores de pesquisa podem colocá-lo abaixo de outros nos resultados ou deixar de o indexar.
-```
-
-#### [`fof-seo.admin.pages.ssl.rankings_body_ssl`](https://weblate.rob006.net/translate/flarum2/fof-seo/pt/?q=context%3A%3D%22fof-seo.admin.pages.ssl.rankings_body_ssl%22)
-
-> When you have SSL available, your website will get an higher rank and will be indexed.
-
-```diff
-+O seu site já utiliza SSL. Excelente!
-```
-
-#### [`fof-seo.admin.pages.ssl.rankings_heading`](https://weblate.rob006.net/translate/flarum2/fof-seo/pt/?q=context%3A%3D%22fof-seo.admin.pages.ssl.rankings_heading%22)
-
-> Search engines {icon} secure connections
-
-```diff
-+Os motores de pesquisa {icon} ligações seguras
-```
-
-#### [`fof-seo.admin.pages.ssl.what_body`](https://weblate.rob006.net/translate/flarum2/fof-seo/pt/?q=context%3A%3D%22fof-seo.admin.pages.ssl.what_body%22)
-
-> The most people know &lt;b&gt;https&lt;/b&gt; that's used for secure connections as SSL: &lt;i&gt;Secure Sockets Layer&lt;/i&gt;. Officially it's called TLS: &lt;i&gt;Transport Layer Security&lt;/i&gt;. This method is used to create a secure connection to your webserver what will prevent attackers or other webservers to impersonate your website and keep your visitors safe. The SSL connection will be broken if that happens and the visitors browsers will warning the user that's it's not trusted.
-
-```diff
-+A maioria das pessoas conhece o <b>https</b> utilizado em ligações seguras como SSL: <i>Secure Sockets Layer</i>. Oficialmente chama-se TLS: <i>Transport Layer Security</i>. Este método é utilizado para criar uma ligação segura ao seu servidor web, o que impede que atacantes ou outros servidores se façam passar pelo seu site e mantém os seus visitantes seguros. Se isso acontecer, a ligação SSL será quebrada e o navegador do visitante avisará que não é de confiança.
-```
-
-#### [`fof-seo.admin.pages.ssl.what_heading`](https://weblate.rob006.net/translate/flarum2/fof-seo/pt/?q=context%3A%3D%22fof-seo.admin.pages.ssl.what_heading%22)
-
-> What is SSL or TLS?
-
-```diff
-+O que é o SSL?
-```
-
 #### [`fof-seo.admin.permissions.category_label`](https://weblate.rob006.net/translate/flarum2/fof-seo/pt/?q=context%3A%3D%22fof-seo.admin.permissions.category_label%22)
 
 > SEO
@@ -6065,44 +5457,12 @@ These strings are translated only in `pt`, so there is nothing to inherit from F
 +Permitir configurar SEO
 ```
 
-#### [`fof-seo.admin.settings.crawl.button`](https://weblate.rob006.net/translate/flarum2/fof-seo/pt/?q=context%3A%3D%22fof-seo.admin.settings.crawl.button%22)
-
-> Setup post crawl settings
-
-```diff
-+Configurar rastreamento de publicações
-```
-
-#### [`fof-seo.admin.settings.crawl.heading`](https://weblate.rob006.net/translate/flarum2/fof-seo/pt/?q=context%3A%3D%22fof-seo.admin.settings.crawl.heading%22)
-
-> Discussion post crawl settings
-
-```diff
-+Rastreamento de publicações
-```
-
-#### [`fof-seo.admin.settings.crawl.help`](https://weblate.rob006.net/translate/flarum2/fof-seo/pt/?q=context%3A%3D%22fof-seo.admin.settings.crawl.help%22)
-
-> This is an important setting about crawling your discussion posts in search results.
-
-```diff
-+Define como os motores de pesquisa rastreiam as publicações das discussões para as apresentar nos resultados.
-```
-
 #### [`fof-seo.admin.settings.indexing.heading`](https://weblate.rob006.net/translate/flarum2/fof-seo/pt/?q=context%3A%3D%22fof-seo.admin.settings.indexing.heading%22)
 
 > Indexing controls
 
 ```diff
 +Indexação
-```
-
-#### [`fof-seo.admin.settings.indexing.profiles_help`](https://weblate.rob006.net/translate/flarum2/fof-seo/pt/?q=context%3A%3D%22fof-seo.admin.settings.indexing.profiles_help%22)
-
-> When enabled, user profile pages emit a 'noindex' meta tag so they are kept out of search results. Links on the page are still followed, so crawlers can still reach the content they point to.
-
-```diff
-+Selecione os perfis de indexação para o seu fórum.
 ```
 
 #### [`fof-seo.admin.settings.indexing.profiles_label`](https://weblate.rob006.net/translate/flarum2/fof-seo/pt/?q=context%3A%3D%22fof-seo.admin.settings.indexing.profiles_label%22)
@@ -6121,14 +5481,6 @@ These strings are translated only in `pt`, so there is nothing to inherit from F
 +Configurar etiquetas
 ```
 
-#### [`fof-seo.admin.settings.indexing.tags_help`](https://weblate.rob006.net/translate/flarum2/fof-seo/pt/?q=context%3A%3D%22fof-seo.admin.settings.indexing.tags_help%22)
-
-> Discussions in the selected tags (and those tags' own listing pages) will be kept out of search results with a 'noindex' meta tag. Links are still followed. Selecting a parent tag also covers its child tags.
-
-```diff
-+As discussões com as etiquetas selecionadas e as páginas dessas etiquetas ficam fora dos resultados de pesquisa através da metaetiqueta «noindex». Os motores de pesquisa continuam a seguir as ligações. A seleção de uma etiqueta principal também abrange as suas subetiquetas.
-```
-
 #### [`fof-seo.admin.settings.indexing.tags_none_selected`](https://weblate.rob006.net/translate/flarum2/fof-seo/pt/?q=context%3A%3D%22fof-seo.admin.settings.indexing.tags_none_selected%22)
 
 > No tags excluded from indexing.
@@ -6137,124 +5489,12 @@ These strings are translated only in `pt`, so there is nothing to inherit from F
 +Nenhuma etiqueta selecionada
 ```
 
-#### [`fof-seo.admin.settings.info.maintain`](https://weblate.rob006.net/translate/flarum2/fof-seo/pt/?q=context%3A%3D%22fof-seo.admin.settings.info.maintain%22)
-
-> Check all your settings when you first setup this extensions. Maintain them to get the best search results.
-
-```diff
-+Verifique todas as definições ao configurar esta extensão pela primeira vez. Mantenha-as atualizadas para obter os melhores resultados de pesquisa.
-```
-
-#### [`fof-seo.admin.settings.info.overview`](https://weblate.rob006.net/translate/flarum2/fof-seo/pt/?q=context%3A%3D%22fof-seo.admin.settings.info.overview%22)
-
-> This page contains some other settings from around the admin area. However, it's good to have a good overview about these settings. Do not forget to do the SEO check.
-
-```diff
-+Esta página contém algumas outras definições de toda a área de administração. Ainda assim, é bom ter uma boa visão geral das mesmas. Não se esqueça de fazer a verificação de SEO.
-```
-
-#### [`fof-seo.admin.settings.keywords.comma_note`](https://weblate.rob006.net/translate/flarum2/fof-seo/pt/?q=context%3A%3D%22fof-seo.admin.settings.keywords.comma_note%22)
-
-> Note: Separate keywords with a comma.
-
-```diff
-+Nota: Separe as palavras-chave com vírgula.
-```
-
-#### [`fof-seo.admin.settings.keywords.example`](https://weblate.rob006.net/translate/flarum2/fof-seo/pt/?q=context%3A%3D%22fof-seo.admin.settings.keywords.example%22)
-
-> Example: flarum, web development, forum, apples, security
-
-```diff
-+Exemplo: flarum, desenvolvimento web, fórum, maçãs, segurança
-```
-
-#### [`fof-seo.admin.settings.keywords.heading`](https://weblate.rob006.net/translate/flarum2/fof-seo/pt/?q=context%3A%3D%22fof-seo.admin.settings.keywords.heading%22)
-
-> Forum keywords
-
-```diff
-+Palavras-chave do fórum
-```
-
-#### [`fof-seo.admin.settings.keywords.help`](https://weblate.rob006.net/translate/flarum2/fof-seo/pt/?q=context%3A%3D%22fof-seo.admin.settings.keywords.help%22)
-
-> Enter one or more keywords that describes your forum.
-
-```diff
-+Introduza uma ou mais palavras-chave que descrevam o seu fórum.
-```
-
-#### [`fof-seo.admin.settings.keywords.placeholder`](https://weblate.rob006.net/translate/flarum2/fof-seo/pt/?q=context%3A%3D%22fof-seo.admin.settings.keywords.placeholder%22)
-
-> Add a few keywords
-
-```diff
-+Adicione algumas palavras-chave
-```
-
-#### [`fof-seo.admin.settings.new_tab.heading`](https://weblate.rob006.net/translate/flarum2/fof-seo/pt/?q=context%3A%3D%22fof-seo.admin.settings.new_tab.heading%22)
-
-> Open external links in new tab
-
-```diff
-+Abrir ligações em novo separador
-```
-
-#### [`fof-seo.admin.settings.new_tab.help`](https://weblate.rob006.net/translate/flarum2/fof-seo/pt/?q=context%3A%3D%22fof-seo.admin.settings.new_tab.help%22)
-
-> This extension will also make sure that external links (to other domains) open in a new tab. Currently it is not possible to disable this setting.
-
-```diff
-+Quando ativado, as ligações externas serão abertas num novo separador.
-```
-
-#### [`fof-seo.admin.settings.nofollow.button`](https://weblate.rob006.net/translate/flarum2/fof-seo/pt/?q=context%3A%3D%22fof-seo.admin.settings.nofollow.button%22)
-
-> Open domain do-follow list
-
-```diff
-+Configurar lista do-follow
-```
-
-#### [`fof-seo.admin.settings.nofollow.heading`](https://weblate.rob006.net/translate/flarum2/fof-seo/pt/?q=context%3A%3D%22fof-seo.admin.settings.nofollow.heading%22)
-
-> No-follow links
-
-```diff
-+Ligações nofollow
-```
-
-#### [`fof-seo.admin.settings.nofollow.help_dofollow`](https://weblate.rob006.net/translate/flarum2/fof-seo/pt/?q=context%3A%3D%22fof-seo.admin.settings.nofollow.help_dofollow%22)
-
-> With this setting you are able to add domains to the 'do-follow' list. For example, you can add &lt;i&gt;flarum.org&lt;/i&gt; to make sure links to this website do not receive a 'nofollow' attribute.
-
-```diff
-+Com esta definição pode adicionar domínios à lista 'do-follow'. Por exemplo, pode adicionar <i>flarum.org</i> para garantir que as ligações para este site não recebam o atributo 'nofollow'.
-```
-
 #### [`fof-seo.admin.settings.social_media_image.heading`](https://weblate.rob006.net/translate/flarum2/fof-seo/pt/?q=context%3A%3D%22fof-seo.admin.settings.social_media_image.heading%22)
 
 > Social media image
 
 ```diff
 +Imagem para redes sociais
-```
-
-#### [`fof-seo.admin.settings.social_media_image.help_size`](https://weblate.rob006.net/translate/flarum2/fof-seo/pt/?q=context%3A%3D%22fof-seo.admin.settings.social_media_image.help_size%22)
-
-> Expecting a square image. Recommended size is 1200x1200 pixels. Otherwise use a landscape image, recommended size is 1200x630.
-
-```diff
-+Tamanho recomendado: 1200x630 pixels.
-```
-
-#### [`fof-seo.admin.settings.social_media_image.help_usage`](https://weblate.rob006.net/translate/flarum2/fof-seo/pt/?q=context%3A%3D%22fof-seo.admin.settings.social_media_image.help_usage%22)
-
-> This image will be used by Social Media when a user shares a page on your website (Facebook, X (formerly Twitter), Reddit).
-
-```diff
-+Esta imagem é utilizada quando o conteúdo do seu fórum é partilhado nas redes sociais.
 ```
 
 #### [`fof-seo.admin.settings.twitter_card.heading`](https://weblate.rob006.net/translate/flarum2/fof-seo/pt/?q=context%3A%3D%22fof-seo.admin.settings.twitter_card.heading%22)
@@ -6287,30 +5527,6 @@ These strings are translated only in `pt`, so there is nothing to inherit from F
 
 ```diff
 +Cartão de resumo (imagem menor)
-```
-
-#### [`fof-seo.admin.settings.updated.button`](https://weblate.rob006.net/translate/flarum2/fof-seo/pt/?q=context%3A%3D%22fof-seo.admin.settings.updated.button%22)
-
-> Back to overview and re-check
-
-```diff
-+Configurar data de atualização
-```
-
-#### [`fof-seo.admin.settings.updated.heading`](https://weblate.rob006.net/translate/flarum2/fof-seo/pt/?q=context%3A%3D%22fof-seo.admin.settings.updated.heading%22)
-
-> Updated this setting?
-
-```diff
-+Data de atualização
-```
-
-#### [`fof-seo.admin.settings.updated.help`](https://weblate.rob006.net/translate/flarum2/fof-seo/pt/?q=context%3A%3D%22fof-seo.admin.settings.updated.help%22)
-
-> When you think you're ready, click the button below to re-check the status of this setting.
-
-```diff
-+Quando estiver pronto, clique no botão abaixo para voltar a verificar o estado desta definição.
 ```
 
 #### [`fof-seo.forum.controls.configure_seo`](https://weblate.rob006.net/translate/flarum2/fof-seo/pt/?q=context%3A%3D%22fof-seo.forum.controls.configure_seo%22)
@@ -7126,22 +6342,6 @@ These strings are translated only in `pt`, so there is nothing to inherit from F
 
 ### `fof-sitemap` (missing)
 
-#### [`fof-sitemap.admin.settings.build_button`](https://weblate.rob006.net/translate/flarum2/fof-sitemap/pt/?q=context%3A%3D%22fof-sitemap.admin.settings.build_button%22)
-
-> Rebuild Sitemaps Now
-
-```diff
-+Reconstruir Sitemaps Agora
-```
-
-#### [`fof-sitemap.admin.settings.build_button_help`](https://weblate.rob006.net/translate/flarum2/fof-sitemap/pt/?q=context%3A%3D%22fof-sitemap.admin.settings.build_button_help%22)
-
-> Triggers an immediate rebuild of all sitemap files. The job will be dispatched to the queue if it's configured, else will run immediately.
-
-```diff
-+Dispara a reconstrução imediata de todos os ficheiros de mapa do sítio. O job será enviado à fila, se ela estiver configurada; caso contrário, será executado imediatamente.
-```
-
 #### [`fof-sitemap.admin.settings.build_error`](https://weblate.rob006.net/translate/flarum2/fof-sitemap/pt/?q=context%3A%3D%22fof-sitemap.admin.settings.build_error%22)
 
 > Failed to queue sitemap rebuild. Please check your logs and queue configuration.
@@ -7158,22 +6358,6 @@ These strings are translated only in `pt`, so there is nothing to inherit from F
 +A reconstrução do mapa do sítio foi colocada na fila com sucesso. Verifique os registos para acompanhar o progresso.
 ```
 
-#### [`fof-sitemap.admin.settings.exclude_tags`](https://weblate.rob006.net/translate/flarum2/fof-sitemap/pt/?q=context%3A%3D%22fof-sitemap.admin.settings.exclude_tags%22)
-
-> Exclude all tag pages from sitemap
-
-```diff
-+Eliminar todas as páginas de etiquetas do mapa do sítio
-```
-
-#### [`fof-sitemap.admin.settings.exclude_tags_help`](https://weblate.rob006.net/translate/flarum2/fof-sitemap/pt/?q=context%3A%3D%22fof-sitemap.admin.settings.exclude_tags_help%22)
-
-> By default any tag visible to guests will be indexed
-
-```diff
-+Por omissão, qualquer etiqueta visível para convidados será indexada
-```
-
 #### [`fof-sitemap.admin.settings.include_changefreq`](https://weblate.rob006.net/translate/flarum2/fof-sitemap/pt/?q=context%3A%3D%22fof-sitemap.admin.settings.include_changefreq%22)
 
 > Include change frequency values in sitemap
@@ -7188,62 +6372,6 @@ These strings are translated only in `pt`, so there is nothing to inherit from F
 
 ```diff
 +Incluir valores de prioridade no mapa do sítio
-```
-
-#### [`fof-sitemap.admin.settings.last_build_time`](https://weblate.rob006.net/translate/flarum2/fof-sitemap/pt/?q=context%3A%3D%22fof-sitemap.admin.settings.last_build_time%22)
-
-> Last Build Time
-
-```diff
-+Horário da Última Geração
-```
-
-#### [`fof-sitemap.admin.settings.soft_404.heading`](https://weblate.rob006.net/translate/flarum2/fof-sitemap/pt/?q=context%3A%3D%22fof-sitemap.admin.settings.soft_404.heading%22)
-
-> Soft 404 prevention
-
-```diff
-+Prevenção de soft 404
-```
-
-#### [`fof-sitemap.admin.settings.soft_404.help`](https://weblate.rob006.net/translate/flarum2/fof-sitemap/pt/?q=context%3A%3D%22fof-sitemap.admin.settings.soft_404.help%22)
-
-> When a model has no or little relevant content, Google and other crawlers may flag these as "soft 404" pages. To eliminate this, set a minimum number of items required for each qualifying item here.
-
-```diff
-+Quando uma página tem pouco ou nenhum conteúdo relevante, o Google e outros motores de pesquisa podem classificá-la como «soft 404». Para evitar isso, defina o número mínimo de itens que cada página tem de incluir.
-```
-
-#### [`fof-sitemap.admin.settings.soft_404.tags.discussion.minimum_item_threshold_help`](https://weblate.rob006.net/translate/flarum2/fof-sitemap/pt/?q=context%3A%3D%22fof-sitemap.admin.settings.soft_404.tags.discussion.minimum_item_threshold_help%22)
-
-> The minimum number of discussions a tag must have for it to be included in the sitemap.
-
-```diff
-+O número mínimo de discussões que uma etiqueta deve ter para ser incluída no mapa do sítio.
-```
-
-#### [`fof-sitemap.admin.settings.soft_404.tags.discussion.minimum_item_threshold_label`](https://weblate.rob006.net/translate/flarum2/fof-sitemap/pt/?q=context%3A%3D%22fof-sitemap.admin.settings.soft_404.tags.discussion.minimum_item_threshold_label%22)
-
-> Tag: Minimum number of discussions
-
-```diff
-+Etiqueta: Número mínimo de discussões
-```
-
-#### [`fof-sitemap.admin.settings.soft_404.user.comments.minimum_item_threshold_help`](https://weblate.rob006.net/translate/flarum2/fof-sitemap/pt/?q=context%3A%3D%22fof-sitemap.admin.settings.soft_404.user.comments.minimum_item_threshold_help%22)
-
-> The minimum number of comments/posts a user must have for their profile to be included in the sitemap.
-
-```diff
-+O número mínimo de comentários/publicações que um utilizador deve ter para que o seu perfil seja incluído no mapa do sítio.
-```
-
-#### [`fof-sitemap.admin.settings.soft_404.user.comments.minimum_item_threshold_label`](https://weblate.rob006.net/translate/flarum2/fof-sitemap/pt/?q=context%3A%3D%22fof-sitemap.admin.settings.soft_404.user.comments.minimum_item_threshold_label%22)
-
-> User: Minimum number of comments/posts
-
-```diff
-+Utilizador: Número mínimo de comentários/publicações
 ```
 
 

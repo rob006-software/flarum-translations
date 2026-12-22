@@ -2,18 +2,38 @@
 
 Translations for Persian (`fa`) are inherited from Flarum 1.x, but they can be adjusted
 independently after inheritance. This page lists all strings which have the same source string on both
-sides, but do not match between them: **0** are translated differently and **5** are
-translated only in `fa`. Altogether they cover **2** components.
+sides, but do not match between them: **1** are translated differently and **5** are
+translated only in `fa`. Altogether they cover **3** components.
 
 <!-- {% raw %} -->
 
 
 ## Contents
 
-| Component | Missing translations |
-| --- | --- |
-| `fof-links` | [1](#fof-links-missing) |
-| `fof-rich-text` | [4](#fof-rich-text-missing) |
+| Component | Different translations | Missing translations |
+| --- | --- | --- |
+| `core` | [1](#core) | 0 |
+| `fof-links` | 0 | [1](#fof-links-missing) |
+| `fof-rich-text` | 0 | [4](#fof-rich-text-missing) |
+
+
+## Different translations
+
+Each entry contains the English source string, followed by a diff between the translation from Flarum 1.x (`-` line) and the translation from `fa` (`+` line). Changed words are additionally marked as <del>removed</del> and <ins>added</ins> below the diff.
+
+
+### `core`
+
+#### [`core.admin.dashboard.info_modal.copy_button`](https://weblate.rob006.net/translate/flarum2/core/fa/?q=context%3A%3D%22core.admin.dashboard.info_modal.copy_button%22)
+
+> Copy to Clipboard
+
+```diff
+-رونوشت به...
++رونوشت به...کپی به کلیپ‌بورد
+```
+
+رونوشت <del>به...</del><ins>به...کپی به کلیپ‌بورد</ins>
 
 
 ## Missing translations

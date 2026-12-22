@@ -2,7 +2,7 @@
 
 Translations for Estonian (`et`) are inherited from Flarum 1.x, but they can be adjusted
 independently after inheritance. This page lists all strings which have the same source string on both
-sides, but do not match between them: **7** are translated differently and **963** are
+sides, but do not match between them: **7** are translated differently and **1160** are
 translated only in `et`. Altogether they cover **78** components.
 
 <!-- {% raw %} -->
@@ -14,7 +14,7 @@ translated only in `et`. Altogether they cover **78** components.
 | --- | --- | --- |
 | `antoinefr-money` | 0 | [2](#antoinefr-money-missing) |
 | `datlechin-passkey` | 0 | [14](#datlechin-passkey-missing) |
-| `el-choco-admin-console` | 0 | [2](#el-choco-admin-console-missing) |
+| `el-choco-admin-console` | 0 | [50](#el-choco-admin-console-missing) |
 | `ernestdefoe-aurora` | 0 | [20](#ernestdefoe-aurora-missing) |
 | `ffans-creator-declarations` | 0 | [7](#ffans-creator-declarations-missing) |
 | `ffans-threadmarks` | 0 | [21](#ffans-threadmarks-missing) |
@@ -36,9 +36,9 @@ translated only in `et`. Altogether they cover **78** components.
 | `fof-polls` | 0 | [32](#fof-polls-missing) |
 | `fof-rich-text` | 0 | [6](#fof-rich-text-missing) |
 | `fof-sentry` | 0 | [3](#fof-sentry-missing) |
-| `fof-seo` | 0 | [44](#fof-seo-missing) |
+| `fof-seo` | 0 | [33](#fof-seo-missing) |
 | `fof-signature` | 0 | [8](#fof-signature-missing) |
-| `fof-upgrade-advisor` | 0 | [38](#fof-upgrade-advisor-missing) |
+| `fof-upgrade-advisor` | 0 | [60](#fof-upgrade-advisor-missing) |
 | `fof-user-bio` | [1](#fof-user-bio) | 0 |
 | `forumaker-magicbb` | 0 | [5](#forumaker-magicbb-missing) |
 | `forumaker-magicread` | [1](#forumaker-magicread) | [13](#forumaker-magicread-missing) |
@@ -65,7 +65,7 @@ translated only in `et`. Altogether they cover **78** components.
 | `kbexit-discussion-banners` | 0 | [4](#kbexit-discussion-banners-missing) |
 | `michaelbelgium-ai-autoreply` | 0 | [3](#michaelbelgium-ai-autoreply-missing) |
 | `peopleinside-antiflood` | 0 | [7](#peopleinside-antiflood-missing) |
-| `peopleinside-fla-powcaptcha` | 0 | [2](#peopleinside-fla-powcaptcha-missing) |
+| `peopleinside-fla-powcaptcha` | 0 | [46](#peopleinside-fla-powcaptcha-missing) |
 | `pianotell-flamoji` | 0 | [63](#pianotell-flamoji-missing) |
 | `prm-forum-activity` | 0 | [3](#prm-forum-activity-missing) |
 | `prm-hero-image` | [1](#prm-hero-image) | 0 |
@@ -78,8 +78,8 @@ translated only in `et`. Altogether they cover **78** components.
 | `ralkage-account-lockout` | 0 | [7](#ralkage-account-lockout-missing) |
 | `ralkage-ad-management` | 0 | [3](#ralkage-ad-management-missing) |
 | `ralkage-cap-captcha` | 0 | [1](#ralkage-cap-captcha-missing) |
-| `ralkage-civility-filter` | 0 | [1](#ralkage-civility-filter-missing) |
-| `ralkage-linked-accounts` | 0 | [3](#ralkage-linked-accounts-missing) |
+| `ralkage-civility-filter` | 0 | [44](#ralkage-civility-filter-missing) |
+| `ralkage-linked-accounts` | 0 | [54](#ralkage-linked-accounts-missing) |
 | `ralkage-profile-messages` | 0 | [4](#ralkage-profile-messages-missing) |
 | `resofire-blog-cards` | 0 | [25](#resofire-blog-cards-missing) |
 | `resofire-digest-mail` | 0 | [2](#resofire-digest-mail-missing) |
@@ -334,6 +334,286 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 
 ### `el-choco-admin-console` (missing)
 
+#### [`el-choco-admin-console.admin.check`](https://weblate.rob006.net/translate/flarum2/el-choco-admin-console/et/?q=context%3A%3D%22el-choco-admin-console.admin.check%22)
+
+> {name}: {state}
+
+```diff
++{name}: {state}
+```
+
+#### [`el-choco-admin-console.admin.check_cache`](https://weblate.rob006.net/translate/flarum2/el-choco-admin-console/et/?q=context%3A%3D%22el-choco-admin-console.admin.check_cache%22)
+
+> Cache
+
+```diff
++Vahemälu
+```
+
+#### [`el-choco-admin-console.admin.command`](https://weblate.rob006.net/translate/flarum2/el-choco-admin-console/et/?q=context%3A%3D%22el-choco-admin-console.admin.command%22)
+
+> Command
+
+```diff
++Käsk
+```
+
+#### [`el-choco-admin-console.admin.command_placeholder`](https://weblate.rob006.net/translate/flarum2/el-choco-admin-console/et/?q=context%3A%3D%22el-choco-admin-console.admin.command_placeholder%22)
+
+> e.g. cache:clear
+
+```diff
++nt. cache:clear
+```
+
+#### [`el-choco-admin-console.admin.composer_show`](https://weblate.rob006.net/translate/flarum2/el-choco-admin-console/et/?q=context%3A%3D%22el-choco-admin-console.admin.composer_show%22)
+
+> Show installed packages
+
+```diff
++Näita paigaldatud pakette
+```
+
+#### [`el-choco-admin-console.admin.duration`](https://weblate.rob006.net/translate/flarum2/el-choco-admin-console/et/?q=context%3A%3D%22el-choco-admin-console.admin.duration%22)
+
+> {seconds} s
+
+```diff
++{seconds} s
+```
+
+#### [`el-choco-admin-console.admin.error_binary_missing`](https://weblate.rob006.net/translate/flarum2/el-choco-admin-console/et/?q=context%3A%3D%22el-choco-admin-console.admin.error_binary_missing%22)
+
+> Program {program} was not found.
+
+```diff
++Programmi {program} ei leitud.
+```
+
+#### [`el-choco-admin-console.admin.error_command_required`](https://weblate.rob006.net/translate/flarum2/el-choco-admin-console/et/?q=context%3A%3D%22el-choco-admin-console.admin.error_command_required%22)
+
+> Enter a command.
+
+```diff
++Sisesta käsk.
+```
+
+#### [`el-choco-admin-console.admin.error_confirmation`](https://weblate.rob006.net/translate/flarum2/el-choco-admin-console/et/?q=context%3A%3D%22el-choco-admin-console.admin.error_confirmation%22)
+
+> Changes must be explicitly confirmed.
+
+```diff
++Muudatused tuleb eraldi heaks kiita.
+```
+
+#### [`el-choco-admin-console.admin.error_help_usage`](https://weblate.rob006.net/translate/flarum2/el-choco-admin-console/et/?q=context%3A%3D%22el-choco-admin-console.admin.error_help_usage%22)
+
+> Usage: help command-name
+
+```diff
++Kasutamine: help käsu-nimi
+```
+
+#### [`el-choco-admin-console.admin.error_job_file_invalid`](https://weblate.rob006.net/translate/flarum2/el-choco-admin-console/et/?q=context%3A%3D%22el-choco-admin-console.admin.error_job_file_invalid%22)
+
+> Invalid job file.
+
+```diff
++Vigane töö fail.
+```
+
+#### [`el-choco-admin-console.admin.error_job_id_invalid`](https://weblate.rob006.net/translate/flarum2/el-choco-admin-console/et/?q=context%3A%3D%22el-choco-admin-console.admin.error_job_id_invalid%22)
+
+> Invalid job ID.
+
+```diff
++Vigane töö ID.
+```
+
+#### [`el-choco-admin-console.admin.error_job_id_used`](https://weblate.rob006.net/translate/flarum2/el-choco-admin-console/et/?q=context%3A%3D%22el-choco-admin-console.admin.error_job_id_used%22)
+
+> This job ID is already in use.
+
+```diff
++See töö ID on juba kasutuses.
+```
+
+#### [`el-choco-admin-console.admin.error_job_missing`](https://weblate.rob006.net/translate/flarum2/el-choco-admin-console/et/?q=context%3A%3D%22el-choco-admin-console.admin.error_job_missing%22)
+
+> Job not found.
+
+```diff
++Tööd ei leitud.
+```
+
+#### [`el-choco-admin-console.admin.error_lock_file_invalid`](https://weblate.rob006.net/translate/flarum2/el-choco-admin-console/et/?q=context%3A%3D%22el-choco-admin-console.admin.error_lock_file_invalid%22)
+
+> Invalid lock file.
+
+```diff
++Vigane luku fail.
+```
+
+#### [`el-choco-admin-console.admin.error_lock_invalid`](https://weblate.rob006.net/translate/flarum2/el-choco-admin-console/et/?q=context%3A%3D%22el-choco-admin-console.admin.error_lock_invalid%22)
+
+> Invalid lock.
+
+```diff
++Vigane lukk.
+```
+
+#### [`el-choco-admin-console.admin.error_lock_open`](https://weblate.rob006.net/translate/flarum2/el-choco-admin-console/et/?q=context%3A%3D%22el-choco-admin-console.admin.error_lock_open%22)
+
+> The lock file cannot be opened.
+
+```diff
++Luku faili avamine ebaõnnestus.
+```
+
+#### [`el-choco-admin-console.admin.error_method`](https://weblate.rob006.net/translate/flarum2/el-choco-admin-console/et/?q=context%3A%3D%22el-choco-admin-console.admin.error_method%22)
+
+> Method not allowed.
+
+```diff
++Meetod pole lubatud.
+```
+
+#### [`el-choco-admin-console.admin.error_path_unwritable`](https://weblate.rob006.net/translate/flarum2/el-choco-admin-console/et/?q=context%3A%3D%22el-choco-admin-console.admin.error_path_unwritable%22)
+
+> {path} is not writable.
+
+```diff
++{path} pole kirjutatav.
+```
+
+#### [`el-choco-admin-console.admin.error_state_create`](https://weblate.rob006.net/translate/flarum2/el-choco-admin-console/et/?q=context%3A%3D%22el-choco-admin-console.admin.error_state_create%22)
+
+> The status file cannot be created.
+
+```diff
++Olekufaili loomine ebaõnnestus.
+```
+
+#### [`el-choco-admin-console.admin.execute`](https://weblate.rob006.net/translate/flarum2/el-choco-admin-console/et/?q=context%3A%3D%22el-choco-admin-console.admin.execute%22)
+
+> Run
+
+```diff
++Käivita
+```
+
+#### [`el-choco-admin-console.admin.executing`](https://weblate.rob006.net/translate/flarum2/el-choco-admin-console/et/?q=context%3A%3D%22el-choco-admin-console.admin.executing%22)
+
+> Running …
+
+```diff
++Käib…
+```
+
+#### [`el-choco-admin-console.admin.exit`](https://weblate.rob006.net/translate/flarum2/el-choco-admin-console/et/?q=context%3A%3D%22el-choco-admin-console.admin.exit%22)
+
+> Exit {code}
+
+```diff
++Välju {code}
+```
+
+#### [`el-choco-admin-console.admin.eyebrow`](https://weblate.rob006.net/translate/flarum2/el-choco-admin-console/et/?q=context%3A%3D%22el-choco-admin-console.admin.eyebrow%22)
+
+> MAINTENANCE · ADMINISTRATOR
+
+```diff
++HOOLDAMINE · ADMINISTRAATOR
+```
+
+#### [`el-choco-admin-console.admin.helper`](https://weblate.rob006.net/translate/flarum2/el-choco-admin-console/et/?q=context%3A%3D%22el-choco-admin-console.admin.helper%22)
+
+> CrazyMax helper active
+
+```diff
++CrazyMax aitaja on aktiivne
+```
+
+#### [`el-choco-admin-console.admin.history`](https://weblate.rob006.net/translate/flarum2/el-choco-admin-console/et/?q=context%3A%3D%22el-choco-admin-console.admin.history%22)
+
+> Recent jobs
+
+```diff
++Viimased tööd
+```
+
+#### [`el-choco-admin-console.admin.no_commands`](https://weblate.rob006.net/translate/flarum2/el-choco-admin-console/et/?q=context%3A%3D%22el-choco-admin-console.admin.no_commands%22)
+
+> No matching commands found.
+
+```diff
++Vastavat käsku ei leitud.
+```
+
+#### [`el-choco-admin-console.admin.no_history`](https://weblate.rob006.net/translate/flarum2/el-choco-admin-console/et/?q=context%3A%3D%22el-choco-admin-console.admin.no_history%22)
+
+> No jobs yet.
+
+```diff
++Töid pole veel.
+```
+
+#### [`el-choco-admin-console.admin.not_writable`](https://weblate.rob006.net/translate/flarum2/el-choco-admin-console/et/?q=context%3A%3D%22el-choco-admin-console.admin.not_writable%22)
+
+> not writable
+
+```diff
++pole kirjutatav
+```
+
+#### [`el-choco-admin-console.admin.output`](https://weblate.rob006.net/translate/flarum2/el-choco-admin-console/et/?q=context%3A%3D%22el-choco-admin-console.admin.output%22)
+
+> Output
+
+```diff
++Väljund
+```
+
+#### [`el-choco-admin-console.admin.output_label`](https://weblate.rob006.net/translate/flarum2/el-choco-admin-console/et/?q=context%3A%3D%22el-choco-admin-console.admin.output_label%22)
+
+> Command output
+
+```diff
++Käsu väljund
+```
+
+#### [`el-choco-admin-console.admin.queued`](https://weblate.rob006.net/translate/flarum2/el-choco-admin-console/et/?q=context%3A%3D%22el-choco-admin-console.admin.queued%22)
+
+> Saved. Waiting for the background service.
+
+```diff
++Salvestatud. Oodatakse taustateenust.
+```
+
+#### [`el-choco-admin-console.admin.request_failed`](https://weblate.rob006.net/translate/flarum2/el-choco-admin-console/et/?q=context%3A%3D%22el-choco-admin-console.admin.request_failed%22)
+
+> Request failed. Check the server log.
+
+```diff
++Päring ebaõnnestus. Vaata serveri logi.
+```
+
+#### [`el-choco-admin-console.admin.running`](https://weblate.rob006.net/translate/flarum2/el-choco-admin-console/et/?q=context%3A%3D%22el-choco-admin-console.admin.running%22)
+
+> Command running …
+
+```diff
++Käsk töötab…
+```
+
+#### [`el-choco-admin-console.admin.save`](https://weblate.rob006.net/translate/flarum2/el-choco-admin-console/et/?q=context%3A%3D%22el-choco-admin-console.admin.save%22)
+
+> Save
+
+```diff
++Salvesta
+```
+
 #### [`el-choco-admin-console.admin.saving`](https://weblate.rob006.net/translate/flarum2/el-choco-admin-console/et/?q=context%3A%3D%22el-choco-admin-console.admin.saving%22)
 
 > Saving job …
@@ -342,12 +622,116 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 +Töö salvestamine …
 ```
 
+#### [`el-choco-admin-console.admin.search_label`](https://weblate.rob006.net/translate/flarum2/el-choco-admin-console/et/?q=context%3A%3D%22el-choco-admin-console.admin.search_label%22)
+
+> Search commands
+
+```diff
++Otsi käske
+```
+
+#### [`el-choco-admin-console.admin.search_placeholder`](https://weblate.rob006.net/translate/flarum2/el-choco-admin-console/et/?q=context%3A%3D%22el-choco-admin-console.admin.search_placeholder%22)
+
+> Search commands …
+
+```diff
++Otsi käske…
+```
+
+#### [`el-choco-admin-console.admin.status_acknowledged`](https://weblate.rob006.net/translate/flarum2/el-choco-admin-console/et/?q=context%3A%3D%22el-choco-admin-console.admin.status_acknowledged%22)
+
+> Reviewed in terminal
+
+```diff
++Käsureal üle vaadatud
+```
+
+#### [`el-choco-admin-console.admin.status_failed`](https://weblate.rob006.net/translate/flarum2/el-choco-admin-console/et/?q=context%3A%3D%22el-choco-admin-console.admin.status_failed%22)
+
+> Failed
+
+```diff
++Ebaõnnestus
+```
+
+#### [`el-choco-admin-console.admin.status_interrupted`](https://weblate.rob006.net/translate/flarum2/el-choco-admin-console/et/?q=context%3A%3D%22el-choco-admin-console.admin.status_interrupted%22)
+
+> Interrupted
+
+```diff
++Katkestatud
+```
+
+#### [`el-choco-admin-console.admin.status_queued`](https://weblate.rob006.net/translate/flarum2/el-choco-admin-console/et/?q=context%3A%3D%22el-choco-admin-console.admin.status_queued%22)
+
+> Waiting
+
+```diff
++Ootab
+```
+
+#### [`el-choco-admin-console.admin.status_running`](https://weblate.rob006.net/translate/flarum2/el-choco-admin-console/et/?q=context%3A%3D%22el-choco-admin-console.admin.status_running%22)
+
+> Running
+
+```diff
++Käib
+```
+
+#### [`el-choco-admin-console.admin.status_succeeded`](https://weblate.rob006.net/translate/flarum2/el-choco-admin-console/et/?q=context%3A%3D%22el-choco-admin-console.admin.status_succeeded%22)
+
+> Completed
+
+```diff
++Lõpetatud
+```
+
 #### [`el-choco-admin-console.admin.title`](https://weblate.rob006.net/translate/flarum2/el-choco-admin-console/et/?q=context%3A%3D%22el-choco-admin-console.admin.title%22)
 
 > Admin Console
 
 ```diff
 +Adminikonsool
+```
+
+#### [`el-choco-admin-console.admin.uid`](https://weblate.rob006.net/translate/flarum2/el-choco-admin-console/et/?q=context%3A%3D%22el-choco-admin-console.admin.uid%22)
+
+> PHP user ID: {uid}
+
+```diff
++PHP kasutaja ID: {uid}
+```
+
+#### [`el-choco-admin-console.admin.unknown`](https://weblate.rob006.net/translate/flarum2/el-choco-admin-console/et/?q=context%3A%3D%22el-choco-admin-console.admin.unknown%22)
+
+> unknown
+
+```diff
++tundmatu
+```
+
+#### [`el-choco-admin-console.admin.use_command`](https://weblate.rob006.net/translate/flarum2/el-choco-admin-console/et/?q=context%3A%3D%22el-choco-admin-console.admin.use_command%22)
+
+> Use command
+
+```diff
++Kasuta käsku
+```
+
+#### [`el-choco-admin-console.admin.version`](https://weblate.rob006.net/translate/flarum2/el-choco-admin-console/et/?q=context%3A%3D%22el-choco-admin-console.admin.version%22)
+
+> Console {version}
+
+```diff
++Konsool {version}
+```
+
+#### [`el-choco-admin-console.admin.writable`](https://weblate.rob006.net/translate/flarum2/el-choco-admin-console/et/?q=context%3A%3D%22el-choco-admin-console.admin.writable%22)
+
+> writable
+
+```diff
++kirjutatav
 ```
 
 
@@ -3666,22 +4050,6 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 
 ### `fof-seo` (missing)
 
-#### [`fof-seo.admin.modals.dofollow.add_placeholder`](https://weblate.rob006.net/translate/flarum2/fof-seo/et/?q=context%3A%3D%22fof-seo.admin.modals.dofollow.add_placeholder%22)
-
-> Allow a domain
-
-```diff
-+Luba domeen
-```
-
-#### [`fof-seo.admin.pages.health.checks.crawl.button`](https://weblate.rob006.net/translate/flarum2/fof-seo/et/?q=context%3A%3D%22fof-seo.admin.pages.health.checks.crawl.button%22)
-
-> Review post settings
-
-```diff
-+Vaata üle postituse seaded
-```
-
 #### [`fof-seo.admin.pages.health.checks.description.button`](https://weblate.rob006.net/translate/flarum2/fof-seo/et/?q=context%3A%3D%22fof-seo.admin.pages.health.checks.description.button%22)
 
 > Update description
@@ -3714,22 +4082,6 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 +Laadi pilt üles
 ```
 
-#### [`fof-seo.admin.pages.health.checks.ssl.button`](https://weblate.rob006.net/translate/flarum2/fof-seo/et/?q=context%3A%3D%22fof-seo.admin.pages.health.checks.ssl.button%22)
-
-> How to set up SSL
-
-```diff
-+Kuidas SSL-i seadistada
-```
-
-#### [`fof-seo.admin.pages.health.default_button`](https://weblate.rob006.net/translate/flarum2/fof-seo/et/?q=context%3A%3D%22fof-seo.admin.pages.health.default_button%22)
-
-> Update setting
-
-```diff
-+Uuenda seadeid
-```
-
 #### [`fof-seo.admin.pages.health.status.passed`](https://weblate.rob006.net/translate/flarum2/fof-seo/et/?q=context%3A%3D%22fof-seo.admin.pages.health.status.passed%22)
 
 > All set!
@@ -3760,62 +4112,6 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 
 ```diff
 +Tehnika
-```
-
-#### [`fof-seo.admin.pages.search_engines.confirm_button`](https://weblate.rob006.net/translate/flarum2/fof-seo/et/?q=context%3A%3D%22fof-seo.admin.pages.search_engines.confirm_button%22)
-
-> I have read this
-
-```diff
-+Olen seda lugenud
-```
-
-#### [`fof-seo.admin.pages.sitemap.which_extension_heading`](https://weblate.rob006.net/translate/flarum2/fof-seo/et/?q=context%3A%3D%22fof-seo.admin.pages.sitemap.which_extension_heading%22)
-
-> What extension should I install?
-
-```diff
-+Mis lisaprogrammi ma peaks paigaldama?
-```
-
-#### [`fof-seo.admin.pages.sitemap.why_heading`](https://weblate.rob006.net/translate/flarum2/fof-seo/et/?q=context%3A%3D%22fof-seo.admin.pages.sitemap.why_heading%22)
-
-> Why should you use a sitemap?
-
-```diff
-+Miks sa peaksid sisukaarti kasutama?
-```
-
-#### [`fof-seo.admin.pages.ssl.added_heading`](https://weblate.rob006.net/translate/flarum2/fof-seo/et/?q=context%3A%3D%22fof-seo.admin.pages.ssl.added_heading%22)
-
-> Okay, I added SSL!
-
-```diff
-+OK, lisasin SSL-i!
-```
-
-#### [`fof-seo.admin.pages.ssl.how_body`](https://weblate.rob006.net/translate/flarum2/fof-seo/et/?q=context%3A%3D%22fof-seo.admin.pages.ssl.how_body%22)
-
-> For people who are using a webhosting, the most common way is to enter the webhosting panel, go to the hosting-settings of your website and click SSL. You can follow the steps to add SSL to your website. The most webhosting companies nowadays are supporting the popular certificate issuer {link}.
-
-```diff
-+Veebimajutust kasutavate inimeste jaoks on kõige tavalisem viis siseneda veebimajutuse juhtpaneelile, avada oma veebisaidi majutuse seaded ja klõpsata valikul SSL. Saad järgida juhiseid, et lisada oma veebisaidile SSL. Enamik veebimajutuse pakkujaid toetab tänapäeval populaarset sertifikaadiväljastajat {link}.
-```
-
-#### [`fof-seo.admin.pages.ssl.how_heading`](https://weblate.rob006.net/translate/flarum2/fof-seo/et/?q=context%3A%3D%22fof-seo.admin.pages.ssl.how_heading%22)
-
-> How to add SSL to your website?
-
-```diff
-+Kuidas lisada SSL-i oma veebisaidile?
-```
-
-#### [`fof-seo.admin.pages.ssl.what_body`](https://weblate.rob006.net/translate/flarum2/fof-seo/et/?q=context%3A%3D%22fof-seo.admin.pages.ssl.what_body%22)
-
-> The most people know &lt;b&gt;https&lt;/b&gt; that's used for secure connections as SSL: &lt;i&gt;Secure Sockets Layer&lt;/i&gt;. Officially it's called TLS: &lt;i&gt;Transport Layer Security&lt;/i&gt;. This method is used to create a secure connection to your webserver what will prevent attackers or other webservers to impersonate your website and keep your visitors safe. The SSL connection will be broken if that happens and the visitors browsers will warning the user that's it's not trusted.
-
-```diff
-+Enamik inimesi teab turvaliste ühenduste jaoks kasutatavat <b>https</b>-i kui SSL-i: <i>Secure Sockets Layer</i>. Ametlikult nimetatakse seda TLS-iks: <i>Transport Layer Security</i>. Seda meetodit kasutatakse turvalise ühenduse loomiseks sinu veebiserveriga, mis takistab ründajatel või teistel veebiserveritel sinu veebisaidina esinemist ning hoiab sinu külastajaid kaitstuna. Kui nii peaks juhtuma, siis SSL-ühendus katkeb ja külastajate brauserid hoiatavad kasutajat, et ühendus ei ole usaldusväärne.
 ```
 
 #### [`fof-seo.admin.permissions.configure_seo`](https://weblate.rob006.net/translate/flarum2/fof-seo/et/?q=context%3A%3D%22fof-seo.admin.permissions.configure_seo%22)
@@ -4088,12 +4384,28 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 
 ### `fof-upgrade-advisor` (missing)
 
+#### [`fof-upgrade-advisor.admin.checks.database-version.pass`](https://weblate.rob006.net/translate/flarum2/fof-upgrade-advisor/et/?q=context%3A%3D%22fof-upgrade-advisor.admin.checks.database-version.pass%22)
+
+> Running {current}.
+
+```diff
++Praegune {current}.
+```
+
 #### [`fof-upgrade-advisor.admin.checks.database-version.title`](https://weblate.rob006.net/translate/flarum2/fof-upgrade-advisor/et/?q=context%3A%3D%22fof-upgrade-advisor.admin.checks.database-version.title%22)
 
 > Database version
 
 ```diff
 +Andmebaasi versioon
+```
+
+#### [`fof-upgrade-advisor.admin.checks.database-version.warning_unknown`](https://weblate.rob006.net/translate/flarum2/fof-upgrade-advisor/et/?q=context%3A%3D%22fof-upgrade-advisor.admin.checks.database-version.warning_unknown%22)
+
+> Could not determine the database server version.
+
+```diff
++Andmebaasi serveri versiooni tuvastamine ebaõnnestus.
 ```
 
 #### [`fof-upgrade-advisor.admin.checks.extension-compatibility.title`](https://weblate.rob006.net/translate/flarum2/fof-upgrade-advisor/et/?q=context%3A%3D%22fof-upgrade-advisor.admin.checks.extension-compatibility.title%22)
@@ -4110,6 +4422,14 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 
 ```diff
 +PHP {current}
+```
+
+#### [`fof-upgrade-advisor.admin.checks.php-version.fail`](https://weblate.rob006.net/translate/flarum2/fof-upgrade-advisor/et/?q=context%3A%3D%22fof-upgrade-advisor.admin.checks.php-version.fail%22)
+
+> PHP {current} is installed, but {required} or newer is required.
+
+```diff
++PHP {current} on paigaldatud, aga nõutud on versioon {required} või uuem.
 ```
 
 #### [`fof-upgrade-advisor.admin.checks.php-version.pass`](https://weblate.rob006.net/translate/flarum2/fof-upgrade-advisor/et/?q=context%3A%3D%22fof-upgrade-advisor.admin.checks.php-version.pass%22)
@@ -4136,6 +4456,14 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 +PHP versiooni tuvastamine ebaõnnestus.
 ```
 
+#### [`fof-upgrade-advisor.admin.errors.load_failed`](https://weblate.rob006.net/translate/flarum2/fof-upgrade-advisor/et/?q=context%3A%3D%22fof-upgrade-advisor.admin.errors.load_failed%22)
+
+> Could not run the readiness checks. Please try again.
+
+```diff
++Valmisoleku kontrollide käivitamine ebaõnnestus. Palun proovi uuesti.
+```
+
 #### [`fof-upgrade-advisor.admin.extensions.contact.issues`](https://weblate.rob006.net/translate/flarum2/fof-upgrade-advisor/et/?q=context%3A%3D%22fof-upgrade-advisor.admin.extensions.contact.issues%22)
 
 > Issues
@@ -4152,6 +4480,22 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 +Allikas
 ```
 
+#### [`fof-upgrade-advisor.admin.hints.no_path_abandoned`](https://weblate.rob006.net/translate/flarum2/fof-upgrade-advisor/et/?q=context%3A%3D%22fof-upgrade-advisor.admin.hints.no_path_abandoned%22)
+
+> Abandoned with no replacement. Plan to remove it or find an alternative.
+
+```diff
++Hüljatud ja asendust pole. Võta plaani selle eemaldamine või alternatiivi leidmine.
+```
+
+#### [`fof-upgrade-advisor.admin.hints.swap_after_upgrade`](https://weblate.rob006.net/translate/flarum2/fof-upgrade-advisor/et/?q=context%3A%3D%22fof-upgrade-advisor.admin.hints.swap_after_upgrade%22)
+
+> Remove before upgrading, then install {replacement} after the upgrade.
+
+```diff
++Eemalda enne uuendamist ja seejärel pärast uuendamist paigalda {replacement}.
+```
+
 #### [`fof-upgrade-advisor.admin.list.after`](https://weblate.rob006.net/translate/flarum2/fof-upgrade-advisor/et/?q=context%3A%3D%22fof-upgrade-advisor.admin.list.after%22)
 
 > After upgrading
@@ -4166,6 +4510,14 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 
 ```diff
 +Enne uuendamist
+```
+
+#### [`fof-upgrade-advisor.admin.list.configure`](https://weblate.rob006.net/translate/flarum2/fof-upgrade-advisor/et/?q=context%3A%3D%22fof-upgrade-advisor.admin.list.configure%22)
+
+> Configure repository access
+
+```diff
++Seadista ligipääsu hoidlale
 ```
 
 #### [`fof-upgrade-advisor.admin.list.copied`](https://weblate.rob006.net/translate/flarum2/fof-upgrade-advisor/et/?q=context%3A%3D%22fof-upgrade-advisor.admin.list.copied%22)
@@ -4232,6 +4584,14 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 +Vajab otsust
 ```
 
+#### [`fof-upgrade-advisor.admin.list.groups.environment.description`](https://weblate.rob006.net/translate/flarum2/fof-upgrade-advisor/et/?q=context%3A%3D%22fof-upgrade-advisor.admin.list.groups.environment.description%22)
+
+> Fix these before upgrading.
+
+```diff
++Paranda need enne uuendamist.
+```
+
 #### [`fof-upgrade-advisor.admin.list.groups.environment.title`](https://weblate.rob006.net/translate/flarum2/fof-upgrade-advisor/et/?q=context%3A%3D%22fof-upgrade-advisor.admin.list.groups.environment.title%22)
 
 > Server environment
@@ -4264,12 +4624,36 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 +Kontrollimine ebaõnnestus
 ```
 
+#### [`fof-upgrade-advisor.admin.overall.blocked`](https://weblate.rob006.net/translate/flarum2/fof-upgrade-advisor/et/?q=context%3A%3D%22fof-upgrade-advisor.admin.overall.blocked%22)
+
+> Blocked: {reasons}
+
+```diff
++Blokeeritud: {reasons}
+```
+
 #### [`fof-upgrade-advisor.admin.overall.reasons.check`](https://weblate.rob006.net/translate/flarum2/fof-upgrade-advisor/et/?q=context%3A%3D%22fof-upgrade-advisor.admin.overall.reasons.check%22)
 
 > {title} needs fixing
 
 ```diff
 +{title} vajab parandamist
+```
+
+#### [`fof-upgrade-advisor.admin.overall.reasons.unchecked`](https://weblate.rob006.net/translate/flarum2/fof-upgrade-advisor/et/?q=context%3A%3D%22fof-upgrade-advisor.admin.overall.reasons.unchecked%22)
+
+> {count, plural, one {# extension} other {# extensions}} couldn't be checked
+
+```diff
++{count, plural, one {# lisaprogrammi} other {# lisaprogrammi}} ei saanud kontrollida
+```
+
+#### [`fof-upgrade-advisor.admin.overall.unchecked_only`](https://weblate.rob006.net/translate/flarum2/fof-upgrade-advisor/et/?q=context%3A%3D%22fof-upgrade-advisor.admin.overall.unchecked_only%22)
+
+> Nearly ready: {count, plural, one {# extension} other {# extensions}} couldn't be checked
+
+```diff
++Peaaegu valmis: {count, plural, one {# lisaprogrammi} other {# lisaprogrammi}} ei saanud kontrollida
 ```
 
 #### [`fof-upgrade-advisor.admin.repositories.add_composer`](https://weblate.rob006.net/translate/flarum2/fof-upgrade-advisor/et/?q=context%3A%3D%22fof-upgrade-advisor.admin.repositories.add_composer%22)
@@ -4288,6 +4672,14 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 +Lisa Floxum
 ```
 
+#### [`fof-upgrade-advisor.admin.repositories.empty`](https://weblate.rob006.net/translate/flarum2/fof-upgrade-advisor/et/?q=context%3A%3D%22fof-upgrade-advisor.admin.repositories.empty%22)
+
+> No additional repositories configured.
+
+```diff
++Lisahoidlaid pole seadistatud.
+```
+
 #### [`fof-upgrade-advisor.admin.repositories.remove`](https://weblate.rob006.net/translate/flarum2/fof-upgrade-advisor/et/?q=context%3A%3D%22fof-upgrade-advisor.admin.repositories.remove%22)
 
 > Remove repository
@@ -4302,6 +4694,22 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 
 ```diff
 +Testi ühendust
+```
+
+#### [`fof-upgrade-advisor.admin.repositories.test_fail_auth`](https://weblate.rob006.net/translate/flarum2/fof-upgrade-advisor/et/?q=context%3A%3D%22fof-upgrade-advisor.admin.repositories.test_fail_auth%22)
+
+> Authentication failed — check the token
+
+```diff
++Autentimine ebaõnnestus - kontrolli kinnituskoodi
+```
+
+#### [`fof-upgrade-advisor.admin.repositories.test_fail_invalid`](https://weblate.rob006.net/translate/flarum2/fof-upgrade-advisor/et/?q=context%3A%3D%22fof-upgrade-advisor.admin.repositories.test_fail_invalid%22)
+
+> Invalid response — check the URL
+
+```diff
++Vigane vastus - kontrolli URL-i
 ```
 
 #### [`fof-upgrade-advisor.admin.repositories.test_fail_unreachable`](https://weblate.rob006.net/translate/flarum2/fof-upgrade-advisor/et/?q=context%3A%3D%22fof-upgrade-advisor.admin.repositories.test_fail_unreachable%22)
@@ -4328,6 +4736,14 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 +Kontrollkood
 ```
 
+#### [`fof-upgrade-advisor.admin.repositories.type_composer`](https://weblate.rob006.net/translate/flarum2/fof-upgrade-advisor/et/?q=context%3A%3D%22fof-upgrade-advisor.admin.repositories.type_composer%22)
+
+> Private Packagist / Custom
+
+```diff
++Privaatne Packagist / Kohandatud
+```
+
 #### [`fof-upgrade-advisor.admin.repositories.type_floxum`](https://weblate.rob006.net/translate/flarum2/fof-upgrade-advisor/et/?q=context%3A%3D%22fof-upgrade-advisor.admin.repositories.type_floxum%22)
 
 > Floxum
@@ -4352,12 +4768,52 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 +Kasutajanimi
 ```
 
+#### [`fof-upgrade-advisor.admin.summary.blocked`](https://weblate.rob006.net/translate/flarum2/fof-upgrade-advisor/et/?q=context%3A%3D%22fof-upgrade-advisor.admin.summary.blocked%22)
+
+> {count} blocked
+
+```diff
++{count} blokeeritud
+```
+
+#### [`fof-upgrade-advisor.admin.summary.checked`](https://weblate.rob006.net/translate/flarum2/fof-upgrade-advisor/et/?q=context%3A%3D%22fof-upgrade-advisor.admin.summary.checked%22)
+
+> Checked {time}
+
+```diff
++Kontrollitud {time}
+```
+
+#### [`fof-upgrade-advisor.admin.summary.data_as_of`](https://weblate.rob006.net/translate/flarum2/fof-upgrade-advisor/et/?q=context%3A%3D%22fof-upgrade-advisor.admin.summary.data_as_of%22)
+
+> Package data from {time}
+
+```diff
++Paki andmed ajast {time}
+```
+
 #### [`fof-upgrade-advisor.admin.summary.export`](https://weblate.rob006.net/translate/flarum2/fof-upgrade-advisor/et/?q=context%3A%3D%22fof-upgrade-advisor.admin.summary.export%22)
 
 > Export CSV
 
 ```diff
 +Ekspordi CSV
+```
+
+#### [`fof-upgrade-advisor.admin.summary.progress`](https://weblate.rob006.net/translate/flarum2/fof-upgrade-advisor/et/?q=context%3A%3D%22fof-upgrade-advisor.admin.summary.progress%22)
+
+> {percent}% of extensions ready as-is
+
+```diff
++{percent}% lisaprogrammi on valmis praegusel kujul
+```
+
+#### [`fof-upgrade-advisor.admin.summary.ready`](https://weblate.rob006.net/translate/flarum2/fof-upgrade-advisor/et/?q=context%3A%3D%22fof-upgrade-advisor.admin.summary.ready%22)
+
+> {count} ready as-is
+
+```diff
++{count} valmis praegusel kujul
 ```
 
 #### [`fof-upgrade-advisor.admin.summary.recommended`](https://weblate.rob006.net/translate/flarum2/fof-upgrade-advisor/et/?q=context%3A%3D%22fof-upgrade-advisor.admin.summary.recommended%22)
@@ -4374,6 +4830,22 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 
 ```diff
 +Värskenda
+```
+
+#### [`fof-upgrade-advisor.admin.summary.refresh_cooldown`](https://weblate.rob006.net/translate/flarum2/fof-upgrade-advisor/et/?q=context%3A%3D%22fof-upgrade-advisor.admin.summary.refresh_cooldown%22)
+
+> Refresh ({seconds}s)
+
+```diff
++Värskenda ({seconds}s)
+```
+
+#### [`fof-upgrade-advisor.admin.summary.unknown`](https://weblate.rob006.net/translate/flarum2/fof-upgrade-advisor/et/?q=context%3A%3D%22fof-upgrade-advisor.admin.summary.unknown%22)
+
+> {count} couldn't be checked
+
+```diff
++{count} ei saanud kontrollida
 ```
 
 #### [`fof-upgrade-advisor.admin.tabs.report`](https://weblate.rob006.net/translate/flarum2/fof-upgrade-advisor/et/?q=context%3A%3D%22fof-upgrade-advisor.admin.tabs.report%22)
@@ -6459,6 +6931,190 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 
 ### `peopleinside-fla-powcaptcha` (missing)
 
+#### [`peopleinside-powcaptcha.admin.logs.actions.forgot`](https://weblate.rob006.net/translate/flarum2/peopleinside-fla-powcaptcha/et/?q=context%3A%3D%22peopleinside-powcaptcha.admin.logs.actions.forgot%22)
+
+> Password reset
+
+```diff
++Parooli taastamine
+```
+
+#### [`peopleinside-powcaptcha.admin.logs.actions.login`](https://weblate.rob006.net/translate/flarum2/peopleinside-fla-powcaptcha/et/?q=context%3A%3D%22peopleinside-powcaptcha.admin.logs.actions.login%22)
+
+> Login
+
+```diff
++Sisselogimine
+```
+
+#### [`peopleinside-powcaptcha.admin.logs.actions.signup`](https://weblate.rob006.net/translate/flarum2/peopleinside-fla-powcaptcha/et/?q=context%3A%3D%22peopleinside-powcaptcha.admin.logs.actions.signup%22)
+
+> Registration
+
+```diff
++Liitumine
+```
+
+#### [`peopleinside-powcaptcha.admin.logs.actions.token`](https://weblate.rob006.net/translate/flarum2/peopleinside-fla-powcaptcha/et/?q=context%3A%3D%22peopleinside-powcaptcha.admin.logs.actions.token%22)
+
+> API login
+
+```diff
++API sisselogimine
+```
+
+#### [`peopleinside-powcaptcha.admin.logs.clear`](https://weblate.rob006.net/translate/flarum2/peopleinside-fla-powcaptcha/et/?q=context%3A%3D%22peopleinside-powcaptcha.admin.logs.clear%22)
+
+> Clear log
+
+```diff
++Tühjenda logi
+```
+
+#### [`peopleinside-powcaptcha.admin.logs.col_ip`](https://weblate.rob006.net/translate/flarum2/peopleinside-fla-powcaptcha/et/?q=context%3A%3D%22peopleinside-powcaptcha.admin.logs.col_ip%22)
+
+> IP address
+
+```diff
++IP aadress
+```
+
+#### [`peopleinside-powcaptcha.admin.logs.col_reason`](https://weblate.rob006.net/translate/flarum2/peopleinside-fla-powcaptcha/et/?q=context%3A%3D%22peopleinside-powcaptcha.admin.logs.col_reason%22)
+
+> Reason
+
+```diff
++Põhjus
+```
+
+#### [`peopleinside-powcaptcha.admin.logs.col_result`](https://weblate.rob006.net/translate/flarum2/peopleinside-fla-powcaptcha/et/?q=context%3A%3D%22peopleinside-powcaptcha.admin.logs.col_result%22)
+
+> Result
+
+```diff
++Tulemus
+```
+
+#### [`peopleinside-powcaptcha.admin.logs.col_time`](https://weblate.rob006.net/translate/flarum2/peopleinside-fla-powcaptcha/et/?q=context%3A%3D%22peopleinside-powcaptcha.admin.logs.col_time%22)
+
+> Time
+
+```diff
++Aeg
+```
+
+#### [`peopleinside-powcaptcha.admin.logs.counter`](https://weblate.rob006.net/translate/flarum2/peopleinside-fla-powcaptcha/et/?q=context%3A%3D%22peopleinside-powcaptcha.admin.logs.counter%22)
+
+> {label}: {count} / {keep}
+
+```diff
++{label}: {count} / {keep}
+```
+
+#### [`peopleinside-powcaptcha.admin.logs.filter_all`](https://weblate.rob006.net/translate/flarum2/peopleinside-fla-powcaptcha/et/?q=context%3A%3D%22peopleinside-powcaptcha.admin.logs.filter_all%22)
+
+> All
+
+```diff
++Kõik
+```
+
+#### [`peopleinside-powcaptcha.admin.logs.filter_fail`](https://weblate.rob006.net/translate/flarum2/peopleinside-fla-powcaptcha/et/?q=context%3A%3D%22peopleinside-powcaptcha.admin.logs.filter_fail%22)
+
+> Failed
+
+```diff
++Ebaõnnestus
+```
+
+#### [`peopleinside-powcaptcha.admin.logs.filter_ok`](https://weblate.rob006.net/translate/flarum2/peopleinside-fla-powcaptcha/et/?q=context%3A%3D%22peopleinside-powcaptcha.admin.logs.filter_ok%22)
+
+> Passed
+
+```diff
++Läbitud
+```
+
+#### [`peopleinside-powcaptcha.admin.logs.reasons.cache_error`](https://weblate.rob006.net/translate/flarum2/peopleinside-fla-powcaptcha/et/?q=context%3A%3D%22peopleinside-powcaptcha.admin.logs.reasons.cache_error%22)
+
+> Cache unavailable
+
+```diff
++Vahemälu pole saadaval
+```
+
+#### [`peopleinside-powcaptcha.admin.logs.reasons.ok`](https://weblate.rob006.net/translate/flarum2/peopleinside-fla-powcaptcha/et/?q=context%3A%3D%22peopleinside-powcaptcha.admin.logs.reasons.ok%22)
+
+> Verified
+
+```diff
++Kinnitatud
+```
+
+#### [`peopleinside-powcaptcha.admin.logs.reasons.replayed`](https://weblate.rob006.net/translate/flarum2/peopleinside-fla-powcaptcha/et/?q=context%3A%3D%22peopleinside-powcaptcha.admin.logs.reasons.replayed%22)
+
+> Token already used
+
+```diff
++Kinnituskoodi on juba kasutatatud
+```
+
+#### [`peopleinside-powcaptcha.admin.logs.reasons.too_fast`](https://weblate.rob006.net/translate/flarum2/peopleinside-fla-powcaptcha/et/?q=context%3A%3D%22peopleinside-powcaptcha.admin.logs.reasons.too_fast%22)
+
+> Submitted too quickly
+
+```diff
++Liiga kiiresti saadetud
+```
+
+#### [`peopleinside-powcaptcha.admin.logs.refresh`](https://weblate.rob006.net/translate/flarum2/peopleinside-fla-powcaptcha/et/?q=context%3A%3D%22peopleinside-powcaptcha.admin.logs.refresh%22)
+
+> Refresh
+
+```diff
++Värskenda
+```
+
+#### [`peopleinside-powcaptcha.admin.logs.result_fail`](https://weblate.rob006.net/translate/flarum2/peopleinside-fla-powcaptcha/et/?q=context%3A%3D%22peopleinside-powcaptcha.admin.logs.result_fail%22)
+
+> Failed
+
+```diff
++Ebaõnnestus
+```
+
+#### [`peopleinside-powcaptcha.admin.logs.result_ok`](https://weblate.rob006.net/translate/flarum2/peopleinside-fla-powcaptcha/et/?q=context%3A%3D%22peopleinside-powcaptcha.admin.logs.result_ok%22)
+
+> Passed
+
+```diff
++Läbitud
+```
+
+#### [`peopleinside-powcaptcha.admin.logs.title`](https://weblate.rob006.net/translate/flarum2/peopleinside-fla-powcaptcha/et/?q=context%3A%3D%22peopleinside-powcaptcha.admin.logs.title%22)
+
+> Recent CAPTCHA events
+
+```diff
++Viimased CAPTCHA sündmused
+```
+
+#### [`peopleinside-powcaptcha.admin.settings.adaptive_label`](https://weblate.rob006.net/translate/flarum2/peopleinside-fla-powcaptcha/et/?q=context%3A%3D%22peopleinside-powcaptcha.admin.settings.adaptive_label%22)
+
+> Adaptive difficulty
+
+```diff
++Kohanduv raskus
+```
+
+#### [`peopleinside-powcaptcha.admin.settings.behavior_checks_label`](https://weblate.rob006.net/translate/flarum2/peopleinside-fla-powcaptcha/et/?q=context%3A%3D%22peopleinside-powcaptcha.admin.settings.behavior_checks_label%22)
+
+> Behaviour checks
+
+```diff
++Käitumise kontrollimine
+```
+
 #### [`peopleinside-powcaptcha.admin.settings.level_label`](https://weblate.rob006.net/translate/flarum2/peopleinside-fla-powcaptcha/et/?q=context%3A%3D%22peopleinside-powcaptcha.admin.settings.level_label%22)
 
 > Difficulty level
@@ -6473,6 +7129,174 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 
 ```diff
 +HOIATUS: IP-aadress on isikuandmete kaitse üldmääruse (GDPR) kohaselt isikuandmed. Selle valiku lubamisega vastutad sina kui vastutav töötleja selle eest, et olemas oleks kehtiv õiguslik alus (nt õigustatud huvi turvalisuse tagamiseks), et andmetöötlus oleks kirjeldatud sinu privaatsuspoliitikas, et andmete säilitamine oleks piiratud ning et andmesubjektide taotlusi menetletaks nõuetekohaselt. Nõuetele mittevastav kasutamine võib kujutada endast GDPR-i rikkumist ja tuua kaasa trahvid. IP-aadresse säilitatakse ainult seni, kuni kirje kuulub viimaste alleshoitavate sündmuste hulka (vt „Säilitatavad logikirjed“) ja ei ole vanem kui määratud päevade arv, või kuni logi tühjendamiseni. Vaikimisi välja lülitatud: kui sa seda ei vaja, jäta see väljalülitatuks. See ei ole õiguslik nõuanne; kahtluse korral pea nõu spetsialistiga.
+```
+
+#### [`peopleinside-powcaptcha.admin.settings.privacy_align_center`](https://weblate.rob006.net/translate/flarum2/peopleinside-fla-powcaptcha/et/?q=context%3A%3D%22peopleinside-powcaptcha.admin.settings.privacy_align_center%22)
+
+> Center
+
+```diff
++Keskel
+```
+
+#### [`peopleinside-powcaptcha.admin.settings.privacy_align_label`](https://weblate.rob006.net/translate/flarum2/peopleinside-fla-powcaptcha/et/?q=context%3A%3D%22peopleinside-powcaptcha.admin.settings.privacy_align_label%22)
+
+> Privacy link alignment
+
+```diff
++Privaatsuslingi joondus
+```
+
+#### [`peopleinside-powcaptcha.admin.settings.privacy_align_left`](https://weblate.rob006.net/translate/flarum2/peopleinside-fla-powcaptcha/et/?q=context%3A%3D%22peopleinside-powcaptcha.admin.settings.privacy_align_left%22)
+
+> Left
+
+```diff
++Vasakul
+```
+
+#### [`peopleinside-powcaptcha.admin.settings.privacy_align_right`](https://weblate.rob006.net/translate/flarum2/peopleinside-fla-powcaptcha/et/?q=context%3A%3D%22peopleinside-powcaptcha.admin.settings.privacy_align_right%22)
+
+> Right
+
+```diff
++Paremal
+```
+
+#### [`peopleinside-powcaptcha.admin.settings.privacy_url_label`](https://weblate.rob006.net/translate/flarum2/peopleinside-fla-powcaptcha/et/?q=context%3A%3D%22peopleinside-powcaptcha.admin.settings.privacy_url_label%22)
+
+> Privacy policy link (optional)
+
+```diff
++Privaatsuspoliitika link (valikuline)
+```
+
+#### [`peopleinside-powcaptcha.admin.widget.cell_blocked`](https://weblate.rob006.net/translate/flarum2/peopleinside-fla-powcaptcha/et/?q=context%3A%3D%22peopleinside-powcaptcha.admin.widget.cell_blocked%22)
+
+> Blocked
+
+```diff
++Blokeeritud
+```
+
+#### [`peopleinside-powcaptcha.admin.widget.cell_passed`](https://weblate.rob006.net/translate/flarum2/peopleinside-fla-powcaptcha/et/?q=context%3A%3D%22peopleinside-powcaptcha.admin.widget.cell_passed%22)
+
+> Passed
+
+```diff
++Läbitud
+```
+
+#### [`peopleinside-powcaptcha.admin.widget.load_error`](https://weblate.rob006.net/translate/flarum2/peopleinside-fla-powcaptcha/et/?q=context%3A%3D%22peopleinside-powcaptcha.admin.widget.load_error%22)
+
+> Could not load the statistics.
+
+```diff
++Statistika laadimine ebaõnnestus.
+```
+
+#### [`peopleinside-powcaptcha.admin.widget.open_logs`](https://weblate.rob006.net/translate/flarum2/peopleinside-fla-powcaptcha/et/?q=context%3A%3D%22peopleinside-powcaptcha.admin.widget.open_logs%22)
+
+> Open the log
+
+```diff
++Ava logi
+```
+
+#### [`peopleinside-powcaptcha.admin.widget.refresh`](https://weblate.rob006.net/translate/flarum2/peopleinside-fla-powcaptcha/et/?q=context%3A%3D%22peopleinside-powcaptcha.admin.widget.refresh%22)
+
+> Refresh
+
+```diff
++Värskenda
+```
+
+#### [`peopleinside-powcaptcha.admin.widget.title`](https://weblate.rob006.net/translate/flarum2/peopleinside-fla-powcaptcha/et/?q=context%3A%3D%22peopleinside-powcaptcha.admin.widget.title%22)
+
+> PoW CAPTCHA
+
+```diff
++PoW CAPTCHA
+```
+
+#### [`peopleinside-powcaptcha.admin.widget.today`](https://weblate.rob006.net/translate/flarum2/peopleinside-fla-powcaptcha/et/?q=context%3A%3D%22peopleinside-powcaptcha.admin.widget.today%22)
+
+> Today
+
+```diff
++Täna
+```
+
+#### [`peopleinside-powcaptcha.admin.widget.week`](https://weblate.rob006.net/translate/flarum2/peopleinside-fla-powcaptcha/et/?q=context%3A%3D%22peopleinside-powcaptcha.admin.widget.week%22)
+
+> Last 7 days
+
+```diff
++Viimsed 7 päeva
+```
+
+#### [`peopleinside-powcaptcha.forum.error`](https://weblate.rob006.net/translate/flarum2/peopleinside-fla-powcaptcha/et/?q=context%3A%3D%22peopleinside-powcaptcha.forum.error%22)
+
+> Security check failed. Please try again.
+
+```diff
++Turvakontroll ebaõnnestus. Palun proovi uuesti.
+```
+
+#### [`peopleinside-powcaptcha.forum.privacy.policy`](https://weblate.rob006.net/translate/flarum2/peopleinside-fla-powcaptcha/et/?q=context%3A%3D%22peopleinside-powcaptcha.forum.privacy.policy%22)
+
+> Read the privacy policy
+
+```diff
++Loe privaatsuspoliitikat
+```
+
+#### [`peopleinside-powcaptcha.forum.privacy.toggle`](https://weblate.rob006.net/translate/flarum2/peopleinside-fla-powcaptcha/et/?q=context%3A%3D%22peopleinside-powcaptcha.forum.privacy.toggle%22)
+
+> Privacy
+
+```diff
++Privaatsus
+```
+
+#### [`peopleinside-powcaptcha.forum.rate_limited`](https://weblate.rob006.net/translate/flarum2/peopleinside-fla-powcaptcha/et/?q=context%3A%3D%22peopleinside-powcaptcha.forum.rate_limited%22)
+
+> Too many attempts. Please try again in {seconds} seconds.
+
+```diff
++Liiga palju katseid. Proovi uuesti {seconds} sekundi pärast.
+```
+
+#### [`peopleinside-powcaptcha.forum.retry`](https://weblate.rob006.net/translate/flarum2/peopleinside-fla-powcaptcha/et/?q=context%3A%3D%22peopleinside-powcaptcha.forum.retry%22)
+
+> Retry
+
+```diff
++Proovi uuesti
+```
+
+#### [`peopleinside-powcaptcha.forum.verified`](https://weblate.rob006.net/translate/flarum2/peopleinside-fla-powcaptcha/et/?q=context%3A%3D%22peopleinside-powcaptcha.forum.verified%22)
+
+> Security check passed
+
+```diff
++Turvakontroll on läbitud
+```
+
+#### [`peopleinside-powcaptcha.validation.pow_captcha`](https://weblate.rob006.net/translate/flarum2/peopleinside-fla-powcaptcha/et/?q=context%3A%3D%22peopleinside-powcaptcha.validation.pow_captcha%22)
+
+> The security check could not be verified. Please try again.
+
+```diff
++Turvakontrolli kinnitamine ebaõnnestus. Palun proovi uuesti.
+```
+
+#### [`peopleinside-powcaptcha.validation.rate_limited`](https://weblate.rob006.net/translate/flarum2/peopleinside-fla-powcaptcha/et/?q=context%3A%3D%22peopleinside-powcaptcha.validation.rate_limited%22)
+
+> Too many attempts from your network. Please try again later.
+
+```diff
++Liiga palju katseid sinu võrgust. Palun proovi uuesti.
 ```
 
 
@@ -7559,6 +8383,198 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 
 ### `ralkage-civility-filter` (missing)
 
+#### [`ralkage-civility-filter.admin.log.action`](https://weblate.rob006.net/translate/flarum2/ralkage-civility-filter/et/?q=context%3A%3D%22ralkage-civility-filter.admin.log.action%22)
+
+> Action
+
+```diff
++Tegevus
+```
+
+#### [`ralkage-civility-filter.admin.log.actions_col`](https://weblate.rob006.net/translate/flarum2/ralkage-civility-filter/et/?q=context%3A%3D%22ralkage-civility-filter.admin.log.actions_col%22)
+
+> Actions
+
+```diff
++Tegevused
+```
+
+#### [`ralkage-civility-filter.admin.log.all_actions`](https://weblate.rob006.net/translate/flarum2/ralkage-civility-filter/et/?q=context%3A%3D%22ralkage-civility-filter.admin.log.all_actions%22)
+
+> All Actions
+
+```diff
++Kõik tegevused
+```
+
+#### [`ralkage-civility-filter.admin.log.allowed`](https://weblate.rob006.net/translate/flarum2/ralkage-civility-filter/et/?q=context%3A%3D%22ralkage-civility-filter.admin.log.allowed%22)
+
+> Allowed
+
+```diff
++Lubatud
+```
+
+#### [`ralkage-civility-filter.admin.log.approve`](https://weblate.rob006.net/translate/flarum2/ralkage-civility-filter/et/?q=context%3A%3D%22ralkage-civility-filter.admin.log.approve%22)
+
+> Approve
+
+```diff
++Kiida heaks
+```
+
+#### [`ralkage-civility-filter.admin.log.approved`](https://weblate.rob006.net/translate/flarum2/ralkage-civility-filter/et/?q=context%3A%3D%22ralkage-civility-filter.admin.log.approved%22)
+
+> Approved
+
+```diff
++Heaks kiidetud
+```
+
+#### [`ralkage-civility-filter.admin.log.blocked`](https://weblate.rob006.net/translate/flarum2/ralkage-civility-filter/et/?q=context%3A%3D%22ralkage-civility-filter.admin.log.blocked%22)
+
+> Blocked
+
+```diff
++BLokeeritud
+```
+
+#### [`ralkage-civility-filter.admin.log.categories`](https://weblate.rob006.net/translate/flarum2/ralkage-civility-filter/et/?q=context%3A%3D%22ralkage-civility-filter.admin.log.categories%22)
+
+> Categories
+
+```diff
++Kategooriad
+```
+
+#### [`ralkage-civility-filter.admin.log.clear`](https://weblate.rob006.net/translate/flarum2/ralkage-civility-filter/et/?q=context%3A%3D%22ralkage-civility-filter.admin.log.clear%22)
+
+> Clear Log
+
+```diff
++Tühjenda logi
+```
+
+#### [`ralkage-civility-filter.admin.log.date`](https://weblate.rob006.net/translate/flarum2/ralkage-civility-filter/et/?q=context%3A%3D%22ralkage-civility-filter.admin.log.date%22)
+
+> Date
+
+```diff
++Kuupäev
+```
+
+#### [`ralkage-civility-filter.admin.log.delete`](https://weblate.rob006.net/translate/flarum2/ralkage-civility-filter/et/?q=context%3A%3D%22ralkage-civility-filter.admin.log.delete%22)
+
+> Delete
+
+```diff
++Kustuta
+```
+
+#### [`ralkage-civility-filter.admin.log.deleted`](https://weblate.rob006.net/translate/flarum2/ralkage-civility-filter/et/?q=context%3A%3D%22ralkage-civility-filter.admin.log.deleted%22)
+
+> Deleted
+
+```diff
++Kustutatud
+```
+
+#### [`ralkage-civility-filter.admin.log.discussion`](https://weblate.rob006.net/translate/flarum2/ralkage-civility-filter/et/?q=context%3A%3D%22ralkage-civility-filter.admin.log.discussion%22)
+
+> Discussion
+
+```diff
++Vestlus
+```
+
+#### [`ralkage-civility-filter.admin.log.excerpt`](https://weblate.rob006.net/translate/flarum2/ralkage-civility-filter/et/?q=context%3A%3D%22ralkage-civility-filter.admin.log.excerpt%22)
+
+> Message Excerpt
+
+```diff
++Väljavõte sõnumist
+```
+
+#### [`ralkage-civility-filter.admin.log.export`](https://weblate.rob006.net/translate/flarum2/ralkage-civility-filter/et/?q=context%3A%3D%22ralkage-civility-filter.admin.log.export%22)
+
+> Export CSV
+
+```diff
++Ekspordi CSV
+```
+
+#### [`ralkage-civility-filter.admin.log.filter_action`](https://weblate.rob006.net/translate/flarum2/ralkage-civility-filter/et/?q=context%3A%3D%22ralkage-civility-filter.admin.log.filter_action%22)
+
+> Filter by action
+
+```diff
++Filtreeri tegevuste järgi
+```
+
+#### [`ralkage-civility-filter.admin.log.moderated`](https://weblate.rob006.net/translate/flarum2/ralkage-civility-filter/et/?q=context%3A%3D%22ralkage-civility-filter.admin.log.moderated%22)
+
+> Moderated
+
+```diff
++Modereeritud
+```
+
+#### [`ralkage-civility-filter.admin.log.score`](https://weblate.rob006.net/translate/flarum2/ralkage-civility-filter/et/?q=context%3A%3D%22ralkage-civility-filter.admin.log.score%22)
+
+> Score
+
+```diff
++Skoor
+```
+
+#### [`ralkage-civility-filter.admin.log.username`](https://weblate.rob006.net/translate/flarum2/ralkage-civility-filter/et/?q=context%3A%3D%22ralkage-civility-filter.admin.log.username%22)
+
+> Username
+
+```diff
++Kasutajanimi
+```
+
+#### [`ralkage-civility-filter.admin.log.warned`](https://weblate.rob006.net/translate/flarum2/ralkage-civility-filter/et/?q=context%3A%3D%22ralkage-civility-filter.admin.log.warned%22)
+
+> Warned
+
+```diff
++Hoiatatud
+```
+
+#### [`ralkage-civility-filter.admin.nav.stats`](https://weblate.rob006.net/translate/flarum2/ralkage-civility-filter/et/?q=context%3A%3D%22ralkage-civility-filter.admin.nav.stats%22)
+
+> Statistics
+
+```diff
++Statistika
+```
+
+#### [`ralkage-civility-filter.admin.settings.api_key_label`](https://weblate.rob006.net/translate/flarum2/ralkage-civility-filter/et/?q=context%3A%3D%22ralkage-civility-filter.admin.settings.api_key_label%22)
+
+> Anthropic API Key
+
+```diff
++Anthropic API võti
+```
+
+#### [`ralkage-civility-filter.admin.settings.block_threshold_label`](https://weblate.rob006.net/translate/flarum2/ralkage-civility-filter/et/?q=context%3A%3D%22ralkage-civility-filter.admin.settings.block_threshold_label%22)
+
+> Block Threshold (0-100)
+
+```diff
++Blokeerimise lävi (0-100)
+```
+
+#### [`ralkage-civility-filter.admin.settings.monitored_tags_label`](https://weblate.rob006.net/translate/flarum2/ralkage-civility-filter/et/?q=context%3A%3D%22ralkage-civility-filter.admin.settings.monitored_tags_label%22)
+
+> Monitored Tags
+
+```diff
++Jälgitud sildid
+```
+
 #### [`ralkage-civility-filter.admin.settings.openai_api_key_label`](https://weblate.rob006.net/translate/flarum2/ralkage-civility-filter/et/?q=context%3A%3D%22ralkage-civility-filter.admin.settings.openai_api_key_label%22)
 
 > OpenAI API Key
@@ -7567,8 +8583,248 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 +OpenAI API võti
 ```
 
+#### [`ralkage-civility-filter.admin.settings.openrouter_api_key_label`](https://weblate.rob006.net/translate/flarum2/ralkage-civility-filter/et/?q=context%3A%3D%22ralkage-civility-filter.admin.settings.openrouter_api_key_label%22)
+
+> OpenRouter API Key
+
+```diff
++OpenRouter API võti
+```
+
+#### [`ralkage-civility-filter.admin.settings.warn_threshold_label`](https://weblate.rob006.net/translate/flarum2/ralkage-civility-filter/et/?q=context%3A%3D%22ralkage-civility-filter.admin.settings.warn_threshold_label%22)
+
+> Warn Threshold (0-100)
+
+```diff
++Hoiatamise lävi (0-100)
+```
+
+#### [`ralkage-civility-filter.admin.stats.average_score`](https://weblate.rob006.net/translate/flarum2/ralkage-civility-filter/et/?q=context%3A%3D%22ralkage-civility-filter.admin.stats.average_score%22)
+
+> Average Score
+
+```diff
++Keskmine skoor
+```
+
+#### [`ralkage-civility-filter.admin.stats.avg_score`](https://weblate.rob006.net/translate/flarum2/ralkage-civility-filter/et/?q=context%3A%3D%22ralkage-civility-filter.admin.stats.avg_score%22)
+
+> Avg Score
+
+```diff
++Keskm. skoor
+```
+
+#### [`ralkage-civility-filter.admin.stats.date`](https://weblate.rob006.net/translate/flarum2/ralkage-civility-filter/et/?q=context%3A%3D%22ralkage-civility-filter.admin.stats.date%22)
+
+> Date
+
+```diff
++Kuupäev
+```
+
+#### [`ralkage-civility-filter.admin.stats.total`](https://weblate.rob006.net/translate/flarum2/ralkage-civility-filter/et/?q=context%3A%3D%22ralkage-civility-filter.admin.stats.total%22)
+
+> Total
+
+```diff
++Kokku
+```
+
+#### [`ralkage-civility-filter.admin.stats.total_checks`](https://weblate.rob006.net/translate/flarum2/ralkage-civility-filter/et/?q=context%3A%3D%22ralkage-civility-filter.admin.stats.total_checks%22)
+
+> Total Checks
+
+```diff
++Kontrolle kokku
+```
+
+#### [`ralkage-civility-filter.admin.stats.user`](https://weblate.rob006.net/translate/flarum2/ralkage-civility-filter/et/?q=context%3A%3D%22ralkage-civility-filter.admin.stats.user%22)
+
+> User
+
+```diff
++Kasutaja
+```
+
+#### [`ralkage-civility-filter.admin.stats.violations`](https://weblate.rob006.net/translate/flarum2/ralkage-civility-filter/et/?q=context%3A%3D%22ralkage-civility-filter.admin.stats.violations%22)
+
+> Violations
+
+```diff
++Rikkumised
+```
+
+#### [`ralkage-civility-filter.admin.test.message_label`](https://weblate.rob006.net/translate/flarum2/ralkage-civility-filter/et/?q=context%3A%3D%22ralkage-civility-filter.admin.test.message_label%22)
+
+> Message to analyze
+
+```diff
++Sõnum mida analüüsida
+```
+
+#### [`ralkage-civility-filter.admin.test.message_placeholder`](https://weblate.rob006.net/translate/flarum2/ralkage-civility-filter/et/?q=context%3A%3D%22ralkage-civility-filter.admin.test.message_placeholder%22)
+
+> Enter a test message to analyze...
+
+```diff
++Sisesta testisõnum, mida analüüsida...
+```
+
+#### [`ralkage-civility-filter.admin.test.result_action`](https://weblate.rob006.net/translate/flarum2/ralkage-civility-filter/et/?q=context%3A%3D%22ralkage-civility-filter.admin.test.result_action%22)
+
+> Action
+
+```diff
++Tegevus
+```
+
+#### [`ralkage-civility-filter.admin.test.result_categories`](https://weblate.rob006.net/translate/flarum2/ralkage-civility-filter/et/?q=context%3A%3D%22ralkage-civility-filter.admin.test.result_categories%22)
+
+> Categories
+
+```diff
++Kategooriad
+```
+
+#### [`ralkage-civility-filter.admin.test.result_reason`](https://weblate.rob006.net/translate/flarum2/ralkage-civility-filter/et/?q=context%3A%3D%22ralkage-civility-filter.admin.test.result_reason%22)
+
+> Reason
+
+```diff
++Põhjus
+```
+
+#### [`ralkage-civility-filter.admin.test.submit`](https://weblate.rob006.net/translate/flarum2/ralkage-civility-filter/et/?q=context%3A%3D%22ralkage-civility-filter.admin.test.submit%22)
+
+> Analyze
+
+```diff
++Analüüsi
+```
+
+#### [`ralkage-civility-filter.admin.test.title`](https://weblate.rob006.net/translate/flarum2/ralkage-civility-filter/et/?q=context%3A%3D%22ralkage-civility-filter.admin.test.title%22)
+
+> Test Analyzer
+
+```diff
++Testi analüüsija
+```
+
+#### [`ralkage-civility-filter.forum.user_profile.average_score`](https://weblate.rob006.net/translate/flarum2/ralkage-civility-filter/et/?q=context%3A%3D%22ralkage-civility-filter.forum.user_profile.average_score%22)
+
+> Average Score
+
+```diff
++Keskmine skoor
+```
+
+#### [`ralkage-civility-filter.forum.user_profile.total_checks`](https://weblate.rob006.net/translate/flarum2/ralkage-civility-filter/et/?q=context%3A%3D%22ralkage-civility-filter.forum.user_profile.total_checks%22)
+
+> Total Checks
+
+```diff
++Kontrolle kokku
+```
+
+#### [`ralkage-civility-filter.forum.user_profile.violations`](https://weblate.rob006.net/translate/flarum2/ralkage-civility-filter/et/?q=context%3A%3D%22ralkage-civility-filter.forum.user_profile.violations%22)
+
+> Violations
+
+```diff
++Rikkumised
+```
+
 
 ### `ralkage-linked-accounts` (missing)
+
+#### [`ralkage-linked-accounts.admin.logs.action`](https://weblate.rob006.net/translate/flarum2/ralkage-linked-accounts/et/?q=context%3A%3D%22ralkage-linked-accounts.admin.logs.action%22)
+
+> Action
+
+```diff
++Tegevus
+```
+
+#### [`ralkage-linked-accounts.admin.logs.child`](https://weblate.rob006.net/translate/flarum2/ralkage-linked-accounts/et/?q=context%3A%3D%22ralkage-linked-accounts.admin.logs.child%22)
+
+> Linked Account
+
+```diff
++Seotud konto
+```
+
+#### [`ralkage-linked-accounts.admin.logs.clear`](https://weblate.rob006.net/translate/flarum2/ralkage-linked-accounts/et/?q=context%3A%3D%22ralkage-linked-accounts.admin.logs.clear%22)
+
+> Clear All Logs
+
+```diff
++Tühjenda kõik logid
+```
+
+#### [`ralkage-linked-accounts.admin.logs.clear_confirm`](https://weblate.rob006.net/translate/flarum2/ralkage-linked-accounts/et/?q=context%3A%3D%22ralkage-linked-accounts.admin.logs.clear_confirm%22)
+
+> Are you sure you want to clear all linked account logs? This cannot be undone.
+
+```diff
++Oled sa kindel, et soovid eemaldada kõigi seotud kontode logid? Seda ei saa tühistada.
+```
+
+#### [`ralkage-linked-accounts.admin.logs.date`](https://weblate.rob006.net/translate/flarum2/ralkage-linked-accounts/et/?q=context%3A%3D%22ralkage-linked-accounts.admin.logs.date%22)
+
+> Date
+
+```diff
++Kuupäev
+```
+
+#### [`ralkage-linked-accounts.admin.logs.empty`](https://weblate.rob006.net/translate/flarum2/ralkage-linked-accounts/et/?q=context%3A%3D%22ralkage-linked-accounts.admin.logs.empty%22)
+
+> No activity logged yet.
+
+```diff
++Mingeid tegevusi pole veel logitud.
+```
+
+#### [`ralkage-linked-accounts.admin.logs.ip`](https://weblate.rob006.net/translate/flarum2/ralkage-linked-accounts/et/?q=context%3A%3D%22ralkage-linked-accounts.admin.logs.ip%22)
+
+> IP Address
+
+```diff
++IP aadress
+```
+
+#### [`ralkage-linked-accounts.admin.logs.load_more`](https://weblate.rob006.net/translate/flarum2/ralkage-linked-accounts/et/?q=context%3A%3D%22ralkage-linked-accounts.admin.logs.load_more%22)
+
+> Load More
+
+```diff
++Laadi rohkem
+```
+
+#### [`ralkage-linked-accounts.admin.logs.parent`](https://weblate.rob006.net/translate/flarum2/ralkage-linked-accounts/et/?q=context%3A%3D%22ralkage-linked-accounts.admin.logs.parent%22)
+
+> Parent Account
+
+```diff
++Peamine konto
+```
+
+#### [`ralkage-linked-accounts.admin.logs.title`](https://weblate.rob006.net/translate/flarum2/ralkage-linked-accounts/et/?q=context%3A%3D%22ralkage-linked-accounts.admin.logs.title%22)
+
+> Linked Account Activity Log
+
+```diff
++Lingitud kontode tegevuste logi
+```
+
+#### [`ralkage-linked-accounts.admin.permissions.create`](https://weblate.rob006.net/translate/flarum2/ralkage-linked-accounts/et/?q=context%3A%3D%22ralkage-linked-accounts.admin.permissions.create%22)
+
+> Create new linked accounts
+
+```diff
++Uute seotud kontode loomine
+```
 
 #### [`ralkage-linked-accounts.admin.permissions.use`](https://weblate.rob006.net/translate/flarum2/ralkage-linked-accounts/et/?q=context%3A%3D%22ralkage-linked-accounts.admin.permissions.use%22)
 
@@ -7576,6 +8832,46 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 
 ```diff
 +Kasuta seotud kontosid
+```
+
+#### [`ralkage-linked-accounts.admin.permissions.view_any`](https://weblate.rob006.net/translate/flarum2/ralkage-linked-accounts/et/?q=context%3A%3D%22ralkage-linked-accounts.admin.permissions.view_any%22)
+
+> View any user's linked accounts
+
+```diff
++Kõigi kasutajate seotud kontode vaatamine
+```
+
+#### [`ralkage-linked-accounts.admin.settings.log_retention_days`](https://weblate.rob006.net/translate/flarum2/ralkage-linked-accounts/et/?q=context%3A%3D%22ralkage-linked-accounts.admin.settings.log_retention_days%22)
+
+> Log Retention (Days)
+
+```diff
++Logi säilitamine (päevades)
+```
+
+#### [`ralkage-linked-accounts.admin.settings.log_retention_days_help`](https://weblate.rob006.net/translate/flarum2/ralkage-linked-accounts/et/?q=context%3A%3D%22ralkage-linked-accounts.admin.settings.log_retention_days_help%22)
+
+> Number of days to keep activity logs. Set to 0 to keep forever.
+
+```diff
++Mitu päeva hoida tegevuste logid alles. Sisesta 0, et säilitada igaveseks.
+```
+
+#### [`ralkage-linked-accounts.admin.settings.max_accounts`](https://weblate.rob006.net/translate/flarum2/ralkage-linked-accounts/et/?q=context%3A%3D%22ralkage-linked-accounts.admin.settings.max_accounts%22)
+
+> Maximum Linked Accounts
+
+```diff
++Seotud kontosid maksimaalselt
+```
+
+#### [`ralkage-linked-accounts.admin.settings.max_accounts_help`](https://weblate.rob006.net/translate/flarum2/ralkage-linked-accounts/et/?q=context%3A%3D%22ralkage-linked-accounts.admin.settings.max_accounts_help%22)
+
+> Maximum number of accounts a user can link. Set to 0 for unlimited.
+
+```diff
++Maksimaalne kontode arv, mida kasutaja saab seostada. Piiramatu jaoks sisesta 0.
 ```
 
 #### [`ralkage-linked-accounts.admin.tabs.logs`](https://weblate.rob006.net/translate/flarum2/ralkage-linked-accounts/et/?q=context%3A%3D%22ralkage-linked-accounts.admin.tabs.logs%22)
@@ -7592,6 +8888,286 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 
 ```diff
 +Seaded
+```
+
+#### [`ralkage-linked-accounts.forum.composer.post_as`](https://weblate.rob006.net/translate/flarum2/ralkage-linked-accounts/et/?q=context%3A%3D%22ralkage-linked-accounts.forum.composer.post_as%22)
+
+> Post as:
+
+```diff
++Postita kui:
+```
+
+#### [`ralkage-linked-accounts.forum.nav.linked_accounts`](https://weblate.rob006.net/translate/flarum2/ralkage-linked-accounts/et/?q=context%3A%3D%22ralkage-linked-accounts.forum.nav.linked_accounts%22)
+
+> Linked Accounts
+
+```diff
++Seotud konto
+```
+
+#### [`ralkage-linked-accounts.forum.page.child_info`](https://weblate.rob006.net/translate/flarum2/ralkage-linked-accounts/et/?q=context%3A%3D%22ralkage-linked-accounts.forum.page.child_info%22)
+
+> This is a linked account. To manage linked accounts, create new ones, or link existing accounts, switch back to the parent account.
+
+```diff
++See on seotud konto. Seotud kontode haldamiseks, uute kontode loomiseks või olemasolevate kontode sidumiseks lülita tagasi peamisele kontole.
+```
+
+#### [`ralkage-linked-accounts.forum.page.create_description`](https://weblate.rob006.net/translate/flarum2/ralkage-linked-accounts/et/?q=context%3A%3D%22ralkage-linked-accounts.forum.page.create_description%22)
+
+> Create a brand new account that will be linked to your current account.
+
+```diff
++Loo täitsa uus konto, mis seostatakse sinu praeguse kontoga.
+```
+
+#### [`ralkage-linked-accounts.forum.page.create_new`](https://weblate.rob006.net/translate/flarum2/ralkage-linked-accounts/et/?q=context%3A%3D%22ralkage-linked-accounts.forum.page.create_new%22)
+
+> Create New Account
+
+```diff
++Loo uus konto
+```
+
+#### [`ralkage-linked-accounts.forum.page.create_submit`](https://weblate.rob006.net/translate/flarum2/ralkage-linked-accounts/et/?q=context%3A%3D%22ralkage-linked-accounts.forum.page.create_submit%22)
+
+> Create Account
+
+```diff
++Loo konto
+```
+
+#### [`ralkage-linked-accounts.forum.page.create_success`](https://weblate.rob006.net/translate/flarum2/ralkage-linked-accounts/et/?q=context%3A%3D%22ralkage-linked-accounts.forum.page.create_success%22)
+
+> New linked account created successfully!
+
+```diff
++Uus seotud konto on loodud!
+```
+
+#### [`ralkage-linked-accounts.forum.page.create_title`](https://weblate.rob006.net/translate/flarum2/ralkage-linked-accounts/et/?q=context%3A%3D%22ralkage-linked-accounts.forum.page.create_title%22)
+
+> Create a New Linked Account
+
+```diff
++Loo uus seotud konto
+```
+
+#### [`ralkage-linked-accounts.forum.page.current`](https://weblate.rob006.net/translate/flarum2/ralkage-linked-accounts/et/?q=context%3A%3D%22ralkage-linked-accounts.forum.page.current%22)
+
+> Current
+
+```diff
++Praegune
+```
+
+#### [`ralkage-linked-accounts.forum.page.email`](https://weblate.rob006.net/translate/flarum2/ralkage-linked-accounts/et/?q=context%3A%3D%22ralkage-linked-accounts.forum.page.email%22)
+
+> Email
+
+```diff
++E-post
+```
+
+#### [`ralkage-linked-accounts.forum.page.email_placeholder`](https://weblate.rob006.net/translate/flarum2/ralkage-linked-accounts/et/?q=context%3A%3D%22ralkage-linked-accounts.forum.page.email_placeholder%22)
+
+> Enter email for the new account
+
+```diff
++Sisesta uue konto e-posti aadress
+```
+
+#### [`ralkage-linked-accounts.forum.page.identification`](https://weblate.rob006.net/translate/flarum2/ralkage-linked-accounts/et/?q=context%3A%3D%22ralkage-linked-accounts.forum.page.identification%22)
+
+> Username or Email
+
+```diff
++Kasutajanimi või e-post
+```
+
+#### [`ralkage-linked-accounts.forum.page.identification_placeholder`](https://weblate.rob006.net/translate/flarum2/ralkage-linked-accounts/et/?q=context%3A%3D%22ralkage-linked-accounts.forum.page.identification_placeholder%22)
+
+> Enter the username or email of the existing account
+
+```diff
++Sisesta olemasoleva konto kasutajanimi või e-posti aadress
+```
+
+#### [`ralkage-linked-accounts.forum.page.link_description`](https://weblate.rob006.net/translate/flarum2/ralkage-linked-accounts/et/?q=context%3A%3D%22ralkage-linked-accounts.forum.page.link_description%22)
+
+> Link an account that already exists. You'll need to provide the account's password to verify ownership.
+
+```diff
++Seosta konto juba olemasoleva kontoga. Pead sisestama konto parooli kinnitamaks, et tegu on sinu kontoga.
+```
+
+#### [`ralkage-linked-accounts.forum.page.link_existing`](https://weblate.rob006.net/translate/flarum2/ralkage-linked-accounts/et/?q=context%3A%3D%22ralkage-linked-accounts.forum.page.link_existing%22)
+
+> Link Existing Account
+
+```diff
++Seosta olemasolev konto
+```
+
+#### [`ralkage-linked-accounts.forum.page.link_password_placeholder`](https://weblate.rob006.net/translate/flarum2/ralkage-linked-accounts/et/?q=context%3A%3D%22ralkage-linked-accounts.forum.page.link_password_placeholder%22)
+
+> Enter the account's password to verify
+
+```diff
++Sisesta kinnitamiseks konto parool
+```
+
+#### [`ralkage-linked-accounts.forum.page.link_submit`](https://weblate.rob006.net/translate/flarum2/ralkage-linked-accounts/et/?q=context%3A%3D%22ralkage-linked-accounts.forum.page.link_submit%22)
+
+> Link Account
+
+```diff
++Seosta konto
+```
+
+#### [`ralkage-linked-accounts.forum.page.link_success`](https://weblate.rob006.net/translate/flarum2/ralkage-linked-accounts/et/?q=context%3A%3D%22ralkage-linked-accounts.forum.page.link_success%22)
+
+> Account linked successfully!
+
+```diff
++Konto on seotud!
+```
+
+#### [`ralkage-linked-accounts.forum.page.link_title`](https://weblate.rob006.net/translate/flarum2/ralkage-linked-accounts/et/?q=context%3A%3D%22ralkage-linked-accounts.forum.page.link_title%22)
+
+> Link an Existing Account
+
+```diff
++Ühenda olemasolev konto
+```
+
+#### [`ralkage-linked-accounts.forum.page.linked_on`](https://weblate.rob006.net/translate/flarum2/ralkage-linked-accounts/et/?q=context%3A%3D%22ralkage-linked-accounts.forum.page.linked_on%22)
+
+> Linked {date}
+
+```diff
++Seotud {date}
+```
+
+#### [`ralkage-linked-accounts.forum.page.max_reached`](https://weblate.rob006.net/translate/flarum2/ralkage-linked-accounts/et/?q=context%3A%3D%22ralkage-linked-accounts.forum.page.max_reached%22)
+
+> You have reached the maximum of {max} linked accounts.
+
+```diff
++Sul on maksimaalne arv ühendusi {max} juba olemas.
+```
+
+#### [`ralkage-linked-accounts.forum.page.no_accounts`](https://weblate.rob006.net/translate/flarum2/ralkage-linked-accounts/et/?q=context%3A%3D%22ralkage-linked-accounts.forum.page.no_accounts%22)
+
+> You haven't linked any accounts yet. Create a new account or link an existing one to get started.
+
+```diff
++Sul pole veel ühte seotud kontot. Alustamiseks loo uus konto või seo olemasolevaga.
+```
+
+#### [`ralkage-linked-accounts.forum.page.password`](https://weblate.rob006.net/translate/flarum2/ralkage-linked-accounts/et/?q=context%3A%3D%22ralkage-linked-accounts.forum.page.password%22)
+
+> Password
+
+```diff
++Parool
+```
+
+#### [`ralkage-linked-accounts.forum.page.password_placeholder`](https://weblate.rob006.net/translate/flarum2/ralkage-linked-accounts/et/?q=context%3A%3D%22ralkage-linked-accounts.forum.page.password_placeholder%22)
+
+> Enter password for the new account (optional)
+
+```diff
++Sisesta uue konto parool (valikuline)
+```
+
+#### [`ralkage-linked-accounts.forum.page.revert`](https://weblate.rob006.net/translate/flarum2/ralkage-linked-accounts/et/?q=context%3A%3D%22ralkage-linked-accounts.forum.page.revert%22)
+
+> Revert to Parent
+
+```diff
++Tagasi peamisele
+```
+
+#### [`ralkage-linked-accounts.forum.page.switch`](https://weblate.rob006.net/translate/flarum2/ralkage-linked-accounts/et/?q=context%3A%3D%22ralkage-linked-accounts.forum.page.switch%22)
+
+> Switch
+
+```diff
++Lülita
+```
+
+#### [`ralkage-linked-accounts.forum.page.switch_to_parent`](https://weblate.rob006.net/translate/flarum2/ralkage-linked-accounts/et/?q=context%3A%3D%22ralkage-linked-accounts.forum.page.switch_to_parent%22)
+
+> Switch to Parent Account
+
+```diff
++Lülita peamisele kontole
+```
+
+#### [`ralkage-linked-accounts.forum.page.switched_notice`](https://weblate.rob006.net/translate/flarum2/ralkage-linked-accounts/et/?q=context%3A%3D%22ralkage-linked-accounts.forum.page.switched_notice%22)
+
+> You are currently using a linked account. Your parent account is {name}.
+
+```diff
++Kasutad praegu seotud kontot. Sinu peamine konto on {name}.
+```
+
+#### [`ralkage-linked-accounts.forum.page.title`](https://weblate.rob006.net/translate/flarum2/ralkage-linked-accounts/et/?q=context%3A%3D%22ralkage-linked-accounts.forum.page.title%22)
+
+> Linked Accounts
+
+```diff
++Seotud kontod
+```
+
+#### [`ralkage-linked-accounts.forum.page.unlink`](https://weblate.rob006.net/translate/flarum2/ralkage-linked-accounts/et/?q=context%3A%3D%22ralkage-linked-accounts.forum.page.unlink%22)
+
+> Unlink
+
+```diff
++Eemalda seos
+```
+
+#### [`ralkage-linked-accounts.forum.page.unlink_confirm`](https://weblate.rob006.net/translate/flarum2/ralkage-linked-accounts/et/?q=context%3A%3D%22ralkage-linked-accounts.forum.page.unlink_confirm%22)
+
+> Are you sure you want to unlink this account? The account will still exist but will no longer be linked.
+
+```diff
++Oled sa kindel, et soovid selle konto sidumise eemaldada? Konto jääb ikka alles, aga need kontod pole omavahel enam seotud.
+```
+
+#### [`ralkage-linked-accounts.forum.page.unlink_success`](https://weblate.rob006.net/translate/flarum2/ralkage-linked-accounts/et/?q=context%3A%3D%22ralkage-linked-accounts.forum.page.unlink_success%22)
+
+> Account unlinked successfully.
+
+```diff
++Konto seos on eemaldatud.
+```
+
+#### [`ralkage-linked-accounts.forum.page.username`](https://weblate.rob006.net/translate/flarum2/ralkage-linked-accounts/et/?q=context%3A%3D%22ralkage-linked-accounts.forum.page.username%22)
+
+> Username
+
+```diff
++Kasutajanimi
+```
+
+#### [`ralkage-linked-accounts.forum.page.username_placeholder`](https://weblate.rob006.net/translate/flarum2/ralkage-linked-accounts/et/?q=context%3A%3D%22ralkage-linked-accounts.forum.page.username_placeholder%22)
+
+> Enter username for the new account
+
+```diff
++Sisesta uue konto kasutajanimi
+```
+
+#### [`ralkage-linked-accounts.forum.revert_to`](https://weblate.rob006.net/translate/flarum2/ralkage-linked-accounts/et/?q=context%3A%3D%22ralkage-linked-accounts.forum.revert_to%22)
+
+> Revert to {name}
+
+```diff
++Tagasi kontole {name}
 ```
 
 

@@ -2,7 +2,7 @@
 
 Translations for Dutch (`nl`) are inherited from Flarum 1.x, but they can be adjusted
 independently after inheritance. This page lists all strings which have the same source string on both
-sides, but do not match between them: **0** are translated differently and **147** are
+sides, but do not match between them: **0** are translated differently and **146** are
 translated only in `nl`. Altogether they cover **7** components.
 
 <!-- {% raw %} -->
@@ -17,7 +17,7 @@ translated only in `nl`. Altogether they cover **7** components.
 | `fof-follow-tags` | [17](#fof-follow-tags-missing) |
 | `fof-impersonate` | [8](#fof-impersonate-missing) |
 | `fof-polls` | [27](#fof-polls-missing) |
-| `fof-reactions` | [39](#fof-reactions-missing) |
+| `fof-reactions` | [38](#fof-reactions-missing) |
 | `ianm-follow-users` | [47](#ianm-follow-users-missing) |
 
 
@@ -723,14 +723,6 @@ These strings are translated only in `nl`, so there is nothing to inherit from F
 
 ```diff
 +Dezelfde emoji <strong>kan niet</strong> tegelijk een like <strong>en</strong> een upvote zijn
-```
-
-#### [`fof-reactions.admin.page.settings.react_own_posts_help`](https://weblate.rob006.net/translate/flarum2/fof-reactions/nl/?q=context%3A%3D%22fof-reactions.admin.page.settings.react_own_posts_help%22)
-
-> When enabled, subject to permission, users may react to their own posts on the forum. To prevent users reacting on their own posts, disable this setting.
-
-```diff
-+Als dit aan staat, mogen gebruikers met het juiste recht emoji's geven op hun eigen berichten. Zet dit uit om dat te voorkomen.
 ```
 
 #### [`fof-reactions.admin.page.settings.react_own_posts_label`](https://weblate.rob006.net/translate/flarum2/fof-reactions/nl/?q=context%3A%3D%22fof-reactions.admin.page.settings.react_own_posts_label%22)
