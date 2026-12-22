@@ -179,7 +179,7 @@ return [
 		'__builtInLanguages' => ['zh_Hans'],
 	],
 	'ekumanov-cls-fix' => [
-		'tag' => 'https://raw.githubusercontent.com/ekumanov/flarum-ext-cls-fix/v1.2.1/locale/en.yml',
+		'tag' => 'https://raw.githubusercontent.com/ekumanov/flarum-ext-cls-fix/v1.2.4/locale/en.yml',
 	],
 	'ekumanov-forum-widgets' => [
 		'tag' => 'https://raw.githubusercontent.com/ekumanov/flarum-ext-forum-stats-widget/v1.6.16/locale/en.yml',
