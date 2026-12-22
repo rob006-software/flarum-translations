@@ -1316,6 +1316,40 @@
             }
         }
     },
+    "datlechin-oauth-envato.json": {
+        "fof-oauth": {
+            "forum": {
+                "log_in": {
+                    "with_envato_button": "625db5950e116b42b8d60e995c02ab39 625db5950e116b42b8d60e995c02ab39"
+                },
+                "providers": {
+                    "envato": "e2852fd39352ae3760ce228f78cba0ad e2852fd39352ae3760ce228f78cba0ad"
+                }
+            },
+            "lib": {
+                "providers": {
+                    "envato": "110d0ce0f5db00524a5e4a908709ff99 110d0ce0f5db00524a5e4a908709ff99"
+                }
+            }
+        }
+    },
+    "datlechin-oauth-spotify.json": {
+        "fof-oauth": {
+            "forum": {
+                "log_in": {
+                    "with_spotify_button": "625db5950e116b42b8d60e995c02ab39 625db5950e116b42b8d60e995c02ab39"
+                },
+                "providers": {
+                    "spotify": "48c0b6e556509ef0cb0e0a04d8eb90f1 48c0b6e556509ef0cb0e0a04d8eb90f1"
+                }
+            },
+            "lib": {
+                "providers": {
+                    "spotify": "fd539ca17a17132049c4fef4619df638 fd539ca17a17132049c4fef4619df638"
+                }
+            }
+        }
+    },
     "datlechin-posted-on.json": {
         "datlechin-posted-on": {
             "forum": {
@@ -1324,6 +1358,22 @@
                 },
                 "settings": {
                     "privacy_disclose_posted_on_label": "feb7c5a34c56cf2c2ede53515852b37b feb7c5a34c56cf2c2ede53515852b37b"
+                }
+            }
+        }
+    },
+    "datlechin-pronouns.json": {
+        "datlechin-pronouns": {
+            "admin": {
+                "settings": {
+                    "icon_label": "4a01fea98865a14381be1102f602f2f0 4a01fea98865a14381be1102f602f2f0",
+                    "prefix_label": "b9f5593d8a3fdb6b9acb972539ce2479 b9f5593d8a3fdb6b9acb972539ce2479"
+                }
+            },
+            "forum": {
+                "change_pronouns": {
+                    "help": "ba8a36c01aefa851f257bc846d463dce ba8a36c01aefa851f257bc846d463dce",
+                    "submit_button": "1e382d5477484d2b130acaf315f1fc5d 1e382d5477484d2b130acaf315f1fc5d"
                 }
             }
         }
