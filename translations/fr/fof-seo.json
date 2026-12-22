@@ -21,27 +21,27 @@
                 }
             },
             "tabs": {
-                "search": "",
-                "indexing": "",
-                "links": ""
+                "search": "Recherche et partage",
+                "indexing": "Indexation",
+                "links": "Liens"
             },
             "sections": {
                 "search_results": {
-                    "label": ""
+                    "label": "Résultats de la recherche"
                 },
                 "social": {
-                    "label": ""
+                    "label": "Partage sur les réseaux sociaux"
                 },
                 "structured_data": {
-                    "label": "",
-                    "description": ""
+                    "label": "Données structurées",
+                    "description": "Les moteurs de recherche analysent ces informations pour comprendre vos discussions et les afficher dans les résultats du forum."
                 },
                 "links": {
-                    "label": ""
+                    "label": "Liens"
                 }
             },
             "sitemap_settings": {
-                "profiles_noindexed": ""
+                "profiles_noindexed": "FoF SEO exclut les profils d'utilisateurs des résultats de recherche, ils n'apparaissent donc pas non plus dans le plan du site. Pour modifier cela, consultez <a>les paramètres de FoF SEO</a>."
             },
             "settings": {
                 "info": {
@@ -60,26 +60,26 @@
                     "help_usage": "Cette image sera utilisée sur les réseaux sociaux lorsqu'un utilisateur partagera une page de votre site web (Facebook, X (anciennement Twitter), Reddit)."
                 },
                 "structured_data": {
-                    "replies_label": "",
-                    "replies_help": ""
+                    "replies_label": "Inclure les réponses",
+                    "replies_help": "Décrivez également les réponses sur chaque page de discussion, avec leurs « J'aime » et leurs votes positifs lorsqu'ils sont disponibles. Lorsque cette option est désactivée, seuls le message d'ouverture et les réponses acceptées sont décrits."
                 },
                 "indexing": {
                     "heading": "Contrôles de l'indexation",
                     "profiles_label": "Désindexer les pages de profil",
                     "profiles_help": "Lorsque cette option est activée, les pages de profil utilisateur émettent une balise meta « noindex » afin qu'elles n'apparaissent pas dans les résultats de recherche. Les liens présents sur la page sont toutefois suivis, ce qui permet aux robots d'indexation d'accéder au contenu vers lequel ils renvoient.",
-                    "tags_label": "",
+                    "tags_label": "Étiquettes non indexées",
                     "tags_help": "Les discussions dans les étiquettes sélectionnées (ainsi que les pages de ces étiquettes) seront exclues des résultats de recherche grâce à la balise meta « noindex ». Les liens continuent toutefois d'être suivis. La sélection d'une étiquette parente couvre également ses étiquettes enfants.",
                     "tags_button": "Sélectionnez les étiquettes",
                     "tags_none_selected": "Aucune étiquette n'est exclue de l'indexation."
                 },
                 "dofollow": {
-                    "label": "",
-                    "help": "",
-                    "forum_label": "",
-                    "domain_label": "",
-                    "add_placeholder": "",
-                    "add": "",
-                    "remove": ""
+                    "label": "Domaines dofollow",
+                    "help": "Les liens vers d'autres sites présents dans les messages s'ouvrent dans un nouvel onglet et sont marqués « nofollow », afin que les moteurs de recherche ne leur transmettent pas le référencement de votre forum. Les liens vers votre forum, affichés en premier, ainsi que vers les domaines répertoriés ici, sont suivis, tout comme leurs sous-domaines. Saisissez un domaine tel que flarum.org. Ne saisissez pas de suffixe commun à de nombreux sites, tel que co.uk ou github.io : tous les sites qui s'y trouvent seraient alors suivis. <a>En savoir plus</a>",
+                    "forum_label": "Votre forum, toujours suivi",
+                    "domain_label": "Domaines dofollow",
+                    "add_placeholder": "Ajouter un domaine",
+                    "add": "Ajouter domaine",
+                    "remove": "Supprimer {domain}"
                 },
                 "keywords": {
                     "heading": "Mots-clés du forum",
@@ -113,8 +113,8 @@
                 "search_engines": {
                     "heading": "Soumettez votre site web aux moteurs de recherche",
                     "intro": "Il est recommandé de signaler l'existence de votre site aux moteurs de recherche. Cette page vous guidera pour y parvenir avec succès.",
-                    "sitemap_url": "",
-                    "sitemap_missing": "",
+                    "sitemap_url": "Votre plan du site se trouve à l'adresse {url}. Soumettez cette adresse dans chacun de ces services :",
+                    "sitemap_missing": "Vous n'avez pas encore de plan du site. Installez d'abord FoF Sitemap, comme l'explique le <a>bilan de santé</a>, puis soumettez votre forum ici.",
                     "sitemap_disabled": "",
                     "google": "",
                     "bing": "",
