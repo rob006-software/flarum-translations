@@ -2,12 +2,12 @@
     "datlechin-discussion-overview": {
         "forum": {
             "overview": {
-                "created_label": "",
-                "last_reply_label": "",
-                "likes_label": "",
-                "participants_text": "",
-                "replies_label": "",
-                "views_label": ""
+                "created_label": "Loodud",
+                "last_reply_label": "Viimane vastus",
+                "likes_label": "{count, plural, one {Meeldimine} other {Meeldimist}}",
+                "participants_text": "{count, plural, one {# kasutaja} other {# kasutajat}}",
+                "replies_label": "{count, plural, one {Vastus} other {Vastust}}",
+                "views_label": "{count, plural, one {Vaatamine} other {Vaatamist}}"
             },
             "created": "Loodud",
             "last_reply": "Viimane vastus",
