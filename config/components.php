@@ -55,6 +55,10 @@ return [
 		'tag' => 'https://raw.githubusercontent.com/cc2562/flarum-ext-cap/v1.0.0/locale/en.yml',
 		'__builtInLanguages' => ['zh_Hans'],
 	],
+	'cengizkemec-ai-agent' => [
+		'tag' => 'https://raw.githubusercontent.com/cengizkemec/flarum-ext-ai-agent/v1.1.0/resources/locale/en.yml',
+		'__builtInLanguages' => ['tr'],
+	],
 	'cengizkemec-cloudflare' => [
 		'tag' => 'https://raw.githubusercontent.com/cengizkemec/flarum-cloudflare/v1.3.0/locale/en.yml',
 		'__builtInLanguages' => ['tr'],
