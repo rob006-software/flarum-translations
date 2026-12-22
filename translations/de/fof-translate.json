@@ -47,13 +47,13 @@
                 },
                 "usage": {
                     "description": "",
-                    "label": ""
+                    "label": "Nutzung"
                 }
             },
             "tabs": {
                 "detection": "Sprachenerkennung",
                 "translation": "Übersetzung",
-                "usage": ""
+                "usage": "Nutzung"
             },
             "settings": {
                 "ai": {
@@ -130,10 +130,10 @@
                     "intro": "Nutzt den kostenlosen Web-Endpunkt von Google Translate, sodass kein Konto und kein API-Schlüssel erforderlich sind. Es handelt sich um eine inoffizielle Lösung, die nach bestem Wissen und Gewissen bereitgestellt wird: Google kann stark ausgelastete Server drosseln oder sperren, und die Qualität liegt unter der der KI-basierten Übersetzer. Die Formatierung wird nach jeder Übersetzung überprüft, und eine Übersetzung, die nicht verifiziert werden kann, wird nicht gespeichert. Empfohlen zum Ausprobieren der Erweiterung oder für kleine Foren."
                 },
                 "offered_languages_help": "",
-                "offered_languages_label": "",
+                "offered_languages_label": "Sprachen, die Lesern angeboten werden",
                 "offered_languages_options": {
                     "browser": "",
-                    "forum": ""
+                    "forum": "Forumsprachen"
                 },
                 "post_translation_display_help": "Wo die Übersetzung angezeigt wird, nachdem der Leser auf „Übersetzen“ geklickt hat.",
                 "post_translation_display_label": "Anzeige von Beitrags-Übersetzungen",
@@ -207,33 +207,33 @@
             },
             "usage": {
                 "cached_help": "",
-                "cached_label": "",
-                "chart_label": "",
-                "chart_month_label": "",
+                "cached_label": "Aus dem Cache bereitgestellt",
+                "chart_label": "{total, plural, one {# Anfrage} other {# Anfragen}} in diesem Zeitraum. Die meisten waren {peak} am {date}.",
+                "chart_month_label": "{total, plural, one {# Anfrage} other {# Anfragen}} in diesem Zeitraum. Die meisten waren {peak} am {date}.",
                 "counted_since_text": "",
-                "discussions_heading": "",
+                "discussions_heading": "Meistübersetzte Diskussionen",
                 "discussions_help": "",
                 "empty_text": "",
-                "languages_heading": "",
-                "load_failed_text": "",
-                "name_column": "",
+                "languages_heading": "Am häufigsten angefragte Sprachen",
+                "load_failed_text": "Nutzungsstatistiken konnten nicht geladen werden.",
+                "name_column": "Name",
                 "new_help": "",
-                "new_label": "",
+                "new_label": "Neue Übersetzungen",
                 "no_language_pack_text": "",
                 "not_counted_text": "",
-                "period_label": "",
+                "period_label": "Zeitraum",
                 "period_options": {
-                    "month": "",
-                    "week": "",
-                    "year": ""
+                    "month": "Letzte 30 Tage",
+                    "week": "Letzte 7 Tage",
+                    "year": "Letzte 12 Monate"
                 },
-                "post_text": "",
-                "posts_heading": "",
+                "post_text": "{title} (Beitrag #{number})",
+                "posts_heading": "Meistgefragter Beitrag",
                 "posts_help": "",
-                "requests_column": "",
+                "requests_column": "Anfragen",
                 "requests_help": "",
-                "requests_label": "",
-                "retry_button": "",
+                "requests_label": "Anfragen",
+                "retry_button": "Erneut versuchen",
                 "stored_text": ""
             }
         },
@@ -287,7 +287,7 @@
     "flarum-statistics": {
         "admin": {
             "statistics": {
-                "post_translations_heading": ""
+                "post_translations_heading": "Beitragsübersetzungen"
             }
         }
     },
