@@ -3,20 +3,20 @@
         "admin": {
             "settings": {
                 "api_endpoint_label": "Cap API lõpppunktid",
-                "api_endpoint_help": "",
-                "secret_key_label": "",
-                "secret_key_help": "",
-                "protect_registration_label": "",
-                "protect_registration_help": "",
-                "protect_login_label": "",
-                "protect_login_help": ""
+                "api_endpoint_help": "Cap-i aadress koos saidivõtmega, nt. https://cap.example.com/your-site-key/",
+                "secret_key_label": "Cap salajane võti",
+                "secret_key_help": "Sinu saidi salajane võti Cap töölaualt.",
+                "protect_registration_label": "Nõua liitumisel CAPTCHA kasutamist",
+                "protect_registration_help": "Näita Capi vidinat registreerimisvormil.",
+                "protect_login_label": "Nõua sisselogimisel CAPTCHA kasutamist",
+                "protect_login_help": "Näita sisselogimisvormil Cap vidinat."
             }
         },
         "forum": {
-            "captcha_required": ""
+            "captcha_required": "Palun kinnita, et oled inimene, lahendades CAPTCHA ülesande."
         },
         "api": {
-            "invalid_captcha": ""
+            "invalid_captcha": "CAPTCHA kinnitamine ebaõnnestus. Palun lahenda ülesanne ja proovi uuesti."
         }
     }
 }

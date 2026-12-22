@@ -4,10 +4,10 @@
             "settings": {
                 "enabled_label": "Lülita sisse ühendus fediversumiga",
                 "enabled_help": "Tee see kogukond fediversumis leitavaks. Mastodoni, Lemmy ja teiste ActivityPub-serverite kasutajad saavad kogukonda (ning üksikuid liikmeid) jälgida ja näha iga uut arutelu oma ajajoonel. Sissetulevad vastused ja meeldimised jõuavad siia postitustena. Kui lülitad selle välja, eemaldatakse kogukond fediversumist — kõik föderatsiooni lõpp-punktid lõpetavad vastamise.\n",
-                "username_label": "",
-                "username_help": "",
-                "handle_label": "",
-                "handle_help": ""
+                "username_label": "Kogukonna tunnus",
+                "username_help": "Kasutajanimi on osa kogukonna tunnusest fediversumis. Jäta tühjaks, kui soovid kasutada oma foorumi pealkirja. Lubatud on ainult tähed, numbrid ja allkriipsud.\n",
+                "handle_label": "Sinu kogukonna tunnus",
+                "handle_help": "Kogukonna jälgimiseks otsi mis tahes fediversumi serverist täpselt seda aadressi. Kui muudad ülalolevat aadressi pärast seda, kui inimesed on sind juba jälgima hakanud, katkevad olemasolevad jälgimised — vali see hoolikalt ja jäta samaks.\n"
             }
         },
         "forum": {
