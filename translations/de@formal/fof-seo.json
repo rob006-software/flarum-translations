@@ -9,7 +9,7 @@
                 "title": "Suchmaschinenoptimierung",
                 "tools": "Werkzeuge",
                 "health_check": "Check-up",
-                "search_engines_info": "Informationen zu Suchmaschinen",
+                "search_engines_info": "Suchmaschinen",
                 "seo_settings": "SEO-Einstellungen",
                 "sitemap_info": "Informationen zur Sitemap",
                 "setup_ssl": "SSL einrichten"
@@ -21,31 +21,31 @@
                 }
             },
             "tabs": {
-                "search": "",
-                "indexing": "",
-                "links": ""
+                "search": "Suche & teilen",
+                "indexing": "Indizierung",
+                "links": "Links"
             },
             "sections": {
                 "search_results": {
-                    "label": ""
+                    "label": "Suchergebnisse"
                 },
                 "social": {
-                    "label": ""
+                    "label": "Teilen in sozialen Netzwerken"
                 },
                 "structured_data": {
-                    "label": "",
-                    "description": ""
+                    "label": "Strukturierte Daten",
+                    "description": "Suchmaschinen lesen diese Inhalte, um Diskussionen zu verstehen und sie als Forenergebnisse anzuzeigen."
                 },
                 "links": {
-                    "label": ""
+                    "label": "Links"
                 }
             },
             "sitemap_settings": {
-                "profiles_noindexed": ""
+                "profiles_noindexed": "FoF SEO blendet Benutzerprofile aus den Suchergebnissen aus, sodass sie auch in der Sitemap nicht aufgeführt werden. Um dies zu ändern, prüfe bitte die <a>Einstellungen von FoF SEO</a>."
             },
             "settings": {
                 "info": {
-                    "overview": "Diese Seite enthält einige weitere Einstellungen aus dem Admin-Bereich. Es ist jedoch ratsam, sich einen guten Überblick über diese Einstellungen zu verschaffen. Vergiss nicht, die SEO-Prüfung durchzuführen.",
+                    "overview": "Die Forumbeschreibung entspricht der Einstellung auf der Seite „Grundeinstellungen“.",
                     "maintain": "Überprüfen Sie bei der Ersteinrichtung dieser Erweiterung alle Ihre Einstellungen. Passen Sie diese an, um die besten Suchergebnisse zu erhalten."
                 },
                 "twitter_card": {
@@ -56,30 +56,30 @@
                 },
                 "social_media_image": {
                     "heading": "Social-Media-Bild",
-                    "help_size": "Es wird ein quadratisches Bild erwartet. Die empfohlene Größe beträgt 1200 x 1200 Pixel. Andernfalls verwende bitte ein Bild im Querformat; die empfohlene Größe hierbei beträgt 1200 x 630 Pixel.",
-                    "help_usage": "Dieses Bild wird in den sozialen Medien verwendet, wenn ein Nutzer eine Seite deiner Website teilt (Facebook, 𝕏 (ehemals Twitter), Reddit)."
+                    "help_size": "Verwende ein PNG- oder JPEG-Bild im Querformat mit einer Größe von 1200 × 630 Pixel.",
+                    "help_usage": "Dieses Bild wird in den sozialen Medien verwendet, wenn ein Nutzer eine Seite deiner Website teilt (Facebook, 𝕏 (ehemals Twitter), Reddit). Ist kein Bild vorhanden, wird das App-Symbol des Forums verwendet, bei 𝕏 zusätzlich eine kleine Karte."
                 },
                 "structured_data": {
-                    "replies_label": "",
-                    "replies_help": ""
+                    "replies_label": "Antworten mit einbeziehen",
+                    "replies_help": "Beschreibe auch die Antworten auf jeder Diskussionsseite, einschließlich der Likes und Upvotes, sofern vorhanden. Ist diese Option deaktiviert, werden nur der Eröffnungsbeitrag und etwaige akzeptierte Antworten beschrieben."
                 },
                 "indexing": {
                     "heading": "Steuerelemente für die Indizierung",
                     "profiles_label": "Profilseiten aus dem Index entfernen",
-                    "profiles_help": "Wenn diese Option aktiviert ist, enthalten die Benutzerprofilseiten einen „noindex“-Meta-Tag, sodass sie aus den Suchergebnissen ausgeschlossen werden. Die Links auf der Seite werden weiterhin verfolgt, sodass Crawler die Inhalte, auf die sie verweisen, nach wie vor erreichen können.",
-                    "tags_label": "",
-                    "tags_help": "Beiträge in den ausgewählten Tags (sowie auf den jeweiligen Tag-Seiten) werden mithilfe eines „noindex“-Meta-Tags aus den Suchergebnissen ausgeschlossen. Links werden weiterhin verfolgt. Die Auswahl eines übergeordneten Tags umfasst auch dessen untergeordnete Tags.",
+                    "profiles_help": "Wenn diese Funktion aktiviert ist, fügen die Benutzerprofilseiten einen „noindex“-Meta-Tag ein, sodass sie aus den Suchergebnissen ausgeschlossen bleiben. Andere „robots“-Anweisungen bleiben erhalten, einschließlich etwaiger „nofollow“-Einstellungen. Bei aktivierter FoF Sitemap werden die Profile zudem aus der Sitemap ausgeschlossen, und die „robots.txt“-Datei blockiert sie nicht mehr, sodass Suchmaschinen den „noindex“-Tag lesen können.",
+                    "tags_label": "Nicht indizierte Tags",
+                    "tags_help": "Diskussionen in den ausgewählten Tags (sowie auf den jeweiligen Tag-Übersichtsseiten) werden mithilfe eines „noindex“-Meta-Tags aus den Suchergebnissen ausgeschlossen. Andere Robots-Anweisungen bleiben erhalten, einschließlich etwaiger „nofollow“-Einstellungen. Die Auswahl eines übergeordneten Tags umfasst auch dessen untergeordnete Tags. Bei aktivierter FoF-Sitemap werden diese ebenfalls aus der Sitemap ausgeschlossen, und falls die Datei „robots.txt“ Tag-Seiten blockiert, werden die mit „noindex“ gekennzeichneten Seiten wieder zugelassen, damit Suchmaschinen den „noindex“-Befehl lesen können.",
                     "tags_button": "Tags auswählen",
                     "tags_none_selected": "Es werden keine Tags von der Indizierung ausgeschlossen."
                 },
                 "dofollow": {
-                    "label": "",
+                    "label": "Do-Follow-Domains",
                     "help": "",
-                    "forum_label": "",
-                    "domain_label": "",
+                    "forum_label": "Dein Forum, ihm wird immer gefolgt",
+                    "domain_label": "Do-Follow-Domain",
                     "add_placeholder": "",
                     "add": "",
-                    "remove": ""
+                    "remove": "{domain} entfernen"
                 },
                 "keywords": {
                     "heading": "Forum-Stichwörter",
@@ -119,7 +119,7 @@
                     "google": "",
                     "bing": "",
                     "yandex": "",
-                    "confirm_button": "Ich habe das gelesen",
+                    "confirm_button": "Ich habe mein Forum eingereicht",
                     "sitemap_tip": "Es wird empfohlen, vor der Durchführung dieser Anleitung eine Sitemap bereitzuhalten. Falls du noch keine Sitemap hast, <a>klicke hier, um mehr darüber zu erfahren</a>.",
                     "google_heading": "Fügen Sie Ihre Website zu den Google-Suchergebnissen hinzu",
                     "google_visit": "Wenn Sie Ihre Website in die Google-Suchergebnisse aufnehmen möchten, besuchen Sie {link}. Sie müssen Ihre Website hinzufügen und bestätigen, dass Sie der Inhaber der zugehörigen Domain sind.",
@@ -159,11 +159,11 @@
                         },
                         "social_media": {
                             "label": "Ein Social-Media-Bild einrichten",
-                            "reason": "Du hast noch kein Social-Media-Bild für dein Forum festgelegt. Es wird empfohlen, eines festzulegen. Dein Favicon wird nun als Vorschaubild in den sozialen Medien verwendet.",
+                            "reason": "Du hast kein Social-Media-Bild für dein Forum festgelegt. Es wird empfohlen, eines festzulegen. Ohne dieses Bild wird in den Social-Media-Vorschauen das App-Symbol des Forums verwendet, sofern eines hochgeladen wurde; andernfalls wird kein Bild angezeigt.",
                             "button": "Bild aktualisieren"
                         },
                         "sitemap": {
-                            "label": "Prüft, ob für dein Forum eine Sitemap zur Verfügung steht",
+                            "label": "Prüft, ob für dein Forum eine Sitemap und robots.txt zur Verfügung steht",
                             "reason_missing": "",
                             "reason_disabled": "",
                             "button_enable": "",
