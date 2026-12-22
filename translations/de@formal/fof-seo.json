@@ -74,11 +74,11 @@
                 },
                 "dofollow": {
                     "label": "Do-Follow-Domains",
-                    "help": "",
+                    "help": "Links in Beiträgen zu anderen Websites werden in einem neuen Tab geöffnet und mit „nofollow“ gekennzeichnet, sodass Suchmaschinen das Ranking deines Forums nicht an diese weitergeben. Links zu deinem Forum, die an erster Stelle angezeigt werden, sowie zu den hier aufgeführten Domains werden zusammen mit deren Subdomains verfolgt. Gib eine Domain wie beispielsweise flarum.org ein. Gib kein Suffix ein, das viele Websites gemeinsam nutzen, wie beispielsweise co.uk oder github.io: Andernfalls würden alle darunter liegenden Websites verfolgt werden. <a>Mehr erfahren</a>",
                     "forum_label": "Dein Forum, ihm wird immer gefolgt",
                     "domain_label": "Do-Follow-Domain",
-                    "add_placeholder": "",
-                    "add": "",
+                    "add_placeholder": "Domain hinzufügen",
+                    "add": "Domain hinzufügen",
                     "remove": "{domain} entfernen"
                 },
                 "keywords": {
@@ -113,12 +113,12 @@
                 "search_engines": {
                     "heading": "Ihre Website bei Suchmaschinen einreichen",
                     "intro": "Es empfiehlt sich, Suchmaschinen darüber zu informieren, dass Ihre Website existiert. Auf dieser Seite erfahren Sie, wie Sie dies erfolgreich umsetzen können.",
-                    "sitemap_url": "",
-                    "sitemap_missing": "",
-                    "sitemap_disabled": "",
-                    "google": "",
-                    "bing": "",
-                    "yandex": "",
+                    "sitemap_url": "Deine Sitemap befindet sich unter {url}. Gib diese Adresse jeweils an folgenden Stellen ein:",
+                    "sitemap_missing": "Du hast noch keine Sitemap. Installiere zunächst FoF Sitemap, wie im <a>Health Check</a> beschrieben, und reiche dein Forum dann hier ein.",
+                    "sitemap_disabled": "Du hast noch keine Sitemap. Aktiviere zunächst FoF Sitemap, wie im <a>Health Check</a> beschrieben, und reiche dein Forum dann hier ein.",
+                    "google": "Füge unter {link} dein Forum als Website hinzu und bestätige, dass du der Eigentümer bist. Reiche anschließend deine Sitemap auf der Seite <b>Sitemaps</b> ein.",
+                    "bing": "Füge unter {link} dein Forum hinzu (Du kannst es aus der Google Search Console importieren) und reiche anschließend deine Sitemap ein. Da Yahoo die Ergebnisse von Bing anzeigt, gilt dies auch für Yahoo.",
+                    "yandex": "Füge unter {link} dein Forum hinzu, verifiziere es und reiche anschließend deine Sitemap ein.",
                     "confirm_button": "Ich habe mein Forum eingereicht",
                     "sitemap_tip": "Es wird empfohlen, vor der Durchführung dieser Anleitung eine Sitemap bereitzuhalten. Falls du noch keine Sitemap hast, <a>klicke hier, um mehr darüber zu erfahren</a>.",
                     "google_heading": "Fügen Sie Ihre Website zu den Google-Suchergebnissen hinzu",
@@ -164,9 +164,9 @@
                         },
                         "sitemap": {
                             "label": "Prüft, ob für dein Forum eine Sitemap und robots.txt zur Verfügung steht",
-                            "reason_missing": "",
-                            "reason_disabled": "",
-                            "button_enable": "",
+                            "reason_missing": "FoF SEO erstellt diese nicht selbst. Installiere <a>FoF Sitemap</a> mit <code>composer require fof/sitemap</code> und aktiviere es anschließend unter „Erweiterungen“.",
+                            "reason_disabled": "FoF Sitemap ist installiert, aber nicht aktiviert. Aktiviere es, um Suchmaschinen eine Sitemap und eine robots.txt-Datei zur Verfügung zu stellen.",
+                            "button_enable": "FoF Sitemap öffnen",
                             "reason": "Es wird dringend empfohlen, die Erweiterung „Sitemap“ von FriendsOfFlarum zu installieren!",
                             "button": "Erfahre mehr über das Hinzufügen einer Sitemap"
                         },
@@ -256,7 +256,7 @@
             }
         },
         "lib": {
-            "unknown_author": ""
+            "unknown_author": "Unbekannter Autor"
         },
         "forum": {
             "profile_title": "Profil von {username}",
