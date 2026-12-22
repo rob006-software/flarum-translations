@@ -158,6 +158,9 @@ return [
 	'datlechin-posted-on' => [
 		'tag' => 'https://raw.githubusercontent.com/datlechin/flarum-posted-on/v2.0.0/locale/en.yml',
 	],
+	'datlechin-pronouns' => [
+		'tag' => 'https://raw.githubusercontent.com/datlechin/flarum-pronouns/v2.0.0/locale/en.yml',
+	],
 	'datlechin-references' => [
 		'tag' => 'https://raw.githubusercontent.com/datlechin/flarum-references/v1.1.0/locale/en.yml',
 	],
