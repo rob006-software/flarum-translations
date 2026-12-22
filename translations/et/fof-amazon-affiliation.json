@@ -15,8 +15,8 @@
                     "help-mediaembed": "Tootekaardid kasutavad alati sinu määratud tunnust, seega kehtib säte „säilita olemasolevad sildid“ ainult tavalistele linkidele.",
                     "remove-tag-if-unhandled": "Eemalda Amazon Affiliate sildid Amazoni linkidelt, mis pole kaetud",
                     "remove-tag-if-unhandled-help": "Lingid, mis pole kaetud, jäetakse vaikimisi nii nagu nad on, kaasa arvatud nende sildid, kui seal on mõningaid.",
-                    "disable-locale-redirect": "",
-                    "disable-locale-redirect-help": "",
+                    "disable-locale-redirect": "Takista Amazonil külastajate ümbersuunamist nende kohalikku poodi",
+                    "disable-locale-redirect-help": "Lisab allpool loetletud turuplatside linkidele ja tootekaartidele parameetri <code>creatorsDisableRedirect=true</code>, nii et nt link aadressile amazon.com jääb lehele amazon.com, selle asemel et suunata Saksamaa külastajaid lehele amazon.de.",
                     "tag": "{name} (amazon.{domain})",
                     "tag-placeholder": "Jäta see tühjaks, kui sa ei soovi neid linke katta"
                 }
