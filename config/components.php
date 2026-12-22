@@ -156,7 +156,7 @@ return [
 		'tag' => 'https://raw.githubusercontent.com/datlechin/flarum-scroll-buttons/v2.0.0/locale/en.yml',
 	],
 	'datlechin-signup-button' => [
-		'beta' => 'https://raw.githubusercontent.com/datlechin/flarum-signup-button/v2.0.0-beta.1/locale/en.yml',
+		'tag' => 'https://raw.githubusercontent.com/datlechin/flarum-signup-button/v2.0.0/locale/en.yml',
 	],
 	'datlechin-silent-edit' => [
 		'beta' => 'https://raw.githubusercontent.com/datlechin/flarum-silent-edit/v2.0.0-beta.1/locale/en.yml',
