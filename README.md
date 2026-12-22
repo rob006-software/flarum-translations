@@ -964,6 +964,7 @@ Missing extension? Read [this](https://github.com/rob006-software/flarum-transla
 | [`dashzeveg-ads-manager`](https://weblate.rob006.net/projects/flarum2/dashzeveg-ads-manager) | [`dashzeveg/flarum-ads-manager`](https://github.com/dashzeveg/flarum-ads-manager) |
 | [`dashzeveg-custom-head`](https://weblate.rob006.net/projects/flarum2/dashzeveg-custom-head) | [`dashzeveg/flarum-custom-head`](https://github.com/dashzeveg/flarum-custom-head) |
 | [`datitisev-post-galleries`](https://weblate.rob006.net/projects/flarum2/datitisev-post-galleries) | [`datitisev/flarum-post-galleries`](https://github.com/dsevillamartin/flarum-post-galleries) |
+| [`datlechin-add-like-controls`](https://weblate.rob006.net/projects/flarum2/datlechin-add-like-controls) | [`datlechin/flarum-add-like-controls`](https://github.com/datlechin/flarum-add-like-controls) |
 | [`datlechin-ai`](https://weblate.rob006.net/projects/flarum2/datlechin-ai) | [`datlechin/flarum-ai`](https://github.com/datlechin/flarum-ai) |
 | [`datlechin-ai-summarize`](https://weblate.rob006.net/projects/flarum2/datlechin-ai-summarize) | [`datlechin/flarum-ai-summarize`](https://github.com/datlechin/flarum-ai-summarize) |
 | [`datlechin-bbcode-hide-content`](https://weblate.rob006.net/projects/flarum2/datlechin-bbcode-hide-content) | [`datlechin/flarum-bbcode-hide-content`](https://github.com/datlechin/flarum-bbcode-hide-content) |
@@ -976,9 +977,12 @@ Missing extension? Read [this](https://github.com/rob006-software/flarum-transla
 | [`datlechin-link-preview`](https://weblate.rob006.net/projects/flarum2/datlechin-link-preview) | [`datlechin/flarum-link-preview`](https://github.com/datlechin/flarum-link-preview) |
 | [`datlechin-mermaid`](https://weblate.rob006.net/projects/flarum2/datlechin-mermaid) | [`datlechin/flarum-mermaid`](https://github.com/datlechin/flarum-mermaid) |
 | [`datlechin-more-discussions`](https://weblate.rob006.net/projects/flarum2/datlechin-more-discussions) | [`datlechin/flarum-more-discussions`](https://github.com/datlechin/flarum-more-discussions) |
+| [`datlechin-oauth-envato`](https://weblate.rob006.net/projects/flarum2/datlechin-oauth-envato) | [`datlechin/flarum-oauth-envato`](https://github.com/datlechin/flarum-oauth-envato) |
+| [`datlechin-oauth-spotify`](https://weblate.rob006.net/projects/flarum2/datlechin-oauth-spotify) | [`datlechin/flarum-oauth-spotify`](https://github.com/datlechin/flarum-oauth-spotify) |
 | [`datlechin-passkey`](https://weblate.rob006.net/projects/flarum2/datlechin-passkey) | [`datlechin/flarum-passkey`](https://github.com/datlechin/flarum-passkey) |
 | [`datlechin-placements`](https://weblate.rob006.net/projects/flarum2/datlechin-placements) | [`datlechin/flarum-placements`](https://github.com/datlechin/flarum-placements) |
 | [`datlechin-posted-on`](https://weblate.rob006.net/projects/flarum2/datlechin-posted-on) | [`datlechin/flarum-posted-on`](https://github.com/datlechin/flarum-posted-on) |
+| [`datlechin-pronouns`](https://weblate.rob006.net/projects/flarum2/datlechin-pronouns) | [`datlechin/flarum-pronouns`](https://github.com/datlechin/flarum-pronouns) |
 | [`datlechin-references`](https://weblate.rob006.net/projects/flarum2/datlechin-references) | [`datlechin/flarum-references`](https://github.com/datlechin/flarum-references) |
 | [`datlechin-scroll-buttons`](https://weblate.rob006.net/projects/flarum2/datlechin-scroll-buttons) | [`datlechin/flarum-scroll-buttons`](https://github.com/datlechin/flarum-scroll-buttons) |
 | [`datlechin-signup-button`](https://weblate.rob006.net/projects/flarum2/datlechin-signup-button) | [`datlechin/flarum-signup-button`](https://github.com/datlechin/flarum-signup-button) |
@@ -986,6 +990,8 @@ Missing extension? Read [this](https://github.com/rob006-software/flarum-transla
 | [`datlechin-simple-tour-guide`](https://weblate.rob006.net/projects/flarum2/datlechin-simple-tour-guide) | [`datlechin/flarum-simple-tour-guide`](https://github.com/datlechin/flarum-simple-tour-guide) |
 | [`datlechin-tag-passwords`](https://weblate.rob006.net/projects/flarum2/datlechin-tag-passwords) | [`datlechin/flarum-tag-passwords`](https://github.com/datlechin/flarum-tag-passwords) |
 | [`datlechin-title-length`](https://weblate.rob006.net/projects/flarum2/datlechin-title-length) | [`datlechin/flarum-title-length`](https://github.com/datlechin/flarum-title-length) |
+| [`datlechin-usercard-uid`](https://weblate.rob006.net/projects/flarum2/datlechin-usercard-uid) | [`datlechin/flarum-usercard-uid`](https://github.com/datlechin/flarum-usercard-uid) |
+| [`datlechin-who-replied`](https://weblate.rob006.net/projects/flarum2/datlechin-who-replied) | [`datlechin/flarum-who-replied`](https://github.com/datlechin/flarum-who-replied) |
 | [`edgeinfinity-diy-homepage`](https://weblate.rob006.net/projects/flarum2/edgeinfinity-diy-homepage) | [`edgeinfinity/diy-homepage`](https://github.com/edgeinfinity1/flarum-diy-homepage) |
 | [`edgeinfinity-dice`](https://weblate.rob006.net/projects/flarum2/edgeinfinity-dice) | [`edgeinfinity/flarum-dice`](https://github.com/edgeinfinity1/flarum-dice) |
 | [`ekumanov-cls-fix`](https://weblate.rob006.net/projects/flarum2/ekumanov-cls-fix) | [`ekumanov/flarum-ext-cls-fix`](https://github.com/ekumanov/flarum-ext-cls-fix) |
