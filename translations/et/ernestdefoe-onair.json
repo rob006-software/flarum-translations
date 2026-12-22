@@ -2,63 +2,63 @@
     "onair": {
         "lib": {
             "live": "LAIVIS",
-            "live_now": "",
+            "live_now": "Eetris",
             "errors": {
-                "url_required": "",
-                "no_provider": ""
+                "url_required": "Kopeeri siia oma YouTube või Twitchi otseülekande URL.",
+                "no_provider": "See URL pole YouTube või Twitchi link, mida OnAir tunneb."
             }
         },
         "forum": {
             "nav": {
-                "live": ""
+                "live": "Eetris"
             },
             "directory": {
-                "title": "",
-                "empty": ""
+                "title": "Nüüd eetris",
+                "empty": "Keegi ei tee praegu otseülekannet. Ole esimene - vajuta \"Käivita ülekanne\"."
             },
             "go_live": {
-                "button": "",
-                "title": "",
-                "provider_label": "",
-                "url_label": "",
-                "title_label": "",
-                "submit": "",
-                "success": ""
+                "button": "Käivita ülekanne",
+                "title": "Käivita ülekanne",
+                "provider_label": "Kas otseülekanne käib?",
+                "url_label": "Kanal või video URL",
+                "title_label": "Otseülekande pealkiri",
+                "submit": "Käivita ülekanne",
+                "success": "Oled eetris! Näidatakse silti EETRIS."
             },
             "viewer": {
-                "unavailable": ""
+                "unavailable": "Seda otseülekannet ei saa praegu lisada."
             },
             "widget": {
-                "name": "",
+                "name": "Otseülekanded",
                 "title_label": "Pealkiri",
                 "count_label": "Kui palju",
-                "preview_label": "",
-                "empty": ""
+                "preview_label": "Näita otseülekande eelvaateid",
+                "empty": "Keegi ei tee praegu otseülekannet."
             },
             "stream": {
-                "by": "",
-                "untitled": "",
-                "not_found": "",
-                "end": "",
-                "has_ended": "",
-                "end_failed": "",
-                "delete": "",
-                "delete_confirm": "",
-                "delete_failed": ""
+                "by": "autor",
+                "untitled": "Otseülekanne",
+                "not_found": "See otseülekanne on nüüd lõpetatud.",
+                "end": "Lõpeta otseülekanne",
+                "has_ended": "See otseülekanne on lõpetatud.",
+                "end_failed": "Otseülekande lõpetamine ebaõnnestus. Palun proovi uuesti.",
+                "delete": "Kustuta otseülekanne",
+                "delete_confirm": "Kas kustutada see otseülekanne? See eemaldab selle jäädavalt, kaasa arvatud ajaloo.",
+                "delete_failed": "Otseülekannet ei saa kustutada. Palun proovi uuesti."
             }
         },
         "admin": {
             "settings": {
-                "default_provider_label": "",
-                "default_provider_help": "",
-                "poll_interval_label": "",
-                "poll_interval_help": "",
-                "max_hours_label": "",
-                "max_hours_help": ""
+                "default_provider_label": "Vaikimisi teenusepakkuja",
+                "default_provider_help": "Eelvalitud allikas ülekande alustamise aknas.",
+                "poll_interval_label": "Kohaloleku küsitluse intervall (sekundites)",
+                "poll_interval_help": "Kui sageli kontrollitakse otseülekande vaatajaid, kui lisaprogramm flarum/realtime pole paigaldatud. Minimaalne on 10.",
+                "max_hours_label": "Maksimaalne otseülekande pikkus (tundides)",
+                "max_hours_help": "Ülekanded, mis on veel selle arvu tundide järel eetris-märkega, lõpetab kord tunnis käivituv puhastustöö automaatselt. See püüab kinni striimerid, kes sulgesid vahekaardi ülekannet lõpetamata."
             },
             "permissions": {
-                "broadcast": "",
-                "manage": ""
+                "broadcast": "Käivita otseülekanne",
+                "manage": "Teiste kasutajate otseülekannete haldamine ja lõpetamine"
             }
         }
     }
