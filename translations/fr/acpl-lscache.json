@@ -2,21 +2,21 @@
     "acpl-lscache": {
         "admin": {
             "tabs": {
-                "caching": "",
-                "rules": ""
+                "caching": "Mise en cache",
+                "rules": "Règles"
             },
             "sections": {
-                "public_cache": "",
-                "automatic_purging": "",
-                "paths_and_qs": "",
-                "status_codes": ""
+                "public_cache": "Cache public",
+                "automatic_purging": "Purge automatique",
+                "paths_and_qs": "Chemins d'accès et chaînes de requête",
+                "status_codes": "Codes de statut"
             },
             "cache_enabled_label": "Activer LSCache",
             "cache_enabled_help": "Consultez la <a>page d'informations</a> pour savoir comment tester le cache. Veuillez noter que lors de la désactivation du cache, toutes les entrées mises en cache pour ce site seront supprimées.",
             "public_cache_ttl_label": "TTL du cache public par défaut",
             "public_cache_ttl_help": "Définir la durée, en secondes, pendant laquelle les pages publiques doivent être mises en cache. La valeur par défaut est de 604800 secondes (une semaine).",
             "clearing_cache_listener_label": "Purger LSCache lorsque le cache Flarum est vidé",
-            "clearing_cache_listener_help": "Désactiver cette option évite de devoir reconstruire le cache des pages après des modifications mineures apportées aux ressources. Les pages mises en cache peuvent charger les ressources reconstruites à partir des mêmes URL, tandis qu'un CDN tel que Cloudflare peut continuer à diffuser d’anciennes versions depuis son propre cache. Les paramètres des pages et les données des extensions peuvent également rester obsolètes. Lorsque cette option est désactivée, veillez à purger manuellement le LSCache après des mises à jour majeures ou des modifications apportées aux extensions.",
+            "clearing_cache_listener_help": "Purge également LSCache lorsque des extensions sont activées ou désactivées. Désactiver cette option évite de reconstruire le cache des pages après des modifications mineures, mais les pages mises en cache peuvent conserver des paramètres obsolètes, des données d'extension ou des manifestes de blocs de ressources jusqu'à une purge manuelle.",
             "serve_stale_label": "Servir du contenu obsolète",
             "serve_stale_help": "Lorsque le contenu mis en cache est purgé, autorisez LiteSpeed à servir la version précédemment mise en cache tout en générant une nouvelle copie. Cela réduit la charge du serveur, mais les visiteurs peuvent temporairement voir du contenu obsolète. Si cette option est désactivée, les visiteurs doivent attendre que la page soit actualisée.",
             "purge_on_discussion_update_label": "Purger les URL ou mettre en cache les étiquettes lors de la mise à jour d'une discussion",
