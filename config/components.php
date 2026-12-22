@@ -42,7 +42,7 @@ return [
 		'tag' => 'https://raw.githubusercontent.com/asyntai/flarum-chatbot/v1.0.1/locale/en.yml',
 	],
 	'blenderrus-indexnow' => [
-		'tag' => 'https://raw.githubusercontent.com/BlenderRUS/flarum-indexnow/v1.0.2/locale/en.yml',
+		'tag' => 'https://raw.githubusercontent.com/BlenderRUS/flarum-indexnow/v1.0.3/locale/en.yml',
 		'__builtInLanguages' => ['ru'],
 	],
 	'captchala-flarum' => [
