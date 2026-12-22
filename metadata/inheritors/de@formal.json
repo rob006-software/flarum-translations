@@ -3375,6 +3375,40 @@
             }
         }
     },
+    "datlechin-oauth-envato.json": {
+        "fof-oauth": {
+            "forum": {
+                "log_in": {
+                    "with_envato_button": "625db5950e116b42b8d60e995c02ab39 625db5950e116b42b8d60e995c02ab39"
+                },
+                "providers": {
+                    "envato": "e2852fd39352ae3760ce228f78cba0ad e2852fd39352ae3760ce228f78cba0ad"
+                }
+            },
+            "lib": {
+                "providers": {
+                    "envato": "110d0ce0f5db00524a5e4a908709ff99 110d0ce0f5db00524a5e4a908709ff99"
+                }
+            }
+        }
+    },
+    "datlechin-oauth-spotify.json": {
+        "fof-oauth": {
+            "forum": {
+                "log_in": {
+                    "with_spotify_button": "625db5950e116b42b8d60e995c02ab39 625db5950e116b42b8d60e995c02ab39"
+                },
+                "providers": {
+                    "spotify": "48c0b6e556509ef0cb0e0a04d8eb90f1 48c0b6e556509ef0cb0e0a04d8eb90f1"
+                }
+            },
+            "lib": {
+                "providers": {
+                    "spotify": "fd539ca17a17132049c4fef4619df638 fd539ca17a17132049c4fef4619df638"
+                }
+            }
+        }
+    },
     "datlechin-passkey.json": {
         "datlechin-passkey": {
             "admin": {
@@ -3595,6 +3629,22 @@
                 },
                 "settings": {
                     "privacy_disclose_posted_on_label": "518e641cee8693da67324ccb1df8f111 518e641cee8693da67324ccb1df8f111"
+                }
+            }
+        }
+    },
+    "datlechin-pronouns.json": {
+        "datlechin-pronouns": {
+            "admin": {
+                "settings": {
+                    "icon_label": "0e130e121ccc685ce577dc8458a8d471 0e130e121ccc685ce577dc8458a8d471",
+                    "prefix_label": "a896916339ffbbaab2231f12d524b4e4 a896916339ffbbaab2231f12d524b4e4"
+                }
+            },
+            "forum": {
+                "change_pronouns": {
+                    "help": "4044268ffd579c304ae7fc1b9675dd8f 4044268ffd579c304ae7fc1b9675dd8f",
+                    "submit_button": "1e382d5477484d2b130acaf315f1fc5d 1e382d5477484d2b130acaf315f1fc5d"
                 }
             }
         }
