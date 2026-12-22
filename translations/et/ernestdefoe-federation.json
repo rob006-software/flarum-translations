@@ -2,8 +2,8 @@
     "ernestdefoe-federation": {
         "admin": {
             "settings": {
-                "enabled_label": "",
-                "enabled_help": "",
+                "enabled_label": "Lülita sisse ühendus fediversumiga",
+                "enabled_help": "Tee see kogukond fediversumis leitavaks. Mastodoni, Lemmy ja teiste ActivityPub-serverite kasutajad saavad kogukonda (ning üksikuid liikmeid) jälgida ja näha iga uut arutelu oma ajajoonel. Sissetulevad vastused ja meeldimised jõuavad siia postitustena. Kui lülitad selle välja, eemaldatakse kogukond fediversumist — kõik föderatsiooni lõpp-punktid lõpetavad vastamise.\n",
                 "username_label": "",
                 "username_help": "",
                 "handle_label": "",
@@ -12,7 +12,7 @@
         },
         "forum": {
             "handle_label": "Fediverse:",
-            "handle_tooltip": ""
+            "handle_tooltip": "Jälgi seda liiget Mastodonist, Lemmyst ja teistest fediversumi serveritest."
         }
     }
 }

@@ -9,7 +9,7 @@
                 "title": "Optimisation pour les moteurs de recherche (SEO)",
                 "tools": "Outils",
                 "health_check": "Bilan de santé",
-                "search_engines_info": "Informations sur les moteurs de recherche",
+                "search_engines_info": "Moteurs de recherche",
                 "seo_settings": "Paramètres SEO",
                 "sitemap_info": "Informations sur le plan du site",
                 "setup_ssl": "Configurer SSL"
@@ -45,7 +45,7 @@
             },
             "settings": {
                 "info": {
-                    "overview": "Cette page contient d'autres paramètres issus de l'espace d'administration. Il est toutefois utile d'avoir une bonne vue d'ensemble de ces paramètres. N'oubliez pas d'effectuer la vérification SEO.",
+                    "overview": "La description du forum est identique à celle de la page « Essentiels ».",
                     "maintain": "Vérifiez tous vos paramètres lors de la première configuration de cette extension. Maintenez-les à jour pour obtenir les meilleurs résultats de recherche."
                 },
                 "twitter_card": {
@@ -56,8 +56,8 @@
                 },
                 "social_media_image": {
                     "heading": "Image destinée aux réseaux sociaux",
-                    "help_size": "Une image carrée est attendue. La taille recommandée est de 1200 × 1200 pixels. Sinon, veuillez utiliser une image en format paysage ; la taille recommandée est de 1200 × 630 pixels.",
-                    "help_usage": "Cette image sera utilisée sur les réseaux sociaux lorsqu'un utilisateur partagera une page de votre site web (Facebook, X (anciennement Twitter), Reddit)."
+                    "help_size": "Utilisez une image PNG ou JPEG en format paysage de 1200 x 630 pixels.",
+                    "help_usage": "Cette image sera utilisée sur les réseaux sociaux lorsqu'un utilisateur partagera une page de votre site web (Facebook, X (anciennement Twitter), Reddit). En l'absence de celle-ci, c'est l'icône d'application du forum qui est utilisée, avec une petite carte sur X."
                 },
                 "structured_data": {
                     "replies_label": "Inclure les réponses",
@@ -66,7 +66,7 @@
                 "indexing": {
                     "heading": "Contrôles de l'indexation",
                     "profiles_label": "Désindexer les pages de profil",
-                    "profiles_help": "Lorsque cette option est activée, les pages de profil utilisateur émettent une balise meta « noindex » afin qu'elles n'apparaissent pas dans les résultats de recherche. Les liens présents sur la page sont toutefois suivis, ce qui permet aux robots d'indexation d'accéder au contenu vers lequel ils renvoient.",
+                    "profiles_help": "Lorsque cette option est activée, les pages de profil utilisateur génèrent une balise méta « noindex » afin qu'elles n'apparaissent pas dans les résultats de recherche. Les autres directives robots sont préservées, y compris tout paramètre « nofollow ». Avec FoF Sitemap activé, les profils sont également exclus du plan du site, et son fichier robots.txt cesse de les bloquer, ce qui permet aux moteurs de recherche de prendre en compte la balise « noindex ».",
                     "tags_label": "Étiquettes non indexées",
                     "tags_help": "Les discussions dans les étiquettes sélectionnées (ainsi que les pages de ces étiquettes) seront exclues des résultats de recherche grâce à la balise meta « noindex ». Les liens continuent toutefois d'être suivis. La sélection d'une étiquette parente couvre également ses étiquettes enfants.",
                     "tags_button": "Sélectionnez les étiquettes",
@@ -111,14 +111,14 @@
             },
             "pages": {
                 "search_engines": {
-                    "heading": "Soumettez votre site web aux moteurs de recherche",
+                    "heading": "Soumettez votre forum aux moteurs de recherche",
                     "intro": "Il est recommandé de signaler l'existence de votre site aux moteurs de recherche. Cette page vous guidera pour y parvenir avec succès.",
                     "sitemap_url": "Votre plan du site se trouve à l'adresse {url}. Soumettez cette adresse dans chacun de ces services :",
                     "sitemap_missing": "Vous n'avez pas encore de plan du site. Installez d'abord FoF Sitemap, comme l'explique le <a>bilan de santé</a>, puis soumettez votre forum ici.",
-                    "sitemap_disabled": "",
-                    "google": "",
-                    "bing": "",
-                    "yandex": "",
+                    "sitemap_disabled": "Vous n'avez pas encore de plan du site. Installez d'abord FoF Sitemap, comme l'explique le <a>bilan de santé</a>, puis soumettez votre forum ici.",
+                    "google": "Dans {link}, ajoutez votre forum en tant que propriété et vérifiez que vous en êtes le propriétaire, puis soumettez votre plan du site sur la page <b>Plans du site</b>.",
+                    "bing": "Dans {link}, ajoutez votre forum (vous pouvez l'importer depuis Google Search Console), puis soumettez votre plan du site. Yahoo affiche les résultats de Bing, cela couvre donc également Yahoo.",
+                    "yandex": "Dans {link}, ajoutez votre forum et validez-le, puis soumettez votre plan de site.",
                     "confirm_button": "J'ai lu",
                     "sitemap_tip": "Il est recommandé de disposer d'un plan du site avant de suivre ce guide. Si vous n'avez pas encore un plan du site, <a>cliquez ici pour en savoir plus à ce sujet</a>.",
                     "google_heading": "Ajoutez votre site web aux résultats de recherche Google",
@@ -164,9 +164,9 @@
                         },
                         "sitemap": {
                             "label": "Vérifie si votre forum dispose d'un plan du site",
-                            "reason_missing": "",
-                            "reason_disabled": "",
-                            "button_enable": "",
+                            "reason_missing": "FoF SEO ne les génère pas automatiquement. Installez <a>FoF Sitemap</a> avec <code>composer require fof/sitemap</code>, puis activez-le dans « Extensions ».",
+                            "reason_disabled": "FoF Sitemap est installé mais n'est pas activé. Activez-le pour fournir aux moteurs de recherche un plan du site et un fichier robots.txt.",
+                            "button_enable": "Ouvrir FoF Sitemap",
                             "reason": "Il est fortement recommandé d'installer l'extension « FriendsOfFlarum Sitemap » !",
                             "button": "En savoir plus sur la création d'un plan du site"
                         },
@@ -256,7 +256,7 @@
             }
         },
         "lib": {
-            "unknown_author": ""
+            "unknown_author": "Auteur inconnu"
         },
         "forum": {
             "profile_title": "Profil de {username}",
