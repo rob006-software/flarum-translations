@@ -56,7 +56,7 @@ return [
 		'__builtInLanguages' => ['zh_Hans'],
 	],
 	'cengizkemec-cloudflare' => [
-		'tag' => 'https://raw.githubusercontent.com/cengizkemec/flarum-cloudflare/v1.2.10/locale/en.yml',
+		'tag' => 'https://raw.githubusercontent.com/cengizkemec/flarum-cloudflare/v1.3.0/locale/en.yml',
 		'__builtInLanguages' => ['tr'],
 	],
 	'cengizkemec-contact-page' => [
