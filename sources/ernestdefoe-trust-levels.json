@@ -29,6 +29,10 @@
             "group_ladder": "That group is one of Ladder's ranks. Ladder moves members in and out of it, so a level can't use it too.",
             "watch": {
                 "profile_links": "{level} members can't put links in their profile yet. Remove it, or add it once you reach {unlocked}."
+            },
+            "signup": {
+                "unreachable": "We couldn't find a mail server for {domain}, so your confirmation email couldn't reach you there. Check the address for a typo, or use a different one.",
+                "blocked": "We can't accept sign-ups from {domain}. Please use a different email address."
             }
         },
         "email": {
@@ -198,6 +202,7 @@
                 "cleared_status": {
                     "clearing": "Clearing",
                     "cleared": "Cleared",
+                    "marked": "Marked as spammer, account kept",
                     "failed": "Failed"
                 },
                 "reason": {
@@ -321,6 +326,18 @@
                     "review_confidence_help": "Lower ratings are only logged. A rating this sure flags their newest post for a moderator, as AI Helper's account.",
                     "review_hold": "Keep them at their level, on hold",
                     "review_hold_help": "With a spam rating, the promotion is undone and the account is put on hold (they can read, not post) until a moderator lifts it from their Trust level page. Turn this off to only flag while you see how the ratings look. Nothing is ever deleted."
+                },
+                "signup": {
+                    "title": "Sign-up email check",
+                    "intro": "Spam bots often sign up with addresses on their own catch-all domains: dozens of domains behind one mail server. They pass StopForumSpam and even click the confirmation link, so the mail server is what gives them away. Checked when an account is created, never when staff add a member. Each domain is looked up once a day; if the lookup fails, the sign-up goes through.",
+                    "mx": "Refuse addresses that can't receive mail",
+                    "mx_help": "The address's domain must exist and have a mail server (or an address that takes mail). A mistyped ending like gmail.con is caught too, and the member is asked to check the address (a typo domain someone has parked, such as gmial.com, still counts as taking mail).",
+                    "blocked": "Blocked domains and mail servers",
+                    "blocked_help": "One per line or comma. A domain refuses its addresses and those of any domain under it; a mail server refuses every domain that uses it. Starts with mail.testitesti.top, the server behind a ring of gambling domains.",
+                    "words": "Refuse domains containing",
+                    "words_help": "Words that mark gambling or similar domains, one per line or comma. Any address whose domain contains one is refused. Keep them specific: a short word like \"bet\" would also match alphabet.com.",
+                    "allowed": "Always allow",
+                    "allowed_help": "Domains that are never refused, one per line or comma, including any domain under them. This beats both lists above: add a real provider here if a word catches it by mistake (spinsoft.de, abetting.org). Refusals and the word or server that caused them are written to the forum's log."
                 }
             },
             "integrations": {

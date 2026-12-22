@@ -29,6 +29,10 @@
             "group_ladder": "Ця група належить одному з рангів Ladder. Ladder додає учасників до неї та вилучає їх, тож рівень довіри не може її використовувати.",
             "watch": {
                 "profile_links": ""
+            },
+            "signup": {
+                "unreachable": "",
+                "blocked": ""
             }
         },
         "email": {
@@ -198,6 +202,7 @@
                 "cleared_status": {
                     "clearing": "",
                     "cleared": "",
+                    "marked": "",
                     "failed": ""
                 },
                 "reason": {
@@ -321,6 +326,18 @@
                     "review_confidence_help": "",
                     "review_hold": "",
                     "review_hold_help": ""
+                },
+                "signup": {
+                    "title": "",
+                    "intro": "",
+                    "mx": "",
+                    "mx_help": "",
+                    "blocked": "",
+                    "blocked_help": "",
+                    "words": "",
+                    "words_help": "",
+                    "allowed": "",
+                    "allowed_help": ""
                 }
             },
             "integrations": {
