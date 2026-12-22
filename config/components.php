@@ -139,6 +139,9 @@ return [
 	'datlechin-more-discussions' => [
 		'tag' => 'https://raw.githubusercontent.com/datlechin/flarum-more-discussions/v2.0.0/locale/en.yml',
 	],
+	'datlechin-oauth-spotify' => [
+		'tag' => 'https://raw.githubusercontent.com/datlechin/flarum-oauth-spotify/v2.0.0/locale/en.yml',
+	],
 	'datlechin-passkey' => [
 		'tag' => 'https://raw.githubusercontent.com/datlechin/flarum-passkey/v2.0.0/locale/en.yml',
 		'__builtInLanguages' => ['vi'],
