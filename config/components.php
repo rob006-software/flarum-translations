@@ -64,7 +64,7 @@ return [
 		'__builtInLanguages' => ['tr'],
 	],
 	'cengizkemec-passkeys' => [
-		'tag' => 'https://raw.githubusercontent.com/cengizkemec/flarum-passkeys/v1.1.1/locale/en.yml',
+		'tag' => 'https://raw.githubusercontent.com/cengizkemec/flarum-passkeys/v1.2.1/locale/en.yml',
 		'__builtInLanguages' => ['tr'],
 	],
 	'cengizkemec-social' => [
