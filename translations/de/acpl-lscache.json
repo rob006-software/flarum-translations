@@ -2,21 +2,21 @@
     "acpl-lscache": {
         "admin": {
             "tabs": {
-                "caching": "",
-                "rules": ""
+                "caching": "Zwischenspeicherung",
+                "rules": "Regeln"
             },
             "sections": {
-                "public_cache": "",
-                "automatic_purging": "",
-                "paths_and_qs": "",
-                "status_codes": ""
+                "public_cache": "Öffentlicher Zwischenspeicher",
+                "automatic_purging": "Automatische Bereinigung",
+                "paths_and_qs": "Pfade & Abfragezeichenfolgen",
+                "status_codes": "Statuscodes"
             },
             "cache_enabled_label": "LSCache einschalten",
             "cache_enabled_help": "Auf der <a>Informationsseite</a> erfährst du, wie du den Cache testen kannst. HINWEIS: Wenn du den Cache deaktivierst, werden alle zwischengespeicherten Einträge für diese Seite gelöscht.",
             "public_cache_ttl_label": "Öffentliche Standard-Cache-TTL",
             "public_cache_ttl_help": "Gib an, wie lange (in Sekunden) öffentliche Seiten zwischengespeichert werden. Standard sind 604800 Sekunden (eine Woche).",
             "clearing_cache_listener_label": "LSCache löschen, wenn der Flarum-Cache geleert ist",
-            "clearing_cache_listener_help": "Wenn deaktiviert, wird der Seitencache nach geringfügigen Änderungen an Assets nicht neu aufgebaut. Zwischengespeicherte Seiten können neu erstellte Assets über dieselben URLs laden, während ein CDN wie Cloudflare möglicherweise weiterhin ältere Versionen aus seinem Cache bereitstellt. Auch Seiteneinstellungen und Erweiterungsdaten bleiben möglicherweise veraltet. Wenn deaktiviert, solltest du den LSCache nach größeren Updates oder Änderungen an Erweiterungen manuell leeren.",
+            "clearing_cache_listener_help": "Außerdem wird der LSCache geleert, wenn Erweiterungen aktiviert oder deaktiviert werden. Durch Deaktivieren dieser Option wird vermieden, dass der Seitencache nach geringfügigen Änderungen neu aufgebaut wird; allerdings können zwischengespeicherte Seiten veraltete Einstellungen, Erweiterungsdaten oder Manifestdateien für Asset-Chunks enthalten, bis sie manuell geleert werden.",
             "serve_stale_label": "Veraltete Inhalte bereitstellen",
             "serve_stale_help": "Wenn zwischengespeicherte Inhalte geleert werden, soll LiteSpeed die zuvor zwischengespeicherte Version bereitstellen, während eine neue Kopie erstellt wird. Dies verringert die Serverauslastung, allerdings werden den Besuchern möglicherweise vorübergehend veraltete Inhalte angezeigt. Ist diese Option deaktiviert, müssen Besucher auf eine neu geladene Seite warten.",
             "purge_on_discussion_update_label": "URLs/Tags löschen, wenn Diskussionen oder Beiträge aktualisiert werden",
