@@ -3,27 +3,27 @@
         "forum": {
             "composer": {
                 "inactive_discussion_alert": {
-                    "title": "",
-                    "description": "",
-                    "cta": "",
+                    "title": "Viimane vastus selles vestluses oli {time}.",
+                    "description": "Mõtle, kas sinu vastus lisab uut väärtust või kas teema on juba lahendatud.",
+                    "cta": "Kui sul on uus küsimus või vaatenurk, siis kaalu uue vestluse alustamist.",
                     "cta_button": "=> core.ref.start_a_discussion",
-                    "confirmation": "",
-                    "confirmed": "",
-                    "undo": ""
+                    "confirmation": "Saan aru, et vestlus pole aktiivne, aga mu vastus on oluline.",
+                    "confirmed": "Vastamine mitteaktiivsele vestlusele.",
+                    "undo": "Tühista"
                 },
-                "error": ""
+                "error": "See vestlus on liiga vana, et sellele vastata."
             }
         },
         "admin": {
             "settings": {
                 "general_heading": "Üldised seaded",
-                "days_label": "",
-                "days_help": "",
-                "show_discussion_cta_label": "",
-                "show_discussion_cta_help": "",
-                "tags_title": "",
-                "tags_help": "",
-                "tags_placeholder": ""
+                "days_label": "Mitme päeva pärast loetakse vestlust mitteaktiivseks",
+                "days_help": "Vestlused märgitakse mitteaktiivseks, kui viimasest postitusest on möödas nii palju päevi. Sisesta <code>0</code>, et see vaikimisi välja lülitada.",
+                "show_discussion_cta_label": "Näita valikut \"Alusta uut vestlust\"",
+                "show_discussion_cta_help": "Näita soovitust uue vestluse alustamiseks, kui kasutaja proovib vastata mitteaktiivsele vestlusele.",
+                "tags_title": "Sildi-põhised seaded",
+                "tags_help": "Kirjuta vaikimisi mitteaktiivsuse lävi mõne konkreetse sildi puhul üle. Jäta tühjaks, et kasutada vaikeväärtust. Kui mitmel sildil on erinevad väärtused, siis kasutatakse lühemat perioodi.",
+                "tags_placeholder": "Vaikeväärtus"
             }
         }
     }
