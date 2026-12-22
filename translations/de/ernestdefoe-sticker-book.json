@@ -67,12 +67,12 @@
                 "you_get_anyone": "Du erhältst",
                 "pick_member_first": "Wähle ein Mitglied, um deren Doppelte zu sehen.",
                 "no_spares_mine": "Du hast noch keine Doppelten. Doppelte Exemplare sind zusätzliche Aufkleber, die du bereits einmal hast.",
-                "no_spares_theirs": "",
+                "no_spares_theirs": "Sie haben gerade keine Tauschkarten. Du kannst es trotzdem als Geschenk schicken.",
                 "message_placeholder": "Notiz hinzufügen (optional)",
                 "send": "Angebot senden",
                 "send_gift": "Als Geschenk schicken",
-                "needed": "",
-                "needed_hint": "",
+                "needed": "Benötigt",
+                "needed_hint": "Zuerst markiert sind die Aufkleber, die dir noch fehlen.",
                 "sent": "Angebot gesendet an {name}."
             },
             "trades": {
@@ -82,14 +82,14 @@
                 "outgoing": "Deine Tauschangebote",
                 "past": "Kürzliche Täusche",
                 "none_incoming": "Keine Angebote warten auf dich.",
-                "none_outgoing": "",
+                "none_outgoing": "Keine offenen Angebote.",
                 "you_give": "Du gibst",
                 "you_get": "Du erhältst",
                 "nothing": "Nichts (ein Geschenk)",
                 "accept": "Annehmen",
                 "decline": "Ablehnen",
                 "cancel": "Zurückziehen",
-                "accepted_alert": "",
+                "accepted_alert": "Tausch abgeschlossen! Die Aufkleber sind in deinem Album.",
                 "status": {
                     "accepted": "Fertig",
                     "declined": "Abgelehnt",
@@ -99,7 +99,7 @@
                 }
             },
             "board": {
-                "empty": "",
+                "empty": "Noch hat niemand ein Paket geöffnet. Sei der Erste!",
                 "count": "{count} von {total}"
             },
             "reveal": {
@@ -139,10 +139,10 @@
                 "remove": ""
             },
             "notification": {
-                "preference": "",
-                "offered": "",
-                "accepted": "",
-                "declined": "",
+                "preference": "Jemand sendet eine Tauschanfrage oder antwortet auf meine",
+                "offered": "{username} hat dir eine Tauschanfrage für Aufkleber geschickt",
+                "accepted": "{username} hat deinen Aufklebertausch angenommen",
+                "declined": "{username} hat deinen Aufklebertausch abgelehnt",
                 "failed": ""
             }
         },
@@ -156,7 +156,7 @@
             "sets": {
                 "title": "Sätze und Aufkleber",
                 "help": "Die Mitglieder sammeln die Sticker Satz für Satz. Ein verstecktes Satz ist in keinem Päckchen und in keinem Album enthalten, sodass du es als Erstes zusammenstellen kannst. Lade Bilder im PNG-, WebP- oder JPEG-Format hoch (PNG oder WebP mit transparentem Hintergrund sehen am besten aus); jedes Bild wird in der Größe angepasst und als WebP gespeichert.",
-                "empty": "",
+                "empty": "Es gibt noch keine Sätze. Beginne mit den vier Starter-Sätzen (32 Original-Aufkleber) oder stelle dir deinen eigenen Satz zusammen.",
                 "add_starter": "Startersätze hinzufügen",
                 "starter_added": "",
                 "add_set": "Neuer Satz",
@@ -174,23 +174,23 @@
                 "badge_option": "Abzeichen verleihen: {name}",
                 "badges_help": "Mit FoF Badges kannst du Abzeichen an Mitglieder zuweisen, wenn sie ein Satz vervollständigen.",
                 "visible": "Diesen Satz Mitgliedern anzeigen",
-                "available_from": "",
-                "available_until": "",
-                "window_help": "",
-                "window_from_tag": "",
-                "window_until_tag": "",
+                "available_from": "Verfügbar ab",
+                "available_until": "Verfügbar bis",
+                "window_help": "Für ein Event: Packs, die innerhalb dieses Zeitraums geöffnet werden, können Aufkleber dieses Satzes enthalten. Lass beide Felder leer, damit die Aufkleber immer in Packs enthalten sein können. Mitglieder können die Aufkleber nach Ablauf des Zeitraums behalten, zeigen und tauschen.",
+                "window_from_tag": "Von {date}",
+                "window_until_tag": "Bis {date}",
                 "art": "Aufkleber-Bild",
                 "replace_art": "Bild ersetzen (optional)",
                 "save": "Speichern",
                 "cancel": "Abbrechen",
                 "delete": "Löschen",
                 "delete_set_confirm": "Den Satz „{name}“ und alle darin enthaltenen Sticker löschen? Mitglieder verlieren sie aus ihren Alben. Dies kann nicht rückgängig gemacht werden.",
-                "delete_sticker_confirm": "",
+                "delete_sticker_confirm": "„{name}“ löschen? {count, plural, =0 {Noch hat ihn niemand.} one {# Mitglied wird es aus seinem Album verlieren.} other {# Mitglieder werden es aus ihren Alben verlieren.}} Dieser Vorgang kann nicht rückgängig gemacht werden.",
                 "gift_title": "Packs ausgeben",
                 "gift_help": "Gib einem Mitglied ein extra Pack, bspw. als Preise für Wettbewerbe oder auf Veranstaltungen. Sie werden nicht für das Tageslimit mitgezählt.",
                 "gift_username": "Benutzername",
                 "gift_send": "Packs geben",
-                "gift_sent": ""
+                "gift_sent": "{count, plural, one {Hat {username} # Pack gegeben.} other {Hat {username} # Packs gegeben.}}"
             },
             "settings": {
                 "nav": "Sammelalbum in der Seitenleiste anzeigen",
@@ -210,10 +210,10 @@
                 "first_post": "Ein Zusatzpack für Mitglieder bei ihrem ersten Beitrag des Tages",
                 "likes_per_pack": "",
                 "likes_per_pack_help": "",
-                "extra_cap": "",
+                "extra_cap": "Zusätzliche Pakete pro Tag",
                 "trade_min_age": "",
-                "trade_min_age_help": "",
-                "extra_cap_help": ""
+                "trade_min_age_help": "Neue Konten können erst dann Aufkleber zum Tausch anbieten oder annehmen, wenn sie dieses Alter erreicht haben; daher kann eine Gruppe neuer Konten ihre Aufkleber nicht an ein einzelnes Mitglied weitergeben. Mit dem Wert 0 wird diese Funktion deaktiviert.",
+                "extra_cap_help": "Die maximale Anzahl an Packs, die ein Mitglied pro Tag durch Beiträge und Likes zusätzlich zum kostenlosen Tagespack verdienen kann."
             },
             "permissions": {
                 "view": "Sammelalben anzeigen",
@@ -236,124 +236,124 @@
                 "sticker_trade_too_many": "",
                 "sticker_trade_no_spares": "Du hast keine Doppelten mehr.",
                 "sticker_trade_they_have_no_spares": "Sie haben diese nicht mehr als Doppelte.",
-                "sticker_trade_not_found": "",
+                "sticker_trade_not_found": "Dieser Tausch ist nicht verfügbar.",
                 "sticker_trade_closed": "",
                 "sticker_trade_spares_gone": "",
                 "sticker_trade_invalid": "",
-                "sticker_not_found": "",
+                "sticker_not_found": "Dieser Aufkleber ist nicht verfügbar.",
                 "sticker_reactions_off": "",
                 "sticker_post_not_found": "Dieser Beitrag ist nicht verfügbar.",
                 "sticker_not_yours": "",
                 "sticker_name_invalid": "",
-                "sticker_art_required": "",
-                "sticker_user_not_found": "",
-                "sticker_trade_too_new": ""
+                "sticker_art_required": "Wähle ein Bild für den Aufkleber.",
+                "sticker_user_not_found": "Es gibt kein Mitglied mit diesem Benutzernamen.",
+                "sticker_trade_too_new": "Dein Konto ist noch zu neu, um schon Stickern zu tauschen. Versuche es in ein paar Tagen erneut."
             },
             "starter": {
                 "forest-friends": {
-                    "name": "",
-                    "description": "",
+                    "name": "Freunde des Waldes",
+                    "description": "Waldfreunde, die kein Picknick verpassen.",
                     "fox": {
-                        "name": ""
+                        "name": "Fuchs"
                     },
                     "owl": {
-                        "name": ""
+                        "name": "Eule"
                     },
                     "hedgehog": {
-                        "name": ""
+                        "name": "Igel"
                     },
                     "raccoon": {
-                        "name": ""
+                        "name": "Waschbär"
                     },
                     "bear-cub": {
-                        "name": ""
+                        "name": "Bärenjunges"
                     },
                     "bunny": {
-                        "name": ""
+                        "name": "Häschen"
                     },
                     "frog": {
-                        "name": ""
+                        "name": "Frosch"
                     },
                     "golden-stag": {
-                        "name": ""
+                        "name": "Goldener Hirsch"
                     }
                 },
                 "space-cadets": {
-                    "name": "",
-                    "description": "",
+                    "name": "Weltraum-Kadetten",
+                    "description": "Starte durch und erobere die ganze Galaxie.",
                     "rocket": {
-                        "name": ""
+                        "name": "Rakete"
                     },
                     "astronaut-helmet": {
-                        "name": ""
+                        "name": "Astronautenhelm"
                     },
                     "ringed-planet": {
                         "name": ""
                     },
                     "ufo": {
-                        "name": ""
+                        "name": "UFO"
                     },
                     "moon-face": {
-                        "name": ""
+                        "name": "Schläfriger Mond"
                     },
                     "comet": {
-                        "name": ""
+                        "name": "Komet"
                     },
                     "alien-buddy": {
                         "name": ""
                     },
                     "supernova": {
-                        "name": ""
+                        "name": "Supernova"
                     }
                 },
                 "snack-attack": {
-                    "name": "",
+                    "name": "Snack Attack",
                     "description": "",
                     "taco": {
-                        "name": ""
+                        "name": "Taco"
                     },
                     "donut": {
-                        "name": ""
+                        "name": "Donut"
                     },
                     "sushi-roll": {
-                        "name": ""
+                        "name": "Sushirolle"
                     },
                     "pizza-slice": {
-                        "name": ""
+                        "name": "Pizzastück"
                     },
                     "coffee-cup": {
-                        "name": ""
+                        "name": "Kaffeebecher"
                     },
                     "avocado": {
-                        "name": ""
+                        "name": "Avocado"
                     },
                     "ice-cream-cone": {
-                        "name": ""
+                        "name": "Eiswaffel"
                     },
                     "golden-pancake-stack": {
-                        "name": ""
+                        "name": "Goldener Pfannkuchenstapel"
                     }
                 },
                 "forum-life": {
-                    "name": "",
+                    "name": "Forumleben",
                     "description": "",
                     "first": {
-                        "name": ""
+                        "name": "Erster!"
                     },
                     "plus-one": {
-                        "name": ""
+                        "name": "+1"
                     },
                     "bump": {
                         "name": ""
                     },
                     "tldr": {
-                        "name": ""
+                        "name": "TL;DR"
                     },
                     "lurker": {
                         "name": ""
                     },
                     "404": {
-                        "name": ""
+                        "name": "404"
                     },
                     "mod-hammer": {
                         "name": ""
