@@ -30,7 +30,7 @@
                 "topic_scrape_budget_label": "",
                 "topic_scrape_budget_help": "",
                 "scrape_max_concurrent_label": "",
-                "scrape_max_concurrent_help": "",
+                "scrape_max_concurrent_help": "Mitu vahemälust mööda minevat tracker'i päringut võib kogu serveris korraga töötada (vaikimisi 4). Igaüks neist hoiab PHP töötajat kinni kuni oma ajaeelarve lõpuni – ning kui külastaja liigutab kursori vihjelt kiiresti ära, jätkub päring serveris ikkagi –, seega võiks piiranguta loendi kiire sirvimine või paljude vahemäluta teemade korraga avamine kogu töötajate kogumi kinni jooksutada. Piirangu ületamisel vastatakse päringule kohe teatega „busy” (seda ei panda kunagi vahemällu): postituses olev kaart proovib ise uuesti, loendi vihje küsib uuesti järgmisel hõljutamisel. Tõsta seda väärtust ainult siis, kui serveris on vabu PHP töötajaid.",
                 "scraper_max_redirects_label": "",
                 "scraper_max_redirects_help": "",
                 "priority_trackers_label": "",
