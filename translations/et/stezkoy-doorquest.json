@@ -16,32 +16,32 @@
                 "create_question_button": "Loo küsimus"
             },
             "list": {
-                "heading": "",
+                "heading": "Küsimused",
                 "columns": {
-                    "id": "",
-                    "question": "",
-                    "answer": "",
-                    "group": "",
+                    "id": "ID",
+                    "question": "Küsimus",
+                    "answer": "Vastus",
+                    "group": "Grupp",
                     "max_uses": "",
-                    "activates_user": "",
+                    "activates_user": "Aktiveerub",
                     "uses": "",
                     "created_by": "",
-                    "manage": ""
+                    "manage": "Halda"
                 },
                 "actions": {
-                    "edit": "",
-                    "delete": ""
+                    "edit": "Muuda",
+                    "delete": "Kustuta"
                 },
                 "content": {
                     "no_group": "",
-                    "no_created_by": "",
+                    "no_created_by": "—",
                     "delete": "",
                     "warning": "",
                     "uses": {
                         "used_times": "",
                         "total_uses": ""
                     },
-                    "invalid_column": ""
+                    "invalid_column": "—"
                 },
                 "pagination": {
                     "first_page_button": "",
@@ -55,11 +55,11 @@
                 "create_question": {
                     "title": "",
                     "question": {
-                        "label": "",
+                        "label": "Küsimus",
                         "help": ""
                     },
                     "answer": {
-                        "label": "",
+                        "label": "Vastus",
                         "help": ""
                     },
                     "group": {
@@ -74,7 +74,7 @@
                         "label": "",
                         "help": ""
                     },
-                    "submit_button": "",
+                    "submit_button": "Loo",
                     "submit_and_create_another_button": ""
                 },
                 "edit_question": {
