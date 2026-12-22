@@ -1279,6 +1279,10 @@ return [
 		'tag' => 'https://raw.githubusercontent.com/Lcoy2004/Flarum-cipher/1.2.4/resources/locale/en.yml',
 		'__builtInLanguages' => ['zh_Hans'],
 	],
+	'liufencn-user-delete' => [
+		'tag' => 'https://raw.githubusercontent.com/LiuFenCN/flarum-ext-user-delete/v1.0.0/resources/locale/en.yml',
+		'__builtInLanguages' => ['zh_Hans'],
+	],
 	'maicol07-sso' => [
 		'tag' => 'https://raw.githubusercontent.com/maicol07/flarum-ext-sso/2.0.1/locale/en.yml',
 		'__builtInLanguages' => ['it'],
