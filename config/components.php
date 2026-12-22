@@ -121,7 +121,7 @@ return [
 		'tag' => 'https://raw.githubusercontent.com/datlechin/flarum-debugbar/v2.0.0/locale/en.yml',
 	],
 	'datlechin-discussion-overview' => [
-		'beta' => 'https://raw.githubusercontent.com/datlechin/flarum-discussion-overview/v2.0.0-beta.1/locale/en.yml',
+		'tag' => 'https://raw.githubusercontent.com/datlechin/flarum-discussion-overview/v2.0.0/locale/en.yml',
 	],
 	'datlechin-keyboard-shortcuts' => [
 		'tag' => 'https://raw.githubusercontent.com/datlechin/flarum-keyboard-shortcuts/v1.0.0/locale/en.yml',
