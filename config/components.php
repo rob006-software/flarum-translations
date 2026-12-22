@@ -109,7 +109,7 @@ return [
 		'tag' => 'https://raw.githubusercontent.com/datlechin/flarum-ai-summarize/v1.0.0/locale/en.yml',
 	],
 	'datlechin-bbcode-hide-content' => [
-		'beta' => 'https://raw.githubusercontent.com/datlechin/flarum-bbcode-hide-content/v2.0.0-beta.2/locale/en.yml',
+		'tag' => 'https://raw.githubusercontent.com/datlechin/flarum-bbcode-hide-content/v2.0.0/locale/en.yml',
 	],
 	'datlechin-birthdays' => [
 		'tag' => 'https://raw.githubusercontent.com/datlechin/flarum-birthdays/v3.0.0/locale/en.yml',
