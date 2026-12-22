@@ -1625,6 +1625,10 @@ return [
 	'walsgit-recycle-bin' => [
 		'tag' => 'https://raw.githubusercontent.com/WalsGit/recycle-bin/2.2.0/locale/en.yml',
 	],
+	'wolfgang-demeter-bbcode-5star-rating' => [
+		'tag' => 'https://raw.githubusercontent.com/wolfgang-demeter/flarum-ext-bbcode-5star-rating/v2.0.0/locale/en.yml',
+		'__builtInLanguages' => ['de'],
+	],
 	'xxb5724-catch-the-fish' => [
 		'tag' => 'https://raw.githubusercontent.com/Xiaoxiaobai5724/catch-the-fish/2.0.0/resources/locale/en.yml',
 		'__builtInLanguages' => ['zh_Hans'],
