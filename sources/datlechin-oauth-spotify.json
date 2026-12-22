@@ -1,0 +1,28 @@
+{
+    "fof-oauth": {
+        "admin": {
+            "settings": {
+                "providers": {
+                    "spotify": {
+                        "description": "Create an app at {link}. On Spotify's Personal tier, only the app owner and the users added under User Management can log in.",
+                        "client_id_label": "=> fof-oauth.ref.settings.client_id",
+                        "client_secret_label": "=> fof-oauth.ref.settings.client_secret"
+                    }
+                }
+            }
+        },
+        "forum": {
+            "log_in": {
+                "with_spotify_button": "=> fof-oauth.forum.log_in.with_button"
+            },
+            "providers": {
+                "spotify": "=> fof-oauth.lib.providers.spotify"
+            }
+        },
+        "lib": {
+            "providers": {
+                "spotify": "Spotify"
+            }
+        }
+    }
+}

@@ -1,0 +1,28 @@
+{
+    "fof-oauth": {
+        "admin": {
+            "settings": {
+                "providers": {
+                    "envato": {
+                        "description": "Create an app at {link} with the permissions to view the username, email address and account profile details.",
+                        "client_id_label": "=> fof-oauth.ref.settings.client_id",
+                        "client_secret_label": "=> fof-oauth.ref.settings.client_secret"
+                    }
+                }
+            }
+        },
+        "forum": {
+            "log_in": {
+                "with_envato_button": "=> fof-oauth.forum.log_in.with_button"
+            },
+            "providers": {
+                "envato": "=> fof-oauth.lib.providers.envato"
+            }
+        },
+        "lib": {
+            "providers": {
+                "envato": "Envato"
+            }
+        }
+    }
+}
