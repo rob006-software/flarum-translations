@@ -5882,6 +5882,18 @@
             }
         }
     },
+    "fof-prevent-necrobumping.json": {
+        "fof-prevent-necrobumping": {
+            "admin": {
+                "settings": {
+                    "days_help": "d41d8cd98f00b204e9800998ecf8427e 1fb8ffa5f07a10215483c90329c51741",
+                    "show_discussion_cta_help": "d41d8cd98f00b204e9800998ecf8427e b8226723abc2dc1f35bfe2d7665a0e6e",
+                    "show_discussion_cta_label": "d41d8cd98f00b204e9800998ecf8427e 3b9b0cdac29261dc983d9218825b3afd",
+                    "tags_help": "d41d8cd98f00b204e9800998ecf8427e 21f9bef332820db439eb9dc5e4091772"
+                }
+            }
+        }
+    },
     "fof-profile-image-crop.json": {
         "fof-profile-image-crop": {
             "forum": {
@@ -9479,8 +9491,21 @@
         "ralkage-cap-captcha": {
             "admin": {
                 "settings": {
-                    "api_endpoint_label": "d41d8cd98f00b204e9800998ecf8427e 59668c82de76b3f9d7c28d575200e9c2"
+                    "api_endpoint_help": "d41d8cd98f00b204e9800998ecf8427e e1aa818f54cebaf7737990196ea7b62a",
+                    "api_endpoint_label": "d41d8cd98f00b204e9800998ecf8427e 59668c82de76b3f9d7c28d575200e9c2",
+                    "protect_login_help": "d41d8cd98f00b204e9800998ecf8427e 95a2b94d851594f0f39b623041f312bd",
+                    "protect_login_label": "d41d8cd98f00b204e9800998ecf8427e ea11b94b637b1b39d531bfab8e61ec4d",
+                    "protect_registration_help": "d41d8cd98f00b204e9800998ecf8427e 06437969cfb4cd42101801eb7edd5680",
+                    "protect_registration_label": "d41d8cd98f00b204e9800998ecf8427e 8a0a0491e95d04cb9c21d30864decc8f",
+                    "secret_key_help": "d41d8cd98f00b204e9800998ecf8427e e3c74d5b4c8b309040b1abd8935f0780",
+                    "secret_key_label": "d41d8cd98f00b204e9800998ecf8427e b0e748fbcb07ed42642e8f5c1312e0e2"
                 }
+            },
+            "api": {
+                "invalid_captcha": "d41d8cd98f00b204e9800998ecf8427e bb701581e1a7b1abc340f3e8f6cc5992"
+            },
+            "forum": {
+                "captcha_required": "d41d8cd98f00b204e9800998ecf8427e b989aeac43c5eaead853127d19a09a11"
             }
         }
     },
