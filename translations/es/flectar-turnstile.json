@@ -2,7 +2,7 @@
     "flectar-turnstile": {
         "admin": {
             "settings": {
-                "help_text": "Genere las claves de Turnstile en su cuenta de Cloudflare <a>aquí</a>.",
+                "help_text": "Genera las claves de Turnstile en tu cuenta de Cloudflare <a>aquí</a>.",
                 "site_key": "Clave del sitio (Site key)",
                 "secret_key": "Clave secreta (Secret key)",
                 "signup": "=> core.forum.sign_up.title",
@@ -11,21 +11,21 @@
             }
         },
         "forum": {
-            "not_loaded_error": "Error al cargar Cloudflare Turnstile. Por favor, recargue la página y verifique su bloqueador de anuncios.",
-            "validation_error": "Por favor, complete el desafío de Turnstile.",
-            "error": "Ocurrió un error al verificar si es un usuario humano. Por favor, inténtelo de nuevo.",
-            "verifying": "Verificando que es humano...",
-            "slow_error": "El reto de Turnstile esta tomando mas tiempo de lo usual. Por favor reintente en un momento."
+            "not_loaded_error": "Error al cargar Cloudflare Turnstile. Por favor, recarga la página y revisa tu bloqueador de anuncios.",
+            "validation_error": "Por favor, completa el desafío de Turnstile.",
+            "error": "Ocurrió un error al verificar si eres humano. Por favor, inténtalo de nuevo.",
+            "verifying": "Verificando que eres humano...",
+            "slow_error": "El desafío de Turnstile está tardando más de lo habitual. Por favor, inténtalo de nuevo en un momento."
         }
     },
     "validation": {
-        "turnstile": "No pudimos verificar si es un bot o no. Por favor, recargue la página e inténtelo de nuevo.",
+        "turnstile": "No pudimos verificar si eres un bot o no. Por favor, recarga la página e inténtalo de nuevo.",
         "custom": {
             "turnstileToken": {
-                "required": "Por favor, complete el desafío de Turnstile."
+                "required": "Por favor, completa el desafío de Turnstile."
             },
             "turnstile": {
-                "required": "Por favor, complete el desafío de Turnstile."
+                "required": "Por favor, completa el desafío de Turnstile."
             }
         }
     }
