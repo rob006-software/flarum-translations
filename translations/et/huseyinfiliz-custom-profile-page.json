@@ -5,18 +5,18 @@
                 "tab_title": "Profiili kaardi pealkiri",
                 "tab_icon": "Kaardi ikoon (FontAwesome klass)",
                 "tab_icon_help": "Näiteks: fas fa-file-alt, fas fa-user, fas fa-star",
-                "url_slug": "",
-                "url_slug_help": "",
+                "url_slug": "URL-i nimeosa",
+                "url_slug_help": "Kohandatud lehe URL-tee (nt customPage loob aadressi /u/username/customPage). Kasuta ainult tähti, numbreid, sidekriipse ja allkriipse.",
                 "content_format": "Sisu vorming",
                 "format_markdown": "Markdown",
                 "format_html": "HTML",
                 "format_text": "Lihttekst",
                 "allowed_html_tags": "Lubatud HTML sildid",
-                "allowed_html_tags_help": "",
+                "allowed_html_tags_help": "Komaga eraldatud lubatud HTML-märgendite loend (nt b,i,u,strong,em,a). Kasutajatele kuvatakse ainult neid märgendeid.",
                 "default_template": "Vaikimisi mall",
-                "default_template_help": "",
+                "default_template_help": "See sisu ilmub redaktorisse automaatselt, kui kasutaja loob oma kohandatud lehe esmakordselt. Tühja redaktori jaoks jäta väli tühjaks.",
                 "enable_media_embeds": "Luba meedia põimimine",
-                "enable_media_embeds_help": ""
+                "enable_media_embeds_help": "Teisenda YouTube'i lingid automaatselt manustatud videopleieriteks. Kui see on keelatud, kuvatakse linke tavaliste tekstilinkidena."
             },
             "permissions": {
                 "edit_own": "Oma profiili lehe muutmine",
@@ -39,7 +39,7 @@
                 "content_placeholder": "Kirjuta oma sisu...",
                 "submit_button": "Salvesta muudatused",
                 "error": "Muudatuste salvestamine ebaõnnestus. Palun proovi uuesti.",
-                "markdown_help": "",
+                "markdown_help": "Toetab Markdown-vormindust: **paks**, *kaldkiri*, [link](url), `kood` jm.",
                 "html_help": "Võid kasutada neid HTML silte: {tags}",
                 "text_help": "Ainult lihttekst. HTML või Markdown pole lubatud."
             },
