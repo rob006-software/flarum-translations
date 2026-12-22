@@ -838,7 +838,7 @@
                         "timeout_label": "eddcc9221bfd19fa2d441b42f94cbdd5 eddcc9221bfd19fa2d441b42f94cbdd5"
                     },
                     "search": {
-                        "cjk_mode_help": "4df7401a71a82704a72e3a10aae95307 91ebe5ef956c82477e6e483052d018f6",
+                        "cjk_mode_help": "4df7401a71a82704a72e3a10aae95307 6efce668128442db9b1c4e762e04aefb",
                         "cjk_mode_label": "bfb113925275b565b94390446c72c3c4 bfb113925275b565b94390446c72c3c4",
                         "driver_heading": "99b26820174e1d7ac77a50b2a8f0f362 99b26820174e1d7ac77a50b2a8f0f362",
                         "driver_options": {
@@ -941,7 +941,7 @@
                     "email_logo_text": "96abc3743639591ca12437c075922ff5 96abc3743639591ca12437c075922ff5",
                     "enter_hex_message": "13746364497f62f39e225985d0ac7f5a 8ddf200c298c7a71178709c5a7744907",
                     "favicon_heading": "49e95301d8fcdbc23f623e0f2d1ed1e6 49e95301d8fcdbc23f623e0f2d1ed1e6",
-                    "favicon_text": "9af6266aff0bdad6fb1c03632fab2425 76ba5e0c5b852394bb05b436f7d4d504",
+                    "favicon_text": "9af6266aff0bdad6fb1c03632fab2425 101fa44056da0e54abd2166b6ee7c757",
                     "logo_dark_mode_heading": "87801253175b39dc7f10698a04ab32f2 87801253175b39dc7f10698a04ab32f2",
                     "logo_dark_mode_text": "3a5b7ae997b361ee262422335f371ccd 3a5b7ae997b361ee262422335f371ccd",
                     "logo_heading": "8c2857a9ad1d8f31659e35e904e20fa6 8c2857a9ad1d8f31659e35e904e20fa6",
@@ -5037,6 +5037,10 @@
             "admin": {
                 "display_seconds_label": "d6c3c308563bdfaebc7579ebbcd2b035 d6c3c308563bdfaebc7579ebbcd2b035",
                 "hide_composing_label": "a15001b2355124fb417be8dba793ea91 a15001b2355124fb417be8dba793ea91",
+                "interval_help": "8a68d5e85b0b463cec7c86b035cd94cb 8a68d5e85b0b463cec7c86b035cd94cb",
+                "interval_label": "862698d9477af3380dcd40f3213c7396 862698d9477af3380dcd40f3213c7396",
+                "keep_hours_label": "a3a82caac0f400cb8ace45c2a922ee83 a3a82caac0f400cb8ace45c2a922ee83",
+                "keep_max_label": "fe632647582b170aed24414d9fcbe208 fe632647582b170aed24414d9fcbe208",
                 "mask_names_help": "34a3dfc57de3edf05f189987cf0caa2f 34a3dfc57de3edf05f189987cf0caa2f",
                 "mask_names_label": "da1904e96c6a1d5c56ec548fbfddf6f0 da1904e96c6a1d5c56ec548fbfddf6f0",
                 "max_toasts_help": "6cd6b406623e422c3740e73c11576b48 6cd6b406623e422c3740e73c11576b48",
@@ -5162,6 +5166,8 @@
                     "days_count": "68187e6bfa00d7fef9c247b75345d522 68187e6bfa00d7fef9c247b75345d522",
                     "days_to_tier": "241e5ce2dc5fe645d162668de85efdab 241e5ce2dc5fe645d162668de85efdab",
                     "days_unit": "a80d47e850eea09096e4d523c2d70ef2 a80d47e850eea09096e4d523c2d70ef2",
+                    "embers_body": "0f060d9b362083493a8cf4c3cb16fbd7 0f060d9b362083493a8cf4c3cb16fbd7",
+                    "embers_title": "e2e03e0836c21cabc85eb490e804e28b e2e03e0836c21cabc85eb490e804e28b",
                     "flame_out_short": "38d1eaf3bf1a6a529594b76844f679dc 38d1eaf3bf1a6a529594b76844f679dc",
                     "how": {
                         "embers": "c0e234c6e43ec51b5833840fed74869c c0e234c6e43ec51b5833840fed74869c",
@@ -12605,6 +12611,23 @@
             }
         }
     },
+    "ernestdefoe-quote-to-message.json": {
+        "ernestdefoe-quote-to-message": {
+            "admin": {
+                "permissions": {
+                    "use": "13f78878ff40849498d5c9f2008fabc3 13f78878ff40849498d5c9f2008fabc3"
+                }
+            },
+            "forum": {
+                "post_controls": {
+                    "quote_in_message": "76a195519950ea5aedd98911c9cf413b 76a195519950ea5aedd98911c9cf413b"
+                },
+                "quote": {
+                    "attribution": "74286c1d4300205a9c6673898819bc22 74286c1d4300205a9c6673898819bc22"
+                }
+            }
+        }
+    },
     "ernestdefoe-recipes.json": {
         "ernestdefoe-recipes": {
             "admin": {
@@ -14261,7 +14284,10 @@
                         "spares": "5f48dd523c5f5e425d6d2197c0e33cb3 5f48dd523c5f5e425d6d2197c0e33cb3"
                     },
                     "no_sets": "ebb0b5f60c522f71a4631ef41d8643f4 ebb0b5f60c522f71a4631ef41d8643f4",
-                    "progress_label": "9407c71d567d42b361164258926740c9 9407c71d567d42b361164258926740c9"
+                    "progress_label": "9407c71d567d42b361164258926740c9 9407c71d567d42b361164258926740c9",
+                    "window_ended": "839189002d527c361e6ec0a045d54d9a 839189002d527c361e6ec0a045d54d9a",
+                    "window_open": "586c3db526ec6e4eca636297036c83d2 586c3db526ec6e4eca636297036c83d2",
+                    "window_upcoming": "75ede30f92f5482ac0c5e122e2e8e619 75ede30f92f5482ac0c5e122e2e8e619"
                 },
                 "board": {
                     "count": "df9bf1422b921900ff7d49bbfd5f2cd4 df9bf1422b921900ff7d49bbfd5f2cd4"
@@ -23911,7 +23937,7 @@
                             "ssl": {
                                 "button": "716bf29364375aea8a9f3a0ff72c2b30 716bf29364375aea8a9f3a0ff72c2b30",
                                 "label": "eeb87a68f4aac1d40d1c3b69dded90bd 1d30b46cdd64e158e171f39cf3815f4b",
-                                "reason": "1ad740e0e955cb8eea48faf7e996e45f d217fb4d2e857810c07a29759cc636c6"
+                                "reason": "1ad740e0e955cb8eea48faf7e996e45f 6719e6af88647dc710e4296760cdfc7d"
                             }
                         },
                         "default_button": "04091145acdd6fae28c3f549055ed69f 04091145acdd6fae28c3f549055ed69f",
