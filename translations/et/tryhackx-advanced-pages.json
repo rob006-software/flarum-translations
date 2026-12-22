@@ -12,17 +12,17 @@
             "pages": {
                 "create_button": "Loo leht",
                 "title_column": "Pealkiri",
-                "slug_column": "",
-                "type_column": "",
-                "status_column": "",
-                "groups_column": "",
+                "slug_column": "URL",
+                "type_column": "Liik",
+                "status_column": "Staatus",
+                "groups_column": "Grupid",
                 "views_column": "",
-                "actions_column": "",
-                "everyone": "",
-                "edit_button": "",
-                "published": "",
-                "draft": "",
-                "hidden": "",
+                "actions_column": "Tegevused",
+                "everyone": "Kõik",
+                "edit_button": "Muuda",
+                "published": "Avaldatud",
+                "draft": "Mustand",
+                "hidden": "Peidetud",
                 "restricted": "",
                 "empty": "",
                 "drag_hint": ""
@@ -42,7 +42,7 @@
             "edit_page": {
                 "create_title": "",
                 "edit_title": "",
-                "title_label": "",
+                "title_label": "Pealkiri",
                 "slug_label": "",
                 "parent_label": "",
                 "parent_none": "",
@@ -50,24 +50,24 @@
                 "content_type_label": "",
                 "type_text": "",
                 "type_redirect": "",
-                "content_label": "",
+                "content_label": "Sisu",
                 "redirect_url_label": "",
                 "redirect_url_help": "",
                 "redirect_immediate_label": "",
                 "redirect_immediate_help": "",
-                "is_published_label": "",
+                "is_published_label": "Avaldatud",
                 "is_hidden_label": "",
                 "is_restricted_label": "",
                 "visible_groups_label": "",
                 "visible_groups_help": "",
                 "raw": "",
-                "preview": "",
+                "preview": "Eelvaade",
                 "meta_description_label": "",
                 "submit_button": "",
-                "delete_button": "",
+                "delete_button": "Kustuta",
                 "delete_title": "",
                 "delete_confirmation": "",
-                "cancel_button": "",
+                "cancel_button": "Loobu",
                 "unsaved_title": "",
                 "unsaved_message": "",
                 "discard_button": "",
@@ -97,9 +97,9 @@
         },
         "forum": {
             "code": {
-                "select": "",
-                "copy": "",
-                "copied": ""
+                "select": "Vali",
+                "copy": "Kopeeri",
+                "copied": "Kopeeritud!"
             },
             "redirect": {
                 "countdown": "",
@@ -109,7 +109,7 @@
                 "locked": ""
             },
             "page": {
-                "loading": "",
+                "loading": "Laadimine...",
                 "not_found_title": "",
                 "not_found_message": ""
             }
