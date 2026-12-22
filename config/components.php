@@ -1072,6 +1072,9 @@ return [
 	'forumfortress-flarum' => [
 		'tag' => 'https://raw.githubusercontent.com/Forum-Fortress/flarum/v1.4.13/locale/en.yml',
 	],
+	'frozenplain-connect' => [
+		'tag' => 'https://raw.githubusercontent.com/FrozenPlain/flarum-ext-connect/v2.0.0/locale/en.yml',
+	],
 	'gitzaai-cnsearch' => [
 		'tag' => 'https://raw.githubusercontent.com/gitzaai/cnsearch/v0.2.0/locale/en.yml',
 		'__builtInLanguages' => ['zh_Hans'],
