@@ -44,11 +44,16 @@
                 "requests": {
                     "description": "",
                     "label": ""
+                },
+                "usage": {
+                    "description": "",
+                    "label": ""
                 }
             },
             "tabs": {
                 "detection": "",
-                "translation": ""
+                "translation": "",
+                "usage": ""
             },
             "settings": {
                 "ai": {
@@ -124,6 +129,12 @@
                 "google": {
                     "intro": ""
                 },
+                "offered_languages_help": "",
+                "offered_languages_label": "",
+                "offered_languages_options": {
+                    "browser": "",
+                    "forum": ""
+                },
                 "post_translation_display_help": "",
                 "post_translation_display_label": "",
                 "post_translation_display_options": {
@@ -151,6 +162,37 @@
                 "source_label": "",
                 "success_text": "",
                 "translation_label": ""
+            },
+            "usage": {
+                "cached_help": "",
+                "cached_label": "",
+                "chart_label": "",
+                "chart_month_label": "",
+                "counted_since_text": "",
+                "discussions_heading": "",
+                "discussions_help": "",
+                "empty_text": "",
+                "languages_heading": "",
+                "load_failed_text": "",
+                "name_column": "",
+                "new_help": "",
+                "new_label": "",
+                "no_language_pack_text": "",
+                "not_counted_text": "",
+                "period_label": "",
+                "period_options": {
+                    "month": "",
+                    "week": "",
+                    "year": ""
+                },
+                "post_text": "",
+                "posts_heading": "",
+                "posts_help": "",
+                "requests_column": "",
+                "requests_help": "",
+                "requests_label": "",
+                "retry_button": "",
+                "stored_text": ""
             }
         },
         "forum": {
@@ -196,6 +238,13 @@
                 "google": "",
                 "ollama": "",
                 "openai": ""
+            }
+        }
+    },
+    "flarum-statistics": {
+        "admin": {
+            "statistics": {
+                "post_translations_heading": ""
             }
         }
     },

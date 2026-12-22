@@ -44,11 +44,16 @@
                 "requests": {
                     "description": "",
                     "label": ""
+                },
+                "usage": {
+                    "description": "",
+                    "label": ""
                 }
             },
             "tabs": {
                 "detection": "",
-                "translation": ""
+                "translation": "",
+                "usage": ""
             },
             "settings": {
                 "ai": {
@@ -124,6 +129,12 @@
                 "google": {
                     "intro": "Використовує безкоштовний вебінтерфейс Google Translate, тому обліковий запис або ключ API не потрібні. Це неофіційний варіант без гарантій: Google може обмежувати або блокувати сервери з великим навантаженням, а якість нижча, ніж у драйверів AI. Форматування перевіряється після кожного перекладу; неперевірені переклади не зберігаються. Рекомендовано для ознайомлення з розширенням або невеликих форумів."
                 },
+                "offered_languages_help": "",
+                "offered_languages_label": "",
+                "offered_languages_options": {
+                    "browser": "",
+                    "forum": ""
+                },
                 "post_translation_display_help": "Де показувати переклад після натискання кнопки «Перекласти».",
                 "post_translation_display_label": "Розташування перекладу допису",
                 "post_translation_display_options": {
@@ -193,6 +204,37 @@
                 "source_label": "Приклад",
                 "success_text": "Перекладено: {source} → {target}, час — {seconds} с",
                 "translation_label": "Переклад"
+            },
+            "usage": {
+                "cached_help": "",
+                "cached_label": "",
+                "chart_label": "",
+                "chart_month_label": "",
+                "counted_since_text": "",
+                "discussions_heading": "",
+                "discussions_help": "",
+                "empty_text": "",
+                "languages_heading": "",
+                "load_failed_text": "",
+                "name_column": "",
+                "new_help": "",
+                "new_label": "",
+                "no_language_pack_text": "",
+                "not_counted_text": "",
+                "period_label": "",
+                "period_options": {
+                    "month": "",
+                    "week": "",
+                    "year": ""
+                },
+                "post_text": "",
+                "posts_heading": "",
+                "posts_help": "",
+                "requests_column": "",
+                "requests_help": "",
+                "requests_label": "",
+                "retry_button": "",
+                "stored_text": ""
             }
         },
         "forum": {
@@ -239,6 +281,13 @@
                 "google": "Google Translate",
                 "ollama": "Ollama",
                 "openai": "OpenAI"
+            }
+        }
+    },
+    "flarum-statistics": {
+        "admin": {
+            "statistics": {
+                "post_translations_heading": ""
             }
         }
     },

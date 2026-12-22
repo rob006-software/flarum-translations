@@ -44,11 +44,16 @@
                 "requests": {
                     "description": "What is kept out of translations, and how often readers may ask for one.",
                     "label": "Requests"
+                },
+                "usage": {
+                    "description": "How often readers ask for translations, and what they ask for most.",
+                    "label": "Usage"
                 }
             },
             "tabs": {
                 "detection": "Language detection",
-                "translation": "Translation"
+                "translation": "Translation",
+                "usage": "Usage"
             },
             "settings": {
                 "ai": {
@@ -124,6 +129,12 @@
                 "google": {
                     "intro": "Uses Google Translate's free web endpoint, so no account or API key is needed. It is unofficial and best-effort: Google may rate-limit or block busy servers, and quality is below the AI driver's. Formatting is checked after every translation, and a translation that cannot be verified is not stored. Recommended for trying the extension out or for small forums."
                 },
+                "offered_languages_help": "Forum languages are the ones with a language pack. Offering the browser language as well lets readers translate into a language the forum has no pack for, unless they have chosen a forum language themselves. Every extra language means more translation requests, and a reader can request any language the service supports.",
+                "offered_languages_label": "Languages offered to readers",
+                "offered_languages_options": {
+                    "browser": "Forum languages and the reader's browser language",
+                    "forum": "Forum languages"
+                },
                 "post_translation_display_help": "Where a translation appears after the reader clicks Translate.",
                 "post_translation_display_label": "Post translation display",
                 "post_translation_display_options": {
@@ -151,6 +162,37 @@
                 "source_label": "Sample",
                 "success_text": "Translated from {source} to {target} in {seconds}s",
                 "translation_label": "Translation"
+            },
+            "usage": {
+                "cached_help": "Translations delivered without asking the translation service.",
+                "cached_label": "Served from cache",
+                "chart_label": "{total, plural, one {# request} other {# requests}} in this period. The most was {peak}, on {date}.",
+                "chart_month_label": "{total, plural, one {# request} other {# requests}} in this period. The most was {peak}, in {date}.",
+                "counted_since_text": "Counts go back to {date}.",
+                "discussions_heading": "Most translated discussions",
+                "discussions_help": "Times readers translated the whole discussion.",
+                "empty_text": "Nobody has asked for a translation in this period.",
+                "languages_heading": "Most requested languages",
+                "load_failed_text": "The usage figures could not be loaded.",
+                "name_column": "Name",
+                "new_help": "Translations made by the translation service, including refreshed ones.",
+                "new_label": "New translations",
+                "no_language_pack_text": "No language pack enabled",
+                "not_counted_text": "There are no counts yet. Requests are counted from when this version was installed, and kept for 12 months.",
+                "period_label": "Period",
+                "period_options": {
+                    "month": "Last 30 days",
+                    "week": "Last 7 days",
+                    "year": "Last 12 months"
+                },
+                "post_text": "{title} (post #{number})",
+                "posts_heading": "Most requested posts",
+                "posts_help": "Times readers used the post's own translate button. Translating the whole discussion does not count.",
+                "requests_column": "Requests",
+                "requests_help": "Times a reader chose to translate a post, a poll or a whole discussion.",
+                "requests_label": "Requests",
+                "retry_button": "Try again",
+                "stored_text": "The cache holds translations of {posts, plural, one {# post} other {# posts}}, {discussions, plural, one {# discussion title} other {# discussion titles}} and {polls, plural, one {# poll} other {# polls}}, counting each language separately."
             }
         },
         "forum": {
@@ -196,6 +238,13 @@
                 "google": "Google Translate",
                 "ollama": "Ollama",
                 "openai": "OpenAI"
+            }
+        }
+    },
+    "flarum-statistics": {
+        "admin": {
+            "statistics": {
+                "post_translations_heading": "Post translations"
             }
         }
     },

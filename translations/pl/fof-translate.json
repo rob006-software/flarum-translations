@@ -44,11 +44,16 @@
                 "requests": {
                     "description": "Co jest wyłączone z tłumaczenia i jak często czytelnicy mogą prosić o tłumaczenie.",
                     "label": "Żądania tłumaczenia"
+                },
+                "usage": {
+                    "description": "",
+                    "label": ""
                 }
             },
             "tabs": {
                 "detection": "Wykrywanie języka",
-                "translation": "Tłumaczenie"
+                "translation": "Tłumaczenie",
+                "usage": ""
             },
             "settings": {
                 "ai": {
@@ -124,6 +129,12 @@
                 "google": {
                     "intro": "Korzysta z darmowego internetowego punktu końcowego Google Translate, więc nie wymaga konta ani klucza API. Jest to rozwiązanie nieoficjalne, działające w miarę możliwości: Google może ograniczać lub blokować mocno obciążone serwery, a jakość jest niższa niż w przypadku sterownika AI. Formatowanie jest sprawdzane po każdym tłumaczeniu, a tłumaczenie, którego nie można zweryfikować, nie jest zapisywane. Zalecane do wypróbowania rozszerzenia lub dla małych forów."
                 },
+                "offered_languages_help": "",
+                "offered_languages_label": "",
+                "offered_languages_options": {
+                    "browser": "",
+                    "forum": ""
+                },
                 "post_translation_display_help": "Miejsce, w którym pojawia się tłumaczenie po kliknięciu przez czytelnika przycisku „Przetłumacz”.",
                 "post_translation_display_label": "Wyświetlanie tłumaczenia posta",
                 "post_translation_display_options": {
@@ -193,6 +204,37 @@
                 "source_label": "Przykład",
                 "success_text": "Przetłumaczono ({source} → {target}) w {seconds} s",
                 "translation_label": "Tłumaczenie"
+            },
+            "usage": {
+                "cached_help": "",
+                "cached_label": "",
+                "chart_label": "",
+                "chart_month_label": "",
+                "counted_since_text": "",
+                "discussions_heading": "",
+                "discussions_help": "",
+                "empty_text": "",
+                "languages_heading": "",
+                "load_failed_text": "",
+                "name_column": "",
+                "new_help": "",
+                "new_label": "",
+                "no_language_pack_text": "",
+                "not_counted_text": "",
+                "period_label": "",
+                "period_options": {
+                    "month": "",
+                    "week": "",
+                    "year": ""
+                },
+                "post_text": "",
+                "posts_heading": "",
+                "posts_help": "",
+                "requests_column": "",
+                "requests_help": "",
+                "requests_label": "",
+                "retry_button": "",
+                "stored_text": ""
             }
         },
         "forum": {
@@ -239,6 +281,13 @@
                 "google": "Google Translate",
                 "ollama": "Ollama",
                 "openai": "OpenAI"
+            }
+        }
+    },
+    "flarum-statistics": {
+        "admin": {
+            "statistics": {
+                "post_translations_heading": ""
             }
         }
     },
