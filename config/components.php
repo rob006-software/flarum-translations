@@ -1560,6 +1560,10 @@ return [
 		'tag' => 'https://raw.githubusercontent.com/Tapao-NonSen/LINE-Notification/2.2.0/locale/en.yml',
 		'__builtInLanguages' => ['th'],
 	],
+	'tedem-alpine' => [
+		'tag' => 'https://raw.githubusercontent.com/tedem/flarum-alpine/v1.0.0/locale/en.yml',
+		'__builtInLanguages' => ['tr'],
+	],
 	'tpokorra-post-notification' => [
 		'tag' => 'https://raw.githubusercontent.com/tpokorra/flarum-ext-post-notification/0.5.1/resources/locale/en.yml',
 		'__builtInLanguages' => ['de'],
