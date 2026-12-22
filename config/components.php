@@ -185,6 +185,9 @@ return [
 	'datlechin-usercard-uid' => [
 		'tag' => 'https://raw.githubusercontent.com/datlechin/flarum-usercard-uid/v2.0.0/locale/en.yml',
 	],
+	'datlechin-who-replied' => [
+		'tag' => 'https://raw.githubusercontent.com/datlechin/flarum-who-replied/v2.0.0/locale/en.yml',
+	],
 	'edgeinfinity-dice' => [
 		'tag' => 'https://raw.githubusercontent.com/edgeinfinity1/flarum-dice/v0.1.1/locale/en.yml',
 		'__builtInLanguages' => ['zh_Hans'],
