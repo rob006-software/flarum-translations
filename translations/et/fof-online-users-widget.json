@@ -4,7 +4,7 @@
             "settings": {
                 "cache_ttl": "Kasutajate nimekirja vahemälus hoidmise aeg (sekundites)",
                 "last_seen_interval": "Viimati nähtud intervall (minutites), et pidada kasutajat veebis olevaks",
-                "last_seen_interval_help": "",
+                "last_seen_interval_help": "Vähemalt 4; seda väärtust kasutatakse ka siis, kui see on väiksem. Flarum salvestab kasutaja viimase külastuse aja kõige sagedamini iga 3 minuti järel, seega hakkaksid aktiivsed inimesed lühema intervalli korral edasi-tagasi tulema ja minema.",
                 "max_users": "Maks. näidatavaid kasutajaid"
             },
             "permissions": {
