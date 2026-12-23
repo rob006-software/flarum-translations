@@ -32,7 +32,13 @@
                     "device_name_label": "Name dieses Passkeys",
                     "device_name_placeholder": "z. B. iPhone, MacBook, YubiKey",
                     "register_button": "Registrieren",
-                    "cancel_button": "Abbrechen"
+                    "cancel_button": "Abbrechen",
+                    "confirm_text": "",
+                    "confirm_password_placeholder": "",
+                    "confirm_password_button": "",
+                    "confirm_passkey_button": "",
+                    "confirm_no_password_text": "",
+                    "incorrect_password_message": ""
                 },
                 "bulk_revoke_modal": {
                     "body": "Möchtest du alle {count} deiner Passkeys widerrufen? Danach kannst du dich mit keinem davon mehr anmelden."
@@ -76,6 +82,14 @@
             "delete_description": "Alle Passkeys dieses Benutzers werden gelöscht."
         },
         "email": {
+            "registered": {
+                "subject": "",
+                "body": ""
+            },
+            "password_changed": {
+                "subject": "",
+                "body": ""
+            },
             "revoked": {
                 "subject": "Ein Passkey wurde aus deinem {forum}-Konto entfernt",
                 "body": "Hallo {username},\n\nDer Passkey „{device}“ wurde soeben aus deinem Konto auf {forum} entfernt. {actor}\n\nFalls du damit nicht gerechnet hast, ist dein Konto möglicherweise gefährdet. Melde dich an und überprüfe deine verbleibenden Passkeys auf der Registerkarte „Sicherheit“. Falls du keinen Zugriff mehr hast, nutze den Link zum Zurücksetzen des Passworts auf dem Anmeldebildschirm.\n\n{forum}\n",
@@ -112,12 +126,12 @@
                 "user_verification_label": "Benutzerverifikation",
                 "user_verification_required": "Erforderlich (immer nach biometrischen Daten oder PIN fragen)",
                 "user_verification_preferred": "Bevorzugt (fragt danach, wenn das Gerät dies unterstützt)",
-                "user_verification_discouraged": "Nicht empfohlen (nur Touch, weniger sicher)",
                 "attestation_label": "Übertragung der Bescheinigung",
                 "attestation_none": "Keine (empfohlen)",
                 "attestation_indirect": "Indirekt",
                 "attestation_direct": "Direkt",
-                "throttle_label": "Anmeldeversuche pro Minute je IP"
+                "throttle_label": "Anmeldeversuche pro Minute je IP",
+                "user_verification_discouraged": "Nicht empfohlen (nur Touch, weniger sicher)"
             },
             "group_modal": {
                 "require_passkey": "Passkey für diese Gruppe erforderlich",

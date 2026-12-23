@@ -32,7 +32,13 @@
                     "device_name_label": "Name this passkey",
                     "device_name_placeholder": "e.g. iPhone, MacBook, YubiKey",
                     "register_button": "Register",
-                    "cancel_button": "Cancel"
+                    "cancel_button": "Cancel",
+                    "confirm_text": "You logged in a while ago. Confirm it's you before adding a passkey.",
+                    "confirm_password_placeholder": "Current password",
+                    "confirm_password_button": "Confirm",
+                    "confirm_passkey_button": "Use an existing passkey",
+                    "confirm_no_password_text": "No password? Log out, log back in, then add the passkey.",
+                    "incorrect_password_message": "The password you entered is incorrect."
                 },
                 "bulk_revoke_modal": {
                     "body": "Revoke all {count} of your passkeys? You will not be able to sign in with any of them afterwards."
@@ -76,6 +82,14 @@
             "delete_description": "All passkeys belonging to this user are deleted."
         },
         "email": {
+            "registered": {
+                "subject": "A passkey was added to your {forum} account",
+                "body": "Hi {username},\n\nThe passkey \"{device}\" was just added to your account on {forum}. It can be used to sign in without your password.\n\nIf this wasn't you, revoke it and log out of all sessions on your security page, then reset your password:\n{url}\n\n{forum}\n"
+            },
+            "password_changed": {
+                "subject": "Review the passkeys on your {forum} account",
+                "body": "Hi {username},\n\nThe password for your account on {forum} was changed. Changing it does not remove passkeys: {count, plural, one {# passkey} other {# passkeys}} can still sign in.\n\nIf you changed it because someone else had access, revoke any passkey you don't recognise:\n{url}\n\n{forum}\n"
+            },
             "revoked": {
                 "subject": "A passkey was removed from your {forum} account",
                 "body": "Hi {username},\n\nThe passkey \"{device}\" was just removed from your account on {forum}. {actor}\n\nIf you did not expect this, your account may be at risk. Sign in and review your remaining passkeys at the security tab. If you no longer have access, use the password-reset link on the login screen.\n\n{forum}\n",
@@ -112,7 +126,6 @@
                 "user_verification_label": "User verification",
                 "user_verification_required": "Required (always ask for biometric or PIN)",
                 "user_verification_preferred": "Preferred (ask if the device supports it)",
-                "user_verification_discouraged": "Discouraged (touch only, less secure)",
                 "attestation_label": "Attestation conveyance",
                 "attestation_none": "None (recommended)",
                 "attestation_indirect": "Indirect",

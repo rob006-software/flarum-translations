@@ -32,7 +32,13 @@
                     "device_name_label": "ตั้งชื่อ passkey นี้",
                     "device_name_placeholder": "เช่น iPhone, MacBook, YubiKey",
                     "register_button": "ลงทะเบียน",
-                    "cancel_button": "ยกเลิก"
+                    "cancel_button": "ยกเลิก",
+                    "confirm_text": "",
+                    "confirm_password_placeholder": "",
+                    "confirm_password_button": "",
+                    "confirm_passkey_button": "",
+                    "confirm_no_password_text": "",
+                    "incorrect_password_message": ""
                 },
                 "bulk_revoke_modal": {
                     "body": "ยกเลิก passkey ทั้ง {count} รายการของคุณ? หลังจากนี้คุณจะไม่สามารถเข้าสู่ระบบด้วย passkey เหล่านั้นได้อีก"
@@ -76,6 +82,14 @@
             "delete_description": "passkey ทั้งหมดของผู้ใช้รายนี้จะถูกลบ"
         },
         "email": {
+            "registered": {
+                "subject": "",
+                "body": ""
+            },
+            "password_changed": {
+                "subject": "",
+                "body": ""
+            },
             "revoked": {
                 "subject": "มีการลบ passkey ออกจากบัญชี {forum} ของคุณ",
                 "body": "สวัสดี {username}\n\npasskey \"{device}\" ถูกลบออกจากบัญชีของคุณบน {forum} เมื่อสักครู่ {actor}\n\nหากคุณไม่ได้ดำเนินการนี้ บัญชีของคุณอาจมีความเสี่ยง กรุณาเข้าสู่ระบบและตรวจสอบ passkey ที่เหลืออยู่ในแท็บความปลอดภัย หากคุณไม่สามารถเข้าถึงได้ ให้ใช้ลิงก์รีเซ็ตรหัสผ่านในหน้า login\n\n{forum}\n",
@@ -112,12 +126,12 @@
                 "user_verification_label": "การยืนยันผู้ใช้",
                 "user_verification_required": "บังคับ (ขอ biometric หรือ PIN เสมอ)",
                 "user_verification_preferred": "แนะนำ (ขอถ้าอุปกรณ์รองรับ)",
-                "user_verification_discouraged": "ไม่แนะนำ (แตะเท่านั้น ความปลอดภัยต่ำกว่า)",
                 "attestation_label": "Attestation conveyance",
                 "attestation_none": "ไม่มี (แนะนำ)",
                 "attestation_indirect": "Indirect",
                 "attestation_direct": "Direct",
-                "throttle_label": "จำนวนครั้ง login สูงสุดต่อนาทีต่อ IP"
+                "throttle_label": "จำนวนครั้ง login สูงสุดต่อนาทีต่อ IP",
+                "user_verification_discouraged": "ไม่แนะนำ (แตะเท่านั้น ความปลอดภัยต่ำกว่า)"
             },
             "group_modal": {
                 "require_passkey": "กำหนดให้กลุ่มนี้ต้องใช้ passkey",

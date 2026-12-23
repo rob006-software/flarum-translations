@@ -32,7 +32,13 @@
                     "device_name_label": "通行密钥名称",
                     "device_name_placeholder": "例如 iPhone、MacBook、YubiKey",
                     "register_button": "添加",
-                    "cancel_button": "取消"
+                    "cancel_button": "取消",
+                    "confirm_text": "",
+                    "confirm_password_placeholder": "",
+                    "confirm_password_button": "",
+                    "confirm_passkey_button": "",
+                    "confirm_no_password_text": "",
+                    "incorrect_password_message": ""
                 },
                 "bulk_revoke_modal": {
                     "body": "确定要撤销全部 {count} 个通行密钥吗？撤销后将无法使用这些通行密钥登录。"
@@ -76,6 +82,14 @@
             "delete_description": "删除此用户的所有通行密钥。"
         },
         "email": {
+            "registered": {
+                "subject": "",
+                "body": ""
+            },
+            "password_changed": {
+                "subject": "",
+                "body": ""
+            },
             "revoked": {
                 "subject": "你的 {forum} 账号有一个通行密钥已被移除",
                 "body": "你好，{username}：\n\n你的 {forum} 账号中的通行密钥「{device}」刚刚被移除。{actor}\n\n如果这不是你预期的操作，你的账号可能存在安全风险。请登录并前往「安全」页检查剩余的通行密钥。如已无法登录，请前往登录页面重置密码。\n\n{forum}\n",
@@ -112,12 +126,12 @@
                 "user_verification_label": "用户验证",
                 "user_verification_required": "必须（始终要求生物识别或 PIN）",
                 "user_verification_preferred": "首选（设备支持时要求生物识别或 PIN）",
-                "user_verification_discouraged": "不建议（仅需触碰，安全性较低）",
                 "attestation_label": "证明传递方式",
                 "attestation_none": "无（推荐）",
                 "attestation_indirect": "间接",
                 "attestation_direct": "直接",
-                "throttle_label": "同一 IP 每分钟允许的登录尝试次数"
+                "throttle_label": "同一 IP 每分钟允许的登录尝试次数",
+                "user_verification_discouraged": "不建议（仅需触碰，安全性较低）"
             },
             "group_modal": {
                 "require_passkey": "要求此用户组使用通行密钥",

@@ -32,7 +32,13 @@
                     "device_name_label": "Назовите этот passkey",
                     "device_name_placeholder": "например: iPhone, MacBook, YubiKey",
                     "register_button": "Зарегистрировать",
-                    "cancel_button": "Отменить"
+                    "cancel_button": "Отменить",
+                    "confirm_text": "",
+                    "confirm_password_placeholder": "",
+                    "confirm_password_button": "",
+                    "confirm_passkey_button": "",
+                    "confirm_no_password_text": "",
+                    "incorrect_password_message": ""
                 },
                 "bulk_revoke_modal": {
                     "body": "Отозвать все {count} passkey? После этого вы не сможете входить с их помощью."
@@ -76,6 +82,14 @@
             "delete_description": "Все passkey этого пользователя удалены."
         },
         "email": {
+            "registered": {
+                "subject": "",
+                "body": ""
+            },
+            "password_changed": {
+                "subject": "",
+                "body": ""
+            },
             "revoked": {
                 "subject": "Один из passkey был удалён из вашего аккаунта на {forum}",
                 "body": "Здравствуйте, {username},\n\nPasskey «{device}» был только что удалён из вашего аккаунта на {forum}. {actor}\n\nЕсли это не вы, аккаунт может быть под угрозой. Войдите и проверьте оставшиеся passkey во вкладке безопасности. Если вы потеряли доступ, используйте ссылку восстановления пароля на экране входа.\n\n{forum}\n",
@@ -112,12 +126,12 @@
                 "user_verification_label": "Проверка пользователя",
                 "user_verification_required": "Обязательно — всегда запрашивать биометрию или PIN",
                 "user_verification_preferred": "Предпочтительно — запрашивать, если устройство поддерживает",
-                "user_verification_discouraged": "Не рекомендуется — только касание, менее безопасно",
                 "attestation_label": "Аттестация",
                 "attestation_none": "Нет — рекомендуется",
                 "attestation_indirect": "Косвенная",
                 "attestation_direct": "Прямая",
-                "throttle_label": "Попытки входа в минуту с одного IP"
+                "throttle_label": "Попытки входа в минуту с одного IP",
+                "user_verification_discouraged": "Не рекомендуется — только касание, менее безопасно"
             },
             "group_modal": {
                 "require_passkey": "Требовать passkey для этой группы",
