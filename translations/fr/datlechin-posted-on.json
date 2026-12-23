@@ -2,10 +2,10 @@
     "datlechin-posted-on": {
         "admin": {
             "settings": {
-                "display_mode_label": "Ce qui doit s'afficher à côté d'un message",
-                "display_mode_text": "",
-                "display_mode_os_only": "Système d'exploitation uniquement (p. ex. Windows 11)",
-                "display_mode_os_browser": "Système d'exploitation et navigateur (p. ex. Windows 11 · Chrome 121)",
+                "display_mode_label": "Afficher à côté des messages",
+                "display_mode_text": "L'info-bulle affiche toujours le système d'exploitation, le navigateur et l'appareil.",
+                "display_mode_os_only": "Système d'exploitation (Windows 11)",
+                "display_mode_os_browser": "Système d'exploitation et navigateur (Windows 11 · Chrome 121)",
                 "display_mode_help": "Détails par publication. Le détail complet est toujours disponible dans l'info-bulle.",
                 "skip_guests_label": "Ne pas collecter pour les invités",
                 "skip_guests_help": "Lorsque cette option est activée, les messages rédigées par des comptes invités ne contiennent aucune métadonnée de la plateforme."
@@ -21,21 +21,21 @@
                 }
             },
             "settings": {
-                "privacy_disclose_posted_on_label": "Indiquer aux autres depuis quel appareil je publie"
+                "privacy_disclose_posted_on_label": "Autoriser les autres à voir l'appareil depuis lequel je publie"
             },
             "device_types": {
                 "desktop": "Ordinateur de bureau",
                 "smartphone": "Téléphone",
                 "tablet": "Tablette",
-                "feature_phone": "",
+                "feature_phone": "Téléphone",
                 "console": "Console",
                 "tv": "TV",
-                "car_browser": "",
-                "smart_display": "",
+                "car_browser": "Voiture",
+                "smart_display": "Écran connecté",
                 "camera": "Caméra",
-                "portable_media_player": "",
+                "portable_media_player": "Lecteur multimédia",
                 "phablet": "Phablette",
-                "smart_speaker": "",
+                "smart_speaker": "Enceinte connectée",
                 "wearable": "Portable",
                 "peripheral": "Périphérique",
                 "feature phone": "Téléphone",
