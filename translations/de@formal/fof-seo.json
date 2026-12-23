@@ -331,12 +331,12 @@
                     }
                 },
                 "include_replies": {
-                    "label": "",
-                    "help": "",
+                    "label": "Antworten mit einbeziehen",
+                    "help": "Beschreibe die Antworten in den strukturierten Daten dieser Diskussion für Suchmaschinen. Eine akzeptierte Antwort wird immer beschrieben.",
                     "options": {
-                        "default": "",
-                        "include": "",
-                        "exclude": ""
+                        "default": "Forumstandard verwenden",
+                        "include": "Einbeziehen",
+                        "exclude": "Ausschließen"
                     }
                 },
                 "reading_time": {
