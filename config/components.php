@@ -1163,6 +1163,9 @@ return [
 	'huseyinfiliz-rewind' => [
 		'tag' => 'https://raw.githubusercontent.com/huseyinfiliz/rewind/2.3.1/locale/en.yml',
 	],
+	'huseyinfiliz-show-password' => [
+		'tag' => 'https://raw.githubusercontent.com/huseyinfiliz/show-password/2.1.0/locale/en.yml',
+	],
 	'huseyinfiliz-simple-dark-mode' => [
 		'tag' => 'https://raw.githubusercontent.com/huseyinfiliz/simple-dark-mode/1.0/locale/en.yml',
 	],
