@@ -68,6 +68,7 @@
                 "jump_best_short": "Best answer ›",
                 "copy_link": "Copy link",
                 "link_copied": "Link copied.",
+                "open_picture": "Open the full picture",
                 "share": "Share",
                 "discussion_heading": "Discussion · {count, plural, one {# reply} other {# replies}}",
                 "reply": "Reply",
@@ -190,6 +191,12 @@
                 "image": "Its own picture only",
                 "backdrop": "The author's Backdrop cover only",
                 "off": "No pictures"
+            },
+            "cover": {
+                "label": "Banner picture",
+                "help": "How a discussion's banner shows its picture. Fill the banner crops it to the wide banner shape. Show the whole picture keeps its own shape, so screenshots and guides lose no edges, with a quiet background beside it. Either way, clicking the banner opens the full picture.",
+                "fill": "Fill the banner",
+                "whole": "Show the whole picture"
             },
             "topic": {
                 "scrubber_label": "Show the post scrubber beside the posts",
