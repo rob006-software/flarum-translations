@@ -356,10 +356,6 @@ return [
 	'datlechin-birthdays' => [
 		'tag' => 'https://raw.githubusercontent.com/datlechin/flarum-birthdays/v2.1.2/locale/en.yml',
 	],
-	'datlechin-cbox' => [
-		'tag' => 'https://raw.githubusercontent.com/datlechin/flarum-cbox/v0.1.1/locale/en.yml',
-		'__builtInLanguages' => ['vi'],
-	],
 	'datlechin-chatgpt' => [
 		'tag' => 'https://raw.githubusercontent.com/datlechin/flarum-chatgpt/v0.5.0/locale/en.yml',
 	],
