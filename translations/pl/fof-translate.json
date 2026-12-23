@@ -46,14 +46,14 @@
                     "label": "Żądania tłumaczenia"
                 },
                 "usage": {
-                    "description": "",
-                    "label": ""
+                    "description": "Jak często czytelnicy proszą o tłumaczenia i co tłumaczą najczęściej.",
+                    "label": "Użycie"
                 }
             },
             "tabs": {
                 "detection": "Wykrywanie języka",
                 "translation": "Tłumaczenie",
-                "usage": ""
+                "usage": "Użycie"
             },
             "settings": {
                 "ai": {
@@ -129,11 +129,11 @@
                 "google": {
                     "intro": "Korzysta z darmowego internetowego punktu końcowego Google Translate, więc nie wymaga konta ani klucza API. Jest to rozwiązanie nieoficjalne, działające w miarę możliwości: Google może ograniczać lub blokować mocno obciążone serwery, a jakość jest niższa niż w przypadku sterownika AI. Formatowanie jest sprawdzane po każdym tłumaczeniu, a tłumaczenie, którego nie można zweryfikować, nie jest zapisywane. Zalecane do wypróbowania rozszerzenia lub dla małych forów."
                 },
-                "offered_languages_help": "",
-                "offered_languages_label": "",
+                "offered_languages_help": "Języki forum to te, dla których zainstalowano pakiet językowy. Udostępnienie także języka przeglądarki pozwala czytelnikom tłumaczyć na język, dla którego forum nie ma pakietu, chyba że sami wybrali jeden z języków forum. Każdy dodatkowy język oznacza więcej żądań tłumaczenia, a czytelnik może zażądać tłumaczenia na dowolny język obsługiwany przez usługę.",
+                "offered_languages_label": "Języki dostępne dla czytelników",
                 "offered_languages_options": {
-                    "browser": "",
-                    "forum": ""
+                    "browser": "Języki forum i język przeglądarki czytelnika",
+                    "forum": "Języki forum"
                 },
                 "post_translation_display_help": "Miejsce, w którym pojawia się tłumaczenie po kliknięciu przez czytelnika przycisku „Przetłumacz”.",
                 "post_translation_display_label": "Wyświetlanie tłumaczenia posta",
@@ -206,35 +206,35 @@
                 "translation_label": "Tłumaczenie"
             },
             "usage": {
-                "cached_help": "",
-                "cached_label": "",
-                "chart_label": "",
-                "chart_month_label": "",
-                "counted_since_text": "",
-                "discussions_heading": "",
-                "discussions_help": "",
-                "empty_text": "",
-                "languages_heading": "",
-                "load_failed_text": "",
-                "name_column": "",
-                "new_help": "",
-                "new_label": "",
-                "no_language_pack_text": "",
-                "not_counted_text": "",
-                "period_label": "",
+                "cached_help": "Tłumaczenia dostarczone bez wysyłania zapytania do usługi tłumaczeniowej.",
+                "cached_label": "Z pamięci podręcznej",
+                "chart_label": "{total, plural, one {# żądanie} few {# żądania} many {# żądań} other {# żądania}} w tym okresie. Najwięcej: {peak} ({date}).",
+                "chart_month_label": "{total, plural, one {# żądanie} few {# żądania} many {# żądań} other {# żądania}} w tym okresie. Najwięcej: {peak} ({date}).",
+                "counted_since_text": "Dane są zbierane od {date}.",
+                "discussions_heading": "Najczęściej tłumaczone dyskusje",
+                "discussions_help": "Ile razy czytelnicy przetłumaczyli całą dyskusję.",
+                "empty_text": "W tym okresie nikt nie poprosił o tłumaczenie.",
+                "languages_heading": "Najczęściej wybierane języki",
+                "load_failed_text": "Nie udało się wczytać danych o użyciu.",
+                "name_column": "Nazwa",
+                "new_help": "Tłumaczenia wykonane przez usługę tłumaczeniową, w tym odświeżone.",
+                "new_label": "Nowe tłumaczenia",
+                "no_language_pack_text": "Brak włączonego pakietu językowego",
+                "not_counted_text": "Nie ma jeszcze żadnych danych. Żądania są zliczane od momentu zainstalowania tej wersji, a dane są przechowywane przez 12 miesięcy.",
+                "period_label": "Okres",
                 "period_options": {
-                    "month": "",
-                    "week": "",
-                    "year": ""
+                    "month": "Ostatnie 30 dni",
+                    "week": "Ostatnie 7 dni",
+                    "year": "Ostatnie 12 miesięcy"
                 },
-                "post_text": "",
-                "posts_heading": "",
-                "posts_help": "",
-                "requests_column": "",
-                "requests_help": "",
-                "requests_label": "",
-                "retry_button": "",
-                "stored_text": ""
+                "post_text": "{title} (post #{number})",
+                "posts_heading": "Najczęściej tłumaczone posty",
+                "posts_help": "Ile razy czytelnicy użyli przycisku tłumaczenia przy danym poście. Tłumaczenie całej dyskusji nie jest wliczane.",
+                "requests_column": "Żądania",
+                "requests_help": "Ile razy czytelnicy zdecydowali się przetłumaczyć post, ankietę lub całą dyskusję.",
+                "requests_label": "Żądania",
+                "retry_button": "Spróbuj ponownie",
+                "stored_text": "Pamięć podręczna zawiera tłumaczenia {posts, plural, one {# posta} few {# postów} many {# postów} other {# posta}}, {discussions, plural, one {# tytułu dyskusji} few {# tytułów dyskusji} many {# tytułów dyskusji} other {# tytułu dyskusji}} i {polls, plural, one {# ankiety} few {# ankiet} many {# ankiet} other {# ankiety}}, przy czym każdy język jest liczony osobno."
             }
         },
         "forum": {
@@ -287,7 +287,7 @@
     "flarum-statistics": {
         "admin": {
             "statistics": {
-                "post_translations_heading": ""
+                "post_translations_heading": "Tłumaczenia postów"
             }
         }
     },

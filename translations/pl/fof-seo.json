@@ -331,12 +331,12 @@
                     }
                 },
                 "include_replies": {
-                    "label": "",
-                    "help": "",
+                    "label": "Uwzględniaj odpowiedzi",
+                    "help": "Opisuj odpowiedzi w danych strukturalnych tej dyskusji przeznaczonych dla wyszukiwarek. Najlepsza odpowiedź jest opisywana niezależnie od tego ustawienia.",
                     "options": {
-                        "default": "",
-                        "include": "",
-                        "exclude": ""
+                        "default": "Użyj ustawienia domyślnego forum",
+                        "include": "Uwzględniaj",
+                        "exclude": "Nie uwzględniaj"
                     }
                 },
                 "reading_time": {
