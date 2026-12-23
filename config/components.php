@@ -149,7 +149,7 @@ return [
 		'tag' => 'https://raw.githubusercontent.com/datlechin/flarum-oauth-spotify/v2.0.0/locale/en.yml',
 	],
 	'datlechin-passkey' => [
-		'tag' => 'https://raw.githubusercontent.com/datlechin/flarum-passkey/v2.0.0/locale/en.yml',
+		'tag' => 'https://raw.githubusercontent.com/datlechin/flarum-passkey/v2.1.0/locale/en.yml',
 		'__builtInLanguages' => ['vi'],
 	],
 	'datlechin-placements' => [
