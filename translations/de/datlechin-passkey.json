@@ -18,7 +18,7 @@
                 "not_now": "Nicht jetzt"
             },
             "required": {
-                "body": "In deiner Rolle musst du zunächst einen Passkey registrieren, bevor du fortfahren kannst.",
+                "body": "Deine Gruppe wird gebeten, Passkeys zu verwenden. Füge deinem Konto einen hinzu.",
                 "set_up": "Jetzt einrichten"
             },
             "settings": {
@@ -32,12 +32,12 @@
                     "device_name_placeholder": "z. B. iPhone, MacBook, YubiKey",
                     "register_button": "Registrieren",
                     "cancel_button": "Abbrechen",
-                    "confirm_text": "",
-                    "confirm_password_placeholder": "",
-                    "confirm_password_button": "",
-                    "confirm_passkey_button": "",
-                    "confirm_no_password_text": "",
-                    "incorrect_password_message": ""
+                    "confirm_text": "Du hast dich vor zu langer Zeit angemeldet. Bitte bestätige, dass du es wirklich bist, bevor du ein Passwort hinzufügst.",
+                    "confirm_password_placeholder": "Aktuelles Passwort",
+                    "confirm_password_button": "Bestätigen",
+                    "confirm_passkey_button": "Vorhandenen Passkey verwenden",
+                    "confirm_no_password_text": "Kein Passwort? Melde dich ab, melde dich erneut an und füge dann den Passkey hinzu.",
+                    "incorrect_password_message": "Das eingegebene Passwort ist falsch."
                 },
                 "bulk_revoke_modal": {
                     "body": "Möchtest du alle {count} deiner Passkeys widerrufen? Danach kannst du dich mit keinem davon mehr anmelden."
@@ -82,7 +82,7 @@
         },
         "email": {
             "registered": {
-                "subject": "",
+                "subject": "Ein Passkey wurde deinem Konto bei {forum} hinzugefügt",
                 "body": ""
             },
             "password_changed": {
