@@ -330,6 +330,15 @@
                         "nosnippet": "Заборонити текстові фрагменти сторінки (nosnippet)"
                     }
                 },
+                "include_replies": {
+                    "label": "",
+                    "help": "",
+                    "options": {
+                        "default": "",
+                        "include": "",
+                        "exclude": ""
+                    }
+                },
                 "reading_time": {
                     "label": "Орієнтовний час читання",
                     "help": "Орієнтовний час читання в секундах.",

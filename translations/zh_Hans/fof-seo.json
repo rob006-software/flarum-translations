@@ -330,6 +330,15 @@
                         "nosnippet": "禁止显示此页面的文本摘要（nosnippet）"
                     }
                 },
+                "include_replies": {
+                    "label": "",
+                    "help": "",
+                    "options": {
+                        "default": "",
+                        "include": "",
+                        "exclude": ""
+                    }
+                },
                 "reading_time": {
                     "label": "预计阅读时间",
                     "help": "预计阅读时间，单位为秒。",

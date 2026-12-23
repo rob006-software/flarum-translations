@@ -330,6 +330,15 @@
                         "nosnippet": "Désactiver les extraits de texte sur la page (nosnippet)"
                     }
                 },
+                "include_replies": {
+                    "label": "",
+                    "help": "",
+                    "options": {
+                        "default": "",
+                        "include": "",
+                        "exclude": ""
+                    }
+                },
                 "reading_time": {
                     "label": "Temps de lecture estimé",
                     "help": "Temps de lecture estimé en secondes.",
