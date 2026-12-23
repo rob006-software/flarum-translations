@@ -31,7 +31,13 @@
                     "device_name_label": "Назва ключа доступу",
                     "device_name_placeholder": "Наприклад, iPhone, MacBook, YubiKey",
                     "register_button": "Зареєструвати",
-                    "cancel_button": "Скасувати"
+                    "cancel_button": "Скасувати",
+                    "confirm_text": "",
+                    "confirm_password_placeholder": "",
+                    "confirm_password_button": "",
+                    "confirm_passkey_button": "",
+                    "confirm_no_password_text": "",
+                    "incorrect_password_message": ""
                 },
                 "bulk_revoke_modal": {
                     "body": "Відкликати всі ваші ключі доступу ({count})? Після цього ввійти за допомогою будь-якого з них буде неможливо."
@@ -75,6 +81,14 @@
             "delete_description": "Усі ключі доступу цього користувача видаляються."
         },
         "email": {
+            "registered": {
+                "subject": "",
+                "body": ""
+            },
+            "password_changed": {
+                "subject": "",
+                "body": ""
+            },
             "revoked": {
                 "subject": "З вашого облікового запису на {forum} видалено ключ доступу",
                 "body": "Вітаємо, {username}!\n\nЗ вашого облікового запису на {forum} щойно видалено ключ доступу «{device}». {actor}\n\nЯкщо ви цього не очікували, ваш обліковий запис може бути під загрозою. Увійдіть і перевірте решту ключів на вкладці безпеки. Якщо ви втратили доступ, скористайтеся посиланням для скидання пароля на екрані входу.\n\n{forum}\n",
@@ -111,16 +125,28 @@
                 "user_verification_label": "Перевірка користувача",
                 "user_verification_required": "Обов’язкова (завжди запитувати біометричні дані або PIN)",
                 "user_verification_preferred": "Бажана (запитувати, якщо пристрій підтримує)",
+                "throttle_label": "Спроб входу за хвилину з однієї IP-адреси",
                 "user_verification_discouraged": "Небажана (лише дотик, менш безпечно)",
                 "attestation_label": "Передавання атестації",
                 "attestation_none": "Без атестації (рекомендовано)",
                 "attestation_indirect": "Непряма",
-                "attestation_direct": "Пряма",
-                "throttle_label": "Спроб входу за хвилину з однієї IP-адреси"
+                "attestation_direct": "Пряма"
             },
             "group_modal": {
                 "require_passkey": "Вимагати ключ доступу для цієї групи",
                 "require_passkey_help": "Учасники бачитимуть постійне нагадування, доки не зареєструють принаймні один ключ доступу."
+            }
+        }
+    },
+    "flarum-audit": {
+        "lib": {
+            "browser": {
+                "user": {
+                    "passkey_added": "",
+                    "logged_in_with_passkey": "",
+                    "passkey_revoked": "",
+                    "passkeys_revoked": ""
+                }
             }
         }
     }

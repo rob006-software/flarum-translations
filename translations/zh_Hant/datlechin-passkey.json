@@ -31,7 +31,13 @@
                     "device_name_label": "為此 Passkey 命名",
                     "device_name_placeholder": "例如：iPhone、MacBook、YubiKey",
                     "register_button": "註冊",
-                    "cancel_button": "取消"
+                    "cancel_button": "取消",
+                    "confirm_text": "",
+                    "confirm_password_placeholder": "",
+                    "confirm_password_button": "",
+                    "confirm_passkey_button": "",
+                    "confirm_no_password_text": "",
+                    "incorrect_password_message": ""
                 },
                 "bulk_revoke_modal": {
                     "body": "確定要撤銷您全部 {count} 個 Passkey 嗎？撤銷後將無法再使用它們登入。"
@@ -75,6 +81,14 @@
             "delete_description": "刪除此使用者的所有 Passkey。"
         },
         "email": {
+            "registered": {
+                "subject": "",
+                "body": ""
+            },
+            "password_changed": {
+                "subject": "",
+                "body": ""
+            },
             "revoked": {
                 "subject": "您的 {forum} 帳號已有一組 Passkey 被移除",
                 "body": "您好，{username}：\n\n您的帳號於 {forum} 的 Passkey「{device}」已被移除。{actor}\n\n若這不是您預期的操作，您的帳號可能存在安全風險。請登入後前往【安全性】頁面檢查剩餘的 Passkey。若已無法登入，請使用登入畫面的密碼重設功能。\n\n{forum}\n",
@@ -111,16 +125,28 @@
                 "user_verification_label": "使用者驗證",
                 "user_verification_required": "必要（每次都要求生物辨識或 PIN）",
                 "user_verification_preferred": "建議（裝置支援時要求）",
+                "throttle_label": "每個 IP 每分鐘允許登入次數",
                 "user_verification_discouraged": "不建議（僅需觸碰裝置，安全性較低）",
                 "attestation_label": "Attestation 模式",
                 "attestation_none": "無（建議）",
                 "attestation_indirect": "間接",
-                "attestation_direct": "直接",
-                "throttle_label": "每個 IP 每分鐘允許登入次數"
+                "attestation_direct": "直接"
             },
             "group_modal": {
                 "require_passkey": "此群組必須使用 Passkey",
                 "require_passkey_help": "群組成員在至少註冊一組 Passkey 前，將持續看到提醒橫幅。"
+            }
+        }
+    },
+    "flarum-audit": {
+        "lib": {
+            "browser": {
+                "user": {
+                    "passkey_added": "",
+                    "logged_in_with_passkey": "",
+                    "passkey_revoked": "",
+                    "passkeys_revoked": ""
+                }
             }
         }
     }

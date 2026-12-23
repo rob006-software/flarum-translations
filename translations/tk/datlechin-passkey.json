@@ -31,7 +31,13 @@
                     "device_name_label": "",
                     "device_name_placeholder": "",
                     "register_button": "",
-                    "cancel_button": ""
+                    "cancel_button": "",
+                    "confirm_text": "",
+                    "confirm_password_placeholder": "",
+                    "confirm_password_button": "",
+                    "confirm_passkey_button": "",
+                    "confirm_no_password_text": "",
+                    "incorrect_password_message": ""
                 },
                 "bulk_revoke_modal": {
                     "body": ""
@@ -75,6 +81,14 @@
             "delete_description": ""
         },
         "email": {
+            "registered": {
+                "subject": "",
+                "body": ""
+            },
+            "password_changed": {
+                "subject": "",
+                "body": ""
+            },
             "revoked": {
                 "subject": "",
                 "body": "",
@@ -111,16 +125,23 @@
                 "user_verification_label": "",
                 "user_verification_required": "",
                 "user_verification_preferred": "",
-                "user_verification_discouraged": "",
-                "attestation_label": "",
-                "attestation_none": "",
-                "attestation_indirect": "",
-                "attestation_direct": "",
                 "throttle_label": ""
             },
             "group_modal": {
                 "require_passkey": "",
                 "require_passkey_help": ""
+            }
+        }
+    },
+    "flarum-audit": {
+        "lib": {
+            "browser": {
+                "user": {
+                    "passkey_added": "",
+                    "logged_in_with_passkey": "",
+                    "passkey_revoked": "",
+                    "passkeys_revoked": ""
+                }
             }
         }
     }
