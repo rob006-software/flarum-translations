@@ -1152,7 +1152,7 @@ return [
 		'tag' => 'https://raw.githubusercontent.com/huseyinfiliz/modern-footer/2.1.0/resources/locale/en.yml',
 	],
 	'huseyinfiliz-notificationhub' => [
-		'beta' => 'https://raw.githubusercontent.com/huseyinfiliz/notificationhub/2.0.0-beta.1/resources/locale/en.yml',
+		'tag' => 'https://raw.githubusercontent.com/huseyinfiliz/notificationhub/2.1.0/resources/locale/en.yml',
 	],
 	'huseyinfiliz-pickem' => [
 		'tag' => 'https://raw.githubusercontent.com/huseyinfiliz/pickem/2.0.0/resources/locale/en.yml',
