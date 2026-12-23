@@ -2,8 +2,8 @@
 
 Translations for Spanish (formal) (`es@formal`) are inherited from Spanish informal variant, but they can be adjusted
 independently after inheritance. This page lists all strings which have the same source string on both
-sides, but do not match between them: **340** are translated differently and **0** are
-translated only in `es@formal`. Altogether they cover **21** components.
+sides, but do not match between them: **341** are translated differently and **0** are
+translated only in `es@formal`. Altogether they cover **22** components.
 
 <!-- {% raw %} -->
 
@@ -22,6 +22,7 @@ translated only in `es@formal`. Altogether they cover **21** components.
 | `flarum-sticky` | [3](#flarum-sticky) |
 | `flarum-subscriptions` | [4](#flarum-subscriptions) |
 | `flarum-tags` | [9](#flarum-tags) |
+| `flectar-turnstile` | [1](#flectar-turnstile) |
 | `fof-discussion-language` | [1](#fof-discussion-language) |
 | `fof-links` | [1](#fof-links) |
 | `fof-masquerade` | [3](#fof-masquerade) |
@@ -3584,6 +3585,20 @@ Crear <del>Etiqueta</del><ins>etiqueta</ins>
 ```
 
 {username} quitó <del>{tagsRemoved} {time}.</del><ins>{tagsRemoved}.</ins>
+
+
+### `flectar-turnstile`
+
+#### [`flectar-turnstile.forum.slow_error`](https://weblate.rob006.net/translate/flarum2/flectar-turnstile/es@formal/?q=context%3A%3D%22flectar-turnstile.forum.slow_error%22)
+
+> The Turnstile challenge is taking longer than usual. Please try again in a moment.
+
+```diff
+-El desafío de Turnstile está tardando más de lo habitual. Por favor, inténtalo de nuevo en un momento.
++El desafío de Turnstile está tardando más de lo habitual. Por favor, inténtelo de nuevo en un momento.
+```
+
+El desafío de Turnstile está tardando más de lo habitual. Por favor, <del>inténtalo</del><ins>inténtelo</ins> de nuevo en un momento.
 
 
 ### `fof-discussion-language`

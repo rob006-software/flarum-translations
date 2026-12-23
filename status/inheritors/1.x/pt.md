@@ -2,7 +2,7 @@
 
 Translations for Portuguese (`pt`) are inherited from Flarum 1.x, but they can be adjusted
 independently after inheritance. This page lists all strings which have the same source string on both
-sides, but do not match between them: **0** are translated differently and **1327** are
+sides, but do not match between them: **0** are translated differently and **1310** are
 translated only in `pt`. Altogether they cover **45** components.
 
 <!-- {% raw %} -->
@@ -18,7 +18,7 @@ translated only in `pt`. Altogether they cover **45** components.
 | `flarum-gdpr` | [73](#flarum-gdpr-missing) |
 | `flarum-sticky` | [1](#flarum-sticky-missing) |
 | `flarum-suspend` | [11](#flarum-suspend-missing) |
-| `fof-anti-spam` | [53](#fof-anti-spam-missing) |
+| `fof-anti-spam` | [52](#fof-anti-spam-missing) |
 | `fof-ban-ips` | [44](#fof-ban-ips-missing) |
 | `fof-byobu` | [17](#fof-byobu-missing) |
 | `fof-default-group` | [1](#fof-default-group-missing) |
@@ -28,7 +28,7 @@ translated only in `pt`. Altogether they cover **45** components.
 | `fof-first-post-approval` | [7](#fof-first-post-approval-missing) |
 | `fof-follow-tags` | [34](#fof-follow-tags-missing) |
 | `fof-formatting` | [7](#fof-formatting-missing) |
-| `fof-horizon` | [25](#fof-horizon-missing) |
+| `fof-horizon` | [11](#fof-horizon-missing) |
 | `fof-ignore-users` | [9](#fof-ignore-users-missing) |
 | `fof-links` | [15](#fof-links-missing) |
 | `fof-masquerade` | [39](#fof-masquerade-missing) |
@@ -41,7 +41,7 @@ translated only in `pt`. Altogether they cover **45** components.
 | `fof-polls` | [32](#fof-polls-missing) |
 | `fof-profile-image-crop` | [3](#fof-profile-image-crop-missing) |
 | `fof-pwa` | [17](#fof-pwa-missing) |
-| `fof-seo` | [97](#fof-seo-missing) |
+| `fof-seo` | [95](#fof-seo-missing) |
 | `fof-share-social` | [20](#fof-share-social-missing) |
 | `fof-signature` | [17](#fof-signature-missing) |
 | `fof-sitemap` | [4](#fof-sitemap-missing) |
@@ -2076,20 +2076,6 @@ These strings are translated only in `pt`, so there is nothing to inherit from F
 +Limite
 ```
 
-#### [`fof-anti-spam.admin.settings.stopforumspam.introduction`](https://weblate.rob006.net/translate/flarum2/fof-anti-spam/pt/?q=context%3A%3D%22fof-anti-spam.admin.settings.stopforumspam.introduction%22)
-
-> Checks new user registrations against the &lt;a&gt;StopForumSpam&lt;/a&gt; database. If either the &lt;code&gt;confidence&lt;/code&gt; or &lt;code&gt;frequency&lt;/code&gt; thresholds are reached, the user is prevented from completing their registration on your forum.
->
-> SSO register via &lt;code&gt;fof/oauth&lt;/code&gt; and &lt;code&gt;fof/passport&lt;/code&gt; is also supported. Other SSO providers should work, but are untested.
->
-
-```diff
-+Consulta a base de dados do <a>StopForumSpam</a> para verificar novos registos. Quando o valor de <code>confidence</code> ou <code>frequency</code> atinge o limiar definido, o utilizador não consegue concluir o registo no fórum.
-+
-+Também é possível registar-se por início de sessão único (SSO) através de <code>fof/oauth</code> ou <code>fof/passport</code>. Outros fornecedores de SSO deverão funcionar, embora não tenham sido testados.
-+
-```
-
 #### [`fof-anti-spam.admin.settings.stopforumspam.ip_label`](https://weblate.rob006.net/translate/flarum2/fof-anti-spam/pt/?q=context%3A%3D%22fof-anti-spam.admin.settings.stopforumspam.ip_label%22)
 
 > IP Address Spam Check
@@ -3281,136 +3267,6 @@ These strings are translated only in `pt`, so there is nothing to inherit from F
 
 
 ### `fof-horizon` (missing)
-
-#### [`fof-horizon.admin.settings.trim_completed`](https://weblate.rob006.net/translate/flarum2/fof-horizon/pt/?q=context%3A%3D%22fof-horizon.admin.settings.trim_completed%22)
-
-> Trim Completed Jobs
-
-```diff
-+Limpar Jobs Concluídos
-```
-
-#### [`fof-horizon.admin.settings.trim_completed_help`](https://weblate.rob006.net/translate/flarum2/fof-horizon/pt/?q=context%3A%3D%22fof-horizon.admin.settings.trim_completed_help%22)
-
-> This table is used to display completed jobs in the Horizon dashboard.
->
-
-```diff
-+Esta tabela é utilizada para apresentar os jobs concluídos no painel do Horizon.
-+
-```
-
-#### [`fof-horizon.admin.settings.trim_failed`](https://weblate.rob006.net/translate/flarum2/fof-horizon/pt/?q=context%3A%3D%22fof-horizon.admin.settings.trim_failed%22)
-
-> Trim Failed Jobs
-
-```diff
-+Limpar Jobs com Falha
-```
-
-#### [`fof-horizon.admin.settings.trim_failed_help`](https://weblate.rob006.net/translate/flarum2/fof-horizon/pt/?q=context%3A%3D%22fof-horizon.admin.settings.trim_failed_help%22)
-
-> This table is used to display failed jobs in the Horizon dashboard.
->
-
-```diff
-+Esta tabela é utilizada para apresentar os jobs com falha no painel do Horizon.
-+
-```
-
-#### [`fof-horizon.admin.settings.trim_help`](https://weblate.rob006.net/translate/flarum2/fof-horizon/pt/?q=context%3A%3D%22fof-horizon.admin.settings.trim_help%22)
-
-> Here you can configure for how long (in minutes) you desire Horizon to
-> persist the recent and failed jobs. Typically, recent jobs are kept
-> for one hour while all failed jobs are stored for an entire week.
->
-
-```diff
-+Aqui pode configurar durante quanto tempo (em minutos) pretende que o Horizon
-+mantenha os jobs recentes e os jobs com falha. Normalmente, os jobs recentes são mantidos
-+durante uma hora, enquanto todos os jobs com falha são guardados durante uma semana inteira.
-+
-```
-
-#### [`fof-horizon.admin.settings.trim_monitored`](https://weblate.rob006.net/translate/flarum2/fof-horizon/pt/?q=context%3A%3D%22fof-horizon.admin.settings.trim_monitored%22)
-
-> Trim Monitored Jobs
-
-```diff
-+Limpar Jobs Monitorizados
-```
-
-#### [`fof-horizon.admin.settings.trim_monitored_help`](https://weblate.rob006.net/translate/flarum2/fof-horizon/pt/?q=context%3A%3D%22fof-horizon.admin.settings.trim_monitored_help%22)
-
-> This table is used to display monitored jobs in the Horizon dashboard.
->
-
-```diff
-+Esta tabela é utilizada para apresentar os jobs monitorizados no painel do Horizon.
-+
-```
-
-#### [`fof-horizon.admin.settings.trim_pending`](https://weblate.rob006.net/translate/flarum2/fof-horizon/pt/?q=context%3A%3D%22fof-horizon.admin.settings.trim_pending%22)
-
-> Trim Pending Jobs
-
-```diff
-+Limpar Jobs Pendentes
-```
-
-#### [`fof-horizon.admin.settings.trim_pending_help`](https://weblate.rob006.net/translate/flarum2/fof-horizon/pt/?q=context%3A%3D%22fof-horizon.admin.settings.trim_pending_help%22)
-
-> This table is used to display pending jobs in the Horizon dashboard.
->
-
-```diff
-+Esta tabela é utilizada para apresentar os jobs pendentes no painel do Horizon.
-+
-```
-
-#### [`fof-horizon.admin.settings.trim_recent`](https://weblate.rob006.net/translate/flarum2/fof-horizon/pt/?q=context%3A%3D%22fof-horizon.admin.settings.trim_recent%22)
-
-> Trim Recent Jobs
-
-```diff
-+Limpar Jobs Recentes
-```
-
-#### [`fof-horizon.admin.settings.trim_recent_failed`](https://weblate.rob006.net/translate/flarum2/fof-horizon/pt/?q=context%3A%3D%22fof-horizon.admin.settings.trim_recent_failed%22)
-
-> Trim Recent Failed Jobs
-
-```diff
-+Limpar Jobs com Falha Recentes
-```
-
-#### [`fof-horizon.admin.settings.trim_recent_failed_help`](https://weblate.rob006.net/translate/flarum2/fof-horizon/pt/?q=context%3A%3D%22fof-horizon.admin.settings.trim_recent_failed_help%22)
-
-> This table is used to display recent failed jobs in the Horizon dashboard.
->
-
-```diff
-+Esta tabela é utilizada para apresentar os jobs com falha recentes no painel do Horizon.
-+
-```
-
-#### [`fof-horizon.admin.settings.trim_recent_help`](https://weblate.rob006.net/translate/flarum2/fof-horizon/pt/?q=context%3A%3D%22fof-horizon.admin.settings.trim_recent_help%22)
-
-> This table is used to display recent jobs in the Horizon dashboard.
->
-
-```diff
-+Esta tabela é utilizada para apresentar os jobs recentes no painel do Horizon.
-+
-```
-
-#### [`fof-horizon.admin.settings.trim_title`](https://weblate.rob006.net/translate/flarum2/fof-horizon/pt/?q=context%3A%3D%22fof-horizon.admin.settings.trim_title%22)
-
-> Trim Settings
-
-```diff
-+Definições de limpeza
-```
 
 #### [`fof-horizon.admin.stats.auto_refresh`](https://weblate.rob006.net/translate/flarum2/fof-horizon/pt/?q=context%3A%3D%22fof-horizon.admin.stats.auto_refresh%22)
 
@@ -5761,14 +5617,6 @@ These strings are translated only in `pt`, so there is nothing to inherit from F
 +Descrição Open Graph
 ```
 
-#### [`fof-seo.forum.meta_seo.og.description.placeholder`](https://weblate.rob006.net/translate/flarum2/fof-seo/pt/?q=context%3A%3D%22fof-seo.forum.meta_seo.og.description.placeholder%22)
-
-> Custom Open Graph description
-
-```diff
-+Descrição Open Graph personalizada
-```
-
 #### [`fof-seo.forum.meta_seo.og.label`](https://weblate.rob006.net/translate/flarum2/fof-seo/pt/?q=context%3A%3D%22fof-seo.forum.meta_seo.og.label%22)
 
 > Open Graph tags
@@ -5855,14 +5703,6 @@ These strings are translated only in `pt`, so there is nothing to inherit from F
 
 ```diff
 +Desativar a indexação de imagens nesta página (noimageindex)
-```
-
-#### [`fof-seo.forum.meta_seo.robots.switch.nosnippet`](https://weblate.rob006.net/translate/flarum2/fof-seo/pt/?q=context%3A%3D%22fof-seo.forum.meta_seo.robots.switch.nosnippet%22)
-
-> Disable text-snippes on page (nosnippet)
-
-```diff
-+Desativar excertos de texto na página (nosnippet)
 ```
 
 #### [`fof-seo.forum.meta_seo.robots.tags.archive_not_allowed`](https://weblate.rob006.net/translate/flarum2/fof-seo/pt/?q=context%3A%3D%22fof-seo.forum.meta_seo.robots.tags.archive_not_allowed%22)

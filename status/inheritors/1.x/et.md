@@ -2,8 +2,8 @@
 
 Translations for Estonian (`et`) are inherited from Flarum 1.x, but they can be adjusted
 independently after inheritance. This page lists all strings which have the same source string on both
-sides, but do not match between them: **7** are translated differently and **1160** are
-translated only in `et`. Altogether they cover **78** components.
+sides, but do not match between them: **7** are translated differently and **1180** are
+translated only in `et`. Altogether they cover **79** components.
 
 <!-- {% raw %} -->
 
@@ -27,6 +27,7 @@ translated only in `et`. Altogether they cover **78** components.
 | `fof-categories` | 0 | [1](#fof-categories-missing) |
 | `fof-default-user-preferences` | 0 | [4](#fof-default-user-preferences-missing) |
 | `fof-follow-tags` | 0 | [10](#fof-follow-tags-missing) |
+| `fof-gamification` | 0 | [1](#fof-gamification-missing) |
 | `fof-geoip` | 0 | [46](#fof-geoip-missing) |
 | `fof-horizon` | 0 | [7](#fof-horizon-missing) |
 | `fof-linguist` | 0 | [4](#fof-linguist-missing) |
@@ -49,7 +50,7 @@ translated only in `et`. Altogether they cover **78** components.
 | `huoxin-money-with-history` | 0 | [2](#huoxin-money-with-history-missing) |
 | `huseyinfiliz-awards` | 0 | [6](#huseyinfiliz-awards-missing) |
 | `huseyinfiliz-bump` | 0 | [1](#huseyinfiliz-bump-missing) |
-| `huseyinfiliz-custom-profile-page` | 0 | [28](#huseyinfiliz-custom-profile-page-missing) |
+| `huseyinfiliz-custom-profile-page` | 0 | [34](#huseyinfiliz-custom-profile-page-missing) |
 | `huseyinfiliz-diff` | 0 | [13](#huseyinfiliz-diff-missing) |
 | `huseyinfiliz-language-detection` | 0 | [6](#huseyinfiliz-language-detection-missing) |
 | `huseyinfiliz-leaderboard` | 0 | [5](#huseyinfiliz-leaderboard-missing) |
@@ -77,12 +78,12 @@ translated only in `et`. Altogether they cover **78** components.
 | `quasimo-tag-sidebar` | 0 | [5](#quasimo-tag-sidebar-missing) |
 | `ralkage-account-lockout` | 0 | [7](#ralkage-account-lockout-missing) |
 | `ralkage-ad-management` | 0 | [3](#ralkage-ad-management-missing) |
-| `ralkage-cap-captcha` | 0 | [1](#ralkage-cap-captcha-missing) |
+| `ralkage-cap-captcha` | 0 | [10](#ralkage-cap-captcha-missing) |
 | `ralkage-civility-filter` | 0 | [44](#ralkage-civility-filter-missing) |
 | `ralkage-linked-accounts` | 0 | [54](#ralkage-linked-accounts-missing) |
 | `ralkage-profile-messages` | 0 | [4](#ralkage-profile-messages-missing) |
 | `resofire-blog-cards` | 0 | [25](#resofire-blog-cards-missing) |
-| `resofire-digest-mail` | 0 | [2](#resofire-digest-mail-missing) |
+| `resofire-digest-mail` | 0 | [6](#resofire-digest-mail-missing) |
 | `resofire-menu-control` | [1](#resofire-menu-control) | 0 |
 | `tapao-auto-ai-moderation` | 0 | [19](#tapao-auto-ai-moderation-missing) |
 | `tapao-custom-landing-page` | [1](#tapao-custom-landing-page) | 0 |
@@ -3021,6 +3022,19 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 ```
 
 
+### `fof-gamification` (missing)
+
+#### [`fof-gamification.admin.page.groups.help`](https://weblate.rob006.net/translate/flarum2/fof-gamification/et/?q=context%3A%3D%22fof-gamification.admin.page.groups.help%22)
+
+> The selected groups will be automatically added or removed as needed when the number of points of a user changes. If you made changes to the configuration, you should run the &lt;code&gt;php flarum fof:gamification:assign-groups&lt;/code&gt; command to update existing users. If you wish to delete a rule and remove all users from the group, set both minimum and maximum values to an empty string, save the settings and run the command line command. Finally you can delete the rule entirely from the settings.
+>
+
+```diff
++Valitud grupid lisatakse või eemaldatakse vajaduse korral automaatselt, kui kasutaja punktide arv muutub. Kui tegid seadistuses muudatusi, käivita olemasolevate kasutajate uuendamiseks käsk <code>php flarum fof:gamification:assign-groups</code>. Kui soovid reegli kustutada ja kõik kasutajad grupist eemaldada, määra nii miinimum- kui ka maksimumväärtuseks tühi string, salvesta seaded ja käivita käsureakäsk. Lõpuks võid reegli seadetest täielikult kustutada.
++
+```
+
+
 ### `fof-geoip` (missing)
 
 #### [`fof-geoip.admin.settings.allow_custom_flag_help`](https://weblate.rob006.net/translate/flarum2/fof-geoip/et/?q=context%3A%3D%22fof-geoip.admin.settings.allow_custom_flag_help%22)
@@ -5526,6 +5540,14 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 +Lubatud HTML sildid
 ```
 
+#### [`huseyinfiliz-custom-profile-page.admin.settings.allowed_html_tags_help`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-custom-profile-page/et/?q=context%3A%3D%22huseyinfiliz-custom-profile-page.admin.settings.allowed_html_tags_help%22)
+
+> Comma-separated list of allowed HTML tags (e.g., b,i,u,strong,em,a). Only these tags will be displayed to users.
+
+```diff
++Komaga eraldatud lubatud HTML-märgendite loend (nt b,i,u,strong,em,a). Kasutajatele kuvatakse ainult neid märgendeid.
+```
+
 #### [`huseyinfiliz-custom-profile-page.admin.settings.content_format`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-custom-profile-page/et/?q=context%3A%3D%22huseyinfiliz-custom-profile-page.admin.settings.content_format%22)
 
 > Content Format
@@ -5542,12 +5564,28 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 +Vaikimisi mall
 ```
 
+#### [`huseyinfiliz-custom-profile-page.admin.settings.default_template_help`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-custom-profile-page/et/?q=context%3A%3D%22huseyinfiliz-custom-profile-page.admin.settings.default_template_help%22)
+
+> This content will automatically appear in the editor when users first create their custom page. Leave blank for an empty editor.
+
+```diff
++See sisu ilmub redaktorisse automaatselt, kui kasutaja loob oma kohandatud lehe esmakordselt. Tühja redaktori jaoks jäta väli tühjaks.
+```
+
 #### [`huseyinfiliz-custom-profile-page.admin.settings.enable_media_embeds`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-custom-profile-page/et/?q=context%3A%3D%22huseyinfiliz-custom-profile-page.admin.settings.enable_media_embeds%22)
 
 > Enable Media Embeds
 
 ```diff
 +Luba meedia põimimine
+```
+
+#### [`huseyinfiliz-custom-profile-page.admin.settings.enable_media_embeds_help`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-custom-profile-page/et/?q=context%3A%3D%22huseyinfiliz-custom-profile-page.admin.settings.enable_media_embeds_help%22)
+
+> Automatically convert YouTube links to embedded video players. If disabled, links will display as regular text links.
+
+```diff
++Teisenda YouTube'i lingid automaatselt manustatud videopleieriteks. Kui see on keelatud, kuvatakse linke tavaliste tekstilinkidena.
 ```
 
 #### [`huseyinfiliz-custom-profile-page.admin.settings.format_html`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-custom-profile-page/et/?q=context%3A%3D%22huseyinfiliz-custom-profile-page.admin.settings.format_html%22)
@@ -5598,6 +5636,22 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 +Profiili kaardi pealkiri
 ```
 
+#### [`huseyinfiliz-custom-profile-page.admin.settings.url_slug`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-custom-profile-page/et/?q=context%3A%3D%22huseyinfiliz-custom-profile-page.admin.settings.url_slug%22)
+
+> URL Slug
+
+```diff
++URL-i nimeosa
+```
+
+#### [`huseyinfiliz-custom-profile-page.admin.settings.url_slug_help`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-custom-profile-page/et/?q=context%3A%3D%22huseyinfiliz-custom-profile-page.admin.settings.url_slug_help%22)
+
+> The URL path for the custom page (e.g., 'customPage' makes /u/username/customPage). Use only letters, numbers, dashes, and underscores.
+
+```diff
++Kohandatud lehe URL-tee (nt customPage loob aadressi /u/username/customPage). Kasuta ainult tähti, numbreid, sidekriipse ja allkriipse.
+```
+
 #### [`huseyinfiliz-custom-profile-page.forum.edit_modal.content_label`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-custom-profile-page/et/?q=context%3A%3D%22huseyinfiliz-custom-profile-page.forum.edit_modal.content_label%22)
 
 > Content
@@ -5628,6 +5682,14 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 
 ```diff
 +Võid kasutada neid HTML silte: {tags}
+```
+
+#### [`huseyinfiliz-custom-profile-page.forum.edit_modal.markdown_help`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-custom-profile-page/et/?q=context%3A%3D%22huseyinfiliz-custom-profile-page.forum.edit_modal.markdown_help%22)
+
+> You can use Markdown formatting: \*\*bold\*\*, \*italic\*, \[link\](url), \`code\`, etc.
+
+```diff
++Toetab Markdown-vormindust: **paks**, *kaldkiri*, [link](url), `kood` jm.
 ```
 
 #### [`huseyinfiliz-custom-profile-page.forum.edit_modal.submit_button`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-custom-profile-page/et/?q=context%3A%3D%22huseyinfiliz-custom-profile-page.forum.edit_modal.submit_button%22)
@@ -8372,12 +8434,84 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 
 ### `ralkage-cap-captcha` (missing)
 
+#### [`ralkage-cap-captcha.admin.settings.api_endpoint_help`](https://weblate.rob006.net/translate/flarum2/ralkage-cap-captcha/et/?q=context%3A%3D%22ralkage-cap-captcha.admin.settings.api_endpoint_help%22)
+
+> Your Cap Standalone instance URL with site key, e.g. https://cap.example.com/your-site-key/
+
+```diff
++Cap-i aadress koos saidivõtmega, nt. https://cap.example.com/your-site-key/
+```
+
 #### [`ralkage-cap-captcha.admin.settings.api_endpoint_label`](https://weblate.rob006.net/translate/flarum2/ralkage-cap-captcha/et/?q=context%3A%3D%22ralkage-cap-captcha.admin.settings.api_endpoint_label%22)
 
 > Cap API Endpoint
 
 ```diff
 +Cap API lõpppunktid
+```
+
+#### [`ralkage-cap-captcha.admin.settings.protect_login_help`](https://weblate.rob006.net/translate/flarum2/ralkage-cap-captcha/et/?q=context%3A%3D%22ralkage-cap-captcha.admin.settings.protect_login_help%22)
+
+> Show Cap widget on the login form.
+
+```diff
++Näita sisselogimisvormil Cap vidinat.
+```
+
+#### [`ralkage-cap-captcha.admin.settings.protect_login_label`](https://weblate.rob006.net/translate/flarum2/ralkage-cap-captcha/et/?q=context%3A%3D%22ralkage-cap-captcha.admin.settings.protect_login_label%22)
+
+> Require CAPTCHA on login
+
+```diff
++Nõua sisselogimisel CAPTCHA kasutamist
+```
+
+#### [`ralkage-cap-captcha.admin.settings.protect_registration_help`](https://weblate.rob006.net/translate/flarum2/ralkage-cap-captcha/et/?q=context%3A%3D%22ralkage-cap-captcha.admin.settings.protect_registration_help%22)
+
+> Show Cap widget on the sign-up form.
+
+```diff
++Näita Capi vidinat registreerimisvormil.
+```
+
+#### [`ralkage-cap-captcha.admin.settings.protect_registration_label`](https://weblate.rob006.net/translate/flarum2/ralkage-cap-captcha/et/?q=context%3A%3D%22ralkage-cap-captcha.admin.settings.protect_registration_label%22)
+
+> Require CAPTCHA on registration
+
+```diff
++Nõua liitumisel CAPTCHA kasutamist
+```
+
+#### [`ralkage-cap-captcha.admin.settings.secret_key_help`](https://weblate.rob006.net/translate/flarum2/ralkage-cap-captcha/et/?q=context%3A%3D%22ralkage-cap-captcha.admin.settings.secret_key_help%22)
+
+> Your site key's secret from the Cap dashboard.
+
+```diff
++Sinu saidi salajane võti Cap töölaualt.
+```
+
+#### [`ralkage-cap-captcha.admin.settings.secret_key_label`](https://weblate.rob006.net/translate/flarum2/ralkage-cap-captcha/et/?q=context%3A%3D%22ralkage-cap-captcha.admin.settings.secret_key_label%22)
+
+> Cap Secret Key
+
+```diff
++Cap salajane võti
+```
+
+#### [`ralkage-cap-captcha.api.invalid_captcha`](https://weblate.rob006.net/translate/flarum2/ralkage-cap-captcha/et/?q=context%3A%3D%22ralkage-cap-captcha.api.invalid_captcha%22)
+
+> CAPTCHA verification failed. Please complete the challenge and try again.
+
+```diff
++CAPTCHA kinnitamine ebaõnnestus. Palun lahenda ülesanne ja proovi uuesti.
+```
+
+#### [`ralkage-cap-captcha.forum.captcha_required`](https://weblate.rob006.net/translate/flarum2/ralkage-cap-captcha/et/?q=context%3A%3D%22ralkage-cap-captcha.forum.captcha_required%22)
+
+> Please verify you're human by completing the CAPTCHA challenge.
+
+```diff
++Palun kinnita, et oled inimene, lahendades CAPTCHA ülesande.
 ```
 
 
@@ -9410,6 +9544,38 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 
 
 ### `resofire-digest-mail` (missing)
+
+#### [`resofire-digest-mail.admin.test_send.frequency_label`](https://weblate.rob006.net/translate/flarum2/resofire-digest-mail/et/?q=context%3A%3D%22resofire-digest-mail.admin.test_send.frequency_label%22)
+
+> Frequency
+
+```diff
++Sagedus
+```
+
+#### [`resofire-digest-mail.admin.test_send.sending_button`](https://weblate.rob006.net/translate/flarum2/resofire-digest-mail/et/?q=context%3A%3D%22resofire-digest-mail.admin.test_send.sending_button%22)
+
+> Sending…
+
+```diff
++Saatmine…
+```
+
+#### [`resofire-digest-mail.admin.test_send.theme_dark`](https://weblate.rob006.net/translate/flarum2/resofire-digest-mail/et/?q=context%3A%3D%22resofire-digest-mail.admin.test_send.theme_dark%22)
+
+> Dark
+
+```diff
++Tume
+```
+
+#### [`resofire-digest-mail.admin.test_send.theme_light`](https://weblate.rob006.net/translate/flarum2/resofire-digest-mail/et/?q=context%3A%3D%22resofire-digest-mail.admin.test_send.theme_light%22)
+
+> Light
+
+```diff
++Hele
+```
 
 #### [`resofire-digest-mail.forum.settings.frequency_daily`](https://weblate.rob006.net/translate/flarum2/resofire-digest-mail/et/?q=context%3A%3D%22resofire-digest-mail.forum.settings.frequency_daily%22)
 

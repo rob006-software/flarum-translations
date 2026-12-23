@@ -2,8 +2,8 @@
 
 Translations for German (formal) (`de@formal`) are inherited from German informal variant, but they can be adjusted
 independently after inheritance. This page lists all strings which have the same source string on both
-sides, but do not match between them: **344** are translated differently and **3** are
-translated only in `de@formal`. Altogether they cover **57** components.
+sides, but do not match between them: **341** are translated differently and **3** are
+translated only in `de@formal`. Altogether they cover **56** components.
 
 <!-- {% raw %} -->
 
@@ -15,7 +15,6 @@ translated only in `de@formal`. Altogether they cover **57** components.
 | `acpl-my-tags` | [2](#acpl-my-tags) | 0 |
 | `core` | [98](#core) | 0 |
 | `datitisev-backup` | [18](#datitisev-backup) | 0 |
-| `datlechin-bbcode-hide-content` | [3](#datlechin-bbcode-hide-content) | 0 |
 | `datlechin-link-preview` | [1](#datlechin-link-preview) | 0 |
 | `ernestdefoe-festoon` | [1](#ernestdefoe-festoon) | 0 |
 | `ernestdefoe-ladder` | [3](#ernestdefoe-ladder) | 0 |
@@ -199,10 +198,10 @@ Das Forum befindet sich nicht mehr im Wartungsmodus. Die Erweiterung „Bisect�
 
 ```diff
 -Aktiviere diese Option, wenn dein Forum hauptsächlich auf Chinesisch, Japanisch oder Koreanisch verwendet wird. Die wortbasierte Suche der Datenbank kann keine Teilzeichenfolgen in CJK-Texten finden, daher wird hier auf eine Teilzeichenfolgen-Suche umgeschaltet, die dies ermöglicht. Bei sehr großen Foren ist dieser Vorgang langsamer; in diesem Fall ist die Konfiguration eines CJK-fähigen Volltext-Parsers auf Datenbankebene (wie beispielsweise der ngram-Parser von MySQL/MariaDB) eine schnellere Alternative. Ein einzelnes CJK-Zeichen entspricht oft einem ganzen Wort, daher empfiehlt es sich möglicherweise, die minimale Suchlänge zu verringern.
-+Aktivieren Sie diese Option, wenn Ihr Forum hauptsächlich auf Chinesisch, Japanisch oder Koreanisch verwendet wird. Die wortbasierte Suche der Datenbank kann keine Teilzeichenfolgen in CJK-Texten finden, daher wird hier auf eine Teilzeichenfolgen-Suche umgeschaltet, die dies ermöglicht. Bei sehr großen Foren ist dieser Vorgang langsamer; in diesem Fall ist die Konfiguration eines CJK-fähigen Volltext-Parsers auf Datenbankebene (wie beispielsweise der ngram-Parser von MySQL/MariaDB) eine schnellere Alternative.
++Aktivieren Sie diese Option, wenn Ihr Forum hauptsächlich auf Chinesisch, Japanisch oder Koreanisch verwendet wird. Die wortbasierte Suche der Datenbank kann keine Teilzeichenfolgen in CJK-Texten finden, daher wird hier auf eine Teilzeichenfolgen-Suche umgeschaltet, die dies ermöglicht. Bei sehr großen Foren ist dieser Vorgang langsamer; in diesem Fall ist die Konfiguration eines CJK-fähigen Volltext-Parsers auf Datenbankebene (wie beispielsweise der ngram-Parser von MySQL/MariaDB) eine schnellere Alternative. Ein einzelnes CJK-Zeichen entspricht oft einem ganzen Wort, daher empfiehlt es sich möglicherweise, die minimale Suchlänge zu verringern.
 ```
 
-<del>Aktiviere</del><ins>Aktivieren Sie</ins> diese Option, wenn <del>dein</del><ins>Ihr</ins> Forum hauptsächlich auf Chinesisch, Japanisch oder Koreanisch verwendet wird. Die wortbasierte Suche der Datenbank kann keine Teilzeichenfolgen in CJK-Texten finden, daher wird hier auf eine Teilzeichenfolgen-Suche umgeschaltet, die dies ermöglicht. Bei sehr großen Foren ist dieser Vorgang langsamer; in diesem Fall ist die Konfiguration eines CJK-fähigen Volltext-Parsers auf Datenbankebene (wie beispielsweise der ngram-Parser von MySQL/MariaDB) eine schnellere Alternative.<del> Ein einzelnes CJK-Zeichen entspricht oft einem ganzen Wort, daher empfiehlt es sich möglicherweise, die minimale Suchlänge zu verringern.</del>
+<del>Aktiviere</del><ins>Aktivieren Sie</ins> diese Option, wenn <del>dein</del><ins>Ihr</ins> Forum hauptsächlich auf Chinesisch, Japanisch oder Koreanisch verwendet wird. Die wortbasierte Suche der Datenbank kann keine Teilzeichenfolgen in CJK-Texten finden, daher wird hier auf eine Teilzeichenfolgen-Suche umgeschaltet, die dies ermöglicht. Bei sehr großen Foren ist dieser Vorgang langsamer; in diesem Fall ist die Konfiguration eines CJK-fähigen Volltext-Parsers auf Datenbankebene (wie beispielsweise der ngram-Parser von MySQL/MariaDB) eine schnellere Alternative. Ein einzelnes CJK-Zeichen entspricht oft einem ganzen Wort, daher empfiehlt es sich möglicherweise, die minimale Suchlänge zu verringern.
 
 #### [`core.admin.announcements.load_error`](https://weblate.rob006.net/translate/flarum2/core/de@formal/?q=context%3A%3D%22core.admin.announcements.load_error%22)
 
@@ -254,10 +253,10 @@ Die Ankündigungen konnten nicht geladen werden. Bitte <del>versuche</del><ins>v
 
 ```diff
 -Lade ein Bild hoch, das als Favicon-Symbol des Forums in Browser-Registerkarten und Lesezeichen angezeigt werden soll. Ein quadratisches Bild mit einer Breite von mindestens 48 Pixeln funktioniert am besten; eine .ico-Datei ebenfalls.
-+Laden Sie ein Bild hoch, welches als Favicon für das Forum verwendet wird.
++Laden Sie ein Bild hoch, das als Favicon-Symbol des Forums in Browser-Registerkarten und Lesezeichen angezeigt werden soll. Ein quadratisches Bild mit einer Breite von mindestens 48 Pixeln bleibt scharf; eine .ico-Datei funktioniert ebenfalls.
 ```
 
-<del>Lade</del><ins>Laden Sie</ins> ein Bild hoch, <del>das</del><ins>welches</ins> als<del> Favicon-Symbol des Forums in Browser-Registerkarten und Lesezeichen angezeigt werden soll. Ein quadratisches Bild mit einer Breite von mindestens 48 Pixeln</del> <del>funktioniert</del><ins>Favicon</ins> <del>am</del><ins>für</ins> <del>besten;</del><ins>das</ins> <del>eine</del><ins>Forum</ins> <del>.ico-Datei</del><ins>verwendet</ins> <del>ebenfalls.</del><ins>wird.</ins>
+<del>Lade</del><ins>Laden Sie</ins> ein Bild hoch, das als Favicon-Symbol des Forums in Browser-Registerkarten und Lesezeichen angezeigt werden soll. Ein quadratisches Bild mit einer Breite von mindestens 48 Pixeln<del> funktioniert</del> <del>am</del><ins>bleibt</ins> <del>besten;</del><ins>scharf;</ins> eine .ico-Datei<ins> funktioniert</ins> ebenfalls.
 
 #### [`core.admin.appearance.logo_text`](https://weblate.rob006.net/translate/flarum2/core/de@formal/?q=context%3A%3D%22core.admin.appearance.logo_text%22)
 
@@ -1452,42 +1451,6 @@ Um diesen Treiber verwenden zu können, <del>musst</del><ins>müssen</ins> <del>
 ```
 
 Wenn sich die Binärdateien <del>deiner</del><ins>Ihrer</ins> Datenbank (z. B. mysqldump, pg\_dump) nicht im PATH <del>deines</del><ins>Ihres</ins> Systems befinden, <del>kannst</del><ins>können</ins> <del>du</del><ins>Sie</ins> hier das Verzeichnis angeben, in dem sie sich befinden. <del>Achte</del><ins>Achten Sie</ins> darauf, den abschließenden Schrägstrich anzugeben (z. B. &lt;code&gt;/usr/local/mysql/bin/&lt;/code&gt;).<br />
-
-
-### `datlechin-bbcode-hide-content`
-
-#### [`datlechin-bbcode-hide-content.forum.must_be_logged_in`](https://weblate.rob006.net/translate/flarum2/datlechin-bbcode-hide-content/de@formal/?q=context%3A%3D%22datlechin-bbcode-hide-content.forum.must_be_logged_in%22)
-
-> You must be logged in to view this content
-
-```diff
--Du musst angemeldet sein, um diesen Inhalt ansehen zu können.
-+Sie müssen angemeldet sein, um diesen Inhalt ansehen zu können.
-```
-
-<del>Du</del><ins>Sie</ins> <del>musst</del><ins>müssen</ins> angemeldet sein, um diesen Inhalt ansehen zu können.
-
-#### [`datlechin-bbcode-hide-content.forum.must_liked`](https://weblate.rob006.net/translate/flarum2/datlechin-bbcode-hide-content/de@formal/?q=context%3A%3D%22datlechin-bbcode-hide-content.forum.must_liked%22)
-
-> You must like this content to view it
-
-```diff
--Du musst diesen Inhalt liken, um ihn ansehen zu können.
-+Sie müssen diesen Inhalt liken, um ihn ansehen zu können.
-```
-
-<del>Du</del><ins>Sie</ins> <del>musst</del><ins>müssen</ins> diesen Inhalt liken, um ihn ansehen zu können.
-
-#### [`datlechin-bbcode-hide-content.forum.must_replied`](https://weblate.rob006.net/translate/flarum2/datlechin-bbcode-hide-content/de@formal/?q=context%3A%3D%22datlechin-bbcode-hide-content.forum.must_replied%22)
-
-> You must reply to this content to view it
-
-```diff
--Du musst auf diesen Inhalt antworten, um ihn ansehen zu können.
-+Sie müssen auf diesen Inhalt antworten, um ihn ansehen zu können.
-```
-
-<del>Du</del><ins>Sie</ins> <del>musst</del><ins>müssen</ins> auf diesen Inhalt antworten, um ihn ansehen zu können.
 
 
 ### `datlechin-link-preview`
@@ -2916,9 +2879,9 @@ Darstellung der <del>„Du</del><ins>„Sie</ins> <del>folgst“-Seite</del><ins
 
 #### [`fof-horizon.admin.settings.trim_help`](https://weblate.rob006.net/translate/flarum2/fof-horizon/de@formal/?q=context%3A%3D%22fof-horizon.admin.settings.trim_help%22)
 
-> Here you can configure for how long (in minutes) you desire Horizon to
-> persist the recent and failed jobs. Typically, recent jobs are kept
-> for one hour while all failed jobs are stored for an entire week.
+> How long, in minutes, jobs stay listed in the Horizon dashboard. New jobs
+> follow a change straight away; restart Horizon to apply it to its clean-up
+> of older ones as well.
 >
 
 ```diff
@@ -3429,44 +3392,44 @@ Es ist an der Zeit, <del>deine</del><ins>Ihre</ins> SEO-Einstellungen noch einma
 > Checks whether your forum uses a secure connection (HTTPS)
 
 ```diff
--Prüft, ob deine Website über eine sichere Verbindung (SSL/TLS) verfügt
+-Prüft, ob dein Forum eine sichere Verbindung (HTTPS) verwendet
 +Prüft, ob Ihre Website über eine sichere Verbindung (SSL/TLS) verfügt
 ```
 
-Prüft, ob <del>deine</del><ins>Ihre</ins> Website über eine sichere Verbindung (SSL/TLS) verfügt
+Prüft, ob <del>dein</del><ins>Ihre</ins> <del>Forum</del><ins>Website über</ins> eine sichere Verbindung <del>(HTTPS)</del><ins>(SSL/TLS)</ins> <del>verwendet</del><ins>verfügt</ins>
 
 #### [`fof-seo.admin.pages.health.checks.ssl.reason`](https://weblate.rob006.net/translate/flarum2/fof-seo/de@formal/?q=context%3A%3D%22fof-seo.admin.pages.health.checks.ssl.reason%22)
 
 > Your forum's address doesn't start with https://. Search engines rank sites without a secure connection lower, and browsers mark them as not secure. Most hosts can add a free certificate, for example from &lt;a&gt;Let's Encrypt&lt;/a&gt;, in their control panel. Then change the &lt;code&gt;url&lt;/code&gt; in your forum's config.php to start with https://.
 
 ```diff
--Dein Forum erzwingt keine SSL/TLS-Verbindung (eine sichere Verbindung zu deiner Website). Die meisten Suchmaschinen indexieren deine Website nicht oder stufen ihr Ranking herab, wenn keine sichere Verbindung verfügbar ist.
-+Ihr Forum erzwingt keine SSL/TLS-Verbindung (eine sichere Verbindung zu Ihrer Website). Die meisten Suchmaschinen indexieren Ihre Website nicht oder stufen ihr Ranking herab, wenn keine sichere Verbindung verfügbar ist.
+-Die Adresse deines Forums beginnt nicht mit https://. Suchmaschinen stufen Websites ohne sichere Verbindung niedriger ein, und Browser kennzeichnen sie als unsicher. Die meisten Hosting-Anbieter können in ihrem Control Panel ein kostenloses Zertifikat hinzufügen, beispielsweise von <a>Let's Encrypt</a>. Ändere anschließend die <code>URL</code> in der Datei config.php deines Forums so, dass sie mit https:// beginnt.
++Die Adresse Ihres Forums beginnt nicht mit https://. Suchmaschinen stufen Websites ohne sichere Verbindung niedriger ein, und Browser kennzeichnen sie als unsicher. Die meisten Hosting-Anbieter können in ihrem Control Panel ein kostenloses Zertifikat hinzufügen, beispielsweise von <a>Let's Encrypt</a>. Ändern Sie anschließend die <code>URL</code> in der Datei config.php Ihres Forums so, dass sie mit https:// beginnt.
 ```
 
-<del>Dein</del><ins>Ihr</ins> Forum erzwingt keine SSL/TLS-Verbindung (eine sichere Verbindung zu <del>deiner</del><ins>Ihrer</ins> Website). Die meisten Suchmaschinen indexieren <del>deine</del><ins>Ihre</ins> Website nicht oder stufen ihr Ranking herab, wenn keine sichere Verbindung verfügbar ist.
+Die Adresse <del>deines</del><ins>Ihres</ins> Forums beginnt nicht mit https://. Suchmaschinen stufen Websites ohne sichere Verbindung niedriger ein, und Browser kennzeichnen sie als unsicher. Die meisten Hosting-Anbieter können in ihrem Control Panel ein kostenloses Zertifikat hinzufügen, beispielsweise von &lt;a&gt;Let's Encrypt&lt;/a&gt;. <del>Ändere</del><ins>Ändern Sie</ins> anschließend die &lt;code&gt;URL&lt;/code&gt; in der Datei config.php <del>deines</del><ins>Ihres</ins> Forums so, dass sie mit https:// beginnt.
 
 #### [`fof-seo.admin.pages.search_engines.heading`](https://weblate.rob006.net/translate/flarum2/fof-seo/de@formal/?q=context%3A%3D%22fof-seo.admin.pages.search_engines.heading%22)
 
 > Submit your forum to search engines
 
 ```diff
--Deine Website bei Suchmaschinen einreichen
+-Dein Forum bei Suchmaschinen einreichen
 +Ihre Website bei Suchmaschinen einreichen
 ```
 
-<del>Deine</del><ins>Ihre</ins> Website bei Suchmaschinen einreichen
+<del>Dein</del><ins>Ihre</ins> <del>Forum</del><ins>Website</ins> bei Suchmaschinen einreichen
 
 #### [`fof-seo.admin.pages.search_engines.intro`](https://weblate.rob006.net/translate/flarum2/fof-seo/de@formal/?q=context%3A%3D%22fof-seo.admin.pages.search_engines.intro%22)
 
 > Search engines find most sites on their own, but submitting your forum and its sitemap gets it crawled sooner, and shows you how it's doing in their results.
 
 ```diff
--Es empfiehlt sich, Suchmaschinen darüber zu informieren, dass deine Website existiert. Auf dieser Seite erfährst du, wie du dies erfolgreich umsetzen kannst.
+-Suchmaschinen finden die meisten Websites von selbst, aber wenn du dein Forum und dessen Sitemap anmeldest, wird es schneller indexiert, und du kannst sehen, wie es in den Suchergebnissen abschneidet.
 +Es empfiehlt sich, Suchmaschinen darüber zu informieren, dass Ihre Website existiert. Auf dieser Seite erfahren Sie, wie Sie dies erfolgreich umsetzen können.
 ```
 
-Es empfiehlt sich, Suchmaschinen darüber zu informieren, dass <del>deine</del><ins>Ihre</ins> Website existiert. Auf dieser Seite <del>erfährst</del><ins>erfahren</ins> <del>du,</del><ins>Sie,</ins> wie <del>du</del><ins>Sie</ins> dies erfolgreich umsetzen <del>kannst.</del><ins>können.</ins>
+<del>Suchmaschinen finden die meisten Websites von selbst, aber wenn</del><ins>Es</ins> <del>du</del><ins>empfiehlt</ins> <del>dein</del><ins>sich,</ins> <del>Forum</del><ins>Suchmaschinen</ins> <del>und</del><ins>darüber</ins> <del>dessen</del><ins>zu</ins> <del>Sitemap</del><ins>informieren,</ins> <del>anmeldest,</del><ins>dass</ins> <del>wird</del><ins>Ihre</ins> <del>es</del><ins>Website</ins> <del>schneller</del><ins>existiert.</ins> <del>indexiert,</del><ins>Auf</ins> <del>und</del><ins>dieser</ins> <del>du</del><ins>Seite</ins> <del>kannst</del><ins>erfahren</ins> <del>sehen,</del><ins>Sie,</ins> wie <del>es</del><ins>Sie</ins> <del>in</del><ins>dies</ins> <del>den</del><ins>erfolgreich</ins> <del>Suchergebnissen</del><ins>umsetzen</ins> <del>abschneidet.</del><ins>können.</ins>
 
 
 ### `fof-signature`

@@ -2,8 +2,8 @@
 
 Translations for Spanish (`es`) are inherited from Flarum 1.x, but they can be adjusted
 independently after inheritance. This page lists all strings which have the same source string on both
-sides, but do not match between them: **3** are translated differently and **8** are
-translated only in `es`. Altogether they cover **2** components.
+sides, but do not match between them: **10** are translated differently and **8** are
+translated only in `es`. Altogether they cover **3** components.
 
 <!-- {% raw %} -->
 
@@ -12,6 +12,7 @@ translated only in `es`. Altogether they cover **2** components.
 
 | Component | Different translations | Missing translations |
 | --- | --- | --- |
+| `flectar-turnstile` | [7](#flectar-turnstile) | 0 |
 | `fof-amazon-affiliation` | 0 | [8](#fof-amazon-affiliation-missing) |
 | `fof-polls` | [3](#fof-polls) | 0 |
 
@@ -19,6 +20,86 @@ translated only in `es`. Altogether they cover **2** components.
 ## Different translations
 
 Each entry contains the English source string, followed by a diff between the translation from Flarum 1.x (`-` line) and the translation from `es` (`+` line). Changed words are additionally marked as <del>removed</del> and <ins>added</ins> below the diff.
+
+
+### `flectar-turnstile`
+
+#### [`flectar-turnstile.admin.settings.help_text`](https://weblate.rob006.net/translate/flarum2/flectar-turnstile/es/?q=context%3A%3D%22flectar-turnstile.admin.settings.help_text%22)
+
+> Generate Turnstile keys on your Cloudflare account &lt;a&gt;here&lt;/a&gt;.
+
+```diff
+-Genere las claves de Turnstile en su cuenta de Cloudflare <a>aquí</a>.
++Genera las claves de Turnstile en tu cuenta de Cloudflare <a>aquí</a>.
+```
+
+<del>Genere</del><ins>Genera</ins> las claves de Turnstile en <del>su</del><ins>tu</ins> cuenta de Cloudflare &lt;a&gt;aquí&lt;/a&gt;.
+
+#### [`flectar-turnstile.forum.error`](https://weblate.rob006.net/translate/flarum2/flectar-turnstile/es/?q=context%3A%3D%22flectar-turnstile.forum.error%22)
+
+> An error occurred while verifying you are human. Please try again.
+
+```diff
+-Ocurrió un error al verificar si es un usuario humano. Por favor, inténtelo de nuevo.
++Ocurrió un error al verificar si eres humano. Por favor, inténtalo de nuevo.
+```
+
+Ocurrió un error al verificar si <del>es un usuario</del><ins>eres</ins> humano. Por favor, <del>inténtelo</del><ins>inténtalo</ins> de nuevo.
+
+#### [`flectar-turnstile.forum.not_loaded_error`](https://weblate.rob006.net/translate/flarum2/flectar-turnstile/es/?q=context%3A%3D%22flectar-turnstile.forum.not_loaded_error%22)
+
+> Failed to load Cloudflare Turnstile. Please refresh the page, and check your adblocker.
+
+```diff
+-Error al cargar Cloudflare Turnstile. Por favor, recargue la página y verifique su bloqueador de anuncios.
++Error al cargar Cloudflare Turnstile. Por favor, recarga la página y revisa tu bloqueador de anuncios.
+```
+
+Error al cargar Cloudflare Turnstile. Por favor, <del>recargue</del><ins>recarga</ins> la página y <del>verifique</del><ins>revisa</ins> <del>su</del><ins>tu</ins> bloqueador de anuncios.
+
+#### [`flectar-turnstile.forum.validation_error`](https://weblate.rob006.net/translate/flarum2/flectar-turnstile/es/?q=context%3A%3D%22flectar-turnstile.forum.validation_error%22)
+
+> Please complete the Turnstile challenge.
+
+```diff
+-Por favor, complete el desafío de Turnstile.
++Por favor, completa el desafío de Turnstile.
+```
+
+Por favor, <del>complete</del><ins>completa</ins> el desafío de Turnstile.
+
+#### [`validation.custom.turnstile.required`](https://weblate.rob006.net/translate/flarum2/flectar-turnstile/es/?q=context%3A%3D%22validation.custom.turnstile.required%22)
+
+> Please complete the Turnstile challenge.
+
+```diff
+-Por favor, complete el desafío de Turnstile.
++Por favor, completa el desafío de Turnstile.
+```
+
+Por favor, <del>complete</del><ins>completa</ins> el desafío de Turnstile.
+
+#### [`validation.custom.turnstileToken.required`](https://weblate.rob006.net/translate/flarum2/flectar-turnstile/es/?q=context%3A%3D%22validation.custom.turnstileToken.required%22)
+
+> Please complete the Turnstile challenge.
+
+```diff
+-Por favor, complete el desafío de Turnstile.
++Por favor, completa el desafío de Turnstile.
+```
+
+Por favor, <del>complete</del><ins>completa</ins> el desafío de Turnstile.
+
+#### [`validation.turnstile`](https://weblate.rob006.net/translate/flarum2/flectar-turnstile/es/?q=context%3A%3D%22validation.turnstile%22)
+
+> We couldn't verify if you're a robot or not. Please refresh the page and try again.
+
+```diff
+-No pudimos verificar si es un bot o no. Por favor, recargue la página e inténtelo de nuevo.
++No pudimos verificar si eres un bot o no. Por favor, recarga la página e inténtalo de nuevo.
+```
+
+No pudimos verificar si <del>es</del><ins>eres</ins> un bot o no. Por favor, <del>recargue</del><ins>recarga</ins> la página e <del>inténtelo</del><ins>inténtalo</ins> de nuevo.
 
 
 ### `fof-polls`
