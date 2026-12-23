@@ -2,17 +2,17 @@
     "datlechin-who-replied": {
         "admin": {
             "settings": {
-                "limit_help": "",
-                "limit_label": ""
+                "limit_help": "Beiträge mit mindestens dieser Anzahl an Antworten zeigen die Schaltfläche „Antwortende anzeigen“ an.",
+                "limit_label": "Minimalanzahl Antworten"
             }
         },
         "forum": {
             "post": {
-                "who_replied_button": ""
+                "who_replied_button": "Antwortende anzeigen"
             },
             "who_replied": {
-                "load_more_button": "",
-                "title": ""
+                "load_more_button": "=> core.ref.load_more",
+                "title": "Antwortende Benutzer"
             }
         }
     }

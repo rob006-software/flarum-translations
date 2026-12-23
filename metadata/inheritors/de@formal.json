@@ -2635,8 +2635,8 @@
         "datlechin-bbcode-hide-content": {
             "admin": {
                 "permissions": {
-                    "bypass_like_label": "77f3693ba775db88a452791709063dc4 77f3693ba775db88a452791709063dc4",
-                    "bypass_reply_label": "0b66462de6f5eca1ae1d74210ed2c1fe 0b66462de6f5eca1ae1d74210ed2c1fe"
+                    "bypass_like_label": "4058b37a98d5c553ce2f1680014b5649 4058b37a98d5c553ce2f1680014b5649",
+                    "bypass_reply_label": "4347d346f43162998f62038d7831e06d 4347d346f43162998f62038d7831e06d"
                 }
             },
             "forum": {
@@ -3886,6 +3886,22 @@
                 "scroll_to_top_help": "637d4d6af47d7f1450108dde8b533462 637d4d6af47d7f1450108dde8b533462",
                 "scroll_to_top_label": "7f8d2f204c3ace77825682dd3a94e12c 7f8d2f204c3ace77825682dd3a94e12c"
             }
+        },
+        "datlechin-scroll-buttons": {
+            "admin": {
+                "settings": {
+                    "scroll_to_bottom_help": "4ba8e79ed9c92f8c39d0b3e0ab03e586 4ba8e79ed9c92f8c39d0b3e0ab03e586",
+                    "scroll_to_bottom_label": "3f39e453148bb001e08c3ae9c57bc27c 3f39e453148bb001e08c3ae9c57bc27c",
+                    "scroll_to_top_help": "bd5cc2f154f4d725f49aec383a786a89 bd5cc2f154f4d725f49aec383a786a89",
+                    "scroll_to_top_label": "64b25e468990475d3a3bb80d209a4f9c 64b25e468990475d3a3bb80d209a4f9c"
+                }
+            },
+            "forum": {
+                "scroll_buttons": {
+                    "scroll_to_bottom_button": "15de4f83416b6041ec3bc33698f826e6 15de4f83416b6041ec3bc33698f826e6",
+                    "scroll_to_top_button": "14f87bae6cc674a45fb7fabff240a65e 14f87bae6cc674a45fb7fabff240a65e"
+                }
+            }
         }
     },
     "datlechin-signup-button.json": {
@@ -4170,13 +4186,16 @@
         "datlechin-title-length": {
             "admin": {
                 "settings": {
-                    "limit_help": "69c097d5bd3ac86dae74ed6207ddd047 69c097d5bd3ac86dae74ed6207ddd047",
+                    "limit_help": "43262dedcbf364b896c776efada5f9d8 43262dedcbf364b896c776efada5f9d8",
                     "limit_label": "a3fa0c5252cde6ccd304f3369e883df9 a3fa0c5252cde6ccd304f3369e883df9",
-                    "max_help": "33cfd27a256e0e685dc8df428fb3f5f5 33cfd27a256e0e685dc8df428fb3f5f5",
+                    "max_help": "b319ce9155bdc6b0e01db6f79839c1d0 b319ce9155bdc6b0e01db6f79839c1d0",
                     "max_label": "6c715b0c4c3c9fbda8adea8f6bd8eca3 6c715b0c4c3c9fbda8adea8f6bd8eca3",
-                    "min_help": "bc0e8d1b018280f305f88c8d030e9506 bc0e8d1b018280f305f88c8d030e9506",
+                    "min_help": "b49fa7547775d2986fe07be86c214f70 b49fa7547775d2986fe07be86c214f70",
                     "min_label": "4d01007525d15855fbad56a2b6a2a96b 4d01007525d15855fbad56a2b6a2a96b"
                 }
+            },
+            "forum": {
+                "title_length_message": "2e1f0795faf6f84fb0c60cce77b958f4 2e1f0795faf6f84fb0c60cce77b958f4"
             }
         }
     },
@@ -4185,6 +4204,25 @@
             "forum": {
                 "user": {
                     "id_text": "ab6d2413836b7ca85bed9ebde4e9d5fe ab6d2413836b7ca85bed9ebde4e9d5fe"
+                }
+            }
+        }
+    },
+    "datlechin-who-replied.json": {
+        "datlechin-who-replied": {
+            "admin": {
+                "settings": {
+                    "limit_help": "743ac84a2ed643345b6b8922716b76b0 743ac84a2ed643345b6b8922716b76b0",
+                    "limit_label": "962e022288c8e4a39073268285820e81 962e022288c8e4a39073268285820e81"
+                }
+            },
+            "forum": {
+                "post": {
+                    "who_replied_button": "8943d141bb081256e7de6666dc66a493 8943d141bb081256e7de6666dc66a493"
+                },
+                "who_replied": {
+                    "load_more_button": "aace03f843f7ad259fe0d79dc2e07f43 aace03f843f7ad259fe0d79dc2e07f43",
+                    "title": "3cbcfe8e875a32c91479a205894bb816 3cbcfe8e875a32c91479a205894bb816"
                 }
             }
         }
