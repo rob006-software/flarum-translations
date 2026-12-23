@@ -68,7 +68,7 @@
                     "profiles_label": "Désindexer les pages de profil",
                     "profiles_help": "Lorsque cette option est activée, les pages de profil utilisateur génèrent une balise méta « noindex » afin qu'elles n'apparaissent pas dans les résultats de recherche. Les autres directives robots sont préservées, y compris tout paramètre « nofollow ». Avec FoF Sitemap activé, les profils sont également exclus du plan du site, et son fichier robots.txt cesse de les bloquer, ce qui permet aux moteurs de recherche de prendre en compte la balise « noindex ».",
                     "tags_label": "Étiquettes non indexées",
-                    "tags_help": "Les discussions dans les étiquettes sélectionnées (ainsi que les pages de ces étiquettes) seront exclues des résultats de recherche grâce à la balise meta « noindex ». Les liens continuent toutefois d'être suivis. La sélection d'une étiquette parente couvre également ses étiquettes enfants.",
+                    "tags_help": "Les discussions dans les étiquettes sélectionnées (ainsi que les pages de ces étiquettes) seront exclues des résultats de recherche grâce à la balise meta « noindex ». Les autres directives robots sont préservées, y compris tout paramètre « nofollow ». La sélection d'une étiquette parente s'applique également à ses étiquettes enfants. Lorsque FoF Sitemap est activé, celles-ci sont également exclues du plan du site, et si le fichier « robots.txt » bloque les pages des étiquettes, celles qui sont marquées « noindex » sont à nouveau autorisées afin que les moteurs de recherche puissent lire la balise « noindex ».",
                     "tags_button": "Sélectionnez les étiquettes",
                     "tags_none_selected": "Aucune étiquette n'est exclue de l'indexation."
                 },
@@ -112,14 +112,14 @@
             "pages": {
                 "search_engines": {
                     "heading": "Soumettez votre forum aux moteurs de recherche",
-                    "intro": "Il est recommandé de signaler l'existence de votre site aux moteurs de recherche. Cette page vous guidera pour y parvenir avec succès.",
+                    "intro": "Les moteurs de recherche trouvent la plupart des sites par eux-mêmes, mais en soumettant votre forum et son plan du site, celui-ci sera indexé plus rapidement et vous pourrez voir comment il se positionne dans leurs résultats.",
                     "sitemap_url": "Votre plan du site se trouve à l'adresse {url}. Soumettez cette adresse dans chacun de ces services :",
                     "sitemap_missing": "Vous n'avez pas encore de plan du site. Installez d'abord FoF Sitemap, comme l'explique le <a>bilan de santé</a>, puis soumettez votre forum ici.",
                     "sitemap_disabled": "Vous n'avez pas encore de plan du site. Installez d'abord FoF Sitemap, comme l'explique le <a>bilan de santé</a>, puis soumettez votre forum ici.",
                     "google": "Dans {link}, ajoutez votre forum en tant que propriété et vérifiez que vous en êtes le propriétaire, puis soumettez votre plan du site sur la page <b>Plans du site</b>.",
                     "bing": "Dans {link}, ajoutez votre forum (vous pouvez l'importer depuis Google Search Console), puis soumettez votre plan du site. Yahoo affiche les résultats de Bing, cela couvre donc également Yahoo.",
                     "yandex": "Dans {link}, ajoutez votre forum et validez-le, puis soumettez votre plan de site.",
-                    "confirm_button": "J'ai lu",
+                    "confirm_button": "J'ai soumis mon forum",
                     "sitemap_tip": "Il est recommandé de disposer d'un plan du site avant de suivre ce guide. Si vous n'avez pas encore un plan du site, <a>cliquez ici pour en savoir plus à ce sujet</a>.",
                     "google_heading": "Ajoutez votre site web aux résultats de recherche Google",
                     "google_visit": "Si vous souhaitez ajouter votre site web aux résultats de recherche Google, rendez-vous sur {link}. Vous devrez ajouter votre site web et confirmer que vous êtes bien le propriétaire du nom de domaine associé.",
@@ -153,17 +153,17 @@
                             "button": "Mettre à jour la description"
                         },
                         "ssl": {
-                            "label": "Vérifie si votre site dispose d'une connexion sécurisée (SSL/TLS)",
-                            "reason": "Votre forum n'impose pas de connexion SSL/TLS (une connexion sécurisée à votre site web). La plupart des moteurs de recherche n'indexeront pas votre site web ou lui attribueront un classement moins favorable si aucune connexion sécurisée n'est disponible.",
+                            "label": "Vérifie si votre forum utilise une connexion sécurisée (HTTPS)",
+                            "reason": "L'adresse de votre forum ne commence pas par https://. Les moteurs de recherche classent moins bien les sites sans connexion sécurisée, et les navigateurs les signalent comme non sécurisés. La plupart des hébergeurs permettent d'ajouter un certificat gratuit, par exemple via <a>Let's Encrypt</a>, depuis leur panneau de contrôle. Modifiez ensuite le <code>lien</code> dans le fichier config.php de votre forum pour qu'il commence par https://.",
                             "button": "Comment configurer SSL"
                         },
                         "social_media": {
                             "label": "Configurer une image pour les réseaux sociaux",
-                            "reason": "Vous n'avez pas défini d'image pour votre forum destinée aux réseaux sociaux. Il est recommandé d'en définir une. Votre favicon sera désormais utilisé comme aperçu sur les réseaux sociaux.",
+                            "reason": "Vous n'avez pas défini d'image pour votre forum destinée aux réseaux sociaux. Il est recommandé d'en définir une. Sans cela, les aperçus sur les réseaux sociaux utilisent l'icône d'application du forum si celle-ci a été transférée, et aucune image dans le cas contraire.",
                             "button": "Mettre à jour l'image"
                         },
                         "sitemap": {
-                            "label": "Vérifie si votre forum dispose d'un plan du site",
+                            "label": "Vérifie si votre forum dispose d'un plan du site et d'un fichier « robots.txt »",
                             "reason_missing": "FoF SEO ne les génère pas automatiquement. Installez <a>FoF Sitemap</a> avec <code>composer require fof/sitemap</code>, puis activez-le dans « Extensions ».",
                             "reason_disabled": "FoF Sitemap est installé mais n'est pas activé. Activez-le pour fournir aux moteurs de recherche un plan du site et un fichier robots.txt.",
                             "button_enable": "Ouvrir FoF Sitemap",
