@@ -2,16 +2,16 @@
     "datlechin-title-length": {
         "admin": {
             "settings": {
-                "limit_label": "Activer la longueur limite du titre",
-                "limit_help": "Activer pour utiliser la limite de longueur de titre personnalisée. Si elle est désactivée, la limite de longueur de titre par défaut de Flarum sera utilisée.",
+                "limit_label": "Utiliser des longueurs de titre personnalisées",
+                "limit_help": "Si cette option est désactivée, la valeur par défaut de Flarum (entre 3 et 80 caractères) est utilisée.",
                 "min_label": "Longueur minimale",
-                "min_help": "La longueur minimale du titre, la valeur minimale est 1.",
+                "min_help": "De 1 à 1000 caractères.",
                 "max_label": "Longueur maximale",
-                "max_help": "La longueur maximale du titre, la valeur maximale est de 1000."
+                "max_help": "De 1 à 1 000 caractères, et pas moins que la longueur minimale."
             }
         },
         "forum": {
-            "title_length_message": ""
+            "title_length_message": "Le titre doit comporter entre {min} et {max} caractères."
         }
     }
 }
