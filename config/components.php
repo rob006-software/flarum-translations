@@ -1170,7 +1170,7 @@ return [
 		'tag' => 'https://raw.githubusercontent.com/huseyinfiliz/stickiest/2.2.0/locale/en.yml',
 	],
 	'huseyinfiliz-sticky-title' => [
-		'tag' => 'https://raw.githubusercontent.com/huseyinfiliz/sticky-title/2.0.1/locale/en.yml',
+		'tag' => 'https://raw.githubusercontent.com/huseyinfiliz/sticky-title/2.1.0/locale/en.yml',
 	],
 	'huseyinfiliz-theme-transitions' => [
 		'tag' => 'https://raw.githubusercontent.com/huseyinfiliz/theme-transitions/1.0/locale/en.yml',
