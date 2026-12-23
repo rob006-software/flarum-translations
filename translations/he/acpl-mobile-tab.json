@@ -1,72 +1,72 @@
 {
     "acpl-mobile-tab": {
         "admin": {
-            "available_items": "",
-            "available_items_help": "",
-            "create_new_item_button": "",
-            "retry_loading": "",
+            "available_items": "פריטים זמינים",
+            "available_items_help": "גררו פריטים מרשימה זו לכל אפשרות כדי להוסיף אותם לסרגל הנייד.",
+            "create_new_item_button": "יצירת פריט",
+            "retry_loading": "נסו שוב לטעון את האפשרויות והפריטים",
             "edit_item": {
-                "modal_title": "",
-                "help": "",
-                "label": "",
-                "label_placeholder": "",
-                "path": "",
-                "url": "",
+                "modal_title": "עריכת פריט",
+                "help": "צריכים יותר מקישור? ראו את <a>תיעוד המפתחים</a> עבור פריטים והתנהגות מותאמים אישית.",
+                "label": "תווית",
+                "label_placeholder": "הפריט המותאם שלי",
+                "path": "נתיב",
+                "url": "כתובת URL",
                 "url_help": {
-                    "internal": "",
-                    "external": ""
+                    "internal": "החלק בכתובת שאחרי {baseUrl}, המתחיל בלוכסן.",
+                    "external": "הכתובת המלאה, כולל <code>https://</code>."
                 },
-                "icon": "",
+                "icon": "סמל",
                 "type": {
-                    "heading": "",
+                    "heading": "מה קישור זה עושה",
                     "internal": {
-                        "label": "",
-                        "help": ""
+                        "label": "מוביל לעמוד בפורום זה",
+                        "help": "נפתח ללא טעינה מחדש של העמוד."
                     },
                     "external": {
-                        "label": "",
-                        "help": ""
+                        "label": "מוביל לאתר אחר",
+                        "help": "פותח כתובת מחוץ לפורום זה."
                     }
                 },
-                "open_new_tab_checkbox": "",
-                "submit_button": "",
-                "delete_button": "",
-                "delete_item_confirmation": ""
+                "open_new_tab_checkbox": "פתיחת הקישור בלשונית חדשה",
+                "submit_button": "שמירה",
+                "delete_button": "מחיקה",
+                "delete_item_confirmation": "האם אתם בטוחים שברצונכם למחוק פריט זה?"
             },
             "variants": {
-                "heading": "",
-                "empty_help": "",
-                "help": "",
-                "number": "",
-                "enabled": "",
-                "visible_to": "",
-                "reorder": "",
-                "delete": "",
-                "delete_confirmation": "",
-                "create": ""
+                "heading": "אפשרויות סרגל הנייד",
+                "empty_help": "גררו פריטים לכאן כדי להוסיף אותם לאפשרות זו.",
+                "help": "האפשרויות נבדקות מלמעלה למטה. משתמשים יראו את האפשרות הפעילה הראשונה שיש להם הרשאה לצפות בה. מקמו תפקידים ספציפיים יותר ראשונים, לדוגמה: #1 מנהלים, #2 מגשרים, #3 חברים, #4 כולם. השאירו אפשרות ריקה כדי להסתיר את הסרגל לחלוטין עבור הקבוצות שנבחרו.",
+                "number": "#{number}",
+                "enabled": "פעיל",
+                "visible_to": "גלוי עבור",
+                "reorder": "שינוי סדר האפשרות",
+                "delete": "מחיקת אפשרות",
+                "delete_confirmation": "האם אתם בטוחים שברצונכם למחוק אפשרות זו? לא ניתן לבטל פעולה זו.",
+                "create": "יצירת אפשרות"
             },
             "scroll_settings": {
-                "heading": "",
-                "toggle_label": "",
-                "threshold_label": "",
-                "threshold_help": ""
+                "heading": "התנהגות גלילה",
+                "toggle_label": "החלפת מצב נראות בגלילה",
+                "threshold_label": "סף גלילה (פיקסלים)",
+                "threshold_help": "מרחק הגלילה מהמיקום הנוכחי להחלפת מצב הנראות."
             }
         },
         "lib": {
             "item": {
-                "home": "",
-                "all_discussions": "",
-                "new_discussion": "",
-                "notifications": "",
-                "session": "",
-                "search": "",
-                "log_in": "",
-                "profile": "",
-                "tags": "",
-                "messages": "",
-                "flags": "",
-                "fof-byobu": "",
-                "ramon-chat": ""
+                "home": "דף הבית",
+                "all_discussions": "דיונים",
+                "new_discussion": "דיון חדש",
+                "notifications": "התראות",
+                "session": "סשן",
+                "search": "חיפוש",
+                "log_in": "התחברות",
+                "profile": "פרופיל",
+                "tags": "תגיות",
+                "messages": "הודעות",
+                "flags": "דיווחים",
+                "fof-byobu": "פרטי",
+                "ramon-chat": "צאט"
             }
         }
     }
