@@ -331,12 +331,12 @@
                     }
                 },
                 "include_replies": {
-                    "label": "",
-                    "help": "",
+                    "label": "Inclure les réponses",
+                    "help": "Décrire les réponses dans les données structurées de cette discussion pour les moteurs de recherche. Une réponse acceptée est décrite dans tous les cas.",
                     "options": {
-                        "default": "",
-                        "include": "",
-                        "exclude": ""
+                        "default": "Utiliser les paramètres par défaut du forum",
+                        "include": "Inclure",
+                        "exclude": "Exclure"
                     }
                 },
                 "reading_time": {
