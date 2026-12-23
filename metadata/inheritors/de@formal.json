@@ -2760,7 +2760,8 @@
         "datlechin-copy-links": {
             "forum": {
                 "copy_link_button": "bf4a61d4e2554009b299f3f3c5606a1d bf4a61d4e2554009b299f3f3c5606a1d",
-                "link_copied_message": "fbde3ec548616250383d6d033aeee0ea fbde3ec548616250383d6d033aeee0ea"
+                "link_copied_message": "fbde3ec548616250383d6d033aeee0ea fbde3ec548616250383d6d033aeee0ea",
+                "link_copy_failed_message": "c5f46d3f25a79f30092ba6ab72e2dc34 c5f46d3f25a79f30092ba6ab72e2dc34"
             }
         }
     },
@@ -3371,13 +3372,13 @@
         "datlechin-more-discussions": {
             "admin": {
                 "settings": {
-                    "block_name_help": "dbac43404e758048afd17d5d757d8030 dbac43404e758048afd17d5d757d8030",
+                    "block_name_help": "64be91dbe928cc6c1abf61c5a0e56a35 64be91dbe928cc6c1abf61c5a0e56a35",
                     "block_name_label": "22f9de3383b9419e4f8cb14baf39ddba 22f9de3383b9419e4f8cb14baf39ddba",
                     "discussion_limit_help": "c7b33ec10dcfbf8cf764ed4faeebb11e c7b33ec10dcfbf8cf764ed4faeebb11e",
                     "discussion_limit_label": "72cd60e08549b27841bc09e5710b7653 72cd60e08549b27841bc09e5710b7653",
-                    "discussion_related_help": "a1946b9a6e86d64ff115891b5aa16b68 a1946b9a6e86d64ff115891b5aa16b68",
+                    "discussion_related_help": "fccd48ae896ec976d2697abf9afcfc73 fccd48ae896ec976d2697abf9afcfc73",
                     "discussion_related_label": "e3c4b3248475c55f7ad4571f66124795 e3c4b3248475c55f7ad4571f66124795",
-                    "filter_by_help": "554a63eed0389f531242ef8e932ad1da 554a63eed0389f531242ef8e932ad1da",
+                    "filter_by_help": "1baf750f00d22af04d9c93aa470d4fa8 1baf750f00d22af04d9c93aa470d4fa8",
                     "filter_by_label": "d29518de0ea61cbcc1d9d408ffaf765a d29518de0ea61cbcc1d9d408ffaf765a",
                     "filter_dropdown": {
                         "hot": "8bde792927c0fcd0a879043442f9a48a 8bde792927c0fcd0a879043442f9a48a",
@@ -3396,6 +3397,17 @@
     },
     "datlechin-oauth-envato.json": {
         "fof-oauth": {
+            "admin": {
+                "settings": {
+                    "providers": {
+                        "envato": {
+                            "client_id_label": "d47707256e40ecc534633dfeebd1259c d47707256e40ecc534633dfeebd1259c",
+                            "client_secret_label": "e99fee4473832f9c0d1990563fcf0bc1 e99fee4473832f9c0d1990563fcf0bc1",
+                            "description": "a5b7b7642b765feb361ba6cb2982bc53 a5b7b7642b765feb361ba6cb2982bc53"
+                        }
+                    }
+                }
+            },
             "forum": {
                 "log_in": {
                     "with_envato_button": "625db5950e116b42b8d60e995c02ab39 625db5950e116b42b8d60e995c02ab39"
@@ -3413,6 +3425,17 @@
     },
     "datlechin-oauth-spotify.json": {
         "fof-oauth": {
+            "admin": {
+                "settings": {
+                    "providers": {
+                        "spotify": {
+                            "client_id_label": "d47707256e40ecc534633dfeebd1259c d47707256e40ecc534633dfeebd1259c",
+                            "client_secret_label": "e99fee4473832f9c0d1990563fcf0bc1 e99fee4473832f9c0d1990563fcf0bc1",
+                            "description": "c6882c6337329da7e2636817f00878f2 c6882c6337329da7e2636817f00878f2"
+                        }
+                    }
+                }
+            },
             "forum": {
                 "log_in": {
                     "with_spotify_button": "625db5950e116b42b8d60e995c02ab39 625db5950e116b42b8d60e995c02ab39"
@@ -3868,6 +3891,9 @@
     "datlechin-signup-button.json": {
         "datlechin-signup-button": {
             "forum": {
+                "index": {
+                    "sign_up_button": "5da2448f7f07b2c3b4026f455b0b1a10 5da2448f7f07b2c3b4026f455b0b1a10"
+                },
                 "sign_up": "e402136bbbf3f32728e0bdcc50cfb792 e402136bbbf3f32728e0bdcc50cfb792"
             }
         }
@@ -4145,11 +4171,20 @@
             "admin": {
                 "settings": {
                     "limit_help": "69c097d5bd3ac86dae74ed6207ddd047 69c097d5bd3ac86dae74ed6207ddd047",
-                    "limit_label": "0dc01da37e8052f471bf128d8cf195c1 0dc01da37e8052f471bf128d8cf195c1",
+                    "limit_label": "a3fa0c5252cde6ccd304f3369e883df9 a3fa0c5252cde6ccd304f3369e883df9",
                     "max_help": "33cfd27a256e0e685dc8df428fb3f5f5 33cfd27a256e0e685dc8df428fb3f5f5",
                     "max_label": "6c715b0c4c3c9fbda8adea8f6bd8eca3 6c715b0c4c3c9fbda8adea8f6bd8eca3",
                     "min_help": "bc0e8d1b018280f305f88c8d030e9506 bc0e8d1b018280f305f88c8d030e9506",
                     "min_label": "4d01007525d15855fbad56a2b6a2a96b 4d01007525d15855fbad56a2b6a2a96b"
+                }
+            }
+        }
+    },
+    "datlechin-usercard-uid.json": {
+        "datlechin-usercard-uid": {
+            "forum": {
+                "user": {
+                    "id_text": "ab6d2413836b7ca85bed9ebde4e9d5fe ab6d2413836b7ca85bed9ebde4e9d5fe"
                 }
             }
         }
@@ -5454,9 +5489,9 @@
                 "birthday_saved": "841443d80f26e13fa0b10895738b1d5d 841443d80f26e13fa0b10895738b1d5d",
                 "birthday_section": "c5c0b38ed571190b92ef2995e27b0bab c5c0b38ed571190b92ef2995e27b0bab",
                 "cancel": "4b97278b444c0203fc17d7b93a39f5c7 4b97278b444c0203fc17d7b93a39f5c7",
-                "cd_days": "24cd6d54c8cba7cbf793b0c8f7e30ecf 24cd6d54c8cba7cbf793b0c8f7e30ecf",
+                "cd_days": "a80d47e850eea09096e4d523c2d70ef2 a80d47e850eea09096e4d523c2d70ef2",
                 "cd_here": "71497b5dd984d38ae7c91b28c2c4625f 71497b5dd984d38ae7c91b28c2c4625f",
-                "cd_hours": "f45588abcef273bc03ff69b1d7ce02ed f45588abcef273bc03ff69b1d7ce02ed",
+                "cd_hours": "274e6bd7e6dd0f19aa9b3a9bcec1793b 274e6bd7e6dd0f19aa9b3a9bcec1793b",
                 "cd_live": "67a667a55e0636b412f9b8555be8ce6f 67a667a55e0636b412f9b8555be8ce6f",
                 "cd_mins": "2006ffa2312c8845159c06a9b11a6844 2006ffa2312c8845159c06a9b11a6844",
                 "cd_secs": "84720228f028949c5c82e9b22466e22c 84720228f028949c5c82e9b22466e22c",
@@ -5498,9 +5533,9 @@
                 "field_url": "5ad5886dafcf99bca0c03aab7f6968ad 5ad5886dafcf99bca0c03aab7f6968ad",
                 "filter_all": "a98ce558ce89b35005806b01e1550801 a98ce558ce89b35005806b01e1550801",
                 "happening_now": "2f2d05f4e834cc5fbecb106f4bb14df0 2f2d05f4e834cc5fbecb106f4bb14df0",
-                "heat_active_days": "5833c970dc9ad37ed9ec173de3650d12 5833c970dc9ad37ed9ec173de3650d12",
+                "heat_active_days": "34c151d04777dbfd41340ca1a9869487 34c151d04777dbfd41340ca1a9869487",
                 "heat_cell": "81784af60f71cb5b3051a76c0b7e4991 81784af60f71cb5b3051a76c0b7e4991",
-                "heat_contributions": "483d032d9f7f165d86c62eff7de0e2de 483d032d9f7f165d86c62eff7de0e2de",
+                "heat_contributions": "b3bf0f7cc937a726316bf90e82a657c1 b3bf0f7cc937a726316bf90e82a657c1",
                 "heat_current_streak": "4dff59fa59acc9237040c5ef04a38dd3 4dff59fa59acc9237040c5ef04a38dd3",
                 "heat_less": "c90f68ef0b34149d2fa269ddf700543a c90f68ef0b34149d2fa269ddf700543a",
                 "heat_longest_streak": "c8b263debd21727f72cb7906ef7f987c c8b263debd21727f72cb7906ef7f987c",
@@ -5509,7 +5544,7 @@
                 "location": "473390974397014edf78846c8f0e93b3 473390974397014edf78846c8f0e93b3",
                 "location_placeholder": "df198390083dbc8e86150679238eeed3 df198390083dbc8e86150679238eeed3",
                 "memories_empty": "f334d89e4c5e4e69b222f8cc8458bed1 f334d89e4c5e4e69b222f8cc8458bed1",
-                "memories_replies": "bfbbafb2ff841374c9914efa06ecf883 bfbbafb2ff841374c9914efa06ecf883",
+                "memories_replies": "ae5c8d5144fc8fbd4be6f6d255f07523 ae5c8d5144fc8fbd4be6f6d255f07523",
                 "memories_title": "1cd2341ce19004c13c9263c255d242d2 1cd2341ce19004c13c9263c255d242d2",
                 "memories_years_ago": "c82fe344518b970cfafaaf331be4855e c82fe344518b970cfafaaf331be4855e",
                 "nav": "5f6e141c52c1e8802746ecdaa883c9c9 5f6e141c52c1e8802746ecdaa883c9c9",
@@ -5524,7 +5559,7 @@
                 "picker_time": "71827185ced9039cac7b465993ba30e9 71827185ced9039cac7b465993ba30e9",
                 "pulse_empty": "88913d79c8f4a2dafc3f8814742f0690 88913d79c8f4a2dafc3f8814742f0690",
                 "pulse_title": "2d0754d3852877a461c85dc204947d8d 2d0754d3852877a461c85dc204947d8d",
-                "pulse_total": "59cec65d6aa11a761529c90fed023179 59cec65d6aa11a761529c90fed023179",
+                "pulse_total": "3f4d7e3aa018cc67dab5c8313a853cd8 3f4d7e3aa018cc67dab5c8313a853cd8",
                 "repeat_daily": "045d26850645c562fa10664edaf20d44 045d26850645c562fa10664edaf20d44",
                 "repeat_monthly": "773751d6d824fd2bb41dae26fbe82788 773751d6d824fd2bb41dae26fbe82788",
                 "repeat_none": "1291f0a4aa7cff0ce65ecfd38fc4039d 1291f0a4aa7cff0ce65ecfd38fc4039d",
