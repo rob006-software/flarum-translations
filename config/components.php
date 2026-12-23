@@ -394,7 +394,7 @@ return [
 		'tag' => 'https://raw.githubusercontent.com/datlechin/flarum-offline-indicator/v0.1.0/locale/en.yml',
 	],
 	'datlechin-passkey' => [
-		'tag' => 'https://raw.githubusercontent.com/datlechin/flarum-passkey/v1.1.0/locale/en.yml',
+		'tag' => 'https://raw.githubusercontent.com/datlechin/flarum-passkey/v1.2.0/locale/en.yml',
 		'__builtInLanguages' => ['vi'],
 	],
 	'datlechin-posted-on' => [
