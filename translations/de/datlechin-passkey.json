@@ -83,11 +83,11 @@
         "email": {
             "registered": {
                 "subject": "Ein Passkey wurde deinem Konto bei {forum} hinzugefügt",
-                "body": ""
+                "body": "Hallo {username},\n\nDer Passkey „{device}“ wurde soeben zu deinem Konto bei {forum} hinzugefügt. Damit kannst du dich ohne Passwort anmelden.\n\nFalls du dies nicht selbst veranlasst hast, widerrufe den Passkey und melde dich auf deiner Sicherheitsseite von allen Sitzungen ab. Setze anschließend dein Passwort zurück:\n{url}\n\n{forum}\n"
             },
             "password_changed": {
-                "subject": "",
-                "body": ""
+                "subject": "Passkeys auf deinem Konto bei {forum} überprüfen",
+                "body": "Hallo {username},\n\nDas Passwort für dein Konto bei {forum} wurde geändert. Durch die Änderung werden die Passkeys nicht gelöscht: {count, plural, one {# passkey} other {# Passkeys}} können sich weiterhin anmelden.\n\nFalls du das Passwort geändert hast, weil jemand anderes Zugriff hatte, widerrufe alle Passkeys, die du nicht kennst:\n{url}\n\n{forum}\n"
             },
             "revoked": {
                 "subject": "Ein Passkey wurde aus deinem {forum}-Konto entfernt",
@@ -125,7 +125,7 @@
                 "user_verification_label": "Benutzerverifikation",
                 "user_verification_required": "Erforderlich (immer nach biometrischen Daten oder PIN fragen)",
                 "user_verification_preferred": "Bevorzugt (fragt danach, wenn das Gerät dies unterstützt)",
-                "throttle_label": "Anmeldeversuche pro Minute je IP",
+                "throttle_label": "Zulässige Anzahl fehlgeschlagener Passkey-Anmeldungen pro Minute und IP-Adresse",
                 "user_verification_discouraged": "Nicht empfohlen (nur Touch, weniger sicher)",
                 "attestation_label": "Übertragung der Bescheinigung",
                 "attestation_none": "Keine (empfohlen)",
@@ -133,8 +133,8 @@
                 "attestation_direct": "Direkt"
             },
             "group_modal": {
-                "require_passkey": "Passkey für diese Gruppe erforderlich",
-                "require_passkey_help": "Die Mitglieder werden durch ein feststehendes Banner daran erinnert, bis sie mindestens einen Passkey registriert haben."
+                "require_passkey": "Mitglieder daran erinnern, einen Passkey hinzuzufügen",
+                "require_passkey_help": "Mitglieder sehen ein Banner, bis sie einen hinzufügen. Sie können sich weiterhin mit ihrem Passwort anmelden."
             }
         }
     },
