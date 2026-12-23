@@ -2647,7 +2647,12 @@
                 },
                 "must_be_logged_in": "ea1f80fef94908d976395be0d0cfd3ff 04902a92f3e1ba00bcb098d342dff5bc",
                 "must_liked": "484978866171ca65b7e07ef57f69d0da 929e21ea25ed3e24289c0ff26a20e790",
-                "must_replied": "b0129303ac54b52e6959c28685e2a72c 319a432e9755b4e7fde2a6ebf228eb82"
+                "must_replied": "b0129303ac54b52e6959c28685e2a72c 319a432e9755b4e7fde2a6ebf228eb82",
+                "post": {
+                    "like_required_text": "b93e7cbf53a1a0944c50ec58e63e69d2 b93e7cbf53a1a0944c50ec58e63e69d2",
+                    "login_required_text": "6fd7f515793728a81609dc9eaa21cc05 6fd7f515793728a81609dc9eaa21cc05",
+                    "reply_required_text": "294012adfa1d7eb3ea1c13e2f66d4b8d 294012adfa1d7eb3ea1c13e2f66d4b8d"
+                }
             }
         }
     },
@@ -3637,9 +3642,10 @@
             "admin": {
                 "settings": {
                     "display_mode_help": "9cdbb3cfd8af79dcc8a000ccb059d246 9cdbb3cfd8af79dcc8a000ccb059d246",
-                    "display_mode_label": "c010b13d3ba1e68015100f9f8740897d c010b13d3ba1e68015100f9f8740897d",
-                    "display_mode_os_browser": "abe2f2f8864af68e447efd871d163ed8 abe2f2f8864af68e447efd871d163ed8",
-                    "display_mode_os_only": "e8c48aacb2e37108f8f588ed41d685e0 e8c48aacb2e37108f8f588ed41d685e0",
+                    "display_mode_label": "27051466fe6cf84b594e6573b8672652 27051466fe6cf84b594e6573b8672652",
+                    "display_mode_os_browser": "24a1faff129fb1621f08f10aaa92cd75 24a1faff129fb1621f08f10aaa92cd75",
+                    "display_mode_os_only": "4625511ad0a0f3586451768e6a8d5c95 4625511ad0a0f3586451768e6a8d5c95",
+                    "display_mode_text": "7b3947ed945bfaa979f88f931b5781fa 7b3947ed945bfaa979f88f931b5781fa",
                     "skip_guests_help": "d07df8f2ee082d50f11f3ec43c1497ad d07df8f2ee082d50f11f3ec43c1497ad",
                     "skip_guests_label": "1f51ff9d2f728c7365366f21abca8d82 1f51ff9d2f728c7365366f21abca8d82"
                 }
@@ -3648,12 +3654,15 @@
                 "device_types": {
                     "camera": "cdb58b85086d36f6331f2732811396ab cdb58b85086d36f6331f2732811396ab",
                     "car browser": "06b9281e396db002010bde1de57262eb 06b9281e396db002010bde1de57262eb",
+                    "car_browser": "06b9281e396db002010bde1de57262eb 06b9281e396db002010bde1de57262eb",
                     "console": "52b43ac6133d55198cf0155d06f221e7 52b43ac6133d55198cf0155d06f221e7",
                     "desktop": "2310408a63388fe57e3a4177168a8798 2310408a63388fe57e3a4177168a8798",
                     "feature phone": "0975cf6baccb3862c31522c2b5b8fabc 0975cf6baccb3862c31522c2b5b8fabc",
+                    "feature_phone": "0975cf6baccb3862c31522c2b5b8fabc 0975cf6baccb3862c31522c2b5b8fabc",
                     "peripheral": "911e8211a55efee5a43a609b7bcb5db9 911e8211a55efee5a43a609b7bcb5db9",
                     "phablet": "9d53c6923ed7261a2f757b1ac692dd37 9d53c6923ed7261a2f757b1ac692dd37",
                     "portable media player": "7972c77354d84ff9bd49518ec1935c61 7972c77354d84ff9bd49518ec1935c61",
+                    "portable_media_player": "d34bea29f24af9fde2e10b3e1d857cf9 d34bea29f24af9fde2e10b3e1d857cf9",
                     "smart display": "0395f95dfa414bb7b107afb6587b5456 0395f95dfa414bb7b107afb6587b5456",
                     "smart speaker": "3ba777eef1d913322a42dbd8c576afc1 3ba777eef1d913322a42dbd8c576afc1",
                     "smartphone": "f525aa846d36e5177cffd429d8bdca45 f525aa846d36e5177cffd429d8bdca45",
@@ -21897,8 +21906,8 @@
                     "mail_help": "e47b60a415bec96e036a5981648c55c5 e47b60a415bec96e036a5981648c55c5",
                     "mail_title": "3e81db17a54aaacfa55655fcb4c9cdff 3e81db17a54aaacfa55655fcb4c9cdff",
                     "memory_limit": "a7d410c780acb558980655802f2be626 a7d410c780acb558980655802f2be626",
-                    "memory_limit_help": "40197b2c118fd2747558c4e1f7a0b7ca 40197b2c118fd2747558c4e1f7a0b7ca",
-                    "supervisor_help": "1a915bf4ccb34a6782f992a3ac783bb9 1a915bf4ccb34a6782f992a3ac783bb9",
+                    "memory_limit_help": "2837a224828c0528086cd66cc2f4a1e9 2837a224828c0528086cd66cc2f4a1e9",
+                    "supervisor_help": "692aaa91bb37fc442b5a697710427ef6 692aaa91bb37fc442b5a697710427ef6",
                     "supervisor_title": "d81995a790f61e34bb8633e5e5083728 d81995a790f61e34bb8633e5e5083728",
                     "trim_completed": "7a5708863c63b9cf0f84b439e1b16997 7a5708863c63b9cf0f84b439e1b16997",
                     "trim_completed_help": "9772d16d671ddcc66497b832269ef8ad 9772d16d671ddcc66497b832269ef8ad",
@@ -21906,7 +21915,7 @@
                     "trim_failed_help": "71cee96b1625a984c5e6d30174f206dd 71cee96b1625a984c5e6d30174f206dd",
                     "trim_failed_title": "73d33235e37664eb2b2d078a68fe6b2c 73d33235e37664eb2b2d078a68fe6b2c",
                     "trim_failed_title_help": "47857cf2aef2af096f3668377643bbe4 47857cf2aef2af096f3668377643bbe4",
-                    "trim_help": "e1c16c313d718526326a5b061189a8ad b994cb93c5c7941a7a64687cfa62899d",
+                    "trim_help": "5cebdd7d539d673b1c2173124028a026 b994cb93c5c7941a7a64687cfa62899d",
                     "trim_monitored": "5882c079323a4a3376c0e9ca74404f3f 5882c079323a4a3376c0e9ca74404f3f",
                     "trim_monitored_help": "d53ca35a5e2f490d584b94281d76518b d53ca35a5e2f490d584b94281d76518b",
                     "trim_pending": "06201e03ea3848b59afd4aa49aa49d16 06201e03ea3848b59afd4aa49aa49d16",
