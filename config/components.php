@@ -356,16 +356,6 @@ return [
 	'datlechin-birthdays' => [
 		'tag' => 'https://raw.githubusercontent.com/datlechin/flarum-birthdays/v2.1.2/locale/en.yml',
 	],
-	'datlechin-birthdays-widget' => [
-		'tag' => 'https://raw.githubusercontent.com/datlechin/flarum-birthdays-widget/v0.1.1/locale/en.yml',
-	],
-	'datlechin-cbox' => [
-		'tag' => 'https://raw.githubusercontent.com/datlechin/flarum-cbox/v0.1.1/locale/en.yml',
-		'__builtInLanguages' => ['vi'],
-	],
-	'datlechin-chatgpt' => [
-		'tag' => 'https://raw.githubusercontent.com/datlechin/flarum-chatgpt/v0.5.0/locale/en.yml',
-	],
 	'datlechin-copy-links' => [
 		'tag' => 'https://raw.githubusercontent.com/datlechin/flarum-copy-links/v1.0.1/locale/en.yml',
 	],
@@ -374,9 +364,6 @@ return [
 	],
 	'datlechin-keyboard-shortcuts' => [
 		'tag' => 'https://raw.githubusercontent.com/datlechin/flarum-keyboard-shortcuts/v0.1.1/locale/en.yml',
-	],
-	'datlechin-landing-page' => [
-		'tag' => 'https://raw.githubusercontent.com/datlechin/flarum-landing-page/0.1.0/locale/en.yml',
 	],
 	'datlechin-link-preview' => [
 		'tag' => 'https://raw.githubusercontent.com/datlechin/flarum-link-preview/v1.6.1/locale/en.yml',
@@ -390,9 +377,6 @@ return [
 	'datlechin-oauth-spotify' => [
 		'tag' => 'https://raw.githubusercontent.com/datlechin/flarum-oauth-spotify/v0.1.0/locale/en.yml',
 	],
-	'datlechin-offline-indicator' => [
-		'tag' => 'https://raw.githubusercontent.com/datlechin/flarum-offline-indicator/v0.1.0/locale/en.yml',
-	],
 	'datlechin-passkey' => [
 		'tag' => 'https://raw.githubusercontent.com/datlechin/flarum-passkey/v1.2.0/locale/en.yml',
 		'__builtInLanguages' => ['vi'],
@@ -402,9 +386,6 @@ return [
 	],
 	'datlechin-pronouns' => [
 		'tag' => 'https://raw.githubusercontent.com/datlechin/flarum-pronouns/v0.1.0/locale/en.yml',
-	],
-	'datlechin-remove-sidenav' => [
-		'tag' => 'https://raw.githubusercontent.com/datlechin/flarum-remove-sidenav/v0.1.0/locale/en.yml',
 	],
 	'datlechin-scroll-buttons' => [
 		'tag' => 'https://raw.githubusercontent.com/datlechin/flarum-scroll-buttons/v1.1.0/locale/en.yml',
