@@ -199,6 +199,9 @@ return [
 	'ekumanov-cls-fix' => [
 		'tag' => 'https://raw.githubusercontent.com/ekumanov/flarum-ext-cls-fix/v1.2.4/locale/en.yml',
 	],
+	'ekumanov-claude-reply' => [
+		'tag' => 'https://raw.githubusercontent.com/ekumanov/flarum-ext-claude-reply/v1.8.1/locale/en.yml',
+	],
 	'ekumanov-forum-widgets' => [
 		'tag' => 'https://raw.githubusercontent.com/ekumanov/flarum-ext-forum-stats-widget/v1.6.16/locale/en.yml',
 	],
