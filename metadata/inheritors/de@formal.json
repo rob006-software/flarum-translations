@@ -3601,7 +3601,9 @@
                 "browser": {
                     "user": {
                         "logged_in_with_passkey": "d537ae00ee70cc2c40ee14f814fd7ec8 d537ae00ee70cc2c40ee14f814fd7ec8",
-                        "passkey_added": "ea91625636e8c335bc7447dca8f8cca8 ea91625636e8c335bc7447dca8f8cca8"
+                        "passkey_added": "ea91625636e8c335bc7447dca8f8cca8 ea91625636e8c335bc7447dca8f8cca8",
+                        "passkey_revoked": "bce8b28166356d5643f1343a1b4c5751 bce8b28166356d5643f1343a1b4c5751",
+                        "passkeys_revoked": "ce7db8036c99c0633d23871a4c2c91aa ce7db8036c99c0633d23871a4c2c91aa"
                     }
                 }
             }
@@ -17093,6 +17095,7 @@
                 "run": {
                     "abandoned": {
                         "intro": "addc19164ff638c4f84444428bfc66a3 addc19164ff638c4f84444428bfc66a3",
+                        "intro_stopped": "baa0e0de3d6a35debff7a6a6eab227e8 baa0e0de3d6a35debff7a6a6eab227e8",
                         "no_replacement": "7498f1bdc12aa90c98aa7f016ab7fc0e 7498f1bdc12aa90c98aa7f016ab7fc0e",
                         "replaced": "b2d28d902c7b6a6d7d78d92fcbf965ca b2d28d902c7b6a6d7d78d92fcbf965ca"
                     },
@@ -17360,11 +17363,18 @@
                     "and_more": "abe8e96341ca38e3674381e0940bac22 abe8e96341ca38e3674381e0940bac22",
                     "assets_published": "e0e176401b72ba0236502f8b591f230b e0e176401b72ba0236502f8b591f230b",
                     "composer_failed": "3d7a20f17b3aa58b5e8521e08d16bfe3 3d7a20f17b3aa58b5e8521e08d16bfe3",
+                    "core_db_failed": "611dc1cba609e589ebce65abd9dd1b47 611dc1cba609e589ebce65abd9dd1b47",
+                    "core_db_failed_undone": "b246c471e07072f27ac1db92cb45697d b246c471e07072f27ac1db92cb45697d",
+                    "core_db_unchanged": "651e8d3584349d4f33d6df91057d9d8b 651e8d3584349d4f33d6df91057d9d8b",
+                    "core_moved": "e70b22382b976e0485eb8358fdb577df e70b22382b976e0485eb8358fdb577df",
+                    "core_same_version": "e0e06ee86085b5571ddd6947fbc8a611 e0e06ee86085b5571ddd6947fbc8a611",
                     "downloaded": "fa3c4ed942c1fb27b0becf6d37caed83 fa3c4ed942c1fb27b0becf6d37caed83",
                     "flarum_command_failed": "015d66135487000deaf501cda9c6083c 015d66135487000deaf501cda9c6083c",
                     "health_ok_after": "54b4811a65fa3ef865ccc1d9ec92f129 54b4811a65fa3ef865ccc1d9ec92f129",
                     "health_ok_before": "edd1602aa56e3238f056738a22e59588 edd1602aa56e3238f056738a22e59588",
                     "limit_joiner": "c904049d4fc7acfc7de7f422c7124e36 c904049d4fc7acfc7de7f422c7124e36",
+                    "migrations_none": "f8960edd1a21be8f32c0ba5b69d7245d f8960edd1a21be8f32c0ba5b69d7245d",
+                    "migrations_run": "f2aeacf1d48dae752917f15ec7a9b71e f2aeacf1d48dae752917f15ec7a9b71e",
                     "no_archive": "16b1c24e4ce4b7e6d4b644a1c9053617 16b1c24e4ce4b7e6d4b644a1c9053617",
                     "not_in_plan": "27856c473f218de6d036c6d4c4677e4f 27856c473f218de6d036c6d4c4677e4f",
                     "nothing_changed_install": "3f1b49ccd5f919b28ed265ca2c567f0e 3f1b49ccd5f919b28ed265ca2c567f0e",
@@ -17406,6 +17416,9 @@
                 "health": {
                     "answered": "ecba96d219c5643353e68c2a4f57a807 ecba96d219c5643353e68c2a4f57a807",
                     "no_response": "442bac78a4684014f51483c1422f79e4 442bac78a4684014f51483c1422f79e4"
+                },
+                "migrations": {
+                    "irreversible": "8fbc8ed45a1bce203fe515abb1e8af1e 8fbc8ed45a1bce203fe515abb1e8af1e"
                 },
                 "permissions": {
                     "and_more": "511ed5623fc1471d163f9d4c7cec18c0 511ed5623fc1471d163f9d4c7cec18c0"
