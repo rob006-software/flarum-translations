@@ -137,21 +137,21 @@
             "log": {
                 "filter_all": "Kõik",
                 "search_placeholder": "",
-                "empty": "",
-                "clear_button": "",
-                "clear_confirm": "",
-                "more": "",
+                "empty": "Siin pole midagi.",
+                "clear_button": "Tühjenda logi",
+                "clear_confirm": "Kas kustutada iga logi sissekanne?",
+                "more": "Laadi rohkem",
                 "columns": {
-                    "when": "",
-                    "action": "",
-                    "reason": "",
-                    "address": "",
-                    "agent": "",
+                    "when": "Viimati nähtud",
+                    "action": "Tegevus",
+                    "reason": "Miks",
+                    "address": "Aadress",
+                    "agent": "Kasutajaagent",
                     "path": "",
-                    "hits": ""
+                    "hits": "Klikke"
                 },
                 "reasons": {
-                    "allowed_ip": "",
+                    "allowed_ip": "lubatud aadress",
                     "blocked_ip": "",
                     "allowed_agent": "",
                     "blocked_agent": "",
@@ -165,19 +165,19 @@
                     "headers": "",
                     "datacentre": "",
                     "pow": "",
-                    "turnstile": "",
+                    "turnstile": "Turnstile",
                     "invalid": "",
-                    "wrong": ""
+                    "wrong": "vale vastus"
                 }
             },
             "map": {
-                "period": "",
+                "period": "Periood",
                 "lens": "",
-                "days_1": "",
-                "days_7": "",
-                "days_30": "",
+                "days_1": "Täna",
+                "days_7": "7 päeva",
+                "days_30": "30 päeva",
                 "lenses": {
-                    "blocked": "",
+                    "blocked": "Blokeeritud",
                     "blocked_hint": "",
                     "blocked_monitor_hint": "",
                     "blocked_sub": "",
@@ -190,8 +190,8 @@
                     "ai_hint": "",
                     "ai_sub": "",
                     "ai_unit": "",
-                    "people": "",
-                    "people_hint": "",
+                    "people": "Inimesed",
+                    "people_hint": "Tegelikud külastused",
                     "people_sub": "",
                     "people_unit": "",
                     "probes": "",
@@ -214,16 +214,16 @@
                 },
                 "empty": "",
                 "empty_lens": "",
-                "empty_ranking": "",
+                "empty_ranking": "Midagi pole veel hinnata.",
                 "map_label": "",
                 "views": {
-                    "world": "",
-                    "europe": "",
-                    "asia": ""
+                    "world": "Maailm",
+                    "europe": "Euroopa",
+                    "asia": "Aasia"
                 },
-                "routes": "",
-                "no_traffic": "",
-                "your_server": "",
+                "routes": "Teekonnad",
+                "no_traffic": "Liiklust pole",
+                "your_server": "Sinu server",
                 "scale_root": "",
                 "scale_linear": "",
                 "too_few": "",
@@ -236,10 +236,10 @@
                 "change": "",
                 "who": "",
                 "parts": {
-                    "people": "",
-                    "search": "",
+                    "people": "Inimesed",
+                    "search": "Otsingumootorid",
                     "ai": "",
-                    "other": "",
+                    "other": "Muud botid",
                     "blocked": "",
                     "probes": "",
                     "members": ""
@@ -248,16 +248,16 @@
                 "fake": "",
                 "datacentre": "",
                 "busiest": "",
-                "ai_tag": "",
+                "ai_tag": "AI",
                 "bots": "",
                 "hours": "",
                 "fourteen": "",
                 "fig": {
-                    "countries": "",
+                    "countries": "Riigid",
                     "countries_sub": "",
-                    "requests": "",
-                    "visits": "",
-                    "visits_sub": "",
+                    "requests": "Päringud",
+                    "visits": "Tegelikud külastused",
+                    "visits_sub": "{count} sisse loginud",
                     "share": "",
                     "share_sub": "",
                     "ai": "",
@@ -289,9 +289,9 @@
                 "monitor": "",
                 "disabled": "",
                 "no_file": "",
-                "download_now": "",
+                "download_now": "Laadi kohe alla",
                 "download_waiting": "",
-                "download_failed": ""
+                "download_failed": "Viimane allalaadimine ebaõnnestus: {error}"
             }
         }
     }
