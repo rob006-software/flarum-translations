@@ -1263,7 +1263,7 @@ return [
 		'tag' => 'https://linkrobins.com/KBExit/flarum-html-widget/raw/v2.0.0/locale/en.yml',
 	],
 	'kbexit-link-gate' => [
-		'tag' => 'https://linkrobins.com/Karl/flarum-link-gate/raw/v3.0.0/locale/en.yml',
+		'tag' => 'https://linkrobins.com/KBExit/flarum-link-gate/raw/v3.0.0/locale/en.yml',
 	],
 	'kbexit-markdown-widget' => [
 		'tag' => 'https://linkrobins.com/Karl/flarum-markdown-widget/raw/v2.0.0/locale/en.yml',
