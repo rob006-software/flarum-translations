@@ -43,6 +43,8 @@
                 "create_title": "Create Page",
                 "edit_title": "Edit Page",
                 "title_label": "Title",
+                "icon_label": "Title icon (optional)",
+                "icon_help": "FontAwesome class shown before the title in the page header, e.g. \"fas fa-book\". Leave blank for no icon. The menu link uses it too, unless it has an icon of its own.",
                 "slug_label": "URL Slug",
                 "parent_label": "Parent Page",
                 "parent_none": "— None (top level) —",
@@ -83,7 +85,7 @@
                 "pin_to_nav_label": "Pin to navigation menu",
                 "pin_to_nav_help": "Show this page as a link in the forum's sidebar navigation (alongside All Discussions, Members, etc.). Pinned pages follow the same order as the page list and respect each page's visibility.",
                 "pin_icon_label": "Menu icon (optional)",
-                "pin_icon_help": "FontAwesome class for the menu link, e.g. \"fas fa-book\" or \"far fa-file-alt\". Leave blank for a default icon.",
+                "pin_icon_help": "FontAwesome class for the menu link, e.g. \"fas fa-book\" or \"far fa-file-alt\". Leave blank to use the title icon, or a default one if the title has none.",
                 "pin_short_name_label": "Short Name (Not required)",
                 "pin_short_name_help": "A shorter label for the menu, in case the page title is too long. Leave blank to use the page title."
             },
