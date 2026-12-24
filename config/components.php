@@ -1061,7 +1061,7 @@ return [
 		'tag' => 'https://raw.githubusercontent.com/forumaker/magicread/3.3.0/resources/locale/en.yml',
 	],
 	'forumaker-magicslider' => [
-		'tag' => 'https://raw.githubusercontent.com/forumaker/magicslider/3.2.0/resources/locale/en.yml',
+		'tag' => 'https://raw.githubusercontent.com/forumaker/magicslider/3.3.0/resources/locale/en.yml',
 	],
 	'forumaker-profile-cover' => [
 		'tag' => 'https://raw.githubusercontent.com/forumaker/Profile-Cover/3.2.0/resources/locale/en.yml',
