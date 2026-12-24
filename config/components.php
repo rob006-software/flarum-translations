@@ -1245,7 +1245,7 @@ return [
 		'tag' => 'https://linkrobins.com/KBExit/flarum-badge-labels/raw/v3.0.0/locale/en.yml',
 	],
 	'kbexit-birdseye' => [
-		'tag' => 'https://linkrobins.com/Karl/flarum-birdseye/raw/v3.0.0/locale/en.yml',
+		'tag' => 'https://linkrobins.com/KBExit/flarum-birdseye/raw/v3.0.0/locale/en.yml',
 	],
 	'kbexit-clipboard' => [
 		'tag' => 'https://linkrobins.com/Karl/flarum-clipboard/raw/v2.0.0/locale/en.yml',
