@@ -5,120 +5,120 @@
                 "user_not_found": "Kasutajat ei leitud",
                 "request_not_found": "Sõbrapäringut ei leitud",
                 "not_friends": "Sa pole selle kasutajaga sõber",
-                "self_request": "",
-                "already_friends": ""
+                "self_request": "Sa ei saa iseendale sõbrataotlust saata",
+                "already_friends": "Sa juba oled selle kasutajaga sõber"
             }
         },
         "forum": {
             "user": {
-                "friends_tab": "",
-                "friends_count": "",
+                "friends_tab": "Sõbrad",
+                "friends_count": "{count, plural, one {# sõber} other {# sõpra}}",
                 "requests_btn": "Päringud",
-                "requests_btn_count": "",
-                "no_friends": "",
-                "friends_hidden": "",
-                "friends_since": "",
-                "load_more": ""
+                "requests_btn_count": "{count, plural, one {# sõbrataotlus} other {# sõbrataotlust}}",
+                "no_friends": "Sõpru pole veel",
+                "friends_hidden": "Sõbrad on peidetud",
+                "friends_since": "Sõbrad alates {date}",
+                "load_more": "Laadi rohkem"
             },
             "dropdown": {
-                "add_friend_btn": "",
-                "cancel_request_btn": "",
-                "remove_friend_btn": ""
+                "add_friend_btn": "Lisa sõber",
+                "cancel_request_btn": "Tühista sõbrataotlus",
+                "remove_friend_btn": "Eemalda sõber"
             },
             "add_modal": {
-                "title": "",
-                "text": "",
-                "confirm_btn": "",
-                "cancel_btn": "",
-                "success": ""
+                "title": "Lisa sõber",
+                "text": "Kas saata kasutajale {username} sõbrataotlus?",
+                "confirm_btn": "Lisa sõber",
+                "cancel_btn": "Loobu",
+                "success": "Sõbrataotlus on saadetud"
             },
             "pending_modal": {
-                "text": "",
-                "accept_btn": "",
-                "decline_btn": ""
+                "text": "Kasutaja juba saatis sulle sõbrataotluse",
+                "accept_btn": "Lisa sõber",
+                "decline_btn": "Lükka tagasi"
             },
             "cancel_request_modal": {
-                "title": "",
+                "title": "Tühista sõbrataotlus",
                 "text": "",
                 "confirm_btn": "",
                 "cancel_btn": ""
             },
             "remove_modal": {
-                "title": "",
-                "text": "",
-                "confirm_btn": "",
-                "cancel_btn": "",
-                "success": ""
+                "title": "Eemalda sõber",
+                "text": "Kas eemaldada kasutaja {username} sõprade hulgast?",
+                "confirm_btn": "Eemalda",
+                "cancel_btn": "Ära eemalda",
+                "success": "Te pole enam sõbrad"
             },
             "requests_modal": {
-                "title": "",
-                "incoming_tab": "",
-                "outgoing_tab": "",
-                "history_btn": "",
-                "search_placeholder": "",
-                "no_incoming": "",
-                "no_outgoing": "",
-                "accept_btn": "",
-                "decline_btn": "",
-                "cancel_btn": "",
-                "cancel_success": "",
-                "accept_success": ""
+                "title": "Sõbrataotlused",
+                "incoming_tab": "Sissetulevad — {count}",
+                "outgoing_tab": "Väljaminevad — {count}",
+                "history_btn": "Ajalugu",
+                "search_placeholder": "Otsi nime järgi",
+                "no_incoming": "Sissetulevait sõbrataotlusi pole",
+                "no_outgoing": "Saadetud sõbrataotlusi pole",
+                "accept_btn": "Võta vastu",
+                "decline_btn": "Lükka tagasi",
+                "cancel_btn": "Loobu",
+                "cancel_success": "Sõbrataotlus tühistati",
+                "accept_success": "Olete nüüd sõbrad"
             },
             "history_modal": {
-                "title": "",
-                "empty": "",
-                "load_more": ""
+                "title": "Ajalugu",
+                "empty": "Ajalugu pole veel",
+                "load_more": "Laadi rohkem"
             },
             "history": {
-                "requested_self": "",
-                "requested_other": "",
-                "cancelled_self": "",
-                "cancelled_other": "",
-                "accepted_self": "",
-                "accepted_other": "",
-                "declined_self": "",
-                "declined_other": "",
-                "removed_self": "",
-                "removed_other": ""
+                "requested_self": "Saatsid kasutajale {username} sõbrataotluse",
+                "requested_other": "{username} saatis sulle sõbrataotluse",
+                "cancelled_self": "Muutsid oma meelt kasutaja {username} suhtes",
+                "cancelled_other": "{username} tühistas selle taotluse",
+                "accepted_self": "Võtsid vastu kasutaja {username} sõbra taotluse",
+                "accepted_other": "{username} võttis sinu taotluse vastu",
+                "declined_self": "Lükkasid kasutaja {username} taotluse tagasi",
+                "declined_other": "{username} lükkas sinu taotluse tagasi",
+                "removed_self": "Eemaldasid kasutaja {username} oma sõprade hulgast",
+                "removed_other": "{username} eemaldas sind sõprade hulgast"
             },
             "notifications": {
-                "requested_text": "",
-                "accepted_text": "",
-                "removed_text": "",
-                "declined_text": ""
+                "requested_text": "{name} soovib sind sõprade hulka lisada",
+                "accepted_text": "{name} võttis sinu sõbrataotluse vastu",
+                "removed_text": "{name} eemaldas sind sõprade hulgast",
+                "declined_text": "{name} lükkas sinu sõbrataotluse tagasi"
             },
             "settings": {
-                "section_label": "",
-                "show_on_usercard": "",
-                "show_in_posts": "",
-                "notify_requested_label": "",
-                "notify_request_accepted_label": "",
-                "notify_removed_label": "",
-                "notify_declined_label": ""
+                "section_label": "Sõbrad",
+                "show_on_usercard": "Näita sõprade arvu profiilis avatari kõrval",
+                "show_in_posts": "Näita sõprade arvu postituses avatari kõrval",
+                "notify_requested_label": "Keegi saadab mulle sõbrataotluse",
+                "notify_request_accepted_label": "Keegi võtab minu sõbrataotluse vastu",
+                "notify_removed_label": "Keegi eemaldab mind sõprade hulgast",
+                "notify_declined_label": "Keegi lükkab minu sõbrataotluse tagasi"
             }
         },
         "admin": {
             "sections": {
                 "badges": "",
-                "history": ""
+                "history": "Ajalugu"
             },
             "settings": {
-                "badges_intro": "",
-                "show_badge_on_usercard": "",
+                "badges_intro": "Kui see on sisse lülitatud, siis kasutajad saavad omaenda eelistusi ise seadetes muuta",
+                "show_badge_on_usercard": "Näita sõprade arvu profiilis avatari kõrval",
                 "show_badge_on_usercard_help": "",
-                "show_badge_on_post": "",
-                "show_badge_on_post_help": "",
-                "badge_color": "",
-                "badge_bg_color": "",
+                "show_badge_on_post": "Näita sõprade arvu postitustes avatari kõrval",
+                "show_badge_on_post_help": "Näita sõprade arvu postituse päises avatari kõrval",
+                "badge_color": "Värv ja ikoon profiilis",
+                "badge_bg_color": "Taustavärv postitustes",
                 "event_retention_intro": "",
-                "event_retention_days": "",
+                "event_retention_days": "Säilita ajalugu (päeva)",
                 "event_retention_days_help": ""
             },
             "permissions": {
-                "add_friends": "",
-                "view_others": "",
-                "moderate": "",
-                "manage": ""
+                "add_friends": "Sõprade lisamine",
+                "view_others": "Teise kasutaja sõprade vaatamine",
+                "moderate": "Sõpruste modereerimine",
+                "manage": "Sõpruste haldamine"
             }
         }
     }
