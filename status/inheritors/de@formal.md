@@ -2885,14 +2885,16 @@ Darstellung der <del>„Du</del><ins>„Sie</ins> <del>folgst“-Seite</del><ins
 >
 
 ```diff
--Hier kannst du einstellen, wie lange (in Minuten) Horizon
+-Wie lange, in Minuten, Jobs im Horizon-Dashboard angezeigt werden. Neue Jobs
+-werden sofort nach einer Änderung berücksichtigt; starte Horizon neu, damit die 
+-Änderung auch bei der Bereinigung älterer Jobs berücksichtigt wird.
 +Hier können Sie einstellen, wie lange (in Minuten) Horizon
- die letzten und fehlgeschlagenen Aufträge aufbewahren soll. In der Regel werden die letzten Aufträge
- eine Stunde lang aufbewahrt, während alle fehlgeschlagenen Aufträge eine ganze Woche lang gespeichert werden.
++die letzten und fehlgeschlagenen Aufträge aufbewahren soll. In der Regel werden die letzten Aufträge
++eine Stunde lang aufbewahrt, während alle fehlgeschlagenen Aufträge eine ganze Woche lang gespeichert werden.
 
 ```
 
-Hier <del>kannst</del><ins>können</ins> <del>du</del><ins>Sie</ins> einstellen, wie lange (in Minuten) Horizon<br />die letzten und fehlgeschlagenen Aufträge aufbewahren soll. In der Regel werden die letzten Aufträge<br />eine Stunde lang aufbewahrt, während alle fehlgeschlagenen Aufträge eine ganze Woche lang gespeichert werden.<br />
+<del>Wie lange, in</del><ins>Hier</ins> <del>Minuten,</del><ins>können</ins> <del>Jobs</del><ins>Sie</ins> <del>im</del><ins>einstellen,</ins> <del>Horizon-Dashboard</del><ins>wie</ins> <del>angezeigt</del><ins>lange</ins> <del>werden.</del><ins>(in</ins> <del>Neue</del><ins>Minuten)</ins> <del>Jobs</del><ins>Horizon</ins><br /><del>werden</del><ins>die</ins> <del>sofort</del><ins>letzten</ins> <del>nach</del><ins>und</ins> <del>einer</del><ins>fehlgeschlagenen</ins> <del>Änderung</del><ins>Aufträge</ins> <del>berücksichtigt;</del><ins>aufbewahren</ins> <del>starte</del><ins>soll.</ins> <del>Horizon</del><ins>In</ins> <del>neu,</del><ins>der</ins> <del>damit</del><ins>Regel werden</ins> die<del> <br />Änderung</del> <del>auch</del><ins>letzten</ins> <del>bei</del><ins>Aufträge<br />eine</ins> <del>der</del><ins>Stunde</ins> <del>Bereinigung</del><ins>lang</ins> <del>älterer</del><ins>aufbewahrt,</ins> <del>Jobs</del><ins>während</ins> <del>berücksichtigt</del><ins>alle</ins> <del>wird.</del><ins>fehlgeschlagenen Aufträge eine ganze Woche lang gespeichert werden.</ins><br />
 
 #### [`fof-horizon.admin.stats.error.fetch_failed`](https://weblate.rob006.net/translate/flarum2/fof-horizon/de@formal/?q=context%3A%3D%22fof-horizon.admin.stats.error.fetch_failed%22)
 

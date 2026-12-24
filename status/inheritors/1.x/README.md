@@ -13,8 +13,8 @@ are fully in sync and are not listed here.
 | [Dutch](nl.md) (`nl`) | 0 | 146 | 7 |
 | [Estonian](et.md) (`et`) | 7 | 1180 | 79 |
 | [French](fr.md) (`fr`) | 1 | 0 | 1 |
-| [German](de.md) (`de`) | 8 | 10 | 5 |
-| [German (formal)](de@formal.md) (`de@formal`) | 7 | 10 | 4 |
+| [German](de.md) (`de`) | 8 | 20 | 6 |
+| [German (formal)](de@formal.md) (`de@formal`) | 7 | 20 | 5 |
 | [Hebrew](he.md) (`he`) | 1 | 39 | 2 |
 | [Japanese](ja.md) (`ja`) | 22 | 0 | 2 |
 | [Persian](fa.md) (`fa`) | 1 | 5 | 3 |

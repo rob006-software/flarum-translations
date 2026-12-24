@@ -2,8 +2,8 @@
 
 Translations for German (`de`) are inherited from Flarum 1.x, but they can be adjusted
 independently after inheritance. This page lists all strings which have the same source string on both
-sides, but do not match between them: **8** are translated differently and **10** are
-translated only in `de`. Altogether they cover **5** components.
+sides, but do not match between them: **8** are translated differently and **20** are
+translated only in `de`. Altogether they cover **6** components.
 
 <!-- {% raw %} -->
 
@@ -13,6 +13,7 @@ translated only in `de`. Altogether they cover **5** components.
 | Component | Different translations | Missing translations |
 | --- | --- | --- |
 | `core` | [1](#core) | 0 |
+| `datlechin-passkey` | 0 | [10](#datlechin-passkey-missing) |
 | `fof-drafts` | [2](#fof-drafts) | 0 |
 | `fof-upload` | [2](#fof-upload) | 0 |
 | `forumfortress-flarum` | [2](#forumfortress-flarum) | [10](#forumfortress-flarum-missing) |
@@ -124,6 +125,121 @@ Forum Fortress <ins>Portal </ins>öffnen<ins> ↗</ins>
 ## Missing translations
 
 These strings are translated only in `de`, so there is nothing to inherit from Flarum 1.x - they could be used to fill the gaps there. Each entry contains the English source string, followed by the translation available only in `de`.
+
+
+### `datlechin-passkey` (missing)
+
+#### [`datlechin-passkey.email.password_changed.body`](https://weblate.rob006.net/translate/flarum2/datlechin-passkey/de/?q=context%3A%3D%22datlechin-passkey.email.password_changed.body%22)
+
+> Hi {username},
+>
+> The password for your account on {forum} was changed. Changing it does not remove passkeys: {count, plural, one {# passkey} other {# passkeys}} can still sign in.
+>
+> If you changed it because someone else had access, revoke any passkey you don't recognise:
+> {url}
+>
+> {forum}
+>
+
+```diff
++Hallo {username},
++
++Das Passwort für dein Konto bei {forum} wurde geändert. Durch die Änderung werden die Passkeys nicht gelöscht: {count, plural, one {# passkey} other {# Passkeys}} können sich weiterhin anmelden.
++
++Falls du das Passwort geändert hast, weil jemand anderes Zugriff hatte, widerrufe alle Passkeys, die du nicht kennst:
++{url}
++
++{forum}
++
+```
+
+#### [`datlechin-passkey.email.password_changed.subject`](https://weblate.rob006.net/translate/flarum2/datlechin-passkey/de/?q=context%3A%3D%22datlechin-passkey.email.password_changed.subject%22)
+
+> Review the passkeys on your {forum} account
+
+```diff
++Passkeys auf deinem Konto bei {forum} überprüfen
+```
+
+#### [`datlechin-passkey.email.registered.body`](https://weblate.rob006.net/translate/flarum2/datlechin-passkey/de/?q=context%3A%3D%22datlechin-passkey.email.registered.body%22)
+
+> Hi {username},
+>
+> The passkey "{device}" was just added to your account on {forum}. It can be used to sign in without your password.
+>
+> If this wasn't you, revoke it and log out of all sessions on your security page, then reset your password:
+> {url}
+>
+> {forum}
+>
+
+```diff
++Hallo {username},
++
++Der Passkey „{device}“ wurde soeben zu deinem Konto bei {forum} hinzugefügt. Damit kannst du dich ohne Passwort anmelden.
++
++Falls du dies nicht selbst veranlasst hast, widerrufe den Passkey und melde dich auf deiner Sicherheitsseite von allen Sitzungen ab. Setze anschließend dein Passwort zurück:
++{url}
++
++{forum}
++
+```
+
+#### [`datlechin-passkey.email.registered.subject`](https://weblate.rob006.net/translate/flarum2/datlechin-passkey/de/?q=context%3A%3D%22datlechin-passkey.email.registered.subject%22)
+
+> A passkey was added to your {forum} account
+
+```diff
++Ein Passkey wurde deinem Konto bei {forum} hinzugefügt
+```
+
+#### [`datlechin-passkey.forum.settings.add_modal.confirm_no_password_text`](https://weblate.rob006.net/translate/flarum2/datlechin-passkey/de/?q=context%3A%3D%22datlechin-passkey.forum.settings.add_modal.confirm_no_password_text%22)
+
+> No password? Log out, log back in, then add the passkey.
+
+```diff
++Kein Passwort? Melde dich ab, melde dich erneut an und füge dann den Passkey hinzu.
+```
+
+#### [`datlechin-passkey.forum.settings.add_modal.confirm_passkey_button`](https://weblate.rob006.net/translate/flarum2/datlechin-passkey/de/?q=context%3A%3D%22datlechin-passkey.forum.settings.add_modal.confirm_passkey_button%22)
+
+> Use an existing passkey
+
+```diff
++Vorhandenen Passkey verwenden
+```
+
+#### [`datlechin-passkey.forum.settings.add_modal.confirm_password_button`](https://weblate.rob006.net/translate/flarum2/datlechin-passkey/de/?q=context%3A%3D%22datlechin-passkey.forum.settings.add_modal.confirm_password_button%22)
+
+> Confirm
+
+```diff
++Bestätigen
+```
+
+#### [`datlechin-passkey.forum.settings.add_modal.confirm_password_placeholder`](https://weblate.rob006.net/translate/flarum2/datlechin-passkey/de/?q=context%3A%3D%22datlechin-passkey.forum.settings.add_modal.confirm_password_placeholder%22)
+
+> Current password
+
+```diff
++Aktuelles Passwort
+```
+
+#### [`datlechin-passkey.forum.settings.add_modal.confirm_text`](https://weblate.rob006.net/translate/flarum2/datlechin-passkey/de/?q=context%3A%3D%22datlechin-passkey.forum.settings.add_modal.confirm_text%22)
+
+> You logged in a while ago. Confirm it's you before adding a passkey.
+
+```diff
++Du hast dich vor zu langer Zeit angemeldet. Bitte bestätige, dass du es wirklich bist, bevor du ein Passwort hinzufügst.
+```
+
+#### [`datlechin-passkey.forum.settings.add_modal.incorrect_password_message`](https://weblate.rob006.net/translate/flarum2/datlechin-passkey/de/?q=context%3A%3D%22datlechin-passkey.forum.settings.add_modal.incorrect_password_message%22)
+
+> The password you entered is incorrect.
+
+```diff
++Das eingegebene Passwort ist falsch.
+```
 
 
 ### `forumfortress-flarum` (missing)
