@@ -5,18 +5,22 @@
                 "online_users": "Trực tuyến",
                 "online_users_count": "{count, plural, one {# user} other {# users}}",
                 "online_guests_count": "{count, plural, one {# khách} other {# khách}}",
-                "hidden_users_count": "{count, plural, one {# người ẩn} other {# người ẩn}}",
                 "total_users": "{count, plural, one {người dùng} other {người dùng}}",
                 "discussions": "{count, plural, one {cuộc thảo luận} other {cuộc thảo luận}}",
                 "posts": "{count, plural, one {bài viết} other {bài viết}}",
                 "latest_registration": "Người dùng mới nhất",
                 "online_label": "Trực tuyến",
+                "daily_label": "",
+                "empty_daily": "",
+                "daily_expand": "",
+                "daily_collapse": "",
                 "guests_label": "Khách",
-                "hidden_label": "Ẩn",
                 "empty_online": "Hiện không có ai trực tuyến.",
                 "viewing_unknown": "Đang xem diễn đàn",
                 "viewing_page": "Đang xem {page}",
-                "title": "Thống kê trực tuyến"
+                "title": "Thống kê trực tuyến",
+                "hidden_users_count": "{count, plural, one {# người ẩn} other {# người ẩn}}",
+                "hidden_label": "Ẩn"
             },
             "routes": {
                 "index": "Tất cả các cuộc thảo luận",
@@ -30,7 +34,14 @@
                 "search": "tìm kiếm",
                 "generic": "diễn đàn",
                 "private_discussion": "một cuộc trò chuyện riêng tư",
-                "arena": "Đang thi đấu trong Đấu trường"
+                "arena": "Đang thi đấu trong Đấu trường",
+                "talmiar_guide": "",
+                "arenarium_guide": "",
+                "shopping": "",
+                "designing_cards": "",
+                "doing_quests": "",
+                "viewing_hall_of_fame": "",
+                "showing_off_badges": ""
             },
             "aria": {
                 "expand": "Hiện người dùng trực tuyến",
@@ -46,8 +57,6 @@
                 "show_online_users_help": "Bật khối Trực tuyến trong tiện ích",
                 "show_online_guests": "Hiển thị bộ đếm khách",
                 "show_online_guests_help": "Số lượng ước tính của khách chưa đăng nhập, dựa trên dấu vân tay IP + User-Agent",
-                "show_hidden_users": "Hiển thị bộ đếm người dùng ẩn",
-                "show_hidden_users_help": "Số người dùng đang ẩn mà không tiết lộ danh tính của họ",
                 "include_guests_in_total": "Tính cả khách vào số người trực tuyến",
                 "exclude_bots": "Loại bot khỏi bộ đếm khách",
                 "exclude_bots_help": "Ngăn các trình thu thập dữ liệu của công cụ tìm kiếm làm phồng bộ đếm khách",
@@ -68,7 +77,9 @@
                 "heartbeat_interval": "Chu kỳ nhịp báo hoạt động — tính bằng giây",
                 "heartbeat_interval_help": "Một tab đang hoạt động gửi tín hiệu hiện diện bao lâu một lần. Giá trị thấp hơn thì chính xác hơn nhưng sinh ra nhiều yêu cầu nền hơn",
                 "max_avatars": "Số ảnh đại diện tối đa trong tiện ích",
-                "max_avatars_help": "Hiển thị bao nhiêu ảnh đại diện trong tiện ích. Phần còn lại sẽ gộp thành bộ đếm \"+N\""
+                "max_avatars_help": "Hiển thị bao nhiêu ảnh đại diện trong tiện ích. Phần còn lại sẽ gộp thành bộ đếm \"+N\"",
+                "show_hidden_users": "Hiển thị bộ đếm người dùng ẩn",
+                "show_hidden_users_help": "Số người dùng đang ẩn mà không tiết lộ danh tính của họ"
             },
             "permissions": {
                 "view_online_users": "Xem người dùng trực tuyến trong tiện ích",

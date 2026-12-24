@@ -5,18 +5,22 @@
                 "online_users": "En ligne",
                 "online_users_count": "{count, plural, one {# utilisateur} other {# utilisateurs}}",
                 "online_guests_count": "{count, plural, one {# invité} other {# invités}}",
-                "hidden_users_count": "{count, plural, one {# masqué} other {# masqués}}",
                 "total_users": "{count, plural, one {utilisateur} other {utilisateurs}}",
                 "discussions": "{count, plural, one {discussion} other {discussions}}",
                 "posts": "{count, plural, one {message} other {messages}}",
                 "latest_registration": "Utilisateur le plus récent",
                 "online_label": "En ligne",
+                "daily_label": "",
+                "empty_daily": "",
+                "daily_expand": "",
+                "daily_collapse": "",
                 "guests_label": "Invités",
-                "hidden_label": "Masqués",
                 "empty_online": "Il n'y a actuellement personne en ligne",
                 "viewing_unknown": "Navigue sur le forum",
                 "viewing_page": "Consulte {page}",
-                "title": "Statistiques en ligne"
+                "title": "Statistiques en ligne",
+                "hidden_users_count": "{count, plural, one {# masqué} other {# masqués}}",
+                "hidden_label": "Masqués"
             },
             "routes": {
                 "index": "toutes les discussions",
@@ -30,7 +34,14 @@
                 "search": "recherche",
                 "generic": "le forum",
                 "private_discussion": "une conversation privée",
-                "arena": "Se bat dans l'arène"
+                "arena": "Se bat dans l'arène",
+                "talmiar_guide": "",
+                "arenarium_guide": "",
+                "shopping": "",
+                "designing_cards": "",
+                "doing_quests": "",
+                "viewing_hall_of_fame": "",
+                "showing_off_badges": ""
             },
             "aria": {
                 "expand": "Afficher les utilisateurs en ligne",
@@ -46,8 +57,6 @@
                 "show_online_users_help": "Active le bloc « En ligne » dans le widget",
                 "show_online_guests": "Afficher le compteur des invités",
                 "show_online_guests_help": "Nombre approximatif de visiteurs non authentifiés, calculé à partir des empreintes IP et User-Agent",
-                "show_hidden_users": "Afficher le compteur des utilisateurs masqués",
-                "show_hidden_users_help": "Nombre d'utilisateurs masqués, sans révéler leur identité",
                 "include_guests_in_total": "Inclure les invités dans le nombre total des utilisateurs en ligne",
                 "exclude_bots": "Exclure les robots du compteur des invités",
                 "exclude_bots_help": "Empêche les robots des moteurs de recherche de gonfler le compteur des invités",
@@ -68,7 +77,9 @@
                 "heartbeat_interval": "Intervalle depuis le dernier pouls d'activité — en secondes",
                 "heartbeat_interval_help": "Fréquence à laquelle un onglet actif envoie un signal de présence. Des valeurs plus faibles offrent une meilleure précision, mais génèrent davantage de requêtes en arrière-plan",
                 "max_avatars": "Nombre maximal d'avatars dans le widget",
-                "max_avatars_help": "Nombre d'avatars à afficher dans le widget. Les autres sont masqués et remplacés par un compteur « +N »"
+                "max_avatars_help": "Nombre d'avatars à afficher dans le widget. Les autres sont masqués et remplacés par un compteur « +N »",
+                "show_hidden_users": "Afficher le compteur des utilisateurs masqués",
+                "show_hidden_users_help": "Nombre d'utilisateurs masqués, sans révéler leur identité"
             },
             "permissions": {
                 "view_online_users": "Afficher les utilisateurs en ligne dans le widget",

@@ -5,18 +5,22 @@
                 "online_users": "Онлайн",
                 "online_users_count": "{count, plural, one {Користувачів: #} other {Користувачів: #}}",
                 "online_guests_count": "{count, plural, one {Гостей: #} other {Гостей: #}}",
-                "hidden_users_count": "{count, plural, one {Прихованих: #} other {Прихованих: #}}",
                 "total_users": "{count, plural, one {користувач} few {користувачі} many {користувачів} other {користувача}}",
                 "discussions": "{count, plural, one {обговорення} few {обговорення} many {обговорень} other {обговорення}}",
                 "posts": "{count, plural, one {допис} few {дописи} many {дописів} other {допису}}",
                 "latest_registration": "останній зареєстрований користувач",
                 "online_label": "Онлайн",
+                "daily_label": "",
+                "empty_daily": "",
+                "daily_expand": "",
+                "daily_collapse": "",
                 "guests_label": "Гості",
-                "hidden_label": "Приховано",
                 "empty_online": "Зараз нікого немає в мережі",
                 "viewing_unknown": "Переглядає форум",
                 "viewing_page": "Переглядає {page}",
-                "title": "Статистика присутності"
+                "title": "Статистика присутності",
+                "hidden_users_count": "{count, plural, one {Прихованих: #} other {Прихованих: #}}",
+                "hidden_label": "Приховано"
             },
             "routes": {
                 "index": "усі обговорення",
@@ -30,7 +34,14 @@
                 "search": "пошук",
                 "generic": "форум",
                 "private_discussion": "приватну розмову",
-                "arena": "Змагається в Arena"
+                "arena": "Змагається в Arena",
+                "talmiar_guide": "",
+                "arenarium_guide": "",
+                "shopping": "",
+                "designing_cards": "",
+                "doing_quests": "",
+                "viewing_hall_of_fame": "",
+                "showing_off_badges": ""
             },
             "aria": {
                 "expand": "Показати користувачів у мережі",
@@ -46,8 +57,6 @@
                 "show_online_users_help": "Вмикає у віджеті блок «Онлайн»",
                 "show_online_guests": "Показувати лічильник гостей",
                 "show_online_guests_help": "Приблизна кількість відвідувачів без входу, визначена за поєднанням IP та User-Agent",
-                "show_hidden_users": "Показувати кількість прихованих користувачів",
-                "show_hidden_users_help": "Кількість прихованих користувачів без розкриття їхніх імен",
                 "include_guests_in_total": "Враховувати гостей у кількості користувачів у мережі",
                 "exclude_bots": "Виключати ботів із лічильника гостей",
                 "exclude_bots_help": "Не враховує пошукових роботів у кількості гостей",
@@ -68,7 +77,9 @@
                 "heartbeat_interval": "Інтервал оновлення присутності (секунди)",
                 "heartbeat_interval_help": "Як часто активна вкладка надсилає запит про присутність. Менші значення підвищують точність, але створюють більше фонових запитів",
                 "max_avatars": "Максимальна кількість аватарів у віджеті",
-                "max_avatars_help": "Кількість аватарів у віджеті. Решта відображаються лічильником «+N»"
+                "max_avatars_help": "Кількість аватарів у віджеті. Решта відображаються лічильником «+N»",
+                "show_hidden_users": "Показувати кількість прихованих користувачів",
+                "show_hidden_users_help": "Кількість прихованих користувачів без розкриття їхніх імен"
             },
             "permissions": {
                 "view_online_users": "Переглядати користувачів у мережі у віджеті",

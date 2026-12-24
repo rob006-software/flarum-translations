@@ -5,18 +5,22 @@
                 "online_users": "Online",
                 "online_users_count": "{count, plural, one {# Benutzer} other {# Benutzer}}",
                 "online_guests_count": "{count, plural, one {# Gast} other {# Gäste}}",
-                "hidden_users_count": "{count, plural, one {# verborgen} other {# verborgen}}",
                 "total_users": "{count, plural, one {Benutzer} other {Benutzer}}",
                 "discussions": "{count, plural, one {Diskussion} other {Diskussionen}}",
                 "posts": "{count, plural, one {Beitrag} other {Beiträge}}",
                 "latest_registration": "neuester Benutzer",
                 "online_label": "Online",
+                "daily_label": "",
+                "empty_daily": "",
+                "daily_expand": "",
+                "daily_collapse": "",
                 "guests_label": "Gäste",
-                "hidden_label": "Verborgen",
                 "empty_online": "Derzeit ist niemand online",
                 "viewing_unknown": "Stöbert im Forum",
                 "viewing_page": "Liest {page}",
-                "title": "Online-Statistiken"
+                "title": "Online-Statistiken",
+                "hidden_users_count": "{count, plural, one {# verborgen} other {# verborgen}}",
+                "hidden_label": "Verborgen"
             },
             "routes": {
                 "index": "alle Diskussionen",
@@ -30,7 +34,14 @@
                 "search": "Suche",
                 "generic": "das Forum",
                 "private_discussion": "eine private Diskussion",
-                "arena": "Kämpfe in der Arena"
+                "arena": "Kämpfe in der Arena",
+                "talmiar_guide": "",
+                "arenarium_guide": "",
+                "shopping": "",
+                "designing_cards": "",
+                "doing_quests": "",
+                "viewing_hall_of_fame": "",
+                "showing_off_badges": ""
             },
             "aria": {
                 "expand": "Online-Benutzer anzeigen",
@@ -46,8 +57,6 @@
                 "show_online_users_help": "Aktiviert den Online-Block im Widget",
                 "show_online_guests": "Gastzähler anzeigen",
                 "show_online_guests_help": "Ungefähre Anzahl nicht authentifizierter Besucher auf Basis von IP- und User-Agent-Fingerabdrücken",
-                "show_hidden_users": "Anzahl der versteckten Benutzer anzeigen",
-                "show_hidden_users_help": "Anzahl der anonymen Nutzer, ohne deren Identität preiszugeben",
                 "include_guests_in_total": "Gäste bei der Online-Zählung mit einbeziehen",
                 "exclude_bots": "Bots bei Zählung der Gäste ausschließen",
                 "exclude_bots_help": "Verhindert, dass Suchmaschinen-Crawler den Gästezähler in die Höhe treiben",
@@ -68,7 +77,9 @@
                 "heartbeat_interval": "Intervall des Aktivitätsherzschlags – in Sekunden",
                 "heartbeat_interval_help": "Wie oft ein aktiver Tab einen Präsenz-Ping sendet. Niedrigere Werte sind genauer, verursachen jedoch mehr Hintergrundanfragen",
                 "max_avatars": "Maximaler Anzahl an Avataren im Widget",
-                "max_avatars_help": "Wie viele Avatare sollen im Widget angezeigt werden? Alle weiteren werden zu einem „+N“-Zähler zusammengefasst."
+                "max_avatars_help": "Wie viele Avatare sollen im Widget angezeigt werden? Alle weiteren werden zu einem „+N“-Zähler zusammengefasst.",
+                "show_hidden_users": "Anzahl der versteckten Benutzer anzeigen",
+                "show_hidden_users_help": "Anzahl der anonymen Nutzer, ohne deren Identität preiszugeben"
             },
             "permissions": {
                 "view_online_users": "Aktuelle Online-Benutzer im Widget anzeigen",

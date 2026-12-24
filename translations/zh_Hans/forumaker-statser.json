@@ -5,18 +5,22 @@
                 "online_users": "在线",
                 "online_users_count": "{count} 位用户",
                 "online_guests_count": "{count} 位访客",
-                "hidden_users_count": "{count} 位隐身用户",
                 "total_users": "用户",
                 "discussions": "讨论",
                 "posts": "帖子",
                 "latest_registration": "最新注册用户",
                 "online_label": "在线",
+                "daily_label": "",
+                "empty_daily": "",
+                "daily_expand": "",
+                "daily_collapse": "",
                 "guests_label": "访客",
-                "hidden_label": "隐身",
                 "empty_online": "当前无人在线",
                 "viewing_unknown": "正在浏览论坛",
                 "viewing_page": "正在浏览：{page}",
-                "title": "在线统计"
+                "title": "在线统计",
+                "hidden_users_count": "{count} 位隐身用户",
+                "hidden_label": "隐身"
             },
             "routes": {
                 "index": "全部讨论",
@@ -30,7 +34,14 @@
                 "search": "搜索",
                 "generic": "论坛",
                 "private_discussion": "私密主题",
-                "arena": "正在竞技场对战"
+                "arena": "正在竞技场对战",
+                "talmiar_guide": "",
+                "arenarium_guide": "",
+                "shopping": "",
+                "designing_cards": "",
+                "doing_quests": "",
+                "viewing_hall_of_fame": "",
+                "showing_off_badges": ""
             },
             "aria": {
                 "expand": "显示在线用户",
@@ -46,8 +57,6 @@
                 "show_online_users_help": "在小组件中显示在线用户区域",
                 "show_online_guests": "显示在线访客人数",
                 "show_online_guests_help": "根据 IP 和 User-Agent 指纹估算未登录访客人数",
-                "show_hidden_users": "显示隐身用户人数",
-                "show_hidden_users_help": "仅显示隐身用户人数，不显示其身份",
                 "include_guests_in_total": "在线总人数包含访客",
                 "exclude_bots": "从访客人数中排除机器人",
                 "exclude_bots_help": "避免搜索引擎爬虫导致访客人数虚高",
@@ -68,7 +77,9 @@
                 "heartbeat_interval": "活动状态更新间隔（秒）",
                 "heartbeat_interval_help": "设置活动页面发送状态更新请求的频率。间隔越短，在线状态越准确，但后台请求也会越多",
                 "max_avatars": "小组件最多显示头像数",
-                "max_avatars_help": "设置小组件最多显示多少个头像，其余用户将合并显示为「+N」"
+                "max_avatars_help": "设置小组件最多显示多少个头像，其余用户将合并显示为「+N」",
+                "show_hidden_users": "显示隐身用户人数",
+                "show_hidden_users_help": "仅显示隐身用户人数，不显示其身份"
             },
             "permissions": {
                 "view_online_users": "查看小组件中的在线用户",
