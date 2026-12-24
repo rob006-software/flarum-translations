@@ -77,14 +77,17 @@
                 "exclusive_set_help": ""
             },
             "composer": {
+                "loading_preview": "",
                 "md_bold": "粗体",
                 "md_italic": "斜体",
                 "md_strike": "删除线",
                 "md_link": "插入链接",
                 "md_quote": "引用",
                 "md_list": "无序列表",
-                "md_code": "行内代码",
-                "loading_preview": ""
+                "md_code": "行内代码"
+            },
+            "editor": {
+                "scribe_off": ""
             },
             "home": {
                 "title": "",
@@ -248,10 +251,10 @@
                 "locked": "已锁定",
                 "reply_placeholder": "写下回复…",
                 "reply_button": "回复",
+                "post_button": "",
                 "join_to_reply": "加入此社群后即可回复。",
                 "post_reply": "发表回复",
                 "more_options": "更多选项",
-                "upload_image": "添加附件",
                 "edited": "（已编辑）",
                 "edit": "编辑",
                 "save_edit": "保存",
@@ -283,6 +286,7 @@
                 "poll_add_option": "添加选项",
                 "load_more_short": "加载更多",
                 "load_more_failed": "无法加载更多回复，点击重试。",
+                "upload_image": "添加附件",
                 "new_button": "新建讨论",
                 "start_button": "发起讨论",
                 "create_title": "发起讨论",

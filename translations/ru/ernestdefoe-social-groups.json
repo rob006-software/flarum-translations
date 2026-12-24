@@ -77,14 +77,17 @@
                 "exclusive_set_help": ""
             },
             "composer": {
+                "loading_preview": "",
                 "md_bold": "Жирный",
                 "md_italic": "Курсив",
                 "md_strike": "Зачёркнутый",
                 "md_link": "Вставить ссылку",
                 "md_quote": "Цитата",
                 "md_list": "Маркированный список",
-                "md_code": "Встроенный код",
-                "loading_preview": ""
+                "md_code": "Встроенный код"
+            },
+            "editor": {
+                "scribe_off": ""
             },
             "home": {
                 "title": "",
@@ -248,10 +251,10 @@
                 "locked": "Закрыто",
                 "reply_placeholder": "Напишите ответ…",
                 "reply_button": "Отправить",
+                "post_button": "",
                 "join_to_reply": "Вступите в группу, чтобы ответить.",
                 "post_reply": "Ответить",
                 "more_options": "Дополнительные параметры",
-                "upload_image": "Прикрепить файл",
                 "edited": "(отредактировано)",
                 "edit": "Править",
                 "save_edit": "Сохранить",
@@ -283,6 +286,7 @@
                 "poll_add_option": "Добавить вариант",
                 "load_more_short": "Загрузить ещё",
                 "load_more_failed": "Не удалось загрузить ответы. Нажмите, чтобы попробовать снова.",
+                "upload_image": "Прикрепить файл",
                 "new_button": "Новая тема",
                 "start_button": "Создать тему",
                 "create_title": "Создать тему",

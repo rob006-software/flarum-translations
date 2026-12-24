@@ -75,14 +75,10 @@
                 "exclusive_set_help": "Groups with the same set name allow one membership between them: joining one means leaving the other. Leave empty for an ordinary group. Members already in two groups of a set keep both. Only forum admins see this."
             },
             "composer": {
-                "md_bold": "Bold",
-                "md_italic": "Italic",
-                "md_strike": "Strikethrough",
-                "md_link": "Insert link",
-                "md_quote": "Quote",
-                "md_list": "Bulleted list",
-                "md_code": "Inline code",
                 "loading_preview": "Loading preview…"
+            },
+            "editor": {
+                "scribe_off": "This was written with the Scribe editor, which is switched off on this forum. It still shows as it did. To edit it without losing its formatting, an admin can switch Scribe back on."
             },
             "home": {
                 "title": "Home",
@@ -246,10 +242,10 @@
                 "locked": "Locked",
                 "reply_placeholder": "Write a reply…",
                 "reply_button": "Reply",
+                "post_button": "Post",
                 "join_to_reply": "Join this group to reply.",
                 "post_reply": "Post reply",
                 "more_options": "More options",
-                "upload_image": "Attach file",
                 "edited": "(edited)",
                 "edit": "Edit",
                 "save_edit": "Save",
