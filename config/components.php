@@ -1052,7 +1052,7 @@ return [
 		'__builtInLanguages' => ['ru'],
 	],
 	'forumaker-magicbb' => [
-		'tag' => 'https://raw.githubusercontent.com/forumaker/magicbb/3.1.0/resources/locale/en.yml',
+		'tag' => 'https://raw.githubusercontent.com/forumaker/magicbb/3.2.0/resources/locale/en.yml',
 	],
 	'forumaker-magicdice' => [
 		'tag' => 'https://raw.githubusercontent.com/forumaker/magicdice/3.1.0/resources/locale/en.yml',
