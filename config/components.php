@@ -1269,7 +1269,7 @@ return [
 		'tag' => 'https://linkrobins.com/KBExit/flarum-markdown-widget/raw/v2.0.0/locale/en.yml',
 	],
 	'kbexit-mobile-logo' => [
-		'tag' => 'https://linkrobins.com/Karl/flarum-mobile-logo/raw/v2.0.0/locale/en.yml',
+		'tag' => 'https://linkrobins.com/KBExit/flarum-mobile-logo/raw/v2.0.0/locale/en.yml',
 	],
 	'kbexit-op' => [
 		'tag' => 'https://linkrobins.com/Karl/flarum-op/raw/v2.0.0/locale/en.yml',
