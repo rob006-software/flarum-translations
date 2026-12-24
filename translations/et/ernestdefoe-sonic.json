@@ -14,14 +14,14 @@
             "password_saved": "",
             "drivers_label": "",
             "drivers_help": "",
-            "use_for_discussions": "",
-            "use_for_posts": "",
-            "use_for_users": "",
-            "status_label": "",
-            "status_button": "",
+            "use_for_discussions": "Vestluse otsimine",
+            "use_for_posts": "Postituse otsimine",
+            "use_for_users": "Kasutaja otsimine",
+            "status_label": "Ühendus",
+            "status_button": "Kontrolli ühendust",
             "status_ok": "",
             "error": {
-                "not_configured": "",
+                "not_configured": "Sisesta host ja kõigepealt salvesta.",
                 "unreachable": "",
                 "timeout": "",
                 "auth_failed": "",
@@ -29,8 +29,8 @@
             },
             "rebuild_label": "",
             "rebuild_help": "",
-            "rebuild_button": "",
-            "rebuild_queued": "",
+            "rebuild_button": "Ehita indeks uuesti",
+            "rebuild_queued": "Uuesti ehitamine käivitatud.",
             "rebuild_failed": ""
         }
     }
