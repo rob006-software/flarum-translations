@@ -1239,7 +1239,7 @@ return [
 		'tag' => 'https://linkrobins.com/KBExit/flarum-auto-lock/raw/v2.0.0/locale/en.yml',
 	],
 	'kbexit-auto-verify' => [
-		'tag' => 'https://linkrobins.com/Karl/flarum-auto-verify/raw/v2.0.0/locale/en.yml',
+		'tag' => 'https://linkrobins.com/KBExit/flarum-auto-verify/raw/v2.0.0/locale/en.yml',
 	],
 	'kbexit-badge-labels' => [
 		'tag' => 'https://linkrobins.com/Karl/flarum-badge-labels/raw/v3.0.0/locale/en.yml',
