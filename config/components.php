@@ -1260,7 +1260,7 @@ return [
 		'tag' => 'https://linkrobins.com/KBExit/flarum-font-sizer/raw/v2.0.0/locale/en.yml',
 	],
 	'kbexit-html-widget' => [
-		'tag' => 'https://linkrobins.com/Karl/flarum-html-widget/raw/v2.0.0/locale/en.yml',
+		'tag' => 'https://linkrobins.com/KBExit/flarum-html-widget/raw/v2.0.0/locale/en.yml',
 	],
 	'kbexit-link-gate' => [
 		'tag' => 'https://linkrobins.com/Karl/flarum-link-gate/raw/v3.0.0/locale/en.yml',
