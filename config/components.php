@@ -1214,7 +1214,7 @@ return [
 		'tag' => 'https://linkrobins.com/KBExit/flarum-discussion-banners/raw/v1.1.2/locale/en.yml',
 	],
 	'kbexit-link-gate' => [
-		'tag' => 'https://linkrobins.com/Karl/flarum-link-gate/raw/v1.0.0/locale/en.yml',
+		'tag' => 'https://linkrobins.com/KBExit/flarum-link-gate/raw/v1.0.0/locale/en.yml',
 	],
 	'kilowhat-audit-pro' => [
 		'tag' => 'https://raw.githubusercontent.com/flarum-com/premium-translations/84b06a54d8679050557844666ca9436064cb016b/kilowhat-audit-pro.yml',
