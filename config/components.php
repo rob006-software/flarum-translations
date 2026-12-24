@@ -1068,7 +1068,7 @@ return [
 		'__builtInLanguages' => ['ru'],
 	],
 	'forumaker-statser' => [
-		'tag' => 'https://raw.githubusercontent.com/forumaker/Statser/3.1.0/locale/en.yml',
+		'tag' => 'https://raw.githubusercontent.com/forumaker/Statser/3.2.0/locale/en.yml',
 		'__builtInLanguages' => ['ru'],
 	],
 	'forumaker-steam-oauth' => [
