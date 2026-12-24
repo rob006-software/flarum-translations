@@ -3595,6 +3595,16 @@
                 "delete_description": "7c42b9275d4d4b27021a3e3af9d88f73 7c42b9275d4d4b27021a3e3af9d88f73",
                 "export_description": "5b9dc4b686a8f3d0729b94e4bea4d29b 5b9dc4b686a8f3d0729b94e4bea4d29b"
             }
+        },
+        "flarum-audit": {
+            "lib": {
+                "browser": {
+                    "user": {
+                        "logged_in_with_passkey": "d537ae00ee70cc2c40ee14f814fd7ec8 d537ae00ee70cc2c40ee14f814fd7ec8",
+                        "passkey_added": "ea91625636e8c335bc7447dca8f8cca8 ea91625636e8c335bc7447dca8f8cca8"
+                    }
+                }
+            }
         }
     },
     "datlechin-placements.json": {
@@ -23515,7 +23525,10 @@
                         "help": "6747631baf5d5c53d612fe3f5697eb40 6747631baf5d5c53d612fe3f5697eb40",
                         "label": "3cf7b77ab17b6ec352cdd31bcf099154 3cf7b77ab17b6ec352cdd31bcf099154"
                     },
+                    "public_poll_error": "461cc5758c2ce26e29af472b6135244a 461cc5758c2ce26e29af472b6135244a",
+                    "public_poll_has_votes": "12b7f24e44da0903300e7c6cca246fa9 12b7f24e44da0903300e7c6cca246fa9",
                     "public_poll_label": "da619af7a03058956ef5a29eb20968e0 da619af7a03058956ef5a29eb20968e0",
+                    "public_poll_turning_off": "78aa4ec43d23e7afd366f4898d38d928 78aa4ec43d23e7afd366f4898d38d928",
                     "question_placeholder": "7715636d2deccc6f6edb6ebe342248ec 7715636d2deccc6f6edb6ebe342248ec",
                     "settings_label": "a28d9f8c19797d7c9977d984b0f48384 a28d9f8c19797d7c9977d984b0f48384",
                     "submit": "b97d23bf800ff592f7afe97a29921271 b97d23bf800ff592f7afe97a29921271",
@@ -27869,6 +27882,7 @@
                 "settings": {
                     "add_button": "2524fe24428f93c379b8db500e6ba301 2524fe24428f93c379b8db500e6ba301",
                     "add_notification_type": "2524fe24428f93c379b8db500e6ba301 2524fe24428f93c379b8db500e6ba301",
+                    "delete_button": "1010b01ca33474b21dfca7411a13552c 1010b01ca33474b21dfca7411a13552c",
                     "delete_confirm": "8ee708068b42d4c8921bbde426e53cc8 8ee708068b42d4c8921bbde426e53cc8",
                     "edit_notification_type": "7f8067ab67fe761e12b800476cac89c0 7f8067ab67fe761e12b800476cac89c0",
                     "fields": {
@@ -28564,7 +28578,7 @@
                     "show_sticky_highlight_label": "e1cd98ffd0d23126a3e996b2baab5b42 e1cd98ffd0d23126a3e996b2baab5b42",
                     "show_tag_sticky_help": "116556f455f7504f010e8d299a22a73f 116556f455f7504f010e8d299a22a73f",
                     "show_tag_sticky_label": "970092b01b58c433bda0b5ad41ba3bf7 970092b01b58c433bda0b5ad41ba3bf7",
-                    "stickiest_icon_help": "672d22c9ff26137f9a490083e03a2def 672d22c9ff26137f9a490083e03a2def",
+                    "stickiest_icon_help": "2957f290b70fe82058e484e92da44a11 2957f290b70fe82058e484e92da44a11",
                     "stickiest_icon_label": "6459a3e6ce1ce1221dcb45876bf1c665 6459a3e6ce1ce1221dcb45876bf1c665"
                 }
             },
