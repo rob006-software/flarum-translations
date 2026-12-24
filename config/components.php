@@ -1205,7 +1205,7 @@ return [
 		'tag' => 'https://raw.githubusercontent.com/katosdev/signature/1.6/locale/en.yml',
 	],
 	'kbexit-badge-labels' => [
-		'tag' => 'https://linkrobins.com/Karl/flarum-badge-labels/raw/v1.4.0/locale/en.yml',
+		'tag' => 'https://linkrobins.com/KBExit/flarum-badge-labels/raw/v1.4.0/locale/en.yml',
 	],
 	'kbexit-birdseye' => [
 		'tag' => 'https://linkrobins.com/Karl/flarum-birdseye/raw/v1.7.1/locale/en.yml',
