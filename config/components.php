@@ -1254,7 +1254,7 @@ return [
 		'tag' => 'https://linkrobins.com/KBExit/flarum-countdown-widget/raw/v2.0.0/locale/en.yml',
 	],
 	'kbexit-discussion-banners' => [
-		'tag' => 'https://linkrobins.com/Karl/flarum-discussion-banners/raw/v3.0.0/locale/en.yml',
+		'tag' => 'https://linkrobins.com/KBExit/flarum-discussion-banners/raw/v3.0.0/locale/en.yml',
 	],
 	'kbexit-font-sizer' => [
 		'tag' => 'https://linkrobins.com/Karl/flarum-font-sizer/raw/v2.0.0/locale/en.yml',
