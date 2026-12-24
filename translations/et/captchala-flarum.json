@@ -4,17 +4,17 @@
             "settings": {
                 "app_key_label": "Rakenduse võti",
                 "app_key_help": "",
-                "app_secret_label": "",
+                "app_secret_label": "Rakenduse saladus",
                 "app_secret_help": "",
                 "product_label": "Vidina režiim",
                 "product_help": "",
                 "product_options": {
                     "bind": "",
                     "popup": "",
-                    "float": "",
+                    "float": "Hõljuv vidin",
                     "embed": ""
                 },
-                "lang_label": "",
+                "lang_label": "Keel",
                 "lang_help": "",
                 "signup": "=> core.forum.sign_up.title",
                 "signin": "=> core.forum.log_in.title",
@@ -22,11 +22,11 @@
                 "post": ""
             },
             "test": {
-                "title": "",
+                "title": "Testi ühendust",
                 "help_text": "",
-                "button": "",
-                "success": "",
-                "failure": ""
+                "button": "Testi ühendust",
+                "success": "Ühendus on OK.",
+                "failure": "Ühendus ebaõnnestus: {reason}"
             }
         },
         "lib": {
