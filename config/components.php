@@ -1076,7 +1076,7 @@ return [
 		'__builtInLanguages' => ['ru'],
 	],
 	'forumaker-vk-oauth' => [
-		'tag' => 'https://raw.githubusercontent.com/forumaker/VK-Oauth/3.1.0/resources/locale/en.yml',
+		'tag' => 'https://raw.githubusercontent.com/forumaker/VK-Oauth/3.2.0/resources/locale/en.yml',
 		'__builtInLanguages' => ['ru'],
 	],
 	'forumaker-yandex-oauth' => [
