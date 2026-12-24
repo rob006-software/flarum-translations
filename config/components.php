@@ -1622,7 +1622,7 @@ return [
 		'__builtInLanguages' => ['fr'],
 	],
 	'walsgit-discussion-cards' => [
-		'tag' => 'https://raw.githubusercontent.com/WalsGit/flarum-discussion-cards/2.1.0/locale/en.yml',
+		'tag' => 'https://raw.githubusercontent.com/WalsGit/flarum-discussion-cards/2.1.1/locale/en.yml',
 		'__builtInLanguages' => ['fr'],
 	],
 	'walsgit-recycle-bin' => [
