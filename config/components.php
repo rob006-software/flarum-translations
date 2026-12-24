@@ -1211,7 +1211,7 @@ return [
 		'tag' => 'https://linkrobins.com/KBExit/flarum-birdseye/raw/v1.7.1/locale/en.yml',
 	],
 	'kbexit-discussion-banners' => [
-		'tag' => 'https://linkrobins.com/Karl/flarum-discussion-banners/raw/v1.1.2/locale/en.yml',
+		'tag' => 'https://linkrobins.com/KBExit/flarum-discussion-banners/raw/v1.1.2/locale/en.yml',
 	],
 	'kbexit-link-gate' => [
 		'tag' => 'https://linkrobins.com/Karl/flarum-link-gate/raw/v1.0.0/locale/en.yml',
