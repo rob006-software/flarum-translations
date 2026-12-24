@@ -1287,7 +1287,7 @@ return [
 		'tag' => 'https://linkrobins.com/KBExit/flarum-toc/raw/v2.0.0/locale/en.yml',
 	],
 	'kbexit-warble' => [
-		'tag' => 'https://linkrobins.com/Karl/flarum-warble/raw/v2.0.0/locale/en.yml',
+		'tag' => 'https://linkrobins.com/KBExit/flarum-warble/raw/v2.0.0/locale/en.yml',
 	],
 	'kbexit-wiki' => [
 		'tag' => 'https://linkrobins.com/Karl/flarum-wiki/raw/v2.0.0/locale/en.yml',
