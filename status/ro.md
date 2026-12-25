@@ -2790,7 +2790,7 @@
 	<tr>
 		<td>
 			<span title="Compatible with recent Flarum">🟢</span>
-			<a href="https://linkrobins.com/Karl/flarum-birdseye.git" title="kbexit/birdseye"><code>kbexit/birdseye</code></a>
+			<a href="https://linkrobins.com/KBExit/flarum-birdseye.git" title="kbexit/birdseye"><code>kbexit/birdseye</code></a>
 		</td>
 		<td align="center">252<br /><img src="https://img.shields.io/badge/--32-brightgreen" alt="-32" title="Change from last week"></td>
 		<td align="center"><a href="https://packagist.org/packages/kbexit/birdseye/stats">22<br /><img src="https://img.shields.io/badge/-%2B8-brightgreen" alt="+8" title="Change from last week"></a></td>
@@ -3560,7 +3560,7 @@
 	<tr>
 		<td>
 			<span title="Compatible with recent Flarum">🟢</span>
-			<a href="https://linkrobins.com/Karl/flarum-badge-labels.git" title="kbexit/badge-labels"><code>kbexit/badge-labels</code></a>
+			<a href="https://linkrobins.com/KBExit/flarum-badge-labels.git" title="kbexit/badge-labels"><code>kbexit/badge-labels</code></a>
 		</td>
 		<td align="center">322<br /><img src="https://img.shields.io/badge/--38-brightgreen" alt="-38" title="Change from last week"></td>
 		<td align="center"><a href="https://packagist.org/packages/kbexit/badge-labels/stats">6<br /><img src="https://img.shields.io/badge/-%2B3-brightgreen" alt="+3" title="Change from last week"></a></td>
@@ -3802,7 +3802,7 @@
 	<tr>
 		<td>
 			<span title="Compatible with recent Flarum">🟢</span>
-			<a href="https://linkrobins.com/Karl/flarum-discussion-banners.git" title="kbexit/discussion-banners"><code>kbexit/discussion-banners</code></a>
+			<a href="https://linkrobins.com/KBExit/flarum-discussion-banners.git" title="kbexit/discussion-banners"><code>kbexit/discussion-banners</code></a>
 		</td>
 		<td align="center">344<br /><img src="https://img.shields.io/badge/--17-brightgreen" alt="-17" title="Change from last week"></td>
 		<td align="center"><a href="https://packagist.org/packages/kbexit/discussion-banners/stats">4<br /><img src="https://img.shields.io/badge/-%2B1-brightgreen" alt="+1" title="Change from last week"></a></td>
@@ -4209,7 +4209,7 @@
 	<tr>
 		<td>
 			<span title="Compatible with recent Flarum">🟢</span>
-			<a href="https://linkrobins.com/Karl/flarum-link-gate.git" title="kbexit/link-gate"><code>kbexit/link-gate</code></a>
+			<a href="https://linkrobins.com/KBExit/flarum-link-gate.git" title="kbexit/link-gate"><code>kbexit/link-gate</code></a>
 		</td>
 		<td align="center">381<br /><img src="https://img.shields.io/badge/-%2B1-red" alt="+1" title="Change from last week"></td>
 		<td align="center"><a href="https://packagist.org/packages/kbexit/link-gate/stats">2<br /><img src="https://img.shields.io/badge/-%7E-lightgrey" alt="~" title="Change from last week"></a></td>
