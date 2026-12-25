@@ -1450,7 +1450,7 @@ return [
 		'__builtInLanguages' => ['pt_BR'],
 	],
 	'ramon-canela' => [
-		'tag' => 'https://raw.githubusercontent.com/ram0ng1/canela/v0.2.12/locale/en.yml',
+		'tag' => 'https://raw.githubusercontent.com/ram0ng1/canela/v0.2.13/locale/en.yml',
 		'__builtInLanguages' => ['ja', 'pt_BR'],
 	],
 	'ramon-chat' => [
