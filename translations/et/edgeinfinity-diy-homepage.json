@@ -4,118 +4,118 @@
             "guest": "Külaline",
             "home": "Avaleht",
             "community": "MEIE KOGUKOND",
-            "sidebar": "",
-            "view_all": "",
-            "read_more": "",
+            "sidebar": "Kogukonna vidinad",
+            "view_all": "Vaata kõiki",
+            "read_more": "Loe lisa",
             "search": "Otsi",
-            "search_placeholder": "",
+            "search_placeholder": "Otsi vestlusi, ideesid ja vastuseid…",
             "notice_default": "",
-            "empty": "",
-            "empty_home": "",
-            "no_image": "",
-            "load_error": "",
-            "retry": "",
-            "refresh_retry": "",
-            "loading": "",
-            "deleted_user": "",
-            "reply_count": "",
-            "user_posts": "",
+            "empty": "Pole veel midagi näidata.",
+            "empty_home": "Sellel avalehel pole veel vidinaid.",
+            "no_image": "Pilti pole seadistatud.",
+            "load_error": "Selle sektsiooni laadimine ebaõnnestus.",
+            "retry": "Proovi uuesti",
+            "refresh_retry": "Uuendamine ebaõnnestus. Uuesti proovimiseks kliki.",
+            "loading": "Laadimine…",
+            "deleted_user": "Kustutatud kasutaja",
+            "reply_count": "{count} vastust",
+            "user_posts": "{count} postitust",
             "stats": {
-                "users": "",
-                "discussions": "",
-                "posts": "",
+                "users": "Liikmeid",
+                "discussions": "Vestlust",
+                "posts": "Postitust",
                 "online": "",
                 "recentPosts": "",
                 "recentUsers": "",
                 "recentDiscussions": "",
-                "postType": "",
-                "tagDiscussions": ""
+                "postType": "{type} postitust",
+                "tagDiscussions": "{tag} vestlust"
             }
         },
         "lib": {
-            "home": "",
+            "home": "Avaleht",
             "actions": {
-                "url": "",
-                "all": "",
-                "compose": "",
-                "signup": "",
-                "login": ""
+                "url": "Kohandatud link",
+                "all": "Sirvi vestluseid",
+                "compose": "Alusta vestlust",
+                "signup": "Liitu kogukonnaga",
+                "login": "Logi sisse"
             },
             "widgets": {
                 "html": {
-                    "name": "",
-                    "title": ""
+                    "name": "Kohandatud HTML",
+                    "title": "Kohandatud sisu"
                 },
                 "divider": {
-                    "name": "",
-                    "title": ""
+                    "name": "Eraldaja",
+                    "title": "Sektsioon"
                 },
                 "banner": {
-                    "name": "",
-                    "title": ""
+                    "name": "Bänner",
+                    "title": "Teretulemast"
                 },
                 "image": {
-                    "name": "",
-                    "title": ""
+                    "name": "Pilt",
+                    "title": "Fookuses"
                 },
                 "notice": {
-                    "name": "",
-                    "title": ""
+                    "name": "Teavitus",
+                    "title": "Hea teada"
                 },
                 "discussions": {
-                    "name": "",
-                    "title": ""
+                    "name": "Vestluse kogu",
+                    "title": "Viimased vestlused"
                 },
                 "users": {
-                    "name": "",
-                    "title": ""
+                    "name": "Kasutaja kogu",
+                    "title": "Kogukonna liikmed"
                 },
                 "stats": {
-                    "name": "",
-                    "title": ""
+                    "name": "Foorumi statistika",
+                    "title": "Kogukond ühe pilguga"
                 },
                 "links": {
-                    "name": "",
-                    "title": ""
+                    "name": "Lingid ja tegevused",
+                    "title": "Sirvi"
                 },
                 "search": {
-                    "name": "",
-                    "title": ""
+                    "name": "Otsi",
+                    "title": "Leia oma järgmine vestlus"
                 },
                 "fof": {
-                    "name": "",
-                    "title": ""
+                    "name": "FOF vidin",
+                    "title": "Kogukonna vidin"
                 }
             }
         },
         "admin": {
             "home_mode": "",
             "home_modes": {
-                "enabled": "",
-                "disabled": "",
-                "guests": ""
+                "enabled": "Sisse lülitatud (kõigi jaoks)",
+                "disabled": "Välja lülitatud",
+                "guests": "Ainult külalised"
             },
-            "variables": "",
+            "variables": "Tekstimuutujad",
             "variables_help": "",
             "variables_defaults": "",
             "variables_escape": "",
-            "button_style": "",
+            "button_style": "Nupu värv",
             "button_styles": {
                 "auto": "",
-                "primary": "",
-                "secondary": ""
+                "primary": "Peamine",
+                "secondary": "Teisejärguline"
             },
             "button_style_help": "",
             "no_bottom_padding": "",
             "no_bottom_margin": "",
             "spacing_help": "",
-            "stats_font_number": "",
-            "stats_font_label": "",
-            "font_size": "",
+            "stats_font_number": "Statistika numbrid",
+            "stats_font_label": "Staatistika sildid",
+            "font_size": "Teksti suurus (pikslit)",
             "font_family": "",
-            "font_weight": "",
-            "font_normal": "",
-            "font_bold": "",
+            "font_weight": "Teksti paksus",
+            "font_normal": "Tavaline",
+            "font_bold": "Rasvane",
             "stats_font_help": "",
             "intro": "",
             "nav_label": "",
@@ -128,29 +128,29 @@
             "loading_height": "",
             "loading_height_help": "",
             "fof_loading_help": "",
-            "animate_numbers": "",
+            "animate_numbers": "Numbri animatsioon",
             "number_animations": {
-                "none": "",
-                "traditional": "",
-                "mechanical": ""
+                "none": "Ei animeerita",
+                "traditional": "Tavaline",
+                "mechanical": "Mehhaaniline kell"
             },
             "number_animation_help": "",
-            "custom_font_size": "",
+            "custom_font_size": "Kohandatud teksti suurus (pikslites)",
             "custom_font_size_help": "",
             "custom_font_family": "",
             "custom_font_family_help": "",
-            "custom_font_color": "",
+            "custom_font_color": "Kohandatud teksti värv",
             "custom_font_color_help": "",
             "text_margin_bottom": "",
             "text_margin_bottom_help": "",
-            "default_margin_bottom": "",
+            "default_margin_bottom": "Vaikeväärtus on 14 px",
             "content_safe_width": "",
             "actions_safe_width": "",
             "content_safe_width_help": "",
             "default_safe_width": "",
-            "custom_font_default_size": "",
-            "custom_font_default_family": "",
-            "image_fit_manual": "",
+            "custom_font_default_size": "Vaikeväärtus on 24px",
+            "custom_font_default_family": "Päri teksti suurus",
+            "image_fit_manual": "käsitsi (kohandatus skaleerimine)",
             "image_scale_help": "",
             "hero_subtitle": "",
             "hero_subtitle_help": "",
@@ -163,17 +163,17 @@
             "guest_home": "",
             "routes_help": "",
             "sticky_sidebar": "",
-            "widget_settings": "",
-            "widget_type": "",
-            "add_widget": "",
-            "add_config_only": "",
-            "open_home": "",
+            "widget_settings": "Vidina seaded",
+            "widget_type": "Vidina liik",
+            "add_widget": "Lisa vidin",
+            "add_config_only": "Lisa ainult seadistusele",
+            "open_home": "Ava avaleht",
             "regions": {
-                "fullWidth": "",
-                "top": "",
-                "main": "",
-                "sidebar": "",
-                "configOnly": ""
+                "fullWidth": "Üleval (täislaiuses)",
+                "top": "Üleval",
+                "main": "Peamine",
+                "sidebar": "Parem veerg",
+                "configOnly": "Ainult seadistus"
             },
             "region_help": {
                 "fullWidth": "",
@@ -182,26 +182,26 @@
                 "sidebar": "",
                 "configOnly": ""
             },
-            "empty_region": "",
-            "region": "",
-            "audience": "",
+            "empty_region": "Selles piirkonnas pole vidinaid.",
+            "region": "Piirkond",
+            "audience": "Sihtgrupp",
             "audiences": {
-                "all": "",
-                "guests": "",
-                "members": ""
+                "all": "Kõik",
+                "guests": "Külalised",
+                "members": "Liikmed"
             },
-            "title": "",
-            "subtitle": "",
-            "icon": "",
-            "link_label": "",
-            "link_url": "",
-            "enabled": "",
-            "duplicate": "",
-            "remove": "",
-            "move_up": "",
-            "move_down": "",
-            "add_link": "",
-            "advanced": "",
+            "title": "Pealkiri",
+            "subtitle": "Alam pealkiri",
+            "icon": "Ikooni klassid",
+            "link_label": "Lingi silt",
+            "link_url": "Lingi URL",
+            "enabled": "Sisse lülitatud",
+            "duplicate": "Tee koopia",
+            "remove": "Eemalda",
+            "move_up": "Liiguta üles",
+            "move_down": "Liiguta alla",
+            "add_link": "Lisa link või tegevus",
+            "advanced": "JSON import / eksport",
             "json_help": "",
             "configuration": "",
             "apply_json": "",
@@ -211,31 +211,31 @@
             "choose_fof": "",
             "bridge_help": "",
             "fields": {
-                "html": "",
-                "dividerStyle": "",
+                "html": "HTML lähtekood",
+                "dividerStyle": "Jagaja stiil",
                 "height": "",
                 "eyebrow": "",
-                "text": "",
-                "imageUrl": "",
-                "actions": "",
-                "alt": "",
-                "url": "",
-                "caption": "",
-                "tone": "",
-                "query": "",
+                "text": "Tekst",
+                "imageUrl": "Pildi URL",
+                "actions": "Tegevuse nupud",
+                "alt": "Alternatiivne tekst",
+                "url": "Pildi lingi URL",
+                "caption": "Peldi pealkidi",
+                "tone": "Välimus",
+                "query": "Otsingupäring",
                 "ids": "",
-                "sort": "",
-                "limit": "",
+                "sort": "Sorteerimise järjekord",
+                "limit": "Kirjete arv",
                 "featured": "",
                 "showExcerpt": "",
                 "realtime": "",
                 "showBio": "",
-                "links": "",
+                "links": "Lingid ja tegevused",
                 "placeholder": "",
-                "widgetId": "",
-                "action": "",
-                "texts": "",
-                "stats": ""
+                "widgetId": "FoF vidin",
+                "action": "Tegevus",
+                "texts": "Tekstiplokid",
+                "stats": "Statistika"
             },
             "field_help": {
                 "realtime": "",
@@ -250,45 +250,45 @@
             },
             "options": {
                 "line": "",
-                "blank": "",
-                "latest": "",
-                "newest": "",
-                "replies": "",
-                "members": "",
-                "posts": "",
-                "discussions": "",
-                "soft": "",
+                "blank": "Tühi ruum",
+                "latest": "Viimased tegevused",
+                "newest": "Uuemad eespool",
+                "replies": "Enim vastuseid",
+                "members": "Uusimad liikmed",
+                "posts": "Enim postitusi",
+                "discussions": "Enim vestlusi",
+                "soft": "Pehme taust",
                 "plain": "",
                 "accent": ""
             },
             "online_permission": "",
             "radius": "",
             "radius_help": "",
-            "emphasized_titles": "",
+            "emphasized_titles": "Rõhuta vidina pealkirju",
             "title_style": "",
-            "override_heading": "",
+            "override_heading": "Luba ülekirjutused",
             "override_heading_help": "",
             "title_style_help": "",
             "title_styles": {
-                "inherit": "",
-                "fof": "",
-                "emphasized": ""
+                "inherit": "Kasuta lehe välimust",
+                "fof": "Standard",
+                "emphasized": "Rõhutatud"
             },
             "emphasized_help": "",
             "icon_image": "",
-            "show_icon": "",
+            "show_icon": "Näita juhtikooni",
             "show_heading": "",
-            "actions_align": "",
-            "theme_default": "",
-            "automatic": "",
-            "new_text": "",
-            "add_text": "",
-            "add_stat": "",
-            "text_kind": "",
+            "actions_align": "Tegevuse joondus",
+            "theme_default": "Jälgi teemat",
+            "automatic": "Automaatne silt",
+            "new_text": "Uus tekstiplokk",
+            "add_text": "Lisa tekstiplokk",
+            "add_stat": "Lisa statistika",
+            "text_kind": "Teksti stiil",
             "text_position": "",
-            "text_align": "",
+            "text_align": "Teksti joondus",
             "texts_help": "",
-            "background_mode": "",
+            "background_mode": "Taustarežiim",
             "background_help": "",
             "background_themes": {
                 "light": "",
@@ -296,22 +296,22 @@
             },
             "stats_help": "",
             "metric": "",
-            "stat_label": "",
+            "stat_label": "Kohandatud silt",
             "days": "",
             "minutes": "",
             "post_type": "",
             "tag_slug": "",
             "groups": {
                 "spacing": "",
-                "loading": "",
-                "hero": "",
-                "appearance": "",
-                "placement": "",
+                "loading": "Laadimine ja kohahoidjad",
+                "hero": "Lehe vänner",
+                "appearance": "Lehe välimus",
+                "placement": "Paigutus ja sihtgrupp",
                 "heading": "",
-                "content": "",
-                "actions": "",
-                "background": "",
-                "decoration": ""
+                "content": "Sisu",
+                "actions": "Lingid ja tegevused",
+                "background": "Taust",
+                "decoration": "Bänneri kaunistused"
             },
             "background": {
                 "leftColor": "",
@@ -323,49 +323,49 @@
                 "width": "",
                 "imageX": "",
                 "imageY": "",
-                "imageOpacity": "",
-                "imageFit": "",
+                "imageOpacity": "Pildi läbipaistmatus (0-1)",
+                "imageFit": "Pildi mahutamine",
                 "imageScale": ""
             },
             "decoration": {
                 "enabled": "",
                 "orbits": "",
-                "size": "",
-                "opacity": "",
+                "size": "Suurus (px)",
+                "opacity": "Läbipaistmatus (0-1)",
                 "x": "",
                 "y": ""
             },
             "metrics": {
-                "users": "",
-                "discussions": "",
+                "users": "Liikmed",
+                "discussions": "Vestlused",
                 "posts": "",
-                "online": "",
+                "online": "Kasutajaid lehel",
                 "recentPosts": "",
-                "recentUsers": "",
-                "recentDiscussions": "",
+                "recentUsers": "Uued liikmed",
+                "recentDiscussions": "Uued vestlused",
                 "postType": "",
                 "tagDiscussions": ""
             },
             "text_kinds": {
-                "eyebrow": "",
-                "title": "",
-                "body": "",
-                "caption": "",
-                "custom": ""
+                "eyebrow": "Väike silt",
+                "title": "Suur pealkiri",
+                "body": "Sisu",
+                "caption": "Pealkiri",
+                "custom": "Kohandatud"
             },
             "positions": {
-                "beforeActions": "",
-                "afterActions": ""
+                "beforeActions": "Enne tegevusi",
+                "afterActions": "Pärast tegevusi"
             },
             "align": {
-                "left": "",
-                "center": "",
-                "right": ""
+                "left": "Vasakul",
+                "center": "Keskel",
+                "right": "Paremal"
             },
             "background_modes": {
-                "theme": "",
-                "solid": "",
-                "gradient": ""
+                "theme": "Teema vaikeväärtus",
+                "solid": "Üks värv / üks pilt",
+                "gradient": "Värviüleminek / Kaks pilti"
             }
         }
     }
