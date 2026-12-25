@@ -2,7 +2,7 @@
 
 Translations for Estonian (`et`) are inherited from Flarum 1.x, but they can be adjusted
 independently after inheritance. This page lists all strings which have the same source string on both
-sides, but do not match between them: **7** are translated differently and **1180** are
+sides, but do not match between them: **7** are translated differently and **1179** are
 translated only in `et`. Altogether they cover **79** components.
 
 <!-- {% raw %} -->
@@ -21,7 +21,7 @@ translated only in `et`. Altogether they cover **79** components.
 | `flarum-audit` | 0 | [39](#flarum-audit-missing) |
 | `floxum-payments` | 0 | [3](#floxum-payments-missing) |
 | `fof-badges` | 0 | [155](#fof-badges-missing) |
-| `fof-best-answer` | 0 | [9](#fof-best-answer-missing) |
+| `fof-best-answer` | 0 | [8](#fof-best-answer-missing) |
 | `fof-blog` | 0 | [6](#fof-blog-missing) |
 | `fof-bookmarks` | 0 | [6](#fof-bookmarks-missing) |
 | `fof-categories` | 0 | [1](#fof-categories-missing) |
@@ -2778,16 +2778,6 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 
 ```diff
 +Sisesta 0 et välja lülitada. Kui postitus on pikem, kui määratud ridade arv, siis see lõigatakse postituse eelvaates sujuva üleminekuefektiga ära.
-```
-
-#### [`fof-best-answer.admin.settings.tags_info`](https://weblate.rob006.net/translate/flarum2/fof-best-answer/et/?q=context%3A%3D%22fof-best-answer.admin.settings.tags_info%22)
-
-> When a tag is Best Answer enabled, assign permissions to each user group that may set answers (own discussion, any discussion). Permissions may be assigned globally (for any Best Answer anabled tag), or on a per tag basis.
->
-
-```diff
-+Kui sildil on parima vastuse funktsioon lubatud, määra õigused igale kasutajarühmale, kes võib vastuseid määrata (oma vestluses, mis tahes vestluses). Õigusi saab määrata üldiselt (kõigile parima vastuse funktsiooniga siltidele) või iga sildi jaoks eraldi.
-+
 ```
 
 

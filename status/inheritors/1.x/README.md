@@ -11,7 +11,7 @@ are fully in sync and are not listed here.
 | [Czech](cs.md) (`cs`) | 37 | 128 | 15 |
 | [Danish](da.md) (`da`) | 2 | 346 | 10 |
 | [Dutch](nl.md) (`nl`) | 0 | 146 | 7 |
-| [Estonian](et.md) (`et`) | 7 | 1180 | 79 |
+| [Estonian](et.md) (`et`) | 7 | 1179 | 79 |
 | [French](fr.md) (`fr`) | 1 | 0 | 1 |
 | [German](de.md) (`de`) | 8 | 20 | 6 |
 | [German (formal)](de@formal.md) (`de@formal`) | 7 | 20 | 5 |
