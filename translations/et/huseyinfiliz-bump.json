@@ -13,8 +13,8 @@
             "tabs": {
                 "bump": "",
                 "absorber": "",
-                "group_overrides": "",
-                "recent_bumps": ""
+                "group_overrides": "Grupi ülekirjutused",
+                "recent_bumps": "Viimane tegevus"
             },
             "stats": {
                 "total_bumps": "",
@@ -23,8 +23,8 @@
                 "last_bump": "",
                 "no_bumps_yet": "",
                 "absorber_status": "",
-                "active": "",
-                "inactive": ""
+                "active": "Aktiivne",
+                "inactive": "Mitteaktiivne"
             },
             "settings": {
                 "section_absorber": "",
@@ -36,11 +36,11 @@
             "enable_absorber_help": "",
             "threshold_hours_label": "",
             "threshold_hours_help": "",
-            "absorber_tags_label": "",
+            "absorber_tags_label": "Rakenda siltidele",
             "absorber_tags_help": "",
             "enable_manual_label": "",
             "enable_manual_help": "",
-            "manual_bump_tags_label": "",
+            "manual_bump_tags_label": "Saadaval siltides",
             "manual_bump_tags_help": "",
             "manual_cooldown_label": "",
             "manual_cooldown_help": "",
@@ -58,43 +58,43 @@
                 "add_override": "",
                 "no_overrides": "",
                 "get_started": "",
-                "edit": "",
-                "remove": "",
+                "edit": "Muuda",
+                "remove": "Eemalda",
                 "confirm_remove": "",
-                "unlimited": "",
-                "using_global": ""
+                "unlimited": "Piiramatu",
+                "using_global": "(kasutatakse vaikeväärtust)"
             },
             "group_override_modal": {
-                "add_title": "",
-                "edit_title": "",
-                "select_group": "",
+                "add_title": "Lisa grupi ülekirjutus",
+                "edit_title": "Muuda grupi ülekirjutust",
+                "select_group": "Vali grupp",
                 "manual_section": "",
                 "absorber_section": "",
                 "use_global": "",
-                "custom_value": "",
+                "custom_value": "Kohandatud väärtus:",
                 "minus_one_disabled_zero_unlimited": "",
                 "zero_means_bypass": "",
-                "save": "",
-                "cancel": ""
+                "save": "Salvesta ülekirjutus",
+                "cancel": "Loobu"
             },
             "select_groups_modal": {
-                "title": "",
-                "select_button": "",
-                "no_groups": "",
-                "no_groups_selected": "",
-                "save": "",
-                "cancel": ""
+                "title": "Vali grupid",
+                "select_button": "Vali grupid",
+                "no_groups": "Ühtegi gruppi pole saadaval",
+                "no_groups_selected": "Ühtegi gruppi pole valitud",
+                "save": "Salvesta",
+                "cancel": "Loobu"
             },
             "recent_bumps": {
                 "title": "",
-                "loading": "",
+                "loading": "Laadimine...",
                 "no_bumps": "",
-                "showing": "",
-                "untitled": "",
-                "system": "",
-                "view_discussion": "",
-                "type_manual": "",
-                "type_auto": "",
+                "showing": "Näitatakse {count} tegevust",
+                "untitled": "Pealkirjata vestulused",
+                "system": "Süsteem",
+                "view_discussion": "Vaata vestlust",
+                "type_manual": "Käsitsi",
+                "type_auto": "Automaatne",
                 "type_absorber": ""
             }
         },
@@ -102,7 +102,7 @@
             "bump_button": "",
             "bump_button_cooldown": "",
             "bump_button_quota": "",
-            "bump_disabled": "",
+            "bump_disabled": "Välja lülitatud",
             "bump_success": "",
             "bump_error": "",
             "bump_cooldown": "",
