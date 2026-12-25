@@ -2,17 +2,17 @@
     "datlechin-who-replied": {
         "admin": {
             "settings": {
-                "limit_help": "",
-                "limit_label": ""
+                "limit_help": "Postituste juures, kus on vähemalt nii palju vastuseid näidatakse nuppu \"Vaata, kes vestas\".",
+                "limit_label": "Vastuseid minimaalselt"
             }
         },
         "forum": {
             "post": {
-                "who_replied_button": ""
+                "who_replied_button": "Vaata, kes vastas"
             },
             "who_replied": {
-                "load_more_button": "",
-                "title": ""
+                "load_more_button": "=> core.ref.load_more",
+                "title": "Kasutajad, kes vastasid"
             }
         }
     }
