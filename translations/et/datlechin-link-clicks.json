@@ -4,7 +4,7 @@
             "link_aria_label": "",
             "link_tooltip": "",
             "popular_links_title": "Populaarsed lingid",
-            "user_popular_links_title": "",
+            "user_popular_links_title": "Enim klikitud lingid",
             "confirm_external": "",
             "trending_title": "",
             "settings": {
@@ -13,26 +13,26 @@
                 "opt_out_save_failed": ""
             },
             "post_controls": {
-                "disable_tracking": "",
-                "enable_tracking": "",
+                "disable_tracking": "Ära arvesta klikke selles postitused",
+                "enable_tracking": "Arvesta klikke selles postitused",
                 "toggle_failed": ""
             },
             "discussion_controls": {
-                "click_stats": ""
+                "click_stats": "Klikkide statistika"
             },
             "discussion_stats": {
-                "title": "",
-                "column_url": "",
-                "column_total": "",
-                "column_unique": "",
-                "column_last": "",
+                "title": "Klikkide statistika: {title}",
+                "column_url": "Link",
+                "column_total": "Klikke",
+                "column_unique": "Inimesi",
+                "column_last": "Viimane klikk",
                 "empty": ""
             }
         },
         "admin": {
             "tabs": {
-                "settings": "",
-                "analytics": "",
+                "settings": "Seaded",
+                "analytics": "Analüüs",
                 "webhook": ""
             },
             "permissions": {
@@ -57,10 +57,10 @@
                 "retention_help": "",
                 "bot_ua_label": "",
                 "bot_ua_help": "",
-                "bot_ua_placeholder": "",
+                "bot_ua_placeholder": "Googlebot\nMJ12bot\nAhrefsBot",
                 "tracking_params_label": "",
                 "tracking_params_help": "",
-                "tracking_params_placeholder": "",
+                "tracking_params_placeholder": "ref_url\nyclid\ncustom_param",
                 "attachment_prefixes_label": "",
                 "attachment_prefixes_help": "",
                 "domain_blocklist_label": "",
@@ -71,7 +71,7 @@
                 "track_tag_mentions_help": "",
                 "track_user_mentions_label": "",
                 "track_user_mentions_help": "",
-                "track_post_mentions_label": "",
+                "track_post_mentions_label": "Loe klikke postituste mainimises",
                 "track_post_mentions_help": "",
                 "trending_enabled_label": "",
                 "trending_enabled_help": "",
@@ -94,67 +94,67 @@
                 "disable_tracking_help": ""
             },
             "analytics": {
-                "title": "",
-                "since": "",
-                "until": "",
-                "scope": "",
-                "scope_all": "",
-                "scope_external": "",
-                "scope_internal": "",
-                "scope_attachments": "",
-                "tag": "",
+                "title": "Klikkide analüüs",
+                "since": "Alates",
+                "until": "Kuni",
+                "scope": "Ulatus",
+                "scope_all": "Kõik lingid",
+                "scope_external": "Ainult välised",
+                "scope_internal": "Ainult sisemised",
+                "scope_attachments": "Ainult lisatud failid",
+                "tag": "Silt",
                 "tag_placeholder": "",
-                "attachment_label": "",
-                "internal_label": "",
-                "external_label": "",
-                "column_url": "",
-                "column_total": "",
-                "column_unique": "",
-                "column_first": "",
-                "column_last": "",
+                "attachment_label": "Lisatud fail",
+                "internal_label": "Sisemine",
+                "external_label": "Välimine",
+                "column_url": "Link",
+                "column_total": "Klikid",
+                "column_unique": "Erinevaid inimesi",
+                "column_first": "Esimene klikk",
+                "column_last": "Viimane klikk",
                 "empty": "",
-                "export_csv": "",
+                "export_csv": "Ekspordi CSV",
                 "drilldown_tooltip": ""
             },
             "clickers": {
-                "title": "",
-                "column_who": "",
-                "column_clicks": "",
-                "column_first": "",
-                "column_last": "",
-                "guest": "",
-                "anonymized": "",
-                "empty": "",
+                "title": "Kes klikkis seda linki",
+                "column_who": "Kes",
+                "column_clicks": "Klikke",
+                "column_first": "Esimene klikk",
+                "column_last": "Viimane klikk",
+                "guest": "Külaline",
+                "anonymized": "Anonümiseeritud",
+                "empty": "Selle linki peal pole ühtegi klikki tehtud.",
                 "view_trail_tooltip": ""
             },
             "click_trail": {
                 "title": "",
-                "column_link": "",
-                "column_when": "",
+                "column_link": "Link",
+                "column_when": "Millal",
                 "empty": ""
             },
             "domains": {
                 "title": "",
-                "column_domain": "",
-                "column_urls": ""
+                "column_domain": "Domeen",
+                "column_urls": "URL-id"
             },
             "devices": {
                 "title": "",
-                "devices_label": "",
-                "browsers_label": "",
+                "devices_label": "Seadme järgi",
+                "browsers_label": "Veebibrauseri järgi",
                 "devices": {
-                    "mobile": "",
-                    "tablet": "",
-                    "desktop": ""
+                    "mobile": "Mobiil",
+                    "tablet": "Tahvelarvuti",
+                    "desktop": "Töölaud"
                 },
                 "browsers": {
-                    "chrome": "",
-                    "firefox": "",
-                    "safari": "",
-                    "edge": "",
-                    "opera": "",
-                    "samsung": "",
-                    "other": ""
+                    "chrome": "Chrome",
+                    "firefox": "Firefox",
+                    "safari": "Safari",
+                    "edge": "Edge",
+                    "opera": "Opera",
+                    "samsung": "Samsung Internet",
+                    "other": "Muu"
                 }
             },
             "heatmap": {
@@ -163,9 +163,9 @@
             },
             "timeseries": {
                 "title": "",
-                "total_clicks": "",
-                "avg_per_day": "",
-                "peak_day": ""
+                "total_clicks": "kokku",
+                "avg_per_day": "keskm / päev",
+                "peak_day": "aktiivseim päev"
             }
         },
         "gdpr": {
