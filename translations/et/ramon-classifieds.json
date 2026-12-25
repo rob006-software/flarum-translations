@@ -14,16 +14,16 @@
                 "show_currency_symbol_help": "",
                 "require_label_label": "",
                 "require_price_label": "",
-                "require_location_label": "",
+                "require_location_label": "Nõua asukohta",
                 "auto_prune_days_label": "",
                 "auto_prune_days_help": "",
-                "auto_prune_sold_label": "",
+                "auto_prune_sold_label": "Kustuta automaatselt müüdud kuulutused",
                 "auto_prune_sold_help": ""
             },
             "permissions": {
                 "mark_listing_sold_label": "",
                 "bump_listing_label": "",
-                "edit_listing_label": ""
+                "edit_listing_label": "Oma kuulutuse väljade muutmine"
             },
             "edit_tag": {
                 "is_classifieds_label": "",
@@ -33,44 +33,44 @@
         "forum": {
             "composer": {
                 "section_title": "",
-                "label_label": "",
-                "label_placeholder": "",
-                "price_label": "",
-                "price_max_label": "",
-                "currency_label": "",
-                "location_label": "",
-                "location_placeholder": "",
-                "configure_listing_button": ""
+                "label_label": "Kuulutuse liik",
+                "label_placeholder": "Vali silt…",
+                "price_label": "Hind",
+                "price_max_label": "Maks. hind (vahemik)",
+                "currency_label": "Valuuta",
+                "location_label": "Asukoht",
+                "location_placeholder": "Linn, maakond, riik…",
+                "configure_listing_button": "Seadista kuulutuse üksikasju"
             },
             "start_listing": {
-                "title": "",
+                "title": "Uus kuulutus",
                 "help": "",
-                "continue_button": ""
+                "continue_button": "Jätka"
             },
             "classifieds_composer": {
-                "title_placeholder": "",
+                "title_placeholder": "Kuulutuse pealkiri (nt. Google Pixel 10 512GB)",
                 "body_placeholder": "",
                 "label_required": "",
                 "price_required": "",
-                "location_required": ""
+                "location_required": "Palun sisesta asukoht."
             },
             "create_listing": {
-                "title": "",
-                "title_label": "",
-                "description_label": "",
-                "submit_button": "",
-                "title_required": "",
-                "description_required": ""
+                "title": "Uus kuulutus",
+                "title_label": "Pealkiri",
+                "description_label": "Kirjeldus",
+                "submit_button": "Avalda kuulutus",
+                "title_required": "Palun sisesta pealkiri.",
+                "description_required": "Palun sisesta kirjeldus."
             },
             "edit_listing": {
-                "title": "",
-                "save_button": ""
+                "title": "Muuda kuulutust",
+                "save_button": "Salvesta kuulutus"
             },
             "discussion_controls": {
-                "mark_sold_button": "",
-                "mark_active_button": "",
+                "mark_sold_button": "Märgi müüduks",
+                "mark_active_button": "Märgi aktiivseks",
                 "bump_button": "",
-                "edit_listing_button": ""
+                "edit_listing_button": "Muuda kuulutust"
             },
             "post_stream": {
                 "status_changed_sold_text": "",
@@ -81,33 +81,33 @@
             "uploader": {
                 "title": "",
                 "hint": "",
-                "add": "",
-                "remove": "",
+                "add": "Lisa",
+                "remove": "Eemalda",
                 "invalid_type": "",
                 "too_large": ""
             },
             "landing": {
-                "title": "",
-                "greeting": "",
-                "greeting_guest": "",
+                "title": "Kuulutused",
+                "greeting": "Tere, {username}!",
+                "greeting_guest": "Teretulemast!",
                 "prompt": "",
-                "select_category": "",
+                "select_category": "Vali kategooria {name}",
                 "empty": "",
                 "discussion_count": ""
             },
             "breadcrumb": {
-                "classifieds": ""
+                "classifieds": "Kuulutused"
             },
             "actions": {
-                "contact_seller": "",
+                "contact_seller": "Saada müüjale sõnum",
                 "login_to_contact": "",
-                "share": "",
-                "copy_link": "",
-                "link_copied": "",
-                "copy_failed": ""
+                "share": "Jaga",
+                "copy_link": "Kopeeri link",
+                "link_copied": "Link on lõikelauale kopeeritud.",
+                "copy_failed": "Lingi kopeerimine ebaõnnestus."
             },
             "seller": {
-                "title": "",
+                "title": "Müüja",
                 "member_since": "",
                 "listings": "",
                 "last_seen": ""
