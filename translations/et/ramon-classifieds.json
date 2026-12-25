@@ -108,22 +108,22 @@
             },
             "seller": {
                 "title": "Müüja",
-                "member_since": "",
-                "listings": "",
-                "last_seen": ""
+                "member_since": "Liige alates {time}",
+                "listings": "{count, plural, =0{No listings} one {1 kuulutus} other {# kuulutust}}",
+                "last_seen": "Viimati nähtud {time}"
             }
         },
         "lib": {
             "labels": {
-                "iso": "",
+                "iso": "ISO",
                 "wtb": "",
                 "wts": "",
-                "trade": ""
+                "trade": "VAHETUS"
             },
             "statuses": {
-                "active": "",
-                "sold": "",
-                "completed": ""
+                "active": "Aktiivne",
+                "sold": "Müüdud",
+                "completed": "Lõpetatud"
             }
         }
     }
