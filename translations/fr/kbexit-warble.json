@@ -11,7 +11,11 @@
                 "endpoint_fail": "Les navigateurs ne parviennent pas à accéder à /api/warble/poll sur ce forum. Un pare-feu, un plugin de sécurité ou une règle définie par l'hébergeur pourrait bloquer cet accès, et sans cela, aucune mise à jour en temps réel ne peut s'effectuer.",
                 "queue_sync": "La file d'attente est configurée pour la synchronisation ; les mises à jour sont donc transmises dès qu'elles sont effectuées.",
                 "scheduler_not_needed": "Warble n'a pas besoin du planificateur (cron) avec une file d'attente de synchronisation.",
-                "queue_async": "Le pilote de file d'attente est {driver}. Realtime place d'abord chaque mise à jour dans cette file d'attente ; les visiteurs ne la voient donc qu'une fois que la file d'attente a été traitée. C'est la raison pour laquelle les mises à jour peuvent arriver avec quelques minutes de retard.",
+                "queue_checking": "",
+                "queue_working": "",
+                "queue_slow": "",
+                "queue_waiting": "",
+                "advice_worker": "",
                 "scheduler_never": "Le planificateur (cron) ne s'est jamais exécuté. Si aucun autre processus ne traite votre file d'attente, les mises à jour ne seront pas envoyées.",
                 "scheduler_stale": "Le planificateur (cron) s'est exécuté pour la dernière fois il y a {at}. S'il traite votre file d'attente, les mises à jour seront mises en attente jusqu'à sa prochaine exécution.",
                 "scheduler_active": "Le planificateur (cron) est en cours d'exécution ; il s'est exécuté pour la dernière fois il y a {at}.",
@@ -21,7 +25,8 @@
                 "interval_waiting": "Les navigateurs des visiteurs vérifient la présence de mises à jour toutes les {seconds} secondes. Warble ajuste automatiquement cette fréquence une fois que les visiteurs ont commencé à naviguer, en fonction du coût de ces requêtes pour votre hébergeur.",
                 "updates_seen": "La dernière mise à jour a été envoyée il y a {at}.",
                 "updates_quiet": "Aucune mise à jour n'a été envoyée au cours des {minutes} dernières minutes. Publiez une réponse dans un autre onglet, puis vérifiez à nouveau.",
-                "websocket_leftover": "Le fichier « config.php » contient encore une section WebSocket qui provient probablement du service hébergé Warble, désormais hors service. Warble ignore cette section. Vous pouvez la supprimer."
+                "websocket_leftover": "Le fichier « config.php » contient encore une section WebSocket qui provient probablement du service hébergé Warble, désormais hors service. Warble ignore cette section. Vous pouvez la supprimer.",
+                "queue_async": "Le pilote de file d'attente est {driver}. Realtime place d'abord chaque mise à jour dans cette file d'attente ; les visiteurs ne la voient donc qu'une fois que la file d'attente a été traitée. C'est la raison pour laquelle les mises à jour peuvent arriver avec quelques minutes de retard."
             }
         }
     }
