@@ -812,6 +812,10 @@
                     "sidebar_custom_title_help": "The name of the links section (default: \"Links\").",
                     "sidebar_custom_links_label": "Custom section links",
                     "sidebar_custom_links_help": "One link per line: Label | address | icon (optional, from Font Awesome). Addresses starting with / belong to the forum itself. Without links, the section does not show.",
+                    "page_nav_label": "Navigation without the sidebar",
+                    "page_nav_help": "With the sidebar off, the links sit at the top of the page. Choose which ones show, their order, names and icons, and add your own. The pencil at the end of the navigation, on the forum, opens the same editor.",
+                    "page_nav_locked": "Applies when the sidebar is off.",
+                    "page_nav_open": "Customize the navigation",
                     "inline_title_editor_help": "Whoever can rename sees a pencil next to the discussion title: the title becomes a field, with the tags button and ✓/✕ to save or cancel.",
                     "pwa_label": "Installable app (PWA)",
                     "pwa_help": "The forum can be installed as an app on phones and computers, with the name, color and icon from Appearance. For the browser to offer \"Install\", use a 512 px PNG favicon.",
@@ -2992,6 +2996,20 @@
             "header": {
                 "language": "Language: {name}",
                 "advanced_search": "Open advanced search"
+            },
+            "page_nav": {
+                "customize": "Customize the navigation",
+                "customize_help": "Untick what should not show and drag by the handle to change the order. The choice applies to everyone.",
+                "tag_links": "Tag shortcuts",
+                "add_link": "Add link",
+                "new_link": "New link",
+                "edit": "Edit {item}",
+                "label": "Name",
+                "href": "Address",
+                "icon": "Icon (Font Awesome)",
+                "new_tab": "Open in a new tab",
+                "remove_link": "Remove link",
+                "invalid_link": "Give the link a name and an address starting with https:// or with / (on this forum)."
             },
             "sidebar": {
                 "label": "Sidebar",

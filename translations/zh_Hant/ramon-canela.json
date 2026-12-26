@@ -812,6 +812,10 @@
                     "sidebar_custom_title_help": "連結區塊的名稱（預設為「連結」）。",
                     "sidebar_custom_links_label": "自訂區塊連結",
                     "sidebar_custom_links_help": "每行輸入一個連結，格式為：標籤 | 網址 | 圖示（選填，使用 Font Awesome 類別名稱）。以 / 開頭的網址代表論壇內的路徑。若未設定任何連結，則不會顯示此區塊。",
+                    "page_nav_label": "",
+                    "page_nav_help": "",
+                    "page_nav_locked": "",
+                    "page_nav_open": "",
                     "inline_title_editor_help": "具備更改標題權限的使用者會在討論標題旁看到鉛筆圖示。點擊後標題會轉換為可編輯欄位，並提供標籤按鈕及 ✓／✕，用來儲存或取消變更。",
                     "pwa_label": "可安裝的應用程式（PWA）",
                     "pwa_help": "使用者可以將論壇安裝為手機或電腦上的應用程式，名稱、顏色及圖示會沿用「外觀」設定。若要讓瀏覽器提供「安裝」選項，請使用 512px 的 PNG 網站圖示。",
@@ -2992,6 +2996,20 @@
             "header": {
                 "language": "Language: {name}",
                 "advanced_search": "Open advanced search"
+            },
+            "page_nav": {
+                "customize": "",
+                "customize_help": "",
+                "tag_links": "",
+                "add_link": "",
+                "new_link": "",
+                "edit": "",
+                "label": "",
+                "href": "",
+                "icon": "",
+                "new_tab": "",
+                "remove_link": "",
+                "invalid_link": ""
             },
             "sidebar": {
                 "label": "Sidebar",

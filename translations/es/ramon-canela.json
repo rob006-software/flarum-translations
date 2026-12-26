@@ -812,6 +812,10 @@
                     "sidebar_custom_title_help": "El nombre de la sección de enlaces (predeterminado: «Enlaces»).",
                     "sidebar_custom_links_label": "Enlaces de la sección personalizada",
                     "sidebar_custom_links_help": "Un enlace por línea: Etiqueta | dirección | icono (opcional, de Font Awesome). Las direcciones que empiezan por / pertenecen al propio foro. Sin enlaces, la sección no aparece.",
+                    "page_nav_label": "",
+                    "page_nav_help": "",
+                    "page_nav_locked": "",
+                    "page_nav_open": "",
                     "inline_title_editor_help": "Quien puede renombrar ve un lápiz junto al título de la discusión. El título se convierte en un campo con el botón de etiquetas y ✓/✕ para guardar o cancelar.",
                     "pwa_label": "",
                     "pwa_help": "",
@@ -2992,6 +2996,20 @@
             "header": {
                 "language": "Idioma: {name}",
                 "advanced_search": "Abrir búsqueda avanzada"
+            },
+            "page_nav": {
+                "customize": "",
+                "customize_help": "",
+                "tag_links": "",
+                "add_link": "",
+                "new_link": "",
+                "edit": "",
+                "label": "",
+                "href": "",
+                "icon": "",
+                "new_tab": "",
+                "remove_link": "",
+                "invalid_link": ""
             },
             "sidebar": {
                 "label": "Barra lateral",
