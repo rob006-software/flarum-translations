@@ -2,29 +2,29 @@
     "datlechin-pronouns": {
         "admin": {
             "settings": {
-                "icon_help": "",
+                "icon_help": "Näita eesliite asemel ikooni.",
                 "icon_label": "Asesõnade ikoon",
-                "prefix_help": "",
+                "prefix_help": "Kui see on määratud siis näidatakse kasutaja asesõnade ees seda teksti.",
                 "prefix_label": "Asesõnad"
             }
         },
         "forum": {
             "change_pronouns": {
                 "help": "Sinu asesõnad on nähtavad sinu profiilil ja kasutajakaardil. <a>Mis on isiklikud asesõnad ja miks need peaksid olema olulised?</a>",
-                "pronouns_label": "",
+                "pronouns_label": "=> datlechin-pronouns.ref.pronouns",
                 "submit_button": "=> core.ref.save_changes",
-                "title": ""
+                "title": "=> datlechin-pronouns.ref.change_pronouns"
             },
             "edit_user": {
-                "pronouns_heading": ""
+                "pronouns_heading": "=> datlechin-pronouns.ref.pronouns"
             },
             "settings": {
-                "change_pronouns_button": ""
+                "change_pronouns_button": "=> datlechin-pronouns.ref.change_pronouns"
             }
         },
         "ref": {
-            "change_pronouns": "",
-            "pronouns": ""
+            "change_pronouns": "Muuda asesõnasid",
+            "pronouns": "Asesõnad"
         }
     }
 }
