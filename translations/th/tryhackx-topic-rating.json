@@ -1,6 +1,113 @@
 {
     "tryhackx-topic-rating": {
+        "forum": {
+            "tooltip": {
+                "login_required": "คุณต้อง login เพื่อให้คะแนน",
+                "activation_required": "คุณต้องยืนยันบัญชีเพื่อให้คะแนน",
+                "rate_this": "ให้คะแนน topic นี้",
+                "rate_first": "เป็นคนแรกที่ให้คะแนน!",
+                "your_rating": "คะแนนของคุณ:",
+                "restricted": "",
+                "your_rating_as_author": "",
+                "rate_as_author": "",
+                "author_only": "",
+                "author_only_unrated": "",
+                "own_topic": "",
+                "frozen": "",
+                "wait_until": "",
+                "wait_posts": ""
+            },
+            "stars": {
+                "rate": "",
+                "value": "",
+                "none": "",
+                "average": "",
+                "unrated": "",
+                "own": "",
+                "remove": "",
+                "open": ""
+            },
+            "rating_count": "คะแนน: {count}",
+            "author_badge": {
+                "label": "",
+                "title": "",
+                "score_label": ""
+            },
+            "last_rated": "",
+            "rating_restricted_message": "",
+            "controls": {
+                "open": "",
+                "frozen": "",
+                "hidden": "",
+                "reset_ratings": "รีเซ็ตคะแนนทั้งหมด",
+                "enable_rating": "เปิดใช้การให้คะแนน",
+                "disable_rating": "ปิดใช้การให้คะแนน"
+            },
+            "reset_modal": {
+                "title": "รีเซ็ตคะแนนทั้งหมด",
+                "message": "คุณแน่ใจหรือไม่ว่าต้องการลบคะแนน {count} รายการของโพสต์นี้? การดำเนินการนี้ไม่สามารถยกเลิกได้",
+                "confirm": "รีเซ็ตคะแนน",
+                "cancel": "ยกเลิก"
+            },
+            "ratings_modal": {
+                "title": "คะแนน ({count})",
+                "empty": "ยังไม่มีคะแนน",
+                "failed": "",
+                "retry": "",
+                "deleted_user": "[ลบแล้ว]",
+                "updated_prefix": "อัปเดต ",
+                "author_tag": "",
+                "names_hidden": "",
+                "spread": "",
+                "remove": "",
+                "remove_comment": "",
+                "confirm_remove": "",
+                "confirm_remove_comment": ""
+            },
+            "comment": {
+                "placeholder": "",
+                "save": ""
+            },
+            "profile": {
+                "link": "",
+                "show_label": "",
+                "empty": "",
+                "more": "",
+                "retry": "",
+                "sort_highest": "",
+                "sort_newest": "",
+                "sort_lowest": ""
+            },
+            "notifications": {
+                "new_ratings": "",
+                "setting": ""
+            },
+            "composer": {
+                "label": ""
+            }
+        },
         "admin": {
+            "tabs": {
+                "look": "",
+                "who": "",
+                "author": "",
+                "recent": "",
+                "avatars": ""
+            },
+            "sections": {
+                "basic": "",
+                "list": "",
+                "window": "",
+                "live": "",
+                "search": "",
+                "people": "",
+                "restricted": "",
+                "guard": "",
+                "tags": "",
+                "author": "",
+                "recent": "",
+                "avatars": ""
+            },
             "settings": {
                 "enabled_label": "เปิดใช้การให้คะแนน Topic",
                 "enabled_help": "อนุญาตให้ผู้ใช้ให้คะแนนโพสต์ด้วยระบบ 5 ดาว",
@@ -8,42 +115,44 @@
                 "show_on_list_help": "",
                 "rate_on_list_label": "",
                 "rate_on_list_help": "",
+                "list_style_desktop_label": "",
+                "list_style_desktop_help": "",
+                "list_style_mobile_label": "",
+                "list_style_mobile_help": "",
+                "list_style_full_meta": "",
+                "list_style_single_filled_meta": "",
+                "list_style_single_bucket_meta": "",
+                "list_style_full_title": "",
+                "list_style_single_filled_title": "",
+                "list_style_single_bucket_title": "",
+                "show_number_desktop_label": "",
+                "show_number_desktop_help": "",
+                "show_number_mobile_label": "",
+                "show_number_mobile_help": "",
                 "hide_empty_for_nonvoters_label": "",
                 "hide_empty_for_nonvoters_help": "",
-                "allow_unactivated_label": "อนุญาตให้บัญชีที่ยังไม่ยืนยันให้คะแนนได้",
-                "allow_unactivated_help": "เมื่อเปิดใช้ ผู้ใช้ที่ยังไม่ยืนยันอีเมลก็สามารถให้คะแนนโพสต์ได้",
+                "comments_enabled_label": "",
+                "comments_enabled_help": "",
+                "single_clickable_label": "",
+                "single_clickable_help": "",
+                "single_modal_rate_label": "",
+                "single_modal_rate_help": "",
                 "show_moderation_controls_label": "",
                 "show_moderation_controls_help": "",
                 "realtime_enabled_label": "",
                 "realtime_enabled_help": "",
                 "poll_interval_label": "",
                 "poll_interval_help": "",
-                "tag_config_label": "",
-                "tag_config_help": "",
-                "tag_admin_note": "",
-                "bypass_groups_label": "",
-                "bypass_groups_help": "",
-                "bypass_select_all": "",
-                "bypass_clear_all": "",
-                "tag_hierarchy_hint": "",
-                "tags_only_secondary": "",
-                "tag_overrides_count": "",
-                "tag_state_enabled": "",
-                "tag_state_inherit": "",
-                "tag_state_disabled": "",
-                "tag_state_groups": "",
-                "tag_no_groups": "",
-                "tag_expand_all": "",
-                "tag_collapse_all": "",
-                "tags_unavailable": "",
-                "tags_empty": "",
-                "tags_load_error": "",
+                "schema_tags_label": "",
+                "schema_tags_help": "",
+                "schema_min_label": "",
+                "schema_min_help": "",
+                "allow_unactivated_label": "อนุญาตให้บัญชีที่ยังไม่ยืนยันให้คะแนนได้",
+                "allow_unactivated_help": "เมื่อเปิดใช้ ผู้ใช้ที่ยังไม่ยืนยันอีเมลก็สามารถให้คะแนนโพสต์ได้",
                 "untagged_enabled_label": "",
                 "untagged_enabled_help": "",
-                "secondary_solo_title": "",
-                "secondary_solo_help": "",
-                "secondary_enable_all": "",
-                "secondary_disable_all": "",
+                "bypass_groups_label": "",
+                "bypass_groups_help": "",
                 "display_when_restricted_label": "",
                 "display_when_restricted_help": "",
                 "display_when_restricted_readonly": "",
@@ -51,21 +160,26 @@
                 "display_when_restricted_message": "",
                 "hide_disabled_ratings_label": "",
                 "hide_disabled_ratings_help": "",
-                "list_display_heading": "",
-                "list_style_desktop_label": "",
-                "list_style_mobile_label": "",
-                "list_style_help": "",
-                "list_style_full_meta": "",
-                "list_style_single_filled_meta": "",
-                "list_style_single_bucket_meta": "",
-                "list_style_full_title": "",
-                "list_style_single_filled_title": "",
-                "list_style_single_bucket_title": "",
-                "single_clickable_label": "",
-                "single_clickable_help": "",
-                "single_modal_rate_label": "",
-                "single_modal_rate_help": "",
-                "author_mode_heading": "",
+                "freeze_locked_label": "",
+                "freeze_locked_help": "",
+                "min_account_days_label": "",
+                "min_account_days_help": "",
+                "min_posts_label": "",
+                "min_posts_help": "",
+                "rate_limit_label": "",
+                "rate_limit_help": "",
+                "tag_config_label": "",
+                "tag_config_help": "",
+                "tag_state_enabled": "",
+                "tag_state_inherit": "",
+                "tag_state_disabled": "",
+                "tag_state_groups": "",
+                "tag_overrides_count": "",
+                "tag_expand_all": "",
+                "tag_collapse_all": "",
+                "tags_empty": "",
+                "secondary_solo_title": "",
+                "secondary_solo_help": "",
                 "author_mode_label": "",
                 "author_mode_help": "",
                 "author_mode_default": "",
@@ -81,82 +195,79 @@
                 "author_mode_tags_none": "",
                 "author_mode_tags_some": ""
             },
+            "pills": {
+                "all": "",
+                "none": ""
+            },
+            "schema": {
+                "Movie": "",
+                "TVSeries": "",
+                "VideoGame": "",
+                "SoftwareApplication": "",
+                "Book": "",
+                "MusicAlbum": "",
+                "Product": ""
+            },
+            "recent": {
+                "help": "",
+                "of_user": "",
+                "show_all": "",
+                "person": "",
+                "topic": "",
+                "rating": "",
+                "when": "",
+                "remove": "",
+                "remove_all": "",
+                "confirm_one": "",
+                "confirm_all": "",
+                "deleted_user": "",
+                "empty": "",
+                "failed": "",
+                "more": "",
+                "history": "",
+                "history_user": "",
+                "history_topic": ""
+            },
             "permissions": {
+                "view_raters": "",
+                "rate": "",
+                "toggle": "",
+                "remove": "",
+                "reset": "",
                 "rate_label": "ให้คะแนนโพสต์",
                 "toggle_label": "เปิด/ปิดการให้คะแนนในโพสต์",
                 "reset_label": "รีเซ็ตคะแนนทั้งหมดในโพสต์"
             },
-            "support": {
-                "button": "สนับสนุนการพัฒนา",
-                "title": "สนับสนุน Extension นี้",
-                "description": "ถ้า extension นี้มีประโยชน์สำหรับคุณ กรุณาพิจารณาสนับสนุนการพัฒนาด้วยการบริจาคเล็กน้อย ทุกการมีส่วนร่วมช่วยให้โปรเจกต์ดำเนินต่อไปได้",
-                "copy": "คัดลอกที่อยู่",
-                "thanks": "ขอบคุณสำหรับการสนับสนุน!"
+            "support": "",
+            "support.button": "สนับสนุนการพัฒนา",
+            "support.title": "สนับสนุน Extension นี้",
+            "support.description": "ถ้า extension นี้มีประโยชน์สำหรับคุณ กรุณาพิจารณาสนับสนุนการพัฒนาด้วยการบริจาคเล็กน้อย ทุกการมีส่วนร่วมช่วยให้โปรเจกต์ดำเนินต่อไปได้",
+            "support.copy": "คัดลอกที่อยู่",
+            "support.thanks": "ขอบคุณสำหรับการสนับสนุน!"
+        },
+        "email": {
+            "new_ratings": {
+                "subject": "",
+                "plain": {
+                    "body": ""
+                },
+                "html": {
+                    "body": ""
+                }
             }
         },
-        "forum": {
-            "tooltip": {
-                "login_required": "คุณต้อง login เพื่อให้คะแนน",
-                "activation_required": "คุณต้องยืนยันบัญชีเพื่อให้คะแนน",
-                "rate_this": "ให้คะแนน topic นี้",
-                "rate_first": "เป็นคนแรกที่ให้คะแนน!",
-                "your_rating": "คะแนนของคุณ:",
-                "restricted": "",
-                "your_rating_as_author": "",
-                "rate_as_author": "",
-                "author_only": "",
-                "author_only_unrated": "",
-                "own_topic": ""
-            },
-            "rating_count": "คะแนน: {count}",
-            "author_badge": {
-                "label": "",
-                "title": "",
-                "score_label": ""
-            },
-            "last_rated": "",
-            "rating_restricted_message": "",
-            "controls": {
-                "enable_rating": "เปิดใช้การให้คะแนน",
-                "disable_rating": "ปิดใช้การให้คะแนน",
-                "reset_ratings": "รีเซ็ตคะแนนทั้งหมด"
-            },
-            "reset_modal": {
-                "title": "รีเซ็ตคะแนนทั้งหมด",
-                "message": "คุณแน่ใจหรือไม่ว่าต้องการลบคะแนน {count} รายการของโพสต์นี้? การดำเนินการนี้ไม่สามารถยกเลิกได้",
-                "confirm": "รีเซ็ตคะแนน",
-                "cancel": "ยกเลิก"
-            },
-            "ratings_modal": {
-                "title": "คะแนน ({count})",
-                "empty": "ยังไม่มีคะแนน",
-                "deleted_user": "[ลบแล้ว]",
-                "updated_prefix": "อัปเดต ",
-                "author_tag": ""
+        "lib": {
+            "gdpr": {
+                "export_description": "",
+                "delete_description": ""
             }
         },
         "api": {
             "rating_out_of_range": "",
-            "rating_disabled": ""
-        }
-    },
-    "tryhackx-avatars": {
-        "admin": {
-            "title": "",
-            "help": "",
-            "thumbs_inactive": "",
-            "save_error": "",
-            "device_desktop": "",
-            "device_mobile": "",
-            "mode_show": "",
-            "mode_with_image": "",
-            "mode_always": "",
-            "mode_hide": "",
-            "hint_show": "",
-            "hint_hide": "",
-            "hint_with_image": "",
-            "hint_always": "",
-            "hint_replace_no_thumbs": ""
+            "rating_disabled": "",
+            "rating_frozen": "",
+            "comment_not_allowed": "",
+            "comment_too_long": ""
         }
     }
 }

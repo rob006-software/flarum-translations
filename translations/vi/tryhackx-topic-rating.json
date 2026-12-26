@@ -1,6 +1,113 @@
 {
     "tryhackx-topic-rating": {
+        "forum": {
+            "tooltip": {
+                "login_required": "Bạn phải đăng nhập để đánh giá.",
+                "activation_required": "Bạn phải kích hoạt tài khoản để đánh giá.",
+                "rate_this": "Đánh giá chủ đề này",
+                "rate_first": "Hãy là người đầu tiên đánh giá!",
+                "your_rating": "Đánh giá của bạn:",
+                "restricted": "Nhóm của bạn không được đánh giá chủ đề này.",
+                "your_rating_as_author": "",
+                "rate_as_author": "",
+                "author_only": "",
+                "author_only_unrated": "",
+                "own_topic": "",
+                "frozen": "",
+                "wait_until": "",
+                "wait_posts": ""
+            },
+            "stars": {
+                "rate": "",
+                "value": "",
+                "none": "",
+                "average": "",
+                "unrated": "",
+                "own": "",
+                "remove": "",
+                "open": ""
+            },
+            "rating_count": "Lượt đánh giá: {count}",
+            "author_badge": {
+                "label": "",
+                "title": "",
+                "score_label": ""
+            },
+            "last_rated": "Đánh giá gần nhất:",
+            "rating_restricted_message": "Nhóm của bạn không được đánh giá.",
+            "controls": {
+                "open": "",
+                "frozen": "",
+                "hidden": "",
+                "reset_ratings": "Đặt lại tất cả đánh giá",
+                "enable_rating": "Bật đánh giá",
+                "disable_rating": "Tắt đánh giá"
+            },
+            "reset_modal": {
+                "title": "Đặt lại tất cả đánh giá",
+                "message": "Bạn có chắc chắn muốn xóa tất cả {count} đánh giá của thảo luận này không? Hành động này không thể hoàn tác.",
+                "confirm": "Đặt lại đánh giá",
+                "cancel": "Hủy"
+            },
+            "ratings_modal": {
+                "title": "Đánh giá ({count})",
+                "empty": "Chưa có đánh giá nào.",
+                "failed": "",
+                "retry": "",
+                "deleted_user": "[đã xóa]",
+                "updated_prefix": "đã cập nhật ",
+                "author_tag": "",
+                "names_hidden": "",
+                "spread": "",
+                "remove": "",
+                "remove_comment": "",
+                "confirm_remove": "",
+                "confirm_remove_comment": ""
+            },
+            "comment": {
+                "placeholder": "",
+                "save": ""
+            },
+            "profile": {
+                "link": "",
+                "show_label": "",
+                "empty": "",
+                "more": "",
+                "retry": "",
+                "sort_highest": "",
+                "sort_newest": "",
+                "sort_lowest": ""
+            },
+            "notifications": {
+                "new_ratings": "",
+                "setting": ""
+            },
+            "composer": {
+                "label": ""
+            }
+        },
         "admin": {
+            "tabs": {
+                "look": "",
+                "who": "",
+                "author": "",
+                "recent": "",
+                "avatars": ""
+            },
+            "sections": {
+                "basic": "",
+                "list": "",
+                "window": "",
+                "live": "",
+                "search": "",
+                "people": "",
+                "restricted": "",
+                "guard": "",
+                "tags": "",
+                "author": "",
+                "recent": "",
+                "avatars": ""
+            },
             "settings": {
                 "enabled_label": "Bật đánh giá chủ đề",
                 "enabled_help": "Cho phép người dùng đánh giá các thảo luận theo thang 5 sao.",
@@ -8,42 +115,44 @@
                 "show_on_list_help": "Hiển thị số sao đánh giá trong danh sách thảo luận (trang chủ). Khi tắt, đánh giá vẫn xuất hiện ở trang thảo luận. Mặc định là bật.",
                 "rate_on_list_label": "Cho phép đánh giá ngay từ danh sách thảo luận",
                 "rate_on_list_help": "Cho phép người dùng đánh giá chủ đề ngay trong danh sách thảo luận bằng cách bấm vào các ngôi sao (có xem trước khi di chuột), giống như ở trang thảo luận. Khi tắt, danh sách chỉ hiển thị đánh giá ở chế độ chỉ xem. Mặc định là bật.",
+                "list_style_desktop_label": "Kiểu hiển thị — máy tính",
+                "list_style_desktop_help": "",
+                "list_style_mobile_label": "Kiểu hiển thị — di động",
+                "list_style_mobile_help": "",
+                "list_style_full_meta": "Đủ sao — tại chỗ (phía trên lượt xem / câu trả lời)",
+                "list_style_single_filled_meta": "Một sao kèm điểm, ví dụ ★4.6 — tại chỗ",
+                "list_style_single_bucket_meta": "Một sao (rỗng / nửa / đầy) kèm điểm — tại chỗ",
+                "list_style_full_title": "Đủ sao — sau tiêu đề",
+                "list_style_single_filled_title": "Một sao kèm điểm, ví dụ ★4.6 — sau tiêu đề",
+                "list_style_single_bucket_title": "Một sao (rỗng / nửa / đầy) kèm điểm — sau tiêu đề",
+                "show_number_desktop_label": "",
+                "show_number_desktop_help": "",
+                "show_number_mobile_label": "",
+                "show_number_mobile_help": "",
                 "hide_empty_for_nonvoters_label": "Ẩn các ngôi sao trống với người không được đánh giá",
                 "hide_empty_for_nonvoters_help": "Trong danh sách thảo luận, khi một chủ đề chưa có đánh giá nào, không hiển thị khung sao cho những người không được đánh giá nó (khách, các nhóm bị hạn chế). Những chủ đề đã có đánh giá vẫn hiển thị. Mặc định là tắt.",
-                "allow_unactivated_label": "Cho phép tài khoản chưa kích hoạt đánh giá",
-                "allow_unactivated_help": "Khi bật, người dùng chưa xác nhận email vẫn có thể đánh giá các thảo luận.",
+                "comments_enabled_label": "",
+                "comments_enabled_help": "",
+                "single_clickable_label": "Cho phép bấm vào ngôi sao đơn",
+                "single_clickable_help": "Khi bật, việc bấm vào ngôi sao đơn (và con số của nó) sẽ mở danh sách đánh giá trong một hộp thoại. Khi tắt, ngôi sao chỉ để xem — và những chủ đề chưa có đánh giá sẽ không hiển thị gì cả.",
+                "single_modal_rate_label": "Cho phép đánh giá ngay trong hộp thoại",
+                "single_modal_rate_help": "Hiển thị một khung đánh giá tương tác ở đầu hộp thoại danh sách đánh giá, để người dùng đánh giá (hoặc đổi đánh giá) mà không phải rời khỏi danh sách.",
                 "show_moderation_controls_label": "Luôn hiển thị các nút quản lý đánh giá trong menu của cuộc thảo luận",
                 "show_moderation_controls_help": "Theo mặc định, \"Tắt đánh giá\" và \"Đặt lại toàn bộ đánh giá\" chỉ xuất hiện trong menu ⋮ của cuộc thảo luận khi đánh giá đang hiển thị ở chủ đề đó — chúng bị ẩn khi các thẻ của chủ đề tắt việc đánh giá (quản lý một đánh giá đang ẩn thì cũng không có tác dụng gì). Hãy bật tùy chọn này để luôn hiển thị chúng, ví dụ để quản lý đánh giá ở những chủ đề mà khung đánh giá bị ẩn. Vẫn cần các quyền kiểm duyệt tương ứng. Mặc định là tắt.",
                 "realtime_enabled_label": "Cập nhật đánh giá theo thời gian thực",
                 "realtime_enabled_help": "Khi bật, các trang thảo luận đang mở sẽ hỏi máy chủ ở chế độ nền để đánh giá được cập nhật gần như tức thì. Hãy tắt để dừng mọi lượt hỏi nền — khi đó đánh giá chỉ làm mới theo thao tác của chính người dùng hoặc khi tải lại trang (nhẹ hơn cho máy chủ). Mặc định là bật.",
                 "poll_interval_label": "Khoảng thời gian cập nhật trực tiếp (giây)",
                 "poll_interval_help": "Một trang thảo luận đang mở kiểm tra đánh giá mới bao lâu một lần, tính bằng giây (5–300, mặc định 8). Giá trị lớn hơn giúp giảm tải nền cho máy chủ trên các diễn đàn đông người; điểm trung bình chỉ cập nhật chậm hơn một chút. Áp dụng cho trang thảo luận — cửa sổ danh sách đánh giá vẫn giữ nhịp làm mới nhanh riêng của nó.",
-                "tag_config_label": "Quyền đánh giá theo từng thẻ",
-                "tag_config_help": "Chỉ có tác dụng khi tiện ích Tags đi kèm đang được bật. Với mỗi thẻ chính, hãy chọn:\n\"Bật\" (mặc định — mọi người có quyền Đánh giá chung đều đánh giá được),\n\"Tắt\" (không ai đánh giá được — trừ khi họ có quyền bỏ qua hạn chế),\nhoặc \"Cho phép theo nhóm\" (chỉ những nhóm được chọn mới đánh giá được).\nKhi một thẻ chính ở trạng thái Bật hoặc Cho phép theo nhóm, hãy mở rộng nó để ghi đè từng thẻ con\n(\"Kế thừa\" = theo thẻ cha).\nKhi một cuộc thảo luận có nhiều thẻ, thiết lập DỄ DÃI NHẤT sẽ thắng — một thẻ \"Tắt\" duy nhất KHÔNG chặn việc đánh giá nếu một thẻ khác của nó cho phép. Một cuộc thảo luận chỉ không đánh giá được khi TẤT CẢ các thẻ của nó đều \"Tắt\" (các nhóm được bỏ qua hạn chế vẫn đánh giá được).\n",
-                "tag_admin_note": "Flarum mặc định trao cho quản trị viên MỌI quyền (kể cả quyền bỏ qua hạn chế) — bạn không thể bỏ tích nó trong bảng quyền bên dưới. Để điều chỉnh điều này cho tiện ích, hãy dùng ô chọn nhóm \"Bỏ qua hạn chế theo thẻ\" bên dưới. Quyền bỏ qua của quản trị viên chỉ có hiệu lực khi nhóm Quản trị viên được chọn.\n",
-                "bypass_groups_label": "Bỏ qua hạn chế theo thẻ",
-                "bypass_groups_help": "Hãy chọn những nhóm được bỏ qua các hạn chế đánh giá theo thẻ. Nếu không chọn nhóm nào thì không nhóm nào được bỏ qua (trừ quản trị viên, tùy theo thiết lập ở trên).",
-                "bypass_select_all": "Chọn tất cả",
-                "bypass_clear_all": "Xóa",
-                "tag_hierarchy_hint": "Mọi thẻ đều nằm ngang hàng (chưa đặt thẻ cha). Để có các thẻ con mở rộng được hiển thị ở đây, hãy sửa một thẻ trong Quản trị → Thẻ và đặt \"Thẻ cha\".",
-                "tags_only_secondary": "Không tìm thấy thẻ chính nào. Hãy đánh dấu ít nhất một thẻ là thẻ chính trong Quản trị → Thẻ để nó xuất hiện ở đây như một thẻ cấp cao nhất.",
-                "tag_overrides_count": "{count} mục ghi đè",
-                "tag_state_enabled": "Bật",
-                "tag_state_inherit": "Kế thừa",
-                "tag_state_disabled": "Tắt",
-                "tag_state_groups": "Cho phép theo nhóm",
-                "tag_no_groups": "Không có nhóm nào để chọn.",
-                "tag_expand_all": "Mở rộng tất cả",
-                "tag_collapse_all": "Thu gọn tất cả",
-                "tags_unavailable": "Tiện ích Tags phải được cài và bật thì mới dùng được quyền đánh giá theo từng thẻ.",
-                "tags_empty": "Không tìm thấy thẻ nào. Hãy tạo thẻ trước trong phần cài đặt Tags.",
-                "tags_load_error": "",
+                "schema_tags_label": "",
+                "schema_tags_help": "",
+                "schema_min_label": "",
+                "schema_min_help": "",
+                "allow_unactivated_label": "Cho phép tài khoản chưa kích hoạt đánh giá",
+                "allow_unactivated_help": "Khi bật, người dùng chưa xác nhận email vẫn có thể đánh giá các thảo luận.",
                 "untagged_enabled_label": "Cho phép đánh giá các cuộc thảo luận không có thẻ",
                 "untagged_enabled_help": "Khi tắt, những cuộc thảo luận không có thẻ nào sẽ không hiển thị khung đánh giá và không đánh giá được. Hữu ích nếu bạn chỉ muốn một số thẻ nhất định được đánh giá. Mặc định là bật.",
-                "secondary_solo_title": "Thẻ phụ được dùng riêng lẻ (không có thẻ chính)",
-                "secondary_solo_help": "Quy định các cuộc thảo luận CHỈ gắn thẻ phụ mà không có thẻ chính\n(ví dụ những thông báo được đăng khi đã bỏ qua hạn chế số lượng thẻ).\nMột cuộc thảo luận có thể được đánh giá nếu ít nhất một thẻ phụ của nó ở trạng thái \"Bật\" tại đây.\nPhần này tách biệt với các mục ghi đè thẻ con theo thẻ chính ở trên. Mặc định: Tắt — hãy chỉ bật những thẻ phụ mà bạn muốn cho phép đánh giá khi dùng riêng lẻ.\n",
-                "secondary_enable_all": "Bật tất cả",
-                "secondary_disable_all": "Tắt tất cả",
+                "bypass_groups_label": "Bỏ qua hạn chế theo thẻ",
+                "bypass_groups_help": "Hãy chọn những nhóm được bỏ qua các hạn chế đánh giá theo thẻ. Nếu không chọn nhóm nào thì không nhóm nào được bỏ qua (trừ quản trị viên, tùy theo thiết lập ở trên).",
                 "display_when_restricted_label": "Hiển thị gì với người không có quyền đánh giá",
                 "display_when_restricted_help": "Hãy chọn những gì mà người không được đánh giá một cuộc thảo luận (do hạn chế theo thẻ) sẽ nhìn thấy. \"Sao chỉ để xem\" giữ nguyên hình ảnh nhưng vô hiệu việc bấm. \"Ẩn\" gỡ hẳn khung đánh giá. \"Thông báo\" thay nó bằng một dòng ghi chú ngắn.",
                 "display_when_restricted_readonly": "Sao chỉ để xem (mặc định)",
@@ -51,21 +160,26 @@
                 "display_when_restricted_message": "Hiển thị một dòng thông báo ngắn",
                 "hide_disabled_ratings_label": "Ẩn đánh giá ở những chủ đề đã tắt đánh giá",
                 "hide_disabled_ratings_help": "Khi một chủ đề không còn đánh giá được nữa vì mọi thẻ của nó đều bị tắt (ví dụ thẻ của nó bị đổi sang một thẻ đã tắt sau khi đã có người đánh giá), hãy ẩn hoàn toàn khung đánh giá — kể cả những đánh giá đã có — với những người không được đánh giá. Điều này ngăn kiểu lạm dụng \"đánh giá xong rồi khóa điểm lại\". Khi tắt, những chủ đề như vậy sẽ theo tùy chọn hiển thị ở trên. Mặc định là bật. Những người VẪN đánh giá được (ví dụ nhóm được bỏ qua hạn chế) vẫn nhìn thấy.",
-                "list_display_heading": "Cách hiển thị đánh giá trong danh sách thảo luận",
-                "list_style_desktop_label": "Kiểu hiển thị — máy tính",
-                "list_style_mobile_label": "Kiểu hiển thị — di động",
-                "list_style_help": "Đánh giá xuất hiện thế nào trong danh sách thảo luận (trang chủ), chọn riêng cho từng loại thiết bị. Kiểu gọn và kiểu đặt sau tiêu đề chỉ để hiển thị — chúng không cho phép người dùng đánh giá từ danh sách.",
-                "list_style_full_meta": "Đủ sao — tại chỗ (phía trên lượt xem / câu trả lời)",
-                "list_style_single_filled_meta": "Một sao kèm điểm, ví dụ ★4.6 — tại chỗ",
-                "list_style_single_bucket_meta": "Một sao (rỗng / nửa / đầy) kèm điểm — tại chỗ",
-                "list_style_full_title": "Đủ sao — sau tiêu đề",
-                "list_style_single_filled_title": "Một sao kèm điểm, ví dụ ★4.6 — sau tiêu đề",
-                "list_style_single_bucket_title": "Một sao (rỗng / nửa / đầy) kèm điểm — sau tiêu đề",
-                "single_clickable_label": "Cho phép bấm vào ngôi sao đơn",
-                "single_clickable_help": "Khi bật, việc bấm vào ngôi sao đơn (và con số của nó) sẽ mở danh sách đánh giá trong một hộp thoại. Khi tắt, ngôi sao chỉ để xem — và những chủ đề chưa có đánh giá sẽ không hiển thị gì cả.",
-                "single_modal_rate_label": "Cho phép đánh giá ngay trong hộp thoại",
-                "single_modal_rate_help": "Hiển thị một khung đánh giá tương tác ở đầu hộp thoại danh sách đánh giá, để người dùng đánh giá (hoặc đổi đánh giá) mà không phải rời khỏi danh sách.",
-                "author_mode_heading": "",
+                "freeze_locked_label": "",
+                "freeze_locked_help": "",
+                "min_account_days_label": "",
+                "min_account_days_help": "",
+                "min_posts_label": "",
+                "min_posts_help": "",
+                "rate_limit_label": "",
+                "rate_limit_help": "",
+                "tag_config_label": "Quyền đánh giá theo từng thẻ",
+                "tag_config_help": "Chỉ có tác dụng khi tiện ích Tags đi kèm đang được bật. Với mỗi thẻ chính, hãy chọn:\n\"Bật\" (mặc định — mọi người có quyền Đánh giá chung đều đánh giá được),\n\"Tắt\" (không ai đánh giá được — trừ khi họ có quyền bỏ qua hạn chế),\nhoặc \"Cho phép theo nhóm\" (chỉ những nhóm được chọn mới đánh giá được).\nKhi một thẻ chính ở trạng thái Bật hoặc Cho phép theo nhóm, hãy mở rộng nó để ghi đè từng thẻ con\n(\"Kế thừa\" = theo thẻ cha).\nKhi một cuộc thảo luận có nhiều thẻ, thiết lập DỄ DÃI NHẤT sẽ thắng — một thẻ \"Tắt\" duy nhất KHÔNG chặn việc đánh giá nếu một thẻ khác của nó cho phép. Một cuộc thảo luận chỉ không đánh giá được khi TẤT CẢ các thẻ của nó đều \"Tắt\" (các nhóm được bỏ qua hạn chế vẫn đánh giá được).\n",
+                "tag_state_enabled": "Bật",
+                "tag_state_inherit": "Kế thừa",
+                "tag_state_disabled": "Tắt",
+                "tag_state_groups": "Cho phép theo nhóm",
+                "tag_overrides_count": "{count} mục ghi đè",
+                "tag_expand_all": "Mở rộng tất cả",
+                "tag_collapse_all": "Thu gọn tất cả",
+                "tags_empty": "Không tìm thấy thẻ nào. Hãy tạo thẻ trước trong phần cài đặt Tags.",
+                "secondary_solo_title": "Thẻ phụ được dùng riêng lẻ (không có thẻ chính)",
+                "secondary_solo_help": "Quy định các cuộc thảo luận CHỈ gắn thẻ phụ mà không có thẻ chính\n(ví dụ những thông báo được đăng khi đã bỏ qua hạn chế số lượng thẻ).\nMột cuộc thảo luận có thể được đánh giá nếu ít nhất một thẻ phụ của nó ở trạng thái \"Bật\" tại đây.\nPhần này tách biệt với các mục ghi đè thẻ con theo thẻ chính ở trên. Mặc định: Tắt — hãy chỉ bật những thẻ phụ mà bạn muốn cho phép đánh giá khi dùng riêng lẻ.\n",
                 "author_mode_label": "",
                 "author_mode_help": "",
                 "author_mode_default": "",
@@ -79,65 +193,92 @@
                 "author_mode_tags_label": "",
                 "author_mode_tags_help": "",
                 "author_mode_tags_none": "",
-                "author_mode_tags_some": ""
+                "author_mode_tags_some": "",
+                "tag_admin_note": "Flarum mặc định trao cho quản trị viên MỌI quyền (kể cả quyền bỏ qua hạn chế) — bạn không thể bỏ tích nó trong bảng quyền bên dưới. Để điều chỉnh điều này cho tiện ích, hãy dùng ô chọn nhóm \"Bỏ qua hạn chế theo thẻ\" bên dưới. Quyền bỏ qua của quản trị viên chỉ có hiệu lực khi nhóm Quản trị viên được chọn.\n",
+                "bypass_select_all": "Chọn tất cả",
+                "bypass_clear_all": "Xóa",
+                "tag_hierarchy_hint": "Mọi thẻ đều nằm ngang hàng (chưa đặt thẻ cha). Để có các thẻ con mở rộng được hiển thị ở đây, hãy sửa một thẻ trong Quản trị → Thẻ và đặt \"Thẻ cha\".",
+                "tags_only_secondary": "Không tìm thấy thẻ chính nào. Hãy đánh dấu ít nhất một thẻ là thẻ chính trong Quản trị → Thẻ để nó xuất hiện ở đây như một thẻ cấp cao nhất.",
+                "tag_no_groups": "Không có nhóm nào để chọn.",
+                "tags_unavailable": "Tiện ích Tags phải được cài và bật thì mới dùng được quyền đánh giá theo từng thẻ.",
+                "secondary_enable_all": "Bật tất cả",
+                "secondary_disable_all": "Tắt tất cả",
+                "list_display_heading": "Cách hiển thị đánh giá trong danh sách thảo luận",
+                "list_style_help": "Đánh giá xuất hiện thế nào trong danh sách thảo luận (trang chủ), chọn riêng cho từng loại thiết bị. Kiểu gọn và kiểu đặt sau tiêu đề chỉ để hiển thị — chúng không cho phép người dùng đánh giá từ danh sách."
+            },
+            "pills": {
+                "all": "",
+                "none": ""
+            },
+            "schema": {
+                "Movie": "",
+                "TVSeries": "",
+                "VideoGame": "",
+                "SoftwareApplication": "",
+                "Book": "",
+                "MusicAlbum": "",
+                "Product": ""
+            },
+            "recent": {
+                "help": "",
+                "of_user": "",
+                "show_all": "",
+                "person": "",
+                "topic": "",
+                "rating": "",
+                "when": "",
+                "remove": "",
+                "remove_all": "",
+                "confirm_one": "",
+                "confirm_all": "",
+                "deleted_user": "",
+                "empty": "",
+                "failed": "",
+                "more": "",
+                "history": "",
+                "history_user": "",
+                "history_topic": ""
             },
             "permissions": {
+                "view_raters": "",
+                "rate": "",
+                "toggle": "",
+                "remove": "",
+                "reset": "",
                 "rate_label": "Đánh giá thảo luận",
                 "toggle_label": "Bật/Tắt đánh giá trên các thảo luận",
                 "reset_label": "Đặt lại tất cả đánh giá trên các thảo luận"
             },
-            "support": {
-                "button": "Ủng hộ phát triển",
-                "title": "Ủng hộ tiện ích mở rộng này",
-                "description": "Nếu thấy tiện ích mở rộng này hữu ích, bạn hãy cân nhắc ủng hộ việc phát triển bằng một khoản đóng góp nhỏ. Mỗi đóng góp đều giúp dự án tiếp tục tồn tại và được duy trì.",
-                "copy": "Sao chép địa chỉ",
-                "thanks": "Cảm ơn sự ủng hộ của bạn!"
+            "support": "",
+            "support.button": "Ủng hộ phát triển",
+            "support.title": "Ủng hộ tiện ích mở rộng này",
+            "support.description": "Nếu thấy tiện ích mở rộng này hữu ích, bạn hãy cân nhắc ủng hộ việc phát triển bằng một khoản đóng góp nhỏ. Mỗi đóng góp đều giúp dự án tiếp tục tồn tại và được duy trì.",
+            "support.copy": "Sao chép địa chỉ",
+            "support.thanks": "Cảm ơn sự ủng hộ của bạn!"
+        },
+        "email": {
+            "new_ratings": {
+                "subject": "",
+                "plain": {
+                    "body": ""
+                },
+                "html": {
+                    "body": ""
+                }
             }
         },
-        "forum": {
-            "tooltip": {
-                "login_required": "Bạn phải đăng nhập để đánh giá.",
-                "activation_required": "Bạn phải kích hoạt tài khoản để đánh giá.",
-                "rate_this": "Đánh giá chủ đề này",
-                "rate_first": "Hãy là người đầu tiên đánh giá!",
-                "your_rating": "Đánh giá của bạn:",
-                "restricted": "Nhóm của bạn không được đánh giá chủ đề này.",
-                "your_rating_as_author": "",
-                "rate_as_author": "",
-                "author_only": "",
-                "author_only_unrated": "",
-                "own_topic": ""
-            },
-            "rating_count": "Lượt đánh giá: {count}",
-            "author_badge": {
-                "label": "",
-                "title": "",
-                "score_label": ""
-            },
-            "last_rated": "Đánh giá gần nhất:",
-            "rating_restricted_message": "Nhóm của bạn không được đánh giá.",
-            "controls": {
-                "enable_rating": "Bật đánh giá",
-                "disable_rating": "Tắt đánh giá",
-                "reset_ratings": "Đặt lại tất cả đánh giá"
-            },
-            "reset_modal": {
-                "title": "Đặt lại tất cả đánh giá",
-                "message": "Bạn có chắc chắn muốn xóa tất cả {count} đánh giá của thảo luận này không? Hành động này không thể hoàn tác.",
-                "confirm": "Đặt lại đánh giá",
-                "cancel": "Hủy"
-            },
-            "ratings_modal": {
-                "title": "Đánh giá ({count})",
-                "empty": "Chưa có đánh giá nào.",
-                "deleted_user": "[đã xóa]",
-                "updated_prefix": "đã cập nhật ",
-                "author_tag": ""
+        "lib": {
+            "gdpr": {
+                "export_description": "",
+                "delete_description": ""
             }
         },
         "api": {
             "rating_out_of_range": "Đánh giá phải nằm trong khoảng từ 1 đến 10 (0,5-5,0 sao).",
-            "rating_disabled": "Cuộc thảo luận này đã tắt tính năng đánh giá."
+            "rating_disabled": "Cuộc thảo luận này đã tắt tính năng đánh giá.",
+            "rating_frozen": "",
+            "comment_not_allowed": "",
+            "comment_too_long": ""
         }
     },
     "tryhackx-avatars": {

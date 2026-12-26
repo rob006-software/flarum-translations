@@ -1,6 +1,111 @@
 {
     "tryhackx-topic-rating": {
+        "forum": {
+            "tooltip": {
+                "login_required": "",
+                "activation_required": "",
+                "rate_this": "",
+                "rate_first": "",
+                "your_rating": "",
+                "restricted": "",
+                "your_rating_as_author": "",
+                "rate_as_author": "",
+                "author_only": "",
+                "author_only_unrated": "",
+                "own_topic": "",
+                "frozen": "",
+                "wait_until": "",
+                "wait_posts": ""
+            },
+            "stars": {
+                "rate": "",
+                "value": "",
+                "none": "",
+                "average": "",
+                "unrated": "",
+                "own": "",
+                "remove": "",
+                "open": ""
+            },
+            "rating_count": "",
+            "author_badge": {
+                "label": "",
+                "title": "",
+                "score_label": ""
+            },
+            "last_rated": "",
+            "rating_restricted_message": "",
+            "controls": {
+                "open": "",
+                "frozen": "",
+                "hidden": "",
+                "reset_ratings": ""
+            },
+            "reset_modal": {
+                "title": "",
+                "message": "",
+                "confirm": "",
+                "cancel": ""
+            },
+            "ratings_modal": {
+                "title": "",
+                "empty": "",
+                "failed": "",
+                "retry": "",
+                "deleted_user": "",
+                "updated_prefix": "",
+                "author_tag": "",
+                "names_hidden": "",
+                "spread": "",
+                "remove": "",
+                "remove_comment": "",
+                "confirm_remove": "",
+                "confirm_remove_comment": ""
+            },
+            "comment": {
+                "placeholder": "",
+                "save": ""
+            },
+            "profile": {
+                "link": "",
+                "show_label": "",
+                "empty": "",
+                "more": "",
+                "retry": "",
+                "sort_highest": "",
+                "sort_newest": "",
+                "sort_lowest": ""
+            },
+            "notifications": {
+                "new_ratings": "",
+                "setting": ""
+            },
+            "composer": {
+                "label": ""
+            }
+        },
         "admin": {
+            "tabs": {
+                "look": "",
+                "who": "",
+                "author": "",
+                "recent": "",
+                "avatars": ""
+            },
+            "sections": {
+                "basic": "",
+                "list": "",
+                "window": "",
+                "live": "",
+                "search": "",
+                "people": "",
+                "restricted": "",
+                "guard": "",
+                "tags": "",
+                "author": "",
+                "recent": "",
+                "avatars": ""
+            },
             "settings": {
                 "enabled_label": "Lülita teema hindamine sisse",
                 "enabled_help": "",
@@ -8,42 +113,44 @@
                 "show_on_list_help": "",
                 "rate_on_list_label": "",
                 "rate_on_list_help": "",
+                "list_style_desktop_label": "",
+                "list_style_desktop_help": "",
+                "list_style_mobile_label": "",
+                "list_style_mobile_help": "",
+                "list_style_full_meta": "",
+                "list_style_single_filled_meta": "",
+                "list_style_single_bucket_meta": "",
+                "list_style_full_title": "",
+                "list_style_single_filled_title": "",
+                "list_style_single_bucket_title": "",
+                "show_number_desktop_label": "",
+                "show_number_desktop_help": "",
+                "show_number_mobile_label": "",
+                "show_number_mobile_help": "",
                 "hide_empty_for_nonvoters_label": "",
                 "hide_empty_for_nonvoters_help": "",
-                "allow_unactivated_label": "",
-                "allow_unactivated_help": "",
+                "comments_enabled_label": "",
+                "comments_enabled_help": "",
+                "single_clickable_label": "",
+                "single_clickable_help": "",
+                "single_modal_rate_label": "",
+                "single_modal_rate_help": "",
                 "show_moderation_controls_label": "",
                 "show_moderation_controls_help": "",
                 "realtime_enabled_label": "",
                 "realtime_enabled_help": "",
                 "poll_interval_label": "",
                 "poll_interval_help": "",
-                "tag_config_label": "",
-                "tag_config_help": "Aktiivne ainult siis, kui sisseehitatud lisaprogramm Sildidon lubatud. Iga põhisildi jaoks vali:\n„Sisse lülitatud“ (vaikimisi – hinnata saavad kõik, kellel on üldine hindamisõigus),\n„Välja lülitatud“ (keegi ei saa hinnata – välja arvatud erandiõigusega kasutajad),\nvõi „Luba rühmadele“ (hinnata saavad ainult valitud rühmad).\nKui põhisilt on lubatud või määratud rühmadele, laiendatakse see, et üksikuid alamsilte üle kirjutada\n(„Päri“ = järgi ülemsilti).\nKui arutelul on mitu silti, jääb peale KÕIGE LEEBEM seadistus – üks „Välja lülitatud“ silt EI blokeeri hindamist, kui mõni teine silt seda lubab. Vestlus pole hinnatav ainult siis, kui KÕIK selle sildid on „Välja lülitatud“ (erandirühmad saavad siiski hinnata).\n",
-                "tag_admin_note": "",
-                "bypass_groups_label": "",
-                "bypass_groups_help": "",
-                "bypass_select_all": "",
-                "bypass_clear_all": "",
-                "tag_hierarchy_hint": "",
-                "tags_only_secondary": "",
-                "tag_overrides_count": "",
-                "tag_state_enabled": "",
-                "tag_state_inherit": "",
-                "tag_state_disabled": "",
-                "tag_state_groups": "",
-                "tag_no_groups": "",
-                "tag_expand_all": "",
-                "tag_collapse_all": "",
-                "tags_unavailable": "",
-                "tags_empty": "",
-                "tags_load_error": "",
+                "schema_tags_label": "",
+                "schema_tags_help": "",
+                "schema_min_label": "",
+                "schema_min_help": "",
+                "allow_unactivated_label": "",
+                "allow_unactivated_help": "",
                 "untagged_enabled_label": "",
                 "untagged_enabled_help": "",
-                "secondary_solo_title": "",
-                "secondary_solo_help": "",
-                "secondary_enable_all": "",
-                "secondary_disable_all": "",
+                "bypass_groups_label": "",
+                "bypass_groups_help": "",
                 "display_when_restricted_label": "",
                 "display_when_restricted_help": "",
                 "display_when_restricted_readonly": "",
@@ -51,21 +158,26 @@
                 "display_when_restricted_message": "",
                 "hide_disabled_ratings_label": "",
                 "hide_disabled_ratings_help": "",
-                "list_display_heading": "",
-                "list_style_desktop_label": "",
-                "list_style_mobile_label": "",
-                "list_style_help": "",
-                "list_style_full_meta": "",
-                "list_style_single_filled_meta": "",
-                "list_style_single_bucket_meta": "",
-                "list_style_full_title": "",
-                "list_style_single_filled_title": "",
-                "list_style_single_bucket_title": "",
-                "single_clickable_label": "",
-                "single_clickable_help": "",
-                "single_modal_rate_label": "",
-                "single_modal_rate_help": "",
-                "author_mode_heading": "",
+                "freeze_locked_label": "",
+                "freeze_locked_help": "",
+                "min_account_days_label": "",
+                "min_account_days_help": "",
+                "min_posts_label": "",
+                "min_posts_help": "",
+                "rate_limit_label": "",
+                "rate_limit_help": "",
+                "tag_config_label": "",
+                "tag_config_help": "Aktiivne ainult siis, kui sisseehitatud lisaprogramm Sildidon lubatud. Iga põhisildi jaoks vali:\n„Sisse lülitatud“ (vaikimisi – hinnata saavad kõik, kellel on üldine hindamisõigus),\n„Välja lülitatud“ (keegi ei saa hinnata – välja arvatud erandiõigusega kasutajad),\nvõi „Luba rühmadele“ (hinnata saavad ainult valitud rühmad).\nKui põhisilt on lubatud või määratud rühmadele, laiendatakse see, et üksikuid alamsilte üle kirjutada\n(„Päri“ = järgi ülemsilti).\nKui arutelul on mitu silti, jääb peale KÕIGE LEEBEM seadistus – üks „Välja lülitatud“ silt EI blokeeri hindamist, kui mõni teine silt seda lubab. Vestlus pole hinnatav ainult siis, kui KÕIK selle sildid on „Välja lülitatud“ (erandirühmad saavad siiski hinnata).\n",
+                "tag_state_enabled": "",
+                "tag_state_inherit": "",
+                "tag_state_disabled": "",
+                "tag_state_groups": "",
+                "tag_overrides_count": "",
+                "tag_expand_all": "",
+                "tag_collapse_all": "",
+                "tags_empty": "",
+                "secondary_solo_title": "",
+                "secondary_solo_help": "",
                 "author_mode_label": "",
                 "author_mode_help": "",
                 "author_mode_default": "",
@@ -81,82 +193,71 @@
                 "author_mode_tags_none": "",
                 "author_mode_tags_some": ""
             },
-            "permissions": {
-                "rate_label": "",
-                "toggle_label": "",
-                "reset_label": ""
+            "pills": {
+                "all": "",
+                "none": ""
             },
-            "support": {
-                "button": "",
-                "title": "",
-                "description": "",
-                "copy": "",
-                "thanks": ""
+            "schema": {
+                "Movie": "",
+                "TVSeries": "",
+                "VideoGame": "",
+                "SoftwareApplication": "",
+                "Book": "",
+                "MusicAlbum": "",
+                "Product": ""
+            },
+            "recent": {
+                "help": "",
+                "of_user": "",
+                "show_all": "",
+                "person": "",
+                "topic": "",
+                "rating": "",
+                "when": "",
+                "remove": "",
+                "remove_all": "",
+                "confirm_one": "",
+                "confirm_all": "",
+                "deleted_user": "",
+                "empty": "",
+                "failed": "",
+                "more": "",
+                "history": "",
+                "history_user": "",
+                "history_topic": ""
+            },
+            "permissions": {
+                "view_raters": "",
+                "rate": "",
+                "toggle": "",
+                "remove": "",
+                "reset": ""
+            },
+            "support": ""
+        },
+        "email": {
+            "new_ratings": {
+                "subject": "",
+                "plain": {
+                    "body": ""
+                },
+                "html": {
+                    "body": ""
+                }
             }
         },
-        "forum": {
-            "tooltip": {
-                "login_required": "",
-                "activation_required": "",
-                "rate_this": "",
-                "rate_first": "",
-                "your_rating": "",
-                "restricted": "",
-                "your_rating_as_author": "",
-                "rate_as_author": "",
-                "author_only": "",
-                "author_only_unrated": "",
-                "own_topic": ""
-            },
-            "rating_count": "",
-            "author_badge": {
-                "label": "",
-                "title": "",
-                "score_label": ""
-            },
-            "last_rated": "",
-            "rating_restricted_message": "",
-            "controls": {
-                "enable_rating": "",
-                "disable_rating": "",
-                "reset_ratings": ""
-            },
-            "reset_modal": {
-                "title": "",
-                "message": "",
-                "confirm": "",
-                "cancel": ""
-            },
-            "ratings_modal": {
-                "title": "",
-                "empty": "",
-                "deleted_user": "",
-                "updated_prefix": "",
-                "author_tag": ""
+        "lib": {
+            "gdpr": {
+                "export_description": "",
+                "delete_description": ""
             }
         },
         "api": {
             "rating_out_of_range": "",
-            "rating_disabled": ""
-        }
-    },
-    "tryhackx-avatars": {
-        "admin": {
-            "title": "",
-            "help": "",
-            "thumbs_inactive": "",
-            "save_error": "",
-            "device_desktop": "",
-            "device_mobile": "",
-            "mode_show": "",
-            "mode_with_image": "",
-            "mode_always": "",
-            "mode_hide": "",
-            "hint_show": "",
-            "hint_hide": "",
-            "hint_with_image": "",
-            "hint_always": "",
-            "hint_replace_no_thumbs": ""
+            "rating_disabled": "",
+            "rating_frozen": "",
+            "comment_not_allowed": "",
+            "comment_too_long": ""
         }
     }
 }

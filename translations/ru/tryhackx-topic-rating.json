@@ -1,6 +1,114 @@
 {
     "tryhackx-topic-rating": {
+        "forum": {
+            "tooltip": {
+                "login_required": "Войдите в систему, чтобы поставить оценку.",
+                "activation_required": "Подтвердите email, чтобы поставить оценку.",
+                "rate_this": "Оценить тему",
+                "rate_first": "Поставьте первую оценку!",
+                "your_rating": "Ваша оценка:",
+                "restricted": "Оценивание недоступно для вашей группы в этой теме.",
+                "your_rating_as_author": "",
+                "rate_as_author": "",
+                "author_only": "",
+                "author_only_unrated": "",
+                "own_topic": "",
+                "frozen": "",
+                "wait_until": "",
+                "wait_posts": ""
+            },
+            "stars": {
+                "rate": "",
+                "value": "",
+                "none": "",
+                "average": "",
+                "unrated": "",
+                "own": "",
+                "remove": "",
+                "open": ""
+            },
+            "rating_count": "Оценки: {count}",
+            "author_badge": {
+                "label": "",
+                "title": "",
+                "score_label": ""
+            },
+            "last_rated": "Последняя оценка:",
+            "rating_restricted_message": "Оценивание недоступно для вашей группы.",
+            "controls": {
+                "open": "",
+                "frozen": "",
+                "hidden": "",
+                "reset_ratings": "Сбросить все оценки",
+                "enable_rating": "Включить оценку",
+                "disable_rating": "Отключить оценку",
+                "reset_confirm": "Удалить все оценки для этой темы? Это действие нельзя отменить."
+            },
+            "reset_modal": {
+                "title": "Сброс всех оценок",
+                "message": "Удалить все {count} оценок для этой темы? Это действие нельзя отменить.",
+                "confirm": "Сбросить оценки",
+                "cancel": "Отменить"
+            },
+            "ratings_modal": {
+                "title": "Оценки ({count})",
+                "empty": "Пока нет оценок.",
+                "failed": "",
+                "retry": "",
+                "deleted_user": "[удалён]",
+                "updated_prefix": "обновлено ",
+                "author_tag": "",
+                "names_hidden": "",
+                "spread": "",
+                "remove": "",
+                "remove_comment": "",
+                "confirm_remove": "",
+                "confirm_remove_comment": ""
+            },
+            "comment": {
+                "placeholder": "",
+                "save": ""
+            },
+            "profile": {
+                "link": "",
+                "show_label": "",
+                "empty": "",
+                "more": "",
+                "retry": "",
+                "sort_highest": "",
+                "sort_newest": "",
+                "sort_lowest": ""
+            },
+            "notifications": {
+                "new_ratings": "",
+                "setting": ""
+            },
+            "composer": {
+                "label": ""
+            }
+        },
         "admin": {
+            "tabs": {
+                "look": "",
+                "who": "",
+                "author": "",
+                "recent": "",
+                "avatars": ""
+            },
+            "sections": {
+                "basic": "",
+                "list": "",
+                "window": "",
+                "live": "",
+                "search": "",
+                "people": "",
+                "restricted": "",
+                "guard": "",
+                "tags": "",
+                "author": "",
+                "recent": "",
+                "avatars": ""
+            },
             "settings": {
                 "enabled_label": "Включить оценку тем",
                 "enabled_help": "Разрешить пользователям оценивать темы по 5-звёздочной системе.",
@@ -8,42 +116,44 @@
                 "show_on_list_help": "Отображать звёздный рейтинг в списке тем. Если отключено, рейтинг по-прежнему будет отображаться на странице темы. По умолчанию включено.",
                 "rate_on_list_label": "Разрешить оценивать темы из списка",
                 "rate_on_list_help": "Разрешить пользователям оценивать темы прямо из списка, нажимая на звёзды с предпросмотром при наведении, как и на странице темы. Если отключено, рейтинг в списке будет доступен только для просмотра. По умолчанию включено.",
+                "list_style_desktop_label": "",
+                "list_style_desktop_help": "",
+                "list_style_mobile_label": "",
+                "list_style_mobile_help": "",
+                "list_style_full_meta": "",
+                "list_style_single_filled_meta": "",
+                "list_style_single_bucket_meta": "",
+                "list_style_full_title": "",
+                "list_style_single_filled_title": "",
+                "list_style_single_bucket_title": "",
+                "show_number_desktop_label": "",
+                "show_number_desktop_help": "",
+                "show_number_mobile_label": "",
+                "show_number_mobile_help": "",
                 "hide_empty_for_nonvoters_label": "",
                 "hide_empty_for_nonvoters_help": "",
-                "allow_unactivated_label": "Разрешить неактивированным аккаунтам оценивать",
-                "allow_unactivated_help": "Если включено, пользователи, не подтвердившие email, всё равно смогут оценивать темы.",
+                "comments_enabled_label": "",
+                "comments_enabled_help": "",
+                "single_clickable_label": "",
+                "single_clickable_help": "",
+                "single_modal_rate_label": "",
+                "single_modal_rate_help": "",
                 "show_moderation_controls_label": "",
                 "show_moderation_controls_help": "",
                 "realtime_enabled_label": "",
                 "realtime_enabled_help": "",
                 "poll_interval_label": "",
                 "poll_interval_help": "",
-                "tag_config_label": "Права на оценку по тегам",
-                "tag_config_help": "Работает только при включённом расширении «Теги». Для каждого основного тега выберите:\nВключено — по умолчанию. Оценивать могут все, у кого есть глобальное разрешение на оценку,\nОтключено — никто не может оценивать, кроме пользователей с правом обхода ограничений,\nРазрешить группам — оценивать могут только выбранные группы.\nЕсли для основного тега выбрано «Включено» или «Разрешить группам», раскройте его, чтобы задать отдельные правила для подтегов.\nНаследовать — использовать настройки родительского тега.\nЛюбой тег со статусом «Отключено» запрещает оценивание, если у пользователя нет права обхода ограничений.\nСреди остальных тегов применяется наиболее разрешающее правило.\n",
-                "tag_admin_note": "Flarum автоматически выдаёт администраторам все разрешения, включая обход ограничений, это нельзя отключить в таблице разрешений ниже. Чтобы управлять этим для данного расширения, используйте выбор групп в настройке «Обход ограничений тегов». Обход для администраторов действует только в том случае, если выбрана группа администраторов.\n",
-                "bypass_groups_label": "Обход ограничений тегов",
-                "bypass_groups_help": "Выберите группы, которые могут игнорировать ограничения на оценивание по тегам. Если группы не выбраны, обход ограничений будет недоступен никому, кроме администраторов, в зависимости от настройки выше.",
-                "bypass_select_all": "Выбрать все",
-                "bypass_clear_all": "Очистить",
-                "tag_hierarchy_hint": "Все теги являются независимыми — родительские теги не заданы. Чтобы здесь отображались раскрывающиеся подтеги, откройте тег в панели администратора → Теги и укажите «Родительский тег».",
-                "tags_only_secondary": "Основные теги не найдены. Отметьте хотя бы один тег как основной в панели администратора → Теги, чтобы он отображался здесь как тег верхнего уровня.",
-                "tag_overrides_count": "{count} переопределений",
-                "tag_state_enabled": "Включено",
-                "tag_state_inherit": "Наследовать",
-                "tag_state_disabled": "Отключено",
-                "tag_state_groups": "Разрешить группам",
-                "tag_no_groups": "Нет доступных групп для выбора.",
-                "tag_expand_all": "Развернуть все",
-                "tag_collapse_all": "Свернуть все",
-                "tags_unavailable": "Для использования прав на оценку по тегам необходимо установить и включить расширение «Теги».",
-                "tags_empty": "Теги не найдены. Сначала создайте теги в настройках расширения «Теги».",
-                "tags_load_error": "",
+                "schema_tags_label": "",
+                "schema_tags_help": "",
+                "schema_min_label": "",
+                "schema_min_help": "",
+                "allow_unactivated_label": "Разрешить неактивированным аккаунтам оценивать",
+                "allow_unactivated_help": "Если включено, пользователи, не подтвердившие email, всё равно смогут оценивать темы.",
                 "untagged_enabled_label": "",
                 "untagged_enabled_help": "",
-                "secondary_solo_title": "",
-                "secondary_solo_help": "",
-                "secondary_enable_all": "",
-                "secondary_disable_all": "",
+                "bypass_groups_label": "Обход ограничений тегов",
+                "bypass_groups_help": "Выберите группы, которые могут игнорировать ограничения на оценивание по тегам. Если группы не выбраны, обход ограничений будет недоступен никому, кроме администраторов, в зависимости от настройки выше.",
                 "display_when_restricted_label": "Что показывать пользователям без права на оценку",
                 "display_when_restricted_help": "Выберите, что будут видеть пользователи, которым запрещено оценивать тему из-за ограничений тегов. «Звёзды только для просмотра» сохраняет отображение рейтинга, но отключает возможность голосования. «Скрыть виджет рейтинга» полностью скрывает рейтинг. «Показать сообщение» отображает краткое уведомление вместо рейтинга.",
                 "display_when_restricted_readonly": "Звёзды только для просмотра — по умолчанию",
@@ -51,21 +161,26 @@
                 "display_when_restricted_message": "Показать короткое сообщение",
                 "hide_disabled_ratings_label": "",
                 "hide_disabled_ratings_help": "",
-                "list_display_heading": "",
-                "list_style_desktop_label": "",
-                "list_style_mobile_label": "",
-                "list_style_help": "",
-                "list_style_full_meta": "",
-                "list_style_single_filled_meta": "",
-                "list_style_single_bucket_meta": "",
-                "list_style_full_title": "",
-                "list_style_single_filled_title": "",
-                "list_style_single_bucket_title": "",
-                "single_clickable_label": "",
-                "single_clickable_help": "",
-                "single_modal_rate_label": "",
-                "single_modal_rate_help": "",
-                "author_mode_heading": "",
+                "freeze_locked_label": "",
+                "freeze_locked_help": "",
+                "min_account_days_label": "",
+                "min_account_days_help": "",
+                "min_posts_label": "",
+                "min_posts_help": "",
+                "rate_limit_label": "",
+                "rate_limit_help": "",
+                "tag_config_label": "Права на оценку по тегам",
+                "tag_config_help": "Работает только при включённом расширении «Теги». Для каждого основного тега выберите:\nВключено — по умолчанию. Оценивать могут все, у кого есть глобальное разрешение на оценку,\nОтключено — никто не может оценивать, кроме пользователей с правом обхода ограничений,\nРазрешить группам — оценивать могут только выбранные группы.\nЕсли для основного тега выбрано «Включено» или «Разрешить группам», раскройте его, чтобы задать отдельные правила для подтегов.\nНаследовать — использовать настройки родительского тега.\nЛюбой тег со статусом «Отключено» запрещает оценивание, если у пользователя нет права обхода ограничений.\nСреди остальных тегов применяется наиболее разрешающее правило.\n",
+                "tag_state_enabled": "Включено",
+                "tag_state_inherit": "Наследовать",
+                "tag_state_disabled": "Отключено",
+                "tag_state_groups": "Разрешить группам",
+                "tag_overrides_count": "{count} переопределений",
+                "tag_expand_all": "Развернуть все",
+                "tag_collapse_all": "Свернуть все",
+                "tags_empty": "Теги не найдены. Сначала создайте теги в настройках расширения «Теги».",
+                "secondary_solo_title": "",
+                "secondary_solo_help": "",
                 "author_mode_label": "",
                 "author_mode_help": "",
                 "author_mode_default": "",
@@ -79,85 +194,88 @@
                 "author_mode_tags_label": "",
                 "author_mode_tags_help": "",
                 "author_mode_tags_none": "",
-                "author_mode_tags_some": ""
+                "author_mode_tags_some": "",
+                "tag_admin_note": "Flarum автоматически выдаёт администраторам все разрешения, включая обход ограничений, это нельзя отключить в таблице разрешений ниже. Чтобы управлять этим для данного расширения, используйте выбор групп в настройке «Обход ограничений тегов». Обход для администраторов действует только в том случае, если выбрана группа администраторов.\n",
+                "bypass_select_all": "Выбрать все",
+                "bypass_clear_all": "Очистить",
+                "tag_hierarchy_hint": "Все теги являются независимыми — родительские теги не заданы. Чтобы здесь отображались раскрывающиеся подтеги, откройте тег в панели администратора → Теги и укажите «Родительский тег».",
+                "tags_only_secondary": "Основные теги не найдены. Отметьте хотя бы один тег как основной в панели администратора → Теги, чтобы он отображался здесь как тег верхнего уровня.",
+                "tag_no_groups": "Нет доступных групп для выбора.",
+                "tags_unavailable": "Для использования прав на оценку по тегам необходимо установить и включить расширение «Теги»."
+            },
+            "pills": {
+                "all": "",
+                "none": ""
+            },
+            "schema": {
+                "Movie": "",
+                "TVSeries": "",
+                "VideoGame": "",
+                "SoftwareApplication": "",
+                "Book": "",
+                "MusicAlbum": "",
+                "Product": ""
+            },
+            "recent": {
+                "help": "",
+                "of_user": "",
+                "show_all": "",
+                "person": "",
+                "topic": "",
+                "rating": "",
+                "when": "",
+                "remove": "",
+                "remove_all": "",
+                "confirm_one": "",
+                "confirm_all": "",
+                "deleted_user": "",
+                "empty": "",
+                "failed": "",
+                "more": "",
+                "history": "",
+                "history_user": "",
+                "history_topic": ""
             },
             "permissions": {
+                "view_raters": "",
+                "rate": "",
+                "toggle": "",
+                "remove": "",
+                "reset": "",
                 "rate_label": "Оценивать темы",
                 "toggle_label": "Включить или отключить оценку в темах",
                 "reset_label": "Сбросить все оценки в темах"
             },
-            "support": {
-                "button": "Поддержать разработку",
-                "title": "Поддержать это расширение",
-                "description": "Если это расширение оказалось полезным, пожалуйста, рассмотрите возможность поддержать его развитие небольшим пожертвованием. Каждый вклад помогает улучшать проект и развивать его.",
-                "copy": "Скопировать адрес",
-                "thanks": "Спасибо за вашу поддержку!"
+            "support": "",
+            "support.button": "Поддержать разработку",
+            "support.title": "Поддержать это расширение",
+            "support.description": "Если это расширение оказалось полезным, пожалуйста, рассмотрите возможность поддержать его развитие небольшим пожертвованием. Каждый вклад помогает улучшать проект и развивать его.",
+            "support.copy": "Скопировать адрес",
+            "support.thanks": "Спасибо за вашу поддержку!"
+        },
+        "email": {
+            "new_ratings": {
+                "subject": "",
+                "plain": {
+                    "body": ""
+                },
+                "html": {
+                    "body": ""
+                }
             }
         },
-        "forum": {
-            "tooltip": {
-                "login_required": "Войдите в систему, чтобы поставить оценку.",
-                "activation_required": "Подтвердите email, чтобы поставить оценку.",
-                "rate_this": "Оценить тему",
-                "rate_first": "Поставьте первую оценку!",
-                "your_rating": "Ваша оценка:",
-                "restricted": "Оценивание недоступно для вашей группы в этой теме.",
-                "your_rating_as_author": "",
-                "rate_as_author": "",
-                "author_only": "",
-                "author_only_unrated": "",
-                "own_topic": ""
-            },
-            "rating_count": "Оценки: {count}",
-            "author_badge": {
-                "label": "",
-                "title": "",
-                "score_label": ""
-            },
-            "last_rated": "Последняя оценка:",
-            "rating_restricted_message": "Оценивание недоступно для вашей группы.",
-            "controls": {
-                "enable_rating": "Включить оценку",
-                "disable_rating": "Отключить оценку",
-                "reset_ratings": "Сбросить все оценки",
-                "reset_confirm": "Удалить все оценки для этой темы? Это действие нельзя отменить."
-            },
-            "reset_modal": {
-                "title": "Сброс всех оценок",
-                "message": "Удалить все {count} оценок для этой темы? Это действие нельзя отменить.",
-                "confirm": "Сбросить оценки",
-                "cancel": "Отменить"
-            },
-            "ratings_modal": {
-                "title": "Оценки ({count})",
-                "empty": "Пока нет оценок.",
-                "deleted_user": "[удалён]",
-                "updated_prefix": "обновлено ",
-                "author_tag": ""
+        "lib": {
+            "gdpr": {
+                "export_description": "",
+                "delete_description": ""
             }
         },
         "api": {
             "rating_out_of_range": "",
-            "rating_disabled": ""
-        }
-    },
-    "tryhackx-avatars": {
-        "admin": {
-            "title": "",
-            "help": "",
-            "thumbs_inactive": "",
-            "save_error": "",
-            "device_desktop": "",
-            "device_mobile": "",
-            "mode_show": "",
-            "mode_with_image": "",
-            "mode_always": "",
-            "mode_hide": "",
-            "hint_show": "",
-            "hint_hide": "",
-            "hint_with_image": "",
-            "hint_always": "",
-            "hint_replace_no_thumbs": ""
+            "rating_disabled": "",
+            "rating_frozen": "",
+            "comment_not_allowed": "",
+            "comment_too_long": ""
         }
     }
 }
