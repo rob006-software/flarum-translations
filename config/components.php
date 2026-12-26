@@ -1594,7 +1594,7 @@ return [
 		'__builtInLanguages' => ['pl'],
 	],
 	'tryhackx-homepage-blocks' => [
-		'tag' => 'https://raw.githubusercontent.com/TryHackX/flarum-homepage-blocks/2.13.0/resources/locale/en.yml',
+		'tag' => 'https://raw.githubusercontent.com/TryHackX/flarum-homepage-blocks/2.14.1/resources/locale/en.yml',
 		'__builtInLanguages' => ['pl'],
 	],
 	'tryhackx-magnet-link' => [
