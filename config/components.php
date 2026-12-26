@@ -1598,7 +1598,7 @@ return [
 		'__builtInLanguages' => ['pl'],
 	],
 	'tryhackx-magnet-link' => [
-		'tag' => 'https://raw.githubusercontent.com/TryHackX/flarum-magnet-link/2.10.2/resources/locale/en.yml',
+		'tag' => 'https://raw.githubusercontent.com/TryHackX/flarum-magnet-link/2.12.1/resources/locale/en.yml',
 		'__builtInLanguages' => ['pl'],
 	],
 	'tryhackx-thumb-sliders' => [
