@@ -1280,7 +1280,7 @@ return [
 		'__builtInLanguages' => ['zh_Hans'],
 	],
 	'lcoy-retention-mail' => [
-		'tag' => 'https://raw.githubusercontent.com/Lcoy2004/Flarum-retention-mail/v1.0.6/locale/en.yml',
+		'tag' => 'https://raw.githubusercontent.com/Lcoy2004/Flarum-retention-mail/v1.0.8/locale/en.yml',
 		'__builtInLanguages' => ['zh_Hans'],
 	],
 	'maicol07-sso' => [
