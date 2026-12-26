@@ -2,18 +2,18 @@
     "tryhackx-topic-rating": {
         "forum": {
             "tooltip": {
-                "login_required": "",
+                "login_required": "Hindamiseks logi sisse.",
                 "activation_required": "",
-                "rate_this": "",
+                "rate_this": "Hinda seda teemat",
                 "rate_first": "",
-                "your_rating": "",
+                "your_rating": "Sinu hinnang:",
                 "restricted": "",
                 "your_rating_as_author": "",
                 "rate_as_author": "",
                 "author_only": "",
                 "author_only_unrated": "",
                 "own_topic": "",
-                "frozen": "",
+                "frozen": "Hindamine on suletud.",
                 "wait_until": "",
                 "wait_posts": ""
             },
@@ -22,39 +22,39 @@
                 "value": "",
                 "none": "",
                 "average": "",
-                "unrated": "",
+                "unrated": "Hinnanguid pole veel.",
                 "own": "",
-                "remove": "",
-                "open": ""
+                "remove": "Eemalda hinnand",
+                "open": "Näita hinnanguid"
             },
-            "rating_count": "",
+            "rating_count": "Hinnang: {count}",
             "author_badge": {
-                "label": "",
+                "label": "Autor",
                 "title": "",
-                "score_label": ""
+                "score_label": "Autori hinnang"
             },
-            "last_rated": "",
+            "last_rated": "Viimati hinnatud:",
             "rating_restricted_message": "",
             "controls": {
-                "open": "",
+                "open": "Luba hindamine",
                 "frozen": "",
-                "hidden": "",
-                "reset_ratings": ""
+                "hidden": "Peida hindamine",
+                "reset_ratings": "Kustuta kõik hinnangud"
             },
             "reset_modal": {
-                "title": "",
+                "title": "Kustuta hinnangud",
                 "message": "",
-                "confirm": "",
-                "cancel": ""
+                "confirm": "Kustuta",
+                "cancel": "Loobu"
             },
             "ratings_modal": {
                 "title": "",
-                "empty": "",
+                "empty": "Hinnanguid pole veel.",
                 "failed": "",
-                "retry": "",
-                "deleted_user": "",
-                "updated_prefix": "",
-                "author_tag": "",
+                "retry": "Proovi uuesti",
+                "deleted_user": "[kustutatud]",
+                "updated_prefix": "muudetud",
+                "author_tag": "Autor",
                 "names_hidden": "",
                 "spread": "",
                 "remove": "",
@@ -64,14 +64,14 @@
             },
             "comment": {
                 "placeholder": "",
-                "save": ""
+                "save": "Salvesta valikud"
             },
             "profile": {
-                "link": "",
+                "link": "Hinnangud",
                 "show_label": "",
                 "empty": "",
-                "more": "",
-                "retry": "",
+                "more": "Näita rohkem",
+                "retry": "Proovi uuesti",
                 "sort_highest": "",
                 "sort_newest": "",
                 "sort_lowest": ""
@@ -81,23 +81,23 @@
                 "setting": ""
             },
             "composer": {
-                "label": ""
+                "label": "Sinu hinnang:"
             }
         },
         "admin": {
             "tabs": {
                 "look": "",
-                "who": "",
-                "author": "",
-                "recent": "",
-                "avatars": ""
+                "who": "Kes saavad hinnata",
+                "author": "Autori hinnang",
+                "recent": "Viimased hinnangud",
+                "avatars": "Avatarid"
             },
             "sections": {
                 "basic": "",
                 "list": "",
                 "window": "",
                 "live": "",
-                "search": "",
+                "search": "Otsingumootorid",
                 "people": "",
                 "restricted": "",
                 "guard": "",
@@ -107,7 +107,7 @@
                 "avatars": ""
             },
             "settings": {
-                "enabled_label": "Lülita teema hindamine sisse",
+                "enabled_label": "Teemade hindamine",
                 "enabled_help": "",
                 "show_on_list_label": "",
                 "show_on_list_help": "",
@@ -115,10 +115,10 @@
                 "rate_on_list_help": "",
                 "list_style_desktop_label": "",
                 "list_style_desktop_help": "",
-                "list_style_mobile_label": "",
+                "list_style_mobile_label": "Völimus telefonil",
                 "list_style_mobile_help": "",
                 "list_style_full_meta": "",
-                "list_style_single_filled_meta": "",
+                "list_style_single_filled_meta": "Üks täheke ja n umber rea lõpus",
                 "list_style_single_bucket_meta": "",
                 "list_style_full_title": "",
                 "list_style_single_filled_title": "",
@@ -167,21 +167,21 @@
                 "rate_limit_label": "",
                 "rate_limit_help": "",
                 "tag_config_label": "",
-                "tag_config_help": "Aktiivne ainult siis, kui sisseehitatud lisaprogramm Sildidon lubatud. Iga põhisildi jaoks vali:\n„Sisse lülitatud“ (vaikimisi – hinnata saavad kõik, kellel on üldine hindamisõigus),\n„Välja lülitatud“ (keegi ei saa hinnata – välja arvatud erandiõigusega kasutajad),\nvõi „Luba rühmadele“ (hinnata saavad ainult valitud rühmad).\nKui põhisilt on lubatud või määratud rühmadele, laiendatakse see, et üksikuid alamsilte üle kirjutada\n(„Päri“ = järgi ülemsilti).\nKui arutelul on mitu silti, jääb peale KÕIGE LEEBEM seadistus – üks „Välja lülitatud“ silt EI blokeeri hindamist, kui mõni teine silt seda lubab. Vestlus pole hinnatav ainult siis, kui KÕIK selle sildid on „Välja lülitatud“ (erandirühmad saavad siiski hinnata).\n",
-                "tag_state_enabled": "",
+                "tag_config_help": "Peamise sildi all on teisejärgulised sildid, kui teemas on olemas mõlemad. Kui teemal on mitmeid silte, siis rakendatakse kõige leebem reegel.",
+                "tag_state_enabled": "Kõik saavad hinnata",
                 "tag_state_inherit": "",
-                "tag_state_disabled": "",
-                "tag_state_groups": "",
+                "tag_state_disabled": "Keegi ei saa hinnata",
+                "tag_state_groups": "Valitud grupid",
                 "tag_overrides_count": "",
-                "tag_expand_all": "",
-                "tag_collapse_all": "",
+                "tag_expand_all": "Ava kõik",
+                "tag_collapse_all": "Sulge kõik",
                 "tags_empty": "",
                 "secondary_solo_title": "",
                 "secondary_solo_help": "",
                 "author_mode_label": "",
                 "author_mode_help": "",
                 "author_mode_default": "",
-                "author_mode_exclude": "",
+                "author_mode_exclude": "Pole lubatud",
                 "author_mode_separate": "",
                 "author_mode_author_only": "",
                 "author_mode_hint_default": "",
@@ -194,31 +194,31 @@
                 "author_mode_tags_some": ""
             },
             "schema": {
-                "Movie": "",
-                "TVSeries": "",
-                "VideoGame": "",
-                "SoftwareApplication": "",
-                "Book": "",
-                "MusicAlbum": "",
-                "Product": ""
+                "Movie": "Film",
+                "TVSeries": "Seriaal",
+                "VideoGame": "Mäng",
+                "SoftwareApplication": "Programm",
+                "Book": "Raamat",
+                "MusicAlbum": "Album",
+                "Product": "Toode"
             },
             "recent": {
                 "help": "",
                 "of_user": "",
                 "show_all": "",
-                "person": "",
-                "topic": "",
-                "rating": "",
-                "when": "",
-                "remove": "",
-                "remove_all": "",
+                "person": "Isik",
+                "topic": "Teema",
+                "rating": "Hinnang",
+                "when": "Millal",
+                "remove": "Kustuta",
+                "remove_all": "Kustuta kõik ({count})",
                 "confirm_one": "",
                 "confirm_all": "",
-                "deleted_user": "",
-                "empty": "",
+                "deleted_user": "[kustutatud]",
+                "empty": "Hinnanguid pole veel.",
                 "failed": "",
-                "more": "",
-                "history": "",
+                "more": "Näita rohkem",
+                "history": "Viimase dkustutamised",
                 "history_user": "",
                 "history_topic": ""
             },
@@ -252,7 +252,7 @@
             "rating_out_of_range": "",
             "rating_disabled": "",
             "rating_frozen": "",
-            "comment_not_allowed": "",
+            "comment_not_allowed": "Sa ei saa siia valikut lisada.",
             "comment_too_long": ""
         }
     }
