@@ -2,29 +2,29 @@
     "peopleinside-restricted-visibility": {
         "forum": {
             "badge": {
-                "discussion": "",
+                "discussion": "Piiratud ligipääsuga vestlus",
                 "posts": ""
             },
             "post": {
                 "restricted": "Piiratud",
-                "restricted_to": "",
+                "restricted_to": "Piiratud kasutajatele: {names}",
                 "discussion_restricted_to": "",
-                "discussion_restricted": "",
+                "discussion_restricted": "Piiratud ligipääsuga vestlus",
                 "limited_by_discussion": ""
             },
             "composer": {
                 "button": ""
             },
             "controls": {
-                "restrict": ""
+                "restrict": "Muuda nähtavust…"
             },
             "modal": {
-                "title": "",
-                "everyone": "",
-                "only_some": "",
-                "groups": "",
-                "users": "",
-                "search_placeholder": "",
+                "title": "Kes saavad seda näha?",
+                "everyone": "Kõik, kes juba näevad seda vestlust",
+                "only_some": "Ainult valitud grupp või kasutajad",
+                "groups": "Grupid",
+                "users": "Kasutajad",
+                "search_placeholder": "Vali kasutaja…",
                 "help": "",
                 "empty_error": "",
                 "orphaned": "",
@@ -33,7 +33,7 @@
                 "warn_no_public": "",
                 "warn_no_private": "",
                 "warn_no_edit_after": "",
-                "save": ""
+                "save": "Rakenda"
             }
         },
         "admin": {
@@ -46,41 +46,41 @@
             "button_position": {
                 "label": "",
                 "help": "",
-                "before_submit": "",
-                "after_submit": "",
-                "after_preview": ""
+                "before_submit": "Postitamise nupu ees",
+                "after_submit": "Pärast postitamise nuppu (vaikeväärtus)",
+                "after_preview": "Pärast eelvaate nuppu"
             },
             "danger": {
                 "title": "",
                 "help": "",
-                "button": ""
+                "button": "Kustuta kõik lisaprogrammi andmed…"
             },
             "purge": {
-                "title": "",
+                "title": "Kustuta kõik lisaprogrammi andmed",
                 "summary": "",
                 "choose": "",
-                "mode_hide": "",
+                "mode_hide": "Peida (soovitatud)",
                 "mode_hide_help": "",
-                "mode_delete": "",
+                "mode_delete": "Kustuta jäädavalt",
                 "mode_delete_help": "",
-                "mode_public": "",
+                "mode_public": "Tee avalikuks",
                 "mode_public_help": "",
                 "warning": "",
                 "type_to_confirm": "",
-                "run": "",
+                "run": "Kustuta andmed",
                 "done": "",
                 "queued": "",
                 "next_steps": "",
-                "close": "",
+                "close": "Sulge",
                 "error_retry": ""
             }
         },
         "api": {
-            "invalid_groups": "",
-            "invalid_users": "",
-            "invalid_value": "",
-            "invalid_confirmation": "",
-            "invalid_mode": ""
+            "invalid_groups": "Üks või rohkem gruppi pole korrektne.",
+            "invalid_users": "Üks või rohkem kasutajat on vigane.",
+            "invalid_value": "Vigane väärtus.",
+            "invalid_confirmation": "Kinnitus puudub või on vigane.",
+            "invalid_mode": "Vigane režiim."
         }
     }
 }
