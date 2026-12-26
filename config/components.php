@@ -1590,7 +1590,7 @@ return [
 		'__builtInLanguages' => ['pl'],
 	],
 	'tryhackx-cover-studio' => [
-		'tag' => 'https://raw.githubusercontent.com/TryHackX/flarum-cover-studio/v2.4.0/locale/en.yml',
+		'tag' => 'https://raw.githubusercontent.com/TryHackX/flarum-cover-studio/v2.4.2/locale/en.yml',
 		'__builtInLanguages' => ['pl'],
 	],
 	'tryhackx-homepage-blocks' => [
