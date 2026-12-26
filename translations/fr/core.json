@@ -1263,14 +1263,14 @@
                 "method_not_allowed": "Cette page ne prend pas en charge cette méthode de requête.",
                 "not_authenticated": "Vous n'avez pas l'autorisation d'accéder à cette page. Veuillez réessayer après vous être connecté.",
                 "not_found": "La page que vous avez demandée est introuvable.",
-                "not_found_actions_label": "",
-                "not_found_description": "",
-                "not_found_discussions_link": "",
-                "not_found_home_link": "",
-                "not_found_search_button": "",
-                "not_found_search_label": "",
-                "not_found_search_placeholder": "",
-                "not_found_title": "",
+                "not_found_actions_label": "Où aller ensuite",
+                "not_found_description": "Nous n'avons pas trouvé cette page. Elle a peut-être été déplacée, ou vous devez peut-être vous connecter pour la consulter. Veuillez choisir l'une des options ci-dessous.",
+                "not_found_discussions_link": "Parcourir toutes les discussions",
+                "not_found_home_link": "Aller à la page d'accueil",
+                "not_found_search_button": "Rechercher",
+                "not_found_search_label": "Rechercher dans le forum",
+                "not_found_search_placeholder": "Rechercher dans les discussions",
+                "not_found_title": "Page introuvable",
                 "not_found_return_link": "Revenir à {forum}",
                 "permission_denied": "Vous n'avez pas l'autorisation d'accéder à cette page.",
                 "unknown": "Une erreur est survenue lors du chargement de la page."
@@ -1298,8 +1298,8 @@
                 "too_many_attempts_message": "=> core.ref.too_many_login_attempts_message"
             },
             "offline": {
-                "text": "",
-                "title": ""
+                "text": "{forum} est inaccessible. Veuillez vérifier votre connexion : la page se chargera à nouveau dès que la connexion sera rétablie.",
+                "title": "Aucune connexion"
             },
             "reset_password": {
                 "confirm_password_label": "Confirmer le nouveau mot de passe",
@@ -1317,13 +1317,13 @@
                 "invalid_message": "Ce lien de désabonnement n'est pas valide ou a déjà été utilisé. Pour toute modification concernant vos notifications par e-mail provenant de {forumTitle}, veuillez [vérifier vos paramètres]({settingsLink})."
             },
             "unsubscribe_email_error": {
-                "title": ""
+                "title": "Lien de désabonnement invalide"
             }
         },
         "api": {
-            "app_icon_too_small_message": "",
-            "image_set_by_code_message": "",
-            "image_set_by_theme_message": "",
+            "app_icon_too_small_message": "L'icône de l'application doit mesurer au moins {size} pixels en largeur ou en hauteur pour rester nette sur les écrans d'accueil.",
+            "image_set_by_code_message": "Cette image est définie dans le code du forum, elle ne peut donc pas être modifiée ici.",
+            "image_set_by_theme_message": "Cette image est définie par l'extension {extension}, elle ne peut donc pas être modifiée ici.",
             "invalid_username_message": "Le nom d'utilisateur ne peut contenir que des lettres, des chiffres et des tirets. Il doit comporter au moins une lettre.",
             "invalid_filter_type": {
                 "must_be_numeric_message": "Le filtre {filter} doit être numérique.",
@@ -1342,10 +1342,10 @@
             "notification": {
                 "default_title": "Notification",
                 "footer": {
-                    "main_text": "Ce courriel a été envoyé à {email} car les notifications par courriel pour « {type} » sont activées sur votre compte sur [{forumTitle}]({forumUrl}).",
-                    "main_text_plain": "Ce courriel a été envoyé à {email} car les notifications par courriel pour « {type} » sont activées sur votre compte sur {forumTitle}.",
-                    "main_text_generic": "",
-                    "main_text_generic_plain": "",
+                    "main_text": "Ce courriel a été envoyé à {email} car les notifications par courriel pour « {type} » sont activées pour votre compte sur [{forumTitle}]({forumUrl}).",
+                    "main_text_plain": "Ce courriel a été envoyé à {email} car les notifications par courriel pour « {type} » sont activées pour votre compte sur {forumTitle}.",
+                    "main_text_generic": "Ce courriel a été envoyé à {email} car les notifications par courriel sont activées pour votre compte sur [{forumTitle}]({forumUrl}).",
+                    "main_text_generic_plain": "Ce courriel a été envoyé à {email} car les notifications par courriel sont activées pour votre compte sur {forumTitle}.",
                     "unsubscribe_text": "Si vous ne souhaitez plus recevoir ce type de notification, [désabonnez-vous ici]({unsubscribeLink}).",
                     "unsubscribe_text_plain": "Si vous ne souhaitez plus recevoir ce type de notification, désabonnez-vous ici : {unsubscribeLink}",
                     "settings_text": "Gérez vos paramètres de notification [ici]({settingsLink}).",
@@ -1400,9 +1400,9 @@
             "generic_confirmation_message": "Êtes-vous sûr de vouloir continuer ? Cette action est irréversible.",
             "icon": "Icône",
             "icon_text": "Saisissez le nom de n'importe quelle classe d'icônes de <a>Font Awesome</a> <em>en incluant</em> le préfixe (p. ex. : <code>fas fa-flag</code> ou <code>fa-solid fa-flag</code>).",
-            "icon_image": "",
-            "icon_image_text": "",
-            "icon_image_animated_webp_text": "",
+            "icon_image": "Image de l'icône",
+            "icon_image_text": "Une image à afficher à la place de l'icône. L'icône est toujours utilisée lorsqu'une image ne peut pas être affichée. PNG, JPEG, GIF, WebP ou BMP ; les images animées conservent leur première image.",
+            "icon_image_animated_webp_text": "Les WebP animés nécessitent le pilote d'image Imagick.",
             "invalid_login_message": "Vos identifiants de connexion sont incorrects.",
             "light_hc_mode_label": "Mode clair à contraste élevé",
             "light_mode_label": "Mode clair",
