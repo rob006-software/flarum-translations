@@ -2,7 +2,7 @@
 
 Translations for German (formal) (`de@formal`) are inherited from German informal variant, but they can be adjusted
 independently after inheritance. This page lists all strings which have the same source string on both
-sides, but do not match between them: **341** are translated differently and **3** are
+sides, but do not match between them: **342** are translated differently and **3** are
 translated only in `de@formal`. Altogether they cover **56** components.
 
 <!-- {% raw %} -->
@@ -36,7 +36,7 @@ translated only in `de@formal`. Altogether they cover **56** components.
 | `flarum-tags` | [5](#flarum-tags) | 0 |
 | `fof-badges` | [1](#fof-badges) | 0 |
 | `fof-byobu` | [14](#fof-byobu) | 0 |
-| `fof-cookie-consent` | [2](#fof-cookie-consent) | 0 |
+| `fof-cookie-consent` | [3](#fof-cookie-consent) | 0 |
 | `fof-discussion-templates` | [3](#fof-discussion-templates) | 0 |
 | `fof-doorman` | [1](#fof-doorman) | 0 |
 | `fof-drafts` | [1](#fof-drafts) | 0 |
@@ -2520,6 +2520,31 @@ Diese Diskussion wird nur für die Nutzer sichtbar sein, die <del>du</del><ins>S
 
 
 ### `fof-cookie-consent`
+
+#### [`fof-cookie-consent.admin.settings.colors_help`](https://weblate.rob006.net/translate/flarum2/fof-cookie-consent/de@formal/?q=context%3A%3D%22fof-cookie-consent.admin.settings.colors_help%22)
+
+> The banner follows your forum's theme, including dark mode. Set a colour
+> only to override it — leave blank to inherit. A colour you set stays the
+> same in light and dark mode, so set a background along with any text
+> colour. If you set only a background, its text is made black or white to
+> stay readable.
+>
+
+```diff
+-Das Banner passt sich dem Design deines Forums an, einschließlich des Dunkelmodus. Legen eine Farbe
+-fest, um das Design zu überschreiben – lasse das Feld leer, um die Standardeinstellung zu übernehmen.
+-Eine von dir festgelegte Farbe bleibt im Hell- und Dunkelmodus gleich; lege daher neben der Textfarbe
+-auch eine Hintergrundfarbe fest. Wenn du nur einen Hintergrund festlegst, wird der Text schwarz oder
+-weiß dargestellt, um die Lesbarkeit zu gewährleisten.
++Das Banner passt sich dem Design Ihres Forums an, einschließlich des Dunkelmodus. Legen Sie eine Farbe
++fest, um das Design zu überschreiben – lassen Sie das Feld leer, um die Standardeinstellung zu übernehmen.
++Eine von Ihnen festgelegte Farbe bleibt im Hell- und Dunkelmodus gleich; legen Sie daher neben der Textfarbe
++auch eine Hintergrundfarbe fest. Wenn Sie nur einen Hintergrund festlegen, wird der Text schwarz oder weiß
++dargestellt, um die Lesbarkeit zu gewährleisten.
+
+```
+
+Das Banner passt sich dem Design <del>deines</del><ins>Ihres</ins> Forums an, einschließlich des Dunkelmodus. Legen<ins> Sie</ins> eine Farbe<br />fest, um das Design zu überschreiben – <del>lasse</del><ins>lassen Sie</ins> das Feld leer, um die Standardeinstellung zu übernehmen.<br />Eine von <del>dir</del><ins>Ihnen</ins> festgelegte Farbe bleibt im Hell- und Dunkelmodus gleich; <del>lege</del><ins>legen Sie</ins> daher neben der Textfarbe<br />auch eine Hintergrundfarbe fest. Wenn <del>du</del><ins>Sie</ins> nur einen Hintergrund <del>festlegst,</del><ins>festlegen,</ins> wird der Text schwarz oder<del><br />weiß</del> <ins>weiß<br /></ins>dargestellt, um die Lesbarkeit zu gewährleisten.<br />
 
 #### [`fof-cookie-consent.admin.settings.configuration_title`](https://weblate.rob006.net/translate/flarum2/fof-cookie-consent/de@formal/?q=context%3A%3D%22fof-cookie-consent.admin.settings.configuration_title%22)
 

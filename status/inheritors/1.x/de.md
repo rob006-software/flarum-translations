@@ -2,8 +2,8 @@
 
 Translations for German (`de`) are inherited from Flarum 1.x, but they can be adjusted
 independently after inheritance. This page lists all strings which have the same source string on both
-sides, but do not match between them: **8** are translated differently and **20** are
-translated only in `de`. Altogether they cover **6** components.
+sides, but do not match between them: **9** are translated differently and **20** are
+translated only in `de`. Altogether they cover **7** components.
 
 <!-- {% raw %} -->
 
@@ -17,6 +17,7 @@ translated only in `de`. Altogether they cover **6** components.
 | `fof-drafts` | [2](#fof-drafts) | 0 |
 | `fof-upload` | [2](#fof-upload) | 0 |
 | `forumfortress-flarum` | [2](#forumfortress-flarum) | [10](#forumfortress-flarum-missing) |
+| `ianm-follow-users` | [1](#ianm-follow-users) | 0 |
 | `ianm-syndication` | [1](#ianm-syndication) | 0 |
 
 
@@ -106,6 +107,20 @@ Forum Fortress <ins>Portal </ins>öffnen<ins> ↗</ins>
 -Seitenregistrierung abgeschlossen.
 +Die Registrierungsanfrage wurde bearbeitet. Aktualisiere den Kontostatus, um die Registrierung zu bestätigen.
 ```
+
+
+### `ianm-follow-users`
+
+#### [`ianm-follow-users.admin.settings.stats-on-profile-label`](https://weblate.rob006.net/translate/flarum2/ianm-follow-users/de/?q=context%3A%3D%22ianm-follow-users.admin.settings.stats-on-profile-label%22)
+
+> Show follower and following counts on user profiles
+
+```diff
+-Zahlen für Follower und Gefolgte Benutzer auf Nutzerprofilen anzeigen
++Zahlen für Follower und Gefolgte Benutzer auf Benutzerprofilen anzeigen
+```
+
+Zahlen für Follower und Gefolgte Benutzer auf <del>Nutzerprofilen</del><ins>Benutzerprofilen</ins> anzeigen
 
 
 ### `ianm-syndication`

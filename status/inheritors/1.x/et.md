@@ -2,8 +2,8 @@
 
 Translations for Estonian (`et`) are inherited from Flarum 1.x, but they can be adjusted
 independently after inheritance. This page lists all strings which have the same source string on both
-sides, but do not match between them: **7** are translated differently and **1179** are
-translated only in `et`. Altogether they cover **79** components.
+sides, but do not match between them: **7** are translated differently and **1210** are
+translated only in `et`. Altogether they cover **80** components.
 
 <!-- {% raw %} -->
 
@@ -19,6 +19,7 @@ translated only in `et`. Altogether they cover **79** components.
 | `ffans-creator-declarations` | 0 | [7](#ffans-creator-declarations-missing) |
 | `ffans-threadmarks` | 0 | [21](#ffans-threadmarks-missing) |
 | `flarum-audit` | 0 | [39](#flarum-audit-missing) |
+| `flarum-gdpr` | 0 | [1](#flarum-gdpr-missing) |
 | `floxum-payments` | 0 | [3](#floxum-payments-missing) |
 | `fof-badges` | 0 | [155](#fof-badges-missing) |
 | `fof-best-answer` | 0 | [8](#fof-best-answer-missing) |
@@ -49,7 +50,7 @@ translated only in `et`. Altogether they cover **79** components.
 | `huoxin-money-reward` | 0 | [16](#huoxin-money-reward-missing) |
 | `huoxin-money-with-history` | 0 | [2](#huoxin-money-with-history-missing) |
 | `huseyinfiliz-awards` | 0 | [6](#huseyinfiliz-awards-missing) |
-| `huseyinfiliz-bump` | 0 | [1](#huseyinfiliz-bump-missing) |
+| `huseyinfiliz-bump` | 0 | [31](#huseyinfiliz-bump-missing) |
 | `huseyinfiliz-custom-profile-page` | 0 | [34](#huseyinfiliz-custom-profile-page-missing) |
 | `huseyinfiliz-diff` | 0 | [13](#huseyinfiliz-diff-missing) |
 | `huseyinfiliz-language-detection` | 0 | [6](#huseyinfiliz-language-detection-missing) |
@@ -1441,6 +1442,17 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 
 ```diff
 +Muutis kasutaja {username} parooli
+```
+
+
+### `flarum-gdpr` (missing)
+
+#### [`flarum-gdpr.admin.gdpr_page.user_table_data.nullable`](https://weblate.rob006.net/translate/flarum2/flarum-gdpr/et/?q=context%3A%3D%22flarum-gdpr.admin.gdpr_page.user_table_data.nullable%22)
+
+> Nullable
+
+```diff
++Nullitav
 ```
 
 
@@ -5487,12 +5499,252 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 
 ### `huseyinfiliz-bump` (missing)
 
+#### [`huseyinfiliz-bump.admin.absorber_tags_label`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-bump/et/?q=context%3A%3D%22huseyinfiliz-bump.admin.absorber_tags_label%22)
+
+> Apply to Tags
+
+```diff
++Rakenda siltidele
+```
+
+#### [`huseyinfiliz-bump.admin.group_override_modal.add_title`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-bump/et/?q=context%3A%3D%22huseyinfiliz-bump.admin.group_override_modal.add_title%22)
+
+> Add Group Override
+
+```diff
++Lisa grupi ülekirjutus
+```
+
+#### [`huseyinfiliz-bump.admin.group_override_modal.cancel`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-bump/et/?q=context%3A%3D%22huseyinfiliz-bump.admin.group_override_modal.cancel%22)
+
+> Cancel
+
+```diff
++Loobu
+```
+
+#### [`huseyinfiliz-bump.admin.group_override_modal.custom_value`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-bump/et/?q=context%3A%3D%22huseyinfiliz-bump.admin.group_override_modal.custom_value%22)
+
+> Custom value:
+
+```diff
++Kohandatud väärtus:
+```
+
+#### [`huseyinfiliz-bump.admin.group_override_modal.edit_title`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-bump/et/?q=context%3A%3D%22huseyinfiliz-bump.admin.group_override_modal.edit_title%22)
+
+> Edit Group Override
+
+```diff
++Muuda grupi ülekirjutust
+```
+
+#### [`huseyinfiliz-bump.admin.group_override_modal.save`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-bump/et/?q=context%3A%3D%22huseyinfiliz-bump.admin.group_override_modal.save%22)
+
+> Save Override
+
+```diff
++Salvesta ülekirjutus
+```
+
+#### [`huseyinfiliz-bump.admin.group_override_modal.select_group`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-bump/et/?q=context%3A%3D%22huseyinfiliz-bump.admin.group_override_modal.select_group%22)
+
+> Select Group
+
+```diff
++Vali grupp
+```
+
+#### [`huseyinfiliz-bump.admin.group_overrides.edit`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-bump/et/?q=context%3A%3D%22huseyinfiliz-bump.admin.group_overrides.edit%22)
+
+> Edit
+
+```diff
++Muuda
+```
+
+#### [`huseyinfiliz-bump.admin.group_overrides.remove`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-bump/et/?q=context%3A%3D%22huseyinfiliz-bump.admin.group_overrides.remove%22)
+
+> Remove
+
+```diff
++Eemalda
+```
+
+#### [`huseyinfiliz-bump.admin.group_overrides.unlimited`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-bump/et/?q=context%3A%3D%22huseyinfiliz-bump.admin.group_overrides.unlimited%22)
+
+> Unlimited
+
+```diff
++Piiramatu
+```
+
+#### [`huseyinfiliz-bump.admin.group_overrides.using_global`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-bump/et/?q=context%3A%3D%22huseyinfiliz-bump.admin.group_overrides.using_global%22)
+
+> (using global)
+
+```diff
++(kasutatakse vaikeväärtust)
+```
+
+#### [`huseyinfiliz-bump.admin.manual_bump_tags_label`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-bump/et/?q=context%3A%3D%22huseyinfiliz-bump.admin.manual_bump_tags_label%22)
+
+> Available in Tags
+
+```diff
++Saadaval siltides
+```
+
+#### [`huseyinfiliz-bump.admin.recent_bumps.loading`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-bump/et/?q=context%3A%3D%22huseyinfiliz-bump.admin.recent_bumps.loading%22)
+
+> Loading...
+
+```diff
++Laadimine...
+```
+
+#### [`huseyinfiliz-bump.admin.recent_bumps.showing`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-bump/et/?q=context%3A%3D%22huseyinfiliz-bump.admin.recent_bumps.showing%22)
+
+> Showing {count} activities
+
+```diff
++Näitatakse {count} tegevust
+```
+
+#### [`huseyinfiliz-bump.admin.recent_bumps.system`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-bump/et/?q=context%3A%3D%22huseyinfiliz-bump.admin.recent_bumps.system%22)
+
+> System
+
+```diff
++Süsteem
+```
+
+#### [`huseyinfiliz-bump.admin.recent_bumps.type_auto`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-bump/et/?q=context%3A%3D%22huseyinfiliz-bump.admin.recent_bumps.type_auto%22)
+
+> Automatic
+
+```diff
++Automaatne
+```
+
+#### [`huseyinfiliz-bump.admin.recent_bumps.type_manual`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-bump/et/?q=context%3A%3D%22huseyinfiliz-bump.admin.recent_bumps.type_manual%22)
+
+> Manual
+
+```diff
++Käsitsi
+```
+
+#### [`huseyinfiliz-bump.admin.recent_bumps.untitled`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-bump/et/?q=context%3A%3D%22huseyinfiliz-bump.admin.recent_bumps.untitled%22)
+
+> Untitled Discussion
+
+```diff
++Pealkirjata vestulused
+```
+
+#### [`huseyinfiliz-bump.admin.recent_bumps.view_discussion`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-bump/et/?q=context%3A%3D%22huseyinfiliz-bump.admin.recent_bumps.view_discussion%22)
+
+> View Discussion
+
+```diff
++Vaata vestlust
+```
+
+#### [`huseyinfiliz-bump.admin.select_groups_modal.cancel`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-bump/et/?q=context%3A%3D%22huseyinfiliz-bump.admin.select_groups_modal.cancel%22)
+
+> Cancel
+
+```diff
++Loobu
+```
+
+#### [`huseyinfiliz-bump.admin.select_groups_modal.no_groups`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-bump/et/?q=context%3A%3D%22huseyinfiliz-bump.admin.select_groups_modal.no_groups%22)
+
+> No groups available
+
+```diff
++Ühtegi gruppi pole saadaval
+```
+
+#### [`huseyinfiliz-bump.admin.select_groups_modal.no_groups_selected`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-bump/et/?q=context%3A%3D%22huseyinfiliz-bump.admin.select_groups_modal.no_groups_selected%22)
+
+> No groups selected
+
+```diff
++Ühtegi gruppi pole valitud
+```
+
+#### [`huseyinfiliz-bump.admin.select_groups_modal.save`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-bump/et/?q=context%3A%3D%22huseyinfiliz-bump.admin.select_groups_modal.save%22)
+
+> Save
+
+```diff
++Salvesta
+```
+
+#### [`huseyinfiliz-bump.admin.select_groups_modal.select_button`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-bump/et/?q=context%3A%3D%22huseyinfiliz-bump.admin.select_groups_modal.select_button%22)
+
+> Select Groups
+
+```diff
++Vali grupid
+```
+
+#### [`huseyinfiliz-bump.admin.select_groups_modal.title`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-bump/et/?q=context%3A%3D%22huseyinfiliz-bump.admin.select_groups_modal.title%22)
+
+> Select Groups
+
+```diff
++Vali grupid
+```
+
+#### [`huseyinfiliz-bump.admin.stats.active`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-bump/et/?q=context%3A%3D%22huseyinfiliz-bump.admin.stats.active%22)
+
+> Active
+
+```diff
++Aktiivne
+```
+
+#### [`huseyinfiliz-bump.admin.stats.inactive`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-bump/et/?q=context%3A%3D%22huseyinfiliz-bump.admin.stats.inactive%22)
+
+> Inactive
+
+```diff
++Mitteaktiivne
+```
+
 #### [`huseyinfiliz-bump.admin.stats.week_bumps`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-bump/et/?q=context%3A%3D%22huseyinfiliz-bump.admin.stats.week_bumps%22)
 
 > This Week
 
 ```diff
 +See nädal
+```
+
+#### [`huseyinfiliz-bump.admin.tabs.group_overrides`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-bump/et/?q=context%3A%3D%22huseyinfiliz-bump.admin.tabs.group_overrides%22)
+
+> Group Overrides
+
+```diff
++Grupi ülekirjutused
+```
+
+#### [`huseyinfiliz-bump.admin.tabs.recent_bumps`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-bump/et/?q=context%3A%3D%22huseyinfiliz-bump.admin.tabs.recent_bumps%22)
+
+> Recent Activity
+
+```diff
++Viimane tegevus
+```
+
+#### [`huseyinfiliz-bump.forum.bump_disabled`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-bump/et/?q=context%3A%3D%22huseyinfiliz-bump.forum.bump_disabled%22)
+
+> Disabled
+
+```diff
++Välja lülitatud
 ```
 
 
