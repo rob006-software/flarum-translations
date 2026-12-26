@@ -1251,7 +1251,7 @@ return [
 		'tag' => 'https://linkrobins.com/KBExit/flarum-clipboard/raw/v2.0.1/locale/en.yml',
 	],
 	'kbexit-countdown-widget' => [
-		'tag' => 'https://linkrobins.com/KBExit/flarum-countdown-widget/raw/v2.0.0/locale/en.yml',
+		'tag' => 'https://linkrobins.com/KBExit/flarum-countdown-widget/raw/v2.0.2/locale/en.yml',
 	],
 	'kbexit-discussion-banners' => [
 		'tag' => 'https://linkrobins.com/KBExit/flarum-discussion-banners/raw/v3.0.0/locale/en.yml',
