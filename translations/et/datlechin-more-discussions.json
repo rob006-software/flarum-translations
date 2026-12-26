@@ -2,20 +2,20 @@
     "datlechin-more-discussions": {
         "admin": {
             "settings": {
-                "block_name_label": "Blokeeri nimi",
-                "block_name_help": "Bloki nimi (vaikimisi <code>Viimased vestlused</code>)",
-                "discussion_limit_label": "Vestluse limiit",
-                "discussion_related_label": "Seotud tulemused",
-                "discussion_related_help": "Otsi seotud tulemusi vestluse pealkirjade järgi. <b>Hoiatus:</b> see võib mõjutada sinu saidi kiirust, eriti, kui sul on suur foorum. Selle lahendamiseks võid kasutada seda valikut koos lisaprogrammiga <b>clarkwinkelmann/flarum-ext-scout</b>.",
-                "filter_by_label": "Filtreeri",
-                "filter_by_help": "Filtreeri vestlusi (vaikimisi <code>viimased</code>)",
+                "block_name_label": "Päis",
+                "block_name_help": "Jäta tühjaks, kui soovid kasutada \"Viimased vestlused\".",
+                "discussion_limit_label": "Vestluste arv",
+                "discussion_related_label": "Seotud vestlused",
+                "discussion_related_help": "Näita ainult vestlusi, mille pealkiri vastab otsingule. See võib suurtes foorumites aeglane olla.",
+                "filter_by_label": "Sorteeri",
+                "filter_by_help": "Trendikad ja enim vastuseid nõuab lisaprogrammi FoF Gamification.",
                 "filter_dropdown": {
                     "latest": "Viimased",
                     "top": "Üles",
                     "newest": "Uusimad",
                     "oldest": "Vanimad",
-                    "hot": "Trendikas (nõutud lisaprogramm fof/gamification)",
-                    "votes": "Ülespoole hääletamised (nõutud lisaprogramm fof/gamification)"
+                    "hot": "Trendikas",
+                    "votes": "Enim hääli"
                 },
                 "discussion_limit_help": "Näidatavate vestluste arv (vaikimisi <code>5</code>)"
             }
