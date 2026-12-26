@@ -1266,7 +1266,7 @@ return [
 		'tag' => 'https://linkrobins.com/KBExit/flarum-link-gate/raw/v3.0.0/locale/en.yml',
 	],
 	'kbexit-markdown-widget' => [
-		'tag' => 'https://linkrobins.com/KBExit/flarum-markdown-widget/raw/v2.0.0/locale/en.yml',
+		'tag' => 'https://linkrobins.com/KBExit/flarum-markdown-widget/raw/v2.0.2/locale/en.yml',
 	],
 	'kbexit-mobile-logo' => [
 		'tag' => 'https://linkrobins.com/KBExit/flarum-mobile-logo/raw/v2.0.0/locale/en.yml',
