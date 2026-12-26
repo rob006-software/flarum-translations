@@ -1602,7 +1602,7 @@ return [
 		'__builtInLanguages' => ['pl'],
 	],
 	'tryhackx-thumb-sliders' => [
-		'tag' => 'https://raw.githubusercontent.com/TryHackX/flarum-thumb-sliders/v2.3.0/locale/en.yml',
+		'tag' => 'https://raw.githubusercontent.com/TryHackX/flarum-thumb-sliders/v2.4.1/locale/en.yml',
 		'__builtInLanguages' => ['pl'],
 	],
 	'tryhackx-topic-rating' => [
