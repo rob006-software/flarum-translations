@@ -2,11 +2,11 @@
     "fof-username-request": {
         "admin": {
             "permissions": {
-                "clear_history": "",
+                "clear_history": "Tühjenda nime ajalugu",
                 "moderate_requests": "Kiida heaks kasutajanime muutmise soovid",
                 "request_nickname": "Küsi kasutajanime muutmist",
                 "request_username": "Kasutajanime muutmise küsimine",
-                "view_history": ""
+                "view_history": "Vaata nime ajalugu"
             }
         },
         "forum": {
@@ -76,7 +76,7 @@
             },
             "pending_requests": {
                 "empty_text": "Kasutajanime muutmise soovi ei leitud.",
-                "group_label": "",
+                "group_label": "Soovid",
                 "nickname_item_text": "{name} soovib muuta oma hüüdnime",
                 "nickname_exerpt": "Küsitud kasutajanimi: {requestedName}",
                 "tooltip": "=> fof-username-request.ref.name_change_requests",
@@ -90,7 +90,7 @@
             },
             "user": {
                 "name_history_link": "Nime ajalugu",
-                "clear_history_button": "",
+                "clear_history_button": "Tühjenda ajalugu",
                 "clear_history_confirmation": ""
             }
         },
