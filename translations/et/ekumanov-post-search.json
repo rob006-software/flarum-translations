@@ -2,28 +2,28 @@
     "ekumanov-post-search": {
         "admin": {
             "settings": {
-                "dropdownAccess": "",
-                "dropdownAccessHelp": "",
-                "sideNavAccess": "",
-                "sideNavAccessHelp": "",
-                "authorQuickFilter": "",
-                "authorQuickFilterHelp": "",
-                "originalPosterBadge": "",
-                "originalPosterBadgeHelp": ""
+                "dropdownAccess": "Ligipääs vestluse rippmenüü kaudu",
+                "dropdownAccessHelp": "Näita vestluse juhtnuppude juures nuppu \"Otsi vestlust\".",
+                "sideNavAccess": "Ligipääs vestlusele külgmenüü kaudu",
+                "sideNavAccessHelp": "Näita vestluse külgribal nuppu \"Otsi vestlusest\".",
+                "authorQuickFilter": "Kiire postituse autori filter",
+                "authorQuickFilterHelp": "Lisa iga postituse juhtnuppudele valik selle autori järgi filtreerida.",
+                "originalPosterBadge": "Vestluse alustaja otsetee",
+                "originalPosterBadgeHelp": "Näita vestluse alustaja postituse kõrval silti \"Vestluse alustaja\". Sellel klikkimine käivitab selle kasutaja järgi filtreerimise."
             }
         },
         "forum": {
             "stream": {
-                "noResults": "",
-                "unmatchedGap": "",
-                "otherAuthorsGap": ""
+                "noResults": "Ükski postitus selles vestluses ei vasta sellele päringule",
+                "unmatchedGap": "{count, plural, one {Üks filtrile mitte vastav postitus on peidetud} other {{count} filtrile mitte vastavat postitust on peidetud}}",
+                "otherAuthorsGap": "{count, plural, one {Üks teise kasutaja postitus on peidetud} other {{count} teiste autorite postitust on peidetud}}"
             },
             "toolbar": {
                 "searchPlaceholder": "Leia vestlusest...",
                 "authorPlaceholder": "Filtreeri autori järgi...",
-                "summary": "",
-                "pin": "",
-                "close": "",
+                "summary": "Vastab {matching} / {total}",
+                "pin": "Ava vestluses alati filtri tööriistariba",
+                "close": "Tühjenda filtrid ja sulge tööriistariba",
                 "clear": "Tühjenda filtrid"
             },
             "discussionControls": {
@@ -34,10 +34,10 @@
             },
             "post": {
                 "opBadge": "Vestluse alustaja",
-                "opBadgeTooltip": ""
+                "opBadgeTooltip": "Kliki, et näidata vastuseid ainult sellelt kasutajalt"
             },
             "cannotGoToPost": {
-                "message": "",
+                "message": "Ei saa minna postitusele",
                 "action": "Proovi filtrite tühjendamist"
             }
         }
