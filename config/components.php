@@ -1331,7 +1331,7 @@ return [
 		'__builtInLanguages' => ['it'],
 	],
 	'nwnuyhs-for-you' => [
-		'tag' => 'https://raw.githubusercontent.com/nwnuyhs/flarum-for-you/v1.0.2/locale/en.yml',
+		'tag' => 'https://raw.githubusercontent.com/nwnuyhs/flarum-for-you/v1.1.0/locale/en.yml',
 		'__builtInLanguages' => ['zh_Hans'],
 	],
 	'nwnuyhs-history' => [
