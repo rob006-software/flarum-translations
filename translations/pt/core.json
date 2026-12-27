@@ -8,7 +8,7 @@
                         "begin_button_text": "Iniciar Bissecção",
                         "continue_button_text": "Continuar Bissecção",
                         "label": "Bissecção de Extensão",
-                        "help": "Ajuda a identificar a extensão que está a causar algum problema observado. Coloca o fórum automaticamente em modo de manutenção (baixo) até o fim do processo."
+                        "help": "Ajuda a identificar a extensão que está a causar algum problema observado. Coloca o fórum automaticamente em modo de manutenção (baixo) até ao fim do processo."
                     },
                     "bisect_modal": {
                         "description": "Coloca o fórum em modo de manutenção de nível baixo até o processo terminar. Em cada etapa, algumas extensões são desativadas até se identificar a que está a causar o problema. Durante o processo, podem faltar funcionalidades ou o tema pode ter outro aspeto. Mantenha esta página aberta e, após cada etapa, tente reproduzir o problema noutra página. Se fechar esta página por engano, pode voltar a abri-la.\n",
@@ -97,42 +97,42 @@
                     },
                     "no_other_drivers": "Ainda não há controladores de pesquisa disponíveis. Instale uma extensão que forneça um controlador de pesquisa para o poder configurar.",
                     "cjk_mode_label": "Otimizar a pesquisa para línguas CJK",
-                    "cjk_mode_help": "Ative se o seu fórum for maioritariamente em chinês, japonês ou coreano. A pesquisa por palavras da base de dados não encontra partes de texto CJK, pelo que esta opção ativa a correspondência por substring. É mais lenta em fóruns muito grandes, onde configurar um analisador de texto integral compatível com CJK ao nível da base de dados (como o parser ngram do MySQL/MariaDB) é uma alternativa mais rápida.",
-                    "min_length_label": "",
-                    "min_length_help": ""
+                    "cjk_mode_help": "Ative se o seu fórum for maioritariamente em chinês, japonês ou coreano. A pesquisa por palavras da base de dados não encontra partes de texto CJK, pelo que esta opção ativa a correspondência por substring. É mais lenta em fóruns muito grandes, onde configurar um analisador de texto integral compatível com CJK ao nível da base de dados (como o parser ngram do MySQL/MariaDB) é uma alternativa mais rápida. Um único carácter CJK é, muitas vezes, uma palavra completa; por isso, poderá também querer reduzir o comprimento mínimo de pesquisa.",
+                    "min_length_label": "Comprimento Mínimo de Pesquisa",
+                    "min_length_help": "O número de caracteres necessário para iniciar uma pesquisa e carregar os resultados. O valor predefinido é 3. Valores mais baixos são adequados para línguas com palavras curtas, como o chinês, o japonês ou o coreano, mas resultam numa correspondência menos rigorosa. Na pesquisa predefinida baseada em palavras do MySQL/MariaDB, as pesquisas em discussões e publicações não encontram palavras com um comprimento inferior ao mínimo definido na base de dados (3, por predefinição), a menos que a pesquisa CJK esteja ativada."
                 },
                 "sessions": {
-                    "section_label": "",
-                    "lifetime_label": "",
-                    "lifetime_help": "",
-                    "cookie_expires_on_close_label": "",
-                    "cookie_expires_on_close_help": "",
-                    "duration_value_label": "",
-                    "duration_unit_label": "",
-                    "never_expires": "",
-                    "enabled": "",
-                    "disabled": "",
+                    "section_label": "Sessões",
+                    "lifetime_label": "Duração da sessão (minutos)",
+                    "lifetime_help": "O tempo que uma sessão pode permanecer inativa antes de ser descartada. O valor predefinido é 120 minutos.",
+                    "cookie_expires_on_close_label": "Terminar sessões quando o navegador for fechado",
+                    "cookie_expires_on_close_help": "Terminar a sessão dos utilizadores quando fecham o navegador, em vez de os manter com a sessão iniciada até esta expirar. Útil em computadores partilhados.",
+                    "duration_value_label": "Comprimento",
+                    "duration_unit_label": "Unidade",
+                    "never_expires": "Nunca expira",
+                    "enabled": "Ativado",
+                    "disabled": "Desativado",
                     "units": {
-                        "seconds": "",
-                        "minutes": "",
-                        "hours": "",
-                        "days": "",
-                        "weeks": "",
-                        "years": ""
+                        "seconds": "segundos",
+                        "minutes": "minutos",
+                        "hours": "horas",
+                        "days": "dias",
+                        "weeks": "semanas",
+                        "years": "anos"
                     },
                     "token_types": {
                         "session": {
-                            "label": "",
-                            "help": ""
+                            "label": "Duração da Sessão",
+                            "help": "Durante quanto tempo alguém permanece com sessão iniciada após iniciar sessão sem optar por ser lembrado."
                         },
                         "session_remember": {
-                            "label": "",
-                            "help": ""
+                            "label": "Duração de \"Lembrar-me\"",
+                            "help": "O tempo que um utilizador permanece com sessão iniciada quando opta por ser lembrado. Isto aplica-se também ao início de sessão através de outro serviço, o qual é sempre memorizado."
                         }
                     },
                     "config_override": {
-                        "label": "",
-                        "help": ""
+                        "label": "Configurado no config.php",
+                        "help": "A duração das sessões é definida no ficheiro config.php e não pode ser alterada aqui."
                     }
                 },
                 "title": "Avançado"
@@ -714,13 +714,13 @@
             },
             "composer": {
                 "close_tooltip": "Fechar",
-                "discard_button": "",
+                "discard_button": "Descartar",
                 "exit_full_screen_tooltip": "Sair da tela cheia",
                 "full_screen_tooltip": "Tela cheia",
-                "keep_writing_button": "",
+                "keep_writing_button": "Continue a escrever",
                 "minimize_tooltip": "Minimizar",
                 "preview_tooltip": "Visualizar",
-                "restore_tooltip": ""
+                "restore_tooltip": "Restaurar"
             },
             "composer_discussion": {
                 "body_placeholder": "Escrever um post...",
@@ -1399,10 +1399,10 @@
             "extensions": "Extensões",
             "generic_confirmation_message": "Tem a certeza que pretende continuar? Esta acção não pode ser desfeita.",
             "icon": "Ícone",
-            "icon_text": "Digite o nome de qualquer classe de ícone <a>FontAwesome</a> , <em>incluindo</em> o prefixo <code>fas fa-</code> .",
-            "icon_image": "",
-            "icon_image_text": "",
-            "icon_image_animated_webp_text": "",
+            "icon_text": "Introduza o nome de qualquer classe de ícone <a>FontAwesome</a>, <em>incluindo</em> o prefixo (exemplo, <code>fas fa-flag</code> ou <code>fa-solid fa-flag</code>).",
+            "icon_image": "Imagem do ícone",
+            "icon_image_text": "Uma imagem a apresentar em vez do ícone. O ícone continua a ser utilizado nos casos em que não é possível apresentar uma imagem. PNG, JPEG, GIF, WebP ou BMP; no caso de imagens animadas, é mantido o primeiro fotograma.",
+            "icon_image_animated_webp_text": "O WebP animado requer o driver de imagem Imagick.",
             "invalid_login_message": "Suas credenciais de início de sessão estão incorretas.",
             "light_hc_mode_label": "Modo Claro de Alto Contraste",
             "light_mode_label": "Modo Claro",
