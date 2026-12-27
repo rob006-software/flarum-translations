@@ -1,11 +1,29 @@
 {
     "fof-share-social": {
         "admin": {
+            "sections": {
+                "button": {
+                    "label": "Share button",
+                    "description": "What happens when someone presses Share on a discussion."
+                },
+                "link": {
+                    "label": "Link",
+                    "description": "The address that gets shared, and whether people can copy it."
+                },
+                "networks": {
+                    "label": "Enabled networks",
+                    "description": "Where people can share discussions. Extensions can add more."
+                }
+            },
             "settings": {
                 "canonical-urls": "Use canonical URLs for sharing",
                 "plain-copy": "Display plain URL copy",
                 "default-option": "Default share option",
-                "default-option-help": "Choosing a default option will convert the modal into a dropdown button.\nIf \"Native Share\" is selected, it will only be shown if the browser supports it, otherwise behavior reverts to original modal.\n"
+                "default-option-help": "Choosing a default option will convert the modal into a dropdown button. The option must also be enabled on the Networks tab, otherwise the modal is used.\n\"Native Share\" also needs a browser that supports it, and uses the modal in any other.\n"
+            },
+            "tabs": {
+                "general": "General",
+                "networks": "Networks"
             }
         },
         "forum": {
@@ -15,13 +33,19 @@
             },
             "modal": {
                 "title": "Share",
-                "copy_button": "Copy"
-            }
+                "copy_button": "Copy",
+                "copy_success": "Link copied.",
+                "copy_error": "The link couldn't be copied. Select it and copy it yourself.",
+                "url_label": "Link to this discussion"
+            },
+            "share_error": "Sharing failed. Please try again."
         },
         "lib": {
             "networks": {
                 "facebook": "Facebook",
                 "twitter": "X (formerly Twitter)",
+                "bluesky": "Bluesky",
+                "mastodon": "Mastodon",
                 "linkedin": "LinkedIn",
                 "reddit": "Reddit",
                 "whatsapp": "WhatsApp",

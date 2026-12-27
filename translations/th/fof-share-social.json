@@ -1,11 +1,29 @@
 {
     "fof-share-social": {
         "admin": {
+            "sections": {
+                "button": {
+                    "label": "",
+                    "description": ""
+                },
+                "link": {
+                    "label": "",
+                    "description": ""
+                },
+                "networks": {
+                    "label": "",
+                    "description": ""
+                }
+            },
             "settings": {
                 "canonical-urls": "ใช้ที่อยู่ลิงก์ถาวร (Canonical URLs) สำหรับการแชร์ข้อมูล",
                 "plain-copy": "แสดงผลเมนูกล่องคัดลอกข้อความลิงก์ URL ตรง",
                 "default-option": "รูปแบบตัวเลือกการแชร์เริ่มต้น",
                 "default-option-help": "การเลือกกำหนดค่าเริ่มต้นจะช่วยเปลี่ยนลักษณะปุ่มแชร์ในหน้ารายการให้เป็นแบบปุ่มกดเลือกรายการ (Dropdown Button)\nหากกำหนดตัวเลือกเป็น \"การแชร์ผ่านระบบอุปกรณ์ (Native Share)\" ระบบจะเปิดใช้งานต่อเมื่อเบราว์เซอร์ปลายทางรองรับเท่านั้น มิฉะนั้นพฤติกรรมจะย้อนกลับไปแสดงเมนูแชร์แบบป๊อปอัปดั้งเดิมปกติ\n"
+            },
+            "tabs": {
+                "general": "",
+                "networks": ""
             }
         },
         "forum": {
@@ -15,13 +33,19 @@
             },
             "modal": {
                 "title": "แชร์หน้าโพสต์นี้",
-                "copy_button": "คัดลอกที่อยู่ลิงก์"
-            }
+                "copy_button": "คัดลอกที่อยู่ลิงก์",
+                "copy_success": "",
+                "copy_error": "",
+                "url_label": ""
+            },
+            "share_error": ""
         },
         "lib": {
             "networks": {
                 "facebook": "Facebook",
                 "twitter": "X (เดิมคือ Twitter)",
+                "bluesky": "",
+                "mastodon": "",
                 "linkedin": "LinkedIn",
                 "reddit": "Reddit",
                 "whatsapp": "WhatsApp",

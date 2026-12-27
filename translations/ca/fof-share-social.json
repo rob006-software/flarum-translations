@@ -1,11 +1,29 @@
 {
     "fof-share-social": {
         "admin": {
+            "sections": {
+                "button": {
+                    "label": "",
+                    "description": ""
+                },
+                "link": {
+                    "label": "",
+                    "description": ""
+                },
+                "networks": {
+                    "label": "",
+                    "description": ""
+                }
+            },
             "settings": {
                 "canonical-urls": "Utilitzar adreces web descriptives (URLs canòniques) per compartir",
                 "plain-copy": "Mostrar una còpia de l'adreça web simple",
                 "default-option": "Opció de compartició per defecte",
                 "default-option-help": "Si esculls una opció predeterminada, la finestra modal es convertirà en un botó desplegable.\nSi selecciones \"Compartició nativa\", només es mostrarà si el navegador l'admet. En cas contrari, es revertirà a la finestra modal original.\n"
+            },
+            "tabs": {
+                "general": "",
+                "networks": ""
             }
         },
         "forum": {
@@ -15,13 +33,19 @@
             },
             "modal": {
                 "title": "Compartir",
-                "copy_button": "Copiar"
-            }
+                "copy_button": "Copiar",
+                "copy_success": "",
+                "copy_error": "",
+                "url_label": ""
+            },
+            "share_error": ""
         },
         "lib": {
             "networks": {
                 "facebook": "Facebook",
                 "twitter": "Twitter",
+                "bluesky": "",
+                "mastodon": "",
                 "linkedin": "LinkedIn",
                 "reddit": "Reddit",
                 "whatsapp": "WhatsApp",

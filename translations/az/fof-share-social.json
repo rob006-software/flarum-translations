@@ -1,11 +1,29 @@
 {
     "fof-share-social": {
         "admin": {
+            "sections": {
+                "button": {
+                    "label": "",
+                    "description": ""
+                },
+                "link": {
+                    "label": "",
+                    "description": ""
+                },
+                "networks": {
+                    "label": "",
+                    "description": ""
+                }
+            },
             "settings": {
                 "canonical-urls": "Paylaşım üçün kanonik URL-lərdən istifadə et",
                 "plain-copy": "Düz URL nüsxəsini göstər",
                 "default-option": "",
                 "default-option-help": ""
+            },
+            "tabs": {
+                "general": "",
+                "networks": ""
             }
         },
         "forum": {
@@ -15,13 +33,19 @@
             },
             "modal": {
                 "title": "Paylaş",
-                "copy_button": "Kopyala"
-            }
+                "copy_button": "Kopyala",
+                "copy_success": "",
+                "copy_error": "",
+                "url_label": ""
+            },
+            "share_error": ""
         },
         "lib": {
             "networks": {
                 "facebook": "Facebook",
                 "twitter": "Twitter",
+                "bluesky": "",
+                "mastodon": "",
                 "linkedin": "LinkedIn",
                 "reddit": "Reddit",
                 "whatsapp": "WhatsApp",

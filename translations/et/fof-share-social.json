@@ -1,11 +1,29 @@
 {
     "fof-share-social": {
         "admin": {
+            "sections": {
+                "button": {
+                    "label": "",
+                    "description": ""
+                },
+                "link": {
+                    "label": "",
+                    "description": ""
+                },
+                "networks": {
+                    "label": "",
+                    "description": ""
+                }
+            },
             "settings": {
                 "canonical-urls": "Kasuta jagamiseks kanoonilist URL-i",
                 "plain-copy": "Näita URL-i kopeerimise võimalust",
                 "default-option": "Vaikimisi jagamise valik",
                 "default-option-help": "Vaikimisi valik teisendab jagamise akna rippmenüüks.\nKui on valitud \"Natiivne\", siis seda näidatakse ainult toetatud veebisirvijates. Kui veebirivija seda ei toeta, siis lülitutakse tagasi algsele hüpikakna režiimile.\n"
+            },
+            "tabs": {
+                "general": "",
+                "networks": ""
             }
         },
         "forum": {
@@ -15,13 +33,19 @@
             },
             "modal": {
                 "title": "Jaga",
-                "copy_button": "Kopeeri"
-            }
+                "copy_button": "Kopeeri",
+                "copy_success": "",
+                "copy_error": "",
+                "url_label": ""
+            },
+            "share_error": ""
         },
         "lib": {
             "networks": {
                 "facebook": "Facebook",
                 "twitter": "X (varasem Twitter)",
+                "bluesky": "",
+                "mastodon": "",
                 "linkedin": "LinkedIn",
                 "reddit": "Reddit",
                 "whatsapp": "WhatsApp",

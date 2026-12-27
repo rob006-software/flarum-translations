@@ -1,11 +1,29 @@
 {
     "fof-share-social": {
         "admin": {
+            "sections": {
+                "button": {
+                    "label": "",
+                    "description": ""
+                },
+                "link": {
+                    "label": "",
+                    "description": ""
+                },
+                "networks": {
+                    "label": "",
+                    "description": ""
+                }
+            },
             "settings": {
                 "canonical-urls": "Usar URLs canônicas ao compartilhar",
                 "plain-copy": "Exibir opção de copiar a URL simples",
                 "default-option": "Opção de compartilhamento padrão",
                 "default-option-help": "Escolher uma opção padrão transforma o modal em um botão com menu suspenso.\nSe \"Compartilhamento Nativo\" for selecionado, ele só será exibido se o navegador for compatível; caso contrário, o comportamento volta ao modal original.\n"
+            },
+            "tabs": {
+                "general": "",
+                "networks": ""
             }
         },
         "forum": {
@@ -15,13 +33,19 @@
             },
             "modal": {
                 "title": "Compartilhar",
-                "copy_button": "Copiar"
-            }
+                "copy_button": "Copiar",
+                "copy_success": "",
+                "copy_error": "",
+                "url_label": ""
+            },
+            "share_error": ""
         },
         "lib": {
             "networks": {
                 "facebook": "Facebook",
                 "twitter": "X (antigo Twitter)",
+                "bluesky": "",
+                "mastodon": "",
                 "linkedin": "LinkedIn",
                 "reddit": "Reddit",
                 "whatsapp": "WhatsApp",

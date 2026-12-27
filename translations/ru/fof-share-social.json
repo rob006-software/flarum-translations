@@ -1,11 +1,29 @@
 {
     "fof-share-social": {
         "admin": {
+            "sections": {
+                "button": {
+                    "label": "",
+                    "description": ""
+                },
+                "link": {
+                    "label": "",
+                    "description": ""
+                },
+                "networks": {
+                    "label": "",
+                    "description": ""
+                }
+            },
             "settings": {
                 "canonical-urls": "Использовать канонические URL",
                 "plain-copy": "Показать простую копию URL",
                 "default-option": "Способ поделиться по умолчанию",
                 "default-option-help": "При выборе варианта по умолчанию модальное окно заменяется кнопкой с выпадающим списком.\nЕсли выбрано «Поделиться через меню устройства», оно будет показано только при поддержке браузером, иначе отобразится исходное модальное окно.\n"
+            },
+            "tabs": {
+                "general": "",
+                "networks": ""
             }
         },
         "forum": {
@@ -15,13 +33,19 @@
             },
             "modal": {
                 "title": "Поделиться",
-                "copy_button": "Копировать"
-            }
+                "copy_button": "Копировать",
+                "copy_success": "",
+                "copy_error": "",
+                "url_label": ""
+            },
+            "share_error": ""
         },
         "lib": {
             "networks": {
                 "facebook": "Facebook",
                 "twitter": "X — бывший Twitter",
+                "bluesky": "",
+                "mastodon": "",
                 "linkedin": "LinkedIn",
                 "reddit": "Reddit",
                 "whatsapp": "WhatsApp",

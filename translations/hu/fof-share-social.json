@@ -1,11 +1,29 @@
 {
     "fof-share-social": {
         "admin": {
+            "sections": {
+                "button": {
+                    "label": "",
+                    "description": ""
+                },
+                "link": {
+                    "label": "",
+                    "description": ""
+                },
+                "networks": {
+                    "label": "",
+                    "description": ""
+                }
+            },
             "settings": {
                 "canonical-urls": "Kanonikus webcímek használata a megosztáshoz",
                 "plain-copy": "Egyszerű webcímmásolás megjelenítése",
                 "default-option": "Alapértelmezett megosztási lehetőség",
                 "default-option-help": "Az alapértelmezett lehetőség legördülő gombbá alakítja a felugró ablakot.\nHa a „Natív megosztás” van kiválasztva, akkor csak akkor jelenik meg, ha a böngésző támogatja, különben visszaáll az eredeti felugró ablakra.\n"
+            },
+            "tabs": {
+                "general": "",
+                "networks": ""
             }
         },
         "forum": {
@@ -15,13 +33,19 @@
             },
             "modal": {
                 "title": "Megosztás",
-                "copy_button": "Másolás"
-            }
+                "copy_button": "Másolás",
+                "copy_success": "",
+                "copy_error": "",
+                "url_label": ""
+            },
+            "share_error": ""
         },
         "lib": {
             "networks": {
                 "facebook": "Facebook",
                 "twitter": "X (korábban Twitter)",
+                "bluesky": "",
+                "mastodon": "",
                 "linkedin": "LinkedIn",
                 "reddit": "Reddit",
                 "whatsapp": "WhatsApp",

@@ -1,11 +1,29 @@
 {
     "fof-share-social": {
         "admin": {
+            "sections": {
+                "button": {
+                    "label": "",
+                    "description": ""
+                },
+                "link": {
+                    "label": "",
+                    "description": ""
+                },
+                "networks": {
+                    "label": "",
+                    "description": ""
+                }
+            },
             "settings": {
                 "canonical-urls": "",
                 "plain-copy": "",
                 "default-option": "",
                 "default-option-help": ""
+            },
+            "tabs": {
+                "general": "",
+                "networks": ""
             }
         },
         "forum": {
@@ -15,13 +33,19 @@
             },
             "modal": {
                 "title": "شارك المنشور",
-                "copy_button": "نسخ"
-            }
+                "copy_button": "نسخ",
+                "copy_success": "",
+                "copy_error": "",
+                "url_label": ""
+            },
+            "share_error": ""
         },
         "lib": {
             "networks": {
                 "facebook": "فيسبوك",
                 "twitter": "تويتر",
+                "bluesky": "",
+                "mastodon": "",
                 "linkedin": "لينكد إن",
                 "reddit": "ريديت",
                 "whatsapp": "واتساب",

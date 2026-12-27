@@ -1,11 +1,29 @@
 {
     "fof-share-social": {
         "admin": {
+            "sections": {
+                "button": {
+                    "label": "",
+                    "description": ""
+                },
+                "link": {
+                    "label": "",
+                    "description": ""
+                },
+                "networks": {
+                    "label": "",
+                    "description": ""
+                }
+            },
             "settings": {
                 "canonical-urls": "Käytä canonical osoitetta jakamiseen",
                 "plain-copy": "Näytä osoite kopioinnissa",
                 "default-option": "Oletus jako valinta",
                 "default-option-help": "Valitsemalla oletus jako valinnan, muuntaa modaali ikkunan alasvetovalikoksi.\nJos \"Oletus valinta\" on valittuna, näyttää sen jos selain tukee, muuten käytetään alkuperäistä modaalia.\n"
+            },
+            "tabs": {
+                "general": "",
+                "networks": ""
             }
         },
         "forum": {
@@ -15,13 +33,19 @@
             },
             "modal": {
                 "title": "Jaa",
-                "copy_button": "Kopioi"
-            }
+                "copy_button": "Kopioi",
+                "copy_success": "",
+                "copy_error": "",
+                "url_label": ""
+            },
+            "share_error": ""
         },
         "lib": {
             "networks": {
                 "facebook": "Facebook",
                 "twitter": "X (entinen Twitter)",
+                "bluesky": "",
+                "mastodon": "",
                 "linkedin": "LinkedIn",
                 "reddit": "Reddit",
                 "whatsapp": "WhatsApp",

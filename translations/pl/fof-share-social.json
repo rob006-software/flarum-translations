@@ -1,11 +1,29 @@
 {
     "fof-share-social": {
         "admin": {
+            "sections": {
+                "button": {
+                    "label": "",
+                    "description": ""
+                },
+                "link": {
+                    "label": "",
+                    "description": ""
+                },
+                "networks": {
+                    "label": "",
+                    "description": ""
+                }
+            },
             "settings": {
                 "canonical-urls": "Użyj kanonicznych adresów URL podczas udostępniania",
                 "plain-copy": "Wyświetl przycisk do skopiowania adresu URL",
                 "default-option": "Domyślna opcja udostępniania",
                 "default-option-help": "Wybranie domyślnej opcji zmieni okno udostępniania w przycisk z rozwijanym menu.\nJeśli wybrano „Natywne udostępnianie”, będzie ono wyświetlane tylko wtedy, gdy przeglądarka je obsługuje – w przeciwnym razie zostanie użyte pierwotne okno.\n"
+            },
+            "tabs": {
+                "general": "",
+                "networks": ""
             }
         },
         "forum": {
@@ -15,13 +33,19 @@
             },
             "modal": {
                 "title": "Udostępnij",
-                "copy_button": "Skopiuj"
-            }
+                "copy_button": "Skopiuj",
+                "copy_success": "",
+                "copy_error": "",
+                "url_label": ""
+            },
+            "share_error": ""
         },
         "lib": {
             "networks": {
                 "facebook": "Facebook",
                 "twitter": "X (dawniej Twitter)",
+                "bluesky": "",
+                "mastodon": "",
                 "linkedin": "LinkedIn",
                 "reddit": "Reddit",
                 "whatsapp": "WhatsApp",

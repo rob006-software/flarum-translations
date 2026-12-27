@@ -1,11 +1,29 @@
 {
     "fof-share-social": {
         "admin": {
+            "sections": {
+                "button": {
+                    "label": "",
+                    "description": ""
+                },
+                "link": {
+                    "label": "",
+                    "description": ""
+                },
+                "networks": {
+                    "label": "",
+                    "description": ""
+                }
+            },
             "settings": {
                 "canonical-urls": "Sử dụng URL chuẩn (canonical) để chia sẻ",
                 "plain-copy": "Hiển thị mục sao chép URL thuần",
                 "default-option": "Tùy chọn chia sẻ mặc định",
                 "default-option-help": "Chọn một tùy chọn mặc định sẽ chuyển hộp thoại thành một nút thả xuống. Nếu chọn \"Chia sẻ Native\", tùy chọn này sẽ chỉ hiển thị nếu trình duyệt hỗ trợ, nếu không sẽ quay lại hộp thoại như ban đầu.\n"
+            },
+            "tabs": {
+                "general": "",
+                "networks": ""
             }
         },
         "forum": {
@@ -15,13 +33,19 @@
             },
             "modal": {
                 "title": "Chia sẻ",
-                "copy_button": "Sao chép"
-            }
+                "copy_button": "Sao chép",
+                "copy_success": "",
+                "copy_error": "",
+                "url_label": ""
+            },
+            "share_error": ""
         },
         "lib": {
             "networks": {
                 "facebook": "Facebook",
                 "twitter": "X (trước đây là Twitter)",
+                "bluesky": "",
+                "mastodon": "",
                 "linkedin": "LinkedIn",
                 "reddit": "Reddit",
                 "whatsapp": "WhatsApp",

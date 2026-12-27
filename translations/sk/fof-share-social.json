@@ -1,11 +1,29 @@
 {
     "fof-share-social": {
         "admin": {
+            "sections": {
+                "button": {
+                    "label": "",
+                    "description": ""
+                },
+                "link": {
+                    "label": "",
+                    "description": ""
+                },
+                "networks": {
+                    "label": "",
+                    "description": ""
+                }
+            },
             "settings": {
                 "canonical-urls": "Na zdieľanie používať kanonické adresy URL",
                 "plain-copy": "",
                 "default-option": "",
                 "default-option-help": ""
+            },
+            "tabs": {
+                "general": "",
+                "networks": ""
             }
         },
         "forum": {
@@ -15,13 +33,19 @@
             },
             "modal": {
                 "title": "",
-                "copy_button": ""
-            }
+                "copy_button": "",
+                "copy_success": "",
+                "copy_error": "",
+                "url_label": ""
+            },
+            "share_error": ""
         },
         "lib": {
             "networks": {
                 "facebook": "",
                 "twitter": "",
+                "bluesky": "",
+                "mastodon": "",
                 "linkedin": "",
                 "reddit": "",
                 "whatsapp": "",

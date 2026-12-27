@@ -1,11 +1,29 @@
 {
     "fof-share-social": {
         "admin": {
+            "sections": {
+                "button": {
+                    "label": "",
+                    "description": ""
+                },
+                "link": {
+                    "label": "",
+                    "description": ""
+                },
+                "networks": {
+                    "label": "",
+                    "description": ""
+                }
+            },
             "settings": {
                 "canonical-urls": "Kanonische URLs zum Teilen verwenden",
                 "plain-copy": "Einfache URL-Kopie anzeigen",
                 "default-option": "Standard-Teilen-Option",
                 "default-option-help": "Wenn du eine Standardoption auswählst, wird das Modal in eine Dropdown-Schaltfläche umgewandelt.\nWenn „Native Share“ ausgewählt wird, wird es nur angezeigt, wenn der Browser es unterstützt, andernfalls wird das ursprüngliche Modal wiederhergestellt.\n"
+            },
+            "tabs": {
+                "general": "",
+                "networks": ""
             }
         },
         "forum": {
@@ -15,13 +33,19 @@
             },
             "modal": {
                 "title": "Teilen",
-                "copy_button": "Kopieren"
-            }
+                "copy_button": "Kopieren",
+                "copy_success": "",
+                "copy_error": "",
+                "url_label": ""
+            },
+            "share_error": ""
         },
         "lib": {
             "networks": {
                 "facebook": "Facebook",
                 "twitter": "X (früher Twitter)",
+                "bluesky": "",
+                "mastodon": "",
                 "linkedin": "LinkedIn",
                 "reddit": "Reddit",
                 "whatsapp": "WhatsApp",
