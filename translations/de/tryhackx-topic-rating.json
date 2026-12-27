@@ -2,30 +2,30 @@
     "tryhackx-topic-rating": {
         "forum": {
             "tooltip": {
-                "login_required": "Du musst angemeldet sein, um eine Bewertung abzugeben.",
-                "activation_required": "Dein Konto muss aktiviert sein, um eine Bewertung abzugeben.",
+                "login_required": "Anmelden, um eine Bewertung abzugeben.",
+                "activation_required": "Bestätige das ine E-Mail, um eine Bewertung abzugeben.",
                 "rate_this": "Diese Diskussion bewerten",
-                "rate_first": "Sei der Erste, der eine Bewertung abgibt!",
+                "rate_first": "Sei der Erste, der eine Bewertung abgibt",
                 "your_rating": "Deine Bewertung:",
-                "restricted": "Bewertungen zu diesem Thema liegen für deine Gruppe nicht vor.",
-                "your_rating_as_author": "Deine Bewertung (wird als Bewertung des Autors angezeigt):",
+                "restricted": "Deine Gruppe darf dieses Thema nicht bewerten.",
+                "your_rating_as_author": "Deine Bewertung (wird als die des Autors angezeigt):",
                 "rate_as_author": "Bewerte deine Diskussion – wird als Bewertung des Autors angezeigt",
-                "author_only": "Bewertet durch den Autor.",
-                "author_only_unrated": "Nur der Verfasser der Diskussion kann es bewerten – noch nicht bewertet.",
+                "author_only": "Bewertet durch den Autor der Diskussion.",
+                "author_only_unrated": "Nur der Autor der Diskussion kann es bewerten. Noch nicht bewertet.",
                 "own_topic": "Du kannst deine eigene Diskussion nicht bewerten.",
-                "frozen": "",
-                "wait_until": "",
+                "frozen": "Bewertung geschlossen.",
+                "wait_until": "Du kannst ab {date} bewerten.",
                 "wait_posts": ""
             },
             "stars": {
-                "rate": "",
-                "value": "",
-                "none": "",
-                "average": "",
-                "unrated": "",
-                "own": "",
-                "remove": "",
-                "open": ""
+                "rate": "Diese Diskussion bewerten",
+                "value": "{score} von 5",
+                "none": "noch nicht von dir bewertet",
+                "average": "Durchschnitt {score} von 5, {count, plural, one {# Bewertung} other {# Bewertungen}}.",
+                "unrated": "Noch keine Bewertungen.",
+                "own": "Deine Bewertung: {score}",
+                "remove": "Bewertung entfernen",
+                "open": "Bewertungen anzeigen"
             },
             "rating_count": "Bewertungen: {count}",
             "author_badge": {
@@ -36,7 +36,7 @@
             "last_rated": "Zuletzt bewertet:",
             "rating_restricted_message": "Bewertungen sind für deine Gruppe nicht verfügbar.",
             "controls": {
-                "open": "",
+                "open": "Bewertung erlauben",
                 "frozen": "",
                 "hidden": "",
                 "reset_ratings": "Alle Bewertungen zurücksetzen",
