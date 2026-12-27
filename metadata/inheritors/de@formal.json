@@ -24591,11 +24591,29 @@
     "fof-share-social.json": {
         "fof-share-social": {
             "admin": {
+                "sections": {
+                    "button": {
+                        "description": "f4f078f4735c402c059c7fa6df3effcc f4f078f4735c402c059c7fa6df3effcc",
+                        "label": "aa1f9d1d6338b0413c9194cef8e5e0ff aa1f9d1d6338b0413c9194cef8e5e0ff"
+                    },
+                    "link": {
+                        "description": "7ee01f05435c60c0186d1ea5123962af 7ee01f05435c60c0186d1ea5123962af",
+                        "label": "97e7c9a7d06eac006a28bf05467fcc8b 97e7c9a7d06eac006a28bf05467fcc8b"
+                    },
+                    "networks": {
+                        "description": "32bcd8974716c8de380b503c2e4d9ce8 32bcd8974716c8de380b503c2e4d9ce8",
+                        "label": "0ccd128d5a0a4235d1d926fdce0fe56c 0ccd128d5a0a4235d1d926fdce0fe56c"
+                    }
+                },
                 "settings": {
                     "canonical-urls": "dc5ca026ef6c0b8e4b4266c3d777a410 dc5ca026ef6c0b8e4b4266c3d777a410",
                     "default-option": "bff28632c2f93881d1748353fc061270 bff28632c2f93881d1748353fc061270",
-                    "default-option-help": "c46d00476dcbdbd470316c78aacbe00b c46d00476dcbdbd470316c78aacbe00b",
+                    "default-option-help": "49a949eb9809195f892b9b5efd4e5fb2 49a949eb9809195f892b9b5efd4e5fb2",
                     "plain-copy": "9c11099bff50294bb84508be6be20756 9c11099bff50294bb84508be6be20756"
+                },
+                "tabs": {
+                    "general": "0a6892b9c620daf64f6cac8931ecef06 0a6892b9c620daf64f6cac8931ecef06",
+                    "networks": "a9be7c447c50b0c113992682acdb222b a9be7c447c50b0c113992682acdb222b"
                 }
             },
             "forum": {
@@ -24605,13 +24623,19 @@
                 },
                 "modal": {
                     "copy_button": "668b1e13ff6bf731158f233dfb31671a 668b1e13ff6bf731158f233dfb31671a",
-                    "title": "09f3656cd22b30f1dc4021dbdf7f4fcd 09f3656cd22b30f1dc4021dbdf7f4fcd"
-                }
+                    "copy_error": "1ecc74729f5234e4dbd62c0e65fc4769 1ecc74729f5234e4dbd62c0e65fc4769",
+                    "copy_success": "a4ac13da3cd35b3345258ee7368ecf5f a4ac13da3cd35b3345258ee7368ecf5f",
+                    "title": "09f3656cd22b30f1dc4021dbdf7f4fcd 09f3656cd22b30f1dc4021dbdf7f4fcd",
+                    "url_label": "e25c66efc7a067e8dfe337b3fadc4f99 e25c66efc7a067e8dfe337b3fadc4f99"
+                },
+                "share_error": "88f8e5f165f19066aba7e3c49966d02d 88f8e5f165f19066aba7e3c49966d02d"
             },
             "lib": {
                 "networks": {
+                    "bluesky": "b86a320e28500179ca4f051bc574520c b86a320e28500179ca4f051bc574520c",
                     "facebook": "d85544fce402c7a2a96a48078edaf203 d85544fce402c7a2a96a48078edaf203",
                     "linkedin": "e884c507c5198a4578a84498f7a323e2 e884c507c5198a4578a84498f7a323e2",
+                    "mastodon": "675cd6f3e569b77f0bae964e0a8942f2 675cd6f3e569b77f0bae964e0a8942f2",
                     "my_mail": "77d11992fb965d26c2899808fe3ef958 77d11992fb965d26c2899808fe3ef958",
                     "native": "d15f64a5675bd912fac78fe3fc4fdcb9 d15f64a5675bd912fac78fe3fc4fdcb9",
                     "odnoklassniki": "ffe9335f911b49bea94407d148af3f48 ffe9335f911b49bea94407d148af3f48",

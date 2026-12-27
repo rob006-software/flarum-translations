@@ -3,27 +3,27 @@
         "admin": {
             "sections": {
                 "button": {
-                    "label": "",
-                    "description": ""
+                    "label": "Teilen-Schaltfläche",
+                    "description": "Was passiert, wenn jemand in einer Diskussion auf „Teilen“ klickt."
                 },
                 "link": {
-                    "label": "",
-                    "description": ""
+                    "label": "Link",
+                    "description": "Die Adresse, die weitergegeben wird, und ob man sie kopieren kann."
                 },
                 "networks": {
-                    "label": "",
-                    "description": ""
+                    "label": "Aktivierte Netzwerke",
+                    "description": "Wohin Benutzer Diskussionen teilen können. Erweiterungen können weitere Funktionen hinzufügen."
                 }
             },
             "settings": {
                 "canonical-urls": "Kanonische URLs zum Teilen verwenden",
                 "plain-copy": "Einfache URL-Kopie anzeigen",
                 "default-option": "Standard-Teilen-Option",
-                "default-option-help": "Wenn du eine Standardoption auswählst, wird das Modal in eine Dropdown-Schaltfläche umgewandelt.\nWenn „Native Share“ ausgewählt wird, wird es nur angezeigt, wenn der Browser es unterstützt, andernfalls wird das ursprüngliche Modal wiederhergestellt.\n"
+                "default-option-help": "Wenn du eine Standardoption auswählst, wird das Modalfenster in eine Dropdown-Schaltfläche umgewandelt. Die Option muss außerdem auf der Registerkarte „Netzwerke“ aktiviert sein, andernfalls wird das Modalfenster verwendet.\n„Native Share“ erfordert zudem einen Browser, der diese Funktion unterstützt; in allen anderen Browsern wird das Modalfenster verwendet.\n"
             },
             "tabs": {
-                "general": "",
-                "networks": ""
+                "general": "Allgemein",
+                "networks": "Netzwerke"
             }
         },
         "forum": {
@@ -34,18 +34,18 @@
             "modal": {
                 "title": "Teilen",
                 "copy_button": "Kopieren",
-                "copy_success": "",
-                "copy_error": "",
-                "url_label": ""
+                "copy_success": "Link kopiert.",
+                "copy_error": "Der Link konnte nicht kopiert werden. Wähle ihn aus und kopiere ihn händisch.",
+                "url_label": "Link zu dieser Diskussion"
             },
-            "share_error": ""
+            "share_error": "Teilen fehlgeschlagen. Bitte erneut versuchen."
         },
         "lib": {
             "networks": {
                 "facebook": "Facebook",
                 "twitter": "X (früher Twitter)",
-                "bluesky": "",
-                "mastodon": "",
+                "bluesky": "Bluesky",
+                "mastodon": "Mastodon",
                 "linkedin": "LinkedIn",
                 "reddit": "Reddit",
                 "whatsapp": "WhatsApp",
