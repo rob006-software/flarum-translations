@@ -46,59 +46,59 @@
             "composer_edit": {
                 "discard_confirmation": "",
                 "submit_button": "",
-                "title": ""
+                "title": "Editar mensagem"
             },
             "add_members_modal": {
-                "title": ""
+                "title": "Adicionar pessoas a esta conversa"
             },
             "dialog_list": {
                 "load_more_button": "",
-                "mark_as_read_tooltip": "",
+                "mark_as_read_tooltip": "Marcar como lido",
                 "group_last_message_preview": "",
-                "own_last_message_preview": "",
-                "title": "",
-                "unread_count_text": "",
-                "view_all": ""
+                "own_last_message_preview": "Tu: {content}",
+                "title": "Mensagens",
+                "unread_count_text": "{count} não lido",
+                "view_all": "Ver todas as mensagens"
             },
             "dialog_section": {
-                "cannot_reply_text": "",
+                "cannot_reply_text": "Este utilizador não pode responder",
                 "controls": {
-                    "add_members_button": "",
-                    "details_button": "",
-                    "leave_button": "",
-                    "rename_button": ""
+                    "add_members_button": "Adicionar pessoas",
+                    "details_button": "Detalhes",
+                    "leave_button": "Sair da conversa",
+                    "rename_button": "Mudar o nome da conversa"
                 },
-                "controls_toggle_label": "",
+                "controls_toggle_label": "Ações de controlo de diálogo",
                 "details_modal": {
-                    "add_members_button": "",
-                    "created_at": "",
-                    "recipients": "",
-                    "remove_button": "",
-                    "remove_confirmation": "",
-                    "title": ""
+                    "add_members_button": "Adicionar pessoas ou grupos",
+                    "created_at": "Data de criação",
+                    "recipients": "Participantes",
+                    "remove_button": "Remover {name}",
+                    "remove_confirmation": "Remover {name} desta conversa? Essa pessoa deixará de a ver e de ser notificada sobre novas mensagens, a menos que alguém a adicione novamente. O que ela escreveu permanece.",
+                    "title": "Detalhes da conversa"
                 },
-                "leave_confirmation": "",
+                "leave_confirmation": "Sair desta conversa? Deixará de a ver e de ser notificado sobre novas mensagens nela. O que escreveu permanece visível para os outros.",
                 "members_button": ""
             },
             "header": {
-                "dropdown_tooltip": ""
+                "dropdown_tooltip": "Mensagens"
             },
             "index": {
-                "messages_link": ""
+                "messages_link": "Mensagens"
             },
             "index_sort": {
-                "latest_button": "",
-                "newest_button": "",
-                "oldest_button": ""
+                "latest_button": "Últimas",
+                "newest_button": "Recentes",
+                "oldest_button": "Antigas"
             },
             "message": {
-                "deleted_text": "",
+                "deleted_text": "Esta mensagem foi eliminada.",
                 "edited_text": "",
                 "edited_tooltip": "",
                 "read_status": {
-                    "read_by_everyone_tooltip": "",
-                    "read_by_some_tooltip": "",
-                    "read_tooltip": "",
+                    "read_by_everyone_tooltip": "Lido por todos",
+                    "read_by_some_tooltip": "Lido por {count} de {total}",
+                    "read_tooltip": "Ler",
                     "sent_tooltip": ""
                 }
             },
