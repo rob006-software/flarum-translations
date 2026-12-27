@@ -21,84 +21,84 @@
                 }
             },
             "settings": {
-                "recipient_groups_label": "",
-                "recipient_groups_help": "",
-                "allow_group_names_help": "",
-                "allow_group_names_label": "",
-                "max_recipients_help": "",
-                "max_recipients_label": ""
+                "recipient_groups_label": "Grupos que podem receber mensagens",
+                "recipient_groups_help": "Os remetentes com permissão para iniciar conversas com grupos podem selecionar esses grupos. Por predefinição, apenas os administradores possuem essa permissão. Desativar um grupo aqui não o remove das conversas existentes. Qualquer pessoa que possa gerir os membros de um grupo pode conceder acesso ao histórico completo da conversa.",
+                "allow_group_names_help": "Os membros que podem escrever numa conversa de grupo podem atribuir-lhe um nome, que é visível para todos os participantes em vez da lista de membros. Ao desativar esta opção, os nomes já atribuídos ficam ocultos.",
+                "allow_group_names_label": "Permitir que os membros deem nome às conversas de grupo",
+                "max_recipients_help": "A quantos membros é possível enviar uma mensagem. Mais do que um inicia uma conversa de grupo, pelo que 1 desativa as conversas de grupo. Máximo de 50.",
+                "max_recipients_label": "Destinatários por mensagem"
             }
         },
         "forum": {
             "compose_link": {
-                "cannot_send_message_text": "",
-                "more_recipients_text": "",
-                "recipients_skipped_text": ""
+                "cannot_send_message_text": "Não tem permissão para enviar mensagens.",
+                "more_recipients_text": "{count, plural, one {# outro} other {# outros}}",
+                "recipients_skipped_text": "{count, plural, one {Não foi possível adicionar este destinatário} other {Não foi possível adicionar estes destinatários}}: {recipients}"
             },
             "composer": {
-                "discard_confirmation": "",
-                "placeholder": "",
-                "recipients": "",
-                "submit_button": "",
-                "title": "",
-                "to": ""
+                "discard_confirmation": "Não enviou a sua mensagem. Tem a certeza de que a quer descartar?",
+                "placeholder": "Escreva uma mensagem...",
+                "recipients": "Destinatários",
+                "submit_button": "Enviar mensagem",
+                "title": "Nova mensagem",
+                "to": "Para:"
             },
             "composer_edit": {
                 "discard_confirmation": "",
                 "submit_button": "",
-                "title": ""
+                "title": "Editar mensagem"
             },
             "add_members_modal": {
-                "title": ""
+                "title": "Adicionar pessoas a esta conversa"
             },
             "dialog_list": {
                 "load_more_button": "",
-                "mark_as_read_tooltip": "",
+                "mark_as_read_tooltip": "Marcar como lido",
                 "group_last_message_preview": "",
-                "own_last_message_preview": "",
-                "title": "",
-                "unread_count_text": "",
-                "view_all": ""
+                "own_last_message_preview": "Tu: {content}",
+                "title": "Mensagens",
+                "unread_count_text": "{count} não lido",
+                "view_all": "Ver todas as mensagens"
             },
             "dialog_section": {
-                "cannot_reply_text": "",
+                "cannot_reply_text": "Este utilizador não pode responder",
                 "controls": {
-                    "add_members_button": "",
-                    "details_button": "",
-                    "leave_button": "",
-                    "rename_button": ""
+                    "add_members_button": "Adicionar pessoas",
+                    "details_button": "Detalhes",
+                    "leave_button": "Sair da conversa",
+                    "rename_button": "Mudar o nome da conversa"
                 },
-                "controls_toggle_label": "",
+                "controls_toggle_label": "Ações de controlo de diálogo",
                 "details_modal": {
-                    "add_members_button": "",
-                    "created_at": "",
-                    "recipients": "",
-                    "remove_button": "",
-                    "remove_confirmation": "",
-                    "title": ""
+                    "add_members_button": "Adicionar pessoas ou grupos",
+                    "created_at": "Data de criação",
+                    "recipients": "Participantes",
+                    "remove_button": "Remover {name}",
+                    "remove_confirmation": "Remover {name} desta conversa? Essa pessoa deixará de a ver e de ser notificada sobre novas mensagens, a menos que alguém a adicione novamente. O que ela escreveu permanece.",
+                    "title": "Detalhes da conversa"
                 },
-                "leave_confirmation": "",
+                "leave_confirmation": "Sair desta conversa? Deixará de a ver e de ser notificado sobre novas mensagens nela. O que escreveu permanece visível para os outros.",
                 "members_button": ""
             },
             "header": {
-                "dropdown_tooltip": ""
+                "dropdown_tooltip": "Mensagens"
             },
             "index": {
-                "messages_link": ""
+                "messages_link": "Mensagens"
             },
             "index_sort": {
-                "latest_button": "",
-                "newest_button": "",
-                "oldest_button": ""
+                "latest_button": "Últimas",
+                "newest_button": "Recentes",
+                "oldest_button": "Antigas"
             },
             "message": {
-                "deleted_text": "",
+                "deleted_text": "Esta mensagem foi eliminada.",
                 "edited_text": "",
                 "edited_tooltip": "",
                 "read_status": {
-                    "read_by_everyone_tooltip": "",
-                    "read_by_some_tooltip": "",
-                    "read_tooltip": "",
+                    "read_by_everyone_tooltip": "Lido por todos",
+                    "read_by_some_tooltip": "Lido por {count} de {total}",
+                    "read_tooltip": "Ler",
                     "sent_tooltip": ""
                 }
             },
