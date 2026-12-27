@@ -1297,7 +1297,7 @@ return [
 		'__builtInLanguages' => ['vi'],
 	],
 	'lcoy-bot-platform' => [
-		'tag' => 'https://raw.githubusercontent.com/Lcoy2004/Flarum-bot-platform/v1.0.0/locale/en.yml',
+		'tag' => 'https://raw.githubusercontent.com/Lcoy2004/Flarum-bot-platform/v1.1.0/locale/en.yml',
 		'__builtInLanguages' => ['zh_Hans'],
 	],
 	'lcoy-cipher' => [
