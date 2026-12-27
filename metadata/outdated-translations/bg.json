@@ -1,4 +1,9 @@
 {
+    "datlechin-bbcode-hide-content": {
+        "datlechin-bbcode-hide-content.forum.must_be_logged_in": "2026-12-27",
+        "datlechin-bbcode-hide-content.forum.must_liked": "2026-12-27",
+        "datlechin-bbcode-hide-content.forum.must_replied": "2026-12-27"
+    },
     "datlechin-birthdays": {
         "datlechin-birthdays.admin.settings.date_format_help": "2026-11-01",
         "datlechin-birthdays.admin.settings.date_format_label": "2026-11-01",
@@ -23,6 +28,14 @@
         "datlechin-birthdays.forum.user.age_text": "2026-11-01",
         "datlechin-birthdays.forum.user.birthday_text": "2026-11-01"
     },
+    "datlechin-discussion-overview": {
+        "datlechin-discussion-overview.forum.created": "2026-12-27",
+        "datlechin-discussion-overview.forum.last_reply": "2026-12-27",
+        "datlechin-discussion-overview.forum.likes": "2026-12-27",
+        "datlechin-discussion-overview.forum.replies": "2026-12-27",
+        "datlechin-discussion-overview.forum.users": "2026-12-27",
+        "datlechin-discussion-overview.forum.views": "2026-12-27"
+    },
     "datlechin-link-preview": {
         "datlechin-link-preview.admin.settings.blacklist_help": "2026-09-13",
         "datlechin-link-preview.admin.settings.blacklist_label": "2026-09-13",
@@ -36,10 +49,31 @@
         "datlechin-link-preview.admin.settings.whitelist_placeholder": "2026-09-13",
         "datlechin-link-preview.forum.site_cannot_be_reached": "2026-09-13"
     },
+    "datlechin-more-discussions": {
+        "datlechin-more-discussions.admin.settings.discussion_limit_help": "2026-12-27"
+    },
+    "datlechin-scroll-buttons": {
+        "datlechin-flarum-scroll-buttons.admin.scroll_to_bottom_help": "2026-12-27",
+        "datlechin-flarum-scroll-buttons.admin.scroll_to_bottom_label": "2026-12-27",
+        "datlechin-flarum-scroll-buttons.admin.scroll_to_top_help": "2026-12-27",
+        "datlechin-flarum-scroll-buttons.admin.scroll_to_top_label": "2026-12-27"
+    },
+    "datlechin-signup-button": {
+        "datlechin-signup-button.forum.sign_up": "2026-12-27"
+    },
+    "datlechin-silent-edit": {
+        "datlechin-silent-edit.admin.permissions.clearLastEdit": "2026-12-27"
+    },
+    "datlechin-tag-passwords": {
+        "datlechin-tag-passwords.admin.edit_tag.password_protected_label": "2026-12-27",
+        "datlechin-tag-passwords.forum.tag_password_required.button_submit": "2026-12-27",
+        "datlechin-tag-passwords.forum.tag_password_required.title": "2026-12-27"
+    },
     "fof-best-answer": {
         "fof-best-answer.admin.edit_tag.qna_label": "2026-10-18",
         "fof-best-answer.admin.edit_tag.reminders": "2026-10-18",
         "fof-best-answer.admin.settings.label.advanced": "2026-10-18",
+        "fof-best-answer.admin.settings.label.general": "2026-12-27",
         "fof-best-answer.admin.settings.schedule_on_one_server": "2026-10-18",
         "fof-best-answer.admin.settings.schedule_on_one_server_help": "2026-10-18",
         "fof-best-answer.forum.index.solved_link": "2026-10-18",
@@ -59,6 +93,27 @@
     },
     "fof-reactions": {
         "fof-reactions.admin.page.settings.save_settings": "2026-03-29"
+    },
+    "fof-sitemap": {
+        "fof-sitemap.admin.settings.advanced_options_label": "2026-12-27",
+        "fof-sitemap.admin.settings.exclude_users": "2026-12-27",
+        "fof-sitemap.admin.settings.exclude_users_help": "2026-12-27",
+        "fof-sitemap.admin.settings.frequency_label": "2026-12-27",
+        "fof-sitemap.admin.settings.mode_help": "2026-12-27",
+        "fof-sitemap.admin.settings.mode_help_large": "2026-12-27",
+        "fof-sitemap.admin.settings.mode_help_multi": "2026-12-27",
+        "fof-sitemap.admin.settings.mode_help_multi_label": "2026-12-27",
+        "fof-sitemap.admin.settings.mode_help_runtime": "2026-12-27",
+        "fof-sitemap.admin.settings.mode_help_runtime_label": "2026-12-27",
+        "fof-sitemap.admin.settings.mode_help_schedule": "2026-12-27",
+        "fof-sitemap.admin.settings.mode_help_schedule_setup": "2026-12-27",
+        "fof-sitemap.admin.settings.mode_label": "2026-12-27",
+        "fof-sitemap.admin.settings.soft_404.heading": "2026-12-27",
+        "fof-sitemap.admin.settings.soft_404.help": "2026-12-27",
+        "fof-sitemap.admin.settings.soft_404.tags.discussion.minimum_item_threshold_help": "2026-12-27",
+        "fof-sitemap.admin.settings.soft_404.tags.discussion.minimum_item_threshold_label": "2026-12-27",
+        "fof-sitemap.admin.settings.soft_404.user.comments.minimum_item_threshold_help": "2026-12-27",
+        "fof-sitemap.admin.settings.soft_404.user.comments.minimum_item_threshold_label": "2026-12-27"
     },
     "fof-upload": {
         "fof-upload.admin.help_texts.s3_compatible_storage": "2026-08-16",
