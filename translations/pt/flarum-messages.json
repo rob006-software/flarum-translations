@@ -2,22 +2,22 @@
     "flarum-messages": {
         "admin": {
             "permissions": {
-                "delete_messages_forever_label": "",
-                "edit_own_messages_label": "",
-                "flag_messages_label": "",
-                "message_groups_label": "",
-                "send_messages_label": "",
-                "message_users_without_permission_label": "",
-                "remove_members_label": "",
-                "delete_own_messages_label": "",
-                "send_without_throttle_label": "",
-                "view_ips_label": "",
-                "view_message_flags_label": ""
+                "delete_messages_forever_label": "Eliminar mensagens permanentemente",
+                "edit_own_messages_label": "Editar as próprias mensagens",
+                "flag_messages_label": "Denunciar mensagens",
+                "message_groups_label": "Inicie conversas com grupos",
+                "send_messages_label": "Enviar mensagens privadas",
+                "message_users_without_permission_label": "Enviar mensagens a utilizadores sem permissão para enviar mensagens",
+                "remove_members_label": "Remover pessoas de conversas de grupo",
+                "delete_own_messages_label": "Eliminar as próprias mensagens",
+                "send_without_throttle_label": "Enviar mensagens sem limitação",
+                "view_ips_label": "Ver endereços IP das mensagens",
+                "view_message_flags_label": "Ver e dispensar mensagens denunciadas"
             },
             "sections": {
                 "groups": {
-                    "description": "",
-                    "label": ""
+                    "description": "Foram iniciadas conversas com vários membros ao mesmo tempo.",
+                    "label": "Conversas de grupo"
                 }
             },
             "settings": {
