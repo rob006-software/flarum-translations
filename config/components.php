@@ -993,7 +993,7 @@ return [
 		'tag' => 'https://raw.githubusercontent.com/FriendsOfFlarum/seo/4.1.3/locale/en.yml',
 	],
 	'fof-share-social' => [
-		'tag' => 'https://raw.githubusercontent.com/FriendsOfFlarum/share-social/2.0.2/resources/locale/en.yml',
+		'tag' => 'https://raw.githubusercontent.com/FriendsOfFlarum/share-social/2.1.0/resources/locale/en.yml',
 	],
 	'fof-signature' => [
 		'beta' => 'https://raw.githubusercontent.com/FriendsOfFlarum/signature/2.0.0-beta.1/locale/en.yml',
