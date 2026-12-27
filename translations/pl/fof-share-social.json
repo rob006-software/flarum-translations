@@ -3,27 +3,27 @@
         "admin": {
             "sections": {
                 "button": {
-                    "label": "",
-                    "description": ""
+                    "label": "Przycisk udostępniania",
+                    "description": "Co się dzieje po kliknięciu przycisku „Udostępnij” w dyskusji."
                 },
                 "link": {
-                    "label": "",
-                    "description": ""
+                    "label": "Link",
+                    "description": "Udostępniany adres oraz możliwość jego skopiowania."
                 },
                 "networks": {
-                    "label": "",
-                    "description": ""
+                    "label": "Włączone serwisy",
+                    "description": "Serwisy, w których można udostępniać dyskusje. Rozszerzenia mogą dodawać kolejne."
                 }
             },
             "settings": {
                 "canonical-urls": "Użyj kanonicznych adresów URL podczas udostępniania",
                 "plain-copy": "Wyświetl przycisk do skopiowania adresu URL",
                 "default-option": "Domyślna opcja udostępniania",
-                "default-option-help": "Wybranie domyślnej opcji zmieni okno udostępniania w przycisk z rozwijanym menu.\nJeśli wybrano „Natywne udostępnianie”, będzie ono wyświetlane tylko wtedy, gdy przeglądarka je obsługuje – w przeciwnym razie zostanie użyte pierwotne okno.\n"
+                "default-option-help": "Wybranie domyślnej opcji zmieni okno udostępniania w przycisk z rozwijanym menu. Opcja musi być również włączona w zakładce „Serwisy”, w przeciwnym razie zostanie użyte okno.\n„Natywne udostępnianie” wymaga też przeglądarki, która je obsługuje – w pozostałych zostanie użyte okno.\n"
             },
             "tabs": {
-                "general": "",
-                "networks": ""
+                "general": "Ogólne",
+                "networks": "Serwisy"
             }
         },
         "forum": {
@@ -34,18 +34,18 @@
             "modal": {
                 "title": "Udostępnij",
                 "copy_button": "Skopiuj",
-                "copy_success": "",
-                "copy_error": "",
-                "url_label": ""
+                "copy_success": "Skopiowano link.",
+                "copy_error": "Nie udało się skopiować linku. Zaznacz go i skopiuj ręcznie.",
+                "url_label": "Link do tej dyskusji"
             },
-            "share_error": ""
+            "share_error": "Nie udało się udostępnić dyskusji. Spróbuj ponownie."
         },
         "lib": {
             "networks": {
                 "facebook": "Facebook",
                 "twitter": "X (dawniej Twitter)",
-                "bluesky": "",
-                "mastodon": "",
+                "bluesky": "Bluesky",
+                "mastodon": "Mastodon",
                 "linkedin": "LinkedIn",
                 "reddit": "Reddit",
                 "whatsapp": "WhatsApp",
