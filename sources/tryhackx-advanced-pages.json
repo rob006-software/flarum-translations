@@ -37,9 +37,9 @@
                 "code_buttons_in_posts_help": "Code blocks on pages always have these buttons."
             },
             "php": {
-                "on": "PHP pages can be written and changed here. Whoever takes over an administrator account can then run code on the server. To close this way, add {code} to config.php.",
-                "locked": "PHP pages work, but their code cannot be written or changed here. The lock is set in config.php.",
-                "off": "PHP pages do not run at all. This is set in config.php.",
+                "on": "HTML and PHP pages are written by administrators. Other groups can get this right in the Permissions tab.",
+                "locked": "PHP pages work, but their code cannot be written or changed, because config.php has the entry {code}. Remove it to open them again.",
+                "off": "PHP pages do not run at all, because config.php has the entry {code}. Remove it to turn them on again.",
                 "more": "Read more"
             },
             "support": {
@@ -51,7 +51,12 @@
                 "create_text_label": "Create pages: Plain Text",
                 "create_bbcode_label": "Create pages: BBCode",
                 "create_markdown_label": "Create pages: Markdown",
-                "create_redirect_label": "Create pages: Redirection"
+                "create_redirect_label": "Create pages: Redirection",
+                "create_html_label": "Create pages: HTML",
+                "create_php_label": "Create pages: PHP",
+                "confirm_html": "Whoever writes HTML pages can run scripts in the browser of everyone who opens them, administrators included. Give this right only to people you trust.",
+                "confirm_php": "Whoever writes PHP pages can run any code on your server: read the database, change and delete files. This works as soon as the page is saved, also before anybody approves it. Give this right only to people you trust as much as yourself.",
+                "confirm_button": "Give the right"
             },
             "pages": {
                 "create_button": "Create Page",
@@ -122,6 +127,7 @@
                 "content_type_label": "Content Type",
                 "type_text": "Plain Text",
                 "type_redirect": "Redirection",
+                "type_php_closed": "PHP (closed in config.php)",
                 "content_label": "Content",
                 "raw": "Text",
                 "preview": "Preview",
