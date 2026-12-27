@@ -206,17 +206,17 @@
         "email": {
             "message_received": {
                 "subject": "{user_display_name} enviou-lhe uma mensagem",
-                "group_subject": "",
+                "group_subject": "{user_display_name} enviou-lhe uma mensagem e {count, plural, one {# other} other {# others}}",
                 "plain": {
-                    "body": ""
+                    "body": "{user_display_name} enviou-lhe uma nova mensagem.\n\n{url}\n\n---\n\n{content}\n\n---\n\nNão voltará a receber e-mails sobre esta conversa até a ter lido.\n"
                 },
                 "html": {
-                    "body": ""
+                    "body": "{user_display_name} enviou-lhe uma [nova mensagem]({url}).\n\nNão voltará a receber e-mails sobre esta conversa até a ter lido.\n"
                 }
             }
         },
         "lib": {
-            "too_many_groups_message": "",
+            "too_many_groups_message": "Uma mensagem pode ser enviada para, no máximo, {count} grupos.",
             "groups_unavailable_message": "",
             "not_members_message": "",
             "cannot_remove_administrator_message": "",
