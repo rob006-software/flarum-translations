@@ -1523,6 +1523,10 @@ return [
 		'tag' => 'https://raw.githubusercontent.com/shebaoting/flarum-rss/2.0.3/locale/en.yml',
 		'__builtInLanguages' => ['zh_Hans'],
 	],
+	'songnguxyz-oauth-mediawiki' => [
+		'tag' => 'https://raw.githubusercontent.com/songnguxyz/flarum-ext-oauth-mediawiki/v2.0.0/locale/en.yml',
+		'__builtInLanguages' => ['ca', 'ta', 'vi'],
+	],
 	'stezkoy-ai-openreply' => [
 		'tag' => 'https://raw.githubusercontent.com/Stezkoy/flarum-ai-openreply/3.0.1/locale/en.yml',
 		'__builtInLanguages' => ['ru'],
