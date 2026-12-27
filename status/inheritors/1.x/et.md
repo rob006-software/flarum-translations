@@ -2,7 +2,7 @@
 
 Translations for Estonian (`et`) are inherited from Flarum 1.x, but they can be adjusted
 independently after inheritance. This page lists all strings which have the same source string on both
-sides, but do not match between them: **7** are translated differently and **1210** are
+sides, but do not match between them: **7** are translated differently and **1366** are
 translated only in `et`. Altogether they cover **80** components.
 
 <!-- {% raw %} -->
@@ -46,7 +46,7 @@ translated only in `et`. Altogether they cover **80** components.
 | `forumaker-magicread` | [1](#forumaker-magicread) | [13](#forumaker-magicread-missing) |
 | `forumaker-magicslider` | 0 | [26](#forumaker-magicslider-missing) |
 | `forumfortress-flarum` | 0 | [1](#forumfortress-flarum-missing) |
-| `huoxin-filter-rule-manager` | 0 | [5](#huoxin-filter-rule-manager-missing) |
+| `huoxin-filter-rule-manager` | 0 | [110](#huoxin-filter-rule-manager-missing) |
 | `huoxin-money-reward` | 0 | [16](#huoxin-money-reward-missing) |
 | `huoxin-money-with-history` | 0 | [2](#huoxin-money-with-history-missing) |
 | `huseyinfiliz-awards` | 0 | [6](#huseyinfiliz-awards-missing) |
@@ -74,7 +74,7 @@ translated only in `et`. Altogether they cover **80** components.
 | `prm-messages` | 0 | [3](#prm-messages-missing) |
 | `prm-moderation` | 0 | [1](#prm-moderation-missing) |
 | `prm-rank-banner` | 0 | [21](#prm-rank-banner-missing) |
-| `prm-trade-feedback` | 0 | [1](#prm-trade-feedback-missing) |
+| `prm-trade-feedback` | 0 | [52](#prm-trade-feedback-missing) |
 | `quasimo-carousel-grids` | 0 | [23](#quasimo-carousel-grids-missing) |
 | `quasimo-tag-sidebar` | 0 | [5](#quasimo-tag-sidebar-missing) |
 | `ralkage-account-lockout` | 0 | [7](#ralkage-account-lockout-missing) |
@@ -5255,12 +5255,380 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 
 ### `huoxin-filter-rule-manager` (missing)
 
+#### [`huoxin-filter-rule-manager.admin.active`](https://weblate.rob006.net/translate/flarum2/huoxin-filter-rule-manager/et/?q=context%3A%3D%22huoxin-filter-rule-manager.admin.active%22)
+
+> Active
+
+```diff
++Aktiivne
+```
+
 #### [`huoxin-filter-rule-manager.admin.add_ruleset`](https://weblate.rob006.net/translate/flarum2/huoxin-filter-rule-manager/et/?q=context%3A%3D%22huoxin-filter-rule-manager.admin.add_ruleset%22)
 
 > Add ruleset
 
 ```diff
 +Lisa reeglite komplekt
+```
+
+#### [`huoxin-filter-rule-manager.admin.cancel`](https://weblate.rob006.net/translate/flarum2/huoxin-filter-rule-manager/et/?q=context%3A%3D%22huoxin-filter-rule-manager.admin.cancel%22)
+
+> Cancel
+
+```diff
++Loobu
+```
+
+#### [`huoxin-filter-rule-manager.admin.config_groups_label`](https://weblate.rob006.net/translate/flarum2/huoxin-filter-rule-manager/et/?q=context%3A%3D%22huoxin-filter-rule-manager.admin.config_groups_label%22)
+
+> Select Groups
+
+```diff
++Otsi gruppe
+```
+
+#### [`huoxin-filter-rule-manager.admin.config_words_label`](https://weblate.rob006.net/translate/flarum2/huoxin-filter-rule-manager/et/?q=context%3A%3D%22huoxin-filter-rule-manager.admin.config_words_label%22)
+
+> Words / phrases
+
+```diff
++Sõnu / Fraase
+```
+
+#### [`huoxin-filter-rule-manager.admin.delete`](https://weblate.rob006.net/translate/flarum2/huoxin-filter-rule-manager/et/?q=context%3A%3D%22huoxin-filter-rule-manager.admin.delete%22)
+
+> Delete
+
+```diff
++Kustuta
+```
+
+#### [`huoxin-filter-rule-manager.admin.delete_success`](https://weblate.rob006.net/translate/flarum2/huoxin-filter-rule-manager/et/?q=context%3A%3D%22huoxin-filter-rule-manager.admin.delete_success%22)
+
+> Ruleset deleted.
+
+```diff
++Reeglite komplekt on kustutatud.
+```
+
+#### [`huoxin-filter-rule-manager.admin.discard_changes`](https://weblate.rob006.net/translate/flarum2/huoxin-filter-rule-manager/et/?q=context%3A%3D%22huoxin-filter-rule-manager.admin.discard_changes%22)
+
+> Discard Changes
+
+```diff
++Loobu muudatustest
+```
+
+#### [`huoxin-filter-rule-manager.admin.duplicate`](https://weblate.rob006.net/translate/flarum2/huoxin-filter-rule-manager/et/?q=context%3A%3D%22huoxin-filter-rule-manager.admin.duplicate%22)
+
+> Duplicate
+
+```diff
++Tee koopia
+```
+
+#### [`huoxin-filter-rule-manager.admin.edit`](https://weblate.rob006.net/translate/flarum2/huoxin-filter-rule-manager/et/?q=context%3A%3D%22huoxin-filter-rule-manager.admin.edit%22)
+
+> Edit
+
+```diff
++Muuda
+```
+
+#### [`huoxin-filter-rule-manager.admin.edit_ruleset`](https://weblate.rob006.net/translate/flarum2/huoxin-filter-rule-manager/et/?q=context%3A%3D%22huoxin-filter-rule-manager.admin.edit_ruleset%22)
+
+> Edit ruleset
+
+```diff
++Muuda reeglite komplekti
+```
+
+#### [`huoxin-filter-rule-manager.admin.export`](https://weblate.rob006.net/translate/flarum2/huoxin-filter-rule-manager/et/?q=context%3A%3D%22huoxin-filter-rule-manager.admin.export%22)
+
+> Export
+
+```diff
++Ekspordi
+```
+
+#### [`huoxin-filter-rule-manager.admin.export_all`](https://weblate.rob006.net/translate/flarum2/huoxin-filter-rule-manager/et/?q=context%3A%3D%22huoxin-filter-rule-manager.admin.export_all%22)
+
+> Export All
+
+```diff
++Ekspordi kõik
+```
+
+#### [`huoxin-filter-rule-manager.admin.headers.active`](https://weblate.rob006.net/translate/flarum2/huoxin-filter-rule-manager/et/?q=context%3A%3D%22huoxin-filter-rule-manager.admin.headers.active%22)
+
+> Active
+
+```diff
++Aktiivne
+```
+
+#### [`huoxin-filter-rule-manager.admin.headers.component`](https://weblate.rob006.net/translate/flarum2/huoxin-filter-rule-manager/et/?q=context%3A%3D%22huoxin-filter-rule-manager.admin.headers.component%22)
+
+> Component Class
+
+```diff
++Komponendi klass
+```
+
+#### [`huoxin-filter-rule-manager.admin.headers.display`](https://weblate.rob006.net/translate/flarum2/huoxin-filter-rule-manager/et/?q=context%3A%3D%22huoxin-filter-rule-manager.admin.headers.display%22)
+
+> Display
+
+```diff
++Vaade
+```
+
+#### [`huoxin-filter-rule-manager.admin.headers.identifier`](https://weblate.rob006.net/translate/flarum2/huoxin-filter-rule-manager/et/?q=context%3A%3D%22huoxin-filter-rule-manager.admin.headers.identifier%22)
+
+> Identifier
+
+```diff
++Identifikaator
+```
+
+#### [`huoxin-filter-rule-manager.admin.headers.label`](https://weblate.rob006.net/translate/flarum2/huoxin-filter-rule-manager/et/?q=context%3A%3D%22huoxin-filter-rule-manager.admin.headers.label%22)
+
+> Label
+
+```diff
++Silt
+```
+
+#### [`huoxin-filter-rule-manager.admin.headers.name`](https://weblate.rob006.net/translate/flarum2/huoxin-filter-rule-manager/et/?q=context%3A%3D%22huoxin-filter-rule-manager.admin.headers.name%22)
+
+> Name
+
+```diff
++Nimi
+```
+
+#### [`huoxin-filter-rule-manager.admin.headers.order`](https://weblate.rob006.net/translate/flarum2/huoxin-filter-rule-manager/et/?q=context%3A%3D%22huoxin-filter-rule-manager.admin.headers.order%22)
+
+> Order
+
+```diff
++Järjekord
+```
+
+#### [`huoxin-filter-rule-manager.admin.headers.rules`](https://weblate.rob006.net/translate/flarum2/huoxin-filter-rule-manager/et/?q=context%3A%3D%22huoxin-filter-rule-manager.admin.headers.rules%22)
+
+> Rules
+
+```diff
++Reeglid
+```
+
+#### [`huoxin-filter-rule-manager.admin.headers.runs`](https://weblate.rob006.net/translate/flarum2/huoxin-filter-rule-manager/et/?q=context%3A%3D%22huoxin-filter-rule-manager.admin.headers.runs%22)
+
+> Runs
+
+```diff
++Käivitab
+```
+
+#### [`huoxin-filter-rule-manager.admin.headers.scope`](https://weblate.rob006.net/translate/flarum2/huoxin-filter-rule-manager/et/?q=context%3A%3D%22huoxin-filter-rule-manager.admin.headers.scope%22)
+
+> Scope
+
+```diff
++Ulatus
+```
+
+#### [`huoxin-filter-rule-manager.admin.headers.status`](https://weblate.rob006.net/translate/flarum2/huoxin-filter-rule-manager/et/?q=context%3A%3D%22huoxin-filter-rule-manager.admin.headers.status%22)
+
+> Status
+
+```diff
++Staatus
+```
+
+#### [`huoxin-filter-rule-manager.admin.headers.template`](https://weblate.rob006.net/translate/flarum2/huoxin-filter-rule-manager/et/?q=context%3A%3D%22huoxin-filter-rule-manager.admin.headers.template%22)
+
+> Template
+
+```diff
++Mall
+```
+
+#### [`huoxin-filter-rule-manager.admin.headers.type`](https://weblate.rob006.net/translate/flarum2/huoxin-filter-rule-manager/et/?q=context%3A%3D%22huoxin-filter-rule-manager.admin.headers.type%22)
+
+> Type
+
+```diff
++Liik
+```
+
+#### [`huoxin-filter-rule-manager.admin.import`](https://weblate.rob006.net/translate/flarum2/huoxin-filter-rule-manager/et/?q=context%3A%3D%22huoxin-filter-rule-manager.admin.import%22)
+
+> Import
+
+```diff
++Impordi
+```
+
+#### [`huoxin-filter-rule-manager.admin.import_override_mode`](https://weblate.rob006.net/translate/flarum2/huoxin-filter-rule-manager/et/?q=context%3A%3D%22huoxin-filter-rule-manager.admin.import_override_mode%22)
+
+> Override existing rulesets
+
+```diff
++Kirjuta olemasolevad reeglite komplektid üle
+```
+
+#### [`huoxin-filter-rule-manager.admin.import_rulesets`](https://weblate.rob006.net/translate/flarum2/huoxin-filter-rule-manager/et/?q=context%3A%3D%22huoxin-filter-rule-manager.admin.import_rulesets%22)
+
+> Import Rulesets
+
+```diff
++Impordi reeglite komplekt
+```
+
+#### [`huoxin-filter-rule-manager.admin.inactive`](https://weblate.rob006.net/translate/flarum2/huoxin-filter-rule-manager/et/?q=context%3A%3D%22huoxin-filter-rule-manager.admin.inactive%22)
+
+> Inactive
+
+```diff
++Mitteaktiivne
+```
+
+#### [`huoxin-filter-rule-manager.admin.interventions.block`](https://weblate.rob006.net/translate/flarum2/huoxin-filter-rule-manager/et/?q=context%3A%3D%22huoxin-filter-rule-manager.admin.interventions.block%22)
+
+> Block
+
+```diff
++Blokeeri
+```
+
+#### [`huoxin-filter-rule-manager.admin.interventions.info`](https://weblate.rob006.net/translate/flarum2/huoxin-filter-rule-manager/et/?q=context%3A%3D%22huoxin-filter-rule-manager.admin.interventions.info%22)
+
+> Info
+
+```diff
++Info
+```
+
+#### [`huoxin-filter-rule-manager.admin.interventions.silent`](https://weblate.rob006.net/translate/flarum2/huoxin-filter-rule-manager/et/?q=context%3A%3D%22huoxin-filter-rule-manager.admin.interventions.silent%22)
+
+> Silent
+
+```diff
++Vaikne
+```
+
+#### [`huoxin-filter-rule-manager.admin.interventions.warning`](https://weblate.rob006.net/translate/flarum2/huoxin-filter-rule-manager/et/?q=context%3A%3D%22huoxin-filter-rule-manager.admin.interventions.warning%22)
+
+> Warning
+
+```diff
++Hoiatus
+```
+
+#### [`huoxin-filter-rule-manager.admin.keep_editing`](https://weblate.rob006.net/translate/flarum2/huoxin-filter-rule-manager/et/?q=context%3A%3D%22huoxin-filter-rule-manager.admin.keep_editing%22)
+
+> Keep Editing
+
+```diff
++Jätka muutmist
+```
+
+#### [`huoxin-filter-rule-manager.admin.modifiers.multiple_selected`](https://weblate.rob006.net/translate/flarum2/huoxin-filter-rule-manager/et/?q=context%3A%3D%22huoxin-filter-rule-manager.admin.modifiers.multiple_selected%22)
+
+> {count} Modifiers
+
+```diff
++{count} muutujat
+```
+
+#### [`huoxin-filter-rule-manager.admin.modifiers.strip_mentions`](https://weblate.rob006.net/translate/flarum2/huoxin-filter-rule-manager/et/?q=context%3A%3D%22huoxin-filter-rule-manager.admin.modifiers.strip_mentions%22)
+
+> Strip Mentions
+
+```diff
++Eemalda mainimised
+```
+
+#### [`huoxin-filter-rule-manager.admin.more_actions`](https://weblate.rob006.net/translate/flarum2/huoxin-filter-rule-manager/et/?q=context%3A%3D%22huoxin-filter-rule-manager.admin.more_actions%22)
+
+> More Actions
+
+```diff
++Veel tegevusi
+```
+
+#### [`huoxin-filter-rule-manager.admin.move_down`](https://weblate.rob006.net/translate/flarum2/huoxin-filter-rule-manager/et/?q=context%3A%3D%22huoxin-filter-rule-manager.admin.move_down%22)
+
+> Move down
+
+```diff
++Liiguta alla
+```
+
+#### [`huoxin-filter-rule-manager.admin.move_to_bottom`](https://weblate.rob006.net/translate/flarum2/huoxin-filter-rule-manager/et/?q=context%3A%3D%22huoxin-filter-rule-manager.admin.move_to_bottom%22)
+
+> Move to bottom
+
+```diff
++Liiguta alla
+```
+
+#### [`huoxin-filter-rule-manager.admin.move_to_top`](https://weblate.rob006.net/translate/flarum2/huoxin-filter-rule-manager/et/?q=context%3A%3D%22huoxin-filter-rule-manager.admin.move_to_top%22)
+
+> Move to top
+
+```diff
++Liiguta üles
+```
+
+#### [`huoxin-filter-rule-manager.admin.move_up`](https://weblate.rob006.net/translate/flarum2/huoxin-filter-rule-manager/et/?q=context%3A%3D%22huoxin-filter-rule-manager.admin.move_up%22)
+
+> Move up
+
+```diff
++Liiguta üles
+```
+
+#### [`huoxin-filter-rule-manager.admin.post_contexts.all`](https://weblate.rob006.net/translate/flarum2/huoxin-filter-rule-manager/et/?q=context%3A%3D%22huoxin-filter-rule-manager.admin.post_contexts.all%22)
+
+> All Posts
+
+```diff
++Kõik postitused
+```
+
+#### [`huoxin-filter-rule-manager.admin.post_contexts.discussion_start`](https://weblate.rob006.net/translate/flarum2/huoxin-filter-rule-manager/et/?q=context%3A%3D%22huoxin-filter-rule-manager.admin.post_contexts.discussion_start%22)
+
+> New Discussions Only (First Post)
+
+```diff
++Ainult uued vestlused (esimene postitus)
+```
+
+#### [`huoxin-filter-rule-manager.admin.post_contexts.reply`](https://weblate.rob006.net/translate/flarum2/huoxin-filter-rule-manager/et/?q=context%3A%3D%22huoxin-filter-rule-manager.admin.post_contexts.reply%22)
+
+> Replies Only
+
+```diff
++Ainult vastused
+```
+
+#### [`huoxin-filter-rule-manager.admin.preview`](https://weblate.rob006.net/translate/flarum2/huoxin-filter-rule-manager/et/?q=context%3A%3D%22huoxin-filter-rule-manager.admin.preview%22)
+
+> Preview
+
+```diff
++Eelvaade
+```
+
+#### [`huoxin-filter-rule-manager.admin.preview_placeholder`](https://weblate.rob006.net/translate/flarum2/huoxin-filter-rule-manager/et/?q=context%3A%3D%22huoxin-filter-rule-manager.admin.preview_placeholder%22)
+
+> Your message will appear here.
+
+```diff
++Sinu sõnumit näidatakse siin.
 ```
 
 #### [`huoxin-filter-rule-manager.admin.registry_headers.global_tokens`](https://weblate.rob006.net/translate/flarum2/huoxin-filter-rule-manager/et/?q=context%3A%3D%22huoxin-filter-rule-manager.admin.registry_headers.global_tokens%22)
@@ -5271,12 +5639,412 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 +Üldine
 ```
 
+#### [`huoxin-filter-rule-manager.admin.registry_tabs.modes`](https://weblate.rob006.net/translate/flarum2/huoxin-filter-rule-manager/et/?q=context%3A%3D%22huoxin-filter-rule-manager.admin.registry_tabs.modes%22)
+
+> Display Modes
+
+```diff
++Näitamise režiimid
+```
+
 #### [`huoxin-filter-rule-manager.admin.registry_tabs.providers`](https://weblate.rob006.net/translate/flarum2/huoxin-filter-rule-manager/et/?q=context%3A%3D%22huoxin-filter-rule-manager.admin.registry_tabs.providers%22)
 
 > Condition Providers
 
 ```diff
 +Tingimuste pakkujad
+```
+
+#### [`huoxin-filter-rule-manager.admin.registry_tabs.templates`](https://weblate.rob006.net/translate/flarum2/huoxin-filter-rule-manager/et/?q=context%3A%3D%22huoxin-filter-rule-manager.admin.registry_tabs.templates%22)
+
+> Display Templates
+
+```diff
++Näita malle
+```
+
+#### [`huoxin-filter-rule-manager.admin.rule_builder.add_rule`](https://weblate.rob006.net/translate/flarum2/huoxin-filter-rule-manager/et/?q=context%3A%3D%22huoxin-filter-rule-manager.admin.rule_builder.add_rule%22)
+
+> Add Rule
+
+```diff
++Lisa reegel
+```
+
+#### [`huoxin-filter-rule-manager.admin.rule_builder.and`](https://weblate.rob006.net/translate/flarum2/huoxin-filter-rule-manager/et/?q=context%3A%3D%22huoxin-filter-rule-manager.admin.rule_builder.and%22)
+
+> AND
+
+```diff
++JA
+```
+
+#### [`huoxin-filter-rule-manager.admin.rule_builder.delete_rule`](https://weblate.rob006.net/translate/flarum2/huoxin-filter-rule-manager/et/?q=context%3A%3D%22huoxin-filter-rule-manager.admin.rule_builder.delete_rule%22)
+
+> Delete Rule
+
+```diff
++Kustuta reegel
+```
+
+#### [`huoxin-filter-rule-manager.admin.rule_builder.not`](https://weblate.rob006.net/translate/flarum2/huoxin-filter-rule-manager/et/?q=context%3A%3D%22huoxin-filter-rule-manager.admin.rule_builder.not%22)
+
+> NOT
+
+```diff
++MITTE
+```
+
+#### [`huoxin-filter-rule-manager.admin.rule_builder.or`](https://weblate.rob006.net/translate/flarum2/huoxin-filter-rule-manager/et/?q=context%3A%3D%22huoxin-filter-rule-manager.admin.rule_builder.or%22)
+
+> OR
+
+```diff
++VÕI
+```
+
+#### [`huoxin-filter-rule-manager.admin.rule_builder.value_placeholder`](https://weblate.rob006.net/translate/flarum2/huoxin-filter-rule-manager/et/?q=context%3A%3D%22huoxin-filter-rule-manager.admin.rule_builder.value_placeholder%22)
+
+> Value...
+
+```diff
++Väärtus...
+```
+
+#### [`huoxin-filter-rule-manager.admin.rule_scan_all`](https://weblate.rob006.net/translate/flarum2/huoxin-filter-rule-manager/et/?q=context%3A%3D%22huoxin-filter-rule-manager.admin.rule_scan_all%22)
+
+> Find all matches
+
+```diff
++Leia kõik kattuvused
+```
+
+#### [`huoxin-filter-rule-manager.admin.ruleset_custom_bg_color`](https://weblate.rob006.net/translate/flarum2/huoxin-filter-rule-manager/et/?q=context%3A%3D%22huoxin-filter-rule-manager.admin.ruleset_custom_bg_color%22)
+
+> Background Color
+
+```diff
++Taustavärv
+```
+
+#### [`huoxin-filter-rule-manager.admin.ruleset_custom_color_clear`](https://weblate.rob006.net/translate/flarum2/huoxin-filter-rule-manager/et/?q=context%3A%3D%22huoxin-filter-rule-manager.admin.ruleset_custom_color_clear%22)
+
+> Clear to default
+
+```diff
++Taasta vaikeväärtused
+```
+
+#### [`huoxin-filter-rule-manager.admin.ruleset_custom_color_transparent`](https://weblate.rob006.net/translate/flarum2/huoxin-filter-rule-manager/et/?q=context%3A%3D%22huoxin-filter-rule-manager.admin.ruleset_custom_color_transparent%22)
+
+> Set transparent
+
+```diff
++Tee läbipaistvaks
+```
+
+#### [`huoxin-filter-rule-manager.admin.ruleset_custom_icon`](https://weblate.rob006.net/translate/flarum2/huoxin-filter-rule-manager/et/?q=context%3A%3D%22huoxin-filter-rule-manager.admin.ruleset_custom_icon%22)
+
+> Icon
+
+```diff
++Ikoon
+```
+
+#### [`huoxin-filter-rule-manager.admin.ruleset_custom_icon_color`](https://weblate.rob006.net/translate/flarum2/huoxin-filter-rule-manager/et/?q=context%3A%3D%22huoxin-filter-rule-manager.admin.ruleset_custom_icon_color%22)
+
+> Icon Color
+
+```diff
++Ikooni värv
+```
+
+#### [`huoxin-filter-rule-manager.admin.ruleset_custom_text_color`](https://weblate.rob006.net/translate/flarum2/huoxin-filter-rule-manager/et/?q=context%3A%3D%22huoxin-filter-rule-manager.admin.ruleset_custom_text_color%22)
+
+> Text Color
+
+```diff
++Teksti värv
+```
+
+#### [`huoxin-filter-rule-manager.admin.ruleset_custom_title`](https://weblate.rob006.net/translate/flarum2/huoxin-filter-rule-manager/et/?q=context%3A%3D%22huoxin-filter-rule-manager.admin.ruleset_custom_title%22)
+
+> Custom Title
+
+```diff
++Kohandatud pealkiri
+```
+
+#### [`huoxin-filter-rule-manager.admin.ruleset_custom_title_placeholder`](https://weblate.rob006.net/translate/flarum2/huoxin-filter-rule-manager/et/?q=context%3A%3D%22huoxin-filter-rule-manager.admin.ruleset_custom_title_placeholder%22)
+
+> e.g. Warning!
+
+```diff
++nt. Hoiatus!
+```
+
+#### [`huoxin-filter-rule-manager.admin.ruleset_display_mode`](https://weblate.rob006.net/translate/flarum2/huoxin-filter-rule-manager/et/?q=context%3A%3D%22huoxin-filter-rule-manager.admin.ruleset_display_mode%22)
+
+> Display mode
+
+```diff
++Näitamise režiim
+```
+
+#### [`huoxin-filter-rule-manager.admin.ruleset_display_template`](https://weblate.rob006.net/translate/flarum2/huoxin-filter-rule-manager/et/?q=context%3A%3D%22huoxin-filter-rule-manager.admin.ruleset_display_template%22)
+
+> Display Template
+
+```diff
++Näitamise mall
+```
+
+#### [`huoxin-filter-rule-manager.admin.ruleset_intervention_type`](https://weblate.rob006.net/translate/flarum2/huoxin-filter-rule-manager/et/?q=context%3A%3D%22huoxin-filter-rule-manager.admin.ruleset_intervention_type%22)
+
+> Intervention
+
+```diff
++Sekkumine
+```
+
+#### [`huoxin-filter-rule-manager.admin.ruleset_is_active`](https://weblate.rob006.net/translate/flarum2/huoxin-filter-rule-manager/et/?q=context%3A%3D%22huoxin-filter-rule-manager.admin.ruleset_is_active%22)
+
+> Enabled
+
+```diff
++Sisse lülitatud
+```
+
+#### [`huoxin-filter-rule-manager.admin.ruleset_message`](https://weblate.rob006.net/translate/flarum2/huoxin-filter-rule-manager/et/?q=context%3A%3D%22huoxin-filter-rule-manager.admin.ruleset_message%22)
+
+> Message
+
+```diff
++Sõnum
+```
+
+#### [`huoxin-filter-rule-manager.admin.ruleset_name`](https://weblate.rob006.net/translate/flarum2/huoxin-filter-rule-manager/et/?q=context%3A%3D%22huoxin-filter-rule-manager.admin.ruleset_name%22)
+
+> Name
+
+```diff
++Nimi
+```
+
+#### [`huoxin-filter-rule-manager.admin.ruleset_no_icon`](https://weblate.rob006.net/translate/flarum2/huoxin-filter-rule-manager/et/?q=context%3A%3D%22huoxin-filter-rule-manager.admin.ruleset_no_icon%22)
+
+> None
+
+```diff
++Pole
+```
+
+#### [`huoxin-filter-rule-manager.admin.ruleset_primary_tags`](https://weblate.rob006.net/translate/flarum2/huoxin-filter-rule-manager/et/?q=context%3A%3D%22huoxin-filter-rule-manager.admin.ruleset_primary_tags%22)
+
+> =&gt; flarum-tags.admin.tags.primary\_heading
+
+```diff
++=> flarum-tags.admin.tags.primary_heading
+```
+
+#### [`huoxin-filter-rule-manager.admin.ruleset_scope_tags`](https://weblate.rob006.net/translate/flarum2/huoxin-filter-rule-manager/et/?q=context%3A%3D%22huoxin-filter-rule-manager.admin.ruleset_scope_tags%22)
+
+> Tag IDs
+
+```diff
++Sildi ID-d
+```
+
+#### [`huoxin-filter-rule-manager.admin.ruleset_scope_type`](https://weblate.rob006.net/translate/flarum2/huoxin-filter-rule-manager/et/?q=context%3A%3D%22huoxin-filter-rule-manager.admin.ruleset_scope_type%22)
+
+> Applies to
+
+```diff
++Rakendatakse
+```
+
+#### [`huoxin-filter-rule-manager.admin.ruleset_secondary_tags`](https://weblate.rob006.net/translate/flarum2/huoxin-filter-rule-manager/et/?q=context%3A%3D%22huoxin-filter-rule-manager.admin.ruleset_secondary_tags%22)
+
+> =&gt; flarum-tags.admin.tags.secondary\_heading
+
+```diff
++=> flarum-tags.admin.tags.secondary_heading
+```
+
+#### [`huoxin-filter-rule-manager.admin.runs.backend`](https://weblate.rob006.net/translate/flarum2/huoxin-filter-rule-manager/et/?q=context%3A%3D%22huoxin-filter-rule-manager.admin.runs.backend%22)
+
+> Backend
+
+```diff
++Admin
+```
+
+#### [`huoxin-filter-rule-manager.admin.runs.both`](https://weblate.rob006.net/translate/flarum2/huoxin-filter-rule-manager/et/?q=context%3A%3D%22huoxin-filter-rule-manager.admin.runs.both%22)
+
+> Frontend + Backend
+
+```diff
++Sait + Admin
+```
+
+#### [`huoxin-filter-rule-manager.admin.runs.frontend`](https://weblate.rob006.net/translate/flarum2/huoxin-filter-rule-manager/et/?q=context%3A%3D%22huoxin-filter-rule-manager.admin.runs.frontend%22)
+
+> Frontend
+
+```diff
++Sait
+```
+
+#### [`huoxin-filter-rule-manager.admin.runs.global`](https://weblate.rob006.net/translate/flarum2/huoxin-filter-rule-manager/et/?q=context%3A%3D%22huoxin-filter-rule-manager.admin.runs.global%22)
+
+> Global
+
+```diff
++Üldine
+```
+
+#### [`huoxin-filter-rule-manager.admin.save`](https://weblate.rob006.net/translate/flarum2/huoxin-filter-rule-manager/et/?q=context%3A%3D%22huoxin-filter-rule-manager.admin.save%22)
+
+> Save
+
+```diff
++Salvesta
+```
+
+#### [`huoxin-filter-rule-manager.admin.save_error`](https://weblate.rob006.net/translate/flarum2/huoxin-filter-rule-manager/et/?q=context%3A%3D%22huoxin-filter-rule-manager.admin.save_error%22)
+
+> Could not save ruleset. Check the form for errors.
+
+```diff
++Reeglite komplekti salvestamine ebaõnnestus. Vaata vigasid vormil
+```
+
+#### [`huoxin-filter-rule-manager.admin.save_success`](https://weblate.rob006.net/translate/flarum2/huoxin-filter-rule-manager/et/?q=context%3A%3D%22huoxin-filter-rule-manager.admin.save_success%22)
+
+> Ruleset saved.
+
+```diff
++Reeglite komplekt on salvestatud.
+```
+
+#### [`huoxin-filter-rule-manager.admin.scope_filters.all`](https://weblate.rob006.net/translate/flarum2/huoxin-filter-rule-manager/et/?q=context%3A%3D%22huoxin-filter-rule-manager.admin.scope_filters.all%22)
+
+> All
+
+```diff
++Kõik
+```
+
+#### [`huoxin-filter-rule-manager.admin.scope_filters.global`](https://weblate.rob006.net/translate/flarum2/huoxin-filter-rule-manager/et/?q=context%3A%3D%22huoxin-filter-rule-manager.admin.scope_filters.global%22)
+
+> Global
+
+```diff
++Üldine
+```
+
+#### [`huoxin-filter-rule-manager.admin.scope_filters.normal_post`](https://weblate.rob006.net/translate/flarum2/huoxin-filter-rule-manager/et/?q=context%3A%3D%22huoxin-filter-rule-manager.admin.scope_filters.normal_post%22)
+
+> Normal posts
+
+```diff
++Tavalised postitused
+```
+
+#### [`huoxin-filter-rule-manager.admin.scope_filters.private_post`](https://weblate.rob006.net/translate/flarum2/huoxin-filter-rule-manager/et/?q=context%3A%3D%22huoxin-filter-rule-manager.admin.scope_filters.private_post%22)
+
+> Private posts
+
+```diff
++Privaatne postitus
+```
+
+#### [`huoxin-filter-rule-manager.admin.scope_filters.tag`](https://weblate.rob006.net/translate/flarum2/huoxin-filter-rule-manager/et/?q=context%3A%3D%22huoxin-filter-rule-manager.admin.scope_filters.tag%22)
+
+> Tagged
+
+```diff
++Sildiga
+```
+
+#### [`huoxin-filter-rule-manager.admin.scopes.global`](https://weblate.rob006.net/translate/flarum2/huoxin-filter-rule-manager/et/?q=context%3A%3D%22huoxin-filter-rule-manager.admin.scopes.global%22)
+
+> All posts
+
+```diff
++Kõik postitused
+```
+
+#### [`huoxin-filter-rule-manager.admin.scopes.normal_post`](https://weblate.rob006.net/translate/flarum2/huoxin-filter-rule-manager/et/?q=context%3A%3D%22huoxin-filter-rule-manager.admin.scopes.normal_post%22)
+
+> Normal Discussions
+
+```diff
++Tavalised vestlused
+```
+
+#### [`huoxin-filter-rule-manager.admin.scopes.private_post`](https://weblate.rob006.net/translate/flarum2/huoxin-filter-rule-manager/et/?q=context%3A%3D%22huoxin-filter-rule-manager.admin.scopes.private_post%22)
+
+> Private Discussions
+
+```diff
++Privaatsed vestlused
+```
+
+#### [`huoxin-filter-rule-manager.admin.scopes.tag`](https://weblate.rob006.net/translate/flarum2/huoxin-filter-rule-manager/et/?q=context%3A%3D%22huoxin-filter-rule-manager.admin.scopes.tag%22)
+
+> Specific tags
+
+```diff
++Konkreetsed sildid
+```
+
+#### [`huoxin-filter-rule-manager.admin.section_general`](https://weblate.rob006.net/translate/flarum2/huoxin-filter-rule-manager/et/?q=context%3A%3D%22huoxin-filter-rule-manager.admin.section_general%22)
+
+> General
+
+```diff
++Üldine
+```
+
+#### [`huoxin-filter-rule-manager.admin.section_moderation`](https://weblate.rob006.net/translate/flarum2/huoxin-filter-rule-manager/et/?q=context%3A%3D%22huoxin-filter-rule-manager.admin.section_moderation%22)
+
+> Moderation Actions
+
+```diff
++Modereerimise toimingud
+```
+
+#### [`huoxin-filter-rule-manager.admin.section_rules`](https://weblate.rob006.net/translate/flarum2/huoxin-filter-rule-manager/et/?q=context%3A%3D%22huoxin-filter-rule-manager.admin.section_rules%22)
+
+> Rules
+
+```diff
++Reeglid
+```
+
+#### [`huoxin-filter-rule-manager.admin.section_scope`](https://weblate.rob006.net/translate/flarum2/huoxin-filter-rule-manager/et/?q=context%3A%3D%22huoxin-filter-rule-manager.admin.section_scope%22)
+
+> Scope
+
+```diff
++Ulatus
+```
+
+#### [`huoxin-filter-rule-manager.admin.settings.global_require_approval`](https://weblate.rob006.net/translate/flarum2/huoxin-filter-rule-manager/et/?q=context%3A%3D%22huoxin-filter-rule-manager.admin.settings.global_require_approval%22)
+
+> Require Approval
+
+```diff
++Nõua heakskiitu
+```
+
+#### [`huoxin-filter-rule-manager.admin.settings_header`](https://weblate.rob006.net/translate/flarum2/huoxin-filter-rule-manager/et/?q=context%3A%3D%22huoxin-filter-rule-manager.admin.settings_header%22)
+
+> Global Settings
+
+```diff
++Üldised seaded
 ```
 
 #### [`huoxin-filter-rule-manager.admin.tabs.registry`](https://weblate.rob006.net/translate/flarum2/huoxin-filter-rule-manager/et/?q=context%3A%3D%22huoxin-filter-rule-manager.admin.tabs.registry%22)
@@ -5287,12 +6055,84 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 +Register
 ```
 
+#### [`huoxin-filter-rule-manager.admin.tabs.rulesets`](https://weblate.rob006.net/translate/flarum2/huoxin-filter-rule-manager/et/?q=context%3A%3D%22huoxin-filter-rule-manager.admin.tabs.rulesets%22)
+
+> Rulesets
+
+```diff
++Reeglitekomplekt
+```
+
 #### [`huoxin-filter-rule-manager.admin.tabs.settings`](https://weblate.rob006.net/translate/flarum2/huoxin-filter-rule-manager/et/?q=context%3A%3D%22huoxin-filter-rule-manager.admin.tabs.settings%22)
 
 > Settings
 
 ```diff
 +Seaded
+```
+
+#### [`huoxin-filter-rule-manager.admin.unsaved_changes_title`](https://weblate.rob006.net/translate/flarum2/huoxin-filter-rule-manager/et/?q=context%3A%3D%22huoxin-filter-rule-manager.admin.unsaved_changes_title%22)
+
+> Unsaved Changes
+
+```diff
++Salvestamata muudatused
+```
+
+#### [`huoxin-filter-rule-manager.admin.upload_json`](https://weblate.rob006.net/translate/flarum2/huoxin-filter-rule-manager/et/?q=context%3A%3D%22huoxin-filter-rule-manager.admin.upload_json%22)
+
+> Upload .json file
+
+```diff
++Laadi üles .json fail
+```
+
+#### [`huoxin-filter-rule-manager.forum.modal_ok`](https://weblate.rob006.net/translate/flarum2/huoxin-filter-rule-manager/et/?q=context%3A%3D%22huoxin-filter-rule-manager.forum.modal_ok%22)
+
+> OK
+
+```diff
++OK
+```
+
+#### [`huoxin-filter-rule-manager.forum.modal_title_block`](https://weblate.rob006.net/translate/flarum2/huoxin-filter-rule-manager/et/?q=context%3A%3D%22huoxin-filter-rule-manager.forum.modal_title_block%22)
+
+> Post blocked
+
+```diff
++Postitus on blokeeritud
+```
+
+#### [`huoxin-filter-rule-manager.forum.modal_title_info`](https://weblate.rob006.net/translate/flarum2/huoxin-filter-rule-manager/et/?q=context%3A%3D%22huoxin-filter-rule-manager.forum.modal_title_info%22)
+
+> Heads up
+
+```diff
++Infoks
+```
+
+#### [`huoxin-filter-rule-manager.forum.modal_title_warning`](https://weblate.rob006.net/translate/flarum2/huoxin-filter-rule-manager/et/?q=context%3A%3D%22huoxin-filter-rule-manager.forum.modal_title_warning%22)
+
+> Warning
+
+```diff
++Hoiatus
+```
+
+#### [`huoxin-filter-rule-manager.forum.warning_modal_cancel`](https://weblate.rob006.net/translate/flarum2/huoxin-filter-rule-manager/et/?q=context%3A%3D%22huoxin-filter-rule-manager.forum.warning_modal_cancel%22)
+
+> Go back &amp; edit
+
+```diff
++Mine tagasi ja muuda
+```
+
+#### [`huoxin-filter-rule-manager.forum.warning_modal_continue`](https://weblate.rob006.net/translate/flarum2/huoxin-filter-rule-manager/et/?q=context%3A%3D%22huoxin-filter-rule-manager.forum.warning_modal_continue%22)
+
+> Continue anyway
+
+```diff
++Jätka sellegipoolest
 ```
 
 
@@ -8349,12 +9189,420 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 
 ### `prm-trade-feedback` (missing)
 
+#### [`prm-trade-feedback.admin.permissions.give_label`](https://weblate.rob006.net/translate/flarum2/prm-trade-feedback/et/?q=context%3A%3D%22prm-trade-feedback.admin.permissions.give_label%22)
+
+> Leave trade feedback
+
+```diff
++Kauplemise tagasiside jätmine
+```
+
+#### [`prm-trade-feedback.admin.permissions.moderate_label`](https://weblate.rob006.net/translate/flarum2/prm-trade-feedback/et/?q=context%3A%3D%22prm-trade-feedback.admin.permissions.moderate_label%22)
+
+> Moderate trade feedback
+
+```diff
++Kauplemise tagasiside modereerimine
+```
+
+#### [`prm-trade-feedback.admin.settings.notice_help`](https://weblate.rob006.net/translate/flarum2/prm-trade-feedback/et/?q=context%3A%3D%22prm-trade-feedback.admin.settings.notice_help%22)
+
+> Shown under the leave-feedback form.
+
+```diff
++Näita tagasiside jätmise vormi all.
+```
+
+#### [`prm-trade-feedback.admin.settings.notice_label`](https://weblate.rob006.net/translate/flarum2/prm-trade-feedback/et/?q=context%3A%3D%22prm-trade-feedback.admin.settings.notice_label%22)
+
+> Form notice
+
+```diff
++Vormi märkus
+```
+
+#### [`prm-trade-feedback.forum.actions.confirm_delete`](https://weblate.rob006.net/translate/flarum2/prm-trade-feedback/et/?q=context%3A%3D%22prm-trade-feedback.forum.actions.confirm_delete%22)
+
+> Delete this trade feedback?
+
+```diff
++Kas kustutada see kauplemise tagasiside?
+```
+
+#### [`prm-trade-feedback.forum.actions.delete`](https://weblate.rob006.net/translate/flarum2/prm-trade-feedback/et/?q=context%3A%3D%22prm-trade-feedback.forum.actions.delete%22)
+
+> Delete
+
+```diff
++Kustuta
+```
+
+#### [`prm-trade-feedback.forum.actions.edit`](https://weblate.rob006.net/translate/flarum2/prm-trade-feedback/et/?q=context%3A%3D%22prm-trade-feedback.forum.actions.edit%22)
+
+> Edit
+
+```diff
++Muuda
+```
+
+#### [`prm-trade-feedback.forum.filters.all`](https://weblate.rob006.net/translate/flarum2/prm-trade-feedback/et/?q=context%3A%3D%22prm-trade-feedback.forum.filters.all%22)
+
+> All
+
+```diff
++Kõik
+```
+
+#### [`prm-trade-feedback.forum.filters.given`](https://weblate.rob006.net/translate/flarum2/prm-trade-feedback/et/?q=context%3A%3D%22prm-trade-feedback.forum.filters.given%22)
+
+> Given
+
+```diff
++Antud
+```
+
+#### [`prm-trade-feedback.forum.filters.negative`](https://weblate.rob006.net/translate/flarum2/prm-trade-feedback/et/?q=context%3A%3D%22prm-trade-feedback.forum.filters.negative%22)
+
+> Negative
+
+```diff
++Negatiivne
+```
+
+#### [`prm-trade-feedback.forum.filters.neutral`](https://weblate.rob006.net/translate/flarum2/prm-trade-feedback/et/?q=context%3A%3D%22prm-trade-feedback.forum.filters.neutral%22)
+
+> Neutral
+
+```diff
++Neutraalne
+```
+
+#### [`prm-trade-feedback.forum.filters.positive`](https://weblate.rob006.net/translate/flarum2/prm-trade-feedback/et/?q=context%3A%3D%22prm-trade-feedback.forum.filters.positive%22)
+
+> Positive
+
+```diff
++Positiivne
+```
+
+#### [`prm-trade-feedback.forum.filters.received`](https://weblate.rob006.net/translate/flarum2/prm-trade-feedback/et/?q=context%3A%3D%22prm-trade-feedback.forum.filters.received%22)
+
+> Received
+
+```diff
++Saadud
+```
+
+#### [`prm-trade-feedback.forum.form.cancel`](https://weblate.rob006.net/translate/flarum2/prm-trade-feedback/et/?q=context%3A%3D%22prm-trade-feedback.forum.form.cancel%22)
+
+> Cancel
+
+```diff
++Loobu
+```
+
+#### [`prm-trade-feedback.forum.form.comment`](https://weblate.rob006.net/translate/flarum2/prm-trade-feedback/et/?q=context%3A%3D%22prm-trade-feedback.forum.form.comment%22)
+
+> Comment
+
+```diff
++Kommentaar
+```
+
+#### [`prm-trade-feedback.forum.form.rating`](https://weblate.rob006.net/translate/flarum2/prm-trade-feedback/et/?q=context%3A%3D%22prm-trade-feedback.forum.form.rating%22)
+
+> Overall experience
+
+```diff
++Üleüldine kogemus
+```
+
+#### [`prm-trade-feedback.forum.form.rating_negative`](https://weblate.rob006.net/translate/flarum2/prm-trade-feedback/et/?q=context%3A%3D%22prm-trade-feedback.forum.form.rating_negative%22)
+
+> Negative (-1)
+
+```diff
++Negatiivne (-1)
+```
+
+#### [`prm-trade-feedback.forum.form.rating_neutral`](https://weblate.rob006.net/translate/flarum2/prm-trade-feedback/et/?q=context%3A%3D%22prm-trade-feedback.forum.form.rating_neutral%22)
+
+> Neutral (0)
+
+```diff
++Neutraalne (0)
+```
+
+#### [`prm-trade-feedback.forum.form.rating_positive`](https://weblate.rob006.net/translate/flarum2/prm-trade-feedback/et/?q=context%3A%3D%22prm-trade-feedback.forum.form.rating_positive%22)
+
+> Positive (+1)
+
+```diff
++Positiivne (+1)
+```
+
+#### [`prm-trade-feedback.forum.form.role`](https://weblate.rob006.net/translate/flarum2/prm-trade-feedback/et/?q=context%3A%3D%22prm-trade-feedback.forum.form.role%22)
+
+> You are
+
+```diff
++Oled
+```
+
+#### [`prm-trade-feedback.forum.form.role_buyer`](https://weblate.rob006.net/translate/flarum2/prm-trade-feedback/et/?q=context%3A%3D%22prm-trade-feedback.forum.form.role_buyer%22)
+
+> Buyer
+
+```diff
++Ostja
+```
+
+#### [`prm-trade-feedback.forum.form.role_placeholder`](https://weblate.rob006.net/translate/flarum2/prm-trade-feedback/et/?q=context%3A%3D%22prm-trade-feedback.forum.form.role_placeholder%22)
+
+> (Select)
+
+```diff
++(Vali)
+```
+
+#### [`prm-trade-feedback.forum.form.role_seller`](https://weblate.rob006.net/translate/flarum2/prm-trade-feedback/et/?q=context%3A%3D%22prm-trade-feedback.forum.form.role_seller%22)
+
+> Seller
+
+```diff
++Müüja
+```
+
+#### [`prm-trade-feedback.forum.form.role_trade`](https://weblate.rob006.net/translate/flarum2/prm-trade-feedback/et/?q=context%3A%3D%22prm-trade-feedback.forum.form.role_trade%22)
+
+> Trade
+
+```diff
++Vahetus
+```
+
+#### [`prm-trade-feedback.forum.form.short_comment`](https://weblate.rob006.net/translate/flarum2/prm-trade-feedback/et/?q=context%3A%3D%22prm-trade-feedback.forum.form.short_comment%22)
+
+> Short comment
+
+```diff
++Lühike kommentaar
+```
+
+#### [`prm-trade-feedback.forum.form.short_help`](https://weblate.rob006.net/translate/flarum2/prm-trade-feedback/et/?q=context%3A%3D%22prm-trade-feedback.forum.form.short_help%22)
+
+> Note: 80 characters max. Do not use HTML.
+
+```diff
++Märkus: maks. 80 märki. Ära kasuta HTML-i.
+```
+
+#### [`prm-trade-feedback.forum.form.submit`](https://weblate.rob006.net/translate/flarum2/prm-trade-feedback/et/?q=context%3A%3D%22prm-trade-feedback.forum.form.submit%22)
+
+> Submit
+
+```diff
++Saada
+```
+
+#### [`prm-trade-feedback.forum.form.thread_help`](https://weblate.rob006.net/translate/flarum2/prm-trade-feedback/et/?q=context%3A%3D%22prm-trade-feedback.forum.form.thread_help%22)
+
+> Example: http://localhost:8088/d/1
+
+```diff
++Näiteks: http://localhost:8088/d/1
+```
+
+#### [`prm-trade-feedback.forum.form.thread_url`](https://weblate.rob006.net/translate/flarum2/prm-trade-feedback/et/?q=context%3A%3D%22prm-trade-feedback.forum.form.thread_url%22)
+
+> Thread URL
+
+```diff
++Vestluse URL
+```
+
 #### [`prm-trade-feedback.forum.leave_button`](https://weblate.rob006.net/translate/flarum2/prm-trade-feedback/et/?q=context%3A%3D%22prm-trade-feedback.forum.leave_button%22)
 
 > Leave feedback
 
 ```diff
 +Jäta tagasiside
+```
+
+#### [`prm-trade-feedback.forum.leave_title`](https://weblate.rob006.net/translate/flarum2/prm-trade-feedback/et/?q=context%3A%3D%22prm-trade-feedback.forum.leave_title%22)
+
+> Leave feedback for {username}
+
+```diff
++Jäta tagasiside kasutajale {username}
+```
+
+#### [`prm-trade-feedback.forum.nav`](https://weblate.rob006.net/translate/flarum2/prm-trade-feedback/et/?q=context%3A%3D%22prm-trade-feedback.forum.nav%22)
+
+> Trade
+
+```diff
++Kauplemine
+```
+
+#### [`prm-trade-feedback.forum.notifications.notify_received_label`](https://weblate.rob006.net/translate/flarum2/prm-trade-feedback/et/?q=context%3A%3D%22prm-trade-feedback.forum.notifications.notify_received_label%22)
+
+> Someone leaves me trade feedback
+
+```diff
++Keegi jätab mulle kauplemise tagasiside
+```
+
+#### [`prm-trade-feedback.forum.notifications.received`](https://weblate.rob006.net/translate/flarum2/prm-trade-feedback/et/?q=context%3A%3D%22prm-trade-feedback.forum.notifications.received%22)
+
+> {username} left you trade feedback
+
+```diff
++{username} jättis sulle kauplemise tagasiside
+```
+
+#### [`prm-trade-feedback.forum.stats.given_negative`](https://weblate.rob006.net/translate/flarum2/prm-trade-feedback/et/?q=context%3A%3D%22prm-trade-feedback.forum.stats.given_negative%22)
+
+> Negative feedback given
+
+```diff
++Anti negatiivne tagasiside
+```
+
+#### [`prm-trade-feedback.forum.stats.given_neutral`](https://weblate.rob006.net/translate/flarum2/prm-trade-feedback/et/?q=context%3A%3D%22prm-trade-feedback.forum.stats.given_neutral%22)
+
+> Neutral feedback given
+
+```diff
++Anti neutraalne tagasiside
+```
+
+#### [`prm-trade-feedback.forum.stats.given_positive`](https://weblate.rob006.net/translate/flarum2/prm-trade-feedback/et/?q=context%3A%3D%22prm-trade-feedback.forum.stats.given_positive%22)
+
+> Positive feedback given
+
+```diff
++Anti positiivne tagasiside
+```
+
+#### [`prm-trade-feedback.forum.stats.last_1y`](https://weblate.rob006.net/translate/flarum2/prm-trade-feedback/et/?q=context%3A%3D%22prm-trade-feedback.forum.stats.last_1y%22)
+
+> Last 1 year
+
+```diff
++Viimane aasta
+```
+
+#### [`prm-trade-feedback.forum.stats.last_30d`](https://weblate.rob006.net/translate/flarum2/prm-trade-feedback/et/?q=context%3A%3D%22prm-trade-feedback.forum.stats.last_30d%22)
+
+> Last 30 days
+
+```diff
++Viimased 30 päeva
+```
+
+#### [`prm-trade-feedback.forum.stats.last_6m`](https://weblate.rob006.net/translate/flarum2/prm-trade-feedback/et/?q=context%3A%3D%22prm-trade-feedback.forum.stats.last_6m%22)
+
+> Last 6 months
+
+```diff
++Viimased 6 kuud
+```
+
+#### [`prm-trade-feedback.forum.stats.negative`](https://weblate.rob006.net/translate/flarum2/prm-trade-feedback/et/?q=context%3A%3D%22prm-trade-feedback.forum.stats.negative%22)
+
+> Negative
+
+```diff
++Negatiivne
+```
+
+#### [`prm-trade-feedback.forum.stats.neutral`](https://weblate.rob006.net/translate/flarum2/prm-trade-feedback/et/?q=context%3A%3D%22prm-trade-feedback.forum.stats.neutral%22)
+
+> Neutral
+
+```diff
++Neutraalne
+```
+
+#### [`prm-trade-feedback.forum.stats.percent`](https://weblate.rob006.net/translate/flarum2/prm-trade-feedback/et/?q=context%3A%3D%22prm-trade-feedback.forum.stats.percent%22)
+
+> Trade percentage
+
+```diff
++Kauplemise protsent
+```
+
+#### [`prm-trade-feedback.forum.stats.positive`](https://weblate.rob006.net/translate/flarum2/prm-trade-feedback/et/?q=context%3A%3D%22prm-trade-feedback.forum.stats.positive%22)
+
+> Positive
+
+```diff
++Positiivne
+```
+
+#### [`prm-trade-feedback.forum.stats.total_positive`](https://weblate.rob006.net/translate/flarum2/prm-trade-feedback/et/?q=context%3A%3D%22prm-trade-feedback.forum.stats.total_positive%22)
+
+> Total positive feedback
+
+```diff
++Positiivne tagasiside kokku
+```
+
+#### [`prm-trade-feedback.forum.stats.trade`](https://weblate.rob006.net/translate/flarum2/prm-trade-feedback/et/?q=context%3A%3D%22prm-trade-feedback.forum.stats.trade%22)
+
+> Trade
+
+```diff
++Kauplemine
+```
+
+#### [`prm-trade-feedback.forum.table.date`](https://weblate.rob006.net/translate/flarum2/prm-trade-feedback/et/?q=context%3A%3D%22prm-trade-feedback.forum.table.date%22)
+
+> Date
+
+```diff
++Kuupäev
+```
+
+#### [`prm-trade-feedback.forum.table.empty`](https://weblate.rob006.net/translate/flarum2/prm-trade-feedback/et/?q=context%3A%3D%22prm-trade-feedback.forum.table.empty%22)
+
+> No trade feedback yet.
+
+```diff
++Kauplemise tagasisidet pole veel.
+```
+
+#### [`prm-trade-feedback.forum.table.options`](https://weblate.rob006.net/translate/flarum2/prm-trade-feedback/et/?q=context%3A%3D%22prm-trade-feedback.forum.table.options%22)
+
+> Options
+
+```diff
++Valikud
+```
+
+#### [`prm-trade-feedback.forum.table.receiver`](https://weblate.rob006.net/translate/flarum2/prm-trade-feedback/et/?q=context%3A%3D%22prm-trade-feedback.forum.table.receiver%22)
+
+> Receiver
+
+```diff
++Saaja
+```
+
+#### [`prm-trade-feedback.forum.table.sender`](https://weblate.rob006.net/translate/flarum2/prm-trade-feedback/et/?q=context%3A%3D%22prm-trade-feedback.forum.table.sender%22)
+
+> Sender
+
+```diff
++Saatja
+```
+
+#### [`prm-trade-feedback.forum.user_controls`](https://weblate.rob006.net/translate/flarum2/prm-trade-feedback/et/?q=context%3A%3D%22prm-trade-feedback.forum.user_controls%22)
+
+> Leave feedback
+
+```diff
++Jäta tagasisidet
 ```
 
 
