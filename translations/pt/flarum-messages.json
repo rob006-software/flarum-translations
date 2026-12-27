@@ -151,61 +151,61 @@
                     "groups_removed_text": "{username} removeu {groups}",
                     "time_lapsed_text": ""
                 },
-                "title": ""
+                "title": "Mensagens"
             },
             "read_by_modal": {
-                "title": ""
+                "title": "Lido por"
             },
             "report_message": {
-                "confirmation_message": "",
+                "confirmation_message": "Obrigado por denunciar esta mensagem. Os nossos moderadores irão analisar a situação.",
                 "dismiss_button": "",
-                "include_context_help": "",
-                "include_context_label": "",
-                "message_only_help": "",
-                "reason_inappropriate_text": "",
-                "reason_inappropriate_text_no_guidelines": "",
-                "reason_other_placeholder": "",
-                "reason_spam_text": "",
-                "submit_button": "",
-                "title": ""
+                "include_context_help": "Os moderadores também verão até {count} mensagens antes e depois desta, mas nunca o resto da conversa.",
+                "include_context_label": "Partilhe as mensagens relacionadas com o assunto",
+                "message_only_help": "Os moderadores verão apenas esta mensagem. Não conseguem abrir a conversa.",
+                "reason_inappropriate_text": "Esta mensagem é ofensiva, abusiva ou viola as nossas <a>diretrizes da comunidade</a>.",
+                "reason_inappropriate_text_no_guidelines": "Esta mensagem é ofensiva ou abusiva.",
+                "reason_other_placeholder": "Por favor, diga aos nossos moderadores o que está errado",
+                "reason_spam_text": "Esta mensagem é uma publicidade.",
+                "submit_button": "Denunciar mensagem",
+                "title": "Denunciar mensagem"
             },
             "rename_dialog_modal": {
-                "help_text": "",
-                "name_label": "",
-                "submit_button": "",
-                "title": ""
+                "help_text": "Todos na conversa veem este nome. Deixe em branco para, em vez disso, mostrar quem participa.",
+                "name_label": "Nome",
+                "submit_button": "Guardar",
+                "title": "Mudar o nome da conversa"
             },
             "recipient_selection_modal": {
-                "groups_heading": "",
-                "groups_help": "",
-                "cannot_reply_text": "",
-                "refuses_new_messages_text": "",
-                "title": ""
+                "groups_heading": "Grupos",
+                "groups_help": "Os membros atuais e futuros destes grupos podem ler toda a conversa. Até 10 grupos.",
+                "cannot_reply_text": "Não é possível responder a mensagens",
+                "refuses_new_messages_text": "Não aceita novas mensagens",
+                "title": "Selecione os destinatários desta mensagem"
             },
             "search_source": {
-                "conversation_with": "",
-                "heading": ""
+                "conversation_with": "Conversa com {username}",
+                "heading": "Mensagens"
             },
             "settings": {
-                "notify_message_liked_label": "",
-                "notify_message_received_label": "",
-                "privacy_disclose_read_receipts_label": "",
-                "privacy_refuse_new_messages_help": "",
-                "privacy_refuse_new_messages_label": ""
+                "notify_message_liked_label": "Alguém gosta de uma das minhas mensagens",
+                "notify_message_received_label": "Alguém me enviou uma mensagem",
+                "privacy_disclose_read_receipts_label": "Mostrar aos outros quando eu li as suas mensagens (e ver quando eles leram as minhas)",
+                "privacy_refuse_new_messages_help": "A equipa do fórum ainda lhe pode enviar mensagens, e as conversas em que já participa continuam.",
+                "privacy_refuse_new_messages_label": "Não permitir que outros iniciem conversas privadas comigo"
             },
             "user_controls": {
-                "send_message_button": "",
-                "cannot_reply_text": "",
-                "refuses_new_messages_text": ""
+                "send_message_button": "Enviar uma mensagem",
+                "cannot_reply_text": "Este utilizador não pode responder",
+                "refuses_new_messages_text": "Este utilizador não aceita novas mensagens"
             },
             "notifications": {
-                "message_liked_text": "",
-                "message_received_text": ""
+                "message_liked_text": "{username} gostou da sua mensagem",
+                "message_received_text": "Notificação de mensagem recebida de {user}"
             }
         },
         "email": {
             "message_received": {
-                "subject": "",
+                "subject": "{user_display_name} enviou-lhe uma mensagem",
                 "group_subject": "",
                 "plain": {
                     "body": ""
