@@ -1236,7 +1236,7 @@ return [
 		'tag' => 'https://raw.githubusercontent.com/justoverclockl/flarum-ext-welcomebox/3.0.0/locale/en.yml',
 	],
 	'kbexit-auto-lock' => [
-		'tag' => 'https://linkrobins.com/KBExit/flarum-auto-lock/raw/v2.0.1/locale/en.yml',
+		'tag' => 'https://linkrobins.com/KBExit/flarum-auto-lock/raw/v2.0.2/locale/en.yml',
 	],
 	'kbexit-auto-verify' => [
 		'tag' => 'https://linkrobins.com/KBExit/flarum-auto-verify/raw/v2.0.1/locale/en.yml',
