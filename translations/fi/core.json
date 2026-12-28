@@ -37,7 +37,8 @@
                     },
                     "safe_mode_extensions": "Vikasietotilassa ladattavat laajennukset",
                     "safe_mode_extensions_override_help": "Tämä asetus on ohitettu <code>config.php</code>-tiedoston <code>safe_mode_extensions</code>-avaimella. (<b>{extensions}</b>)",
-                    "section_label": "Huolto"
+                    "section_label": "Huolto",
+                    "update_help": ""
                 },
                 "fontawesome": {
                     "section_label": "FontAwesome ikonit",
@@ -74,8 +75,6 @@
                     "pause_queue_label": "",
                     "pause_help": "",
                     "section_label": "Jono",
-                    "sync_info": "Foorumisi käyttää synkronista jonoajuria. Tehtävät käsitellään välittömästi pääprosessin säikeessä.",
-                    "sync_help": "Paremman suorituskyvyn ja käyttäjäkokemuksen saavuttamiseksi harkitse tietokantajonoajurin käyttöä. Lue lisää dokumentaatiosta.",
                     "custom_driver": "Foorumisi käyttää {driver}-jonoajuria, jonka tarjoaa laajennus.",
                     "retries_label": "Jonon työn uudelleenyritykset",
                     "retries_help": "Kuinka monta kertaa jonon työ yrittää uudelleen ennen kuin se merkataan epäonnistunseeksi. Oletus on 1.",
@@ -86,7 +85,9 @@
                     "rest_label": "Lepo aika (sekuntia)",
                     "rest_help": "Aika mikä odotetaan ennen työn aloitusta. Oletus on 0 sekuntia.",
                     "backoff_label": "Uudelleenyrityksen viive (sekuntia)",
-                    "backoff_help": "Aika ennen epäonnistuneen tehtävän uudelleenyritystä. Oletus on 0 sekuntia."
+                    "backoff_help": "Aika ennen epäonnistuneen tehtävän uudelleenyritystä. Oletus on 0 sekuntia.",
+                    "sync_info": "Foorumisi käyttää synkronista jonoajuria. Tehtävät käsitellään välittömästi pääprosessin säikeessä.",
+                    "sync_help": "Paremman suorituskyvyn ja käyttäjäkokemuksen saavuttamiseksi harkitse tietokantajonoajurin käyttöä. Lue lisää dokumentaatiosta."
                 },
                 "search": {
                     "section_label": "Haun ajurit",
@@ -138,6 +139,7 @@
                 "title": "Lisäasetukset"
             },
             "appearance": {
+                "allow_user_color_scheme_help": "",
                 "allow_user_color_scheme_label": "Salli käyttäjien määrittää oma väriteema",
                 "colored_header_label": "Värillinen yläosa",
                 "colors_heading": "Värit",
@@ -156,6 +158,8 @@
                 "edit_footer_button": "=> core.ref.custom_footer_title",
                 "edit_header_button": "=> core.ref.custom_header_title",
                 "email_logo_heading": "",
+                "email_logo_height_help": "",
+                "email_logo_height_label": "",
                 "email_logo_text": "",
                 "enter_hex_message": "Syötä värikoodi heksadesimaali muodossa.",
                 "app_icon_background_help": "",
@@ -175,9 +179,22 @@
                 "logo_text": "Siirrä kuva, jota käytetään foorumin logona tekstin sijaan.",
                 "logo_dark_mode_heading": "Tumman teeman logo",
                 "logo_dark_mode_text": "Siirrä toissijainen logo, jota käytetään, kun tumma teema on käytössä.",
+                "offered_color_schemes": {
+                    "default_text": "",
+                    "help": "",
+                    "label": "",
+                    "needed_by_default_text": "",
+                    "needs_light_and_dark_text": "",
+                    "offer_label": "",
+                    "offer_scheme_label": ""
+                },
                 "open_as_app_help": "",
                 "open_as_app_label": "",
                 "sections": {
+                    "color_schemes": {
+                        "description": "",
+                        "label": ""
+                    },
                     "custom_code": {
                         "description": "",
                         "label": ""
@@ -249,8 +266,6 @@
                     }
                 },
                 "show_language_selector_label": "Näytä kielivalikko",
-                "show_post_source_label": "",
-                "show_post_source_text": "",
                 "slug_driver_options": {
                     "discussions": {
                         "default": "ID slugin kanssa",
@@ -297,6 +312,22 @@
                 "show": "Näytä ilmoitukset",
                 "title": "Ilmoitukset",
                 "view_all": "Näytä kaikki osoitteessa discuss.flarum.org"
+            },
+            "queue_health": {
+                "backlog": {
+                    "detail": "",
+                    "label": ""
+                },
+                "not_processing": {
+                    "detail": "",
+                    "detail_never_run": "",
+                    "label": ""
+                },
+                "sync": {
+                    "detail": "",
+                    "detail_no_scheduler": "",
+                    "label": ""
+                }
             },
             "queue_widget": {
                 "title": "",
@@ -405,7 +436,9 @@
             "edit_group": {
                 "color_label": "=> core.ref.color",
                 "delete_button": "Poista ryhmä",
+                "delete_confirm_button": "",
                 "delete_confirmation": "Haluatko varmasti poistaa tämän ryhmän? Ryhmän jäseniä EI poisteta.",
+                "delete_confirmation_title": "",
                 "hide_label": "Piilota foorumilla",
                 "icon_label": "=> core.ref.icon",
                 "icon_image_label": "",
@@ -505,6 +538,7 @@
                 "abandoned_with_replacement": "Tämä laajennus on korvattu paketilla {replacement}. Harkitse siirtymistä korvaavaan pakettiin.",
                 "configure_scopes": "Määritä laajuudet (scopes)",
                 "confirm_purge": "Puhdistus poistaa kaikki tietokantamerkinnät ja liittyvät tiedostot tähän lisäosaan liittyen. Se ei poista lisäosan asennusta; se pitää tehdä Composerin kautta. Haluatko varmasti jatkaa?",
+                "confirm_purge_title": "",
                 "database_driver_mismatch": "Tämä lisäosa ei tue määritettyä tietokanta-ajuriasi.",
                 "deprecated": "Käytöstä poistettu",
                 "disabled": "Poistettu käytöstä",
@@ -622,7 +656,8 @@
                 "view_forum_label": "Nähdä foorumin (keskustelut ja jäsenet)",
                 "view_hidden_groups_label": "Nähdä piilotetut ryhmämerkit",
                 "view_last_seen_at_label": "Näytä aina milloin viimeksi käyttäjä ollut paikalla",
-                "view_post_ips_label": "Näytä viestin IP osoite"
+                "view_post_ips_label": "Näytä viestin IP osoite",
+                "view_post_source_label": ""
             },
             "permissions_controls": {
                 "allow_indefinitely_button": "Ikuisesti",
@@ -710,7 +745,8 @@
             "change_password": {
                 "send_button": "Lähetä salasanan nollauksen sähköposti",
                 "text": "Klikkaa alla olevaa painiketta ja tarkasta sähköpostisi vaihtaaksesi salasanasi.",
-                "title": "=> core.ref.change_password"
+                "title": "=> core.ref.change_password",
+                "too_many_requests_message": ""
             },
             "composer": {
                 "close_tooltip": "Sulje",
@@ -748,6 +784,7 @@
                 "cannot_reply_text": "Sinulla ei ole oikeuksia vastata tähän keskusteluun.",
                 "delete_button": "=> core.ref.delete",
                 "delete_confirmation": "Oletko varma, että haluat poistaa tämän keskustelun?",
+                "delete_confirmation_title": "",
                 "delete_forever_button": "=> core.ref.delete_forever",
                 "log_in_to_reply_button": "Kirjaudu vastataksesi",
                 "rename_button": "=> core.ref.rename",
@@ -771,7 +808,8 @@
                 "not_found_message": "Tällä sähköpostiosoitteella ei löytynyt käyttäjää.",
                 "submit_button": "Palauta salasana",
                 "text": "Syötä sähköpostiosoitteesi niin me lähetämme teille linkin salasanan nollaukseen.",
-                "title": "Salasana unohtui"
+                "title": "Salasana unohtui",
+                "too_many_requests_message": ""
             },
             "header": {
                 "admin_button": "Hallinta",
@@ -825,6 +863,7 @@
             "notifications": {
                 "delete_all_button": "",
                 "delete_all_confirm": "Haluatko varmasti poistaa kaikki ilmoitukset? Tätä toimintoa ei voi peruuttaa",
+                "delete_all_confirm_title": "",
                 "delete_all_tooltip": "Poista kaikki ilmoitukset",
                 "discussion_renamed_text": "{username} vaihtoi otsikon",
                 "empty_text": "Ei ilmoituksia",
@@ -846,6 +885,7 @@
             "post_controls": {
                 "delete_button": "=> core.ref.delete",
                 "delete_confirmation": "Haluatko varmasti poistaa tämän pysyvästi? Tätä ei voi perua.",
+                "delete_confirmation_title": "",
                 "delete_forever_button": "=> core.ref.delete_forever",
                 "edit_button": "=> core.ref.edit",
                 "hide_confirmation": "Haluatko varmasti poistaa tämän viestin?",
@@ -906,13 +946,16 @@
                 },
                 "revoke_access_token": "Evää",
                 "revoke_access_token_confirmation": "=> core.ref.generic_confirmation_message",
+                "revoke_access_token_confirmation_title": "",
                 "sessions_heading": "Aktiiviset istunnot",
                 "session_terminated": "{count, plural, one {Istunto lopetettu} other {# istuntoa lopetettu}}.",
                 "session_termination_failed": "Virhe tapahtui istuntoa lopettaessa.",
                 "show_access_token": "Näytä tunniste",
                 "terminate_all_other_sessions": "Tuhoa kaikki muut istunnot",
                 "terminate_all_other_sessions_confirmation": "=> core.ref.generic_confirmation_message",
+                "terminate_all_other_sessions_confirmation_title": "",
                 "terminate_session": "Tuhoa",
+                "terminate_session_confirmation_title": "",
                 "title": "=> core.ref.security",
                 "token_revoked": "Tunniste evätty.",
                 "token_item_title": "{title} - {token}",
@@ -972,6 +1015,7 @@
                 "button": "Toiminnot",
                 "delete_button": "=> core.ref.delete",
                 "delete_confirmation": "Haluatko varmasti poistaa tämän käyttäjän? Käyttäjän viestejä EI poisteta.",
+                "delete_confirmation_title": "",
                 "delete_error_message": "Käyttäjän <i>{username} ({email})</i> poisto epäonnistui",
                 "delete_success_message": "Käyttäjä <i>{username} ({email})</i> poistettiin",
                 "edit_button": "=> core.ref.edit",
@@ -1179,6 +1223,7 @@
                 "gambit_plus_button_a11y_label": "Lisää positiivinen suodatin",
                 "gambit_minus_button_a11y_label": "Lisää negatiivinen suodatin",
                 "title": "Etsi",
+                "failed_text": "",
                 "no_results_text": "Näyttää siltä, että täällä ei ole hakutuloksia.",
                 "no_search_text": "Et ole etsinyt vielä mitään.",
                 "options_heading": "Hakuasetukset",
@@ -1440,6 +1485,7 @@
             "title_az": "",
             "title_za": "",
             "too_many_login_attempts_message": "",
+            "too_many_password_reset_requests_message": "",
             "top": "",
             "username": "Käyttäjätunnus",
             "username_or_email_placeholder": "Käyttäjätunnus tai sähköposti",

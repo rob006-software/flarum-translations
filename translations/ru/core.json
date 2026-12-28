@@ -37,7 +37,8 @@
                     },
                     "safe_mode_extensions": "Расширения, разрешённые к запуску в безопасном режиме",
                     "safe_mode_extensions_override_help": "Этот параметр переопределяется ключом <code>safe_mode_extensions</code> в файле <code>config.php</code>. (<b>{extensions}</b>)",
-                    "section_label": "Обслуживание"
+                    "section_label": "Обслуживание",
+                    "update_help": ""
                 },
                 "fontawesome": {
                     "section_label": "Иконки Font Awesome",
@@ -74,8 +75,6 @@
                     "pause_queue_label": "Приостановить очередь «{queue}»",
                     "pause_help": "Пока обработка приостановлена, воркеры не берут новые задачи из затронутых очередей — задачи накапливаются до возобновления обработки. На уже выполняющиеся задачи это не влияет.",
                     "section_label": "Очередь",
-                    "sync_info": "Форум использует синхронный драйвер очереди. Задачи выполняются сразу в основном процессе.",
-                    "sync_help": "Для повышения производительности и удобства пользователей рекомендуется использовать драйвер очереди с использованием базы данных. Подробнее в документации.",
                     "custom_driver": "Форум использует драйвер очереди {driver}, предоставленный расширением.",
                     "retries_label": "Повторные попытки задачи",
                     "retries_help": "Максимальное количество попыток выполнения задачи перед тем, как она будет помечена неудачной. По умолчанию — 1.",
@@ -86,7 +85,9 @@
                     "rest_label": "Время ожидания (в секундах)",
                     "rest_help": "Время ожидания между обработкой задач. По умолчанию — 0 секунд.",
                     "backoff_label": "Задержка перед повторной попыткой (в секундах)",
-                    "backoff_help": "Время ожидания перед повторной попыткой выполнения неудачной задачи. По умолчанию — 0 секунд."
+                    "backoff_help": "Время ожидания перед повторной попыткой выполнения неудачной задачи. По умолчанию — 0 секунд.",
+                    "sync_info": "Форум использует синхронный драйвер очереди. Задачи выполняются сразу в основном процессе.",
+                    "sync_help": "Для повышения производительности и удобства пользователей рекомендуется использовать драйвер очереди с использованием базы данных. Подробнее в документации."
                 },
                 "search": {
                     "section_label": "Драйверы поиска",
@@ -138,6 +139,7 @@
                 "title": "Расширенные"
             },
             "appearance": {
+                "allow_user_color_scheme_help": "",
                 "allow_user_color_scheme_label": "Разрешить пользователям выбирать цветовую схему",
                 "colored_header_label": "Цветная шапка",
                 "colors_heading": "Цвета",
@@ -156,6 +158,8 @@
                 "edit_footer_button": "=> core.ref.custom_footer_title",
                 "edit_header_button": "=> core.ref.custom_header_title",
                 "email_logo_heading": "Логотип электронной почты",
+                "email_logo_height_help": "",
+                "email_logo_height_label": "",
                 "email_logo_text": "Загрузите изображение, которое будет отображаться в верхней части писем. Оно сохраняется в формате, который может отображать любой почтовый клиент. Если вы не загрузите изображение, в письмах будет использоваться копия вашего логотипа. Если в ваших письмах вместо логотипа отображается название форума, загрузите логотип еще раз.",
                 "enter_hex_message": "Пожалуйста, введите код цвета в формате HEX.",
                 "app_icon_background_help": "",
@@ -175,9 +179,22 @@
                 "logo_text": "Загрузите изображение, которое будет отображаться вместо названия форума.",
                 "logo_dark_mode_heading": "Логотип для тёмной темы",
                 "logo_dark_mode_text": "Загрузите альтернативный логотип для тёмной темы.",
+                "offered_color_schemes": {
+                    "default_text": "",
+                    "help": "",
+                    "label": "",
+                    "needed_by_default_text": "",
+                    "needs_light_and_dark_text": "",
+                    "offer_label": "",
+                    "offer_scheme_label": ""
+                },
                 "open_as_app_help": "",
                 "open_as_app_label": "",
                 "sections": {
+                    "color_schemes": {
+                        "description": "",
+                        "label": ""
+                    },
                     "custom_code": {
                         "description": "",
                         "label": ""
@@ -249,8 +266,6 @@
                     }
                 },
                 "show_language_selector_label": "Показывать переключатель языка",
-                "show_post_source_label": "",
-                "show_post_source_text": "",
                 "slug_driver_options": {
                     "discussions": {
                         "default": "ID и slug",
@@ -297,6 +312,22 @@
                 "show": "Показать анонсы",
                 "title": "Анонсы",
                 "view_all": "Все анонсы на discuss.flarum.org"
+            },
+            "queue_health": {
+                "backlog": {
+                    "detail": "",
+                    "label": ""
+                },
+                "not_processing": {
+                    "detail": "",
+                    "detail_never_run": "",
+                    "label": ""
+                },
+                "sync": {
+                    "detail": "",
+                    "detail_no_scheduler": "",
+                    "label": ""
+                }
             },
             "queue_widget": {
                 "title": "Очередь",
@@ -405,7 +436,9 @@
             "edit_group": {
                 "color_label": "=> core.ref.color",
                 "delete_button": "Удалить группу",
+                "delete_confirm_button": "",
                 "delete_confirmation": "Вы уверены, что хотите удалить группу? Пользователи в этой группе НЕ будут удалены.",
+                "delete_confirmation_title": "",
                 "hide_label": "Скрытая группа",
                 "icon_label": "=> core.ref.icon",
                 "icon_image_label": "",
@@ -505,6 +538,7 @@
                 "abandoned_with_replacement": "Это расширение заменено на {replacement}. Рекомендуем перейти на новую версию.",
                 "configure_scopes": "Настройка областей",
                 "confirm_purge": "Это действие удалит записи в базе данных и ресурсы, связанные с расширением; расширение полностью не удаляется. Полное удаление расширения должно быть выполнено при помощи Composer. Вы уверены, что хотите продолжить?",
+                "confirm_purge_title": "",
                 "database_driver_mismatch": "Это расширение не поддерживает используемый драйвер базы данных.",
                 "deprecated": "Устарело",
                 "disabled": "Отключено",
@@ -622,7 +656,8 @@
                 "view_forum_label": "Смотреть форум — темы и пользователей",
                 "view_hidden_groups_label": "Смотреть скрытые группы",
                 "view_last_seen_at_label": "Смотреть время последнего посещения",
-                "view_post_ips_label": "Смотреть IP адреса"
+                "view_post_ips_label": "Смотреть IP адреса",
+                "view_post_source_label": ""
             },
             "permissions_controls": {
                 "allow_indefinitely_button": "Неограниченно",
@@ -710,7 +745,8 @@
             "change_password": {
                 "send_button": "Изменить пароль",
                 "text": "Нажмите кнопку ниже и проверьте свою почту — туда придёт ссылка для изменения пароля.",
-                "title": "=> core.ref.change_password"
+                "title": "=> core.ref.change_password",
+                "too_many_requests_message": ""
             },
             "composer": {
                 "close_tooltip": "Закрыть",
@@ -748,6 +784,7 @@
                 "cannot_reply_text": "У вас нет разрешения для публикации ответа в этой теме.",
                 "delete_button": "=> core.ref.delete",
                 "delete_confirmation": "Удалить тему?",
+                "delete_confirmation_title": "",
                 "delete_forever_button": "=> core.ref.delete_forever",
                 "log_in_to_reply_button": "Войти для ответа",
                 "rename_button": "=> core.ref.rename",
@@ -771,7 +808,8 @@
                 "not_found_message": "Пользователи с указанным email не найдены.",
                 "submit_button": "Восстановить пароль",
                 "text": "Введите свой email — отправим вам ссылку для изменения пароля.",
-                "title": "Забыли пароль?"
+                "title": "Забыли пароль?",
+                "too_many_requests_message": ""
             },
             "header": {
                 "admin_button": "Управление",
@@ -825,6 +863,7 @@
             "notifications": {
                 "delete_all_button": "",
                 "delete_all_confirm": "Удалить все уведомления? Это действие нельзя отменить",
+                "delete_all_confirm_title": "",
                 "delete_all_tooltip": "Удалить все уведомления",
                 "discussion_renamed_text": "{username} изменил(а) название",
                 "empty_text": "Уведомления отсутствуют",
@@ -846,6 +885,7 @@
             "post_controls": {
                 "delete_button": "=> core.ref.delete",
                 "delete_confirmation": "Вы уверены, что хотите удалить сообщение навсегда? Это действие невозможно отменить.",
+                "delete_confirmation_title": "",
                 "delete_forever_button": "=> core.ref.delete_forever",
                 "edit_button": "=> core.ref.edit",
                 "hide_confirmation": "Вы уверены, что хотите удалить сообщение?",
@@ -906,13 +946,16 @@
                 },
                 "revoke_access_token": "Отозвать",
                 "revoke_access_token_confirmation": "=> core.ref.generic_confirmation_message",
+                "revoke_access_token_confirmation_title": "",
                 "sessions_heading": "Активные сеансы",
                 "session_terminated": "{count, plural, one {Сеанс завершён} few {# сеанса завершено} other {# сеансов завершено}}.",
                 "session_termination_failed": "Произошла ошибка при завершении ваших сеансов.",
                 "show_access_token": "Показать токен",
                 "terminate_all_other_sessions": "Завершить все остальные сеансы",
                 "terminate_all_other_sessions_confirmation": "=> core.ref.generic_confirmation_message",
+                "terminate_all_other_sessions_confirmation_title": "",
                 "terminate_session": "Завершено",
+                "terminate_session_confirmation_title": "",
                 "title": "=> core.ref.security",
                 "token_revoked": "Токен отозван.",
                 "token_item_title": "{title} - {token}",
@@ -972,6 +1015,7 @@
                 "button": "Управление",
                 "delete_button": "=> core.ref.delete",
                 "delete_confirmation": "Вы уверены, что хотите удалить пользователя? Сообщения пользователя НЕ будут удалены.",
+                "delete_confirmation_title": "",
                 "delete_error_message": "Не удалось удалить пользователя <i>{username} ({email})</i>",
                 "delete_success_message": "Пользователь <i>{username} ({email})</i> удалён",
                 "edit_button": "=> core.ref.edit",
@@ -1179,6 +1223,7 @@
                 "gambit_plus_button_a11y_label": "Добавить положительный фильтр",
                 "gambit_minus_button_a11y_label": "Добавить отрицательный фильтр",
                 "title": "Поиск",
+                "failed_text": "",
                 "no_results_text": "Похоже, ничего не найдено.",
                 "no_search_text": "Вы ещё ничего не искали.",
                 "options_heading": "Параметры поиска",
@@ -1440,6 +1485,7 @@
             "title_az": "Название (А–Я)",
             "title_za": "Название (Я–А)",
             "too_many_login_attempts_message": "Слишком много неудачных попыток входа. Пожалуйста, подождите несколько минут и попробуйте снова.",
+            "too_many_password_reset_requests_message": "",
             "top": "Популярное",
             "username": "Имя пользователя",
             "username_or_email_placeholder": "Имя пользователя или Email",

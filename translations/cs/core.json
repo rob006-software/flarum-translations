@@ -37,7 +37,8 @@
                     },
                     "safe_mode_extensions": "",
                     "safe_mode_extensions_override_help": "",
-                    "section_label": ""
+                    "section_label": "",
+                    "update_help": ""
                 },
                 "fontawesome": {
                     "section_label": "",
@@ -74,8 +75,6 @@
                     "pause_queue_label": "",
                     "pause_help": "",
                     "section_label": "",
-                    "sync_info": "",
-                    "sync_help": "",
                     "custom_driver": "",
                     "retries_label": "",
                     "retries_help": "",
@@ -86,7 +85,9 @@
                     "rest_label": "",
                     "rest_help": "",
                     "backoff_label": "",
-                    "backoff_help": ""
+                    "backoff_help": "",
+                    "sync_info": "",
+                    "sync_help": ""
                 },
                 "search": {
                     "section_label": "",
@@ -138,6 +139,7 @@
                 "title": ""
             },
             "appearance": {
+                "allow_user_color_scheme_help": "",
                 "allow_user_color_scheme_label": "",
                 "colored_header_label": "Barevné záhlaví",
                 "colors_heading": "Barvy",
@@ -156,6 +158,8 @@
                 "edit_footer_button": "=> core.ref.custom_footer_title",
                 "edit_header_button": "=> core.ref.custom_header_title",
                 "email_logo_heading": "",
+                "email_logo_height_help": "",
+                "email_logo_height_label": "",
                 "email_logo_text": "",
                 "enter_hex_message": "Zadejte hexadecimální kód barvy.",
                 "app_icon_background_help": "",
@@ -175,9 +179,22 @@
                 "logo_text": "Nahrajte obrázek, který se zobrazí na místě názvu fóra.",
                 "logo_dark_mode_heading": "",
                 "logo_dark_mode_text": "",
+                "offered_color_schemes": {
+                    "default_text": "",
+                    "help": "",
+                    "label": "",
+                    "needed_by_default_text": "",
+                    "needs_light_and_dark_text": "",
+                    "offer_label": "",
+                    "offer_scheme_label": ""
+                },
                 "open_as_app_help": "",
                 "open_as_app_label": "",
                 "sections": {
+                    "color_schemes": {
+                        "description": "",
+                        "label": ""
+                    },
                     "custom_code": {
                         "description": "",
                         "label": ""
@@ -249,8 +266,6 @@
                     }
                 },
                 "show_language_selector_label": "Zobrazit výběr jazyků",
-                "show_post_source_label": "",
-                "show_post_source_text": "",
                 "slug_driver_options": {
                     "discussions": {
                         "default": "",
@@ -297,6 +312,22 @@
                 "show": "",
                 "title": "",
                 "view_all": ""
+            },
+            "queue_health": {
+                "backlog": {
+                    "detail": "",
+                    "label": ""
+                },
+                "not_processing": {
+                    "detail": "",
+                    "detail_never_run": "",
+                    "label": ""
+                },
+                "sync": {
+                    "detail": "",
+                    "detail_no_scheduler": "",
+                    "label": ""
+                }
             },
             "queue_widget": {
                 "title": "",
@@ -405,7 +436,9 @@
             "edit_group": {
                 "color_label": "=> core.ref.color",
                 "delete_button": "Odstranit skupinu",
+                "delete_confirm_button": "",
                 "delete_confirmation": "Opravdu chcete odstranit tuto skupinu? Její členové odstraněni nebudou.",
+                "delete_confirmation_title": "",
                 "hide_label": "Skrýt na fóru",
                 "icon_label": "=> core.ref.icon",
                 "icon_image_label": "",
@@ -505,6 +538,7 @@
                 "abandoned_with_replacement": "",
                 "configure_scopes": "Konfigurace rozsahu",
                 "confirm_purge": "Vyčištění odstraní všechny záznamy z databáze a prostředky související s rozšířením. Rozšíření se neodinstaluje, to je nutné provést prostřednictvím nástroje Composer. Opravdu chcete pokračovat?",
+                "confirm_purge_title": "",
                 "database_driver_mismatch": "",
                 "deprecated": "",
                 "disabled": "Zakázáno",
@@ -622,7 +656,8 @@
                 "view_forum_label": "Zobrazit fórum (diskuze a uživatele)",
                 "view_hidden_groups_label": "Zobrazit skryté odznaky skupin",
                 "view_last_seen_at_label": "Vždy zobrazit čas posledního zobrazení",
-                "view_post_ips_label": "Zobrazit IP adresy příspěvků"
+                "view_post_ips_label": "Zobrazit IP adresy příspěvků",
+                "view_post_source_label": ""
             },
             "permissions_controls": {
                 "allow_indefinitely_button": "Kdykoli",
@@ -710,7 +745,8 @@
             "change_password": {
                 "send_button": "Odeslat e-mail pro obnovu hesla",
                 "text": "Klikněte na tlačítko níže a podívejte se do e-mailu na odkaz pro změnu hesla.",
-                "title": "=> core.ref.change_password"
+                "title": "=> core.ref.change_password",
+                "too_many_requests_message": ""
             },
             "composer": {
                 "close_tooltip": "Zavřít",
@@ -748,6 +784,7 @@
                 "cannot_reply_text": "Nemáte oprávnění odpovídat na tuto diskuzi.",
                 "delete_button": "=> core.ref.delete",
                 "delete_confirmation": "Opravdu chcete tuto diskuzi odstranit?",
+                "delete_confirmation_title": "",
                 "delete_forever_button": "=> core.ref.delete_forever",
                 "log_in_to_reply_button": "Přihlásit se a odpovědět",
                 "rename_button": "=> core.ref.rename",
@@ -771,7 +808,8 @@
                 "not_found_message": "Pod touto e-mailovou adresou není registrován žádný uživatel.",
                 "submit_button": "Obnovit heslo",
                 "text": "Zadejte svou e-mailovou adresu a my vám pošleme odkaz pro obnovení hesla.",
-                "title": "Zapomenuté heslo"
+                "title": "Zapomenuté heslo",
+                "too_many_requests_message": ""
             },
             "header": {
                 "admin_button": "Administrace",
@@ -825,6 +863,7 @@
             "notifications": {
                 "delete_all_button": "",
                 "delete_all_confirm": "Opravdu chcete odstranit všechna oznámení? Tuto akci nelze vrátit zpět",
+                "delete_all_confirm_title": "",
                 "delete_all_tooltip": "Odstranit všechna oznámení",
                 "discussion_renamed_text": "{username} změnil název",
                 "empty_text": "Žádná oznámení",
@@ -846,6 +885,7 @@
             "post_controls": {
                 "delete_button": "=> core.ref.delete",
                 "delete_confirmation": "Opravdu chcete tento příspěvek navždy odstranit? Tuto akci nelze vzít zpět.",
+                "delete_confirmation_title": "",
                 "delete_forever_button": "=> core.ref.delete_forever",
                 "edit_button": "=> core.ref.edit",
                 "hide_confirmation": "Opravdu chcete odstranit tento příspěvek?",
@@ -906,13 +946,16 @@
                 },
                 "revoke_access_token": "Odvolat",
                 "revoke_access_token_confirmation": "=> core.ref.generic_confirmation_message",
+                "revoke_access_token_confirmation_title": "",
                 "sessions_heading": "Aktivní relace",
                 "session_terminated": "{count, plural, one {Relace ukončena} few {# relace ukončeny} other {# relací ukončeno}}.",
                 "session_termination_failed": "Při ukončování relací došlo k chybě.",
                 "show_access_token": "Zobrazit token",
                 "terminate_all_other_sessions": "Ukončit všechny ostatní relace",
                 "terminate_all_other_sessions_confirmation": "=> core.ref.generic_confirmation_message",
+                "terminate_all_other_sessions_confirmation_title": "",
                 "terminate_session": "Ukončit",
+                "terminate_session_confirmation_title": "",
                 "title": "=> core.ref.security",
                 "token_revoked": "Token odvolán.",
                 "token_item_title": "{title} - {token}",
@@ -972,6 +1015,7 @@
                 "button": "Nastavení",
                 "delete_button": "=> core.ref.delete",
                 "delete_confirmation": "Opravdu chcete uživatele odstranit? Příspěvky tohoto uživatele odstraněny NEBUDOU.",
+                "delete_confirmation_title": "",
                 "delete_error_message": "Odstranění uživatele <i>{username} ({email})</i> se nezdařilo",
                 "delete_success_message": "Uživatel <i>{username} ({email})</i> byl odstraněn",
                 "edit_button": "=> core.ref.edit",
@@ -1179,6 +1223,7 @@
                 "gambit_plus_button_a11y_label": "Přidat filtr, který výsledky zahrne",
                 "gambit_minus_button_a11y_label": "Přidat filtr, který výsledky vyloučí",
                 "title": "Hledat",
+                "failed_text": "",
                 "no_results_text": "Vypadá to, že tu nejsou žádné výsledky.",
                 "no_search_text": "Zatím jste nic nehledali.",
                 "options_heading": "Možnosti hledání",
@@ -1440,6 +1485,7 @@
             "title_az": "Název (A–Z)",
             "title_za": "Název (Z–A)",
             "too_many_login_attempts_message": "Příliš mnoho neúspěšných pokusů o přihlášení. Počkejte prosím několik minut a zkuste to znovu.",
+            "too_many_password_reset_requests_message": "",
             "top": "Nejlepší",
             "username": "Uživatelské jméno",
             "username_or_email_placeholder": "Uživatelské jméno nebo e-mail",

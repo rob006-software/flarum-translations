@@ -37,7 +37,8 @@
                     },
                     "safe_mode_extensions": "Extensies die mogen laden tijdens veilige modus",
                     "safe_mode_extensions_override_help": "Deze instelling wordt overschreven door de sleutel <code>safe_mode_extensions</code> in uw <code>config.php</code>-bestand. (<b>{extensions}</b>)",
-                    "section_label": "Onderhoud"
+                    "section_label": "Onderhoud",
+                    "update_help": ""
                 },
                 "fontawesome": {
                     "section_label": "FontAwesome-pictogrammen",
@@ -74,8 +75,6 @@
                     "pause_queue_label": "",
                     "pause_help": "",
                     "section_label": "Wachtrij",
-                    "sync_info": "Uw forum gebruikt de synchrone wachtrij-driver. Taken worden onmiddellijk verwerkt in de hoofdproces-thread.",
-                    "sync_help": "Overweeg voor betere prestaties de database-wachtrij-driver te gebruiken. Lees meer in de documentatie.",
                     "custom_driver": "Uw forum gebruikt de {driver}-wachtrij-driver, geleverd door een extensie.",
                     "retries_label": "Taakpogingen",
                     "retries_help": "Maximum aantal pogingen voor een taak voordat deze als mislukt wordt gemarkeerd. Standaard is 1.",
@@ -86,7 +85,9 @@
                     "rest_label": "Rusttijd (seconden)",
                     "rest_help": "Wachttijd tussen het verwerken van taken. Standaard is 0 seconden.",
                     "backoff_label": "Herprobeertijd (seconden)",
-                    "backoff_help": "Wachttijd voor het opnieuw proberen van een mislukte taak. Standaard is 0 seconden."
+                    "backoff_help": "Wachttijd voor het opnieuw proberen van een mislukte taak. Standaard is 0 seconden.",
+                    "sync_info": "Uw forum gebruikt de synchrone wachtrij-driver. Taken worden onmiddellijk verwerkt in de hoofdproces-thread.",
+                    "sync_help": "Overweeg voor betere prestaties de database-wachtrij-driver te gebruiken. Lees meer in de documentatie."
                 },
                 "search": {
                     "section_label": "Zoekdrivers",
@@ -138,6 +139,7 @@
                 "title": "Geavanceerd"
             },
             "appearance": {
+                "allow_user_color_scheme_help": "",
                 "allow_user_color_scheme_label": "Gebruikers toestaan hun eigen kleurenschema te kiezen",
                 "colored_header_label": "Gekleurde header",
                 "colors_heading": "Kleuren",
@@ -156,6 +158,8 @@
                 "edit_footer_button": "=> core.ref.custom_footer_title",
                 "edit_header_button": "=> core.ref.custom_header_title",
                 "email_logo_heading": "",
+                "email_logo_height_help": "",
+                "email_logo_height_label": "",
                 "email_logo_text": "",
                 "enter_hex_message": "Kies a.u.b. een hexadecimale kleurcode.",
                 "app_icon_background_help": "",
@@ -175,9 +179,22 @@
                 "logo_text": "Upload een afbeelding om weergegeven te worden i.p.v. de forum titel.",
                 "logo_dark_mode_heading": "Logo donkere modus",
                 "logo_dark_mode_text": "Upload een alternatief logo om te tonen wanneer de donkere modus is ingeschakeld.",
+                "offered_color_schemes": {
+                    "default_text": "",
+                    "help": "",
+                    "label": "",
+                    "needed_by_default_text": "",
+                    "needs_light_and_dark_text": "",
+                    "offer_label": "",
+                    "offer_scheme_label": ""
+                },
                 "open_as_app_help": "",
                 "open_as_app_label": "",
                 "sections": {
+                    "color_schemes": {
+                        "description": "",
+                        "label": ""
+                    },
                     "custom_code": {
                         "description": "",
                         "label": ""
@@ -249,8 +266,6 @@
                     }
                 },
                 "show_language_selector_label": "Toon taalkiezer",
-                "show_post_source_label": "",
-                "show_post_source_text": "",
                 "slug_driver_options": {
                     "discussions": {
                         "default": "ID met slug",
@@ -297,6 +312,22 @@
                 "show": "Toon aankondigingen",
                 "title": "Aankondigingen",
                 "view_all": "Bekijk alles op discuss.flarum.org"
+            },
+            "queue_health": {
+                "backlog": {
+                    "detail": "",
+                    "label": ""
+                },
+                "not_processing": {
+                    "detail": "",
+                    "detail_never_run": "",
+                    "label": ""
+                },
+                "sync": {
+                    "detail": "",
+                    "detail_no_scheduler": "",
+                    "label": ""
+                }
             },
             "queue_widget": {
                 "title": "",
@@ -405,7 +436,9 @@
             "edit_group": {
                 "color_label": "=> core.ref.color",
                 "delete_button": "Verwijder groep",
+                "delete_confirm_button": "",
                 "delete_confirmation": "Weet je zeker dat je deze groep wilt verwijderen? De groepsleden worden NIET verwijdert.",
+                "delete_confirmation_title": "",
                 "hide_label": "Verbergen op forum",
                 "icon_label": "=> core.ref.icon",
                 "icon_image_label": "",
@@ -505,6 +538,7 @@
                 "abandoned_with_replacement": "Deze extensie is vervangen door {replacement}. Overweeg om over te stappen naar het vervangende pakket.",
                 "configure_scopes": "Configureer bereiken",
                 "confirm_purge": "Bij het opschonen zullen alle database-items en assets gerelateerd aan deze extensie verwijderd worden. Het zal de extensie niet verwijderen, dat moet via Composer. Weet je zeker dat je door wilt gaan?",
+                "confirm_purge_title": "",
                 "database_driver_mismatch": "Deze extensie ondersteunt uw geconfigureerde databasedriver niet.",
                 "deprecated": "Verouderd",
                 "disabled": "Uitgeschakeld",
@@ -622,7 +656,8 @@
                 "view_forum_label": "Bekijk forum (discussies en gebruikers)",
                 "view_hidden_groups_label": "Bekijk verborgen groepsbadges",
                 "view_last_seen_at_label": "Bekijk gebruiker laatst gezien",
-                "view_post_ips_label": "Bekijk IP adressen van bericht"
+                "view_post_ips_label": "Bekijk IP adressen van bericht",
+                "view_post_source_label": ""
             },
             "permissions_controls": {
                 "allow_indefinitely_button": "Voor onbepaalde tijd",
@@ -710,7 +745,8 @@
             "change_password": {
                 "send_button": "Stuur e-mail",
                 "text": "klik op de onderstaande knop en check je e-mail voor een link om je wachtwoord te veranderen.",
-                "title": "=> core.ref.change_password"
+                "title": "=> core.ref.change_password",
+                "too_many_requests_message": ""
             },
             "composer": {
                 "close_tooltip": "Sluiten",
@@ -748,6 +784,7 @@
                 "cannot_reply_text": "Je hebt geen permissie om op deze discussie te reageren.",
                 "delete_button": "=> core.ref.delete",
                 "delete_confirmation": "Weet je zeker dat je deze discussie wilt verwijderen?",
+                "delete_confirmation_title": "",
                 "delete_forever_button": "=> core.ref.delete_forever",
                 "log_in_to_reply_button": "Log in om te reageren",
                 "rename_button": "=> core.ref.rename",
@@ -771,7 +808,8 @@
                 "not_found_message": "Er is geen gebruiker geregistreerd met dit e-mail adres.",
                 "submit_button": "Wachtwoord opnieuw instellen",
                 "text": "Vul je e-mailadres in, dan sturen we je een e-mail met een link om je wachtwoord opnieuw in te stellen.",
-                "title": "Wachtwoord vergeten"
+                "title": "Wachtwoord vergeten",
+                "too_many_requests_message": ""
             },
             "header": {
                 "admin_button": "Administratie",
@@ -825,6 +863,7 @@
             "notifications": {
                 "delete_all_button": "Alles verwijderen",
                 "delete_all_confirm": "Weet u zeker dat u alle meldingen wilt verwijderen? Deze actie is niet ongedaan te maken",
+                "delete_all_confirm_title": "",
                 "delete_all_tooltip": "Alle meldingen verwijderen",
                 "discussion_renamed_text": "{username} heeft de titel veranderd",
                 "empty_text": "Geen notificaties",
@@ -846,6 +885,7 @@
             "post_controls": {
                 "delete_button": "=> core.ref.delete",
                 "delete_confirmation": "Weet je zeker dat je dit bericht voor altijd wilt verwijderen? Deze actie kan niet ongedaan gemaakt worden.",
+                "delete_confirmation_title": "",
                 "delete_forever_button": "=> core.ref.delete_forever",
                 "edit_button": "=> core.ref.edit",
                 "hide_confirmation": "Weet je zeker dat je dit bericht wilt verwijderen?",
@@ -906,13 +946,16 @@
                 },
                 "revoke_access_token": "Intrekken",
                 "revoke_access_token_confirmation": "=> core.ref.generic_confirmation_message",
+                "revoke_access_token_confirmation_title": "",
                 "sessions_heading": "Actieve sessies",
                 "session_terminated": "{count, plural, one {Sessie beëindigd} other {# Sessies beëindigd}}.",
                 "session_termination_failed": "Er is een fout opgetreden bij het beëindigen van uw sessies.",
                 "show_access_token": "Bekijk token",
                 "terminate_all_other_sessions": "Beëindig alle andere sessies",
                 "terminate_all_other_sessions_confirmation": "=> core.ref.generic_confirmation_message",
+                "terminate_all_other_sessions_confirmation_title": "",
                 "terminate_session": "Beëindigen",
+                "terminate_session_confirmation_title": "",
                 "title": "=> core.ref.security",
                 "token_revoked": "Token ingetrokken.",
                 "token_item_title": "{title} - {token}",
@@ -972,6 +1015,7 @@
                 "button": "Acties",
                 "delete_button": "=> core.ref.delete",
                 "delete_confirmation": "Weet je zeker dat je deze gebruiker wilt verwijderen? De berichten van de gebruiker worden NIET verwijderd.",
+                "delete_confirmation_title": "",
                 "delete_error_message": "Het verwijderen van gebruiker <i>{username} ({email})</i> is niet gelukt",
                 "delete_success_message": "Gebruiker <i>{username} ({email})</i> is verwijderd",
                 "edit_button": "=> core.ref.edit",
@@ -1179,6 +1223,7 @@
                 "gambit_plus_button_a11y_label": "Een positief filter toevoegen",
                 "gambit_minus_button_a11y_label": "Een negatief filter toevoegen",
                 "title": "Zoeken",
+                "failed_text": "",
                 "no_results_text": "Er lijken hier geen resultaten te zijn.",
                 "no_search_text": "U heeft nog niets gezocht.",
                 "options_heading": "Zoekopties",
@@ -1440,6 +1485,7 @@
             "title_az": "",
             "title_za": "",
             "too_many_login_attempts_message": "",
+            "too_many_password_reset_requests_message": "",
             "top": "",
             "username": "Gebruikersnaam",
             "username_or_email_placeholder": "Gebruikersnaam of e-mailadres",

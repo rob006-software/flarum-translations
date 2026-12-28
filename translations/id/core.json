@@ -37,7 +37,8 @@
                     },
                     "safe_mode_extensions": "Ekstensi yang diizinkan untuk dijalankan selama mode aman",
                     "safe_mode_extensions_override_help": "Pengaturan ini digantikan oleh <code>safe_mode_extensions</code> di berkas <code>config.php</code> Anda. (<b>{extensions}</b>)",
-                    "section_label": "Pemeliharaan"
+                    "section_label": "Pemeliharaan",
+                    "update_help": ""
                 },
                 "fontawesome": {
                     "section_label": "Ikon FontAwesome",
@@ -74,8 +75,6 @@
                     "pause_queue_label": "",
                     "pause_help": "",
                     "section_label": "",
-                    "sync_info": "Forum Anda menggunakan driver synchronous queue. Pekerjaan diproses segera di main process thread.",
-                    "sync_help": "Untuk kinerja dan pengalaman pengguna yang lebih baik, pertimbangkan untuk menggunakan driver database queue. Pelajari lebih lanjut di dokumentasi.",
                     "custom_driver": "Forum Anda menggunakan driver queue {driver}, yang disediakan oleh ekstensi.",
                     "retries_label": "",
                     "retries_help": "",
@@ -86,7 +85,9 @@
                     "rest_label": "Jeda Waktu (detik)",
                     "rest_help": "",
                     "backoff_label": "",
-                    "backoff_help": ""
+                    "backoff_help": "",
+                    "sync_info": "Forum Anda menggunakan driver synchronous queue. Pekerjaan diproses segera di main process thread.",
+                    "sync_help": "Untuk kinerja dan pengalaman pengguna yang lebih baik, pertimbangkan untuk menggunakan driver database queue. Pelajari lebih lanjut di dokumentasi."
                 },
                 "search": {
                     "section_label": "Driver Pencarian",
@@ -138,6 +139,7 @@
                 "title": "Lanjutan"
             },
             "appearance": {
+                "allow_user_color_scheme_help": "",
                 "allow_user_color_scheme_label": "Izinkan pengguna memilih skema warna mereka sendiri",
                 "colored_header_label": "Header Berwarna",
                 "colors_heading": "Warna",
@@ -156,6 +158,8 @@
                 "edit_footer_button": "=> core.ref.custom_footer_title",
                 "edit_header_button": "=> core.ref.custom_header_title",
                 "email_logo_heading": "",
+                "email_logo_height_help": "",
+                "email_logo_height_label": "",
                 "email_logo_text": "",
                 "enter_hex_message": "Masukkan kode warna heksadesimal.",
                 "app_icon_background_help": "",
@@ -175,9 +179,22 @@
                 "logo_text": "Upload gambar untuk ditampilkan sebagai pengganti judul forum.",
                 "logo_dark_mode_heading": "Logo mode gelap",
                 "logo_dark_mode_text": "Upload logo alternatif untuk ditampilkan saat mode gelap diaktifkan.",
+                "offered_color_schemes": {
+                    "default_text": "",
+                    "help": "",
+                    "label": "",
+                    "needed_by_default_text": "",
+                    "needs_light_and_dark_text": "",
+                    "offer_label": "",
+                    "offer_scheme_label": ""
+                },
                 "open_as_app_help": "",
                 "open_as_app_label": "",
                 "sections": {
+                    "color_schemes": {
+                        "description": "",
+                        "label": ""
+                    },
                     "custom_code": {
                         "description": "",
                         "label": ""
@@ -249,8 +266,6 @@
                     }
                 },
                 "show_language_selector_label": "Tampilkan pilihan bahasa",
-                "show_post_source_label": "",
-                "show_post_source_text": "",
                 "slug_driver_options": {
                     "discussions": {
                         "default": "ID dengan slug",
@@ -297,6 +312,22 @@
                 "show": "Tampilkan pengumuman",
                 "title": "Pengumuman",
                 "view_all": "Lihat semua di discuss.flarum.org"
+            },
+            "queue_health": {
+                "backlog": {
+                    "detail": "",
+                    "label": ""
+                },
+                "not_processing": {
+                    "detail": "",
+                    "detail_never_run": "",
+                    "label": ""
+                },
+                "sync": {
+                    "detail": "",
+                    "detail_no_scheduler": "",
+                    "label": ""
+                }
             },
             "queue_widget": {
                 "title": "",
@@ -405,7 +436,9 @@
             "edit_group": {
                 "color_label": "=> core.ref.color",
                 "delete_button": "Hapus Grup",
+                "delete_confirm_button": "",
                 "delete_confirmation": "Apakah Anda yakin ingin menghapus grup ini? Anggota grup TIDAK akan dihapus.",
+                "delete_confirmation_title": "",
                 "hide_label": "Sembunyikan di forum",
                 "icon_label": "=> core.ref.icon",
                 "icon_image_label": "",
@@ -505,6 +538,7 @@
                 "abandoned_with_replacement": "Extensi ini telah digantikan oleh {replacement}. Pertimbangkan untuk beralih ke paket pengganti.",
                 "configure_scopes": "Konfigurasi Cakupan",
                 "confirm_purge": "Pembersihan akan menghapus semua entri database dan aset yang terkait dengan ekstensi. Hal ini tidak akan menghapus ekstensi; serta harus dilakukan melalui Composer. Apakah Anda yakin ingin melanjutkan?",
+                "confirm_purge_title": "",
                 "database_driver_mismatch": "Ekstensi ini tidak mendukung driver basis data yang Anda gunakan.",
                 "deprecated": "Tidak lagi didukung",
                 "disabled": "Tidak Aktif",
@@ -622,7 +656,8 @@
                 "view_forum_label": "Melihat forum (diskusi dan pengguna)",
                 "view_hidden_groups_label": "Melihat badge grup yang disembunyikan",
                 "view_last_seen_at_label": "Selalu melihat waktu terakhir dilihat pengguna",
-                "view_post_ips_label": "Melihat alamat IP postingan"
+                "view_post_ips_label": "Melihat alamat IP postingan",
+                "view_post_source_label": ""
             },
             "permissions_controls": {
                 "allow_indefinitely_button": "Tanpa batas waktu",
@@ -710,7 +745,8 @@
             "change_password": {
                 "send_button": "Kirim Email Reset Password",
                 "text": "Klik tombol di bawah ini dan periksa email Anda untuk mendapatkan link yang dapat digunakan untuk mengubah password.",
-                "title": "=> core.ref.change_password"
+                "title": "=> core.ref.change_password",
+                "too_many_requests_message": ""
             },
             "composer": {
                 "close_tooltip": "Tutup",
@@ -748,6 +784,7 @@
                 "cannot_reply_text": "Anda tidak memiliki izin untuk membalas pada diskusi ini.",
                 "delete_button": "=> core.ref.delete",
                 "delete_confirmation": "Apakah Anda yakin ingin menghapus diskusi ini?",
+                "delete_confirmation_title": "",
                 "delete_forever_button": "=> core.ref.delete_forever",
                 "log_in_to_reply_button": "Login Untuk Membalas",
                 "rename_button": "=> core.ref.rename",
@@ -771,7 +808,8 @@
                 "not_found_message": "Tidak ada pengguna yang terdaftar dengan alamat email tersebut.",
                 "submit_button": "Pulihkan Password",
                 "text": "Masukkan alamat email Anda dan Kami akan mengirimkan link untuk mereset password Anda.",
-                "title": "Lupa Password"
+                "title": "Lupa Password",
+                "too_many_requests_message": ""
             },
             "header": {
                 "admin_button": "Administrasi",
@@ -825,6 +863,7 @@
             "notifications": {
                 "delete_all_button": "",
                 "delete_all_confirm": "Apakah Anda yakin ingin menghapus semua notifikasi? Tindakan ini tidak dapat dibatalkan",
+                "delete_all_confirm_title": "",
                 "delete_all_tooltip": "Hapus semua notifikasi",
                 "discussion_renamed_text": "{username} mengubah judul",
                 "empty_text": "Tidak Ada Notifikasi",
@@ -846,6 +885,7 @@
             "post_controls": {
                 "delete_button": "=> core.ref.delete",
                 "delete_confirmation": "Apakah Anda yakin ingin menghapus post ini? Tindakan ini tidak bisa dibatalkan.",
+                "delete_confirmation_title": "",
                 "delete_forever_button": "=> core.ref.delete_forever",
                 "edit_button": "=> core.ref.edit",
                 "hide_confirmation": "Anda yakin ingin menghapus post ini?",
@@ -906,13 +946,16 @@
                 },
                 "revoke_access_token": "Cabut",
                 "revoke_access_token_confirmation": "=> core.ref.generic_confirmation_message",
+                "revoke_access_token_confirmation_title": "",
                 "sessions_heading": "Sesi Yang Aktif",
                 "session_terminated": "{count, plural, one {Sesi dihentikan} other {# Sesi dihentikan}}.",
                 "session_termination_failed": "Terjadi error saat mengakhiri sesi Anda.",
                 "show_access_token": "Lihat Token",
                 "terminate_all_other_sessions": "Mengakhiri semua sesi lainnya",
                 "terminate_all_other_sessions_confirmation": "=> core.ref.generic_confirmation_message",
+                "terminate_all_other_sessions_confirmation_title": "",
                 "terminate_session": "Akhiri",
+                "terminate_session_confirmation_title": "",
                 "title": "=> core.ref.security",
                 "token_revoked": "Token telah dicabut.",
                 "token_item_title": "{title} - {token}",
@@ -972,6 +1015,7 @@
                 "button": "Kontrol",
                 "delete_button": "=> core.ref.delete",
                 "delete_confirmation": "Apakah Anda yakin ingin menghapus pengguna ini? Postingan pengguna TIDAK akan dihapus.",
+                "delete_confirmation_title": "",
                 "delete_error_message": "Penghapusan pengguna <i>{username} ({email})</i> gagal",
                 "delete_success_message": "Pengguna <i>{username} ({email})</i> telah dihapus",
                 "edit_button": "=> core.ref.edit",
@@ -1179,6 +1223,7 @@
                 "gambit_plus_button_a11y_label": "Tambahkan filter positif",
                 "gambit_minus_button_a11y_label": "Tambahkan filter negatif",
                 "title": "Cari",
+                "failed_text": "",
                 "no_results_text": "Sepertinya tidak ada hasil di sini.",
                 "no_search_text": "Anda belum mencari apa pun.",
                 "options_heading": "Opsi pencarian",
@@ -1440,6 +1485,7 @@
             "title_az": "",
             "title_za": "",
             "too_many_login_attempts_message": "",
+            "too_many_password_reset_requests_message": "",
             "top": "",
             "username": "Username",
             "username_or_email_placeholder": "Username atau Email",

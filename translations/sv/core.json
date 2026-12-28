@@ -37,7 +37,8 @@
                     },
                     "safe_mode_extensions": "Tillägg tillåts starta i säkert läge",
                     "safe_mode_extensions_override_help": "Denna inställning åsidosätts av nyckeln <code>safe_mode_extensions</code> i din <code>config.php</code>-fil. (<b>{extensions}</b>)",
-                    "section_label": "Underhåll"
+                    "section_label": "Underhåll",
+                    "update_help": ""
                 },
                 "fontawesome": {
                     "section_label": "FontAwesome ikoner",
@@ -74,8 +75,6 @@
                     "pause_queue_label": "Pausa kön {queue}",
                     "pause_help": "Under pausen slutar workers att hämta nya jobb från de berörda köerna – jobben ackumuleras tills bearbetningen återupptas. Jobb som redan pågår påverkas inte.",
                     "section_label": "Kö",
-                    "sync_info": "Ditt forum använder drivrutinen för synkron köhantering. Jobb bearbetas omedelbart i huvudprocessens tråd.",
-                    "sync_help": "För bättre prestanda och användarupplevelse, överväg att använda databasdrivrutinen för köer. Läs mer i dokumentationen.",
                     "custom_driver": "Ditt forum använder ködrivrutinen {driver}, som tillhandahålls av ett tillägg.",
                     "retries_label": "Försök i jobb",
                     "retries_help": "Maximalt antal försök för ett jobb innan det markeras som misslyckat. Standardvärdet är 1.",
@@ -86,7 +85,9 @@
                     "rest_label": "Vilotid (sekunder)",
                     "rest_help": "Väntetid mellan bearbetningsjobb. Standardvärdet är 0 sekunder.",
                     "backoff_label": "Väntetid (sekunder)",
-                    "backoff_help": "Väntetid innan ett misslyckat jobb körs på nytt. Standardvärdet är 0 sekunder."
+                    "backoff_help": "Väntetid innan ett misslyckat jobb körs på nytt. Standardvärdet är 0 sekunder.",
+                    "sync_info": "Ditt forum använder drivrutinen för synkron köhantering. Jobb bearbetas omedelbart i huvudprocessens tråd.",
+                    "sync_help": "För bättre prestanda och användarupplevelse, överväg att använda databasdrivrutinen för köer. Läs mer i dokumentationen."
                 },
                 "search": {
                     "section_label": "Sök efter drivrutiner",
@@ -138,6 +139,7 @@
                 "title": "Avancerad"
             },
             "appearance": {
+                "allow_user_color_scheme_help": "",
                 "allow_user_color_scheme_label": "Låt användarna välja sitt eget färgschema",
                 "colored_header_label": "Färgat sidhuvud",
                 "colors_heading": "Färger",
@@ -156,6 +158,8 @@
                 "edit_footer_button": "=> core.ref.custom_footer_title",
                 "edit_header_button": "=> core.ref.custom_header_title",
                 "email_logo_heading": "",
+                "email_logo_height_help": "",
+                "email_logo_height_label": "",
                 "email_logo_text": "",
                 "enter_hex_message": "Ange en hexadecimal färgkod.",
                 "app_icon_background_help": "",
@@ -175,9 +179,22 @@
                 "logo_text": "Ladda upp en bild som kommer att visas istället för forumets titel.",
                 "logo_dark_mode_heading": "Logotyp för mörkt läge",
                 "logo_dark_mode_text": "Ladda upp en alternativ logotyp som ska visas när mörkt läge är aktiverat.",
+                "offered_color_schemes": {
+                    "default_text": "",
+                    "help": "",
+                    "label": "",
+                    "needed_by_default_text": "",
+                    "needs_light_and_dark_text": "",
+                    "offer_label": "",
+                    "offer_scheme_label": ""
+                },
                 "open_as_app_help": "",
                 "open_as_app_label": "",
                 "sections": {
+                    "color_schemes": {
+                        "description": "",
+                        "label": ""
+                    },
                     "custom_code": {
                         "description": "",
                         "label": ""
@@ -249,8 +266,6 @@
                     }
                 },
                 "show_language_selector_label": "Visa språkväljare",
-                "show_post_source_label": "",
-                "show_post_source_text": "",
                 "slug_driver_options": {
                     "discussions": {
                         "default": "ID med slug",
@@ -297,6 +312,22 @@
                 "show": "Visa aviseringar",
                 "title": "Aviseringar",
                 "view_all": "Visa alla på discuss.flarum.org"
+            },
+            "queue_health": {
+                "backlog": {
+                    "detail": "",
+                    "label": ""
+                },
+                "not_processing": {
+                    "detail": "",
+                    "detail_never_run": "",
+                    "label": ""
+                },
+                "sync": {
+                    "detail": "",
+                    "detail_no_scheduler": "",
+                    "label": ""
+                }
             },
             "queue_widget": {
                 "title": "Kö",
@@ -405,7 +436,9 @@
             "edit_group": {
                 "color_label": "=> core.ref.color",
                 "delete_button": "Radera grupp",
+                "delete_confirm_button": "",
                 "delete_confirmation": "Är du säker på att du vill radera denna grupp? Gruppens medlemmar kommer INTE att raderas.",
+                "delete_confirmation_title": "",
                 "hide_label": "Göm på forumet",
                 "icon_label": "=> core.ref.icon",
                 "icon_image_label": "",
@@ -505,6 +538,7 @@
                 "abandoned_with_replacement": "Detta tillägg har ersatts av {replacement}. Överväg att migrera till ersättningspaketet.",
                 "configure_scopes": "Konfigurera scopes",
                 "confirm_purge": "Rensning tar bort alla databasposter och tillgångar som är kopplade till tillägget. Det avinstallerar inte själva tillägget; det måste göras via Composer. Är du säker på att du vill fortsätta?",
+                "confirm_purge_title": "",
                 "database_driver_mismatch": "Detta tillägg stöder inte din konfigurerade databasdrivrutin.",
                 "deprecated": "Utfasad",
                 "disabled": "Inaktiverat",
@@ -622,7 +656,8 @@
                 "view_forum_label": "Visa forum (diskussioner och användare)",
                 "view_hidden_groups_label": "Visa dolda gruppmärken",
                 "view_last_seen_at_label": "Visa alltid tidpunkten då användaren senast var aktiv",
-                "view_post_ips_label": "Visa IP-adresser för inlägg"
+                "view_post_ips_label": "Visa IP-adresser för inlägg",
+                "view_post_source_label": ""
             },
             "permissions_controls": {
                 "allow_indefinitely_button": "Obegränsat",
@@ -710,7 +745,8 @@
             "change_password": {
                 "send_button": "Skicka email för återställning av lösenord",
                 "text": "Klicka på knappen nedan och kolla din e-post efter en länk för att ändra ditt lösenord.",
-                "title": "=> core.ref.change_password"
+                "title": "=> core.ref.change_password",
+                "too_many_requests_message": ""
             },
             "composer": {
                 "close_tooltip": "Stäng",
@@ -748,6 +784,7 @@
                 "cannot_reply_text": "Du har inte rättigheterna som krävs för att svara i den här tråden.",
                 "delete_button": "=> core.ref.delete",
                 "delete_confirmation": "Är du säker på att du vill radera den här diskussionen?",
+                "delete_confirmation_title": "",
                 "delete_forever_button": "=> core.ref.delete_forever",
                 "log_in_to_reply_button": "Logga in för att svara",
                 "rename_button": "=> core.ref.rename",
@@ -771,7 +808,8 @@
                 "not_found_message": "Det finns ingen användare registrerad med den e-postadressen.",
                 "submit_button": "Återställ lösenord",
                 "text": "Ange din e-postadress så skickar vi dig en länk för att återställa ditt lösenord.",
-                "title": "Glömt lösenord"
+                "title": "Glömt lösenord",
+                "too_many_requests_message": ""
             },
             "header": {
                 "admin_button": "Kontrollpanel",
@@ -825,6 +863,7 @@
             "notifications": {
                 "delete_all_button": "",
                 "delete_all_confirm": "Är du säker på att du vill ta bort alla aviseringar? Denna åtgärd går inte att ångra",
+                "delete_all_confirm_title": "",
                 "delete_all_tooltip": "Ta bort alla aviseringar",
                 "discussion_renamed_text": "{username} ändrade rubriken",
                 "empty_text": "Inga aviseringar",
@@ -846,6 +885,7 @@
             "post_controls": {
                 "delete_button": "=> core.ref.delete",
                 "delete_confirmation": "Är du säker på att du vill radera det här inlägget permanent? Denna åtgärd går inte att ångra.",
+                "delete_confirmation_title": "",
                 "delete_forever_button": "=> core.ref.delete_forever",
                 "edit_button": "=> core.ref.edit",
                 "hide_confirmation": "Är du säker på att du vill ta bort detta inlägg?",
@@ -906,13 +946,16 @@
                 },
                 "revoke_access_token": "Återkalla",
                 "revoke_access_token_confirmation": "=> core.ref.generic_confirmation_message",
+                "revoke_access_token_confirmation_title": "",
                 "sessions_heading": "Aktiva sessioner",
                 "session_terminated": "{count, plural, one {Session avslutad} other {# Sessioner avslutade}}.",
                 "session_termination_failed": "Ett fel uppstod vid avslutandet av dina sessioner.",
                 "show_access_token": "Visa token",
                 "terminate_all_other_sessions": "Avsluta alla andra sessioner",
                 "terminate_all_other_sessions_confirmation": "=> core.ref.generic_confirmation_message",
+                "terminate_all_other_sessions_confirmation_title": "",
                 "terminate_session": "Avsluta",
+                "terminate_session_confirmation_title": "",
                 "title": "=> core.ref.security",
                 "token_revoked": "Token återkallad.",
                 "token_item_title": "{title} - {token}",
@@ -972,6 +1015,7 @@
                 "button": "Hantera",
                 "delete_button": "=> core.ref.delete",
                 "delete_confirmation": "Är du säker på att du vill ta bort den här användaren? Användarens inlägg kommer INTE att tas bort.",
+                "delete_confirmation_title": "",
                 "delete_error_message": "Borttagning av användaren <i>{username} ({email})</i> misslyckades",
                 "delete_success_message": "Användaren <i>{username} ({email})</i> togs bort",
                 "edit_button": "=> core.ref.edit",
@@ -1179,6 +1223,7 @@
                 "gambit_plus_button_a11y_label": "Lägg till ett positivt filter",
                 "gambit_minus_button_a11y_label": "Lägg till ett negativt filter",
                 "title": "Sök",
+                "failed_text": "",
                 "no_results_text": "Det verkar inte finnas några resultat här.",
                 "no_search_text": "Du har inte sökt efter något än.",
                 "options_heading": "Sökalternativ",
@@ -1440,6 +1485,7 @@
             "title_az": "Titel (A–Ö)",
             "title_za": "Titel (Ö–A)",
             "too_many_login_attempts_message": "",
+            "too_many_password_reset_requests_message": "",
             "top": "Topp",
             "username": "Användarnamn",
             "username_or_email_placeholder": "Användarnamn eller e-post",

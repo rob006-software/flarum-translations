@@ -37,7 +37,8 @@
                     },
                     "safe_mode_extensions": "",
                     "safe_mode_extensions_override_help": "",
-                    "section_label": ""
+                    "section_label": "",
+                    "update_help": ""
                 },
                 "fontawesome": {
                     "section_label": "",
@@ -74,8 +75,6 @@
                     "pause_queue_label": "",
                     "pause_help": "",
                     "section_label": "",
-                    "sync_info": "",
-                    "sync_help": "",
                     "custom_driver": "",
                     "retries_label": "",
                     "retries_help": "",
@@ -86,7 +85,9 @@
                     "rest_label": "",
                     "rest_help": "",
                     "backoff_label": "",
-                    "backoff_help": ""
+                    "backoff_help": "",
+                    "sync_info": "",
+                    "sync_help": ""
                 },
                 "search": {
                     "section_label": "",
@@ -138,6 +139,7 @@
                 "title": ""
             },
             "appearance": {
+                "allow_user_color_scheme_help": "",
                 "allow_user_color_scheme_label": "",
                 "colored_header_label": "Fargelagt topplinje",
                 "colors_heading": "Farger",
@@ -156,6 +158,8 @@
                 "edit_footer_button": "=> core.ref.custom_footer_title",
                 "edit_header_button": "=> core.ref.custom_header_title",
                 "email_logo_heading": "",
+                "email_logo_height_help": "",
+                "email_logo_height_label": "",
                 "email_logo_text": "",
                 "enter_hex_message": "Vennligst fyll inn en hexadesimal fargekode.",
                 "app_icon_background_help": "",
@@ -175,9 +179,22 @@
                 "logo_text": "Last opp et bilde som skal vises i stedet for forumets tittel.",
                 "logo_dark_mode_heading": "",
                 "logo_dark_mode_text": "",
+                "offered_color_schemes": {
+                    "default_text": "",
+                    "help": "",
+                    "label": "",
+                    "needed_by_default_text": "",
+                    "needs_light_and_dark_text": "",
+                    "offer_label": "",
+                    "offer_scheme_label": ""
+                },
                 "open_as_app_help": "",
                 "open_as_app_label": "",
                 "sections": {
+                    "color_schemes": {
+                        "description": "",
+                        "label": ""
+                    },
                     "custom_code": {
                         "description": "",
                         "label": ""
@@ -249,8 +266,6 @@
                     }
                 },
                 "show_language_selector_label": "Vis språkvelger",
-                "show_post_source_label": "",
-                "show_post_source_text": "",
                 "slug_driver_options": {
                     "discussions": {
                         "default": "",
@@ -297,6 +312,22 @@
                 "show": "",
                 "title": "",
                 "view_all": ""
+            },
+            "queue_health": {
+                "backlog": {
+                    "detail": "",
+                    "label": ""
+                },
+                "not_processing": {
+                    "detail": "",
+                    "detail_never_run": "",
+                    "label": ""
+                },
+                "sync": {
+                    "detail": "",
+                    "detail_no_scheduler": "",
+                    "label": ""
+                }
             },
             "queue_widget": {
                 "title": "",
@@ -405,7 +436,9 @@
             "edit_group": {
                 "color_label": "=> core.ref.color",
                 "delete_button": "Slett gruppe",
+                "delete_confirm_button": "",
                 "delete_confirmation": "Er du sikker på at du vil slette denne gruppen? Gruppens medlemmer vil IKKE slettes.",
+                "delete_confirmation_title": "",
                 "hide_label": "Gjem fra forumet",
                 "icon_label": "=> core.ref.icon",
                 "icon_image_label": "",
@@ -505,6 +538,7 @@
                 "abandoned_with_replacement": "",
                 "configure_scopes": "Konfigurer rammer",
                 "confirm_purge": "Rensing vil fjerne alle databaseinnslag og filer relatert til denne utvidelsen. Det vil ikke avinstallere utvidelsen; det må gjøres via Composer. Er du sikker på at du vil fortsette?",
+                "confirm_purge_title": "",
                 "database_driver_mismatch": "",
                 "deprecated": "",
                 "disabled": "Deaktivert",
@@ -622,7 +656,8 @@
                 "view_forum_label": "Vis forum (diskusjoner og brukere)",
                 "view_hidden_groups_label": "Vis skjulte gruppeemblemer",
                 "view_last_seen_at_label": "Alltid vis brukers \"sist sett\"-tid",
-                "view_post_ips_label": "Vis innlegg og IP-adresser"
+                "view_post_ips_label": "Vis innlegg og IP-adresser",
+                "view_post_source_label": ""
             },
             "permissions_controls": {
                 "allow_indefinitely_button": "Uendelig",
@@ -710,7 +745,8 @@
             "change_password": {
                 "send_button": "Send epost for tilbakestilling av passord",
                 "text": "Klikk på knappen nedenfor og sjekk eposten din for en link for å tilbakestille passordet ditt.",
-                "title": "=> core.ref.change_password"
+                "title": "=> core.ref.change_password",
+                "too_many_requests_message": ""
             },
             "composer": {
                 "close_tooltip": "Steng",
@@ -748,6 +784,7 @@
                 "cannot_reply_text": "Du har ikke rettigheter til å svare i denne diskusjonen.",
                 "delete_button": "=> core.ref.delete",
                 "delete_confirmation": "Er du sikker på at du vil slette denne diskusjonen?",
+                "delete_confirmation_title": "",
                 "delete_forever_button": "=> core.ref.delete_forever",
                 "log_in_to_reply_button": "Logg inn for å svare",
                 "rename_button": "=> core.ref.rename",
@@ -771,7 +808,8 @@
                 "not_found_message": "Det finnes ingen bruker her med den epostadressen.",
                 "submit_button": "Gjenopprett passord",
                 "text": "Skriv inn epostadressen din så sender vi deg en link for å tilbakestille passordet ditt.",
-                "title": "Glemt passord"
+                "title": "Glemt passord",
+                "too_many_requests_message": ""
             },
             "header": {
                 "admin_button": "Administrasjon",
@@ -825,6 +863,7 @@
             "notifications": {
                 "delete_all_button": "",
                 "delete_all_confirm": "",
+                "delete_all_confirm_title": "",
                 "delete_all_tooltip": "Slett alle varsler",
                 "discussion_renamed_text": "{username} endret tittelen",
                 "empty_text": "Ingen varsler",
@@ -846,6 +885,7 @@
             "post_controls": {
                 "delete_button": "=> core.ref.delete",
                 "delete_confirmation": "Er du sikker på at du ønsker å slette dette innlegget? Denne handlingen kan ikke reverseres.",
+                "delete_confirmation_title": "",
                 "delete_forever_button": "=> core.ref.delete_forever",
                 "edit_button": "=> core.ref.edit",
                 "hide_confirmation": "Er du sikker på at du ønsker å slette dette innlegget?",
@@ -906,13 +946,16 @@
                 },
                 "revoke_access_token": "Trekk tilbake",
                 "revoke_access_token_confirmation": "=> core.ref.generic_confirmation_message",
+                "revoke_access_token_confirmation_title": "",
                 "sessions_heading": "Aktive sesjoner",
                 "session_terminated": "",
                 "session_termination_failed": "En feil oppstod under terminering av sesjoner.",
                 "show_access_token": "Se token",
                 "terminate_all_other_sessions": "Avslutt alle andre sesjoner",
                 "terminate_all_other_sessions_confirmation": "=> core.ref.generic_confirmation_message",
+                "terminate_all_other_sessions_confirmation_title": "",
                 "terminate_session": "Avslutt",
+                "terminate_session_confirmation_title": "",
                 "title": "=> core.ref.security",
                 "token_revoked": "Token trukket tilbake.",
                 "token_item_title": "{title} - {token}",
@@ -972,6 +1015,7 @@
                 "button": "Kontroller",
                 "delete_button": "",
                 "delete_confirmation": "Er du sikker på at du vil slette denne brukeren? Brukerens poster vil IKKE bli slettet.",
+                "delete_confirmation_title": "",
                 "delete_error_message": "Sletting av bruker <i>{username} ({email})</i> feilet",
                 "delete_success_message": "Bruker <i>{username} ({email})</i> ble slettet",
                 "edit_button": "",
@@ -1179,6 +1223,7 @@
                 "gambit_plus_button_a11y_label": "",
                 "gambit_minus_button_a11y_label": "",
                 "title": "",
+                "failed_text": "",
                 "no_results_text": "",
                 "no_search_text": "",
                 "options_heading": "",
@@ -1440,6 +1485,7 @@
             "title_az": "",
             "title_za": "",
             "too_many_login_attempts_message": "",
+            "too_many_password_reset_requests_message": "",
             "top": "",
             "username": "Brukernavn",
             "username_or_email_placeholder": "",

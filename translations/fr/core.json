@@ -37,7 +37,8 @@
                     },
                     "safe_mode_extensions": "Extensions autorisées à démarrer en mode sans échec",
                     "safe_mode_extensions_override_help": "Ce paramètre est remplacé par la clé <code>safe_mode_extensions</code> dans votre fichier <code>config.php</code>. (<b>{extensions}</b>)",
-                    "section_label": "Maintenance"
+                    "section_label": "Maintenance",
+                    "update_help": ""
                 },
                 "fontawesome": {
                     "section_label": "Icônes FontAwesome",
@@ -74,8 +75,6 @@
                     "pause_queue_label": "Mettre en pause la file d'attente {queue}",
                     "pause_help": "Pendant la pause, les processus cessent de récupérer de nouvelles tâches provenant des files d'attente concernées. Les tâches s'accumulent jusqu'à la reprise du traitement. Les tâches déjà en cours ne sont pas affectées.",
                     "section_label": "File d'attente",
-                    "sync_info": "Votre forum utilise un pilote de file d'attente synchrone. Les tâches sont traitées instantanément dans le thread principal.",
-                    "sync_help": "Pour améliorer les performances et l'expérience utilisateur, envisagez d'utiliser le pilote de file d'attente de base de données. Pour plus d'informations, consultez la documentation.",
                     "custom_driver": "Votre forum utilise le pilote de file d'attente {driver}, qui est fourni par une extension.",
                     "retries_label": "Réessais de tâches",
                     "retries_help": "Nombre maximal de tentatives pour exécuter une tâche avant qu'elle ne soit marquée comme ayant échoué. La valeur par défaut est 1.",
@@ -86,7 +85,9 @@
                     "rest_label": "Temps de repos (en secondes)",
                     "rest_help": "Temps d'attente entre les tâches de traitement. La valeur par défaut est 0 seconde.",
                     "backoff_label": "Délai (en secondes)",
-                    "backoff_help": "Délai d'attente avant de réessayer une tâche qui a échoué. La valeur par défaut est 0 seconde."
+                    "backoff_help": "Délai d'attente avant de réessayer une tâche qui a échoué. La valeur par défaut est 0 seconde.",
+                    "sync_info": "Votre forum utilise un pilote de file d'attente synchrone. Les tâches sont traitées instantanément dans le thread principal.",
+                    "sync_help": "Pour améliorer les performances et l'expérience utilisateur, envisagez d'utiliser le pilote de file d'attente de base de données. Pour plus d'informations, consultez la documentation."
                 },
                 "search": {
                     "section_label": "Rechercher des pilotes",
@@ -138,6 +139,7 @@
                 "title": "Avancé"
             },
             "appearance": {
+                "allow_user_color_scheme_help": "",
                 "allow_user_color_scheme_label": "Permettre aux utilisateurs de choisir leur propre thème",
                 "colored_header_label": "Colorisation de l'en-tête",
                 "colors_heading": "Couleurs",
@@ -156,6 +158,8 @@
                 "edit_footer_button": "=> core.ref.custom_footer_title",
                 "edit_header_button": "=> core.ref.custom_header_title",
                 "email_logo_heading": "Logo du courriel",
+                "email_logo_height_help": "",
+                "email_logo_height_label": "",
                 "email_logo_text": "Transférez une image qui s'affichera en haut de vos courriels. Elle sera enregistrée dans un format compatible avec tous les clients de messagerie. Si vous n'en transférez pas, vos courriels afficheront une copie de votre logo. Si vos courriels affichent le titre du forum à la place de votre logo, transférez à nouveau votre logo.",
                 "enter_hex_message": "Veuillez saisir un code de couleur hexadécimal.",
                 "app_icon_background_help": "Remplit les parties transparentes de l'icône de l'application sur iPhone et iPad, la zone qui l'entoure sur Android, ainsi que l'écran de démarrage.",
@@ -175,9 +179,22 @@
                 "logo_text": "Transférez une image qui sera affichée à la place du titre du forum.",
                 "logo_dark_mode_heading": "Logo en mode sombre",
                 "logo_dark_mode_text": "Transférez une autre image qui sera affichée lorsque le mode sombre est activé.",
+                "offered_color_schemes": {
+                    "default_text": "",
+                    "help": "",
+                    "label": "",
+                    "needed_by_default_text": "",
+                    "needs_light_and_dark_text": "",
+                    "offer_label": "",
+                    "offer_scheme_label": ""
+                },
                 "open_as_app_help": "Sur les téléphones, le forum s'ouvre depuis l'écran d'accueil dans une fenêtre distincte, sans la barre d'outils du navigateur, et affiche un écran de démarrage pendant le chargement : l'icône de l'application apparaît en arrière-plan de cet écran, qu'il s'agisse d'un iPhone, d'un iPad ou d'un Android. Une icône d'application est nécessaire.",
                 "open_as_app_label": "Ouvrir en tant qu'application depuis l'écran d'accueil",
                 "sections": {
+                    "color_schemes": {
+                        "description": "",
+                        "label": ""
+                    },
                     "custom_code": {
                         "description": "Ajoutez votre propre code HTML et CSS à chaque page du forum.",
                         "label": "Code personnalisé"
@@ -249,8 +266,6 @@
                     }
                 },
                 "show_language_selector_label": "Afficher le sélecteur de langue",
-                "show_post_source_label": "Afficher la source des messages",
-                "show_post_source_text": "Ajoute une petite mention « via… » à côté de l'auteur des messages publiés via l'API ou une application connectée, et active le filtre par source dans la recherche de messages.",
                 "slug_driver_options": {
                     "discussions": {
                         "default": "Identifiant avec nom générique",
@@ -272,7 +287,9 @@
                 "abandoned_extensions_sync_button": "Vérifier maintenant",
                 "abandoned_extensions_sync_success": "La liste des extensions abandonnées a été mise à jour. {count} extension(s) installée(s) correspondante(s) trouvée(s).",
                 "abandoned_extensions_sync_error": "Impossible de récupérer la liste des extensions abandonnées. Veuillez réessayer plus tard.",
-                "abandoned_extensions_notify_admins_label": "Envoyer un courriel aux administrateurs lorsqu'une extension récemment abandonnée est détectée lors de la vérification hebdomadaire"
+                "abandoned_extensions_notify_admins_label": "Envoyer un courriel aux administrateurs lorsqu'une extension récemment abandonnée est détectée lors de la vérification hebdomadaire",
+                "show_post_source_label": "Afficher la source des messages",
+                "show_post_source_text": "Ajoute une petite mention « via… » à côté de l'auteur des messages publiés via l'API ou une application connectée, et active le filtre par source dans la recherche de messages."
             },
             "create_user": {
                 "email_placeholder": "=> core.ref.email",
@@ -297,6 +314,22 @@
                 "show": "Afficher les annonces",
                 "title": "Annonces",
                 "view_all": "Tout afficher sur discuss.flarum.org"
+            },
+            "queue_health": {
+                "backlog": {
+                    "detail": "",
+                    "label": ""
+                },
+                "not_processing": {
+                    "detail": "",
+                    "detail_never_run": "",
+                    "label": ""
+                },
+                "sync": {
+                    "detail": "",
+                    "detail_no_scheduler": "",
+                    "label": ""
+                }
             },
             "queue_widget": {
                 "title": "File d'attente",
@@ -405,7 +438,9 @@
             "edit_group": {
                 "color_label": "=> core.ref.color",
                 "delete_button": "Supprimer le groupe",
+                "delete_confirm_button": "",
                 "delete_confirmation": "Êtes-vous sûr de vouloir supprimer ce groupe ? Les membres du groupe ne seront pas supprimés.",
+                "delete_confirmation_title": "",
                 "hide_label": "Masquer sur le forum",
                 "icon_label": "=> core.ref.icon",
                 "icon_image_label": "=> core.ref.icon_image",
@@ -505,6 +540,7 @@
                 "abandoned_with_replacement": "Cette extension a été remplacée par {replacement}. Envisagez de migrer vers le paquet de remplacement.",
                 "configure_scopes": "Configurer les champs d'application",
                 "confirm_purge": "La purge supprime toutes les entrées de la base de données et les ressources liées à l'extension. Elle ne désinstallera pas l'extension ; cela doit être effectué depuis Composer. Êtes-vous sûr de vouloir continuer ?",
+                "confirm_purge_title": "",
                 "database_driver_mismatch": "Cette extension ne prend pas en charge le pilote de base de données que vous avez configuré.",
                 "deprecated": "Obsolète",
                 "disabled": "Désactivée",
@@ -622,7 +658,8 @@
                 "view_forum_label": "Voir le forum (discussions et utilisateurs)",
                 "view_hidden_groups_label": "Voir les badges des groupes masqués",
                 "view_last_seen_at_label": "Toujours afficher la dernière connexion des utilisateurs",
-                "view_post_ips_label": "Voir les adresses IP des messages"
+                "view_post_ips_label": "Voir les adresses IP des messages",
+                "view_post_source_label": ""
             },
             "permissions_controls": {
                 "allow_indefinitely_button": "Indéfiniment",
@@ -710,7 +747,8 @@
             "change_password": {
                 "send_button": "Envoyer le courriel de réinitialisation",
                 "text": "Cliquez sur le bouton ci-dessous puis suivez les instructions dans le courriel que vous allez recevoir pour modifier votre mot de passe.",
-                "title": "=> core.ref.change_password"
+                "title": "=> core.ref.change_password",
+                "too_many_requests_message": ""
             },
             "composer": {
                 "close_tooltip": "Fermer",
@@ -748,6 +786,7 @@
                 "cannot_reply_text": "Vous n'avez pas l'autorisation de répondre à cette discussion.",
                 "delete_button": "=> core.ref.delete",
                 "delete_confirmation": "Êtes-vous sûr de vouloir supprimer cette discussion ?",
+                "delete_confirmation_title": "",
                 "delete_forever_button": "=> core.ref.delete_forever",
                 "log_in_to_reply_button": "Répondre",
                 "rename_button": "=> core.ref.rename",
@@ -771,7 +810,8 @@
                 "not_found_message": "Il n'y a aucun utilisateur inscrit avec cette adresse de courriel.",
                 "submit_button": "Récupérer un mot de passe",
                 "text": "Saisissez votre adresse de courriel et nous vous enverrons un lien pour réinitialiser votre mot de passe.",
-                "title": "Mot de passe oublié"
+                "title": "Mot de passe oublié",
+                "too_many_requests_message": ""
             },
             "header": {
                 "admin_button": "Administration",
@@ -825,6 +865,7 @@
             "notifications": {
                 "delete_all_button": "Tout supprimer",
                 "delete_all_confirm": "Êtes-vous sûr(e) de vouloir supprimer toutes les notifications ? Cette action n'est pas réversible",
+                "delete_all_confirm_title": "",
                 "delete_all_tooltip": "Supprimer toutes les notifications",
                 "discussion_renamed_text": "{username} a renommé le titre de la discussion",
                 "empty_text": "Aucune notification",
@@ -846,6 +887,7 @@
             "post_controls": {
                 "delete_button": "=> core.ref.delete",
                 "delete_confirmation": "Êtes-vous sûr de vouloir supprimer définitivement ce message ? Cette action est irréversible.",
+                "delete_confirmation_title": "",
                 "delete_forever_button": "=> core.ref.delete_forever",
                 "edit_button": "=> core.ref.edit",
                 "hide_confirmation": "Êtes-vous sûr de vouloir supprimer ce message ?",
@@ -906,13 +948,16 @@
                 },
                 "revoke_access_token": "Révoquer",
                 "revoke_access_token_confirmation": "=> core.ref.generic_confirmation_message",
+                "revoke_access_token_confirmation_title": "",
                 "sessions_heading": "Sessions actives",
                 "session_terminated": "{count, plural, one {Session terminée} other {# sessions terminées}}.",
                 "session_termination_failed": "Une erreur s'est produite lors de la fermeture de vos sessions.",
                 "show_access_token": "Voir le jeton",
                 "terminate_all_other_sessions": "Mettre fin à toutes les autres sessions",
                 "terminate_all_other_sessions_confirmation": "=> core.ref.generic_confirmation_message",
+                "terminate_all_other_sessions_confirmation_title": "",
                 "terminate_session": "Mettre fin",
+                "terminate_session_confirmation_title": "",
                 "title": "=> core.ref.security",
                 "token_revoked": "Jeton révoqué.",
                 "token_item_title": "{title} - {token}",
@@ -972,6 +1017,7 @@
                 "button": "Commandes",
                 "delete_button": "=> core.ref.delete",
                 "delete_confirmation": "Êtes-vous sûr de vouloir supprimer cet utilisateur ? Ses messages ne seront pas supprimés.",
+                "delete_confirmation_title": "",
                 "delete_error_message": "La suppression de l'utilisateur <i>{username} ({email})</i> a échoué",
                 "delete_success_message": "L'utilisateur <i>{username} ({email})</i> a été supprimé",
                 "edit_button": "=> core.ref.edit",
@@ -1179,6 +1225,7 @@
                 "gambit_plus_button_a11y_label": "Ajouter un filtre positif",
                 "gambit_minus_button_a11y_label": "Ajouter un filtre négatif",
                 "title": "Rechercher",
+                "failed_text": "",
                 "no_results_text": "Il semble qu'il n'y ait aucun résultat ici.",
                 "no_search_text": "Vous n'avez encore effectué aucune recherche.",
                 "options_heading": "Options de recherche",
@@ -1440,6 +1487,7 @@
             "title_az": "Titre (A–Z)",
             "title_za": "Titre (Z–A)",
             "too_many_login_attempts_message": "Trop de tentatives de connexion infructueuses. Veuillez patienter quelques minutes, puis réessayez.",
+            "too_many_password_reset_requests_message": "",
             "top": "Popularité",
             "username": "Nom d'utilisateur",
             "username_or_email_placeholder": "Nom d'utilisateur ou adresse e-mail",

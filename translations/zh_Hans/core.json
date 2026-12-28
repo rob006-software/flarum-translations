@@ -37,7 +37,8 @@
                     },
                     "safe_mode_extensions": "启用扩展程序",
                     "safe_mode_extensions_override_help": "此设置已被 <code>config.php</code> 文件中的 <code>safe_mode_extensions</code> 键值覆盖。(<b>{extensions}</b>)",
-                    "section_label": "维护"
+                    "section_label": "维护",
+                    "update_help": ""
                 },
                 "fontawesome": {
                     "section_label": "FontAwesome 图标",
@@ -74,8 +75,6 @@
                     "pause_queue_label": "暂停 {queue} 队列",
                     "pause_help": "暂停处理受影响队列中的任务，已经开始运行的任务不会受到影响。",
                     "section_label": "队列",
-                    "sync_info": "当前使用同步队列驱动，所有任务均由主线程直接处理。",
-                    "sync_help": "为了更佳的性能和用户体验，建议使用数据库队列驱动。相关信息请查阅文档。",
                     "custom_driver": "当前使用由扩展提供的 {driver} 队列驱动。",
                     "retries_label": "任务重试",
                     "retries_help": "任务失败时的重试次数，默认为 1。",
@@ -86,7 +85,9 @@
                     "rest_label": "任务间隔（秒）",
                     "rest_help": "执行下一个任务前的间隔时间，默认为 0 秒。",
                     "backoff_label": "重试间隔（秒）",
-                    "backoff_help": "任务失败时的重试间隔时间，默认为 0 秒。"
+                    "backoff_help": "任务失败时的重试间隔时间，默认为 0 秒。",
+                    "sync_info": "当前使用同步队列驱动，所有任务均由主线程直接处理。",
+                    "sync_help": "为了更佳的性能和用户体验，建议使用数据库队列驱动。相关信息请查阅文档。"
                 },
                 "search": {
                     "section_label": "搜索驱动",
@@ -138,6 +139,7 @@
                 "title": "高级设置"
             },
             "appearance": {
+                "allow_user_color_scheme_help": "",
                 "allow_user_color_scheme_label": "允许用户切换显示模式",
                 "colored_header_label": "彩色导航栏",
                 "colors_heading": "配色",
@@ -156,6 +158,8 @@
                 "edit_footer_button": "=> core.ref.custom_footer_title",
                 "edit_header_button": "=> core.ref.custom_header_title",
                 "email_logo_heading": "",
+                "email_logo_height_help": "",
+                "email_logo_height_label": "",
                 "email_logo_text": "",
                 "enter_hex_message": "请输入十六进制颜色代码。",
                 "app_icon_background_help": "",
@@ -175,9 +179,22 @@
                 "logo_text": "上传图片，替代论坛名称展示在导航栏左侧。",
                 "logo_dark_mode_heading": "深色模式 Logo",
                 "logo_dark_mode_text": "上传更适合在深色模式下展示的 Logo 图片。",
+                "offered_color_schemes": {
+                    "default_text": "",
+                    "help": "",
+                    "label": "",
+                    "needed_by_default_text": "",
+                    "needs_light_and_dark_text": "",
+                    "offer_label": "",
+                    "offer_scheme_label": ""
+                },
                 "open_as_app_help": "",
                 "open_as_app_label": "",
                 "sections": {
+                    "color_schemes": {
+                        "description": "",
+                        "label": ""
+                    },
                     "custom_code": {
                         "description": "",
                         "label": ""
@@ -249,8 +266,6 @@
                     }
                 },
                 "show_language_selector_label": "允许用户切换语言",
-                "show_post_source_label": "",
-                "show_post_source_text": "",
                 "slug_driver_options": {
                     "discussions": {
                         "default": "ID + Slug",
@@ -297,6 +312,22 @@
                 "show": "显示",
                 "title": "公告",
                 "view_all": "前往 discuss.flarum.org 查看全部"
+            },
+            "queue_health": {
+                "backlog": {
+                    "detail": "",
+                    "label": ""
+                },
+                "not_processing": {
+                    "detail": "",
+                    "detail_never_run": "",
+                    "label": ""
+                },
+                "sync": {
+                    "detail": "",
+                    "detail_no_scheduler": "",
+                    "label": ""
+                }
             },
             "queue_widget": {
                 "title": "队列",
@@ -405,7 +436,9 @@
             "edit_group": {
                 "color_label": "=> core.ref.color",
                 "delete_button": "删除用户组",
+                "delete_confirm_button": "",
                 "delete_confirmation": "确定要删除此用户组吗？此操作不会删除组内成员的账号。",
+                "delete_confirmation_title": "",
                 "hide_label": "在论坛中隐藏",
                 "icon_label": "=> core.ref.icon",
                 "icon_image_label": "",
@@ -505,6 +538,7 @@
                 "abandoned_with_replacement": "此扩展已被 {replacement} 替代，请考虑迁移。",
                 "configure_scopes": "添加标签配置",
                 "confirm_purge": "此操作将清除该扩展的所有数据库记录及相关资源，但不会卸载扩展；如需卸载，请通过 Composer 操作。确定要继续吗？",
+                "confirm_purge_title": "",
                 "database_driver_mismatch": "此扩展不支持你配置的数据库驱动。",
                 "deprecated": "已弃用",
                 "disabled": "关闭",
@@ -622,7 +656,8 @@
                 "view_forum_label": "浏览论坛（讨论和用户）",
                 "view_hidden_groups_label": "查看隐藏的用户组徽章",
                 "view_last_seen_at_label": "始终查看用户最后在线时间",
-                "view_post_ips_label": "查看 IP 地址"
+                "view_post_ips_label": "查看 IP 地址",
+                "view_post_source_label": ""
             },
             "permissions_controls": {
                 "allow_indefinitely_button": "无限制",
@@ -710,7 +745,8 @@
             "change_password": {
                 "send_button": "发送重置密码邮件",
                 "text": "点击按钮发送重置链接到你的邮箱以重置密码。",
-                "title": "=> core.ref.change_password"
+                "title": "=> core.ref.change_password",
+                "too_many_requests_message": ""
             },
             "composer": {
                 "close_tooltip": "关闭",
@@ -748,6 +784,7 @@
                 "cannot_reply_text": "你没有权限回帖。",
                 "delete_button": "=> core.ref.delete",
                 "delete_confirmation": "确定要永久删除这个讨论吗？",
+                "delete_confirmation_title": "",
                 "delete_forever_button": "=> core.ref.delete_forever",
                 "log_in_to_reply_button": "登录以回复",
                 "rename_button": "=> core.ref.rename",
@@ -771,7 +808,8 @@
                 "not_found_message": "此邮箱未注册。",
                 "submit_button": "重置密码",
                 "text": "请输入邮箱地址，我们会向你发送密码重置链接。",
-                "title": "忘记密码"
+                "title": "忘记密码",
+                "too_many_requests_message": ""
             },
             "header": {
                 "admin_button": "管理后台",
@@ -825,6 +863,7 @@
             "notifications": {
                 "delete_all_button": "",
                 "delete_all_confirm": "确定要删除所有通知吗？此操作不可撤销",
+                "delete_all_confirm_title": "",
                 "delete_all_tooltip": "删除所有通知",
                 "discussion_renamed_text": "{username} 更改了标题",
                 "empty_text": "暂无通知",
@@ -846,6 +885,7 @@
             "post_controls": {
                 "delete_button": "=> core.ref.delete",
                 "delete_confirmation": "确定要永久删除这个贴子吗？此操作不可撤销。",
+                "delete_confirmation_title": "",
                 "delete_forever_button": "=> core.ref.delete_forever",
                 "edit_button": "=> core.ref.edit",
                 "hide_confirmation": "确定要删除这个帖子吗？",
@@ -906,13 +946,16 @@
                 },
                 "revoke_access_token": "撤销",
                 "revoke_access_token_confirmation": "=> core.ref.generic_confirmation_message",
+                "revoke_access_token_confirmation_title": "",
                 "sessions_heading": "活动会话",
                 "session_terminated": "{count, plural, one {会话已终止} other {已终止 # 个会话}}。",
                 "session_termination_failed": "终止会话时出现错误。",
                 "show_access_token": "查看令牌",
                 "terminate_all_other_sessions": "终止其他所有会话",
                 "terminate_all_other_sessions_confirmation": "=> core.ref.generic_confirmation_message",
+                "terminate_all_other_sessions_confirmation_title": "",
                 "terminate_session": "终止",
+                "terminate_session_confirmation_title": "",
                 "title": "=> core.ref.security",
                 "token_revoked": "令牌已撤销。",
                 "token_item_title": "{title} - {token}",
@@ -972,6 +1015,7 @@
                 "button": "操作",
                 "delete_button": "=> core.ref.delete",
                 "delete_confirmation": "确定要删除此用户？此账号会被注销，已发布的帖子仍会保留。",
+                "delete_confirmation_title": "",
                 "delete_error_message": "删除用户 <i>{username} ({email})</i> 失败",
                 "delete_success_message": "已删除用户 <i>{username} ({email})</i>",
                 "edit_button": "=> core.ref.edit",
@@ -1179,6 +1223,7 @@
                 "gambit_plus_button_a11y_label": "添加包含条件",
                 "gambit_minus_button_a11y_label": "添加排除条件",
                 "title": "搜索",
+                "failed_text": "",
                 "no_results_text": "似乎没有你要找的内容…",
                 "no_search_text": "想找什么？搜搜看吧……",
                 "options_heading": "筛选项",
@@ -1440,6 +1485,7 @@
             "title_az": "标题（正序）",
             "title_za": "标题（倒序）",
             "too_many_login_attempts_message": "",
+            "too_many_password_reset_requests_message": "",
             "top": "回帖最多",
             "username": "用户名",
             "username_or_email_placeholder": "用户名或邮箱",

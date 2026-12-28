@@ -37,7 +37,8 @@
                     },
                     "safe_mode_extensions": "",
                     "safe_mode_extensions_override_help": "",
-                    "section_label": ""
+                    "section_label": "",
+                    "update_help": ""
                 },
                 "fontawesome": {
                     "section_label": "",
@@ -74,8 +75,6 @@
                     "pause_queue_label": "",
                     "pause_help": "",
                     "section_label": "",
-                    "sync_info": "",
-                    "sync_help": "",
                     "custom_driver": "",
                     "retries_label": "",
                     "retries_help": "",
@@ -86,7 +85,9 @@
                     "rest_label": "",
                     "rest_help": "",
                     "backoff_label": "",
-                    "backoff_help": ""
+                    "backoff_help": "",
+                    "sync_info": "",
+                    "sync_help": ""
                 },
                 "search": {
                     "section_label": "",
@@ -138,6 +139,7 @@
                 "title": ""
             },
             "appearance": {
+                "allow_user_color_scheme_help": "",
                 "allow_user_color_scheme_label": "",
                 "colored_header_label": "Түсті қалпақ",
                 "colors_heading": "Түстер",
@@ -156,6 +158,8 @@
                 "edit_footer_button": "=> core.ref.custom_footer_title",
                 "edit_header_button": "=> core.ref.custom_header_title",
                 "email_logo_heading": "",
+                "email_logo_height_help": "",
+                "email_logo_height_label": "",
                 "email_logo_text": "",
                 "enter_hex_message": "",
                 "app_icon_background_help": "",
@@ -175,9 +179,22 @@
                 "logo_text": "",
                 "logo_dark_mode_heading": "",
                 "logo_dark_mode_text": "",
+                "offered_color_schemes": {
+                    "default_text": "",
+                    "help": "",
+                    "label": "",
+                    "needed_by_default_text": "",
+                    "needs_light_and_dark_text": "",
+                    "offer_label": "",
+                    "offer_scheme_label": ""
+                },
                 "open_as_app_help": "",
                 "open_as_app_label": "",
                 "sections": {
+                    "color_schemes": {
+                        "description": "",
+                        "label": ""
+                    },
                     "custom_code": {
                         "description": "",
                         "label": ""
@@ -249,8 +266,6 @@
                     }
                 },
                 "show_language_selector_label": "",
-                "show_post_source_label": "",
-                "show_post_source_text": "",
                 "slug_driver_options": {
                     "discussions": {
                         "default": "",
@@ -297,6 +312,22 @@
                 "show": "",
                 "title": "",
                 "view_all": ""
+            },
+            "queue_health": {
+                "backlog": {
+                    "detail": "",
+                    "label": ""
+                },
+                "not_processing": {
+                    "detail": "",
+                    "detail_never_run": "",
+                    "label": ""
+                },
+                "sync": {
+                    "detail": "",
+                    "detail_no_scheduler": "",
+                    "label": ""
+                }
             },
             "queue_widget": {
                 "title": "",
@@ -405,7 +436,9 @@
             "edit_group": {
                 "color_label": "",
                 "delete_button": "",
+                "delete_confirm_button": "",
                 "delete_confirmation": "Топты шынымен жойғыңыз келе ме? Бұл топтағы пайдаланушылар ӨШІРІЛМЕЙДІ.",
+                "delete_confirmation_title": "",
                 "hide_label": "Жасырын топ",
                 "icon_label": "",
                 "icon_image_label": "",
@@ -505,6 +538,7 @@
                 "abandoned_with_replacement": "",
                 "configure_scopes": "",
                 "confirm_purge": "",
+                "confirm_purge_title": "",
                 "database_driver_mismatch": "",
                 "deprecated": "",
                 "disabled": "",
@@ -622,7 +656,8 @@
                 "view_forum_label": "Форумды қарау (талқылаулар мен пайдаланушылар)",
                 "view_hidden_groups_label": "Жасырын топтарды қараңыз",
                 "view_last_seen_at_label": "",
-                "view_post_ips_label": "IP мекенжайларын көру"
+                "view_post_ips_label": "IP мекенжайларын көру",
+                "view_post_source_label": ""
             },
             "permissions_controls": {
                 "allow_indefinitely_button": "",
@@ -710,7 +745,8 @@
             "change_password": {
                 "send_button": "Құпия сөзді жіберу",
                 "text": "Құпия сөзді өзгертуге арналған сілтемені электронды почтаға алу үшін төменгі батырманы басыңыз.",
-                "title": "=> core.ref.change_password"
+                "title": "=> core.ref.change_password",
+                "too_many_requests_message": ""
             },
             "composer": {
                 "close_tooltip": "Жабу",
@@ -748,6 +784,7 @@
                 "cannot_reply_text": "Бұл тақырыпқа жауап жазуға рұқсатыңыз жоқ.",
                 "delete_button": "=> core.ref.delete",
                 "delete_confirmation": "Жіпті шынымен жойғыңыз келе ме?",
+                "delete_confirmation_title": "",
                 "delete_forever_button": "=> core.ref.delete_forever",
                 "log_in_to_reply_button": "Жауап беру үшін жүйеге кіріңіз",
                 "rename_button": "=> core.ref.rename",
@@ -771,7 +808,8 @@
                 "not_found_message": "Көрсетілген электрондық поштасы бар пайдаланушылар табылмады.",
                 "submit_button": "Құпия сөзді қалпына келтіру",
                 "text": "Электрондық поштаңызды енгізіңіз, біз сізге құпия сөзді қалпына келтіру үшін сілтеме жібереміз.",
-                "title": "Құпия сөзді ұмыттым"
+                "title": "Құпия сөзді ұмыттым",
+                "too_many_requests_message": ""
             },
             "header": {
                 "admin_button": "Басқару панелі",
@@ -825,6 +863,7 @@
             "notifications": {
                 "delete_all_button": "",
                 "delete_all_confirm": "",
+                "delete_all_confirm_title": "",
                 "delete_all_tooltip": "Барлық хабарландыруларды жою",
                 "discussion_renamed_text": "{username} атауын өзгертті",
                 "empty_text": "Хабарлама жоқ",
@@ -846,6 +885,7 @@
             "post_controls": {
                 "delete_button": "=> core.ref.delete",
                 "delete_confirmation": "Хабарды біржола жойғыңыз келетініне сенімдісіз бе? Бұл әрекетті қайтару мүмкін емес.",
+                "delete_confirmation_title": "",
                 "delete_forever_button": "=> core.ref.delete_forever",
                 "edit_button": "=> core.ref.edit",
                 "hide_confirmation": "Хабарламаны шынымен жойғыңыз келе ме?",
@@ -906,13 +946,16 @@
                 },
                 "revoke_access_token": "Қайтару",
                 "revoke_access_token_confirmation": "=> core.ref.generic_confirmation_message",
+                "revoke_access_token_confirmation_title": "",
                 "sessions_heading": "Белсенді сессиялар",
                 "session_terminated": "{count, plural, one {Сессия түсті} other {# сессиялар түсті}}.",
                 "session_termination_failed": "Сеанстарды аяқтау кезінде қате орын алды.",
                 "show_access_token": "Токенді көру",
                 "terminate_all_other_sessions": "Барлық басқа сеанстарды аяқтаңыз",
                 "terminate_all_other_sessions_confirmation": "=> core.ref.generic_confirmation_message",
+                "terminate_all_other_sessions_confirmation_title": "",
                 "terminate_session": "Аяқтау",
+                "terminate_session_confirmation_title": "",
                 "title": "=> core.ref.security",
                 "token_revoked": "Такен қайтарылған.",
                 "token_item_title": "{title} - {token}",
@@ -972,6 +1015,7 @@
                 "button": "Басқару",
                 "delete_button": "=> core.ref.delete",
                 "delete_confirmation": "Пайдаланушыны шынымен жойғыңыз келе ме? Пайдаланушының жазбалары ӨШІРІЛМЕЙДІ.",
+                "delete_confirmation_title": "",
                 "delete_error_message": "<i>{username} ({email})</i> пайдаланушысын жою мүмкін болмады",
                 "delete_success_message": "<i>{username}{email}</i> қолданушы жойылды",
                 "edit_button": "=> core.ref.edit",
@@ -1179,6 +1223,7 @@
                 "gambit_plus_button_a11y_label": "",
                 "gambit_minus_button_a11y_label": "",
                 "title": "",
+                "failed_text": "",
                 "no_results_text": "",
                 "no_search_text": "",
                 "options_heading": "",
@@ -1440,6 +1485,7 @@
             "title_az": "",
             "title_za": "",
             "too_many_login_attempts_message": "",
+            "too_many_password_reset_requests_message": "",
             "top": "",
             "username": "Қолданушы аты",
             "username_or_email_placeholder": "",

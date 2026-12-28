@@ -37,7 +37,8 @@
                     },
                     "safe_mode_extensions": "",
                     "safe_mode_extensions_override_help": "",
-                    "section_label": ""
+                    "section_label": "",
+                    "update_help": ""
                 },
                 "fontawesome": {
                     "section_label": "",
@@ -74,8 +75,6 @@
                     "pause_queue_label": "",
                     "pause_help": "",
                     "section_label": "",
-                    "sync_info": "",
-                    "sync_help": "",
                     "custom_driver": "",
                     "retries_label": "",
                     "retries_help": "",
@@ -86,7 +85,9 @@
                     "rest_label": "",
                     "rest_help": "",
                     "backoff_label": "",
-                    "backoff_help": ""
+                    "backoff_help": "",
+                    "sync_info": "",
+                    "sync_help": ""
                 },
                 "search": {
                     "section_label": "",
@@ -138,6 +139,7 @@
                 "title": ""
             },
             "appearance": {
+                "allow_user_color_scheme_help": "",
                 "allow_user_color_scheme_label": "",
                 "colored_header_label": "Zaglavlje u boji",
                 "colors_heading": "Boje",
@@ -156,6 +158,8 @@
                 "edit_footer_button": "=> core.ref.custom_footer_title",
                 "edit_header_button": "=> core.ref.custom_header_title",
                 "email_logo_heading": "",
+                "email_logo_height_help": "",
+                "email_logo_height_label": "",
                 "email_logo_text": "",
                 "enter_hex_message": "Unesite heksadecimalni kod boje.",
                 "app_icon_background_help": "",
@@ -175,9 +179,22 @@
                 "logo_text": "Otpremite sliku koja će biti prikazana umesto naziva foruma.",
                 "logo_dark_mode_heading": "",
                 "logo_dark_mode_text": "",
+                "offered_color_schemes": {
+                    "default_text": "",
+                    "help": "",
+                    "label": "",
+                    "needed_by_default_text": "",
+                    "needs_light_and_dark_text": "",
+                    "offer_label": "",
+                    "offer_scheme_label": ""
+                },
                 "open_as_app_help": "",
                 "open_as_app_label": "",
                 "sections": {
+                    "color_schemes": {
+                        "description": "",
+                        "label": ""
+                    },
                     "custom_code": {
                         "description": "",
                         "label": ""
@@ -249,8 +266,6 @@
                     }
                 },
                 "show_language_selector_label": "Prikaži opciju za odabir jezika",
-                "show_post_source_label": "",
-                "show_post_source_text": "",
                 "slug_driver_options": {
                     "discussions": {
                         "default": "",
@@ -297,6 +312,22 @@
                 "show": "Prikaži obaveštenja",
                 "title": "Obaveštenja",
                 "view_all": "Pogledaj sve na discuss.flarum.org"
+            },
+            "queue_health": {
+                "backlog": {
+                    "detail": "",
+                    "label": ""
+                },
+                "not_processing": {
+                    "detail": "",
+                    "detail_never_run": "",
+                    "label": ""
+                },
+                "sync": {
+                    "detail": "",
+                    "detail_no_scheduler": "",
+                    "label": ""
+                }
             },
             "queue_widget": {
                 "title": "",
@@ -405,7 +436,9 @@
             "edit_group": {
                 "color_label": "=> core.ref.color",
                 "delete_button": "Izbriši grupu",
+                "delete_confirm_button": "",
                 "delete_confirmation": "Da li ste sigurni da želite da izbrišete ovu grupu? Članovi grupe neće biti izbrisani.",
+                "delete_confirmation_title": "",
                 "hide_label": "Sakrij na forumu",
                 "icon_label": "=> core.ref.icon",
                 "icon_image_label": "",
@@ -505,6 +538,7 @@
                 "abandoned_with_replacement": "Ovaj dodatak je zamenjen dodatkom {replacement}. Razmotrite prelazak na zamenski paket.",
                 "configure_scopes": "Podesite opsege",
                 "confirm_purge": "Čišćenje će ukloniti sve unose baze podataka i resurse koji su povezani sa dodatkom. Neće deinstalirati dodatak; to se mora uraditi preko Composera. Da li ste sigurni da želite da nastavite?",
+                "confirm_purge_title": "",
                 "database_driver_mismatch": "",
                 "deprecated": "Zastarelo",
                 "disabled": "Onemogućeno",
@@ -622,7 +656,8 @@
                 "view_forum_label": "Pregled foruma (teme i korisnici)",
                 "view_hidden_groups_label": "Pregled bedževa skrivenih grupa",
                 "view_last_seen_at_label": "Pregled poslednje aktivnosti korisnika",
-                "view_post_ips_label": "Pregled IP adresa odgovora"
+                "view_post_ips_label": "Pregled IP adresa odgovora",
+                "view_post_source_label": ""
             },
             "permissions_controls": {
                 "allow_indefinitely_button": "Neograničeno",
@@ -710,7 +745,8 @@
             "change_password": {
                 "send_button": "Pošalji e-poštu za promenu lozinke",
                 "text": "Kliknite na dugme ispod kako biste dobili e-poštu za promenu lozinke.",
-                "title": "=> core.ref.change_password"
+                "title": "=> core.ref.change_password",
+                "too_many_requests_message": ""
             },
             "composer": {
                 "close_tooltip": "Zatvori",
@@ -748,6 +784,7 @@
                 "cannot_reply_text": "Nemate dozvolu da odgovorite.",
                 "delete_button": "=> core.ref.delete",
                 "delete_confirmation": "Da li ste sigurni da želite da izbrišete ovu temu?",
+                "delete_confirmation_title": "",
                 "delete_forever_button": "=> core.ref.delete_forever",
                 "log_in_to_reply_button": "Prijavite se da biste odgovorili",
                 "rename_button": "=> core.ref.rename",
@@ -771,7 +808,8 @@
                 "not_found_message": "Nijedan korisnik nije registrovan sa tom e-poštom.",
                 "submit_button": "Pošalji",
                 "text": "Unesite svoju e-poštu i poslaćemo Vam vezu za promenu lozinke.",
-                "title": "Zaboravljena lozinka"
+                "title": "Zaboravljena lozinka",
+                "too_many_requests_message": ""
             },
             "header": {
                 "admin_button": "Administracija",
@@ -825,6 +863,7 @@
             "notifications": {
                 "delete_all_button": "",
                 "delete_all_confirm": "",
+                "delete_all_confirm_title": "",
                 "delete_all_tooltip": "Izbriši sva obaveštenja",
                 "discussion_renamed_text": "{username} je promenio/la naslov diskusije",
                 "empty_text": "Nema obaveštenja",
@@ -846,6 +885,7 @@
             "post_controls": {
                 "delete_button": "=> core.ref.delete",
                 "delete_confirmation": "Da li ste sigurni da želite zauvek izbrisati ovaj odgovor? Ova radnja se ne može opozvati.",
+                "delete_confirmation_title": "",
                 "delete_forever_button": "=> core.ref.delete_forever",
                 "edit_button": "=> core.ref.edit",
                 "hide_confirmation": "Da li ste sigurni da želite da izbrišete ovaj odgovor?",
@@ -906,13 +946,16 @@
                 },
                 "revoke_access_token": "Opozovi",
                 "revoke_access_token_confirmation": "=> core.ref.generic_confirmation_message",
+                "revoke_access_token_confirmation_title": "",
                 "sessions_heading": "Aktivne sesije",
                 "session_terminated": "{count, plural, one {Sesija je prekinuta} few {# sesije su prekinute} other {# sesija je prekinuto}}.",
                 "session_termination_failed": "Dogodila se greška prilikom prekidanja vaših sesija.",
                 "show_access_token": "Pogledaj token",
                 "terminate_all_other_sessions": "Završi sve ostale sesije",
                 "terminate_all_other_sessions_confirmation": "=> core.ref.generic_confirmation_message",
+                "terminate_all_other_sessions_confirmation_title": "",
                 "terminate_session": "Završi",
+                "terminate_session_confirmation_title": "",
                 "title": "=> core.ref.security",
                 "token_revoked": "Token je opozvan.",
                 "token_item_title": "{title} - {token}",
@@ -972,6 +1015,7 @@
                 "button": "Opcije",
                 "delete_button": "=> core.ref.delete",
                 "delete_confirmation": "Da li ste sigurni da želite da izbrišete ovog korisnika? Odgovori korisnika NEĆE biti izbrisani.",
+                "delete_confirmation_title": "",
                 "delete_error_message": "Brisanje korisnika <i>{username} ({email})</i> nije uspelo",
                 "delete_success_message": "Korisnik <i>{username} ({email})</i> je uspešno izbrisan",
                 "edit_button": "=> core.ref.edit",
@@ -1179,6 +1223,7 @@
                 "gambit_plus_button_a11y_label": "",
                 "gambit_minus_button_a11y_label": "",
                 "title": "",
+                "failed_text": "",
                 "no_results_text": "",
                 "no_search_text": "",
                 "options_heading": "",
@@ -1440,6 +1485,7 @@
             "title_az": "",
             "title_za": "",
             "too_many_login_attempts_message": "",
+            "too_many_password_reset_requests_message": "",
             "top": "",
             "username": "Korisničko ime",
             "username_or_email_placeholder": "",

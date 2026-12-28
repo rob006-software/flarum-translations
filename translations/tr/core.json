@@ -37,7 +37,8 @@
                     },
                     "safe_mode_extensions": "Güvenli modda yüklenmesine izin verilen uzantılar",
                     "safe_mode_extensions_override_help": "Bu ayar, <code>config.php</code> dosyanızdaki <code>safe_mode_extensions</code> anahtarı tarafından geçersiz kılınmaktadır. (<b>{extensions}</b>)",
-                    "section_label": "Bakım"
+                    "section_label": "Bakım",
+                    "update_help": ""
                 },
                 "fontawesome": {
                     "section_label": "FontAwesome Simgeleri",
@@ -74,8 +75,6 @@
                     "pause_queue_label": "{queue} kuyruğunu duraklat",
                     "pause_help": "Duraklatıldığında, işçiler etkilenen kuyruklardan yeni işler almayı durdurur; işler, işleme yeniden başlatılana kadar birikir. Halihazırda çalışan işler etkilenmez.",
                     "section_label": "Kuyruk",
-                    "sync_info": "Forumunuz eşzamanlı kuyruk sürücüsü kullanıyor. İşler ana işlem iş parçacığında anında işlenmektedir.",
-                    "sync_help": "Daha iyi performans ve kullanıcı deneyimi için veritabanı kuyruk sürücüsünü kullanmayı düşünün. Daha fazla bilgi için belgelere göz atın.",
                     "custom_driver": "Forumunuz, bir uzantı tarafından sağlanan {driver} kuyruk sürücüsünü kullanıyor.",
                     "retries_label": "İş Tekrar Deneme Sayısı",
                     "retries_help": "Bir işi başarısız olarak işaretlemeden önce en fazla kaç kez deneneceği. Varsayılan değer 1'dir.",
@@ -86,7 +85,9 @@
                     "rest_label": "Bekleme Süresi (saniye)",
                     "rest_help": "İşler arasında beklenecek süre. Varsayılan değer 0 saniyedir.",
                     "backoff_label": "Geri Çekilme Süresi (saniye)",
-                    "backoff_help": "Başarısız bir işi yeniden denemeden önce beklenecek süre. Varsayılan değer 0 saniyedir."
+                    "backoff_help": "Başarısız bir işi yeniden denemeden önce beklenecek süre. Varsayılan değer 0 saniyedir.",
+                    "sync_info": "Forumunuz eşzamanlı kuyruk sürücüsü kullanıyor. İşler ana işlem iş parçacığında anında işlenmektedir.",
+                    "sync_help": "Daha iyi performans ve kullanıcı deneyimi için veritabanı kuyruk sürücüsünü kullanmayı düşünün. Daha fazla bilgi için belgelere göz atın."
                 },
                 "search": {
                     "section_label": "Arama Sürücüleri",
@@ -138,6 +139,7 @@
                 "title": "Gelişmiş"
             },
             "appearance": {
+                "allow_user_color_scheme_help": "",
                 "allow_user_color_scheme_label": "Kullanıcıların kendi renk düzenlerini seçmelerine izin ver",
                 "colored_header_label": "Renkli Üstbilgi",
                 "colors_heading": "Renkler",
@@ -156,6 +158,8 @@
                 "edit_footer_button": "=> core.ref.custom_footer_title",
                 "edit_header_button": "=> core.ref.custom_header_title",
                 "email_logo_heading": "E-posta logosu",
+                "email_logo_height_help": "",
+                "email_logo_height_label": "",
                 "email_logo_text": "E-postaların üst kısmında görüntülenecek bir görsel yükleyin. Görsel, tüm e-posta istemcilerinin görüntüleyebileceği bir biçimde kaydedilir. Görsel yüklemezseniz e-postalarda mevcut logonuzun bir kopyası kullanılır. E-postalarınızda logo yerine forum başlığı görünüyorsa logonuzu yeniden yükleyin.",
                 "enter_hex_message": "Lütfen onaltılık bir renk kodu gir.",
                 "app_icon_background_help": "",
@@ -175,9 +179,22 @@
                 "logo_text": "Forum başlığının yerine görüntülenecek bir görsel yükle.",
                 "logo_dark_mode_heading": "Koyu mod logosu",
                 "logo_dark_mode_text": "Koyu mod etkinken gösterilecek alternatif bir logo yükleyin.",
+                "offered_color_schemes": {
+                    "default_text": "",
+                    "help": "",
+                    "label": "",
+                    "needed_by_default_text": "",
+                    "needs_light_and_dark_text": "",
+                    "offer_label": "",
+                    "offer_scheme_label": ""
+                },
                 "open_as_app_help": "",
                 "open_as_app_label": "",
                 "sections": {
+                    "color_schemes": {
+                        "description": "",
+                        "label": ""
+                    },
                     "custom_code": {
                         "description": "",
                         "label": ""
@@ -249,8 +266,6 @@
                     }
                 },
                 "show_language_selector_label": "Dil seçiciyi göster",
-                "show_post_source_label": "",
-                "show_post_source_text": "",
                 "slug_driver_options": {
                     "discussions": {
                         "default": "Kısa adla birlikte ID",
@@ -297,6 +312,22 @@
                 "show": "Duyuruları göster",
                 "title": "Duyurular",
                 "view_all": "Tümünü discuss.flarum.org üzerinde görüntüle"
+            },
+            "queue_health": {
+                "backlog": {
+                    "detail": "",
+                    "label": ""
+                },
+                "not_processing": {
+                    "detail": "",
+                    "detail_never_run": "",
+                    "label": ""
+                },
+                "sync": {
+                    "detail": "",
+                    "detail_no_scheduler": "",
+                    "label": ""
+                }
             },
             "queue_widget": {
                 "title": "Kuyruk",
@@ -405,7 +436,9 @@
             "edit_group": {
                 "color_label": "=> core.ref.color",
                 "delete_button": "Grubu Sil",
+                "delete_confirm_button": "",
                 "delete_confirmation": "Bu grubu silmek istediğine emin misin? Grup üyeleri silinmeyecek.",
+                "delete_confirmation_title": "",
                 "hide_label": "Forumda gizle",
                 "icon_label": "=> core.ref.icon",
                 "icon_image_label": "",
@@ -505,6 +538,7 @@
                 "abandoned_with_replacement": "Bu uzantı {replacement} ile değiştirildi. Yeni pakete geçiş yapmayı değerlendirin.",
                 "configure_scopes": "Kapsamları Yapılandır",
                 "confirm_purge": "Temizleme, uzantıyla ilgili tüm veritabanı girdilerini ve varlıkları kaldıracaktır. Uzantıyı kaldırmaz; kaldırma işlemi Composer aracılığıyla yapılmalıdır. Devam etmek istediğine emin misin?",
+                "confirm_purge_title": "",
                 "database_driver_mismatch": "Bu uzantı, yapılandırılmış veritabanı sürücünüzü desteklemiyor.",
                 "deprecated": "Kullanımdan Kaldırıldı",
                 "disabled": "Etkisizleştirildi",
@@ -622,7 +656,8 @@
                 "view_forum_label": "Forumu görüntüle (tartışmalar ve kullanıcılar)",
                 "view_hidden_groups_label": "Gizli kullanıcı grubu rozetlerini göster",
                 "view_last_seen_at_label": "Son görülme zamanını görüntüle",
-                "view_post_ips_label": "Gönderilerde IP adresini görüntüle"
+                "view_post_ips_label": "Gönderilerde IP adresini görüntüle",
+                "view_post_source_label": ""
             },
             "permissions_controls": {
                 "allow_indefinitely_button": "Sonsuza kadar",
@@ -710,7 +745,8 @@
             "change_password": {
                 "send_button": "Şifre sıfırlama e-postası gönder",
                 "text": "Aşağıdaki düğmeye tıklayın ve şifrenizi değiştirmek için e-postanızı kontrol edin.",
-                "title": "=> core.ref.change_password"
+                "title": "=> core.ref.change_password",
+                "too_many_requests_message": ""
             },
             "composer": {
                 "close_tooltip": "Kapat",
@@ -748,6 +784,7 @@
                 "cannot_reply_text": "Bu tartışmaya yanıt verme yetkin yok.",
                 "delete_button": "=> core.ref.delete",
                 "delete_confirmation": "Bu tartışmayı silmek istediğine emin misin?",
+                "delete_confirmation_title": "",
                 "delete_forever_button": "=> core.ref.delete_forever",
                 "log_in_to_reply_button": "Yanıt için giriş yap",
                 "rename_button": "=> core.ref.rename",
@@ -771,7 +808,8 @@
                 "not_found_message": "Bu e-posta adresine kayıtlı kullanıcı yok.",
                 "submit_button": "Şifremi Sıfırla",
                 "text": "E-posta adresinizi girin ve size şifre sıfırlama bağlantısı göndereceğiz.",
-                "title": "Şifremi Unuttum"
+                "title": "Şifremi Unuttum",
+                "too_many_requests_message": ""
             },
             "header": {
                 "admin_button": "Yönetim",
@@ -825,6 +863,7 @@
             "notifications": {
                 "delete_all_button": "",
                 "delete_all_confirm": "Tüm bildirimleri silmek istediğinizden emin misiniz? Bu işlem geri alınamaz",
+                "delete_all_confirm_title": "",
                 "delete_all_tooltip": "Tüm bildirimleri sil",
                 "discussion_renamed_text": "{username} başlığı değiştirdi",
                 "empty_text": "Bildirim Yok",
@@ -846,6 +885,7 @@
             "post_controls": {
                 "delete_button": "=> core.ref.delete",
                 "delete_confirmation": "Bu gönderiyi kalıcı olarak silmek istediğinize emin misiniz? Bu işlem geri alınamaz.",
+                "delete_confirmation_title": "",
                 "delete_forever_button": "=> core.ref.delete_forever",
                 "edit_button": "=> core.ref.edit",
                 "hide_confirmation": "Bu gönderiyi silmek istediğinize emin misiniz?",
@@ -906,13 +946,16 @@
                 },
                 "revoke_access_token": "Geri çek",
                 "revoke_access_token_confirmation": "=> core.ref.generic_confirmation_message",
+                "revoke_access_token_confirmation_title": "",
                 "sessions_heading": "Aktif Oturumlar",
                 "session_terminated": "{count, plural, one {Oturum sonlandırıldı} other {# Oturum sonlandırıldı}}.",
                 "session_termination_failed": "Oturumlarınız sonlandırılırken bir hata oluştu.",
                 "show_access_token": "Jetonu Görüntüle",
                 "terminate_all_other_sessions": "Diğer tüm oturumları sonlandır",
                 "terminate_all_other_sessions_confirmation": "=> core.ref.generic_confirmation_message",
+                "terminate_all_other_sessions_confirmation_title": "",
                 "terminate_session": "Sonlandır",
+                "terminate_session_confirmation_title": "",
                 "title": "=> core.ref.security",
                 "token_revoked": "Jeton iptal edildi.",
                 "token_item_title": "{title} - {token}",
@@ -972,6 +1015,7 @@
                 "button": "Seçenekler",
                 "delete_button": "=> core.ref.delete",
                 "delete_confirmation": "Bu kullanıcıyı silmek istediğinize emin misiniz? Kullanıcının tüm gönderileri silinecek.",
+                "delete_confirmation_title": "",
                 "delete_error_message": "<i>{username} ({email})</i> adlı kullanıcının silinmesi başarısız oldu",
                 "delete_success_message": "<i>{username} ({email})</i> silindi",
                 "edit_button": "=> core.ref.edit",
@@ -1179,6 +1223,7 @@
                 "gambit_plus_button_a11y_label": "Pozitif filtre ekle",
                 "gambit_minus_button_a11y_label": "Negatif filtre ekle",
                 "title": "Ara",
+                "failed_text": "",
                 "no_results_text": "Burada hiç sonuç yok gibi görünüyor.",
                 "no_search_text": "Henüz bir arama yapmadınız.",
                 "options_heading": "Arama seçenekleri",
@@ -1440,6 +1485,7 @@
             "title_az": "Başlık (A–Z)",
             "title_za": "Başlık (Z–A)",
             "too_many_login_attempts_message": "Çok fazla başarısız giriş denemesi yapıldı. Lütfen birkaç dakika bekleyip tekrar deneyin.",
+            "too_many_password_reset_requests_message": "",
             "top": "Popüler",
             "username": "Kullanıcı Adı",
             "username_or_email_placeholder": "Kullanıcı Adı ya da E-posta",

@@ -37,7 +37,8 @@
                     },
                     "safe_mode_extensions": "",
                     "safe_mode_extensions_override_help": "",
-                    "section_label": ""
+                    "section_label": "",
+                    "update_help": ""
                 },
                 "fontawesome": {
                     "section_label": "",
@@ -74,8 +75,6 @@
                     "pause_queue_label": "",
                     "pause_help": "",
                     "section_label": "",
-                    "sync_info": "",
-                    "sync_help": "",
                     "custom_driver": "",
                     "retries_label": "",
                     "retries_help": "",
@@ -86,7 +85,9 @@
                     "rest_label": "",
                     "rest_help": "",
                     "backoff_label": "",
-                    "backoff_help": ""
+                    "backoff_help": "",
+                    "sync_info": "",
+                    "sync_help": ""
                 },
                 "search": {
                     "section_label": "",
@@ -138,6 +139,7 @@
                 "title": ""
             },
             "appearance": {
+                "allow_user_color_scheme_help": "",
                 "allow_user_color_scheme_label": "",
                 "colored_header_label": "Koloreztatutako orriburua",
                 "colors_heading": "Koloreak",
@@ -156,6 +158,8 @@
                 "edit_footer_button": "=> core.ref.custom_footer_title",
                 "edit_header_button": "=> core.ref.custom_header_title",
                 "email_logo_heading": "",
+                "email_logo_height_help": "",
+                "email_logo_height_label": "",
                 "email_logo_text": "",
                 "enter_hex_message": "Mesedez, idatzi kolore hexadezimal kolorea.",
                 "app_icon_background_help": "",
@@ -175,9 +179,22 @@
                 "logo_text": "Igo foroaren izenburuaren ordez agertuko den irudia.",
                 "logo_dark_mode_heading": "",
                 "logo_dark_mode_text": "",
+                "offered_color_schemes": {
+                    "default_text": "",
+                    "help": "",
+                    "label": "",
+                    "needed_by_default_text": "",
+                    "needs_light_and_dark_text": "",
+                    "offer_label": "",
+                    "offer_scheme_label": ""
+                },
                 "open_as_app_help": "",
                 "open_as_app_label": "",
                 "sections": {
+                    "color_schemes": {
+                        "description": "",
+                        "label": ""
+                    },
                     "custom_code": {
                         "description": "",
                         "label": ""
@@ -249,8 +266,6 @@
                     }
                 },
                 "show_language_selector_label": "Erakutsi hizkuntza aukeratzeko menua",
-                "show_post_source_label": "",
-                "show_post_source_text": "",
                 "slug_driver_options": {
                     "discussions": {
                         "default": "",
@@ -297,6 +312,22 @@
                 "show": "",
                 "title": "",
                 "view_all": ""
+            },
+            "queue_health": {
+                "backlog": {
+                    "detail": "",
+                    "label": ""
+                },
+                "not_processing": {
+                    "detail": "",
+                    "detail_never_run": "",
+                    "label": ""
+                },
+                "sync": {
+                    "detail": "",
+                    "detail_no_scheduler": "",
+                    "label": ""
+                }
             },
             "queue_widget": {
                 "title": "",
@@ -405,7 +436,9 @@
             "edit_group": {
                 "color_label": "=> core.ref.color",
                 "delete_button": "Borratu taldea",
+                "delete_confirm_button": "",
                 "delete_confirmation": "Seguru zude talde hau borratu nahi duzula? Tade hauen barruan dauden erabiltzaileak EZ dira ezabatuko.",
+                "delete_confirmation_title": "",
                 "hide_label": "Ezkutatu foruan",
                 "icon_label": "=> core.ref.icon",
                 "icon_image_label": "",
@@ -505,6 +538,7 @@
                 "abandoned_with_replacement": "",
                 "configure_scopes": "",
                 "confirm_purge": "",
+                "confirm_purge_title": "",
                 "database_driver_mismatch": "",
                 "deprecated": "",
                 "disabled": "Desaktibatuta",
@@ -622,7 +656,8 @@
                 "view_forum_label": "",
                 "view_hidden_groups_label": "Ikusi ezkutatutako taldeak",
                 "view_last_seen_at_label": "Ikusi beste erabiltzaileen azken konexioa",
-                "view_post_ips_label": "Ikusi postaren IP helbidea"
+                "view_post_ips_label": "Ikusi postaren IP helbidea",
+                "view_post_source_label": ""
             },
             "permissions_controls": {
                 "allow_indefinitely_button": "Indefinitua",
@@ -710,7 +745,8 @@
             "change_password": {
                 "send_button": "Bidali pasahitza aldatzeko emaila",
                 "text": "Sakatu botoia eta pasahitza aldatzeko emaila bidaliko zaizu.",
-                "title": "=> core.ref.change_password"
+                "title": "=> core.ref.change_password",
+                "too_many_requests_message": ""
             },
             "composer": {
                 "close_tooltip": "Itxi",
@@ -748,6 +784,7 @@
                 "cannot_reply_text": "Ez duzu erantzuteko baimenik.",
                 "delete_button": "=> core.ref.delete",
                 "delete_confirmation": "Seguru zaude eztabaida borratu nahi duzula?",
+                "delete_confirmation_title": "",
                 "delete_forever_button": "=> core.ref.delete_forever",
                 "log_in_to_reply_button": "Hasi saioa erantzuteko",
                 "rename_button": "=> core.ref.rename",
@@ -771,7 +808,8 @@
                 "not_found_message": "Ez dago helbide elektroniko hori erabiltzen duen Erabiltzilerik.",
                 "submit_button": "Gogoreatu pasahitza",
                 "text": "Idatzi email helbidea pasahitza berreskuratzeko linka jasotzeko.",
-                "title": "Ahaztu dut pasahitza"
+                "title": "Ahaztu dut pasahitza",
+                "too_many_requests_message": ""
             },
             "header": {
                 "admin_button": "Aginte-mahia",
@@ -825,6 +863,7 @@
             "notifications": {
                 "delete_all_button": "",
                 "delete_all_confirm": "",
+                "delete_all_confirm_title": "",
                 "delete_all_tooltip": "",
                 "discussion_renamed_text": "{username} aldatu du izenburua",
                 "empty_text": "Notifikazio gabe",
@@ -846,6 +885,7 @@
             "post_controls": {
                 "delete_button": "=> core.ref.delete",
                 "delete_confirmation": "Seguru zaude posta betirako borratu nahi duzula? Akzio hau ezin da desegin.",
+                "delete_confirmation_title": "",
                 "delete_forever_button": "=> core.ref.delete_forever",
                 "edit_button": "=> core.ref.edit",
                 "hide_confirmation": "Seguru zaude post hau borratu nahi duzula?",
@@ -906,13 +946,16 @@
                 },
                 "revoke_access_token": "",
                 "revoke_access_token_confirmation": "",
+                "revoke_access_token_confirmation_title": "",
                 "sessions_heading": "",
                 "session_terminated": "",
                 "session_termination_failed": "",
                 "show_access_token": "",
                 "terminate_all_other_sessions": "",
                 "terminate_all_other_sessions_confirmation": "",
+                "terminate_all_other_sessions_confirmation_title": "",
                 "terminate_session": "",
+                "terminate_session_confirmation_title": "",
                 "title": "",
                 "token_revoked": "",
                 "token_item_title": "",
@@ -972,6 +1015,7 @@
                 "button": "Kontrola",
                 "delete_button": "=> core.ref.delete",
                 "delete_confirmation": "Seguru zaude erabiltzile hau borratu nahi duzula? Erabiltzailearen postak EZ dira borratuko.",
+                "delete_confirmation_title": "",
                 "delete_error_message": "<i>{username} ({email})</i> erabiltzilearen borraketan arazoa suertatu da",
                 "delete_success_message": "<i>{username} ({email})</i> erabiltzailea borratu da",
                 "edit_button": "=> core.ref.edit",
@@ -1179,6 +1223,7 @@
                 "gambit_plus_button_a11y_label": "",
                 "gambit_minus_button_a11y_label": "",
                 "title": "",
+                "failed_text": "",
                 "no_results_text": "",
                 "no_search_text": "",
                 "options_heading": "",
@@ -1440,6 +1485,7 @@
             "title_az": "",
             "title_za": "",
             "too_many_login_attempts_message": "",
+            "too_many_password_reset_requests_message": "",
             "top": "",
             "username": "Erabiltzaile izena",
             "username_or_email_placeholder": "",

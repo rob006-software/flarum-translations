@@ -37,7 +37,8 @@
                     },
                     "safe_mode_extensions": "Розширення, які дозволено завантажувати в безпечному режимі",
                     "safe_mode_extensions_override_help": "Це налаштування перевизначено ключем <code>safe_mode_extensions</code> у файлі <code>config.php</code>. (<b>{extensions}</b>)",
-                    "section_label": "Обслуговування"
+                    "section_label": "Обслуговування",
+                    "update_help": ""
                 },
                 "fontawesome": {
                     "section_label": "Значки FontAwesome",
@@ -74,8 +75,6 @@
                     "pause_queue_label": "Призупинити чергу {queue}",
                     "pause_help": "Під час призупинення обробники не беруть нових завдань із відповідних черг. Завдання накопичуються, доки обробку не буде відновлено. Завдання, що вже виконуються, не зачіпаються.",
                     "section_label": "Черга",
-                    "sync_info": "Ваш форум використовує синхронний драйвер черги. Завдання виконуються негайно в основному потоці процесу.",
-                    "sync_help": "Для кращої швидкодії та зручності користувачів розгляньте використання драйвера черги на основі бази даних. Докладніше — у документації.",
                     "custom_driver": "Ваш форум використовує драйвер черги {driver}, наданий розширенням.",
                     "retries_label": "Повторні спроби виконання завдання",
                     "retries_help": "Максимальна кількість спроб виконання завдання, перш ніж воно вважатиметься невдалим. Типово — 1.",
@@ -86,7 +85,9 @@
                     "rest_label": "Пауза між завданнями (секунди)",
                     "rest_help": "Час очікування між виконанням завдань. Типово — 0 секунд.",
                     "backoff_label": "Затримка перед повторною спробою (секунди)",
-                    "backoff_help": "Час очікування перед повторною спробою виконати невдале завдання. Типово — 0 секунд."
+                    "backoff_help": "Час очікування перед повторною спробою виконати невдале завдання. Типово — 0 секунд.",
+                    "sync_info": "Ваш форум використовує синхронний драйвер черги. Завдання виконуються негайно в основному потоці процесу.",
+                    "sync_help": "Для кращої швидкодії та зручності користувачів розгляньте використання драйвера черги на основі бази даних. Докладніше — у документації."
                 },
                 "search": {
                     "section_label": "Драйвери пошуку",
@@ -138,6 +139,7 @@
                 "title": "Просунутий"
             },
             "appearance": {
+                "allow_user_color_scheme_help": "",
                 "allow_user_color_scheme_label": "Дозволити користувачам вибирати власну колірну схему",
                 "colored_header_label": "Кольорова шапка",
                 "colors_heading": "Кольори",
@@ -156,6 +158,8 @@
                 "edit_footer_button": "=> core.ref.custom_footer_title",
                 "edit_header_button": "=> core.ref.custom_header_title",
                 "email_logo_heading": "Логотип для електронних листів",
+                "email_logo_height_help": "",
+                "email_logo_height_label": "",
                 "email_logo_text": "Завантажте зображення для верхньої частини електронних листів. Воно зберігається у форматі, який підтримують усі поштові клієнти. Якщо ви не завантажите окреме зображення, у листах використовуватиметься копія вашого логотипа. Якщо замість логотипа відображається назва форуму, завантажте логотип повторно.",
                 "enter_hex_message": "Будь ласка, введіть код кольору в HEX-форматі.",
                 "app_icon_background_help": "Заповнює прозорі ділянки піктограми застосунку на iPhone та iPad і простір довкола неї на Android. Також використовується на екрані запуску.",
@@ -175,9 +179,22 @@
                 "logo_text": "Завантаження зображення, яке буде відображатися замість заголовка форуму.",
                 "logo_dark_mode_heading": "Логотип для темного режиму",
                 "logo_dark_mode_text": "Завантажте інший логотип, який відображатиметься в темному режимі.",
+                "offered_color_schemes": {
+                    "default_text": "",
+                    "help": "",
+                    "label": "",
+                    "needed_by_default_text": "",
+                    "needs_light_and_dark_text": "",
+                    "offer_label": "",
+                    "offer_scheme_label": ""
+                },
                 "open_as_app_help": "Під час запуску з початкового екрана форум відкривається в окремому вікні без панелі браузера. Під час завантаження на iPhone, iPad та Android відображається екран запуску з піктограмою застосунку. Для цього потрібна піктограма застосунку.",
                 "open_as_app_label": "Відкривати з початкового екрана як застосунок",
                 "sections": {
+                    "color_schemes": {
+                        "description": "",
+                        "label": ""
+                    },
                     "custom_code": {
                         "description": "Додайте власний HTML і CSS до всіх сторінок форуму.",
                         "label": "Власний код"
@@ -249,8 +266,6 @@
                     }
                 },
                 "show_language_selector_label": "Показувати вибір мови",
-                "show_post_source_label": "Показувати джерело публікації дописів",
-                "show_post_source_text": "Додає підпис «через …» поруч з іменем автора допису, опублікованого через API або підключений застосунок, і вмикає фільтр за джерелом у пошуку дописів.",
                 "slug_driver_options": {
                     "discussions": {
                         "default": "ID із текстовим ідентифікатором",
@@ -272,7 +287,9 @@
                 "abandoned_extensions_sync_button": "Перевірити зараз",
                 "abandoned_extensions_sync_success": "Список розширень, які більше не підтримуються, оновлено. Збігів зі встановленими розширеннями: {count}.",
                 "abandoned_extensions_sync_error": "Не вдалося отримати список розширень, які більше не підтримуються. Спробуйте пізніше.",
-                "abandoned_extensions_notify_admins_label": "Сповіщати адміністраторів електронною поштою, якщо щотижнева перевірка виявить нове розширення, підтримку якого припинено"
+                "abandoned_extensions_notify_admins_label": "Сповіщати адміністраторів електронною поштою, якщо щотижнева перевірка виявить нове розширення, підтримку якого припинено",
+                "show_post_source_label": "Показувати джерело публікації дописів",
+                "show_post_source_text": "Додає підпис «через …» поруч з іменем автора допису, опублікованого через API або підключений застосунок, і вмикає фільтр за джерелом у пошуку дописів."
             },
             "create_user": {
                 "email_placeholder": "=> core.ref.email",
@@ -297,6 +314,22 @@
                 "show": "Показати оголошення",
                 "title": "Оголошення",
                 "view_all": "Переглянути більше на discuss.flarum.org"
+            },
+            "queue_health": {
+                "backlog": {
+                    "detail": "",
+                    "label": ""
+                },
+                "not_processing": {
+                    "detail": "",
+                    "detail_never_run": "",
+                    "label": ""
+                },
+                "sync": {
+                    "detail": "",
+                    "detail_no_scheduler": "",
+                    "label": ""
+                }
             },
             "queue_widget": {
                 "title": "Черга",
@@ -405,7 +438,9 @@
             "edit_group": {
                 "color_label": "=> core.ref.color",
                 "delete_button": "Видалити групу",
+                "delete_confirm_button": "",
                 "delete_confirmation": "Ви впевнені, що бажаєте видалити групу? Користувачі, що знаходяться в цій групі, не будуть видалені.",
+                "delete_confirmation_title": "",
                 "hide_label": "Приховати на форумі",
                 "icon_label": "=> core.ref.icon",
                 "icon_image_label": "=> core.ref.icon_image",
@@ -505,6 +540,7 @@
                 "abandoned_with_replacement": "Це розширення було замінено на {replacement}. Рекомендуємо перейти на пакет-замінник.",
                 "configure_scopes": "Налаштувати області видимості",
                 "confirm_purge": "Очищення видалить усі записи бази та ресурси, пов’язані з розширенням. Це не видалить розширення; це потрібно зробити через Composer. Ви впевнені, що хочете продовжити?",
+                "confirm_purge_title": "",
                 "database_driver_mismatch": "Це розширення не підтримує налаштований драйвер бази даних.",
                 "deprecated": "Застаріле",
                 "disabled": "Вимкнено",
@@ -622,7 +658,8 @@
                 "view_forum_label": "Переглядати форум (обговорення та користувачів)",
                 "view_hidden_groups_label": "Перегляд прихованих бейджів груп",
                 "view_last_seen_at_label": "Завжди переглядати час останнього відвідування користувача",
-                "view_post_ips_label": "Переглядати IP-адреси"
+                "view_post_ips_label": "Переглядати IP-адреси",
+                "view_post_source_label": ""
             },
             "permissions_controls": {
                 "allow_indefinitely_button": "Необмежено",
@@ -710,7 +747,8 @@
             "change_password": {
                 "send_button": "Надіслати пароль на електронну пошту",
                 "text": "Натисніть кнопку нижче та перевірте електронну пошту: ви отримаєте посилання для зміни пароля.",
-                "title": "=> core.ref.change_password"
+                "title": "=> core.ref.change_password",
+                "too_many_requests_message": ""
             },
             "composer": {
                 "close_tooltip": "Закрити",
@@ -748,6 +786,7 @@
                 "cannot_reply_text": "У вас немає дозволу відповідати в цьому обговоренні.",
                 "delete_button": "=> core.ref.delete",
                 "delete_confirmation": "Ви впевнені, що бажаєте видалити обговорення?",
+                "delete_confirmation_title": "",
                 "delete_forever_button": "=> core.ref.delete_forever",
                 "log_in_to_reply_button": "Увійти для відповіді",
                 "rename_button": "=> core.ref.rename",
@@ -771,7 +810,8 @@
                 "not_found_message": "Користувача з такою адресою електронної пошти не знайдено.",
                 "submit_button": "Відновити пароль",
                 "text": "Введіть свою електронну адресу і ми надішлемо вам посилання для відновлення пароля.",
-                "title": "Забули пароль"
+                "title": "Забули пароль",
+                "too_many_requests_message": ""
             },
             "header": {
                 "admin_button": "Адміністрування",
@@ -825,6 +865,7 @@
             "notifications": {
                 "delete_all_button": "Видалити всі",
                 "delete_all_confirm": "Ви впевнені, що хочете видалити всі сповіщення? Цю дію неможливо скасувати",
+                "delete_all_confirm_title": "",
                 "delete_all_tooltip": "Видалити всі сповіщення",
                 "discussion_renamed_text": "Користувач {username} змінив заголовок",
                 "empty_text": "Сповіщення відсутні",
@@ -846,6 +887,7 @@
             "post_controls": {
                 "delete_button": "=> core.ref.delete",
                 "delete_confirmation": "Ви впевнені, що бажаєте видалити дописи назавжди? Цю дію неможливо скасувати.",
+                "delete_confirmation_title": "",
                 "delete_forever_button": "=> core.ref.delete_forever",
                 "edit_button": "=> core.ref.edit",
                 "hide_confirmation": "Ви впевнені, що бажаєте видалити допис?",
@@ -906,13 +948,16 @@
                 },
                 "revoke_access_token": "Відкликати",
                 "revoke_access_token_confirmation": "=> core.ref.generic_confirmation_message",
+                "revoke_access_token_confirmation_title": "",
                 "sessions_heading": "Активні сесії",
                 "session_terminated": "{count, plural, =1 {Сесію завершено} one {Завершено # сесію} few {Завершено # сесії} many {Завершено # сесій} other {Завершено # сесії}}.",
                 "session_termination_failed": "Під час завершення сеансів сталася помилка.",
                 "show_access_token": "Переглянути токен",
                 "terminate_all_other_sessions": "Завершити всі інші сесії",
                 "terminate_all_other_sessions_confirmation": "=> core.ref.generic_confirmation_message",
+                "terminate_all_other_sessions_confirmation_title": "",
                 "terminate_session": "Завершити",
+                "terminate_session_confirmation_title": "",
                 "title": "=> core.ref.security",
                 "token_revoked": "Токен анульовано.",
                 "token_item_title": "{title} - {token}",
@@ -972,6 +1017,7 @@
                 "button": "Елементи керування",
                 "delete_button": "=> core.ref.delete",
                 "delete_confirmation": "Ви впевнені, що бажаєте видалити користувача? Дописи користувача НЕ будуть видалені.",
+                "delete_confirmation_title": "",
                 "delete_error_message": "Не вдалося видалити користувача <i>{username} ({email})</i>",
                 "delete_success_message": "Користувача <i>{username} ({email})</i> видалено",
                 "edit_button": "=> core.ref.edit",
@@ -1179,6 +1225,7 @@
                 "gambit_plus_button_a11y_label": "Додати фільтр включення",
                 "gambit_minus_button_a11y_label": "Додати фільтр виключення",
                 "title": "Пошук",
+                "failed_text": "",
                 "no_results_text": "Схоже, результатів немає.",
                 "no_search_text": "Ви ще нічого не шукали.",
                 "options_heading": "Параметри пошуку",
@@ -1440,6 +1487,7 @@
             "title_az": "Заголовок (A–Z)",
             "title_za": "Заголовок (Z–A)",
             "too_many_login_attempts_message": "Забагато невдалих спроб входу. Зачекайте кілька хвилин і спробуйте ще раз.",
+            "too_many_password_reset_requests_message": "",
             "top": "Популярні",
             "username": "Ім'я користувача",
             "username_or_email_placeholder": "Ім’я користувача або електронна пошта",

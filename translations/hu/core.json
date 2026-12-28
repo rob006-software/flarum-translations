@@ -37,7 +37,8 @@
                     },
                     "safe_mode_extensions": "A bővítmények elindulhatnak a biztonságos mód során",
                     "safe_mode_extensions_override_help": "Ezt a beállítást felülbírálja a <code>safe_mode_extensions</code> kulcs a <code>config.php</code> fájlban. (<b>{extensions}</b>)",
-                    "section_label": "Karbantartás"
+                    "section_label": "Karbantartás",
+                    "update_help": ""
                 },
                 "fontawesome": {
                     "section_label": "FontAwesome ikonok",
@@ -74,8 +75,6 @@
                     "pause_queue_label": "A(z) {queue} várólista felfüggesztése",
                     "pause_help": "A szüneteltetés ideje alatt a feldolgozók nem vesznek fel új feladatokat az érintett várólistákból — a feladatok felhalmozódnak, amíg a feldolgozás újra meg nem kezdődik. A már futó feladatokra ez nincs hatással.",
                     "section_label": "Várólista",
-                    "sync_info": "A fórum a szinkron várólista-illesztőprogramot használja. A feladatok azonnal feldolgozásra kerülnek a fő folyamatszálban.",
-                    "sync_help": "A jobb teljesítmény és felhasználói élmény érdekében fontolja meg az adatbázist használó várólista-illesztőprogram használatát. További információk a dokumentációban.",
                     "custom_driver": "A fórum a(z) {driver} várólista-illesztőprogramot használja, melyet egy bővítmény szolgáltat.",
                     "retries_label": "Feladatok újrapróbálkozása",
                     "retries_help": "Legalább hányszor próbáljon meg futtatni egy feladatot, mielőtt sikertelennek jelöli. Alapértelmezés szerint 1.",
@@ -86,7 +85,9 @@
                     "rest_label": "Pihenőidő (másodperc)",
                     "rest_help": "A feladatok feldolgozása közti idő. Alapértelmezés szerint 0 másodperc.",
                     "backoff_label": "Elhalasztás (másodperc)",
-                    "backoff_help": "Sikertelen feladat újrapróbálkozása előtti várakozás. Alapértelmezés szerint 0 másodperc."
+                    "backoff_help": "Sikertelen feladat újrapróbálkozása előtti várakozás. Alapértelmezés szerint 0 másodperc.",
+                    "sync_info": "A fórum a szinkron várólista-illesztőprogramot használja. A feladatok azonnal feldolgozásra kerülnek a fő folyamatszálban.",
+                    "sync_help": "A jobb teljesítmény és felhasználói élmény érdekében fontolja meg az adatbázist használó várólista-illesztőprogram használatát. További információk a dokumentációban."
                 },
                 "search": {
                     "section_label": "Illesztőprogramok keresése",
@@ -138,6 +139,7 @@
                 "title": "Speciális"
             },
             "appearance": {
+                "allow_user_color_scheme_help": "",
                 "allow_user_color_scheme_label": "Engedélyezés a felhasználók számára, hogy kiválasszák a saját színsémájukat",
                 "colored_header_label": "Színes fejléc",
                 "colors_heading": "Színek",
@@ -156,6 +158,8 @@
                 "edit_footer_button": "=> core.ref.custom_footer_title",
                 "edit_header_button": "=> core.ref.custom_header_title",
                 "email_logo_heading": "E-mailben küldött logó",
+                "email_logo_height_help": "",
+                "email_logo_height_label": "",
                 "email_logo_text": "Töltsön fel egy képet, amely az e-mailek tetején jelenik meg. Olyan formában lesz mentve, melyet minden e-mail-kliens meg tud jeleníteni. Ha nem tölt fel ilyet, akkor a levelek a logója másolatát fogják használni. Ha az e-mailek a fórum címét tartalmazzák a logója helyett, akkor töltse fel újra a logót.",
                 "enter_hex_message": "Adjon meg egy hexadecimális színkódot.",
                 "app_icon_background_help": "",
@@ -175,9 +179,22 @@
                 "logo_text": "Kép feltöltése, mely a fórumcím helyett fog megjelenni.",
                 "logo_dark_mode_heading": "Sötét módú logó",
                 "logo_dark_mode_text": "Töltsön fel egy alternatív logót, amely a sötét mód engedélyezése esetén jelenik meg.",
+                "offered_color_schemes": {
+                    "default_text": "",
+                    "help": "",
+                    "label": "",
+                    "needed_by_default_text": "",
+                    "needs_light_and_dark_text": "",
+                    "offer_label": "",
+                    "offer_scheme_label": ""
+                },
                 "open_as_app_help": "",
                 "open_as_app_label": "",
                 "sections": {
+                    "color_schemes": {
+                        "description": "",
+                        "label": ""
+                    },
                     "custom_code": {
                         "description": "",
                         "label": ""
@@ -249,8 +266,6 @@
                     }
                 },
                 "show_language_selector_label": "Nyelvválasztó megjelenítése",
-                "show_post_source_label": "",
-                "show_post_source_text": "",
                 "slug_driver_options": {
                     "discussions": {
                         "default": "Azonosító keresőbarát webcímmel",
@@ -297,6 +312,22 @@
                 "show": "Bejelentések megjelenítése",
                 "title": "Bejelentések",
                 "view_all": "Összes megtekintése itt: discuss.flarum.org"
+            },
+            "queue_health": {
+                "backlog": {
+                    "detail": "",
+                    "label": ""
+                },
+                "not_processing": {
+                    "detail": "",
+                    "detail_never_run": "",
+                    "label": ""
+                },
+                "sync": {
+                    "detail": "",
+                    "detail_no_scheduler": "",
+                    "label": ""
+                }
             },
             "queue_widget": {
                 "title": "Várólista",
@@ -405,7 +436,9 @@
             "edit_group": {
                 "color_label": "=> core.ref.color",
                 "delete_button": "Csoport törlése",
+                "delete_confirm_button": "",
                 "delete_confirmation": "Valóban törli ezt a csoportot? A csoport tagjai NEM lesznek törölve.",
+                "delete_confirmation_title": "",
                 "hide_label": "Elrejtés a fórumban",
                 "icon_label": "=> core.ref.icon",
                 "icon_image_label": "",
@@ -505,6 +538,7 @@
                 "abandoned_with_replacement": "A bővítményt a következő váltja: {replacement}. Fontolja meg, hogy helyette erre a cserecsomagra vált.",
                 "configure_scopes": "Célok beállítása",
                 "confirm_purge": "A tisztítás eltávolítja az összes, a bővítményhez tartozó adatbázis-bejegyzést és erőforrást. Nem távolítja el a bővítményt; azt a Composer segítségével kell megtenni. Valóban folytatja?",
+                "confirm_purge_title": "",
                 "database_driver_mismatch": "Ez a bővítmény nem támogatja a beállított adatbázis-illesztőprogramot.",
                 "deprecated": "Elavult",
                 "disabled": "Letiltva",
@@ -622,7 +656,8 @@
                 "view_forum_label": "Fórum megtekintése (témák és felhasználók)",
                 "view_hidden_groups_label": "Rejtett csoportjelvények megtekintése",
                 "view_last_seen_at_label": "Utolsó látogatás idejének megtekintése mindig",
-                "view_post_ips_label": "IP-címek megtekintése"
+                "view_post_ips_label": "IP-címek megtekintése",
+                "view_post_source_label": ""
             },
             "permissions_controls": {
                 "allow_indefinitely_button": "Korlátlan ideig",
@@ -710,7 +745,8 @@
             "change_password": {
                 "send_button": "Jelszó-visszaállítási e-mail újraküldése",
                 "text": "Kattintson a lenti gombra a jelszócseréhez szükséges e-mail elküldéséhez.",
-                "title": "=> core.ref.change_password"
+                "title": "=> core.ref.change_password",
+                "too_many_requests_message": ""
             },
             "composer": {
                 "close_tooltip": "Bezárás",
@@ -748,6 +784,7 @@
                 "cannot_reply_text": "Nincs engedélye válaszolni ebben a témában.",
                 "delete_button": "=> core.ref.delete",
                 "delete_confirmation": "Valóban törli ezt a témát?",
+                "delete_confirmation_title": "",
                 "delete_forever_button": "=> core.ref.delete_forever",
                 "log_in_to_reply_button": "Jelentkezzen be a válaszhoz",
                 "rename_button": "=> core.ref.rename",
@@ -771,7 +808,8 @@
                 "not_found_message": "Nincs felhasználó ezzel az e-mail-címmel regisztrálva.",
                 "submit_button": "Jelszó visszaállítása",
                 "text": "Adja meg az e-mail-címét, és elküldjük a jelszó-visszaállításhoz szükséges e-mailt.",
-                "title": "Elfelejtett jelszó"
+                "title": "Elfelejtett jelszó",
+                "too_many_requests_message": ""
             },
             "header": {
                 "admin_button": "Adminisztráció",
@@ -825,6 +863,7 @@
             "notifications": {
                 "delete_all_button": "",
                 "delete_all_confirm": "Valóban törli az összes értesítést? Ez a művelet nem vonható vissza.",
+                "delete_all_confirm_title": "",
                 "delete_all_tooltip": "Összes értesítés törlése",
                 "discussion_renamed_text": "{username} módosította a címet",
                 "empty_text": "Nincs új értesítés",
@@ -846,6 +885,7 @@
             "post_controls": {
                 "delete_button": "=> core.ref.delete",
                 "delete_confirmation": "Valóban véglegesen törli ezt a hozzászólást? Ez a művelet nem vonható vissza.",
+                "delete_confirmation_title": "",
                 "delete_forever_button": "=> core.ref.delete_forever",
                 "edit_button": "=> core.ref.edit",
                 "hide_confirmation": "Valóban törli ezt a bejegyzést?",
@@ -906,13 +946,16 @@
                 },
                 "revoke_access_token": "Visszavonás",
                 "revoke_access_token_confirmation": "=> core.ref.generic_confirmation_message",
+                "revoke_access_token_confirmation_title": "",
                 "sessions_heading": "Aktív munkamenetek",
                 "session_terminated": "{count, plural, one {Munkamenet befejezve} other {# munkamenet befejezve}}.",
                 "session_termination_failed": "Hiba történt a munkamenetek befejezésekor.",
                 "show_access_token": "Token megtekintése",
                 "terminate_all_other_sessions": "Az összes egyéb munkamenet befejezése",
                 "terminate_all_other_sessions_confirmation": "=> core.ref.generic_confirmation_message",
+                "terminate_all_other_sessions_confirmation_title": "",
                 "terminate_session": "Befejezés",
+                "terminate_session_confirmation_title": "",
                 "title": "=> core.ref.security",
                 "token_revoked": "Token visszavonva.",
                 "token_item_title": "{title} – {token}",
@@ -972,6 +1015,7 @@
                 "button": "Vezérlőpult",
                 "delete_button": "=> core.ref.delete",
                 "delete_confirmation": "Valóban törli ezt a felhasználót? A felhasználó bejegyzései NEM fognak törlődni.",
+                "delete_confirmation_title": "",
                 "delete_error_message": "<i>{username} ({email})</i> felhasználó törlése sikertelen volt",
                 "delete_success_message": "<i>{username} ({email})</i> felhasználó törölve",
                 "edit_button": "=> core.ref.edit",
@@ -1179,6 +1223,7 @@
                 "gambit_plus_button_a11y_label": "Pozitív szűrő hozzáadása",
                 "gambit_minus_button_a11y_label": "Negatív szűrő hozzáadása",
                 "title": "Keresés",
+                "failed_text": "",
                 "no_results_text": "Úgy néz ki, hogy itt nincs találat.",
                 "no_search_text": "Még nem keresett rá semmire.",
                 "options_heading": "Keresési beállítások",
@@ -1440,6 +1485,7 @@
             "title_az": "Cím (A–Z)",
             "title_za": "Cím (Z–A)",
             "too_many_login_attempts_message": "Túl sok hibás bejelentkezési próbálkozás. Várjon néhány percet, és próbálja újra.",
+            "too_many_password_reset_requests_message": "",
             "top": "Legnépszerűbb",
             "username": "Felhasználónév",
             "username_or_email_placeholder": "Felhasználónév vagy e-mail-cím",

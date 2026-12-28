@@ -37,7 +37,8 @@
                     },
                     "safe_mode_extensions": "",
                     "safe_mode_extensions_override_help": "",
-                    "section_label": ""
+                    "section_label": "",
+                    "update_help": ""
                 },
                 "fontawesome": {
                     "section_label": "",
@@ -74,8 +75,6 @@
                     "pause_queue_label": "",
                     "pause_help": "",
                     "section_label": "",
-                    "sync_info": "",
-                    "sync_help": "",
                     "custom_driver": "",
                     "retries_label": "",
                     "retries_help": "",
@@ -86,7 +85,9 @@
                     "rest_label": "",
                     "rest_help": "",
                     "backoff_label": "",
-                    "backoff_help": ""
+                    "backoff_help": "",
+                    "sync_info": "",
+                    "sync_help": ""
                 },
                 "search": {
                     "section_label": "",
@@ -138,6 +139,7 @@
                 "title": ""
             },
             "appearance": {
+                "allow_user_color_scheme_help": "",
                 "allow_user_color_scheme_label": "",
                 "colored_header_label": "色付きのヘッダー",
                 "colors_heading": "色",
@@ -156,6 +158,8 @@
                 "edit_footer_button": "=> core.ref.custom_footer_title",
                 "edit_header_button": "=> core.ref.custom_header_title",
                 "email_logo_heading": "",
+                "email_logo_height_help": "",
+                "email_logo_height_label": "",
                 "email_logo_text": "",
                 "enter_hex_message": "16進数のカラーコードを入力してください。",
                 "app_icon_background_help": "",
@@ -175,9 +179,22 @@
                 "logo_text": "画像をアップロードすると、フォーラムのタイトルの代わりに表示されます。",
                 "logo_dark_mode_heading": "",
                 "logo_dark_mode_text": "",
+                "offered_color_schemes": {
+                    "default_text": "",
+                    "help": "",
+                    "label": "",
+                    "needed_by_default_text": "",
+                    "needs_light_and_dark_text": "",
+                    "offer_label": "",
+                    "offer_scheme_label": ""
+                },
                 "open_as_app_help": "",
                 "open_as_app_label": "",
                 "sections": {
+                    "color_schemes": {
+                        "description": "",
+                        "label": ""
+                    },
                     "custom_code": {
                         "description": "",
                         "label": ""
@@ -249,8 +266,6 @@
                     }
                 },
                 "show_language_selector_label": "言語選択を表示する",
-                "show_post_source_label": "",
-                "show_post_source_text": "",
                 "slug_driver_options": {
                     "discussions": {
                         "default": "",
@@ -297,6 +312,22 @@
                 "show": "",
                 "title": "",
                 "view_all": ""
+            },
+            "queue_health": {
+                "backlog": {
+                    "detail": "",
+                    "label": ""
+                },
+                "not_processing": {
+                    "detail": "",
+                    "detail_never_run": "",
+                    "label": ""
+                },
+                "sync": {
+                    "detail": "",
+                    "detail_no_scheduler": "",
+                    "label": ""
+                }
             },
             "queue_widget": {
                 "title": "",
@@ -405,7 +436,9 @@
             "edit_group": {
                 "color_label": "=> core.ref.color",
                 "delete_button": "グループを削除",
+                "delete_confirm_button": "",
                 "delete_confirmation": "このグループを削除してもよろしいですか？ グループのメンバーは削除されません。",
+                "delete_confirmation_title": "",
                 "hide_label": "フォーラムに表示しない",
                 "icon_label": "=> core.ref.icon",
                 "icon_image_label": "",
@@ -505,6 +538,7 @@
                 "abandoned_with_replacement": "",
                 "configure_scopes": "権限設定",
                 "confirm_purge": "初期化は、この拡張機能に関連するすべてのデータベースとファイルを削除します。拡張機能自体は削除されません。拡張機能の削除はComposerで行う必要があります。本当に続行しますか？",
+                "confirm_purge_title": "",
                 "database_driver_mismatch": "",
                 "deprecated": "",
                 "disabled": "無効",
@@ -622,7 +656,8 @@
                 "view_forum_label": "フォーラムの閲覧 (スレッド/ユーザー一覧)",
                 "view_hidden_groups_label": "隠しグループのバッジを表示",
                 "view_last_seen_at_label": "ユーザーの最終閲覧日時の表示",
-                "view_post_ips_label": "投稿IPアドレスの閲覧"
+                "view_post_ips_label": "投稿IPアドレスの閲覧",
+                "view_post_source_label": ""
             },
             "permissions_controls": {
                 "allow_indefinitely_button": "無制限",
@@ -710,7 +745,8 @@
             "change_password": {
                 "send_button": "パスワード再設定メールを送信",
                 "text": "以下のボタンをクリックして、パスワード変更用URLをメールで確認してください。",
-                "title": "=> core.ref.change_password"
+                "title": "=> core.ref.change_password",
+                "too_many_requests_message": ""
             },
             "composer": {
                 "close_tooltip": "閉じる",
@@ -748,6 +784,7 @@
                 "cannot_reply_text": "このスレッドに返信する権限がありません。",
                 "delete_button": "=> core.ref.delete",
                 "delete_confirmation": "本当にこのスレッドを削除しますか？",
+                "delete_confirmation_title": "",
                 "delete_forever_button": "=> core.ref.delete_forever",
                 "log_in_to_reply_button": "ログインしてください",
                 "rename_button": "=> core.ref.rename",
@@ -771,7 +808,8 @@
                 "not_found_message": "入力されたメールアドレスに一致するユーザーが見つかりませんでした。",
                 "submit_button": "パスワードの再設定",
                 "text": "メールアドレスを入力してください。再設定用のリンクを送信します。",
-                "title": "パスワードの再発行"
+                "title": "パスワードの再発行",
+                "too_many_requests_message": ""
             },
             "header": {
                 "admin_button": "管理",
@@ -825,6 +863,7 @@
             "notifications": {
                 "delete_all_button": "",
                 "delete_all_confirm": "",
+                "delete_all_confirm_title": "",
                 "delete_all_tooltip": "すべての通知を削除",
                 "discussion_renamed_text": "{username} がタイトルを変更しました",
                 "empty_text": "通知なし",
@@ -846,6 +885,7 @@
             "post_controls": {
                 "delete_button": "=> core.ref.delete",
                 "delete_confirmation": "この投稿を完全に削除しますか？ この操作は取り消すことができません。",
+                "delete_confirmation_title": "",
                 "delete_forever_button": "=> core.ref.delete_forever",
                 "edit_button": "=> core.ref.edit",
                 "hide_confirmation": "この投稿を削除しますか？",
@@ -906,13 +946,16 @@
                 },
                 "revoke_access_token": "無効化",
                 "revoke_access_token_confirmation": "=> core.ref.generic_confirmation_message",
+                "revoke_access_token_confirmation_title": "",
                 "sessions_heading": "有効なセッション",
                 "session_terminated": "{count, plural, one {セッションを切断しました} other {#個のセッションを切断しました}}。",
                 "session_termination_failed": "あなたのセッションの切断中にエラーが発生しました。",
                 "show_access_token": "トークンを表示",
                 "terminate_all_other_sessions": "その他のすべてのセッションを切断",
                 "terminate_all_other_sessions_confirmation": "=> core.ref.generic_confirmation_message",
+                "terminate_all_other_sessions_confirmation_title": "",
                 "terminate_session": "切断",
+                "terminate_session_confirmation_title": "",
                 "title": "=> core.ref.security",
                 "token_revoked": "トークンが無効化されました。",
                 "token_item_title": "{title} - {token}",
@@ -972,6 +1015,7 @@
                 "button": "操作",
                 "delete_button": "=> core.ref.delete",
                 "delete_confirmation": "このユーザーを削除してもよろしいですか？ このユーザーによる投稿は削除されません。",
+                "delete_confirmation_title": "",
                 "delete_error_message": "ユーザー <i>{username} ({email})</i> の削除に失敗しました",
                 "delete_success_message": "ユーザー <i>{username} ({email})</i> は削除されました",
                 "edit_button": "=> core.ref.edit",
@@ -1179,6 +1223,7 @@
                 "gambit_plus_button_a11y_label": "",
                 "gambit_minus_button_a11y_label": "",
                 "title": "",
+                "failed_text": "",
                 "no_results_text": "",
                 "no_search_text": "",
                 "options_heading": "",
@@ -1440,6 +1485,7 @@
             "title_az": "",
             "title_za": "",
             "too_many_login_attempts_message": "",
+            "too_many_password_reset_requests_message": "",
             "top": "",
             "username": "ユーザー名",
             "username_or_email_placeholder": "",

@@ -37,7 +37,8 @@
                     },
                     "safe_mode_extensions": "",
                     "safe_mode_extensions_override_help": "",
-                    "section_label": ""
+                    "section_label": "",
+                    "update_help": ""
                 },
                 "fontawesome": {
                     "section_label": "",
@@ -74,8 +75,6 @@
                     "pause_queue_label": "",
                     "pause_help": "",
                     "section_label": "",
-                    "sync_info": "",
-                    "sync_help": "",
                     "custom_driver": "",
                     "retries_label": "",
                     "retries_help": "",
@@ -86,7 +85,9 @@
                     "rest_label": "",
                     "rest_help": "",
                     "backoff_label": "",
-                    "backoff_help": ""
+                    "backoff_help": "",
+                    "sync_info": "",
+                    "sync_help": ""
                 },
                 "search": {
                     "section_label": "",
@@ -138,6 +139,7 @@
                 "title": ""
             },
             "appearance": {
+                "allow_user_color_scheme_help": "",
                 "allow_user_color_scheme_label": "",
                 "colored_header_label": "നിറമുള്ള തലക്കെട്ട്",
                 "colors_heading": "നിറങ്ങൾ",
@@ -156,6 +158,8 @@
                 "edit_footer_button": "=> core.ref.custom_footer_title",
                 "edit_header_button": "=> core.ref.custom_header_title",
                 "email_logo_heading": "",
+                "email_logo_height_help": "",
+                "email_logo_height_label": "",
                 "email_logo_text": "",
                 "enter_hex_message": "ഒരു ഹെക്‌സാഡെസിമൽ കളർ കോഡ് നൽകുക.",
                 "app_icon_background_help": "",
@@ -175,9 +179,22 @@
                 "logo_text": "ഫോറം ശീർഷകത്തിന്റെ സ്ഥാനത്ത് പ്രദർശിപ്പിക്കുന്നതിന് ഒരു ചിത്രം അപ്‌ലോഡ് ചെയ്യുക.",
                 "logo_dark_mode_heading": "",
                 "logo_dark_mode_text": "",
+                "offered_color_schemes": {
+                    "default_text": "",
+                    "help": "",
+                    "label": "",
+                    "needed_by_default_text": "",
+                    "needs_light_and_dark_text": "",
+                    "offer_label": "",
+                    "offer_scheme_label": ""
+                },
                 "open_as_app_help": "",
                 "open_as_app_label": "",
                 "sections": {
+                    "color_schemes": {
+                        "description": "",
+                        "label": ""
+                    },
                     "custom_code": {
                         "description": "",
                         "label": ""
@@ -249,8 +266,6 @@
                     }
                 },
                 "show_language_selector_label": "ഭാഷ തിരഞ്ഞെടുക്കൽ കാണിക്കുക",
-                "show_post_source_label": "",
-                "show_post_source_text": "",
                 "slug_driver_options": {
                     "discussions": {
                         "default": "",
@@ -297,6 +312,22 @@
                 "show": "",
                 "title": "",
                 "view_all": ""
+            },
+            "queue_health": {
+                "backlog": {
+                    "detail": "",
+                    "label": ""
+                },
+                "not_processing": {
+                    "detail": "",
+                    "detail_never_run": "",
+                    "label": ""
+                },
+                "sync": {
+                    "detail": "",
+                    "detail_no_scheduler": "",
+                    "label": ""
+                }
             },
             "queue_widget": {
                 "title": "",
@@ -405,7 +436,9 @@
             "edit_group": {
                 "color_label": "=> core.ref.color",
                 "delete_button": "ഗ്രൂപ്പ് ഇല്ലാതാക്കുക",
+                "delete_confirm_button": "",
                 "delete_confirmation": "നിങ്ങൾക്ക് ഈ ഗ്രൂപ്പ് ഇല്ലാതാക്കണമെന്ന് തീർച്ചയാണോ? ഗ്രൂപ്പ് അംഗങ്ങളെ ഇല്ലാതാക്കില്ല.",
+                "delete_confirmation_title": "",
                 "hide_label": "ഫോറത്തിൽ മറയ്ക്കുക",
                 "icon_label": "=> core.ref.icon",
                 "icon_image_label": "",
@@ -505,6 +538,7 @@
                 "abandoned_with_replacement": "",
                 "configure_scopes": "വ്യാപ്തി ക്രമീകരിക്കുക",
                 "confirm_purge": "",
+                "confirm_purge_title": "",
                 "database_driver_mismatch": "",
                 "deprecated": "",
                 "disabled": "അപ്രാപ്തമാക്കി",
@@ -622,7 +656,8 @@
                 "view_forum_label": "ഫോറം കാണുക (ചർച്ചകളും ഉപയോക്താക്കളും)",
                 "view_hidden_groups_label": "മറഞ്ഞിരിക്കുന്ന ഗ്രൂപ്പ് ബാഡ്ജുകൾ കാണുക",
                 "view_last_seen_at_label": "ഉപയോക്താവ് അവസാനം വന്ന സമയം എപ്പോഴും കാണുക",
-                "view_post_ips_label": "പോസ്റ്റ് ന്റെ ഐപി വിലാസങ്ങൾ കാണുക"
+                "view_post_ips_label": "പോസ്റ്റ് ന്റെ ഐപി വിലാസങ്ങൾ കാണുക",
+                "view_post_source_label": ""
             },
             "permissions_controls": {
                 "allow_indefinitely_button": "അനിശ്ചിതമായി",
@@ -710,7 +745,8 @@
             "change_password": {
                 "send_button": "പാസ്‌വേഡ് തിരുത്തൽ ഇമെയിൽ അയയ്ക്കുക",
                 "text": "ചുവടെയുള്ള ബട്ടണിൽ ക്ലിക്കുചെയ്‌ത് നിങ്ങളുടെ പാസ്‌വേഡ് മാറ്റുന്നതിനുള്ള ലിങ്കിനായി നിങ്ങളുടെ ഇമെയിൽ പരിശോധിക്കുക.",
-                "title": "=> core.ref.change_password"
+                "title": "=> core.ref.change_password",
+                "too_many_requests_message": ""
             },
             "composer": {
                 "close_tooltip": "അടയ്ക്കുക",
@@ -748,6 +784,7 @@
                 "cannot_reply_text": "ഈ ചർച്ചയ്ക്ക് മറുപടി നൽകാൻ നിങ്ങൾക്ക് അനുമതിയില്ല.",
                 "delete_button": "=> core.ref.delete",
                 "delete_confirmation": "ഈ ചർച്ച ഇല്ലാതാക്കണമെന്ന് നിങ്ങൾക്ക് തീർച്ചയാണോ?",
+                "delete_confirmation_title": "",
                 "delete_forever_button": "=> core.ref.delete_forever",
                 "log_in_to_reply_button": "മറുപടി ലോഗിൻ ചെയ്യുക",
                 "rename_button": "=> core.ref.rename",
@@ -771,7 +808,8 @@
                 "not_found_message": "ആ ഇമെയിൽ വിലാസത്തിൽ ഒരു ഉപയോക്താവും രജിസ്റ്റർ ചെയ്തിട്ടില്ല.",
                 "submit_button": "പാസ്സ്വേർഡ് വീണ്ടെടുക്കുക",
                 "text": "നിങ്ങളുടെ ഇമെയിൽ വിലാസം നൽകുക, നിങ്ങളുടെ പാസ്‌വേഡ് പുന:സജ്ജമാക്കുന്നതിനുള്ള ഒരു ലിങ്ക് ഞങ്ങൾ നിങ്ങൾക്ക് അയയ്ക്കും.",
-                "title": "പാസ്വേഡ് മറന്നോ"
+                "title": "പാസ്വേഡ് മറന്നോ",
+                "too_many_requests_message": ""
             },
             "header": {
                 "admin_button": "ഭരണം",
@@ -825,6 +863,7 @@
             "notifications": {
                 "delete_all_button": "",
                 "delete_all_confirm": "",
+                "delete_all_confirm_title": "",
                 "delete_all_tooltip": "",
                 "discussion_renamed_text": "{username} ശീർഷകം മാറ്റി",
                 "empty_text": "അറിയിപ്പുകളൊന്നുമില്ല",
@@ -846,6 +885,7 @@
             "post_controls": {
                 "delete_button": "",
                 "delete_confirmation": "",
+                "delete_confirmation_title": "",
                 "delete_forever_button": "",
                 "edit_button": "",
                 "hide_confirmation": "",
@@ -906,13 +946,16 @@
                 },
                 "revoke_access_token": "",
                 "revoke_access_token_confirmation": "",
+                "revoke_access_token_confirmation_title": "",
                 "sessions_heading": "",
                 "session_terminated": "",
                 "session_termination_failed": "",
                 "show_access_token": "",
                 "terminate_all_other_sessions": "",
                 "terminate_all_other_sessions_confirmation": "",
+                "terminate_all_other_sessions_confirmation_title": "",
                 "terminate_session": "",
+                "terminate_session_confirmation_title": "",
                 "title": "",
                 "token_revoked": "",
                 "token_item_title": "",
@@ -972,6 +1015,7 @@
                 "button": "",
                 "delete_button": "",
                 "delete_confirmation": "",
+                "delete_confirmation_title": "",
                 "delete_error_message": "",
                 "delete_success_message": "",
                 "edit_button": "",
@@ -1179,6 +1223,7 @@
                 "gambit_plus_button_a11y_label": "",
                 "gambit_minus_button_a11y_label": "",
                 "title": "",
+                "failed_text": "",
                 "no_results_text": "",
                 "no_search_text": "",
                 "options_heading": "",
@@ -1440,6 +1485,7 @@
             "title_az": "",
             "title_za": "",
             "too_many_login_attempts_message": "",
+            "too_many_password_reset_requests_message": "",
             "top": "",
             "username": "",
             "username_or_email_placeholder": "",

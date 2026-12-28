@@ -37,7 +37,8 @@
                     },
                     "safe_mode_extensions": "",
                     "safe_mode_extensions_override_help": "",
-                    "section_label": ""
+                    "section_label": "",
+                    "update_help": ""
                 },
                 "fontawesome": {
                     "section_label": "",
@@ -74,8 +75,6 @@
                     "pause_queue_label": "",
                     "pause_help": "",
                     "section_label": "",
-                    "sync_info": "",
-                    "sync_help": "",
                     "custom_driver": "",
                     "retries_label": "",
                     "retries_help": "",
@@ -86,7 +85,9 @@
                     "rest_label": "",
                     "rest_help": "",
                     "backoff_label": "",
-                    "backoff_help": ""
+                    "backoff_help": "",
+                    "sync_info": "",
+                    "sync_help": ""
                 },
                 "search": {
                     "section_label": "",
@@ -138,6 +139,7 @@
                 "title": ""
             },
             "appearance": {
+                "allow_user_color_scheme_help": "",
                 "allow_user_color_scheme_label": "",
                 "colored_header_label": "Reňkli Sözbaşy",
                 "colors_heading": "Reňkler",
@@ -156,6 +158,8 @@
                 "edit_footer_button": "=> core.ref.custom_footer_title",
                 "edit_header_button": "=> core.ref.custom_header_title",
                 "email_logo_heading": "",
+                "email_logo_height_help": "",
+                "email_logo_height_label": "",
                 "email_logo_text": "",
                 "enter_hex_message": "Haýyş, HEX reňk kodyny giriziň.",
                 "app_icon_background_help": "",
@@ -175,9 +179,22 @@
                 "logo_text": "Forumyň adynda görkeziljek suraty ýükläň.",
                 "logo_dark_mode_heading": "",
                 "logo_dark_mode_text": "",
+                "offered_color_schemes": {
+                    "default_text": "",
+                    "help": "",
+                    "label": "",
+                    "needed_by_default_text": "",
+                    "needs_light_and_dark_text": "",
+                    "offer_label": "",
+                    "offer_scheme_label": ""
+                },
                 "open_as_app_help": "",
                 "open_as_app_label": "",
                 "sections": {
+                    "color_schemes": {
+                        "description": "",
+                        "label": ""
+                    },
                     "custom_code": {
                         "description": "",
                         "label": ""
@@ -249,8 +266,6 @@
                     }
                 },
                 "show_language_selector_label": "Dil saýlawy görkez",
-                "show_post_source_label": "",
-                "show_post_source_text": "",
                 "slug_driver_options": {
                     "discussions": {
                         "default": "",
@@ -297,6 +312,22 @@
                 "show": "",
                 "title": "",
                 "view_all": ""
+            },
+            "queue_health": {
+                "backlog": {
+                    "detail": "",
+                    "label": ""
+                },
+                "not_processing": {
+                    "detail": "",
+                    "detail_never_run": "",
+                    "label": ""
+                },
+                "sync": {
+                    "detail": "",
+                    "detail_no_scheduler": "",
+                    "label": ""
+                }
             },
             "queue_widget": {
                 "title": "",
@@ -405,7 +436,9 @@
             "edit_group": {
                 "color_label": "=> core.ref.color",
                 "delete_button": "Gruppany boz",
+                "delete_confirm_button": "",
                 "delete_confirmation": "Gruppany bozmak ynamyňyz barmy? Gruppa agzalary BOZULMAÝAR.",
+                "delete_confirmation_title": "",
                 "hide_label": "Forumda gizle",
                 "icon_label": "=> core.ref.icon",
                 "icon_image_label": "",
@@ -505,6 +538,7 @@
                 "abandoned_with_replacement": "",
                 "configure_scopes": "Çäkleri Düzüň",
                 "confirm_purge": "\"Arassalamak\" maglumat bazasyndan şu giňeltme barada ähli ýazgylary we aktiwleri aýyrar. Bu giňeltmäni aýyrmaýar; ol Composer arkaly edilmeli. Dowam etmäge ynamlymy?",
+                "confirm_purge_title": "",
                 "database_driver_mismatch": "",
                 "deprecated": "",
                 "disabled": "Öçürilen",
@@ -622,7 +656,8 @@
                 "view_forum_label": "Forumy gör (gürrüňler we ulanyjylar)",
                 "view_hidden_groups_label": "Gizlin topar nyşanlaryny gör",
                 "view_last_seen_at_label": "Ulanyjy soňky gezek görnen wagtyny hemişe gör",
-                "view_post_ips_label": "Postlaryň IP adreslerini gör"
+                "view_post_ips_label": "Postlaryň IP adreslerini gör",
+                "view_post_source_label": ""
             },
             "permissions_controls": {
                 "allow_indefinitely_button": "Çäksiz",
@@ -710,7 +745,8 @@
             "change_password": {
                 "send_button": "Paroly Täzelemek Haty iber",
                 "text": "Aşaky düwmä basyň we paroly çalyşýan salgy üçin e-poçtaňyzy barlaň.",
-                "title": "=> core.ref.change_password"
+                "title": "=> core.ref.change_password",
+                "too_many_requests_message": ""
             },
             "composer": {
                 "close_tooltip": "Ýap",
@@ -748,6 +784,7 @@
                 "cannot_reply_text": "Bu gürrüňde jogap bermäge rugsadyňyz ýok.",
                 "delete_button": "=> core.ref.delete",
                 "delete_confirmation": "Bu gürrüňi bozmak isleýändigiňize ynamlymy?",
+                "delete_confirmation_title": "",
                 "delete_forever_button": "=> core.ref.delete_forever",
                 "log_in_to_reply_button": "Içeri giriň",
                 "rename_button": "=> core.ref.rename",
@@ -771,7 +808,8 @@
                 "not_found_message": "Şol e-poçta salgysynda agza alnan ulanyjy ýok.",
                 "submit_button": "Paroly täzelemek",
                 "text": "E-poçta giriziň we parolyňyzy täzelemek üçin salgyly haty ibereris.",
-                "title": "Paroly ýatdan çykardym"
+                "title": "Paroly ýatdan çykardym",
+                "too_many_requests_message": ""
             },
             "header": {
                 "admin_button": "Administrasiýa",
@@ -825,6 +863,7 @@
             "notifications": {
                 "delete_all_button": "",
                 "delete_all_confirm": "",
+                "delete_all_confirm_title": "",
                 "delete_all_tooltip": "Ähli habarnamalary boz",
                 "discussion_renamed_text": "{username} sözbaşyny üýtgetdi",
                 "empty_text": "Habarnama ýok",
@@ -846,6 +885,7 @@
             "post_controls": {
                 "delete_button": "=> core.ref.delete",
                 "delete_confirmation": "Bu posty hemişelik bozmak isleýändigiňize ynamlymy? Bu hereketi yzyna gaýtaryp bolmaz.",
+                "delete_confirmation_title": "",
                 "delete_forever_button": "=> core.ref.delete_forever",
                 "edit_button": "=> core.ref.edit",
                 "hide_confirmation": "Bu posty bozmak isleýändigiňize ynamlymy?",
@@ -906,13 +946,16 @@
                 },
                 "revoke_access_token": "Yzyna gaýtar",
                 "revoke_access_token_confirmation": "=> core.ref.generic_confirmation_message",
+                "revoke_access_token_confirmation_title": "",
                 "sessions_heading": "Işjeň sessiýalar",
                 "session_terminated": "{count, plural, one {Sessiýa ýatyrylan} other {# Sessiýalar ýatyrylan}}.",
                 "session_termination_failed": "Sessiýalaryňyz ýatyrylanda näsazlyk ýüze çykdy.",
                 "show_access_token": "Tokeni gör",
                 "terminate_all_other_sessions": "Hemme beýleki sessiýalary ýatyr",
                 "terminate_all_other_sessions_confirmation": "=> core.ref.generic_confirmation_message",
+                "terminate_all_other_sessions_confirmation_title": "",
                 "terminate_session": "Ýatyr",
+                "terminate_session_confirmation_title": "",
                 "title": "=> core.ref.security",
                 "token_revoked": "Token ýatyryldy.",
                 "token_item_title": "{title} - {token}",
@@ -972,6 +1015,7 @@
                 "button": "Dolandyryşlar",
                 "delete_button": "=> core.ref.delete",
                 "delete_confirmation": "Bu ulanyjyny bozmak isleýändigiňize ynamlymy? Ulanyjynyň ýazgylary bozulmaz.",
+                "delete_confirmation_title": "",
                 "delete_error_message": "<i>{username} ({email})</i> ulanyjynyň bozulmagy şowsuz boldy",
                 "delete_success_message": "Ulanyjy <i>{username} ({email})</i> bozuldy",
                 "edit_button": "=> core.ref.edit",
@@ -1179,6 +1223,7 @@
                 "gambit_plus_button_a11y_label": "",
                 "gambit_minus_button_a11y_label": "",
                 "title": "",
+                "failed_text": "",
                 "no_results_text": "",
                 "no_search_text": "",
                 "options_heading": "",
@@ -1440,6 +1485,7 @@
             "title_az": "",
             "title_za": "",
             "too_many_login_attempts_message": "",
+            "too_many_password_reset_requests_message": "",
             "top": "",
             "username": "Ulanyjy ady",
             "username_or_email_placeholder": "",

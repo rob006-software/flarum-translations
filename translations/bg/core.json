@@ -37,7 +37,8 @@
                     },
                     "safe_mode_extensions": "",
                     "safe_mode_extensions_override_help": "",
-                    "section_label": ""
+                    "section_label": "",
+                    "update_help": ""
                 },
                 "fontawesome": {
                     "section_label": "",
@@ -74,8 +75,6 @@
                     "pause_queue_label": "",
                     "pause_help": "",
                     "section_label": "",
-                    "sync_info": "",
-                    "sync_help": "",
                     "custom_driver": "",
                     "retries_label": "",
                     "retries_help": "",
@@ -86,7 +85,9 @@
                     "rest_label": "",
                     "rest_help": "",
                     "backoff_label": "",
-                    "backoff_help": ""
+                    "backoff_help": "",
+                    "sync_info": "",
+                    "sync_help": ""
                 },
                 "search": {
                     "section_label": "",
@@ -138,6 +139,7 @@
                 "title": ""
             },
             "appearance": {
+                "allow_user_color_scheme_help": "",
                 "allow_user_color_scheme_label": "",
                 "colored_header_label": "Оцветен заглавен блок",
                 "colors_heading": "Цветове",
@@ -156,6 +158,8 @@
                 "edit_footer_button": "=> core.ref.custom_footer_title",
                 "edit_header_button": "=> core.ref.custom_header_title",
                 "email_logo_heading": "",
+                "email_logo_height_help": "",
+                "email_logo_height_label": "",
                 "email_logo_text": "",
                 "enter_hex_message": "Моля, въведете шестнадесетичен код на цвят.",
                 "app_icon_background_help": "",
@@ -175,9 +179,22 @@
                 "logo_text": "Качете изображение, което да бъде показвано вместо заглавието на форума.",
                 "logo_dark_mode_heading": "",
                 "logo_dark_mode_text": "",
+                "offered_color_schemes": {
+                    "default_text": "",
+                    "help": "",
+                    "label": "",
+                    "needed_by_default_text": "",
+                    "needs_light_and_dark_text": "",
+                    "offer_label": "",
+                    "offer_scheme_label": ""
+                },
                 "open_as_app_help": "",
                 "open_as_app_label": "",
                 "sections": {
+                    "color_schemes": {
+                        "description": "",
+                        "label": ""
+                    },
                     "custom_code": {
                         "description": "",
                         "label": ""
@@ -249,8 +266,6 @@
                     }
                 },
                 "show_language_selector_label": "Показване на избор на език",
-                "show_post_source_label": "",
-                "show_post_source_text": "",
                 "slug_driver_options": {
                     "discussions": {
                         "default": "",
@@ -297,6 +312,22 @@
                 "show": "",
                 "title": "",
                 "view_all": ""
+            },
+            "queue_health": {
+                "backlog": {
+                    "detail": "",
+                    "label": ""
+                },
+                "not_processing": {
+                    "detail": "",
+                    "detail_never_run": "",
+                    "label": ""
+                },
+                "sync": {
+                    "detail": "",
+                    "detail_no_scheduler": "",
+                    "label": ""
+                }
             },
             "queue_widget": {
                 "title": "",
@@ -405,7 +436,9 @@
             "edit_group": {
                 "color_label": "=> core.ref.color",
                 "delete_button": "Изтриване на група",
+                "delete_confirm_button": "",
                 "delete_confirmation": "Сигурни ли сте, че искате да изтриете тази група? Членовете на групата НЯМА да бъдат изтрити.",
+                "delete_confirmation_title": "",
                 "hide_label": "Скриване във форума",
                 "icon_label": "=> core.ref.icon",
                 "icon_image_label": "",
@@ -505,6 +538,7 @@
                 "abandoned_with_replacement": "",
                 "configure_scopes": "Конфигуриране на обхватите (Scopes)",
                 "confirm_purge": "Изчистването ще премахне всички записи в базата данни и активи, свързани с разширението. То няма да деинсталира разширението; това трябва да се направи чрез Composer. Сигурни ли сте, че искате да продължите?",
+                "confirm_purge_title": "",
                 "database_driver_mismatch": "",
                 "deprecated": "",
                 "disabled": "Деактивирано",
@@ -622,7 +656,8 @@
                 "view_forum_label": "Прегледай форума (дискусии и потребители)",
                 "view_hidden_groups_label": "Прегледай скритите групови значки",
                 "view_last_seen_at_label": "Винаги виждай времето на последно посещение на потребителя",
-                "view_post_ips_label": "Прегледай IP адресите на публикациите"
+                "view_post_ips_label": "Прегледай IP адресите на публикациите",
+                "view_post_source_label": ""
             },
             "permissions_controls": {
                 "allow_indefinitely_button": "Неограничено",
@@ -710,7 +745,8 @@
             "change_password": {
                 "send_button": "Изпрати имейл за нулиране на паролата",
                 "text": "Кликнете на бутона по-долу и проверете имейла си за връзка, чрез която да промените паролата си.",
-                "title": "=> core.ref.change_password"
+                "title": "=> core.ref.change_password",
+                "too_many_requests_message": ""
             },
             "composer": {
                 "close_tooltip": "Затвори",
@@ -748,6 +784,7 @@
                 "cannot_reply_text": "Нямате право да отговаряте на тази дискусия.",
                 "delete_button": "=> core.ref.delete",
                 "delete_confirmation": "Сигурни ли сте, че искате да изтриете тази дискусия?",
+                "delete_confirmation_title": "",
                 "delete_forever_button": "=> core.ref.delete_forever",
                 "log_in_to_reply_button": "Вход, за отговор",
                 "rename_button": "=> core.ref.rename",
@@ -771,7 +808,8 @@
                 "not_found_message": "Не съществува потребител, регистриран с този имейл адрес.",
                 "submit_button": "Възстановяване на парола",
                 "text": "Въведете вашия имейл адрес и ние ще ви изпратим връзка за нулиране на паролата.",
-                "title": "Забравена парола"
+                "title": "Забравена парола",
+                "too_many_requests_message": ""
             },
             "header": {
                 "admin_button": "Администрация",
@@ -825,6 +863,7 @@
             "notifications": {
                 "delete_all_button": "",
                 "delete_all_confirm": "",
+                "delete_all_confirm_title": "",
                 "delete_all_tooltip": "Изтриване на всички уведомления",
                 "discussion_renamed_text": "{username} промени заглавието",
                 "empty_text": "Няма уведомления",
@@ -846,6 +885,7 @@
             "post_controls": {
                 "delete_button": "=> core.ref.delete",
                 "delete_confirmation": "Сигурни ли сте, че искате да изтриете тази публикация завинаги? Това действие не може да бъде отменено.",
+                "delete_confirmation_title": "",
                 "delete_forever_button": "=> core.ref.delete_forever",
                 "edit_button": "=> core.ref.edit",
                 "hide_confirmation": "Сигурни ли сте, че искате да изтриете тази публикация?",
@@ -906,13 +946,16 @@
                 },
                 "revoke_access_token": "Оттегляне",
                 "revoke_access_token_confirmation": "=> core.ref.generic_confirmation_message",
+                "revoke_access_token_confirmation_title": "",
                 "sessions_heading": "Активни сесии",
                 "session_terminated": "{count, plural, one {Сесията е прекратена} other {# Сесии са прекратени}}.",
                 "session_termination_failed": "Възникна грешка при прекратяването на вашите сесии.",
                 "show_access_token": "Преглед на токен",
                 "terminate_all_other_sessions": "Прекратете всички други сесии",
                 "terminate_all_other_sessions_confirmation": "=> core.ref.generic_confirmation_message",
+                "terminate_all_other_sessions_confirmation_title": "",
                 "terminate_session": "Прекрати",
+                "terminate_session_confirmation_title": "",
                 "title": "=> core.ref.security",
                 "token_revoked": "Токенът беше анулиран.",
                 "token_item_title": "{title} - {token}",
@@ -972,6 +1015,7 @@
                 "button": "Действия",
                 "delete_button": "=> core.ref.delete",
                 "delete_confirmation": "Сигурни ли сте, че искате да изтриете този потребител? Публикациите на потребителя НЯМА да бъдат изтрити.",
+                "delete_confirmation_title": "",
                 "delete_error_message": "Неуспешно изтриване на потребител <i>{username} ({email})</i>",
                 "delete_success_message": "Потребител <i>{username} ({email})</i> беше изтрит",
                 "edit_button": "=> core.ref.edit",
@@ -1179,6 +1223,7 @@
                 "gambit_plus_button_a11y_label": "",
                 "gambit_minus_button_a11y_label": "",
                 "title": "",
+                "failed_text": "",
                 "no_results_text": "",
                 "no_search_text": "",
                 "options_heading": "",
@@ -1440,6 +1485,7 @@
             "title_az": "",
             "title_za": "",
             "too_many_login_attempts_message": "",
+            "too_many_password_reset_requests_message": "",
             "top": "",
             "username": "Потребителско име",
             "username_or_email_placeholder": "",

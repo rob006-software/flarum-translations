@@ -37,7 +37,8 @@
                     },
                     "safe_mode_extensions": "Extensii permise să se încarce în modul de siguranță",
                     "safe_mode_extensions_override_help": "Această setare este suprascrisă de cheia <code>safe_mode_extensions</code> din fișierul tău <code>config.php</code>. (<b>{extensions}</b>)",
-                    "section_label": "Mentenanță"
+                    "section_label": "Mentenanță",
+                    "update_help": ""
                 },
                 "fontawesome": {
                     "section_label": "Pictograme FontAwesome",
@@ -74,8 +75,6 @@
                     "pause_queue_label": "Pauză pentru coada {queue}",
                     "pause_help": "În timpul pauzei, lucrătorii nu preiau noi joburi din cozile afectate — joburile se acumulează până când procesarea este reluată. Joburile care rulează deja nu sunt afectate.",
                     "section_label": "Coadă",
-                    "sync_info": "Forumul tău utilizează driverul de coadă sincron. Joburile sunt procesate imediat în firul principal de execuție.",
-                    "sync_help": "Pentru o performanță și o experiență de utilizare mai bună, ia în considerare utilizarea driverului de coadă prin baza de date. Află mai multe în documentație.",
                     "custom_driver": "Forumul tău utilizează driverul de coadă {driver}, care este furnizat de o extensie.",
                     "retries_label": "Reîncercări joburi",
                     "retries_help": "Numărul maxim de încercări pentru un job înainte de a fi marcat ca eșuat. Valoarea implicită este 1.",
@@ -86,7 +85,9 @@
                     "rest_label": "Timp de repaus (secunde)",
                     "rest_help": "Timpul de așteptare între procesarea joburilor. Valoarea implicită este 0 secunde.",
                     "backoff_label": "Backoff (secunde)",
-                    "backoff_help": "Timpul de așteptare înainte de a reîncerca un job eșuat. Valoarea implicită este 0 secunde."
+                    "backoff_help": "Timpul de așteptare înainte de a reîncerca un job eșuat. Valoarea implicită este 0 secunde.",
+                    "sync_info": "Forumul tău utilizează driverul de coadă sincron. Joburile sunt procesate imediat în firul principal de execuție.",
+                    "sync_help": "Pentru o performanță și o experiență de utilizare mai bună, ia în considerare utilizarea driverului de coadă prin baza de date. Află mai multe în documentație."
                 },
                 "search": {
                     "section_label": "Drivere de căutare",
@@ -138,6 +139,7 @@
                 "title": "Avansat"
             },
             "appearance": {
+                "allow_user_color_scheme_help": "",
                 "allow_user_color_scheme_label": "Permite utilizatorilor să își aleagă propria schemă de culori",
                 "colored_header_label": "Antet Colorat",
                 "colors_heading": "Culori",
@@ -156,6 +158,8 @@
                 "edit_footer_button": "=> core.ref.custom_footer_title",
                 "edit_header_button": "=> core.ref.custom_header_title",
                 "email_logo_heading": "Logo-ul e-mailului",
+                "email_logo_height_help": "",
+                "email_logo_height_label": "",
                 "email_logo_text": "Încărcați o imagine care va fi afișată în partea de sus a e-mailurilor. Aceasta este salvată într-un format pe care îl poate afișa orice client de e-mail. Dacă nu încărcați una, e-mailurile vor folosi o copie a siglei dumneavoastră. Dacă e-mailurile afișează titlul forumului în loc de siglă, încărcați din nou sigla.",
                 "enter_hex_message": "Vă rugăm, introduceți un cod hexazecimal de culoare.",
                 "app_icon_background_help": "",
@@ -175,9 +179,22 @@
                 "logo_text": "Încărcați o imagine care va înlocui titlul forumului.",
                 "logo_dark_mode_heading": "Logo pentru modul întunecat",
                 "logo_dark_mode_text": "Încărcați un logo alternativ care să fie afișat atunci când modul întunecat este activat.",
+                "offered_color_schemes": {
+                    "default_text": "",
+                    "help": "",
+                    "label": "",
+                    "needed_by_default_text": "",
+                    "needs_light_and_dark_text": "",
+                    "offer_label": "",
+                    "offer_scheme_label": ""
+                },
                 "open_as_app_help": "",
                 "open_as_app_label": "",
                 "sections": {
+                    "color_schemes": {
+                        "description": "",
+                        "label": ""
+                    },
                     "custom_code": {
                         "description": "",
                         "label": ""
@@ -249,8 +266,6 @@
                     }
                 },
                 "show_language_selector_label": "Afișarea selectorul de limbă",
-                "show_post_source_label": "",
-                "show_post_source_text": "",
                 "slug_driver_options": {
                     "discussions": {
                         "default": "ID cu slug",
@@ -297,6 +312,22 @@
                 "show": "Afișează anunțurile",
                 "title": "Anunțuri",
                 "view_all": "Vezi toate pe discuss.flarum.org"
+            },
+            "queue_health": {
+                "backlog": {
+                    "detail": "",
+                    "label": ""
+                },
+                "not_processing": {
+                    "detail": "",
+                    "detail_never_run": "",
+                    "label": ""
+                },
+                "sync": {
+                    "detail": "",
+                    "detail_no_scheduler": "",
+                    "label": ""
+                }
             },
             "queue_widget": {
                 "title": "Coadă",
@@ -405,7 +436,9 @@
             "edit_group": {
                 "color_label": "=> core.ref.color",
                 "delete_button": "Ștergere grup",
+                "delete_confirm_button": "",
                 "delete_confirmation": "Sunteți sigur că doriți să ștergeți acest grup? Membrii grupului NU vor fi șterși.",
+                "delete_confirmation_title": "",
                 "hide_label": "Ascundere insigna de grup în forum",
                 "icon_label": "=> core.ref.icon",
                 "icon_image_label": "",
@@ -505,6 +538,7 @@
                 "abandoned_with_replacement": "Această extensie a fost înlocuită de {replacement}. Ia în considerare migrarea către pachetul înlocuitor.",
                 "configure_scopes": "Configurați domeniile de aplicare",
                 "confirm_purge": "Curățirea va elimina toate înscrierile din baza de date și activele legate de extensie. Aceasta nu va dezinstala extensia! Dezinstalarea trebuie făcută prin Composer! Sunteți sigur că doriți să continuați?",
+                "confirm_purge_title": "",
                 "database_driver_mismatch": "Această extensie nu suportă driverul de bază de date configurat.",
                 "deprecated": "Depreciat",
                 "disabled": "Dezactivat",
@@ -622,7 +656,8 @@
                 "view_forum_label": "Vizualizarea forumului (discuții și utilizatori)",
                 "view_hidden_groups_label": "Vizualizarea insignele de grup ascunse",
                 "view_last_seen_at_label": "Vizualizarea 'ultima dată văzut' a utilizatorului",
-                "view_post_ips_label": "Vizualizarea adreselor IP ale postărilor"
+                "view_post_ips_label": "Vizualizarea adreselor IP ale postărilor",
+                "view_post_source_label": ""
             },
             "permissions_controls": {
                 "allow_indefinitely_button": "Pe o durată nedefinită",
@@ -710,7 +745,8 @@
             "change_password": {
                 "send_button": "Trimitere e-mail",
                 "text": "Faceți click pe butonul de mai jos pentru trimiterea unui e-mail cu un link de resetare a parolei.",
-                "title": "=> core.ref.change_password"
+                "title": "=> core.ref.change_password",
+                "too_many_requests_message": ""
             },
             "composer": {
                 "close_tooltip": "Închidere",
@@ -748,6 +784,7 @@
                 "cannot_reply_text": "Nu aveți permisiunea de a răspunde acestei discuții.",
                 "delete_button": "=> core.ref.delete",
                 "delete_confirmation": "Sigur doriți să ștergeți această discuție?",
+                "delete_confirmation_title": "",
                 "delete_forever_button": "=> core.ref.delete_forever",
                 "log_in_to_reply_button": "Conectați-vă",
                 "rename_button": "=> core.ref.rename",
@@ -771,7 +808,8 @@
                 "not_found_message": "Nu există niciun utilizator înregistrat cu această adresă de e-mail.",
                 "submit_button": "Recuperare parolă",
                 "text": "Introduceți adresa de e-mail și vă vom trimite un link pentru resetarea parolei.",
-                "title": "Restabilire acces"
+                "title": "Restabilire acces",
+                "too_many_requests_message": ""
             },
             "header": {
                 "admin_button": "Administrare",
@@ -825,6 +863,7 @@
             "notifications": {
                 "delete_all_button": "",
                 "delete_all_confirm": "Sigur doriți să ștergeți toate notificările? Această acțiune este ireversibilă",
+                "delete_all_confirm_title": "",
                 "delete_all_tooltip": "Șterge toate notificările",
                 "discussion_renamed_text": "{username} a modificat titlul discuției",
                 "empty_text": "Nicio notificare",
@@ -846,6 +885,7 @@
             "post_controls": {
                 "delete_button": "=> core.ref.delete",
                 "delete_confirmation": "Sigur doriți să ștergeți postarea pentru totdeauna? Această acțiune nu va putea fi amânată.",
+                "delete_confirmation_title": "",
                 "delete_forever_button": "=> core.ref.delete_forever",
                 "edit_button": "=> core.ref.edit",
                 "hide_confirmation": "Sigur doriți să ștergeți răspunsul?",
@@ -906,13 +946,16 @@
                 },
                 "revoke_access_token": "Revocă",
                 "revoke_access_token_confirmation": "=> core.ref.generic_confirmation_message",
+                "revoke_access_token_confirmation_title": "",
                 "sessions_heading": "Sesiuni active",
                 "session_terminated": "{count, plural, one {Session terminated} other {# Sesiuni terminate}}.",
                 "session_termination_failed": "A apărut o eroare la încheierea sesiunilor.",
                 "show_access_token": "Vizualizează Token",
                 "terminate_all_other_sessions": "Încheie toate celelalte sesiuni",
                 "terminate_all_other_sessions_confirmation": "=> core.ref.generic_confirmation_message",
+                "terminate_all_other_sessions_confirmation_title": "",
                 "terminate_session": "Încheie",
+                "terminate_session_confirmation_title": "",
                 "title": "=> core.ref.security",
                 "token_revoked": "Token revocat.",
                 "token_item_title": "{title} - {token}",
@@ -972,6 +1015,7 @@
                 "button": "Control",
                 "delete_button": "=> core.ref.delete",
                 "delete_confirmation": "Sigur doriți să ștergeți acest utilizator? Postările acestuia NU vor fi șterse.",
+                "delete_confirmation_title": "",
                 "delete_error_message": "Nu a reușit ștergerea utilizatorului <i>{username} ({email})</i>",
                 "delete_success_message": "Utilizatorul <i>{username} ({email})</i> a fost șters cu succes",
                 "edit_button": "=> core.ref.edit_user",
@@ -1179,6 +1223,7 @@
                 "gambit_plus_button_a11y_label": "Adăugați un filtru pozitiv",
                 "gambit_minus_button_a11y_label": "Adăugați un filtru negativ",
                 "title": "Căutare",
+                "failed_text": "",
                 "no_results_text": "Se pare că nu există niciun rezultat aici.",
                 "no_search_text": "Nu ați căutat nimic încă.",
                 "options_heading": "Opțiuni de căutare",
@@ -1440,6 +1485,7 @@
             "title_az": "Titlu (A–Z)",
             "title_za": "Titlu (Z-A)",
             "too_many_login_attempts_message": "Prea multe încercări eșuate de autentificare. Vă rugăm să așteptați câteva minute, apoi încercați din nou.",
+            "too_many_password_reset_requests_message": "",
             "top": "Populare",
             "username": "Nume utilizator",
             "username_or_email_placeholder": "Nume utilizator sau E-mail",

@@ -37,7 +37,8 @@
                     },
                     "safe_mode_extensions": "הרחבות המורשות להיטען במצב בטוח",
                     "safe_mode_extensions_override_help": "הגדרה זו נעקפת על ידי המפתח <code>safe_mode_extensions</code> בקובץ <code>config.php</code> שלך. (<b>{extensions}</b>)",
-                    "section_label": "תחזוקה"
+                    "section_label": "תחזוקה",
+                    "update_help": ""
                 },
                 "fontawesome": {
                     "section_label": "סמלי FontAwesome",
@@ -74,8 +75,6 @@
                     "pause_queue_label": "השהיית התור {queue}",
                     "pause_help": "בזמן ההשהיה, תהליכי העיבוד מפסיקים למשוך משימות חדשות מהתורים המושפעים — המשימות מצטברות עד לחידוש העיבוד. משימות שכבר פועלות אינן מושפעות.",
                     "section_label": "תור",
-                    "sync_info": "הפורום שלך משתמש במנהל תור סינכרוני. המשימות מעובדות באופן מיידי בתהליך הראשי.",
-                    "sync_help": "לביצועים טובים יותר ולחוויית משתמש משופרת, אפשר להשתמש במנהל התור של מסד הנתונים. למדו עוד בתיעוד.",
                     "custom_driver": "הפורום שלך משתמש במנהל התור {driver}, המסופק על ידי הרחבה.",
                     "retries_label": "ניסיונות חוזרים למשימה",
                     "retries_help": "המספר המרבי של ניסיונות להרצת משימה לפני כישלון. ברירת המחדל היא 1.",
@@ -86,7 +85,9 @@
                     "rest_label": "זמן מנוחה (שניות)",
                     "rest_help": "זמן ההמתנה בין עיבוד משימות. ברירת המחדל היא 0 שניות.",
                     "backoff_label": "השהיה לפני ניסיון חוזר (שניות)",
-                    "backoff_help": "זמן ההמתנה לפני ניסיון חוזר להרצת משימה שנכשלה. ברירת המחדל היא 0 שניות."
+                    "backoff_help": "זמן ההמתנה לפני ניסיון חוזר להרצת משימה שנכשלה. ברירת המחדל היא 0 שניות.",
+                    "sync_info": "הפורום שלך משתמש במנהל תור סינכרוני. המשימות מעובדות באופן מיידי בתהליך הראשי.",
+                    "sync_help": "לביצועים טובים יותר ולחוויית משתמש משופרת, אפשר להשתמש במנהל התור של מסד הנתונים. למדו עוד בתיעוד."
                 },
                 "search": {
                     "section_label": "מנהלי חיפוש",
@@ -138,6 +139,7 @@
                 "title": "מתקדם"
             },
             "appearance": {
+                "allow_user_color_scheme_help": "",
                 "allow_user_color_scheme_label": "אפשר למשתמשים לבחור ערכת צבעים משלהם",
                 "colored_header_label": "חלק עליון צבעוני",
                 "colors_heading": "צבעים",
@@ -156,6 +158,8 @@
                 "edit_footer_button": "=> core.ref.custom_footer_title",
                 "edit_header_button": "=> core.ref.custom_header_title",
                 "email_logo_heading": "לוגו לדואר אלקטרוני",
+                "email_logo_height_help": "",
+                "email_logo_height_label": "",
                 "email_logo_text": "העלה תמונה שתוצג בראש הודעות דואר אלקטרוני. היא נשמרת בפורמט שכל תוכנת דואר אלקטרוני יכולה להציג. אם לא תעלה תמונה, הודעות הדואר האלקטרוני ישתמשו בעותק של הלוגו שלך. אם הודעות הדואר האלקטרוני שלך מציגות את כותרת הפורום במקום הלוגו שלך, העלה את הלוגו שלך שוב.",
                 "enter_hex_message": "הכניסו בבקשה צבע הקסדצימלי.",
                 "app_icon_background_help": "ממלא את החלקים השקופים של סמל האפליקציה במכשירי אייפון ואייפד, את המרווח סביבו באנדרואיד ואת מסך הפתיחה.",
@@ -175,9 +179,22 @@
                 "logo_text": "העלה תמונה שתחליף את כותרת הפורום.",
                 "logo_dark_mode_heading": "לוגו למצב כהה",
                 "logo_dark_mode_text": "העלה לוגו חלופי שיוצג כאשר מצב כהה מופעל.",
+                "offered_color_schemes": {
+                    "default_text": "",
+                    "help": "",
+                    "label": "",
+                    "needed_by_default_text": "",
+                    "needs_light_and_dark_text": "",
+                    "offer_label": "",
+                    "offer_scheme_label": ""
+                },
                 "open_as_app_help": "טלפונים פותחים את הפורום ממסך הבית בחלון משלו, ללא סרגל הכלים של הדפדפן, ומציגים מסך פתיחה בזמן הטעינה: סמל האפליקציה על גבי רקע מסך הפתיחה, באופן זהה במכשירי אייפון, אייפד ואנדרואיד. נדרש סמל אפליקציה.",
                 "open_as_app_label": "פתיחה כאפליקציה ממסך הבית",
                 "sections": {
+                    "color_schemes": {
+                        "description": "",
+                        "label": ""
+                    },
                     "custom_code": {
                         "description": "הוסף קוד HTML ו-CSS משלך לכל דף בפורום.",
                         "label": "קוד מותאם אישית"
@@ -249,8 +266,6 @@
                     }
                 },
                 "show_language_selector_label": "הצג את כפתור החלפת השפה",
-                "show_post_source_label": "הצג כיצד פורסמו תגובות",
-                "show_post_source_text": "מוסיף שורה קטנה \"באמצעות …\" ליד מחבר התגובות שפורסמו דרך ה-API או אפליקציה מחוברת, ומאפשר סינון לפי מקור בחיפוש תגובות.",
                 "slug_driver_options": {
                     "discussions": {
                         "default": "מזהה עם slug",
@@ -272,7 +287,9 @@
                 "abandoned_extensions_sync_button": "בדוק כעת",
                 "abandoned_extensions_sync_success": "רשימת ההרחבות הנטושות עודכנה. נמצאו {count} הרחבות מותקנות תואמות.",
                 "abandoned_extensions_sync_error": "טעינת רשימת ההרחבות הנטושות נכשלה. אנא נסה שוב מאוחר יותר.",
-                "abandoned_extensions_notify_admins_label": "שלח אימייל למנהלים כאשר מתגלה הרחבה נטושה חדשה במהלך הבדיקה השבועית"
+                "abandoned_extensions_notify_admins_label": "שלח אימייל למנהלים כאשר מתגלה הרחבה נטושה חדשה במהלך הבדיקה השבועית",
+                "show_post_source_label": "הצג כיצד פורסמו תגובות",
+                "show_post_source_text": "מוסיף שורה קטנה \"באמצעות …\" ליד מחבר התגובות שפורסמו דרך ה-API או אפליקציה מחוברת, ומאפשר סינון לפי מקור בחיפוש תגובות."
             },
             "create_user": {
                 "email_placeholder": "=> core.ref.email",
@@ -297,6 +314,22 @@
                 "show": "הצג הכרזות",
                 "title": "הכרזות",
                 "view_all": "צפה בהכול ב-discuss.flarum.org"
+            },
+            "queue_health": {
+                "backlog": {
+                    "detail": "",
+                    "label": ""
+                },
+                "not_processing": {
+                    "detail": "",
+                    "detail_never_run": "",
+                    "label": ""
+                },
+                "sync": {
+                    "detail": "",
+                    "detail_no_scheduler": "",
+                    "label": ""
+                }
             },
             "queue_widget": {
                 "title": "תור",
@@ -405,7 +438,9 @@
             "edit_group": {
                 "color_label": "צבע",
                 "delete_button": "מחק קבוצה",
+                "delete_confirm_button": "",
                 "delete_confirmation": "אתה בטוח שברצונך למחוק את הקבוצה? המשתמשים שבקבוצה לא יימחקו.",
+                "delete_confirmation_title": "",
                 "hide_label": "הסתרה בפורום",
                 "icon_label": "אייקון",
                 "icon_image_label": "=> core.ref.icon_image",
@@ -505,6 +540,7 @@
                 "abandoned_with_replacement": "הרחבה זו הוחלפה על ידי {replacement}. שקול לעבור לחבילה החלופית.",
                 "configure_scopes": "קביעת תצורה של טווחים",
                 "confirm_purge": "טיהור יסיר את כל ערכי מסד הנתונים והנכסים הקשורים להרחבה. זה לא יסיר את ההתקנה של התוסף; זה חייב להיעשות דרך Composer. האם ברצונך להמשיך?",
+                "confirm_purge_title": "",
                 "database_driver_mismatch": "הרחבה זו אינה תומכת במנהל מסד הנתונים המוגדר שלך.",
                 "deprecated": "מיושן",
                 "disabled": "מבוטל",
@@ -622,7 +658,8 @@
                 "view_forum_label": "צפיה בפורום (דיונים ומשתמשים)",
                 "view_hidden_groups_label": "צפיה בקבוצת תגים מוסתרים",
                 "view_last_seen_at_label": "תמיד להציג פעם אחרונה שמשתמש נראה",
-                "view_post_ips_label": "צפייה בכתובות IP"
+                "view_post_ips_label": "צפייה בכתובות IP",
+                "view_post_source_label": ""
             },
             "permissions_controls": {
                 "allow_indefinitely_button": "ללא הגבלת זמן",
@@ -710,7 +747,8 @@
             "change_password": {
                 "send_button": "שלח מייל לשחזור סיסמא",
                 "text": "לחץ על הכפתור הבא והמתן עבור הקישור לשינוי הסיסמא במייל שלך.",
-                "title": "=> core.ref.change_password"
+                "title": "=> core.ref.change_password",
+                "too_many_requests_message": ""
             },
             "composer": {
                 "close_tooltip": "סגור",
@@ -748,6 +786,7 @@
                 "cannot_reply_text": "אין לך גישה להגיב בדיון זה.",
                 "delete_button": "=> core.ref.delete",
                 "delete_confirmation": "האם אתה בטוח שברצונך להסיר דיון זה?",
+                "delete_confirmation_title": "",
                 "delete_forever_button": "=> core.ref.delete_forever",
                 "log_in_to_reply_button": "התחבר כדי להגיב",
                 "rename_button": "=> core.ref.rename",
@@ -771,7 +810,8 @@
                 "not_found_message": "אין משתמש תחת כתובת המייל הזו.",
                 "submit_button": "שחזור סיסמא",
                 "text": "הכנס את המייל שלך ונשלח לך קישור לאיפוס הסיסמא.",
-                "title": "שכחתי סיסמא"
+                "title": "שכחתי סיסמא",
+                "too_many_requests_message": ""
             },
             "header": {
                 "admin_button": "ניהול",
@@ -825,6 +865,7 @@
             "notifications": {
                 "delete_all_button": "מחק הכול",
                 "delete_all_confirm": "האם אתה בטוח שברצונך למחוק את כל ההתראות? פעולה זו אינה הפיכה",
+                "delete_all_confirm_title": "",
                 "delete_all_tooltip": "הסרת כל ההתראות",
                 "discussion_renamed_text": "{username} שינה את הכותרת",
                 "empty_text": "אין התראות",
@@ -846,6 +887,7 @@
             "post_controls": {
                 "delete_button": "=> core.ref.delete",
                 "delete_confirmation": "להסיר את ההודעה הזו לתמיד? פעולה זו לא ניתנת לשחזור.",
+                "delete_confirmation_title": "",
                 "delete_forever_button": "=> core.ref.delete_forever",
                 "edit_button": "=> core.ref.edit",
                 "hide_confirmation": "האם ברצונך להסיר את ההודעה הזו?",
@@ -906,13 +948,16 @@
                 },
                 "revoke_access_token": "נמשך",
                 "revoke_access_token_confirmation": "=> core.ref.generic_confirmation_message",
+                "revoke_access_token_confirmation_title": "",
                 "sessions_heading": "פעילויות פעילות",
                 "session_terminated": "{count, plural, one {פעילות נוטרלה} other {# פעילויות נוטרלו}}.",
                 "session_termination_failed": "קרתה תקלה בזמן ניטרול הפעילויות שלך.",
                 "show_access_token": "צפיה בToken",
                 "terminate_all_other_sessions": "ניטרול שאר הפעילויות",
                 "terminate_all_other_sessions_confirmation": "=> core.ref.generic_confirmation_message",
+                "terminate_all_other_sessions_confirmation_title": "",
                 "terminate_session": "ניטרול",
+                "terminate_session_confirmation_title": "",
                 "title": "=> core.ref.security",
                 "token_revoked": "Token נמשך.",
                 "token_item_title": "{title} - {token}",
@@ -972,6 +1017,7 @@
                 "button": "שליטה",
                 "delete_button": "=> core.ref.delete",
                 "delete_confirmation": "האם אתה בטוח שברצונך למחוק את המשתמש? כל הפוסטים של המשתמש יימחקו.",
+                "delete_confirmation_title": "",
                 "delete_error_message": "הסרת המשתמש <i>{username} ({email})</i> נכשלה",
                 "delete_success_message": "המשתמש <i>{username} ({email})</i> הוסר",
                 "edit_button": "=> core.ref.edit",
@@ -1179,6 +1225,7 @@
                 "gambit_plus_button_a11y_label": "הוסף מסנן חיובי",
                 "gambit_minus_button_a11y_label": "הוסף מסנן שלילי",
                 "title": "חיפוש",
+                "failed_text": "",
                 "no_results_text": "נראה שאין כאן תוצאות.",
                 "no_search_text": "עדיין לא חיפשת דבר.",
                 "options_heading": "אפשרויות חיפוש",
@@ -1440,6 +1487,7 @@
             "title_az": "כותרת (A–Z)",
             "title_za": "כותרת (Z–A)",
             "too_many_login_attempts_message": "יותר מדי ניסיונות התחברות כושלים. אנא המתן מספר דקות ונסה שוב.",
+            "too_many_password_reset_requests_message": "",
             "top": "מובילים",
             "username": "שם משתמש",
             "username_or_email_placeholder": "שם משתמש או אימייל",

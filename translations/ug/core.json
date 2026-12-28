@@ -37,7 +37,8 @@
                     },
                     "safe_mode_extensions": "",
                     "safe_mode_extensions_override_help": "",
-                    "section_label": ""
+                    "section_label": "",
+                    "update_help": ""
                 },
                 "fontawesome": {
                     "section_label": "",
@@ -74,8 +75,6 @@
                     "pause_queue_label": "",
                     "pause_help": "",
                     "section_label": "",
-                    "sync_info": "",
-                    "sync_help": "",
                     "custom_driver": "",
                     "retries_label": "",
                     "retries_help": "",
@@ -86,7 +85,9 @@
                     "rest_label": "",
                     "rest_help": "",
                     "backoff_label": "",
-                    "backoff_help": ""
+                    "backoff_help": "",
+                    "sync_info": "",
+                    "sync_help": ""
                 },
                 "search": {
                     "section_label": "",
@@ -138,6 +139,7 @@
                 "title": ""
             },
             "appearance": {
+                "allow_user_color_scheme_help": "",
                 "allow_user_color_scheme_label": "",
                 "colored_header_label": "رەڭلىك ماۋزۇ",
                 "colors_heading": "رەڭلەر",
@@ -156,6 +158,8 @@
                 "edit_footer_button": "=> core.ref.custom_footer_text",
                 "edit_header_button": "=> core.ref.custom_footer_text",
                 "email_logo_heading": "",
+                "email_logo_height_help": "",
+                "email_logo_height_label": "",
                 "email_logo_text": "",
                 "enter_hex_message": "16لىق سېستىمىدا رەڭنىڭ كودىنى كىرگۈزۈڭ.",
                 "app_icon_background_help": "",
@@ -175,9 +179,22 @@
                 "logo_text": "مۇنبەر ئىسمىگە بىر سۈرەت يوللاڭ.",
                 "logo_dark_mode_heading": "",
                 "logo_dark_mode_text": "",
+                "offered_color_schemes": {
+                    "default_text": "",
+                    "help": "",
+                    "label": "",
+                    "needed_by_default_text": "",
+                    "needs_light_and_dark_text": "",
+                    "offer_label": "",
+                    "offer_scheme_label": ""
+                },
                 "open_as_app_help": "",
                 "open_as_app_label": "",
                 "sections": {
+                    "color_schemes": {
+                        "description": "",
+                        "label": ""
+                    },
                     "custom_code": {
                         "description": "",
                         "label": ""
@@ -249,8 +266,6 @@
                     }
                 },
                 "show_language_selector_label": "تىل تاللىغۇچنى كۆرسىتىش",
-                "show_post_source_label": "",
-                "show_post_source_text": "",
                 "slug_driver_options": {
                     "discussions": {
                         "default": "",
@@ -297,6 +312,22 @@
                 "show": "",
                 "title": "",
                 "view_all": ""
+            },
+            "queue_health": {
+                "backlog": {
+                    "detail": "",
+                    "label": ""
+                },
+                "not_processing": {
+                    "detail": "",
+                    "detail_never_run": "",
+                    "label": ""
+                },
+                "sync": {
+                    "detail": "",
+                    "detail_no_scheduler": "",
+                    "label": ""
+                }
             },
             "queue_widget": {
                 "title": "",
@@ -405,7 +436,9 @@
             "edit_group": {
                 "color_label": "=> core.ref.color",
                 "delete_button": "گۇرۇپپىنى ئۆچۈرۈش",
+                "delete_confirm_button": "",
                 "delete_confirmation": "بۇ گۇرۇپنى راستتىنلا ئۆچۈرەمسىز؟ گۇرۇپپىنىڭ ئەزالىرى ئۆچۈرۈلمەيدۇ.",
+                "delete_confirmation_title": "",
                 "hide_label": "مۇنبەرنى يوشۇرۇش",
                 "icon_label": "=> core.ref.icon",
                 "icon_image_label": "",
@@ -505,6 +538,7 @@
                 "abandoned_with_replacement": "",
                 "configure_scopes": "ھوقۇقلارنى تەڭشەش",
                 "confirm_purge": "تازىلاش كېڭەيتمە بىلەن باغلىق بولغان بارلىق مەلۇماتلارنى ئۆچۈرۈپ تاشلايدۇ. ئۇ كېڭەيتمىنى ئېلىپ تاشلىمايدۇ؛ ئۇنىڭ ئۈچۈن كېڭەيتمە باشقۇرغۇچىسىنى ئىشىلتىش كېرەك. داۋاملاشتۇرامسىز؟",
+                "confirm_purge_title": "",
                 "database_driver_mismatch": "",
                 "deprecated": "",
                 "disabled": "توختىتىلغان",
@@ -622,7 +656,8 @@
                 "view_forum_label": "مۇنبەرنى كۆرۈش (مۇھاكىمىلەر ۋە قوللانچىلار)",
                 "view_hidden_groups_label": "يوشۇرۇنغان گۇرۇپپىلارنى كۆرۈش",
                 "view_last_seen_at_label": "ھەر دائىم قوللانچىنىڭ ئاخىرقى توردىكى ۋاقتىنى كۆرسىتىش",
-                "view_post_ips_label": "يوللانمىنىڭ IP ئادرېسىنى كۆرسىتىش"
+                "view_post_ips_label": "يوللانمىنىڭ IP ئادرېسىنى كۆرسىتىش",
+                "view_post_source_label": ""
             },
             "permissions_controls": {
                 "allow_indefinitely_button": "چەكلەنمىگەن",
@@ -710,7 +745,8 @@
             "change_password": {
                 "send_button": "مەخپىي نومۇر ئۆزگەرتىش ئېلخېتى يوللاش",
                 "text": "تۆۋەندىكى كونۇپكىنى بېسىپ مەخپىي نومۇر ئۆزگەرتىش ئۇلىنىشىنى ئېلىكترونلۇق يوللانمىدا تاپشۇرىۋېلىڭ.",
-                "title": "=> core.ref.change_password"
+                "title": "=> core.ref.change_password",
+                "too_many_requests_message": ""
             },
             "composer": {
                 "close_tooltip": "يېپىش",
@@ -748,6 +784,7 @@
                 "cannot_reply_text": "سىزنىڭ بۇ مۇھاكىمىگە جاۋاب يېزىش رۇخسىتىڭىز يوق.",
                 "delete_button": "=> core.ref.delete",
                 "delete_confirmation": "بۇ مۇھاكىمىنى راستتىنلا ئۆچۈرەمسىز؟",
+                "delete_confirmation_title": "",
                 "delete_forever_button": "=> core.ref.delete_forever",
                 "log_in_to_reply_button": "جاۋاب يېزىش ئۈچۈن ئاۋال كىرىڭ",
                 "rename_button": "=> core.ref.rename",
@@ -771,7 +808,8 @@
                 "not_found_message": "بۇ ئېلىكتىرونلۇق خەت ئادرېسى تىزىملانمىغان.",
                 "submit_button": "مەخپىي نومۇرنى قايتۇرۋېلىش",
                 "text": "ئېلخەت ئادرېسىڭىزنى كىرگۈزسىڭىز مەخپىي نومۇرنى قايتا بەلگىلەش ئۇلىنىشىنى ئەۋەتىمىز.",
-                "title": "مەخپىي نومۇر ئۇنتۇلدى"
+                "title": "مەخپىي نومۇر ئۇنتۇلدى",
+                "too_many_requests_message": ""
             },
             "header": {
                 "admin_button": "باشقۇرۇش",
@@ -825,6 +863,7 @@
             "notifications": {
                 "delete_all_button": "",
                 "delete_all_confirm": "",
+                "delete_all_confirm_title": "",
                 "delete_all_tooltip": "بارلىق ئەسكەرتىشلەرنى ئۆچۈرۈش",
                 "discussion_renamed_text": "{username} ماۋزۇنى ئۆزگەرتتى",
                 "empty_text": "ئەسكەرتىش يوق",
@@ -846,6 +885,7 @@
             "post_controls": {
                 "delete_button": "=> core.ref.delete",
                 "delete_confirmation": "بۇ يوللانمىنى راستىنلا ئۆچۈرەمسىز؟ ئۇنى قايتۇرۋالغىلى بولمايدۇ.",
+                "delete_confirmation_title": "",
                 "delete_forever_button": "=> core.ref.delete_forever",
                 "edit_button": "=> core.ref.edit",
                 "hide_confirmation": "بۇ يوللانمىنى راستىنلا ئۆچۈرەمسىز؟",
@@ -906,13 +946,16 @@
                 },
                 "revoke_access_token": "بىكار قىلىش",
                 "revoke_access_token_confirmation": "راستىنلا موشۇنداق قىلامسىز؟ بۇ مەشغۇلاتنى قايتۇرۋالغىلى بولمايدۇ",
+                "revoke_access_token_confirmation_title": "",
                 "sessions_heading": "ئېقىملىق ئىشلەتمىلەر",
                 "session_terminated": "{count, plural, one {ئىشلەتمە ئاخىرلاشتۇرۇلدى} other {# ئىشلەتمىلەر ئاخىرلاشتۇرۇلدى}}.",
                 "session_termination_failed": "سىزنىڭ ئىشلەتمىلىرىڭىزنى توختىتىش ۋاقتىدا خاتالىق كۆرۈلدى.",
                 "show_access_token": "بېلەتنى كۆرۈش",
                 "terminate_all_other_sessions": "باشقا بارلىق ئىشلەتمىلەرنى توختىتىڭ",
                 "terminate_all_other_sessions_confirmation": "راستىنلا موشۇنداق قىلامسىز؟ بۇ مەشغۇلاتنى قايتۇرۋالغىلى بولمايدۇ",
+                "terminate_all_other_sessions_confirmation_title": "",
                 "terminate_session": "توختىتىش",
+                "terminate_session_confirmation_title": "",
                 "title": "بىخەتەرلىك",
                 "token_revoked": "بېلەت بىكار قىلىندى.",
                 "token_item_title": "{title} - {token}",
@@ -972,6 +1015,7 @@
                 "button": "تىزگىنەكلەر",
                 "delete_button": "=> core.ref.delete",
                 "delete_confirmation": "بۇ قوللانچىنى راستىنلا ئۆچۈرەمسىز؟ ئۇنىڭ يوللانمىلىرى ئۆچۈرۈلمەيدۇ.",
+                "delete_confirmation_title": "",
                 "delete_error_message": "قوللانچى <i>{username} ({email})</i> ئۆچۈرۈلمىدى",
                 "delete_success_message": "قوللانچى <i>{username} ({email})</i> ئۆچۈرۈلدى",
                 "edit_button": "=> core.ref.edit",
@@ -1179,6 +1223,7 @@
                 "gambit_plus_button_a11y_label": "",
                 "gambit_minus_button_a11y_label": "",
                 "title": "",
+                "failed_text": "",
                 "no_results_text": "",
                 "no_search_text": "",
                 "options_heading": "",
@@ -1440,6 +1485,7 @@
             "title_az": "",
             "title_za": "",
             "too_many_login_attempts_message": "",
+            "too_many_password_reset_requests_message": "",
             "top": "",
             "username": "قوللانچى ئىسمى",
             "username_or_email_placeholder": "",

@@ -37,7 +37,8 @@
                     },
                     "safe_mode_extensions": "Extensiones que pueden iniciarse en modo seguro",
                     "safe_mode_extensions_override_help": "La clave <code>safe_mode_extensions</code> de tu archivo <code>config.php</code> sobrescribe este ajuste. (<b>{extensions}</b>)",
-                    "section_label": "Mantenimiento"
+                    "section_label": "Mantenimiento",
+                    "update_help": ""
                 },
                 "fontawesome": {
                     "section_label": "Iconos de FontAwesome",
@@ -74,8 +75,6 @@
                     "pause_queue_label": "Pausar la cola {queue}",
                     "pause_help": "Mientras el procesamiento esté en pausa, los procesos de trabajo dejarán de recoger nuevas tareas de las colas afectadas. Las tareas se acumularán hasta que se reanude el procesamiento. Las tareas que ya estén en curso no se verán afectadas.",
                     "section_label": "Cola",
-                    "sync_info": "Tu foro utiliza el controlador de cola síncrono. Las tareas se procesan inmediatamente en el hilo del proceso principal.",
-                    "sync_help": "Para mejorar el rendimiento y la experiencia de usuario, considera utilizar el controlador de cola de base de datos. Consulta la documentación para obtener más información.",
                     "custom_driver": "Tu foro está utilizando el controlador de cola {driver}, que es proporcionado por una extensión.",
                     "retries_label": "Reintentos de las tareas",
                     "retries_help": "Número máximo de intentos de ejecución de una tarea antes de marcarla como fallida. El valor predeterminado es 1.",
@@ -86,7 +85,9 @@
                     "rest_label": "Tiempo entre tareas (segundos)",
                     "rest_help": "Tiempo de espera entre el procesamiento de una tarea y la siguiente. El valor predeterminado es 0 segundos.",
                     "backoff_label": "Espera entre reintentos (segundos)",
-                    "backoff_help": "Tiempo de espera antes de reintentar una tarea fallida. El valor predeterminado es 0 segundos."
+                    "backoff_help": "Tiempo de espera antes de reintentar una tarea fallida. El valor predeterminado es 0 segundos.",
+                    "sync_info": "Tu foro utiliza el controlador de cola síncrono. Las tareas se procesan inmediatamente en el hilo del proceso principal.",
+                    "sync_help": "Para mejorar el rendimiento y la experiencia de usuario, considera utilizar el controlador de cola de base de datos. Consulta la documentación para obtener más información."
                 },
                 "search": {
                     "section_label": "Controladores de búsqueda",
@@ -138,6 +139,7 @@
                 "title": "Avanzado"
             },
             "appearance": {
+                "allow_user_color_scheme_help": "",
                 "allow_user_color_scheme_label": "Permitir a los usuarios elegir su propia combinación de colores",
                 "colored_header_label": "Cabecera coloreada",
                 "colors_heading": "Colores",
@@ -156,6 +158,8 @@
                 "edit_footer_button": "=> core.ref.custom_footer_title",
                 "edit_header_button": "=> core.ref.custom_header_title",
                 "email_logo_heading": "Logotipo correo electrónico",
+                "email_logo_height_help": "",
+                "email_logo_height_label": "",
                 "email_logo_text": "Suba una imagen para que se muestre en la parte superior de los correos electrónicos. Se guarda en un formato que todos los clientes de correo pueden mostrar. Si no sube ninguna, los correos utilizarán una copia de su logotipo. Si sus correos muestran el título del foro en lugar de su logotipo, vuelva a subir su logotipo.",
                 "enter_hex_message": "Introduce un código de color hexadecimal.",
                 "app_icon_background_help": "",
@@ -175,9 +179,22 @@
                 "logo_text": "Sube una imagen para que se muestre en lugar del título del foro.",
                 "logo_dark_mode_heading": "Logotipo del modo oscuro",
                 "logo_dark_mode_text": "Sube un logotipo alternativo que se mostrará cuando el modo oscuro esté activado.",
+                "offered_color_schemes": {
+                    "default_text": "",
+                    "help": "",
+                    "label": "",
+                    "needed_by_default_text": "",
+                    "needs_light_and_dark_text": "",
+                    "offer_label": "",
+                    "offer_scheme_label": ""
+                },
                 "open_as_app_help": "",
                 "open_as_app_label": "",
                 "sections": {
+                    "color_schemes": {
+                        "description": "",
+                        "label": ""
+                    },
                     "custom_code": {
                         "description": "",
                         "label": ""
@@ -249,8 +266,6 @@
                     }
                 },
                 "show_language_selector_label": "Mostrar el selector de idioma",
-                "show_post_source_label": "",
-                "show_post_source_text": "",
                 "slug_driver_options": {
                     "discussions": {
                         "default": "ID con slug",
@@ -297,6 +312,22 @@
                 "show": "Mostrar anuncios",
                 "title": "Anuncios",
                 "view_all": "Ver todos en discuss.flarum.org"
+            },
+            "queue_health": {
+                "backlog": {
+                    "detail": "",
+                    "label": ""
+                },
+                "not_processing": {
+                    "detail": "",
+                    "detail_never_run": "",
+                    "label": ""
+                },
+                "sync": {
+                    "detail": "",
+                    "detail_no_scheduler": "",
+                    "label": ""
+                }
             },
             "queue_widget": {
                 "title": "Cola",
@@ -405,7 +436,9 @@
             "edit_group": {
                 "color_label": "=> core.ref.color",
                 "delete_button": "Eliminar grupo",
+                "delete_confirm_button": "",
                 "delete_confirmation": "¿Seguro que quieres eliminar este grupo? Los usuarios que pertenecen al grupo NO se eliminarán.",
+                "delete_confirmation_title": "",
                 "hide_label": "Ocultar en el foro",
                 "icon_label": "=> core.ref.icon",
                 "icon_image_label": "",
@@ -505,6 +538,7 @@
                 "abandoned_with_replacement": "Esta extensión ha sido sustituida por {replacement}. Considera migrar al paquete que la sustituye.",
                 "configure_scopes": "Configurar ámbitos",
                 "confirm_purge": "Al purgar, se eliminarán todas las entradas de la base de datos y los datos asociados a la extensión. Este proceso no desinstala la extensión; debes hacerlo mediante Composer. ¿Seguro que quieres continuar?",
+                "confirm_purge_title": "",
                 "database_driver_mismatch": "Esta extensión no es compatible con el controlador de base de datos configurado.",
                 "deprecated": "Obsoleta",
                 "disabled": "Desactivada",
@@ -622,7 +656,8 @@
                 "view_forum_label": "Ver foro (discusiones y usuarios)",
                 "view_hidden_groups_label": "Ver iconos de grupos ocultos",
                 "view_last_seen_at_label": "Ver la última conexión de un usuario",
-                "view_post_ips_label": "Ver direcciones IP de las publicaciones"
+                "view_post_ips_label": "Ver direcciones IP de las publicaciones",
+                "view_post_source_label": ""
             },
             "permissions_controls": {
                 "allow_indefinitely_button": "Indefinidamente",
@@ -710,7 +745,8 @@
             "change_password": {
                 "send_button": "Enviar enlace",
                 "text": "Pulsa el botón de abajo para recibir por correo electrónico un enlace para restablecer tu contraseña.",
-                "title": "=> core.ref.change_password"
+                "title": "=> core.ref.change_password",
+                "too_many_requests_message": ""
             },
             "composer": {
                 "close_tooltip": "Cerrar",
@@ -748,6 +784,7 @@
                 "cannot_reply_text": "No tienes permiso para responder en esta discusión.",
                 "delete_button": "=> core.ref.delete",
                 "delete_confirmation": "¿Seguro que quieres eliminar esta discusión?",
+                "delete_confirmation_title": "",
                 "delete_forever_button": "=> core.ref.delete_forever",
                 "log_in_to_reply_button": "Responder",
                 "rename_button": "=> core.ref.rename",
@@ -771,7 +808,8 @@
                 "not_found_message": "No hay ningún usuario registrado con esa dirección de correo electrónico.",
                 "submit_button": "Restablecer contraseña",
                 "text": "Introduce tu correo electrónico y te enviaremos un enlace para restablecer tu contraseña.",
-                "title": "Contraseña olvidada"
+                "title": "Contraseña olvidada",
+                "too_many_requests_message": ""
             },
             "header": {
                 "admin_button": "Administración",
@@ -825,6 +863,7 @@
             "notifications": {
                 "delete_all_button": "",
                 "delete_all_confirm": "¿Seguro que quieres eliminar todas las notificaciones? Esta acción no se puede deshacer",
+                "delete_all_confirm_title": "",
                 "delete_all_tooltip": "Eliminar todas las notificaciones",
                 "discussion_renamed_text": "{username} cambió el título",
                 "empty_text": "No hay notificaciones",
@@ -846,6 +885,7 @@
             "post_controls": {
                 "delete_button": "=> core.ref.delete",
                 "delete_confirmation": "¿Seguro que quieres eliminar esta publicación para siempre? Esta acción no se puede deshacer.",
+                "delete_confirmation_title": "",
                 "delete_forever_button": "=> core.ref.delete_forever",
                 "edit_button": "=> core.ref.edit",
                 "hide_confirmation": "¿Seguro que quieres eliminar esta publicación?",
@@ -906,13 +946,16 @@
                 },
                 "revoke_access_token": "Revocar",
                 "revoke_access_token_confirmation": "=> core.ref.generic_confirmation_message",
+                "revoke_access_token_confirmation_title": "",
                 "sessions_heading": "Sesiones activas",
                 "session_terminated": "{count, plural, one {Sesión finalizada} other {# sesiones finalizadas}}.",
                 "session_termination_failed": "Se ha producido un error al finalizar tus sesiones.",
                 "show_access_token": "Ver token",
                 "terminate_all_other_sessions": "Finalizar todas las demás sesiones",
                 "terminate_all_other_sessions_confirmation": "=> core.ref.generic_confirmation_message",
+                "terminate_all_other_sessions_confirmation_title": "",
                 "terminate_session": "Finalizar",
+                "terminate_session_confirmation_title": "",
                 "title": "=> core.ref.security",
                 "token_revoked": "Token revocado.",
                 "token_item_title": "{title} - {token}",
@@ -972,6 +1015,7 @@
                 "button": "Controles",
                 "delete_button": "=> core.ref.delete",
                 "delete_confirmation": "¿Seguro que quieres eliminar este usuario? Sus publicaciones NO se eliminarán.",
+                "delete_confirmation_title": "",
                 "delete_error_message": "Error al eliminar el usuario <i>{username} ({email})</i>",
                 "delete_success_message": "El usuario <i>{username} ({email})</i> fue eliminado",
                 "edit_button": "=> core.ref.edit",
@@ -1179,6 +1223,7 @@
                 "gambit_plus_button_a11y_label": "Añadir filtro positivo",
                 "gambit_minus_button_a11y_label": "Añadir filtro negativo",
                 "title": "Buscar",
+                "failed_text": "",
                 "no_results_text": "Parece que no hay resultados.",
                 "no_search_text": "Aún no has realizado ninguna búsqueda.",
                 "options_heading": "Opciones de búsqueda",
@@ -1440,6 +1485,7 @@
             "title_az": "Título (A–Z)",
             "title_za": "Título (Z–A)",
             "too_many_login_attempts_message": "Demasiados intentos fallidos de inicio de sesión. Por favor, espera unos minutos y vuelve a intentarlo.",
+            "too_many_password_reset_requests_message": "",
             "top": "Más comentados",
             "username": "Nombre de usuario",
             "username_or_email_placeholder": "Nombre de usuario o correo electrónico",

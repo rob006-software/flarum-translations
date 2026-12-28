@@ -37,7 +37,8 @@
                     },
                     "safe_mode_extensions": "",
                     "safe_mode_extensions_override_help": "",
-                    "section_label": ""
+                    "section_label": "",
+                    "update_help": ""
                 },
                 "fontawesome": {
                     "section_label": "",
@@ -74,8 +75,6 @@
                     "pause_queue_label": "",
                     "pause_help": "",
                     "section_label": "",
-                    "sync_info": "",
-                    "sync_help": "",
                     "custom_driver": "",
                     "retries_label": "",
                     "retries_help": "",
@@ -86,7 +85,9 @@
                     "rest_label": "",
                     "rest_help": "",
                     "backoff_label": "",
-                    "backoff_help": ""
+                    "backoff_help": "",
+                    "sync_info": "",
+                    "sync_help": ""
                 },
                 "search": {
                     "section_label": "",
@@ -138,6 +139,7 @@
                 "title": ""
             },
             "appearance": {
+                "allow_user_color_scheme_help": "",
                 "allow_user_color_scheme_label": "",
                 "colored_header_label": "Header colorato",
                 "colors_heading": "Colori",
@@ -156,6 +158,8 @@
                 "edit_footer_button": "=> core.ref.custom_footer_title",
                 "edit_header_button": "=> core.ref.custom_header_title",
                 "email_logo_heading": "",
+                "email_logo_height_help": "",
+                "email_logo_height_label": "",
                 "email_logo_text": "",
                 "enter_hex_message": "Inserisci un codice colore esadecimale.",
                 "app_icon_background_help": "",
@@ -175,9 +179,22 @@
                 "logo_text": "Carica un'immagine da utilizzare al posto del nome del forum.",
                 "logo_dark_mode_heading": "",
                 "logo_dark_mode_text": "",
+                "offered_color_schemes": {
+                    "default_text": "",
+                    "help": "",
+                    "label": "",
+                    "needed_by_default_text": "",
+                    "needs_light_and_dark_text": "",
+                    "offer_label": "",
+                    "offer_scheme_label": ""
+                },
                 "open_as_app_help": "",
                 "open_as_app_label": "",
                 "sections": {
+                    "color_schemes": {
+                        "description": "",
+                        "label": ""
+                    },
                     "custom_code": {
                         "description": "",
                         "label": ""
@@ -249,8 +266,6 @@
                     }
                 },
                 "show_language_selector_label": "Mostra il selettore di lingua",
-                "show_post_source_label": "",
-                "show_post_source_text": "",
                 "slug_driver_options": {
                     "discussions": {
                         "default": "",
@@ -297,6 +312,22 @@
                 "show": "Mostra annunci",
                 "title": "Annunci",
                 "view_all": "Guarda tutto su discuss.flarum.org"
+            },
+            "queue_health": {
+                "backlog": {
+                    "detail": "",
+                    "label": ""
+                },
+                "not_processing": {
+                    "detail": "",
+                    "detail_never_run": "",
+                    "label": ""
+                },
+                "sync": {
+                    "detail": "",
+                    "detail_no_scheduler": "",
+                    "label": ""
+                }
             },
             "queue_widget": {
                 "title": "",
@@ -405,7 +436,9 @@
             "edit_group": {
                 "color_label": "=> core.ref.color",
                 "delete_button": "Cancella gruppo",
+                "delete_confirm_button": "",
                 "delete_confirmation": "Sei sicuro di voler cancellare questo gruppo? Gli utenti che sono in questo gruppo NON verranno cancellati.",
+                "delete_confirmation_title": "",
                 "hide_label": "Nascondi sul forum",
                 "icon_label": "=> core.ref.icon",
                 "icon_image_label": "",
@@ -505,6 +538,7 @@
                 "abandoned_with_replacement": "Questa estensione è stata sostituita da {replacement}. Valuta la migrazione al pacchetto sostitutivo.",
                 "configure_scopes": "Configura ambiti",
                 "confirm_purge": "L'eliminazione rimuoverà tutte le voci del database e le risorse relative all'estensione. Non disinstallerà l'estensione; che deve essere fatto tramite Composer. Sei sicuro di voler continuare?",
+                "confirm_purge_title": "",
                 "database_driver_mismatch": "",
                 "deprecated": "Deprecate",
                 "disabled": "Disabilitata",
@@ -622,7 +656,8 @@
                 "view_forum_label": "Guarda forum (discussioni e utenti)",
                 "view_hidden_groups_label": "Visualizzare i badge dei gruppi nascosti",
                 "view_last_seen_at_label": "Visualizza sempre l'ora dell'ultimo accesso di un utente",
-                "view_post_ips_label": "Visualizzare indirizzi IP di un messaggio"
+                "view_post_ips_label": "Visualizzare indirizzi IP di un messaggio",
+                "view_post_source_label": ""
             },
             "permissions_controls": {
                 "allow_indefinitely_button": "Indefinitamente",
@@ -710,7 +745,8 @@
             "change_password": {
                 "send_button": "Invia e-mail di reimpostazione password",
                 "text": "Clicca sul pulsante qui sotto per ricevere una e-mail e cambiare password.",
-                "title": "=> core.ref.change_password"
+                "title": "=> core.ref.change_password",
+                "too_many_requests_message": ""
             },
             "composer": {
                 "close_tooltip": "Chiuso",
@@ -748,6 +784,7 @@
                 "cannot_reply_text": "Non hai il permesso di rispondere a questa discussione.",
                 "delete_button": "=> core.ref.delete",
                 "delete_confirmation": "Sei sicuro di voler cancellare questa discussione? Questa azione è irreversibile.",
+                "delete_confirmation_title": "",
                 "delete_forever_button": "=> core.ref.delete_forever",
                 "log_in_to_reply_button": "Accedi per rispondere",
                 "rename_button": "=> core.ref.rename",
@@ -771,7 +808,8 @@
                 "not_found_message": "Nessun utente registrato con questo indirizzo e-mail.",
                 "submit_button": "Recupera Password",
                 "text": "Inserisci il tuo indirizzo email e ti invieremo un link per reimpostare la tua password.",
-                "title": "Password dimenticata"
+                "title": "Password dimenticata",
+                "too_many_requests_message": ""
             },
             "header": {
                 "admin_button": "Amministrazione",
@@ -825,6 +863,7 @@
             "notifications": {
                 "delete_all_button": "",
                 "delete_all_confirm": "",
+                "delete_all_confirm_title": "",
                 "delete_all_tooltip": "Elimina tutte le notifiche",
                 "discussion_renamed_text": "{username} ha cambiato il titolo",
                 "empty_text": "Non ci sono notifiche",
@@ -846,6 +885,7 @@
             "post_controls": {
                 "delete_button": "=> core.ref.delete",
                 "delete_confirmation": "Sei sicuro di volere eliminare questo post per sempre? Questa azione è irreversibile.",
+                "delete_confirmation_title": "",
                 "delete_forever_button": "=> core.ref.delete_forever",
                 "edit_button": "=> core.ref.edit",
                 "hide_confirmation": "Sei sicuro di voler eliminare questo post?",
@@ -906,13 +946,16 @@
                 },
                 "revoke_access_token": "Revoca",
                 "revoke_access_token_confirmation": "=> core.ref.generic_confirmation_message",
+                "revoke_access_token_confirmation_title": "",
                 "sessions_heading": "Sessioni Attive",
                 "session_terminated": "{count, plural, one {Sessione terminatea} other {# Sessioni terminate}}.",
                 "session_termination_failed": "Si è verificato un errore durante la chiusura delle sessioni.",
                 "show_access_token": "Guarda Token",
                 "terminate_all_other_sessions": "Termina tutte le altre sessioni",
                 "terminate_all_other_sessions_confirmation": "=> core.ref.generic_confirmation_message",
+                "terminate_all_other_sessions_confirmation_title": "",
                 "terminate_session": "Termina",
+                "terminate_session_confirmation_title": "",
                 "title": "=> core.ref.security",
                 "token_revoked": "Token revocato.",
                 "token_item_title": "{title} - {token}",
@@ -972,6 +1015,7 @@
                 "button": "Controlli",
                 "delete_button": "=> core.ref.delete",
                 "delete_confirmation": "Sei sicuro di voler eliminare questo utente? I messaggi inviati da questo utente NON verrano cancellati.",
+                "delete_confirmation_title": "",
                 "delete_error_message": "Cancellazione dell'utente <i>{username} ({email})</i> fallito",
                 "delete_success_message": "L'utente <i>{username} ({email})</i> è stato cancellato",
                 "edit_button": "=> core.ref.edit",
@@ -1179,6 +1223,7 @@
                 "gambit_plus_button_a11y_label": "",
                 "gambit_minus_button_a11y_label": "",
                 "title": "",
+                "failed_text": "",
                 "no_results_text": "",
                 "no_search_text": "",
                 "options_heading": "",
@@ -1440,6 +1485,7 @@
             "title_az": "",
             "title_za": "",
             "too_many_login_attempts_message": "",
+            "too_many_password_reset_requests_message": "",
             "top": "",
             "username": "Nome utente",
             "username_or_email_placeholder": "",

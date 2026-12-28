@@ -37,7 +37,8 @@
                     },
                     "safe_mode_extensions": "Extensões permitidas durante o modo seguro",
                     "safe_mode_extensions_override_help": "Esta configuração está sobrescrita pela chave <code>safe_mode_extensions</code> no seu arquivo <code>config.php</code>. (<b>{extensions}</b>)",
-                    "section_label": "Manutenção"
+                    "section_label": "Manutenção",
+                    "update_help": ""
                 },
                 "fontawesome": {
                     "section_label": "Ícones FontAwesome",
@@ -74,8 +75,6 @@
                     "pause_queue_label": "Pausar a fila {queue}",
                     "pause_help": "Enquanto pausado, os workers param de pegar novos jobs das filas afetadas — os jobs se acumulam até o processamento ser retomado. Jobs que já estão em execução não são afetados.",
                     "section_label": "Fila",
-                    "sync_info": "Seu fórum está usando o driver de fila síncrono. Os jobs são processados imediatamente na thread do processo principal.",
-                    "sync_help": "Para melhor desempenho e experiência do usuário, considere usar o driver de fila do banco de dados. Saiba mais na documentação.",
                     "custom_driver": "Seu fórum está usando o driver de fila {driver}, fornecido por uma extensão.",
                     "retries_label": "Tentativas de Job",
                     "retries_help": "Número máximo de tentativas de um job antes de marcá-lo como falho. Padrão é 1.",
@@ -86,7 +85,9 @@
                     "rest_label": "Descanso (segundos)",
                     "rest_help": "Tempo de espera entre o processamento de jobs. Padrão é 0 segundos.",
                     "backoff_label": "Backoff (segundos)",
-                    "backoff_help": "Tempo de espera antes de tentar novamente um job que falhou. Padrão é 0 segundos."
+                    "backoff_help": "Tempo de espera antes de tentar novamente um job que falhou. Padrão é 0 segundos.",
+                    "sync_info": "Seu fórum está usando o driver de fila síncrono. Os jobs são processados imediatamente na thread do processo principal.",
+                    "sync_help": "Para melhor desempenho e experiência do usuário, considere usar o driver de fila do banco de dados. Saiba mais na documentação."
                 },
                 "search": {
                     "section_label": "Drivers de Busca",
@@ -138,6 +139,7 @@
                 "title": "Avançado"
             },
             "appearance": {
+                "allow_user_color_scheme_help": "",
                 "allow_user_color_scheme_label": "Permitir que usuários escolham seu próprio esquema de cores",
                 "colored_header_label": "Cabeçalho Colorido",
                 "colors_heading": "Cores",
@@ -156,6 +158,8 @@
                 "edit_footer_button": "=> core.ref.custom_footer_title",
                 "edit_header_button": "=> core.ref.custom_header_title",
                 "email_logo_heading": "Logotipo de e-mail",
+                "email_logo_height_help": "",
+                "email_logo_height_label": "",
                 "email_logo_text": "Envie uma imagem para ser exibida no topo dos e-mails. Ela é salva em um formato que todo cliente de e-mail consegue exibir. Se você não enviar uma, os e-mails usam uma cópia do seu logotipo. Se seus e-mails mostrarem o título do fórum em vez do logotipo, envie o logotipo novamente.",
                 "enter_hex_message": "Digite um código de cor hexadecimal.",
                 "app_icon_background_help": "",
@@ -175,9 +179,22 @@
                 "logo_text": "Envie uma imagem para ser exibida no lugar do título do fórum.",
                 "logo_dark_mode_heading": "Logotipo do modo escuro",
                 "logo_dark_mode_text": "Envie um logotipo alternativo para ser exibido quando o modo escuro estiver ativado.",
+                "offered_color_schemes": {
+                    "default_text": "",
+                    "help": "",
+                    "label": "",
+                    "needed_by_default_text": "",
+                    "needs_light_and_dark_text": "",
+                    "offer_label": "",
+                    "offer_scheme_label": ""
+                },
                 "open_as_app_help": "",
                 "open_as_app_label": "",
                 "sections": {
+                    "color_schemes": {
+                        "description": "",
+                        "label": ""
+                    },
                     "custom_code": {
                         "description": "",
                         "label": ""
@@ -249,8 +266,6 @@
                     }
                 },
                 "show_language_selector_label": "Mostrar seletor de idioma",
-                "show_post_source_label": "",
-                "show_post_source_text": "",
                 "slug_driver_options": {
                     "discussions": {
                         "default": "ID com slug",
@@ -297,6 +312,22 @@
                 "show": "Mostrar anúncios",
                 "title": "Anúncios",
                 "view_all": "Ver todos em discuss.flarum.org"
+            },
+            "queue_health": {
+                "backlog": {
+                    "detail": "",
+                    "label": ""
+                },
+                "not_processing": {
+                    "detail": "",
+                    "detail_never_run": "",
+                    "label": ""
+                },
+                "sync": {
+                    "detail": "",
+                    "detail_no_scheduler": "",
+                    "label": ""
+                }
             },
             "queue_widget": {
                 "title": "Fila",
@@ -405,7 +436,9 @@
             "edit_group": {
                 "color_label": "=> core.ref.color",
                 "delete_button": "Excluir Grupo",
+                "delete_confirm_button": "",
                 "delete_confirmation": "Tem certeza de que deseja excluir este grupo? Os membros do grupo NÃO serão excluídos.",
+                "delete_confirmation_title": "",
                 "hide_label": "Ocultar no fórum",
                 "icon_label": "=> core.ref.icon",
                 "icon_image_label": "",
@@ -505,6 +538,7 @@
                 "abandoned_with_replacement": "Esta extensão foi substituída por {replacement}. Considere migrar para o pacote substituto.",
                 "configure_scopes": "Configurar Escopos",
                 "confirm_purge": "A limpeza removerá todas as entradas do banco de dados e recursos relacionados à extensão. Não desinstalará a extensão; isso deve ser feito via Composer. Tem certeza de que deseja continuar?",
+                "confirm_purge_title": "",
                 "database_driver_mismatch": "Esta extensão não suporta o driver de banco de dados configurado.",
                 "deprecated": "Obsoleta",
                 "disabled": "Desativada",
@@ -622,7 +656,8 @@
                 "view_forum_label": "Ver fórum (discussões e usuários)",
                 "view_hidden_groups_label": "Ver emblemas de grupos ocultos",
                 "view_last_seen_at_label": "Sempre ver a última visita do usuário",
-                "view_post_ips_label": "Ver endereços IP dos posts"
+                "view_post_ips_label": "Ver endereços IP dos posts",
+                "view_post_source_label": ""
             },
             "permissions_controls": {
                 "allow_indefinitely_button": "Indefinidamente",
@@ -710,7 +745,8 @@
             "change_password": {
                 "send_button": "Enviar E-mail de Redefinição de Senha",
                 "text": "Clique no botão abaixo e verifique seu e-mail para um link para alterar sua senha.",
-                "title": "=> core.ref.change_password"
+                "title": "=> core.ref.change_password",
+                "too_many_requests_message": ""
             },
             "composer": {
                 "close_tooltip": "Fechar",
@@ -748,6 +784,7 @@
                 "cannot_reply_text": "Você não tem permissão para responder a esta discussão.",
                 "delete_button": "=> core.ref.delete",
                 "delete_confirmation": "Tem certeza de que deseja excluir esta discussão?",
+                "delete_confirmation_title": "",
                 "delete_forever_button": "=> core.ref.delete_forever",
                 "log_in_to_reply_button": "Entrar para Responder",
                 "rename_button": "=> core.ref.rename",
@@ -771,7 +808,8 @@
                 "not_found_message": "Não há usuário registrado com esse endereço de e-mail.",
                 "submit_button": "Recuperar Senha",
                 "text": "Digite seu endereço de e-mail e enviaremos um link para redefinir sua senha.",
-                "title": "Esqueceu a Senha"
+                "title": "Esqueceu a Senha",
+                "too_many_requests_message": ""
             },
             "header": {
                 "admin_button": "Administração",
@@ -825,6 +863,7 @@
             "notifications": {
                 "delete_all_button": "",
                 "delete_all_confirm": "Tem certeza de que deseja excluir todas as notificações? Esta ação não pode ser desfeita.",
+                "delete_all_confirm_title": "",
                 "delete_all_tooltip": "Excluir todas as notificações",
                 "discussion_renamed_text": "{username} alterou o título",
                 "empty_text": "Sem Notificações",
@@ -846,6 +885,7 @@
             "post_controls": {
                 "delete_button": "=> core.ref.delete",
                 "delete_confirmation": "Tem certeza de que deseja excluir este post para sempre? Esta ação não pode ser desfeita.",
+                "delete_confirmation_title": "",
                 "delete_forever_button": "=> core.ref.delete_forever",
                 "edit_button": "=> core.ref.edit",
                 "hide_confirmation": "Tem certeza de que deseja excluir este post?",
@@ -906,13 +946,16 @@
                 },
                 "revoke_access_token": "Revogar",
                 "revoke_access_token_confirmation": "=> core.ref.generic_confirmation_message",
+                "revoke_access_token_confirmation_title": "",
                 "sessions_heading": "Sessões Ativas",
                 "session_terminated": "{count, plural, one {Sessão encerrada} other {# Sessões encerradas}}.",
                 "session_termination_failed": "Ocorreu um erro ao encerrar suas sessões.",
                 "show_access_token": "Ver Token",
                 "terminate_all_other_sessions": "Encerrar todas as outras sessões",
                 "terminate_all_other_sessions_confirmation": "=> core.ref.generic_confirmation_message",
+                "terminate_all_other_sessions_confirmation_title": "",
                 "terminate_session": "Encerrar",
+                "terminate_session_confirmation_title": "",
                 "title": "=> core.ref.security",
                 "token_revoked": "Token revogado.",
                 "token_item_title": "{title} - {token}",
@@ -972,6 +1015,7 @@
                 "button": "Controles",
                 "delete_button": "=> core.ref.delete",
                 "delete_confirmation": "Tem certeza de que deseja excluir este usuário? Os posts do usuário NÃO serão excluídos.",
+                "delete_confirmation_title": "",
                 "delete_error_message": "Falha ao excluir o usuário <i>{username} ({email})</i>",
                 "delete_success_message": "O usuário <i>{username} ({email})</i> foi excluído",
                 "edit_button": "=> core.ref.edit",
@@ -1179,6 +1223,7 @@
                 "gambit_plus_button_a11y_label": "Adicionar filtro positivo",
                 "gambit_minus_button_a11y_label": "Adicionar filtro negativo",
                 "title": "Busca",
+                "failed_text": "",
                 "no_results_text": "Parece que não há resultados aqui.",
                 "no_search_text": "Você ainda não buscou nada.",
                 "options_heading": "Opções de busca",
@@ -1440,6 +1485,7 @@
             "title_az": "Título (A–Z)",
             "title_za": "Título (Z–A)",
             "too_many_login_attempts_message": "",
+            "too_many_password_reset_requests_message": "",
             "top": "Populares",
             "username": "Nome de usuário",
             "username_or_email_placeholder": "Nome de Usuário ou E-mail",

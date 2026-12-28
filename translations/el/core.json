@@ -37,7 +37,8 @@
                     },
                     "safe_mode_extensions": "",
                     "safe_mode_extensions_override_help": "",
-                    "section_label": ""
+                    "section_label": "",
+                    "update_help": ""
                 },
                 "fontawesome": {
                     "section_label": "",
@@ -74,8 +75,6 @@
                     "pause_queue_label": "",
                     "pause_help": "",
                     "section_label": "",
-                    "sync_info": "",
-                    "sync_help": "",
                     "custom_driver": "",
                     "retries_label": "",
                     "retries_help": "",
@@ -86,7 +85,9 @@
                     "rest_label": "",
                     "rest_help": "",
                     "backoff_label": "",
-                    "backoff_help": ""
+                    "backoff_help": "",
+                    "sync_info": "",
+                    "sync_help": ""
                 },
                 "search": {
                     "section_label": "",
@@ -138,6 +139,7 @@
                 "title": ""
             },
             "appearance": {
+                "allow_user_color_scheme_help": "",
                 "allow_user_color_scheme_label": "",
                 "colored_header_label": "Χρωματιστή κεφαλίδα",
                 "colors_heading": "Χρώματα",
@@ -156,6 +158,8 @@
                 "edit_footer_button": "=> core.ref.custom_footer_title",
                 "edit_header_button": "=> core.ref.custom_header_title",
                 "email_logo_heading": "",
+                "email_logo_height_help": "",
+                "email_logo_height_label": "",
                 "email_logo_text": "",
                 "enter_hex_message": "Γράψε εδώ τον δεκαεξαδικό κωδικό χρώματος.",
                 "app_icon_background_help": "",
@@ -175,9 +179,22 @@
                 "logo_text": "Ανέβασε μια εικόνα που θα εμφανίζεται στην θέση του τίτλου.",
                 "logo_dark_mode_heading": "",
                 "logo_dark_mode_text": "",
+                "offered_color_schemes": {
+                    "default_text": "",
+                    "help": "",
+                    "label": "",
+                    "needed_by_default_text": "",
+                    "needs_light_and_dark_text": "",
+                    "offer_label": "",
+                    "offer_scheme_label": ""
+                },
                 "open_as_app_help": "",
                 "open_as_app_label": "",
                 "sections": {
+                    "color_schemes": {
+                        "description": "",
+                        "label": ""
+                    },
                     "custom_code": {
                         "description": "",
                         "label": ""
@@ -249,8 +266,6 @@
                     }
                 },
                 "show_language_selector_label": "Εμφάνιση του επιλογέα της γλώσσας",
-                "show_post_source_label": "",
-                "show_post_source_text": "",
                 "slug_driver_options": {
                     "discussions": {
                         "default": "",
@@ -297,6 +312,22 @@
                 "show": "",
                 "title": "",
                 "view_all": ""
+            },
+            "queue_health": {
+                "backlog": {
+                    "detail": "",
+                    "label": ""
+                },
+                "not_processing": {
+                    "detail": "",
+                    "detail_never_run": "",
+                    "label": ""
+                },
+                "sync": {
+                    "detail": "",
+                    "detail_no_scheduler": "",
+                    "label": ""
+                }
             },
             "queue_widget": {
                 "title": "",
@@ -405,7 +436,9 @@
             "edit_group": {
                 "color_label": "=> core.ref.color",
                 "delete_button": "Διαγραφή ομάδας",
+                "delete_confirm_button": "",
                 "delete_confirmation": "Είσαι σίγουρος ότι θέλεις να διαγράψεις αυτή την ομάδα; Τα μέλη της ΔΕΝ θα διαγραφούν.",
+                "delete_confirmation_title": "",
                 "hide_label": "Απόκρυψη στο forum",
                 "icon_label": "=> core.ref.icon",
                 "icon_image_label": "",
@@ -505,6 +538,7 @@
                 "abandoned_with_replacement": "",
                 "configure_scopes": "Ρύθμιση των πεδίων εφαρμογής",
                 "confirm_purge": "Η εκκαθάριση θα αφαιρέσει όλες τις καταχωρήσεις στη βάση δεδομένων και τα στοιχεία που σχετίζονται με την επέκταση. ΔΕΝ θα απεγκαταστήσει την επέκταση, αυτό πρέπει να γίνει μέσω του Composer. Είστε σίγουροι ότι θέλετε να συνεχίσετε;",
+                "confirm_purge_title": "",
                 "database_driver_mismatch": "",
                 "deprecated": "",
                 "disabled": "Απενεργοποιημένο",
@@ -622,7 +656,8 @@
                 "view_forum_label": "Προβολή forum (συζητήσεις και χρήστες)",
                 "view_hidden_groups_label": "Εμφάνιση εμβλημάτων κρυφών ομάδων",
                 "view_last_seen_at_label": "Πάντα να εμφανίζεται πότε ήταν ο χρήστης ενεργός τελευταία φορά",
-                "view_post_ips_label": "Εμφάνιση την IP διεύθυνση της δημοσίευσης"
+                "view_post_ips_label": "Εμφάνιση την IP διεύθυνση της δημοσίευσης",
+                "view_post_source_label": ""
             },
             "permissions_controls": {
                 "allow_indefinitely_button": "Επ 'αόριστον",
@@ -710,7 +745,8 @@
             "change_password": {
                 "send_button": "Αποστολή e-mail επαναφοράς κωδικού πρόσβασης",
                 "text": "Κάντε κλικ στο κουμπί παρακάτω και ελέγξτε το e-mail σας για τον σύνδεσμο με τον οποίο θα μπορείτε να αλλάξετε τον κωδικό πρόσβασής σας.",
-                "title": "=> core.ref.change_password"
+                "title": "=> core.ref.change_password",
+                "too_many_requests_message": ""
             },
             "composer": {
                 "close_tooltip": "Κλείσιμο",
@@ -748,6 +784,7 @@
                 "cannot_reply_text": "Δεν έχετε τα απαραίτητα δικαιώματα για να απαντήσετε σε αυτή την συζήτηση.",
                 "delete_button": "=> core.ref.delete",
                 "delete_confirmation": "Είστε σίγουρος ότι θέλετε να διαγράψετε αυτή την συζήτηση;",
+                "delete_confirmation_title": "",
                 "delete_forever_button": "=> core.ref.delete_forever",
                 "log_in_to_reply_button": "Συνδεθείτε για να απαντήσετε",
                 "rename_button": "=> core.ref.rename",
@@ -771,7 +808,8 @@
                 "not_found_message": "Δεν υπάρχει κανένας χρήστης με το e-mail που εισάγατε.",
                 "submit_button": "Ανάκτηση κωδικού πρόσβασης",
                 "text": "Εισαγάγετε τη διεύθυνση email σας και θα σας στείλουμε έναν σύνδεσμο για να επαναφέρετε τον κωδικό πρόσβασής σας.",
-                "title": "Ξέχασα τον κωδικό μου"
+                "title": "Ξέχασα τον κωδικό μου",
+                "too_many_requests_message": ""
             },
             "header": {
                 "admin_button": "Διαχείριση",
@@ -825,6 +863,7 @@
             "notifications": {
                 "delete_all_button": "",
                 "delete_all_confirm": "",
+                "delete_all_confirm_title": "",
                 "delete_all_tooltip": "Διαγραφή όλων των ειδοποιήσεων",
                 "discussion_renamed_text": "{username} άλλαξε αυτόν τον τίτλο",
                 "empty_text": "Καμία ειδοποίηση",
@@ -846,6 +885,7 @@
             "post_controls": {
                 "delete_button": "=> core.ref.delete",
                 "delete_confirmation": "Είστε βέβαιοι ότι θέλετε να διαγράψετε αυτήν την δημοσίευση οριστικά; Αυτή η ενέργεια δε μπορεί να αναιρεθεί.",
+                "delete_confirmation_title": "",
                 "delete_forever_button": "=> core.ref.delete_forever",
                 "edit_button": "=> core.ref.edit",
                 "hide_confirmation": "Είστε βέβαιοι ότι θέλετε να διαγράψετε αυτήν την δημοσίευση;",
@@ -906,13 +946,16 @@
                 },
                 "revoke_access_token": "",
                 "revoke_access_token_confirmation": "",
+                "revoke_access_token_confirmation_title": "",
                 "sessions_heading": "",
                 "session_terminated": "",
                 "session_termination_failed": "",
                 "show_access_token": "",
                 "terminate_all_other_sessions": "",
                 "terminate_all_other_sessions_confirmation": "",
+                "terminate_all_other_sessions_confirmation_title": "",
                 "terminate_session": "",
+                "terminate_session_confirmation_title": "",
                 "title": "",
                 "token_revoked": "",
                 "token_item_title": "",
@@ -972,6 +1015,7 @@
                 "button": "Ρυθμίσεις λογαριασμού",
                 "delete_button": "=> core.ref.delete",
                 "delete_confirmation": "Είστε βέβαιοι ότι θέλετε να διαγράψετε τον λογαριασμό σας; Οι δημοσιεύσεις σας ΔΕΝ θα διαγραφούν.",
+                "delete_confirmation_title": "",
                 "delete_error_message": "Η διαγραφή του χρήστη <i>{username} ({email})</i> απέτυχε",
                 "delete_success_message": "Ο χρήστης <i>{username} ({email})</i> διαγράφηκε επιτυχώς",
                 "edit_button": "=> core.ref.edit",
@@ -1179,6 +1223,7 @@
                 "gambit_plus_button_a11y_label": "",
                 "gambit_minus_button_a11y_label": "",
                 "title": "",
+                "failed_text": "",
                 "no_results_text": "",
                 "no_search_text": "",
                 "options_heading": "",
@@ -1440,6 +1485,7 @@
             "title_az": "",
             "title_za": "",
             "too_many_login_attempts_message": "",
+            "too_many_password_reset_requests_message": "",
             "top": "",
             "username": "Username",
             "username_or_email_placeholder": "",

@@ -37,7 +37,8 @@
                     },
                     "safe_mode_extensions": "",
                     "safe_mode_extensions_override_help": "",
-                    "section_label": ""
+                    "section_label": "",
+                    "update_help": ""
                 },
                 "fontawesome": {
                     "section_label": "",
@@ -74,8 +75,6 @@
                     "pause_queue_label": "",
                     "pause_help": "",
                     "section_label": "",
-                    "sync_info": "",
-                    "sync_help": "",
                     "custom_driver": "",
                     "retries_label": "",
                     "retries_help": "",
@@ -86,7 +85,9 @@
                     "rest_label": "",
                     "rest_help": "",
                     "backoff_label": "",
-                    "backoff_help": ""
+                    "backoff_help": "",
+                    "sync_info": "",
+                    "sync_help": ""
                 },
                 "search": {
                     "section_label": "",
@@ -138,6 +139,7 @@
                 "title": ""
             },
             "appearance": {
+                "allow_user_color_scheme_help": "",
                 "allow_user_color_scheme_label": "",
                 "colored_header_label": "रंगीन शीर्ष लेख",
                 "colors_heading": "रंग",
@@ -156,6 +158,8 @@
                 "edit_footer_button": "=> core.ref.custom_footer_title",
                 "edit_header_button": "=> core.ref.custom_header_title",
                 "email_logo_heading": "",
+                "email_logo_height_help": "",
+                "email_logo_height_label": "",
                 "email_logo_text": "",
                 "enter_hex_message": "कृपया एक हेक्साडेसिमल रंग कोड दर्ज करें।",
                 "app_icon_background_help": "",
@@ -175,9 +179,22 @@
                 "logo_text": "फ़ोरम शीर्षक के स्थान पर प्रदर्शित होने वाली छवि अपलोड करें।",
                 "logo_dark_mode_heading": "",
                 "logo_dark_mode_text": "",
+                "offered_color_schemes": {
+                    "default_text": "",
+                    "help": "",
+                    "label": "",
+                    "needed_by_default_text": "",
+                    "needs_light_and_dark_text": "",
+                    "offer_label": "",
+                    "offer_scheme_label": ""
+                },
                 "open_as_app_help": "",
                 "open_as_app_label": "",
                 "sections": {
+                    "color_schemes": {
+                        "description": "",
+                        "label": ""
+                    },
                     "custom_code": {
                         "description": "",
                         "label": ""
@@ -249,8 +266,6 @@
                     }
                 },
                 "show_language_selector_label": "भाषा चयनकर्ता दिखाएं",
-                "show_post_source_label": "",
-                "show_post_source_text": "",
                 "slug_driver_options": {
                     "discussions": {
                         "default": "",
@@ -297,6 +312,22 @@
                 "show": "",
                 "title": "",
                 "view_all": ""
+            },
+            "queue_health": {
+                "backlog": {
+                    "detail": "",
+                    "label": ""
+                },
+                "not_processing": {
+                    "detail": "",
+                    "detail_never_run": "",
+                    "label": ""
+                },
+                "sync": {
+                    "detail": "",
+                    "detail_no_scheduler": "",
+                    "label": ""
+                }
             },
             "queue_widget": {
                 "title": "",
@@ -405,7 +436,9 @@
             "edit_group": {
                 "color_label": "=> core.ref.color",
                 "delete_button": "समूह हटाएं",
+                "delete_confirm_button": "",
                 "delete_confirmation": "क्या आप वाकई इस समूह को हटाना चाहते हैं? समूह के सदस्यों को हटाया नहीं जाएगा।",
+                "delete_confirmation_title": "",
                 "hide_label": "मंच पर छुपाएं",
                 "icon_label": "=> core.ref.icon",
                 "icon_image_label": "",
@@ -505,6 +538,7 @@
                 "abandoned_with_replacement": "",
                 "configure_scopes": "कार्यक्षेत्र कॉन्फ़िगर करें",
                 "confirm_purge": "पर्जिंग से सभी डेटाबेस प्रविष्टियां और एक्सटेंशन से संबंधित संपत्तियां निकल जाएंगी। यह एक्सटेंशन को अनइंस्टॉल नहीं करेगा; जो कम्पोसर के माध्यम से किया जाना चाहिए। क्या आप वाकई जारी रखना चाहते हो?",
+                "confirm_purge_title": "",
                 "database_driver_mismatch": "",
                 "deprecated": "",
                 "disabled": "अक्षम",
@@ -622,7 +656,8 @@
                 "view_forum_label": "फ़ोरम देखें (चर्चाएँ और उपयोगकर्ता)",
                 "view_hidden_groups_label": "छिपे हुए समूह बेडज देखें",
                 "view_last_seen_at_label": "उपयोगकर्ता को हमेशा अंतिम बार देखे जाने का समय देखें",
-                "view_post_ips_label": "पोस्ट आईपी पते देखें"
+                "view_post_ips_label": "पोस्ट आईपी पते देखें",
+                "view_post_source_label": ""
             },
             "permissions_controls": {
                 "allow_indefinitely_button": "अनिश्चित काल के लिए",
@@ -710,7 +745,8 @@
             "change_password": {
                 "send_button": "पासवर्ड बदलने का ईमेल भेजें",
                 "text": "नीचे दिए गए बटन पर क्लिक करें और अपना पासवर्ड बदलने के लिए लिंक के लिए अपना ईमेल देखें।",
-                "title": "=> core.ref.change_password"
+                "title": "=> core.ref.change_password",
+                "too_many_requests_message": ""
             },
             "composer": {
                 "close_tooltip": "बंद करे",
@@ -748,6 +784,7 @@
                 "cannot_reply_text": "आपको इस चर्चा का उत्तर देने की अनुमति नहीं है।",
                 "delete_button": "=> core.ref.delete",
                 "delete_confirmation": "क्या आप वाकई इस चर्चा को हटाना चाहते हैं?",
+                "delete_confirmation_title": "",
                 "delete_forever_button": "=> core.ref.delete_forever",
                 "log_in_to_reply_button": "उत्तर देने के लिए लॉगिन करें",
                 "rename_button": "=> core.ref.rename",
@@ -771,7 +808,8 @@
                 "not_found_message": "उस ईमेल पते के साथ कोई उपयोगकर्ता पंजीकृत नहीं है।",
                 "submit_button": "पासवर्ड पुन प्राप्त करे",
                 "text": "अपना ईमेल पता दर्ज करें और हम आपको अपना पासवर्ड रीसेट करने के लिए एक लिंक भेजेंगे।",
-                "title": "पासवर्ड भूल गए"
+                "title": "पासवर्ड भूल गए",
+                "too_many_requests_message": ""
             },
             "header": {
                 "admin_button": "प्रशासन",
@@ -825,6 +863,7 @@
             "notifications": {
                 "delete_all_button": "",
                 "delete_all_confirm": "",
+                "delete_all_confirm_title": "",
                 "delete_all_tooltip": "सभी सूचनाएं हटाएं",
                 "discussion_renamed_text": "{username} ने शीर्षक बदल दिया",
                 "empty_text": "कोई सूचनाएं नहीं",
@@ -846,6 +885,7 @@
             "post_controls": {
                 "delete_button": "=> core.ref.delete",
                 "delete_confirmation": "क्या आप वाकई इस पोस्ट को हमेशा के लिए हटाना चाहते हैं? इस क्रिया को पूर्ववत नहीं किया जा सकता है।",
+                "delete_confirmation_title": "",
                 "delete_forever_button": "=> core.ref.delete_forever",
                 "edit_button": "=> core.ref.edit",
                 "hide_confirmation": "क्या आप वाकई इस पोस्ट को हटाना चाहते हैं?",
@@ -906,13 +946,16 @@
                 },
                 "revoke_access_token": "रद्द करना",
                 "revoke_access_token_confirmation": "=> core.ref.generic_confirmation_message",
+                "revoke_access_token_confirmation_title": "",
                 "sessions_heading": "सक्रिय सत्र",
                 "session_terminated": "{count, plural, one {सत्र समाप्त} other {# सत्र समाप्त}}.",
                 "session_termination_failed": "आपका सत्र समाप्त करते समय एक त्रुटि हुई।",
                 "show_access_token": "टोकन देखें",
                 "terminate_all_other_sessions": "अन्य सभी सत्र समाप्त करें",
                 "terminate_all_other_sessions_confirmation": "=> core.ref.generic_confirmation_message",
+                "terminate_all_other_sessions_confirmation_title": "",
                 "terminate_session": "समाप्त करें",
+                "terminate_session_confirmation_title": "",
                 "title": "=> core.ref.security",
                 "token_revoked": "टोकन निरस्त कर दिया गया।",
                 "token_item_title": "{title} - {token}",
@@ -972,6 +1015,7 @@
                 "button": "नियंत्रण",
                 "delete_button": "=> core.ref.delete",
                 "delete_confirmation": "क्या आप वाकई इस उपयोगकर्ता को हटाना चाहते हैं? उपयोगकर्ता की पोस्ट नहीं हटाई जाएगी।",
+                "delete_confirmation_title": "",
                 "delete_error_message": "उपयोगकर्ता को हटाना <i>{username} ({email})</i> विफल रहा",
                 "delete_success_message": "उपयोगकर्ता <i>{username} ({email})</i> हटा दिया गया था",
                 "edit_button": "=> core.ref.edit",
@@ -1179,6 +1223,7 @@
                 "gambit_plus_button_a11y_label": "",
                 "gambit_minus_button_a11y_label": "",
                 "title": "",
+                "failed_text": "",
                 "no_results_text": "",
                 "no_search_text": "",
                 "options_heading": "",
@@ -1440,6 +1485,7 @@
             "title_az": "",
             "title_za": "",
             "too_many_login_attempts_message": "",
+            "too_many_password_reset_requests_message": "",
             "top": "",
             "username": "उपयोगकर्ता नाम",
             "username_or_email_placeholder": "",

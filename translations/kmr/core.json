@@ -37,7 +37,8 @@
                     },
                     "safe_mode_extensions": "",
                     "safe_mode_extensions_override_help": "",
-                    "section_label": ""
+                    "section_label": "",
+                    "update_help": ""
                 },
                 "fontawesome": {
                     "section_label": "",
@@ -74,8 +75,6 @@
                     "pause_queue_label": "",
                     "pause_help": "",
                     "section_label": "",
-                    "sync_info": "",
-                    "sync_help": "",
                     "custom_driver": "",
                     "retries_label": "",
                     "retries_help": "",
@@ -86,7 +85,9 @@
                     "rest_label": "",
                     "rest_help": "",
                     "backoff_label": "",
-                    "backoff_help": ""
+                    "backoff_help": "",
+                    "sync_info": "",
+                    "sync_help": ""
                 },
                 "search": {
                     "section_label": "",
@@ -138,6 +139,7 @@
                 "title": ""
             },
             "appearance": {
+                "allow_user_color_scheme_help": "",
                 "allow_user_color_scheme_label": "",
                 "colored_header_label": "sernavê rengîn",
                 "colors_heading": "rengên",
@@ -156,6 +158,8 @@
                 "edit_footer_button": "=> core.ref.custom_footer_title",
                 "edit_header_button": "=> core.ref.custom_header_title",
                 "email_logo_heading": "",
+                "email_logo_height_help": "",
+                "email_logo_height_label": "",
                 "email_logo_text": "",
                 "enter_hex_message": "Ji kerema xwe kodek rengê hexadecimal binivîse.",
                 "app_icon_background_help": "",
@@ -175,9 +179,22 @@
                 "logo_text": "Wêneyek barbikin ku li şûna sernavê forumê were xuyang kirin.",
                 "logo_dark_mode_heading": "",
                 "logo_dark_mode_text": "",
+                "offered_color_schemes": {
+                    "default_text": "",
+                    "help": "",
+                    "label": "",
+                    "needed_by_default_text": "",
+                    "needs_light_and_dark_text": "",
+                    "offer_label": "",
+                    "offer_scheme_label": ""
+                },
                 "open_as_app_help": "",
                 "open_as_app_label": "",
                 "sections": {
+                    "color_schemes": {
+                        "description": "",
+                        "label": ""
+                    },
                     "custom_code": {
                         "description": "",
                         "label": ""
@@ -249,8 +266,6 @@
                     }
                 },
                 "show_language_selector_label": "Hilbijêrê ziman nîşan bide",
-                "show_post_source_label": "",
-                "show_post_source_text": "",
                 "slug_driver_options": {
                     "discussions": {
                         "default": "",
@@ -297,6 +312,22 @@
                 "show": "",
                 "title": "",
                 "view_all": ""
+            },
+            "queue_health": {
+                "backlog": {
+                    "detail": "",
+                    "label": ""
+                },
+                "not_processing": {
+                    "detail": "",
+                    "detail_never_run": "",
+                    "label": ""
+                },
+                "sync": {
+                    "detail": "",
+                    "detail_no_scheduler": "",
+                    "label": ""
+                }
             },
             "queue_widget": {
                 "title": "",
@@ -405,7 +436,9 @@
             "edit_group": {
                 "color_label": "=> core.ref.color",
                 "delete_button": "Komê Jê Bibe",
+                "delete_confirm_button": "",
                 "delete_confirmation": "Ma tu bi rastî dixwazî vê komê jê bibî? Endamên komê nayên jêbirin.",
+                "delete_confirmation_title": "",
                 "hide_label": "Di forumê de veşêre",
                 "icon_label": "=> core.ref.icon",
                 "icon_image_label": "",
@@ -505,6 +538,7 @@
                 "abandoned_with_replacement": "",
                 "configure_scopes": "Veava kirina vegir",
                 "confirm_purge": "Paqijkirin dê hemî navnîşên databasê û hebûnên bi dirêjkirinê ve girêdayî rake. Ew dirêjkirinê jê nake; Rakirin divê bi rêya Composer were kirin. Ma hûn guman dikin ku hûn dixwazin berdewam bikin?",
+                "confirm_purge_title": "",
                 "database_driver_mismatch": "",
                 "deprecated": "",
                 "disabled": "Kûd",
@@ -622,7 +656,8 @@
                 "view_forum_label": "Dîtina forumê (nîqaş û bikarhêneran)",
                 "view_hidden_groups_label": "Nîşanên komê yên veşartî bibînin",
                 "view_last_seen_at_label": "Her dem dema bikarhênerê ya paşîn dîtiye bibînin",
-                "view_post_ips_label": "Navnîşanên IP-ê yên postê bibînin"
+                "view_post_ips_label": "Navnîşanên IP-ê yên postê bibînin",
+                "view_post_source_label": ""
             },
             "permissions_controls": {
                 "allow_indefinitely_button": "Bêsînor",
@@ -710,7 +745,8 @@
             "change_password": {
                 "send_button": "ji bo guhartina Şîfreyê E-name bişîne",
                 "text": "Bişkojka jêrîn bikirtînin û e-nameya xwe ji bo girêdanek ji bo guheztina şîfreya xwe kontrol bikin.",
-                "title": "=> core.ref.change_password"
+                "title": "=> core.ref.change_password",
+                "too_many_requests_message": ""
             },
             "composer": {
                 "close_tooltip": "Girtin",
@@ -748,6 +784,7 @@
                 "cannot_reply_text": "Destûra we tune ku hûn bersiva vê nîqaşê bidin.",
                 "delete_button": "=> core.ref.delete",
                 "delete_confirmation": "Ma tu bi rastî dixwazî vê nîqaşê jê bibî?",
+                "delete_confirmation_title": "",
                 "delete_forever_button": "=> core.ref.delete_forever",
                 "log_in_to_reply_button": "Têkeve ji bo bersivê",
                 "rename_button": "=> core.ref.rename",
@@ -771,7 +808,8 @@
                 "not_found_message": "Tu bikarhênerek bi wê navnîşana e-nameyê qeydkirî tune.",
                 "submit_button": "Şîfreyê Vegerîne",
                 "text": "Navnîşana e-nameya xwe binivîse û em ê ji we re girêdanek bişînin da ku şîfreya xwe ji nû ve vegerînin.",
-                "title": "Te şîfre ji bîr kir?"
+                "title": "Te şîfre ji bîr kir?",
+                "too_many_requests_message": ""
             },
             "header": {
                 "admin_button": "Birêvebirî",
@@ -825,6 +863,7 @@
             "notifications": {
                 "delete_all_button": "",
                 "delete_all_confirm": "",
+                "delete_all_confirm_title": "",
                 "delete_all_tooltip": "Hemî agahdariyan jêbirin",
                 "discussion_renamed_text": "{username} sernav guhert",
                 "empty_text": "Danezan tune",
@@ -846,6 +885,7 @@
             "post_controls": {
                 "delete_button": "=> core.ref.delete",
                 "delete_confirmation": "Ma tu bi rastî dixwazî vê postê heta hetayê jê bibî? Ev kiryar nayê betal kirin.",
+                "delete_confirmation_title": "",
                 "delete_forever_button": "=> core.ref.delete_forever",
                 "edit_button": "=> core.ref.edit",
                 "hide_confirmation": "Ma tu bi rastî dixwazî vê postê jê bibî?",
@@ -906,13 +946,16 @@
                 },
                 "revoke_access_token": "betal kirin",
                 "revoke_access_token_confirmation": "=> core.ref.generic_confirmation_message",
+                "revoke_access_token_confirmation_title": "",
                 "sessions_heading": "danişînekên çalak",
                 "session_terminated": "{count, plural, one {Danişînbi dawî bû} other {# Danişînbi dawî bû}}.",
                 "session_termination_failed": "Di dema qedandina danişînên we de xeletiyek derket.",
                 "show_access_token": "Tokena binere",
                 "terminate_all_other_sessions": "Hemî danişînên din biqedînin",
                 "terminate_all_other_sessions_confirmation": "=> core.ref.generic_confirmation_message",
+                "terminate_all_other_sessions_confirmation_title": "",
                 "terminate_session": "bidawîkirin",
+                "terminate_session_confirmation_title": "",
                 "title": "=> core.ref.security",
                 "token_revoked": "Token hat betalkirin.",
                 "token_item_title": "{title} - {token}",
@@ -972,6 +1015,7 @@
                 "button": "Kontrol",
                 "delete_button": "=> core.ref.delete",
                 "delete_confirmation": "Ma tu bi rastî dixwazî vê bikarhêner jê bibî? Mesajên bikarhêner dê NÊN jêbirin.",
+                "delete_confirmation_title": "",
                 "delete_error_message": "Jêbirina bikarhêner <i>{username} ({email})</i> bi ser neket",
                 "delete_success_message": "Bikarhêner <i>{username} ({email})</i> hat jêbirin",
                 "edit_button": "=> core.ref.edit",
@@ -1179,6 +1223,7 @@
                 "gambit_plus_button_a11y_label": "",
                 "gambit_minus_button_a11y_label": "",
                 "title": "",
+                "failed_text": "",
                 "no_results_text": "",
                 "no_search_text": "",
                 "options_heading": "",
@@ -1440,6 +1485,7 @@
             "title_az": "",
             "title_za": "",
             "too_many_login_attempts_message": "",
+            "too_many_password_reset_requests_message": "",
             "top": "",
             "username": "Navê bikarhêner",
             "username_or_email_placeholder": "",
