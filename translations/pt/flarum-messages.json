@@ -217,10 +217,10 @@
         },
         "lib": {
             "too_many_groups_message": "Uma mensagem pode ser enviada para, no máximo, {count} grupos.",
-            "groups_unavailable_message": "",
-            "not_members_message": "",
-            "cannot_remove_administrator_message": "",
-            "cannot_remove_member_message": "",
+            "groups_unavailable_message": "Estes grupos não podem receber mensagens.",
+            "not_members_message": "Apenas quem está na conversa pode ser retirado dela.",
+            "cannot_remove_administrator_message": "Apenas um moderador pode remover administradores de uma conversa.",
+            "cannot_remove_member_message": "Apenas um moderador pode efetuar esta alteração aos participantes da conversa.",
             "cannot_bring_back_message": "",
             "dialog": {
                 "private_group_title": "",
