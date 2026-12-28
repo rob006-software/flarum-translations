@@ -6,86 +6,86 @@
                 "invite_code_title": "Sinu kutse kood",
                 "invite_code_help": "",
                 "copy": "Kopeeri",
-                "copy_link": "",
+                "copy_link": "Kopeeri viitav link",
                 "qr_button": "QR kood",
                 "total_referrals": "Viitamisi kokku",
                 "no_referrals": "",
                 "not_eligible": ""
             },
             "sign_up": {
-                "invite_code_label": "",
-                "invite_code_label_required": "",
-                "invite_code_placeholder": ""
+                "invite_code_label": "Kutse kood",
+                "invite_code_label_required": "Kutse kood *",
+                "invite_code_placeholder": "Kutse kood"
             },
             "user_card": {
-                "referrals_singular": "",
-                "referrals_plural": ""
+                "referrals_singular": "{count} viitamine",
+                "referrals_plural": "{count} viitamist"
             },
             "notifications": {
                 "registered_text": "",
-                "someone": "",
-                "group_label": ""
+                "someone": "Keegi",
+                "group_label": "Viitamised"
             },
             "settings": {
-                "notify_registered_label": ""
+                "notify_registered_label": "Keegi liitub sinu kutse koodiga"
             }
         },
         "admin": {
             "settings": {
-                "title": "",
-                "require_label": "",
+                "title": "Üldine",
+                "require_label": "Nõua liitumiseks kutse koodi",
                 "require_help": "",
-                "enabled": "",
-                "disabled": ""
+                "enabled": "Sisse lülitatud",
+                "disabled": "Välja lülitatud"
             },
             "eligibility": {
                 "title": "",
                 "help": "",
-                "groups_label": "",
+                "groups_label": "Lubatud grupid",
                 "groups_help": "",
-                "min_posts_label": "",
+                "min_posts_label": "Minimaalselt postitusi",
                 "min_age_label": "",
-                "whitelist_label": "",
+                "whitelist_label": "Valge nimekiri",
                 "whitelist_help": ""
             },
             "campaign": {
-                "title": "",
+                "title": "Kampaania koodud",
                 "help": "",
-                "label_label": "",
+                "label_label": "Silt",
                 "label_placeholder": "",
-                "expiry_label": "",
-                "create": "",
-                "none": "",
-                "col_code": "",
-                "col_label": "",
-                "col_uses": "",
-                "col_expiry": "",
-                "no_expiry": "",
-                "expired": "",
-                "delete": "",
-                "qr": "",
+                "expiry_label": "Aegbu (valikuline)",
+                "create": "Loo kood",
+                "none": "Kampaania koode pole veel.",
+                "col_code": "Kood",
+                "col_label": "Silt",
+                "col_uses": "Kasutajad",
+                "col_expiry": "Aegub",
+                "no_expiry": "Mitte kunagi",
+                "expired": "aegunud",
+                "delete": "Kustuta",
+                "qr": "Näita QR koodi",
                 "confirm_delete": ""
             }
         },
         "lib": {
             "qr": {
-                "title": "",
-                "download": ""
+                "title": "Kutse QR kood: {code}",
+                "download": "Laadi alla PNG"
             }
         },
         "api": {
-            "invalid_expiry": "",
-            "label_too_long": ""
+            "invalid_expiry": "Vigane aegumise kuupäev.",
+            "label_too_long": "Silt on liiga pikk."
         },
         "email": {
-            "registered_subject": "",
+            "registered_subject": "{name} liitus sinu kutse koodiga",
             "registered_body": "",
-            "view_profile": "",
-            "someone": ""
+            "view_profile": "Vaata nende profiili",
+            "someone": "Keegi"
         },
         "validation": {
-            "required": "",
-            "invalid": ""
+            "required": "Registreerumiseks on vajalik kutse kood.",
+            "invalid": "Vigane kutse kood."
         }
     }
 }
