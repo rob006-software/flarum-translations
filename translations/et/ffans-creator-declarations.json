@@ -30,26 +30,26 @@
                 "open_details": "",
                 "original_notice": "",
                 "original_summary": "",
-                "repost_notice": "",
-                "reference_notice": "",
-                "reference_summary": "",
+                "repost_notice": "See sisu tuleb allikast {source}.",
+                "reference_notice": "See sisu viitab allikale {source}.",
+                "reference_summary": "Sisule viidati või seda tsiteeriti",
                 "personal_opinion_summary": "",
-                "declaration_separator": ""
+                "declaration_separator": "; "
             },
             "info_modal": {
                 "title": "",
-                "heading": "",
+                "heading": "Miks ma seda teadet näen?",
                 "explanation": "",
                 "disclaimer": "",
                 "source": "Allikas: ",
                 "reference": "Viide: ",
-                "author_note": ""
+                "author_note": "Autori märkus: "
             },
             "modal": {
                 "title": "",
                 "help": "",
                 "save_button": "",
-                "selection_count": "",
+                "selection_count": "Valitud {selected} / {max}",
                 "link_title_placeholder": "Lingi nimi (valikuline)"
             }
         },
@@ -76,12 +76,12 @@
                     "help": ""
                 },
                 "repost": {
-                    "label": "",
+                    "label": "Uuesti postitatud sisu",
                     "help": "",
                     "details_placeholder": ""
                 },
                 "reference": {
-                    "label": "",
+                    "label": "Viidatud või tsiteeritud sisu",
                     "help": "",
                     "details_placeholder": ""
                 },
@@ -91,20 +91,20 @@
                     "details_placeholder": ""
                 },
                 "fictional": {
-                    "label": "",
+                    "label": "Väljamõeldud või lavastatud sisu",
                     "help": ""
                 },
                 "personal_opinion": {
-                    "label": "",
+                    "label": "Isiklikud arvamused või vaatenurgad",
                     "help": ""
                 },
                 "professional": {
-                    "label": "",
+                    "label": "Ohtlik käitumine. Ära jäljenda",
                     "help": "",
                     "details_placeholder": ""
                 },
                 "sensitive": {
-                    "label": "",
+                    "label": "Otentsiaalselt häiriv",
                     "help": "",
                     "details_placeholder": ""
                 },
