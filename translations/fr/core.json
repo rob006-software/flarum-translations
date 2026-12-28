@@ -38,7 +38,7 @@
                     "safe_mode_extensions": "Extensions autorisées à démarrer en mode sans échec",
                     "safe_mode_extensions_override_help": "Ce paramètre est remplacé par la clé <code>safe_mode_extensions</code> dans votre fichier <code>config.php</code>. (<b>{extensions}</b>)",
                     "section_label": "Maintenance",
-                    "update_help": ""
+                    "update_help": "Pendant que les nouveaux fichiers Flarum attendent leur mise à jour dans la base de données, les visiteurs voient la page de maintenance à la place du formulaire de mise à jour. Activez le mode maintenance avant de télécharger les fichiers, puis terminez la mise à jour avec <code>php flarum migrate</code> ou en ajoutant <code>?update</code> à la fin de l'adresse de votre forum."
                 },
                 "fontawesome": {
                     "section_label": "Icônes FontAwesome",
@@ -139,7 +139,7 @@
                 "title": "Avancé"
             },
             "appearance": {
-                "allow_user_color_scheme_help": "",
+                "allow_user_color_scheme_help": "Lorsque cette option est désactivée, tout le monde bénéficie du thème par défaut.",
                 "allow_user_color_scheme_label": "Permettre aux utilisateurs de choisir leur propre thème",
                 "colored_header_label": "Colorisation de l'en-tête",
                 "colors_heading": "Couleurs",
