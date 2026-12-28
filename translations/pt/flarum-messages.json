@@ -44,17 +44,17 @@
                 "to": "Para:"
             },
             "composer_edit": {
-                "discard_confirmation": "",
-                "submit_button": "",
+                "discard_confirmation": "=> core.forum.composer_edit.discard_confirmation",
+                "submit_button": "=> core.ref.save_changes",
                 "title": "Editar mensagem"
             },
             "add_members_modal": {
                 "title": "Adicionar pessoas a esta conversa"
             },
             "dialog_list": {
-                "load_more_button": "",
+                "load_more_button": "=> core.ref.load_more",
                 "mark_as_read_tooltip": "Marcar como lido",
-                "group_last_message_preview": "",
+                "group_last_message_preview": "{username}: {content}",
                 "own_last_message_preview": "Tu: {content}",
                 "title": "Mensagens",
                 "unread_count_text": "{count} não lido",
@@ -78,7 +78,7 @@
                     "title": "Detalhes da conversa"
                 },
                 "leave_confirmation": "Sair desta conversa? Deixará de a ver e de ser notificado sobre novas mensagens nela. O que escreveu permanece visível para os outros.",
-                "members_button": ""
+                "members_button": "{count, plural, one {# membro} other {# membros}}"
             },
             "header": {
                 "dropdown_tooltip": "Mensagens"
@@ -93,8 +93,8 @@
             },
             "message": {
                 "deleted_text": "Esta mensagem foi eliminada.",
-                "edited_text": "",
-                "edited_tooltip": "",
+                "edited_text": "=> core.forum.post.edited_text",
+                "edited_tooltip": "=> core.forum.post.edited_tooltip",
                 "read_status": {
                     "read_by_everyone_tooltip": "Lido por todos",
                     "read_by_some_tooltip": "Lido por {count} de {total}",
@@ -103,18 +103,18 @@
                 }
             },
             "message_controls": {
-                "delete_button": "",
+                "delete_button": "=> core.ref.delete",
                 "delete_confirmation": "Tem a certeza de que pretende eliminar esta mensagem? Pode ser restaurada.",
-                "delete_forever_button": "",
+                "delete_forever_button": "=> core.ref.delete_forever",
                 "delete_forever_confirmation": "Tem a certeza de que pretende eliminar esta mensagem permanentemente? Esta ação não pode ser desfeita.",
-                "edit_button": "",
+                "edit_button": "=> core.ref.edit",
                 "report_button": "Denunciar",
-                "restore_button": ""
+                "restore_button": "=> core.ref.restore"
             },
             "message_flags": {
                 "empty_text": "Nenhuma mensagem denunciada",
                 "item_text": "{username} numa conversa privada",
-                "load_more_button": "",
+                "load_more_button": "=> core.ref.load_more",
                 "title": "Mensagens denunciadas"
             },
             "message_flag_modal": {
@@ -124,7 +124,7 @@
                 "reported_by_text": "Denunciado por {username} {time}",
                 "reported_by_with_reason_text": "Denunciado por {username} como {reason} {time}",
                 "reported_label": "Denunciado",
-                "show_copy_button": "Mostra o que partilharam ({count, plural, one {# message} other {# messages}})",
+                "show_copy_button": "Mostrar o que partilharam ({count, plural, one {# mensagem} other {# mensagens}})",
                 "title": "Mensagem denunciada"
             },
             "messages_page": {
@@ -149,7 +149,7 @@
                     "users_removed_text": "{username} removeu {users}",
                     "groups_added_text": "{username} adicionou {groups}",
                     "groups_removed_text": "{username} removeu {groups}",
-                    "time_lapsed_text": ""
+                    "time_lapsed_text": "=> core.forum.post_stream.time_lapsed_text"
                 },
                 "title": "Mensagens"
             },
@@ -158,7 +158,7 @@
             },
             "report_message": {
                 "confirmation_message": "Obrigado por denunciar esta mensagem. Os nossos moderadores irão analisar a situação.",
-                "dismiss_button": "",
+                "dismiss_button": "=> core.ref.okay",
                 "include_context_help": "Os moderadores também verão até {count} mensagens antes e depois desta, mas nunca o resto da conversa.",
                 "include_context_label": "Partilhe as mensagens relacionadas com o assunto",
                 "message_only_help": "Os moderadores verão apenas esta mensagem. Não conseguem abrir a conversa.",
@@ -206,7 +206,7 @@
         "email": {
             "message_received": {
                 "subject": "{user_display_name} enviou-lhe uma mensagem",
-                "group_subject": "{user_display_name} enviou-lhe uma mensagem e {count, plural, one {# other} other {# others}}",
+                "group_subject": "{user_display_name} enviou-lhe uma mensagem e {count, plural, one {# outra pessoa} other {# outras pessoas}}",
                 "plain": {
                     "body": "{user_display_name} enviou-lhe uma nova mensagem.\n\n{url}\n\n---\n\n{content}\n\n---\n\nNão voltará a receber e-mails sobre esta conversa até a ter lido.\n"
                 },
@@ -221,28 +221,28 @@
             "not_members_message": "Apenas quem está na conversa pode ser retirado dela.",
             "cannot_remove_administrator_message": "Apenas um moderador pode remover administradores de uma conversa.",
             "cannot_remove_member_message": "Apenas um moderador pode efetuar esta alteração aos participantes da conversa.",
-            "cannot_bring_back_message": "",
+            "cannot_bring_back_message": "Apenas quem iniciou a conversa, ou um moderador, pode trazer de volta alguém que a tenha abandonado ou que tenha sido removido.",
             "dialog": {
-                "private_group_title": "",
-                "title": "",
-                "group_title": ""
+                "private_group_title": "Conversa privada",
+                "title": "Enviar mensagem a {username}",
+                "group_title": "{names}{others, plural, =0 {} other { +#}}"
             },
-            "no_other_members_message": "",
-            "recipient_cannot_reply_message": "",
-            "recipient_refuses_message": "",
-            "remove_yourself_message": "",
-            "add_yourself_message": "",
-            "recipient_unavailable_message": "",
-            "too_many_recipients_message": ""
+            "no_other_members_message": "Não há mais ninguém nesta conversa.",
+            "recipient_cannot_reply_message": "{username} não pode responder a mensagens.",
+            "recipient_refuses_message": "{username} não aceita novas mensagens.",
+            "remove_yourself_message": "Saia da conversa para se retirar dela.",
+            "add_yourself_message": "Não te podes adicionar a uma conversa.",
+            "recipient_unavailable_message": "{username} não consegue receber mensagens.",
+            "too_many_recipients_message": "{count, plural, one {Uma mensagem só pode ser enviada para um membro.} other {Uma mensagem pode ser enviada para, no máximo, # membros.}}"
         }
     },
     "flarum-gdpr": {
         "lib": {
             "data": {
                 "messages": {
-                    "export_description": "",
-                    "anonymize_description": "",
-                    "delete_description": ""
+                    "export_description": "As suas mensagens privadas, com a indicação de quando foram enviadas e a partir de que endereço.",
+                    "anonymize_description": "Os endereços a partir dos quais as suas mensagens privadas foram enviadas, bem como o ponto até onde leu cada conversa, são removidos. As mensagens permanecem.",
+                    "delete_description": "As suas mensagens privadas são eliminadas, juntamente com quaisquer cópias das mesmas em denúncias enviadas aos moderadores."
                 }
             }
         }
@@ -251,20 +251,20 @@
         "lib": {
             "browser": {
                 "dialog": {
-                    "started": "",
-                    "posted": "",
-                    "group_started": "",
-                    "group_posted": "",
-                    "message_edited": "",
-                    "message_hidden": "",
-                    "message_restored": "",
-                    "message_deleted": "",
-                    "member_added": "",
-                    "member_removed": "",
-                    "group_added": "",
-                    "group_removed": "",
-                    "message_flagged": "",
-                    "message_flags_dismissed": ""
+                    "started": "Iniciou uma conversa privada com {username}",
+                    "posted": "Enviou uma mensagem privada a {username}",
+                    "group_started": "Iniciou uma conversa privada com o grupo {group_id}",
+                    "group_posted": "Enviou uma mensagem privada para o grupo {group_id}",
+                    "message_edited": "Editou uma mensagem privada de {username}",
+                    "message_hidden": "Eliminou uma mensagem privada de {username}",
+                    "message_restored": "Restaurou uma mensagem privada de {username}",
+                    "message_deleted": "Eliminou permanentemente uma mensagem privada de {username}",
+                    "member_added": "Adicionou {username} a uma conversa privada",
+                    "member_removed": "Removeu {username} de uma conversa privada",
+                    "group_added": "Grupo {group_id} adicionado a uma conversa privada",
+                    "group_removed": "Grupo {group_id} removido de uma conversa privada",
+                    "message_flagged": "Denunciou uma mensagem privada de {username}",
+                    "message_flags_dismissed": "Dispensou denúncias de uma mensagem privada de {username}"
                 }
             }
         }
@@ -272,8 +272,8 @@
     "flarum-statistics": {
         "admin": {
             "statistics": {
-                "dialogs_heading": "",
-                "dialog_replies_heading": ""
+                "dialogs_heading": "MP iniciadas",
+                "dialog_replies_heading": "MP respondidas"
             }
         }
     },
@@ -281,7 +281,7 @@
         "email": {
             "notification": {
                 "types": {
-                    "messageReceived": ""
+                    "messageReceived": "Mensagens enviadas para si"
                 }
             }
         }
