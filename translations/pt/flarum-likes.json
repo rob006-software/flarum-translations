@@ -2,28 +2,28 @@
     "flarum-likes": {
         "admin": {
             "permissions": {
-                "like_posts_label": "Gostar publicações"
+                "like_posts_label": "Gostar de posts"
             },
             "sections": {
                 "liking": {
-                    "description": "",
-                    "label": ""
+                    "description": "Regras adicionais sobre quem pode gostar de um post, para além da permissão para gostar de posts.",
+                    "label": "Gostar de posts"
                 }
             },
             "settings": {
-                "like_own_posts_help": "Quando activo, sujeito a permissões, os utilizadores podem 'gostar' das suas publicações no forum. Para prevenir que os utilizadores 'gostem' nas suas publicações, desactivem esta opção.",
-                "like_own_posts_label": "Os utilizadores podem fazer like nas próprias publicações"
+                "like_own_posts_help": "Quando ativada, e mediante a devida permissão, os utilizadores podem colocar um \"gosto\" nos seus próprios posts no fórum. Para impedir que os utilizadores coloquem um \"gosto\" nos seus próprios posts, desative esta opção.",
+                "like_own_posts_label": "Os utilizadores podem gostar dos seus próprios posts"
             }
         },
         "forum": {
             "notifications": {
                 "others_text": "=> core.ref.some_others",
-                "post_liked_text": "{username} curtiu seu post"
+                "post_liked_text": "{username} gostou do seu post"
             },
             "post": {
-                "like_link": "Curtir",
-                "liked_by_self_text": "{users} curtiu isso.",
-                "liked_by_text": "{count, plural, one {{users} curtiu isso} other {{users} curtiram isso}}.",
+                "like_link": "Gostar",
+                "liked_by_self_text": "{users} gostam disto.",
+                "liked_by_text": "{count, plural, one {{users} gostou disto} other {{users} gostaram disto}}.",
                 "others_link": "=> core.ref.some_others",
                 "unlike_link": "Não gostar",
                 "you_text": "=> core.ref.you"
@@ -33,7 +33,7 @@
                 "load_more_button": "=> core.ref.load_more"
             },
             "settings": {
-                "notify_post_liked_label": "Alguém curtiu um dos meus posts"
+                "notify_post_liked_label": "Alguém gostou de um dos meus posts"
             },
             "user": {
                 "likes_link": "Gostos"
@@ -43,8 +43,8 @@
             "gambits": {
                 "posts": {
                     "likedBy": {
-                        "key": "",
-                        "hint": ""
+                        "key": "gostos",
+                        "hint": "O ID ou nome de utilizador do utilizador"
                     }
                 }
             }
