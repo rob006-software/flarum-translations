@@ -46,7 +46,7 @@
             },
             "reset_modal": {
                 "title": "Alle Bewertungen zurücksetzen",
-                "message": "Möchtest du wirklich alle {count} Bewertungen für diese Diskussion löschen? Diese Aktion kann nicht rückgängig gemacht werden.",
+                "message": "{count, plural, one {# Bewertung dieses Themas wird gelöscht.} other {# Bewertungen dieses Themas werden gelöscht.}} Dieser Vorgang kann nicht rückgängig gemacht werden.",
                 "confirm": "Bewertungen zurücksetzen",
                 "cancel": "Abbrechen"
             },
@@ -56,7 +56,7 @@
                 "failed": "",
                 "retry": "",
                 "deleted_user": "[gelöscht]",
-                "updated_prefix": "aktualisiert ",
+                "updated_prefix": "geändert",
                 "author_tag": "Autor",
                 "names_hidden": "",
                 "spread": "",
@@ -194,7 +194,7 @@
                 "author_mode_tags_label": "Nur auf Diskussionen mit diesen Tags anwenden",
                 "author_mode_tags_help": "Optional – wähle z. B. deine Bewertungs-Tags aus. Bei Diskussionen, die keines der ausgewählten Tags enthalten, bleibt das Standardverhalten erhalten.",
                 "author_mode_tags_none": "Kein Tag ausgewählt - Wird auf jede Diskussion angewendet.",
-                "author_mode_tags_some": "Gilt für Diskussionen, die mindestens eines der {count} ausgewählten Tags enthalten.",
+                "author_mode_tags_some": "{count, plural, one {Gilt für Diskussionen mit diesem Tag.} other {Gilt für Diskussionen mit einem beliebigen der # Tags.}}",
                 "tag_admin_note": "Flarum gewährt Administratoren standardmäßig ALLE Berechtigungen (einschließlich „Bypass“) – diese Option lässt sich in der unten stehenden Berechtigungsübersicht nicht deaktivieren. Um dies für diese Erweiterung zu steuern, verwende den unten stehenden Gruppenauswähler „Tag-Einschränkungen umgehen“. Der Admin-Bypass ist nur aktiv, wenn die Gruppe „Admin“ ausgewählt ist.\n",
                 "bypass_select_all": "Alle auswählen",
                 "bypass_clear_all": "Löschen",
