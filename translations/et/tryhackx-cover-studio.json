@@ -2,26 +2,26 @@
     "tryhackx-cover-studio": {
         "admin": {
             "tabs": {
-                "look": "",
-                "images": "",
-                "storage": ""
+                "look": "Välimus ja muutmine",
+                "images": "Pildid",
+                "storage": "Piirangud ja kettaruum"
             },
             "sections": {
                 "profile": "",
                 "places": "",
                 "editor": "",
-                "images": "",
-                "limits": "",
+                "images": "Foorumi pildid",
+                "limits": "Üleslaadimise piirangud",
                 "files": ""
             },
             "cover_height_label": "",
             "cover_height_help": "",
             "cover_height_mobile_label": "",
             "cover_height_mobile_help": "",
-            "overlay_label": "",
+            "overlay_label": "Loetavuse ülepaigutus",
             "overlay_help": "",
             "overlay_gradient": "Värviüleminek (sooviatud)",
-            "overlay_darken": "",
+            "overlay_darken": "Ühtlane tumendamine",
             "overlay_none": "Pole",
             "show_on_popover_label": "",
             "show_on_popover_help": "",
@@ -37,7 +37,7 @@
             "phone_position_help": "",
             "avatar_focus_label": "",
             "avatar_focus_help": "",
-            "max_size_label": "Maksimaalne üleslaadimise suurus (KB)",
+            "max_size_label": "Suurim fail (KB)",
             "max_size_help": "",
             "max_size_in_force": "",
             "uploads_per_day_label": "",
@@ -47,12 +47,12 @@
             "default_avatar_label": "",
             "default_avatar_help": "",
             "default": {
-                "set_button": "",
-                "add_button": "",
-                "change_button": "",
+                "set_button": "Määra pilt",
+                "add_button": "Lisa teine",
+                "change_button": "Muuda seda pilti",
                 "media_button": "",
                 "cover_title": "",
-                "avatar_title": "",
+                "avatar_title": "Vaikimisi avatar",
                 "cover_empty": "",
                 "avatar_empty": "",
                 "remove_confirm": "",
@@ -61,37 +61,37 @@
                 "saved": "Salvestatud."
             },
             "picker": {
-                "back": "",
+                "back": "Tagasi",
                 "empty": "",
-                "more": ""
+                "more": "Näita rohkem"
             },
             "gallery": {
                 "label": "",
                 "title": "",
                 "help": "",
-                "add": "",
+                "add": "Lisa",
                 "choose": "",
                 "added": "",
-                "remove": "",
+                "remove": "Võta nimekirjast ära",
                 "remove_confirm": ""
             },
             "storage": {
                 "label": "",
                 "summary": "",
                 "help": "",
-                "search": "",
-                "none": "",
+                "search": "Otsi kasutamata pilte",
+                "none": "Kasutamata pilte pole.",
                 "found": "",
-                "choose_all": "",
-                "choose_none": "",
-                "no_owner": "",
-                "delete": "",
+                "choose_all": "Vali kõik",
+                "choose_none": "Ära vali midagi",
+                "no_owner": "kustutatud konto",
+                "delete": "Kustuta valitud ({count})",
                 "delete_confirm": ""
             },
             "permission": {
                 "set_cover": ""
             },
-            "support": ""
+            "support": "Toeta projekti"
         },
         "lib": {
             "gdpr": {
@@ -101,22 +101,22 @@
             "editor": {
                 "drag_hint": "",
                 "drag_aria": "",
-                "desktop_label": "",
+                "desktop_label": "Arvutis",
                 "mobile_label": "",
-                "zoom_label": "",
+                "zoom_label": "Suurendus",
                 "zoom_reset": "",
-                "upload_button": "",
-                "remove_button": "",
-                "save_position_button": "",
-                "saved": "",
+                "upload_button": "Laadi pilt üles",
+                "remove_button": "Eemalda",
+                "save_position_button": "Salvesta asukoht",
+                "saved": "Salvestatud.",
                 "unsaved": "",
                 "generic_error": "",
                 "size_hint": "",
                 "too_large": "",
                 "wrong_type": "",
                 "small_image": "",
-                "image_failed": "",
-                "retry": ""
+                "image_failed": "Pildi laadimine ebaõnnestus.",
+                "retry": "Proovi uuesti"
             }
         },
         "api": {
@@ -152,15 +152,15 @@
                 "empty_hint": "",
                 "media_button": "",
                 "remove_confirm": "",
-                "phone_separately": "",
+                "phone_separately": "Määra eraldi",
                 "gallery": "",
                 "gallery_image": "",
                 "allow_new": "",
                 "allow_none": "",
-                "allow_week": "",
-                "allow_forever": "",
+                "allow_week": "7 päeva jooksul",
+                "allow_forever": "Mitte kunagi",
                 "take_down": "",
-                "cancel": "",
+                "cancel": "Loobu",
                 "locked": "",
                 "locked_until": "",
                 "locked_forever": "",
@@ -170,8 +170,8 @@
                 "saved": "Salvesta."
             },
             "avatar": {
-                "title": "",
-                "adjust_button": "",
+                "title": "Avatari asukoht",
+                "adjust_button": "Kohanda paigutust",
                 "hint": "",
                 "no_original": ""
             },
@@ -180,9 +180,9 @@
                 "title": "",
                 "help": "",
                 "open": "",
-                "more": "",
+                "more": "Näita rohkem",
                 "empty": "",
-                "failed": ""
+                "failed": "Nimekirja laadimine ebaõnnestus."
             }
         }
     }
