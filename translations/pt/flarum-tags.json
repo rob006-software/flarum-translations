@@ -37,51 +37,51 @@
                 "allow_edit_tags_label": "Permitir edição de Etiqueta",
                 "bypass_tag_counts_label": "Ultrapassar os requisitos de etiquetas",
                 "restrict_by_tag_heading": "Restringir por Etiquetas",
-                "tag_discussions_label": "Escolher Tag para discussões"
+                "tag_discussions_label": "Discussões com etiquetas"
             },
             "sections": {
                 "requirements": {
-                    "label": "",
-                    "description": ""
+                    "label": "Requisitos das etiquetas",
+                    "description": "Quantas etiquetas cada nova discussão necessita. Os membros com a permissão para ignorar os requisitos de etiquetas podem publicar com qualquer número."
                 }
             },
             "settings": {
                 "button_text": "=> flarum-tags.ref.choose_tags"
             },
             "tabs": {
-                "settings": "",
-                "tags": ""
+                "settings": "=> flarum-tags.admin.tags.settings_heading",
+                "tags": "=> flarum-tags.ref.tags"
             },
             "tag_settings": {
                 "range_separator_text": " a ",
-                "required_primary_heading": "Número Exigido de Tags Primárias",
-                "required_primary_text": "Entre com o número mínimo e máximo de tags primárias que podem ser aplicadas a uma discussão.",
-                "required_secondary_heading": "Número Exigido de Tags Secundárias",
-                "required_secondary_text": "Entre com o número mínimo e máximo de tags secundárias que podem ser aplicadas a uma discussão.",
-                "title": "Configurações de Tag"
+                "required_primary_heading": "Número Obrigatório de Etiquetas Principais",
+                "required_primary_text": "Introduza o número mínimo e máximo de etiquetas principais que podem ser aplicadas a uma discussão.",
+                "required_secondary_heading": "Número Obrigatório de Etiquetas Secundárias",
+                "required_secondary_text": "Introduza o número mínimo e máximo de etiquetas secundárias que podem ser aplicadas a uma discussão.",
+                "title": "Configurações de Etiquetas"
             },
             "tags": {
-                "about_tags_text": "Tags são utilizadas para categorizar discussões. Tags primárias são como categorias tradicionais de fórum: elas podem ser organizadas numa hierarquia de dois níveis. Tags secundárias não possuem hierarquia ou ordem, e são úteis para micro-categorização.",
-                "create_primary_tag_button": "Criar Tag Primária",
-                "create_secondary_tag_button": "Cria Tag secundária",
-                "edit_tag_label": "Editar Tag {tag}",
-                "primary_heading": "Tags Primárias",
-                "secondary_heading": "Tags Secundárias",
-                "settings_heading": "Definições"
+                "about_tags_text": "As etiquetas são utilizadas para categorizar discussões. As etiquetas primárias funcionam como as categorias tradicionais de um fórum: podem ser organizadas numa hierarquia de dois níveis. As etiquetas secundárias não possuem hierarquia nem ordem, sendo úteis para uma micro-categorização.",
+                "create_primary_tag_button": "Criar Etiqueta Principal",
+                "create_secondary_tag_button": "Criar Etiqueta Secundária",
+                "edit_tag_label": "Editar Etiqueta {tag}",
+                "primary_heading": "Etiquetas Principais",
+                "secondary_heading": "Etiquetas Secundárias",
+                "settings_heading": "Configurações"
             }
         },
         "api": {
-            "cannot_change_is_primary_message": "",
-            "parent_must_be_primary_message": ""
+            "cannot_change_is_primary_message": "Uma etiqueta torna-se primária ou secundária alterando a sua ordem.",
+            "parent_must_be_primary_message": "O elemento-pai deve ser uma etiqueta principal que não seja, ela própria, um elemento-filho."
         },
         "forum": {
             "all_tags": {
-                "meta_description_text": "Todas as Tags",
+                "meta_description_text": "Todas as Etiquetas",
                 "meta_title_text": "=> flarum-tags.ref.tags"
             },
             "choose_tags": {
-                "edit_title": "Edite as Tags de {title}",
-                "title": "Escolha Tags para Sua Discussão"
+                "edit_title": "Edite as Etiquetas de {title}",
+                "title": "Escolha Etiquetas para a sua Discussão"
             },
             "composer_discussion": {
                 "choose_tags_link": "=> flarum-tags.ref.choose_tags"
@@ -92,39 +92,39 @@
                 "tag_placeholder": "Pesquisar uma etiqueta"
             },
             "discussion_controls": {
-                "edit_tags_button": "Editar Tags"
+                "edit_tags_button": "Editar Etiquetas"
             },
             "header": {
-                "back_to_tags_tooltip": "Voltar a Lista de Tags"
+                "back_to_tags_tooltip": "Voltar à Lista de Etiquetas"
             },
             "index": {
                 "more_link": "Mais...",
                 "tags_link": "=> flarum-tags.ref.tags",
-                "untagged_link": "Sem tags"
+                "untagged_link": "Sem etiquetas"
             },
             "post_stream": {
                 "added_and_removed_tags_text": "{username} adicionou {tagsAdded} e removeu {tagsRemoved} {time}.",
                 "added_tags_text": "{username} adicionou {tagsAdded} {time}.",
                 "removed_tags_text": "{username} removeu {tagsRemoved} {time}.",
-                "tags_text": "{count, plural, one {{tags} tag} other {{tags} tags}}"
+                "tags_text": "{count, plural, one {{tags} etiqueta} other {{tags} etiquetas}}"
             },
             "tag": {
-                "meta_description_text": "Todas as discussões com a tag {tag}"
+                "meta_description_text": "Todas as discussões com a etiqueta {tag}"
             }
         },
         "lib": {
-            "deleted_tag_text": "Apagada",
+            "deleted_tag_text": "Eliminada",
             "gambits": {
                 "discussions": {
                     "tag": {
                         "key": "etiqueta",
-                        "hint": "nome de uma etiqueta, lista de nomes separada por vírgulas, ou \"untagged\""
+                        "hint": "nome de uma etiqueta, ou uma lista de nomes de etiquetas separada por vírgulas, ou \"sem etiqueta\""
                     }
                 }
             },
             "tag_selection_modal": {
-                "bypass_requirements": "Ultrapassar Tag necessária",
-                "choose_primary_placeholder": "{count, plural, one {Escolhe a Tag primária} other {Escolhe # Tags primarias}}",
+                "bypass_requirements": "Ultrapassar requisitos de etiquetas",
+                "choose_primary_placeholder": "{count, plural, one {Escolha uma etiqueta principal} other {Escolha # etiquetas principais}}",
                 "choose_secondary_placeholder": "=> flarum-tags.ref.choose_tags_placeholder",
                 "choose_tags_placeholder": "=> flarum-tags.ref.choose_tags_placeholder",
                 "submit_button": "=> core.ref.okay",
@@ -132,10 +132,10 @@
             }
         },
         "ref": {
-            "choose_tags": "Escolha as Tags",
-            "choose_tags_placeholder": "{count, plural, one {Escolhe mais # tag} other {Escolhe mais # tags}}",
+            "choose_tags": "Escolher Etiquetas",
+            "choose_tags_placeholder": "{count, plural, one {Escolha mais 1 etiqueta} other {Escolha mais # etiquetas}}",
             "name": "Nome",
-            "tags": "Tags"
+            "tags": "Etiquetas"
         }
     },
     "flarum-audit": {
