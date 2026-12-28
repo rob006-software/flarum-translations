@@ -27,11 +27,11 @@
                 "description": "Configure os serviços e as preferências de carregamento."
             },
             "help_texts": {
-                "disable-download-logging": "Desativa o registo de cada transferência efetuada pelos utilizadores. Se mantiver o registo ativo, poderá consultar o número de transferências e outras métricas.\n",
-                "disable-hotlink-protection": "A proteção contra ligações diretas impede transferências iniciadas noutros sítios. O método atual requer um token CSRF e o ID da publicação.\n",
-                "download_templates": "Os modelos de transferência definem como os uploads são mostrados no fórum, ex.: como pré-visualizações ou botões. Disponíveis atualmente:\n",
-                "mime_types": "Defina que ficheiros os membros podem carregar, onde é guardado cada tipo e como aparece numa publicação.\n",
-                "mime_order": "As regras são avaliadas de cima para baixo e a primeira correspondência vence; por isso, coloque as regras mais específicas acima das gerais.\n",
+                "disable-download-logging": "Desative o registo de todas as transferências efetuadas pelos utilizadores do seu fórum. Mantê-lo ativado permitir-lhe-á visualizar o número de transferências e outras métricas num futuro próximo.\n",
+                "disable-hotlink-protection": "A proteção Hotlink previne abrir transferências a partir de outros sites. O método atual requer um token CSRF e o ID da publicação.\n",
+                "download_templates": "Os modelos de transferência (download templates) são a forma como os ficheiros enviados são apresentados no seu fórum, por exemplo, sob a forma de pré-visualizações ou botões. Atualmente disponíveis:\n",
+                "mime_types": "Defina que ficheiros os utilizadores podem enviar, onde é armazenado e como aparece no post.\n",
+                "mime_order": "As regras são avaliadas de cima para baixo e a primeira correspondência prevalece; por isso, coloque as regras mais específicas acima das gerais.\n",
                 "resize": "Escolha se pretende redimensionar as imagens antes de as carregar. Pode definir uma largura e uma altura máximas em píxeis. O redimensionamento mantém as proporções das imagens.\n",
                 "client_extension": "Por predefinição, a extensão Upload escolhe uma extensão de ficheiro segura com base no tipo MIME. Alguns ficheiros ZIP ou com dados binários podem receber uma extensão genérica em vez da esperada. Introduza, separadas por vírgulas, as extensões de ficheiro que pretende manter exatamente como estão.\n",
                 "thumbnails": "Gera uma miniatura reduzida das imagens durante o carregamento. A miniatura aparece na publicação e, ao clicar nela, o ficheiro original abre num novo separador, na resolução original. As miniaturas reduzem o consumo de largura de banda e o tamanho das páginas em fóruns com muitas imagens grandes.\n",
