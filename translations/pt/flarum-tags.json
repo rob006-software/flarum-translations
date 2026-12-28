@@ -10,28 +10,28 @@
             },
             "edit_tag": {
                 "color_label": "=> core.ref.color",
-                "delete_tag_button": "Apagar Tag",
+                "delete_tag_button": "Eliminar Etiqueta",
                 "default_sort_label": "Ordenação predefinida",
                 "default_sort_none": "Usar a opção predefinida do fórum",
-                "default_sort_text": "Como as discussões desta etiqueta são ordenadas quando alguém chega sem escolher uma ordenação.",
+                "default_sort_text": "Como as discussões desta etiqueta são ordenadas quando alguém chega sem ter escolhido, por si próprio, um critério de ordenação.",
                 "default_sort_unavailable": "{sort} (já não está disponível)",
-                "delete_tag_confirmation": "Tem certeza que deseja apagar esta tag? As discussões da tag NÃO serão apagadas.",
+                "delete_tag_confirmation": "Tem a certeza de que pretende eliminar esta etiqueta? As discussões da etiqueta NÃO serão eliminadas.",
                 "description_label": "Descrição",
                 "hide_label": "Esconder de Todas as Discussões",
-                "icon_label": "Ícone",
-                "icon_image_label": "",
-                "icon_image_animated_webp_text": "",
-                "icon_image_text": "",
+                "icon_label": "=> core.ref.icon",
+                "icon_image_label": "=> core.ref.icon_image",
+                "icon_image_animated_webp_text": "=> core.ref.icon_image_animated_webp_text",
+                "icon_image_text": "=> core.ref.icon_image_text",
                 "icon_text": "=> core.ref.icon_text",
                 "name_label": "=> flarum-tags.ref.name",
                 "name_placeholder": "=> flarum-tags.ref.name",
                 "slug_label": "Slug",
                 "submit_button": "=> core.ref.save_changes",
-                "title": "Criar Tag"
+                "title": "Criar Etiqueta"
             },
             "nav": {
                 "tags_button": "=> flarum-tags.ref.tags",
-                "tags_text": "Administre a lista de tags disponíveis para organizar discussões."
+                "tags_text": "Gerir a lista de etiquetas disponíveis para organizar discussões."
             },
             "permissions": {
                 "allow_edit_tags_label": "Permitir edição de Tag",
