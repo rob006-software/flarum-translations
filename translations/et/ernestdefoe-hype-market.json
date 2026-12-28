@@ -15,22 +15,22 @@
                 "sort_label": "",
                 "tabs": {
                     "hot": "Kuumimad",
-                    "portfolio": "",
-                    "leaderboard": ""
+                    "portfolio": "Minu portfolio",
+                    "leaderboard": "Edetabel"
                 },
                 "sorts": {
                     "hot": "",
-                    "new": "",
-                    "top": "",
-                    "closing": ""
+                    "new": "Uusimad",
+                    "top": "Kõrgeim hind",
+                    "closing": "Suletakse varsti"
                 },
                 "empty_hot": "",
                 "load_failed": "",
-                "retry": ""
+                "retry": "Proovi uuesti"
             },
             "wallet": {
                 "guest": "",
-                "log_in": "",
+                "log_in": "Mängimiseks logi sisse",
                 "left": "",
                 "refills": "",
                 "profit": "",
@@ -39,7 +39,7 @@
                 "at_stake": ""
             },
             "card": {
-                "gone": "",
+                "gone": "Vestlus, mida sa enam ei näe",
                 "spark_label": "",
                 "backers": "",
                 "staked": "",
@@ -59,7 +59,7 @@
             },
             "bar": {
                 "label": "",
-                "brand": "",
+                "brand": "Promo",
                 "yours": "",
                 "worth": "",
                 "paid": "",
@@ -98,7 +98,7 @@
             },
             "board": {
                 "season": "",
-                "current": "",
+                "current": "{name} (nüüd)",
                 "how": "",
                 "how_price": "",
                 "how_pay": "",
@@ -116,12 +116,12 @@
                 "preference_flat": ""
             },
             "time": {
-                "dh": "",
-                "hm": "",
-                "m": ""
+                "dh": "{d}d {h}h",
+                "hm": "{h}h {m}m",
+                "m": "{m}m"
             },
             "errors": {
-                "generic": "",
+                "generic": "Midagi läks valesti. Palun proovi uuesti.",
                 "hype_own_discussion": "",
                 "hype_not_backable": "",
                 "hype_closed": "",
@@ -164,13 +164,13 @@
             "season": {
                 "heading": "",
                 "current": "",
-                "leaders": "",
+                "leaders": "Laadimine: {names}",
                 "no_leaders": "",
-                "next_name": "",
-                "end": "",
+                "next_name": "Järgmise hooaja nimi",
+                "end": "Lõpeta see hooaeg kohe",
                 "end_help": "",
                 "confirm": "",
-                "ended": "",
+                "ended": "Uus hooaeg on alanud.",
                 "past": "",
                 "tick_ok": "",
                 "tick_late": "",
