@@ -963,7 +963,7 @@ return [
 		],
 	],
 	'lcoy-roselle' => [
-		'tag' => 'https://raw.githubusercontent.com/Lcoy2004/Flarum-roselle/v2.19.4/locale/en.yml',
+		'tag' => 'https://raw.githubusercontent.com/Lcoy2004/Flarum-roselle/v2.20.0/locale/en.yml',
 		'__builtInLanguages' => ['zh_Hans'],
 	],
 	'linkrobins-auto-lock' => [
