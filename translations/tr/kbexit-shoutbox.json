@@ -38,20 +38,20 @@
                 "composer_position_help": "Mesaj yazma alanının konumu. Varsayılan olarak mesaj sıralamasını takip eder ve her zaman en yeni mesajın yanında yer alır.",
                 "composer_position_auto": "En yeni mesajın yanında (varsayılan)",
                 "composer_position_bottom": "Her zaman altta",
-                "composer_position_top": "",
-                "height_label": "",
-                "height_help": "",
-                "poll_interval_label": "",
-                "poll_interval_help": "",
-                "cooldown_label": "",
-                "cooldown_help": "",
-                "max_rows_label": "",
-                "max_rows_help": ""
+                "composer_position_top": "Her zaman en üstte",
+                "height_label": "Mesaj yüksekliği (px)",
+                "height_help": "Mesaj alanının piksel cinsinden yüksekliği. Varsayılan değer 320'dir.",
+                "poll_interval_label": "Yenileme aralığı (saniye)",
+                "poll_interval_help": "Açık bir sohbet kutusunun yeni mesajları ne sıklıkla kontrol edeceğini belirler. Yüksek değerler, yoğun forumlarda sunucu yükünü azaltır. 10 ile 300 arasında bir değer girilebilir. Varsayılan değer 30'dur.",
+                "cooldown_label": "Bekleme süresi (saniye)",
+                "cooldown_help": "Kullanıcının art arda mesaj gönderebilmesi için beklemesi gereken minimum süre (saniye). Varsayılan değer 3'tür.",
+                "max_rows_label": "Saklanacak maksimum mesaj sayısı",
+                "max_rows_help": "Bu sayıyı aşan eski mesajlar otomatik olarak silinir. Varsayılan değer 500'dür."
             },
             "permissions": {
-                "view": "",
-                "shout": "",
-                "moderate": ""
+                "view": "Sohbet kutusunu görüntüle",
+                "shout": "Sohbet mesajı gönder",
+                "moderate": "Başkalarının sohbet mesajlarını sil"
             }
         }
     }
