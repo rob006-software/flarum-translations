@@ -1242,7 +1242,7 @@ return [
 		'tag' => 'https://linkrobins.com/KBExit/flarum-auto-verify/raw/v2.0.1/locale/en.yml',
 	],
 	'kbexit-badge-labels' => [
-		'tag' => 'https://linkrobins.com/KBExit/flarum-badge-labels/raw/v3.0.0/locale/en.yml',
+		'tag' => 'https://linkrobins.com/KBExit/flarum-badge-labels/raw/v3.0.1/locale/en.yml',
 	],
 	'kbexit-birdseye' => [
 		'tag' => 'https://linkrobins.com/KBExit/flarum-birdseye/raw/v3.0.0/locale/en.yml',
