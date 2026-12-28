@@ -1,13 +1,30 @@
 {
     "huseyinfiliz-custom-profile-page": {
         "admin": {
+            "tabs": {
+                "general": "",
+                "template": "",
+                "pages": ""
+            },
+            "sections": {
+                "appearance": "",
+                "appearance_description": "",
+                "formatting": "",
+                "formatting_description": "",
+                "template": "",
+                "template_description": ""
+            },
             "settings": {
                 "tab_title": "个人资料",
                 "tab_icon": "Tab 图标（FontAwesome 类）",
                 "tab_icon_help": "示例：fas fa-file-alt，fas fa-user，fas fa-star",
                 "url_slug": "URL Slug",
                 "url_slug_help": "自定义页面的URL路径（例如，'customPage'会变成/u/username/customPage）。只能使用字母、数字、破折号和下划线。",
+                "url_slug_invalid": "",
+                "url_slug_reserved": "",
+                "preview_label": "",
                 "content_format": "内容格式",
+                "content_format_invalid": "",
                 "format_markdown": "Markdown",
                 "format_html": "HTML",
                 "format_text": "纯文本",
@@ -17,6 +34,24 @@
                 "default_template_help": "当用户首次创建自定义页面时，这些内容会自动出现在编辑器中。留空则编辑器为空。",
                 "enable_media_embeds": "启用媒体嵌入",
                 "enable_media_embeds_help": "自动将YouTube链接转换为嵌入视频播放器。如果禁用，链接将显示为普通文本链接。"
+            },
+            "pages": {
+                "title": "",
+                "refresh": "",
+                "count": "",
+                "column_user": "",
+                "column_preview": "",
+                "column_updated": "",
+                "column_actions": "",
+                "empty": "",
+                "empty_content": "",
+                "unknown_user": "",
+                "view_button": "",
+                "delete_button": "",
+                "delete_confirm": "",
+                "deleted_message": "",
+                "load_more": "",
+                "load_error": ""
             },
             "permissions": {
                 "edit_own": "编辑自己的自定义个人资料页面",
@@ -41,7 +76,21 @@
                 "error": "没能保存更改，请再试一次。",
                 "markdown_help": "您可以使用Markdown格式：**加粗**、*斜体*、[链接]（URL）、“代码”等。",
                 "html_help": "您可以使用以下HTML标签：{tags}",
-                "text_help": "仅允许纯文本。禁止使用HTML或Markdown格式。"
+                "text_help": "仅允许纯文本。禁止使用HTML或Markdown格式。",
+                "toolbar": {
+                    "heading": "",
+                    "bold": "",
+                    "italic": "",
+                    "strikethrough": "",
+                    "quote": "",
+                    "spoiler": "",
+                    "code": "",
+                    "link": "",
+                    "image": "",
+                    "bulleted_list": "",
+                    "numbered_list": "",
+                    "mention": ""
+                }
             },
             "errors": {
                 "permission_denied": "您无权查看本页面",

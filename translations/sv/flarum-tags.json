@@ -11,11 +11,13 @@
             "edit_tag": {
                 "color_label": "=> core.ref.color",
                 "delete_tag_button": "Ta bort tagg",
+                "delete_tag_confirm_button": "",
                 "default_sort_label": "Standardsortering",
                 "default_sort_none": "Använd forumets standardinställning",
                 "default_sort_text": "Hur diskussionerna för denna tagg sorteras när någon visar forumet utan att själv ha valt sorteringsordning.",
                 "default_sort_unavailable": "{sort} (inte längre tillgänglig)",
                 "delete_tag_confirmation": "Är du säker på att du vill ta bort den här taggen? Diskussionerna som är kopplade till taggen kommer INTE att tas bort.",
+                "delete_tag_confirmation_title": "",
                 "description_label": "Beskrivning",
                 "hide_label": "Dölj från alla diskussioner",
                 "icon_label": "=> core.ref.icon",
@@ -72,7 +74,8 @@
         },
         "api": {
             "cannot_change_is_primary_message": "",
-            "parent_must_be_primary_message": ""
+            "parent_must_be_primary_message": "",
+            "parent_tag_required_message": ""
         },
         "forum": {
             "all_tags": {

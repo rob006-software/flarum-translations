@@ -16,7 +16,7 @@
                 "member_scope_help": "Choose 'Signed-in members' to hide private profiles from guests only, or 'Profile owner and authorized staff only' to hide them from guests and other members. Owners, administrators and users with bypass permission retain access.",
                 "admin_mode_help": "Your visibility selection applies to every member, regardless of their personal privacy choice. The privacy switch is hidden from member settings in this mode.",
                 "preferences_preserved": "Changing modes does not erase member privacy choices. Saved choices apply again when you return to 'Members decide'.",
-                "visibility_scope": "Visibility levels apply only to the profile pages selected in the other two tabs. Avatars and profile headers remain visible.",
+                "visibility_scope": "Visibility levels apply only to the profile pages selected in the Fully supported and Profile page only tabs. Avatars and profile headers remain visible.",
                 "visibility_everyone": "Guests and signed-in members can view the selected profile pages.",
                 "visibility_members": "Only signed-in members can view the selected profile pages. Guests see a message asking them to log in.",
                 "visibility_private": "Only the profile owner, administrators, and users with the bypass profile visibility permission can view the selected profile pages.",
@@ -36,7 +36,17 @@
                 "api_request": "Want API protection for another extension? Request support by leaving a comment in the <a>Private Profile discussion</a>. Please include the extension name and a link to its page.",
                 "option_everyone": "Everyone",
                 "option_members": "Members only",
-                "option_private": "Private"
+                "option_private": "Private",
+                "hide_user_card_label": "Hide UserCard details for private profiles",
+                "hide_user_card_help": "Hides stats, bio, badges, and activity details on hover cards, profile headers, and user directory cards for restricted profiles. Usernames, avatars, group badges, and profile covers remain visible. Full lockdown always hides UserCard details.",
+                "lockdown_mode_label": "Profile restriction style",
+                "lockdown_tabs": "Hide selected tabs only",
+                "lockdown_full": "Fully private profile (hide entire profile page)",
+                "lockdown_member": "Let members choose",
+                "lockdown_help_tabs": "Restricted profiles display the profile header and navigation bar while hiding the selected tabs.",
+                "lockdown_help_full": "Restricted profiles replace the entire profile page with a privacy notice and hide all supported API tabs and UserCard details.",
+                "lockdown_help_member": "Members who enable profile privacy can choose between hiding selected tabs or locking their entire profile page.",
+                "lockdown_admin_fallback_note": "Administrator mode enforces tabs-only or full lockdown. The saved 'Let members choose' preference will apply again when you return to 'Members decide'."
             },
             "permissions": {
                 "bypass_profile_visibility": "Bypass profile visibility restrictions"
@@ -62,7 +72,11 @@
                     "private_profile_help": "Choose who can view the profile tabs selected by the administrator. Your avatar and profile header remain visible. You and users with bypass permission retain access.",
                     "private_profile_help_members": "When enabled, only signed-in members can view the profile pages selected by the administrator. Guests will be asked to log in.",
                     "private_profile_help_private": "When enabled, only you, administrators and users with bypass permission can view the profile pages selected by the administrator.",
+                    "private_profile_help_full_members": "When enabled, your entire profile page is hidden from guests and replaced with a sign-in notice. When disabled, your profile is public.",
+                    "private_profile_help_full_private": "When enabled, your entire profile page is hidden from guests and other members. When disabled, your profile is public.",
                     "private_profile_help_public": "When disabled, these profile pages are public. Your avatar and profile header remain visible in either case.",
+                    "full_lockdown_description": "Hide my entire profile page",
+                    "full_lockdown_help": "Replaces your entire profile page with a privacy notice and hides all supported profile tabs and UserCard details.",
                     "option_default": "Forum default ({level})",
                     "option_everyone": "Everyone",
                     "option_members": "Members only",
@@ -70,7 +84,12 @@
                 }
             },
             "profile_is_private": "This profile is private.",
-            "profile_members_only": "This profile is visible to members only. Please log in to view."
+            "profile_members_only": "This profile is visible to members only. Please log in to view.",
+            "locked_title": "This profile is private",
+            "locked_description": "This member limits who may view their full profile.",
+            "locked_members_only": "This member limits who may view their full profile. Please log in to view.",
+            "card_is_private": "Private profile",
+            "card_members_only": "Members-only profile"
         }
     }
 }

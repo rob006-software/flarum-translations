@@ -99,6 +99,14 @@
                     "delete_description": "",
                     "export_description": ""
                 },
+                "erasurerequests": {
+                    "delete_description": "",
+                    "export_description": ""
+                },
+                "exports": {
+                    "delete_description": "",
+                    "export_description": ""
+                },
                 "forum": {
                     "export_description": "Ekspordi foorumi pealkiri, URL, kasutajanimi, e-post ja praegune kuupäev."
                 },
@@ -147,6 +155,10 @@
             "export_available": {
                 "subject": "Andmete eksport on saadaval",
                 "body": ""
+            },
+            "exported_by_other": {
+                "subject": "",
+                "body": ""
             }
         },
         "forum": {
@@ -178,6 +190,7 @@
             },
             "process_erasure": {
                 "confirm": "Oled sa kindel, et soovid kustutada kasutaja {name} konto režiimis {mode}?",
+                "confirm_title": "",
                 "title": "Protsessi kustutamise nõue",
                 "text": "{name} on küsinud konto kustutamist.",
                 "comments_label": "Kommentaarid (valikuline)",

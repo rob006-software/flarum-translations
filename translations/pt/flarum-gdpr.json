@@ -99,6 +99,14 @@
                     "delete_description": "",
                     "export_description": ""
                 },
+                "erasurerequests": {
+                    "delete_description": "",
+                    "export_description": ""
+                },
+                "exports": {
+                    "delete_description": "",
+                    "export_description": ""
+                },
                 "forum": {
                     "export_description": "Exporta o título do fórum, Endereço URL, nome de utilizador, e-mail e a data atual."
                 },
@@ -147,6 +155,10 @@
             "export_available": {
                 "subject": "Exportação de dados disponível",
                 "body": "Pediu uma exportação dos dados da conta para {username}. Esta exportação foi gerada com sucesso e está disponível:\n\n{url}\n\nEsta exportação permanecerá disponível até {destroys_at}.\n"
+            },
+            "exported_by_other": {
+                "subject": "",
+                "body": ""
             }
         },
         "forum": {
@@ -178,6 +190,7 @@
             },
             "process_erasure": {
                 "confirm": "Tem a certeza de que pretende eliminar a conta de {name} no modo {mode}?",
+                "confirm_title": "",
                 "title": "Processar pedido de eliminação",
                 "text": "{name} pediu a eliminação da conta.",
                 "comments_label": "Comentários (opcional)",

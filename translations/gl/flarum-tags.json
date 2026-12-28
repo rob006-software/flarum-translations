@@ -11,11 +11,13 @@
             "edit_tag": {
                 "color_label": "Cor",
                 "delete_tag_button": "Eliminar etiqueta",
+                "delete_tag_confirm_button": "",
                 "default_sort_label": "",
                 "default_sort_none": "",
                 "default_sort_text": "",
                 "default_sort_unavailable": "",
                 "delete_tag_confirmation": "Estas seguro que queres eliminar esta etiqueta? As conversas etiquetadas con ela NON se eliminarán.",
+                "delete_tag_confirmation_title": "",
                 "description_label": "Descrición",
                 "hide_label": "Ocultar en Todas as conversas",
                 "icon_label": "",
@@ -72,7 +74,8 @@
         },
         "api": {
             "cannot_change_is_primary_message": "",
-            "parent_must_be_primary_message": ""
+            "parent_must_be_primary_message": "",
+            "parent_tag_required_message": ""
         },
         "forum": {
             "all_tags": {

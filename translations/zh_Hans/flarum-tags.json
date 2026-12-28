@@ -11,11 +11,13 @@
             "edit_tag": {
                 "color_label": "=> core.ref.color",
                 "delete_tag_button": "删除标签",
+                "delete_tag_confirm_button": "",
                 "default_sort_label": "默认排序",
                 "default_sort_none": "默认",
                 "default_sort_text": "用户未自行选择排序方式时，此标签下的讨论将按此方式排列。",
                 "default_sort_unavailable": "{sort}（已不可用）",
                 "delete_tag_confirmation": "确定要删除此标签吗？标签下的讨论不会被删除。",
+                "delete_tag_confirmation_title": "",
                 "description_label": "描述",
                 "hide_label": "从「全部讨论」中隐藏",
                 "icon_label": "=> core.ref.icon",
@@ -72,7 +74,8 @@
         },
         "api": {
             "cannot_change_is_primary_message": "",
-            "parent_must_be_primary_message": ""
+            "parent_must_be_primary_message": "",
+            "parent_tag_required_message": ""
         },
         "forum": {
             "all_tags": {

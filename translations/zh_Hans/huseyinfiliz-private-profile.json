@@ -36,7 +36,17 @@
                 "api_request": "",
                 "option_everyone": "",
                 "option_members": "",
-                "option_private": ""
+                "option_private": "",
+                "hide_user_card_label": "",
+                "hide_user_card_help": "",
+                "lockdown_mode_label": "",
+                "lockdown_tabs": "",
+                "lockdown_full": "",
+                "lockdown_member": "",
+                "lockdown_help_tabs": "",
+                "lockdown_help_full": "",
+                "lockdown_help_member": "",
+                "lockdown_admin_fallback_note": ""
             },
             "permissions": {
                 "bypass_profile_visibility": ""
@@ -62,7 +72,11 @@
                     "private_profile_help": "",
                     "private_profile_help_members": "",
                     "private_profile_help_private": "",
+                    "private_profile_help_full_members": "",
+                    "private_profile_help_full_private": "",
                     "private_profile_help_public": "",
+                    "full_lockdown_description": "",
+                    "full_lockdown_help": "",
                     "option_default": "",
                     "option_everyone": "",
                     "option_members": "",
@@ -70,7 +84,12 @@
                 }
             },
             "profile_is_private": "这个个人资料是私密状态。",
-            "profile_members_only": ""
+            "profile_members_only": "",
+            "locked_title": "",
+            "locked_description": "",
+            "locked_members_only": "",
+            "card_is_private": "",
+            "card_members_only": ""
         }
     }
 }

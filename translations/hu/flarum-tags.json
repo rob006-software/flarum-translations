@@ -11,11 +11,13 @@
             "edit_tag": {
                 "color_label": "=> core.ref.color",
                 "delete_tag_button": "Címke törlése",
+                "delete_tag_confirm_button": "",
                 "default_sort_label": "Alapértelmezett rendezés",
                 "default_sort_none": "Fórum alapértelmezésének használata",
                 "default_sort_text": "Hogyan legyenek a címke témái rendezve, ha valaki anélkül érkezik, hogy saját rendezése lenne megadva.",
                 "default_sort_unavailable": "{sort} (már nem érhető el)",
                 "delete_tag_confirmation": "Valóban törli ezt a címkét? A témák, amelyek használták ezt a címkét, NEM fognak törlődni.",
+                "delete_tag_confirmation_title": "",
                 "description_label": "Leírás",
                 "hide_label": "Elrejtés az „Összes téma” lapon",
                 "icon_label": "=> core.ref.icon",
@@ -72,7 +74,8 @@
         },
         "api": {
             "cannot_change_is_primary_message": "",
-            "parent_must_be_primary_message": ""
+            "parent_must_be_primary_message": "",
+            "parent_tag_required_message": ""
         },
         "forum": {
             "all_tags": {

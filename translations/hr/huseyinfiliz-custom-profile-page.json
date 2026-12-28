@@ -1,13 +1,30 @@
 {
     "huseyinfiliz-custom-profile-page": {
         "admin": {
+            "tabs": {
+                "general": "",
+                "template": "",
+                "pages": ""
+            },
+            "sections": {
+                "appearance": "",
+                "appearance_description": "",
+                "formatting": "",
+                "formatting_description": "",
+                "template": "",
+                "template_description": ""
+            },
             "settings": {
                 "tab_title": "Naslov kartice profila",
                 "tab_icon": "Ikona kartice (FontAwesome klasa)",
                 "tab_icon_help": "Primjer: fas fa-file-alt, fas fa-user, fas fa-star",
                 "url_slug": "URL-adresa (skraćeno ime)",
                 "url_slug_help": "URL putanja za prilagođenu stranicu (npr. 'customPage' stvara /u/korisničkoime/customPage). Koristite samo slova, brojeve, crtice i podvlake.",
+                "url_slug_invalid": "",
+                "url_slug_reserved": "",
+                "preview_label": "",
                 "content_format": "Format sadržaja",
+                "content_format_invalid": "",
                 "format_markdown": "Markdown",
                 "format_html": "HTML",
                 "format_text": "Običan tekst",
@@ -17,6 +34,24 @@
                 "default_template_help": "Ovaj sadržaj automatski će se pojaviti u uređivaču kada korisnici prvi put kreiraju svoju prilagođenu stranicu. Ostavi prazno za prazan uređivač.",
                 "enable_media_embeds": "Omogući ugradnju medija",
                 "enable_media_embeds_help": "Automatski pretvori YouTube poveznice u ugrađene video playere. Ako je isključeno, poveznice će se prikazivati kao obične tekstualne poveznice."
+            },
+            "pages": {
+                "title": "",
+                "refresh": "",
+                "count": "",
+                "column_user": "",
+                "column_preview": "",
+                "column_updated": "",
+                "column_actions": "",
+                "empty": "",
+                "empty_content": "",
+                "unknown_user": "",
+                "view_button": "",
+                "delete_button": "",
+                "delete_confirm": "",
+                "deleted_message": "",
+                "load_more": "",
+                "load_error": ""
             },
             "permissions": {
                 "edit_own": "Uredi vlastitu prilagođenu stranicu profila",
@@ -41,7 +76,21 @@
                 "error": "Spremanje promjena nije uspjelo. Pokušajte ponovno.",
                 "markdown_help": "Možete koristiti Markdown formatiranje: podebljano, kurziv, poveznica, kod itd.",
                 "html_help": "Možete koristiti sljedeće HTML oznake: {tags}",
-                "text_help": "Samo običan tekst. HTML ili Markdown formatiranje nije dopušteno."
+                "text_help": "Samo običan tekst. HTML ili Markdown formatiranje nije dopušteno.",
+                "toolbar": {
+                    "heading": "",
+                    "bold": "",
+                    "italic": "",
+                    "strikethrough": "",
+                    "quote": "",
+                    "spoiler": "",
+                    "code": "",
+                    "link": "",
+                    "image": "",
+                    "bulleted_list": "",
+                    "numbered_list": "",
+                    "mention": ""
+                }
             },
             "errors": {
                 "permission_denied": "Nemate dopuštenje za pregled ove stranice",

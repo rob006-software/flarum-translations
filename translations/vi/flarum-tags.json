@@ -11,11 +11,13 @@
             "edit_tag": {
                 "color_label": "=> core.ref.color",
                 "delete_tag_button": "Xóa thẻ",
+                "delete_tag_confirm_button": "",
                 "default_sort_label": "Sắp xếp mặc định",
                 "default_sort_none": "Dùng mặc định của diễn đàn",
                 "default_sort_text": "Cách sắp xếp các cuộc thảo luận của thẻ này khi người dùng truy cập mà không tự chọn kiểu sắp xếp.",
                 "default_sort_unavailable": "{sort} (không còn khả dụng)",
                 "delete_tag_confirmation": "Bạn có chắc chắn muốn xóa thẻ này không? Các cuộc thảo luận thuộc thẻ này sẽ KHÔNG bị xóa.",
+                "delete_tag_confirmation_title": "",
                 "description_label": "Mô tả",
                 "hide_label": "Ẩn khỏi Tất cả các cuộc thảo luận",
                 "icon_label": "=> core.ref.icon",
@@ -72,7 +74,8 @@
         },
         "api": {
             "cannot_change_is_primary_message": "",
-            "parent_must_be_primary_message": ""
+            "parent_must_be_primary_message": "",
+            "parent_tag_required_message": ""
         },
         "forum": {
             "all_tags": {

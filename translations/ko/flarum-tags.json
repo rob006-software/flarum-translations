@@ -11,11 +11,13 @@
             "edit_tag": {
                 "color_label": "=> core.ref.color",
                 "delete_tag_button": "태그 삭제",
+                "delete_tag_confirm_button": "",
                 "default_sort_label": "",
                 "default_sort_none": "",
                 "default_sort_text": "",
                 "default_sort_unavailable": "",
                 "delete_tag_confirmation": "이 태그를 삭제하시겠습니까? 이 경우 태그의 게시물은 삭제되지 않습니다.",
+                "delete_tag_confirmation_title": "",
                 "description_label": "설명",
                 "hide_label": "모든 게시물에서 숨기기",
                 "icon_label": "=> core.ref.icon",
@@ -72,7 +74,8 @@
         },
         "api": {
             "cannot_change_is_primary_message": "",
-            "parent_must_be_primary_message": ""
+            "parent_must_be_primary_message": "",
+            "parent_tag_required_message": ""
         },
         "forum": {
             "all_tags": {

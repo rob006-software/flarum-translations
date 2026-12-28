@@ -99,6 +99,14 @@
                     "delete_description": "",
                     "export_description": ""
                 },
+                "erasurerequests": {
+                    "delete_description": "",
+                    "export_description": ""
+                },
+                "exports": {
+                    "delete_description": "",
+                    "export_description": ""
+                },
                 "forum": {
                     "export_description": "Exportuje název fóra, URL, uživatelské jméno, e‑mail a aktuální datum."
                 },
@@ -147,6 +155,10 @@
             "export_available": {
                 "subject": "Export dat je k dispozici",
                 "body": ""
+            },
+            "exported_by_other": {
+                "subject": "",
+                "body": ""
             }
         },
         "forum": {
@@ -178,6 +190,7 @@
             },
             "process_erasure": {
                 "confirm": "Opravdu chcete vymazat účet uživatele {name} v režimu {mode}?",
+                "confirm_title": "",
                 "title": "Zpracovat žádost o výmaz",
                 "text": "{name} požádal o výmaz účtu.",
                 "comments_label": "Komentáře (volitelné)",

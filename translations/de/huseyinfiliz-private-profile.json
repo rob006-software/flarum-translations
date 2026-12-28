@@ -36,7 +36,17 @@
                 "api_request": "Möchten Sie API-Schutz für eine andere Erweiterung? Fordern Sie Unterstützung an, indem Sie einen Kommentar in der Diskussion „<a>Privates Profil</a>“ hinterlassen. Bitte geben Sie dabei den Namen der Erweiterung und einen Link zu deren Seite an.",
                 "option_everyone": "Alle",
                 "option_members": "Nur für Mitglieder",
-                "option_private": "Privat"
+                "option_private": "Privat",
+                "hide_user_card_label": "",
+                "hide_user_card_help": "",
+                "lockdown_mode_label": "",
+                "lockdown_tabs": "",
+                "lockdown_full": "",
+                "lockdown_member": "",
+                "lockdown_help_tabs": "",
+                "lockdown_help_full": "",
+                "lockdown_help_member": "",
+                "lockdown_admin_fallback_note": ""
             },
             "permissions": {
                 "bypass_profile_visibility": "Einschränkungen der Sichtbarkeit von Profilen umgehen"
@@ -62,7 +72,11 @@
                     "private_profile_help": "Wählen Sie aus, wer die vom Administrator ausgewählten Profilregisterkarten einsehen darf. Ihr Avatar und Ihre Profilüberschrift bleiben sichtbar. Sie und Benutzer mit einer Umgehungsberechtigung behalten weiterhin Zugriff.",
                     "private_profile_help_members": "Wenn diese Option aktiviert ist, können nur angemeldete Mitglieder die vom Administrator ausgewählten Profilseiten einsehen. Gäste werden aufgefordert, sich anzumelden.",
                     "private_profile_help_private": "Wenn diese Option aktiviert ist, können nur Sie, Administratoren und Benutzer mit einer Umgehungsberechtigung die vom Administrator ausgewählten Profilseiten einsehen.",
+                    "private_profile_help_full_members": "",
+                    "private_profile_help_full_private": "",
                     "private_profile_help_public": "Wenn diese Option deaktiviert ist, sind diese Profilseiten öffentlich einsehbar. Dein Avatar und deine Profilüberschrift bleiben in jedem Fall sichtbar.",
+                    "full_lockdown_description": "",
+                    "full_lockdown_help": "",
                     "option_default": "Forum-Standard ({level})",
                     "option_everyone": "Alle",
                     "option_members": "Nur Mitglieder",
@@ -70,7 +84,12 @@
                 }
             },
             "profile_is_private": "Dieses Profil ist privat.",
-            "profile_members_only": "Dieses Profil ist nur für Mitglieder sichtbar. Bitte melden Sie sich an, um es anzusehen."
+            "profile_members_only": "Dieses Profil ist nur für Mitglieder sichtbar. Bitte melden Sie sich an, um es anzusehen.",
+            "locked_title": "",
+            "locked_description": "",
+            "locked_members_only": "",
+            "card_is_private": "",
+            "card_members_only": ""
         }
     }
 }

@@ -99,6 +99,14 @@
                     "delete_description": "Deletes the user's email bounce history.",
                     "export_description": "Exports the user's email bounce and spam-complaint history."
                 },
+                "erasurerequests": {
+                    "delete_description": "Keeps the user's erasure request as a record, with any comment from the moderator. The IP address it was confirmed from is cleared 90 days after confirmation, and the reason 90 days after the erasure.",
+                    "export_description": "Exports the user's erasure request, if they have made one and whoever requests the export may see it. Data restricted to status, reason, dates and the IP address it was confirmed from."
+                },
+                "exports": {
+                    "delete_description": "Removes the IP address and browser from the exports the user has downloaded.",
+                    "export_description": "Exports a record of the exports the user has requested. Data restricted to dates, and the IP address and browser they were downloaded with."
+                },
                 "forum": {
                     "export_description": "Exports the forum title, url, username, email and the current date."
                 },
@@ -147,6 +155,10 @@
             "export_available": {
                 "subject": "Data export available",
                 "body": "You requested an export of the account data for {username}. This export has successfully been generated and is now available:\n\n{url}\n\nThis export will remain available until {destroys_at}.\n"
+            },
+            "exported_by_other": {
+                "subject": "Your data has been exported",
+                "body": "A moderator or administrator of {forum} has exported a copy of the data held in your account, {username}.\n\nIf you asked them to do this, you don't need to do anything. If you weren't expecting it, please contact the forum's administrators.\n"
             }
         },
         "forum": {
@@ -177,7 +189,8 @@
                 "request_erasure_help": "Requesting erasure will permanently delete your account and all associated data. This action is irreversible. Before proceeding, ensure you have saved any content you wish to keep."
             },
             "process_erasure": {
-                "confirm": "Are you sure you want to erase {name}'s account under {mode} mode?",
+                "confirm": "The account will be erased under {mode} mode. This action cannot be undone.",
+                "confirm_title": "Erase {name}'s account?",
                 "title": "Process erasure request",
                 "text": "{name} has requested account erasure.",
                 "comments_label": "Comments (optional)",

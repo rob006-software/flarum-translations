@@ -1,13 +1,30 @@
 {
     "huseyinfiliz-custom-profile-page": {
         "admin": {
+            "tabs": {
+                "general": "",
+                "template": "",
+                "pages": ""
+            },
+            "sections": {
+                "appearance": "",
+                "appearance_description": "",
+                "formatting": "",
+                "formatting_description": "",
+                "template": "",
+                "template_description": ""
+            },
             "settings": {
                 "tab_title": "Titel der Registerkarte „Profil“",
                 "tab_icon": "Reitersymbol (FontAwesome-Klasse)",
                 "tab_icon_help": "Beispiele: fas fa-file-alt, fas fa-user, fas fa-star",
                 "url_slug": "URL-Slug",
                 "url_slug_help": "Der URL-Pfad für die benutzerdefinierte Seite (z. B. ergibt „customPage“ den Pfad /u/username/customPage). Verwende nur Buchstaben, Zahlen, Bindestriche und Unterstriche.",
+                "url_slug_invalid": "",
+                "url_slug_reserved": "",
+                "preview_label": "",
                 "content_format": "Inhaltsformat",
+                "content_format_invalid": "",
                 "format_markdown": "Markdown",
                 "format_html": "HTML",
                 "format_text": "Klartext",
@@ -17,6 +34,24 @@
                 "default_template_help": "Dieser Inhalt wird automatisch im Editor angezeigt, wenn Benutzer zum ersten Mal ihre eigene Seite erstellen. Lasse das Feld leer, um einen leeren Editor zu erhalten.",
                 "enable_media_embeds": "Einbetten von Medien aktivieren",
                 "enable_media_embeds_help": "YouTube-Links werden automatisch in eingebettete Videoplayer umgewandelt. Ist diese Option deaktiviert, werden die Links als normale Textlinks angezeigt."
+            },
+            "pages": {
+                "title": "",
+                "refresh": "",
+                "count": "",
+                "column_user": "",
+                "column_preview": "",
+                "column_updated": "",
+                "column_actions": "",
+                "empty": "",
+                "empty_content": "",
+                "unknown_user": "",
+                "view_button": "",
+                "delete_button": "",
+                "delete_confirm": "",
+                "deleted_message": "",
+                "load_more": "",
+                "load_error": ""
             },
             "permissions": {
                 "edit_own": "Eigene Profilseite bearbeiten",
@@ -41,7 +76,21 @@
                 "error": "Änderungen konnten nicht gespeichert werden. Bitte versuche es erneut.",
                 "markdown_help": "Du kannst Markdown-Formatierungen verwenden: **Fettdruck**, *Kursivschrift*, [Link](URL), `Code` usw.",
                 "html_help": "Du kannst die folgenden HTML-Tags verwenden: {tags}",
-                "text_help": "Nur reiner Text. HTML- oder Markdown-Formatierungen sind nicht zulässig."
+                "text_help": "Nur reiner Text. HTML- oder Markdown-Formatierungen sind nicht zulässig.",
+                "toolbar": {
+                    "heading": "",
+                    "bold": "",
+                    "italic": "",
+                    "strikethrough": "",
+                    "quote": "",
+                    "spoiler": "",
+                    "code": "",
+                    "link": "",
+                    "image": "",
+                    "bulleted_list": "",
+                    "numbered_list": "",
+                    "mention": ""
+                }
             },
             "errors": {
                 "permission_denied": "Du hast keine Berechtigung, diese Seite anzuzeigen",

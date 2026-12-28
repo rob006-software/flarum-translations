@@ -75,9 +75,12 @@
                     "recipients": "Учасники",
                     "remove_button": "",
                     "remove_confirmation": "",
+                    "remove_confirmation_title": "",
                     "title": "Відомості про розмову"
                 },
+                "leave_confirm_button": "",
                 "leave_confirmation": "Вийти з цієї розмови? Ви більше не бачитимете її й не отримуватимете сповіщень про нові повідомлення. Решта учасників і далі бачитимуть ваші повідомлення.",
+                "leave_confirmation_title": "",
                 "members_button": "{count, plural, one {# учасник} few {# учасники} many {# учасників} other {# учасника}}",
                 "back_label": "Назад"
             },
@@ -106,8 +109,10 @@
             "message_controls": {
                 "delete_button": "Видалити",
                 "delete_confirmation": "Ви впевнені, що хочете видалити це повідомлення? Цю дію неможливо скасувати.",
+                "delete_confirmation_title": "",
                 "delete_forever_button": "=> core.ref.delete_forever",
                 "delete_forever_confirmation": "Остаточно видалити це повідомлення? Цю дію неможливо скасувати.",
+                "delete_forever_confirmation_title": "",
                 "edit_button": "=> core.ref.edit",
                 "report_button": "",
                 "restore_button": "=> core.ref.restore"

@@ -99,6 +99,14 @@
                     "delete_description": "",
                     "export_description": ""
                 },
+                "erasurerequests": {
+                    "delete_description": "",
+                    "export_description": ""
+                },
+                "exports": {
+                    "delete_description": "",
+                    "export_description": ""
+                },
                 "forum": {
                     "export_description": "Xuất tiêu đề diễn đàn, url, tên người dùng, email và ngày hiện tại."
                 },
@@ -147,6 +155,10 @@
             "export_available": {
                 "subject": "Bản xuất dữ liệu đã sẵn sàng",
                 "body": "Bạn đã yêu cầu xuất dữ liệu tài khoản của {username}. Bản xuất này đã được tạo thành công và hiện đã sẵn sàng:\n\n{url}\n\nBản xuất này sẽ còn khả dụng đến {destroys_at}.\n"
+            },
+            "exported_by_other": {
+                "subject": "",
+                "body": ""
             }
         },
         "forum": {
@@ -178,6 +190,7 @@
             },
             "process_erasure": {
                 "confirm": "Bạn có chắc chắn muốn xóa tài khoản của {name} trong chế độ {mode}?",
+                "confirm_title": "",
                 "title": "Xử lý yêu cầu xóa",
                 "text": "{name} đã yêu cầu xóa tài khoản.",
                 "comments_label": "Ghi chú (tùy chọn)",

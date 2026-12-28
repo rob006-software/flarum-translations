@@ -3,9 +3,9 @@
         "admin": {
             "actions": {
                 "add": "Lisa",
-                "cancel": "Loobu",
                 "remove": "Eemalda",
-                "save": "Salvesta"
+                "save": "Salvesta",
+                "cancel": "Loobu"
             },
             "page": {
                 "load_failed": "",
@@ -17,14 +17,12 @@
                     "title": "Lisaprogrammid",
                     "search": "Otsi teenusest Packagist Flarumi lisaprogrammi",
                     "search_button": "Otsi",
-                    "searching": "Otsimine…",
                     "hint": "",
                     "against": "",
                     "no_match": "",
                     "empty_results": "",
                     "server_error": "Teenus pole praegu saadaval. Palun proovi hiljem uuesti.",
                     "show_more": "Näita lisa",
-                    "loading_more": "Laadimine…",
                     "open_packagist": "{name} saidil Packagist",
                     "tabs": {
                         "label": "Näita",
@@ -59,6 +57,8 @@
                         "prerelease": "",
                         "checking": "Kontrollimine…"
                     },
+                    "searching": "Otsimine…",
+                    "loading_more": "Laadimine…",
                     "sort": {
                         "top": "Enim allalaadimisi"
                     }
@@ -117,9 +117,11 @@
                 "already_installed": "See lisaprogramm on juba paigaldatud",
                 "update": "Uuenda",
                 "update_one": "Uuenda {name}",
+                "repin_confirm_title": "",
                 "repin_confirm": "",
                 "remove": "Eemalda",
                 "remove_files": "Eemalda failid",
+                "remove_confirm_title": "",
                 "remove_confirm": "",
                 "enabled": "sisse lülitatud",
                 "disabled": "välja lülitatud",
@@ -148,14 +150,7 @@
                 "check_now": "Kontrolli kohe",
                 "check_for_updates": "Kontrolli uuendusi",
                 "check_overdue": "",
-                "checking": "Kontrollimine…",
                 "update_all": "Uuenda kõik {count}",
-                "starting": "Alustamine…",
-                "ago": {
-                    "minutes": "{count, plural, one {# minuti} other {# minuti}} eest",
-                    "hours": "{count, plural, one {# tund} other {# tundi}} tagasi",
-                    "days": "{count, plural, one {# päev} other {# päeva}} tagasi"
-                },
                 "banner": {
                     "title": "",
                     "details": "See ei tähenda alati, et saad selle kohe paigaldada — mis veel muutuma peab ja kas miski seda takistab, selgitatakse välja alles paigaldamise käivitamisel.{checked, select, yes { Viimati kontrollitud {when}.} other {}}{uncheckable, plural, =0 {} one { # paketti ei olnud võimalik üldse kontrollida.} other { # paketti ei olnud võimalik üldse kontrollida.}}",
@@ -165,10 +160,10 @@
                 },
                 "flarum": "Flarumi tuum",
                 "core": {
-                    "loading": "Flarumi kontrollimine…",
                     "running": "See foorum kasutab Flarumi versiooni {version}.",
                     "current": "PÄrast viimast kontrollimist pole uuemat Flarumi versiooni avaldatud.",
                     "update_to": "Uuenda Flarum versioonile {version}",
+                    "confirm_title": "",
                     "confirm": "Kas uuendada Flarum versioonilt {from} versioonile {to}?{count, plural, =0 {} one { Sellega koos uuendatakse ka # allpool loetletud laiendus, kuna selle praegune versioon ei toeta uut Flarumit.} other { Sellega koos uuendatakse ka # allpool loetletud laiendust, kuna nende praegused versioonid ei toeta uut Flarumit.}} Kui sait pärast seda ei tööta, taastatakse eelmine seis.",
                     "preflight": "",
                     "failed": "",
@@ -185,8 +180,17 @@
                         "title": "",
                         "help": "",
                         "button": "",
+                        "confirm_title": "",
                         "confirm": ""
-                    }
+                    },
+                    "loading": "Flarumi kontrollimine…"
+                },
+                "checking": "Kontrollimine…",
+                "starting": "Alustamine…",
+                "ago": {
+                    "minutes": "{count, plural, one {# minuti} other {# minuti}} eest",
+                    "hours": "{count, plural, one {# tund} other {# tundi}} tagasi",
+                    "days": "{count, plural, one {# päev} other {# päeva}} tagasi"
                 },
                 "global_update_successful": "Kõik paketid on uuendatud.",
                 "last_update_checked_at": "Viimane uuenduste kontroll: ",
@@ -220,6 +224,8 @@
                     "more": "{shown} ja veel {count}"
                 },
                 "details": "Uuendamise üksikasjad",
+                "new_lines": "",
+                "log_label": "",
                 "start_failed": "",
                 "phases_label": "Edenemine",
                 "phases": {
@@ -240,13 +246,15 @@
                     "assets": "",
                     "caches": "Vahemälude tühjendamine",
                     "code_cache": "PHP koodi vahemälu tühjendamine",
+                    "other_extensions": "",
                     "check_the_site_again": "Saidi uuesti kontrollimine",
                     "tidy_the_trash": ""
                 },
                 "failed_at": "",
                 "failed_at_step": "",
                 "roll_back": "Tühista see uuendus",
-                "rolling_back": "Tühistamine…",
+                "roll_back_confirm_title": "",
+                "roll_back_confirm_button": "",
                 "roll_back_confirm": "",
                 "roll_back_confirm_db": "",
                 "rollback_failed": "",
@@ -262,9 +270,11 @@
                 "keep_trying": "",
                 "swapping_now": "",
                 "stop": "",
+                "stop_confirm_title": "",
+                "stop_confirm_button": "",
                 "stop_confirm": "",
-                "stopping": "",
-                "stop_failed": ""
+                "stop_failed": "",
+                "rolling_back": "Tühistamine…"
             },
             "composer": {
                 "title": "Composer",
@@ -280,6 +290,7 @@
                     "no_match": "Ükski hoidla ei vasta päringule \"{query}\".",
                     "open": "Ava uuel vahekaardil",
                     "remove_named": "Kas eemaldada {name}?",
+                    "remove_confirm": "",
                     "duplicate": "See hoidla on juba loetletud.",
                     "will_add": "Lisab {name} hoidlast {where}.",
                     "types": {
@@ -345,7 +356,8 @@
                 "add_label": "Uus autentimisviis",
                 "edit_label": "Muuda autentimisviisi",
                 "remove_host_label": "Eemalda {name}",
-                "remove_q": "Eemaldada?",
+                "remove_confirm_title": "",
+                "remove_confirm": "",
                 "submit_button": "Salvesta kasutajaandmed",
                 "token_stored": "",
                 "username_stored": "kasutajanimi {username}",
@@ -384,6 +396,7 @@
                 "create_gitlab_token": "",
                 "github_token_note": "",
                 "write_only": "",
+                "remove_q": "Eemaldada?",
                 "delete_confirmation": "Oled sa kindel, et soovid seda autentimisviisi kustutada?",
                 "delete_label": "Kustuta autentimisviis",
                 "remove_button_label": "Eemalda autentimisviis"
@@ -404,12 +417,13 @@
                 "keep_runs": "",
                 "runs": "uuendused",
                 "prune": "",
-                "pruning": "Puhastamine…",
                 "saved": "Salvestatud.",
                 "rule": "",
+                "confirm_title": "",
                 "confirm": "",
                 "done": "",
-                "failed": ""
+                "failed": "",
+                "pruning": "Puhastamine…"
             },
             "host": {
                 "title": "See host",
@@ -520,6 +534,13 @@
                 "abandoned_replaced": "",
                 "advice_memory": "",
                 "advice_time": "",
+                "after_update_cut_off": "",
+                "after_update_failed": "",
+                "after_update_none": "",
+                "after_update_ran": "",
+                "after_update_unknown": "",
+                "after_update_unreadable": "",
+                "after_update_unwritable": "",
                 "and_more": "ja veel {count}",
                 "assets_published": "",
                 "autoloader_copy_failed": "",
@@ -551,6 +572,13 @@
                 "missing": "",
                 "needs_git": "Composer pidi käivitama programmi git (Giti või kataloogitee hoidla jaoks), kuid see majutusteenus ei luba PHP-l teisi programme käivitada. GitHubi või GitLabi hoidla puhul lisa juurdepääsuluba jaotises Laienduste haldur → Allikad, et Composer kasutaks giti asemel nende API-t; muul juhul paigalda pakett Composeri hoidlast (Packagist, Private Packagist või Satis).",
                 "no_archive": "",
+                "no_download": "",
+                "no_download_path": "",
+                "no_download_metapackage": "",
+                "no_download_one_by_one": "",
+                "no_download_way_out": "",
+                "no_download_raise_by_hand": "",
+                "no_download_way_out_then_flarum": "",
                 "nothing_changed_install": "",
                 "nothing_changed_remove": "",
                 "nothing_moved_pinned": "",
@@ -657,6 +685,7 @@
                 "no_response": "vastust pole"
             },
             "capability": {
+                "check_broken": "",
                 "disk_free": "Ketas: {gb} GB vaba",
                 "disk_unknown": "Ketas: tundmatu",
                 "disk_why": "",
@@ -673,6 +702,7 @@
                 "opcache_restart": "",
                 "summary_full": "",
                 "summary_none": "",
+                "summary_refused": "",
                 "summary_targeted": "",
                 "time_limit": "Käivitamiste limiit: {seconds} sekundit",
                 "time_limit_why": "",
@@ -755,11 +785,15 @@
                 "busy": "",
                 "copies_gone": "",
                 "core_changed": "",
+                "lock_changed": "",
+                "manifests_changed": "",
                 "move_aside_failed": "",
                 "nothing": "",
                 "newer_run": "",
                 "not_writable": "",
+                "nothing_moved": "",
                 "nothing_changed": "",
+                "put_back_when_stopped": "",
                 "put_back_failed": "",
                 "remove_failed": "",
                 "restore_failed": "",
@@ -823,6 +857,27 @@
                 "no_storage": "",
                 "token_refused": "",
                 "unreachable": ""
+            }
+        }
+    },
+    "flarum-audit": {
+        "lib": {
+            "browser": {
+                "extension_manager": {
+                    "run_started": "",
+                    "run_finished": "",
+                    "run_failed": "",
+                    "run_stopped": "",
+                    "run_rolled_back": "",
+                    "repository_added": "",
+                    "repository_removed": "",
+                    "stability_changed": "",
+                    "credential_saved": "",
+                    "credential_removed": "",
+                    "php_path_changed": "",
+                    "retention_changed": "",
+                    "copies_pruned": ""
+                }
             }
         }
     }

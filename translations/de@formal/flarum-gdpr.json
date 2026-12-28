@@ -100,6 +100,14 @@
                     "delete_description": "Löscht den Bounce-Verlauf der E-Mail des Benutzers.",
                     "export_description": "Exportiert den Verlauf der E-Mail-Bounce-Meldungen und Spam-Beschwerden des Benutzers."
                 },
+                "erasurerequests": {
+                    "delete_description": "",
+                    "export_description": ""
+                },
+                "exports": {
+                    "delete_description": "",
+                    "export_description": ""
+                },
                 "forum": {
                     "export_description": "Exportiert den Titel des Forums, die URL, den Benutzernamen, die E-Mail und das aktuelle Datum."
                 },
@@ -148,6 +156,10 @@
             "export_available": {
                 "subject": "Datenexport verfügbar",
                 "body": "Sie haben einen Export der Kontodaten für {username} angefordert. Dieser Export wurde erfolgreich erstellt und steht nun zur Verfügung:\n\n{url}\n\nDieser Export bleibt bis zum {destroys_at} verfügbar.\n"
+            },
+            "exported_by_other": {
+                "subject": "",
+                "body": ""
             }
         },
         "forum": {
@@ -179,6 +191,7 @@
             },
             "process_erasure": {
                 "confirm": "Bist du sicher, dass du das Konto von {name} unter dem {mode}-Modus löschen möchtest?",
+                "confirm_title": "",
                 "title": "Löschantrag bearbeiten",
                 "text": "{name} hat die Löschung seines Kontos beantragt.",
                 "comments_label": "Kommentare (optional)",

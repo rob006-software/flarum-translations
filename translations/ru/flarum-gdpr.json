@@ -100,6 +100,14 @@
                     "delete_description": "",
                     "export_description": ""
                 },
+                "erasurerequests": {
+                    "delete_description": "",
+                    "export_description": ""
+                },
+                "exports": {
+                    "delete_description": "",
+                    "export_description": ""
+                },
                 "forum": {
                     "export_description": "Экспортирует название форума, URL, имя пользователя, email и текущую дату."
                 },
@@ -148,6 +156,10 @@
             "export_available": {
                 "subject": "Доступен экспорт данных",
                 "body": "Вы запросили экспорт данных аккаунта пользователя {username} — он уже готов.\n\n{url}\n\nЭкспорт будет доступен до {destroys_at}\n"
+            },
+            "exported_by_other": {
+                "subject": "",
+                "body": ""
             }
         },
         "forum": {
@@ -179,6 +191,7 @@
             },
             "process_erasure": {
                 "confirm": "Удалить аккаунт пользователя {name} в режиме «{mode}»?",
+                "confirm_title": "",
                 "title": "Обработать запрос на удаление",
                 "text": "Пользователь {name} запросил удаление аккаунта.",
                 "comments_label": "Комментарий (по желанию)",

@@ -99,6 +99,14 @@
                     "delete_description": "Usuwa historię zwrotów wiadomości e-mail użytkownika.",
                     "export_description": "Eksportuje historię zwrotów wiadomości e-mail i zgłoszeń spamu użytkownika."
                 },
+                "erasurerequests": {
+                    "delete_description": "",
+                    "export_description": ""
+                },
+                "exports": {
+                    "delete_description": "",
+                    "export_description": ""
+                },
                 "forum": {
                     "export_description": "Eksportuje tytuł forum, URL, nazwę użytkownika, e-mail i bieżącą datę."
                 },
@@ -147,6 +155,10 @@
             "export_available": {
                 "subject": "Eksport danych dostępny",
                 "body": "Przygotowaliśmy eksport danych konta użytkownika {username}. Możesz go pobrać pod poniższym adresem:\n\n{url}\n\nEksport będzie dostępny do {destroys_at}.\n"
+            },
+            "exported_by_other": {
+                "subject": "",
+                "body": ""
             }
         },
         "forum": {
@@ -178,6 +190,7 @@
             },
             "process_erasure": {
                 "confirm": "Czy na pewno chcesz usunąć konto {name} w trybie {mode}?",
+                "confirm_title": "",
                 "title": "Przetwarzanie żądania usunięcia",
                 "text": "{name} zażądał usunięcia konta.",
                 "comments_label": "Komentarze (opcjonalne)",

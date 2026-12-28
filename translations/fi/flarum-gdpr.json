@@ -99,6 +99,14 @@
                     "delete_description": "",
                     "export_description": ""
                 },
+                "erasurerequests": {
+                    "delete_description": "",
+                    "export_description": ""
+                },
+                "exports": {
+                    "delete_description": "",
+                    "export_description": ""
+                },
                 "forum": {
                     "export_description": "Vie foorumin otsikon, osoitteen, käyttäjätunnuksen ja nykyisen päivämäärän."
                 },
@@ -147,6 +155,10 @@
             "export_available": {
                 "subject": "Datan vienti on saatavilla",
                 "body": "Pyysit tilitietojen vientiä käyttäjälle {username}. Vienti on luotu onnistuneesti ja on nyt saatavilla:\n\n{url}\n\nVienti on saatavilla {destroys_at} asti.\n"
+            },
+            "exported_by_other": {
+                "subject": "",
+                "body": ""
             }
         },
         "forum": {
@@ -178,6 +190,7 @@
             },
             "process_erasure": {
                 "confirm": "Haluatko varmasti poistaa käyttäjän {name} tilin käyttäen {mode} tilaa?",
+                "confirm_title": "",
                 "title": "Käsittele poistopyynnöt",
                 "text": "{name} on pyytänyt tilin poistoa.",
                 "comments_label": "Kommentit (valinnainen)",

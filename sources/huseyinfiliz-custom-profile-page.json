@@ -1,13 +1,30 @@
 {
     "huseyinfiliz-custom-profile-page": {
         "admin": {
+            "tabs": {
+                "general": "General",
+                "template": "Template",
+                "pages": "Pages"
+            },
+            "sections": {
+                "appearance": "Profile Tab & Routing",
+                "appearance_description": "Configure how the custom profile tab appears on user profiles and its URL path.",
+                "formatting": "Content & Formatting",
+                "formatting_description": "Choose the supported content format, HTML sanitization allowlist, and media embed behavior.",
+                "template": "Default Page Template",
+                "template_description": "Pre-fill the editor with starter content when a user creates their custom profile page for the first time."
+            },
             "settings": {
                 "tab_title": "Profile Tab Title",
                 "tab_icon": "Tab Icon (FontAwesome class)",
                 "tab_icon_help": "Example: fas fa-file-alt, fas fa-user, fas fa-star",
                 "url_slug": "URL Slug",
                 "url_slug_help": "The URL path for the custom page (e.g., 'customPage' makes /u/username/customPage). Use only letters, numbers, dashes, and underscores.",
+                "url_slug_invalid": "The URL slug may only contain letters, numbers, dashes, and underscores (max 64 characters).",
+                "url_slug_reserved": "This URL slug is reserved by Flarum profile routes.",
+                "preview_label": "Live Tab Preview",
                 "content_format": "Content Format",
+                "content_format_invalid": "Invalid content format selected.",
                 "format_markdown": "Markdown",
                 "format_html": "HTML",
                 "format_text": "Plain Text",
@@ -17,6 +34,24 @@
                 "default_template_help": "This content will automatically appear in the editor when users first create their custom page. Leave blank for an empty editor.",
                 "enable_media_embeds": "Enable Media Embeds",
                 "enable_media_embeds_help": "Automatically convert YouTube links to embedded video players. If disabled, links will display as regular text links."
+            },
+            "pages": {
+                "title": "Custom Profile Pages",
+                "refresh": "Refresh",
+                "count": "{count, plural, one {# page} other {# pages}}",
+                "column_user": "User",
+                "column_preview": "Content Preview",
+                "column_updated": "Last Updated",
+                "column_actions": "Actions",
+                "empty": "No users have created a custom profile page yet.",
+                "empty_content": "(Empty page)",
+                "unknown_user": "User #{id}",
+                "view_button": "View Page",
+                "delete_button": "Delete",
+                "delete_confirm": "Are you sure you want to delete {username}'s custom profile page? This action cannot be undone.",
+                "deleted_message": "Custom profile page deleted.",
+                "load_more": "Load More",
+                "load_error": "Failed to load custom profile pages."
             },
             "permissions": {
                 "edit_own": "Edit own custom profile page",
@@ -41,7 +76,21 @@
                 "error": "Failed to save changes. Please try again.",
                 "markdown_help": "You can use Markdown formatting: **bold**, *italic*, [link](url), `code`, etc.",
                 "html_help": "You can use the following HTML tags: {tags}",
-                "text_help": "Plain text only. No HTML or Markdown formatting allowed."
+                "text_help": "Plain text only. No HTML or Markdown formatting allowed.",
+                "toolbar": {
+                    "heading": "Heading",
+                    "bold": "Bold",
+                    "italic": "Italic",
+                    "strikethrough": "Strikethrough",
+                    "quote": "Quote",
+                    "spoiler": "Spoiler",
+                    "code": "Code",
+                    "link": "Link",
+                    "image": "Image",
+                    "bulleted_list": "Bulleted List",
+                    "numbered_list": "Numbered List",
+                    "mention": "Mention"
+                }
             },
             "errors": {
                 "permission_denied": "You do not have permission to view this page",

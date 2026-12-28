@@ -75,9 +75,12 @@
                     "recipients": "Osalajad",
                     "remove_button": "Eemalda {name}",
                     "remove_confirmation": "",
+                    "remove_confirmation_title": "",
                     "title": "Vestluse üksikasjad"
                 },
+                "leave_confirm_button": "",
                 "leave_confirmation": "",
+                "leave_confirmation_title": "",
                 "members_button": "{count, plural, one {# liige} other {# liiget}}",
                 "back_label": "Mine tagasi"
             },
@@ -106,8 +109,10 @@
             "message_controls": {
                 "delete_button": "Kustuta",
                 "delete_confirmation": "Oled sa kindel, et soovid selle sõnumi kustutada? Seda tegevust ei saa tagasi võtta.",
+                "delete_confirmation_title": "",
                 "delete_forever_button": "=> core.ref.delete_forever",
                 "delete_forever_confirmation": "Oled sa kindel, et soovid selle sõnumi jäädavalt kustutada? Seda tegevust ei saa tagasi võtta.",
+                "delete_forever_confirmation_title": "",
                 "edit_button": "=> core.ref.edit",
                 "report_button": "",
                 "restore_button": "=> core.ref.restore"

@@ -99,6 +99,14 @@
                     "delete_description": "",
                     "export_description": ""
                 },
+                "erasurerequests": {
+                    "delete_description": "",
+                    "export_description": ""
+                },
+                "exports": {
+                    "delete_description": "",
+                    "export_description": ""
+                },
                 "forum": {
                     "export_description": "导出论坛名称、URL、用户名、邮箱和当前日期。"
                 },
@@ -147,6 +155,10 @@
             "export_available": {
                 "subject": "数据导出已准备好",
                 "body": "你请求导出的 {username} 账号数据已生成，点击下方链接即可下载：\n\n{url}\n\n请在 {destroys_at} 前下载，过期将删除。\n"
+            },
+            "exported_by_other": {
+                "subject": "",
+                "body": ""
             }
         },
         "forum": {
@@ -178,6 +190,7 @@
             },
             "process_erasure": {
                 "confirm": "确定要以“{mode}”方式擦除 {name} 的账号数据吗？",
+                "confirm_title": "",
                 "title": "处理数据擦除请求",
                 "text": "{name} 请求擦除账号数据。",
                 "comments_label": "备注（可选）",

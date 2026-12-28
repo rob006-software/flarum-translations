@@ -3,9 +3,9 @@
         "admin": {
             "actions": {
                 "add": "Dodaj",
-                "cancel": "Anuluj",
                 "remove": "Usuń",
-                "save": "Zapisz"
+                "save": "Zapisz",
+                "cancel": "Anuluj"
             },
             "page": {
                 "load_failed": "Nie udało się wczytać menedżera rozszerzeń. Jego API nie odpowiedziało – przyczynę znajdziesz w konsoli przeglądarki i w dzienniku błędów forum.",
@@ -17,14 +17,12 @@
                     "title": "Znajdź rozszerzenia",
                     "search": "Szukaj rozszerzenia Flarum w serwisie Packagist",
                     "search_button": "Szukaj",
-                    "searching": "Wyszukiwanie…",
                     "hint": "Rozszerzenia Flarum opublikowane w serwisie Packagist, od najczęściej używanych. Porzucone rozszerzenia pojawiają się tylko podczas wyszukiwania.",
                     "against": "Sprawdzono pod kątem wersji Flarum {version}, na której działa to forum.",
                     "no_match": "Nic w serwisie Packagist nie pasuje do „{query}”.",
                     "empty_results": "Packagist nic nie zwrócił. To nietypowe – być może serwis ma chwilowe problemy.",
                     "server_error": "Nie udało się wykonać wyszukiwania. Packagist może być nieosiągalny z tego serwera.",
                     "show_more": "Pokaż więcej",
-                    "loading_more": "Wczytywanie…",
                     "open_packagist": "{name} w serwisie Packagist",
                     "tabs": {
                         "label": "Pokaż",
@@ -59,6 +57,8 @@
                         "prerelease": "{version} – wersja przedpremierowa",
                         "checking": "Sprawdzanie…"
                     },
+                    "searching": "Wyszukiwanie…",
+                    "loading_more": "Wczytywanie…",
                     "description": "Dodawaj do swojego forum Flarum nowe funkcje i integracje za pomocą rozszerzeń.",
                     "sort": {
                         "top": "Najczęściej pobierane"
@@ -119,9 +119,11 @@
                 "already_installed": "zainstalowane",
                 "update": "Aktualizuj",
                 "update_one": "Aktualizuj {name}",
+                "repin_confirm_title": "",
                 "repin_confirm": "To forum wymaga dokładnej wersji {count, plural, one {# rozszerzenia} other {# rozszerzeń}}, więc nie można zainstalować nowszej, dopóki to wymaganie się nie zmieni. Jeśli kontynuujesz, plik composer.json zostanie zaktualizowany tak, aby wymagał nowej wersji, zanim cokolwiek zostanie pobrane. Wycofanie aktualizacji przywróci również poprzednie wymaganie.",
                 "remove": "Usuń",
                 "remove_files": "Usuń pliki",
+                "remove_confirm_title": "",
                 "remove_confirm": "Czy na pewno chcesz usunąć pliki rozszerzenia {name} z tego serwera? Tylko tyle zrobiłby Composer. Stare pliki zostaną zachowane, więc można to wycofać. Tabele w bazie danych i ustawienia rozszerzenia pozostaną bez zmian – usuwa je przycisk „Wyczyść” w samym Flarum. Jeśli nie zamierzasz wracać do tego rozszerzenia, warto najpierw go użyć.",
                 "enabled": "włączone",
                 "disabled": "wyłączone",
@@ -150,14 +152,7 @@
                 "check_now": "Sprawdź teraz",
                 "check_for_updates": "Sprawdź aktualizacje",
                 "check_overdue": "Sprawdź aktualizacje, aby otrzymać najnowsze poprawki bezpieczeństwa i funkcje swoich rozszerzeń.",
-                "checking": "Sprawdzanie…",
                 "update_all": "Aktualizuj wszystkie ({count})",
-                "starting": "Uruchamianie…",
-                "ago": {
-                    "minutes": "{count, plural, one {# minutę} few {# minuty} many {# minut} other {# minuty}} temu",
-                    "hours": "{count, plural, one {# godzinę} few {# godziny} many {# godzin} other {# godziny}} temu",
-                    "days": "{count, plural, one {# dzień} few {# dni} many {# dni} other {# dnia}} temu"
-                },
                 "banner": {
                     "title": "{count, plural, one {# pakiet ma} few {# pakiety mają} many {# pakietów ma} other {# pakietu ma}} nowszą wersję",
                     "details": "Nie zawsze oznacza to, że można ją zainstalować – co jeszcze trzeba zmienić i czy coś stoi temu na przeszkodzie, okaże się dopiero, gdy o to poprosisz.{checked, select, yes { Ostatnie sprawdzenie: {when}.} other {}}{uncheckable, plural, =0 {} one { Nie udało się w ogóle sprawdzić # pakietu.} other { Nie udało się w ogóle sprawdzić # pakietów.}}",
@@ -167,10 +162,10 @@
                 },
                 "flarum": "Samo Flarum",
                 "core": {
-                    "loading": "Sprawdzanie Flarum…",
                     "running": "To forum działa na Flarum {version}.",
                     "current": "Od ostatniego sprawdzenia nie opublikowano nowszej wersji Flarum.",
                     "update_to": "Aktualizuj Flarum do wersji {version}",
+                    "confirm_title": "",
                     "confirm": "Czy na pewno chcesz zaktualizować Flarum z wersji {from} do {to}?{count, plural, =0 {} one { # rozszerzenie wymienione poniżej zostanie zaktualizowane razem z nim, ponieważ jego obecna wersja nie obsługuje nowego Flarum.} few { # rozszerzenia wymienione poniżej zostaną zaktualizowane razem z nim, ponieważ ich obecne wersje nie obsługują nowego Flarum.} many { # rozszerzeń wymienionych poniżej zostanie zaktualizowanych razem z nim, ponieważ ich obecne wersje nie obsługują nowego Flarum.} other { # rozszerzeń wymienionych poniżej zostanie zaktualizowanych razem z nim, ponieważ ich obecne wersje nie obsługują nowego Flarum.}} Jeśli po aktualizacji strona nie będzie działać, wszystko zostanie przywrócone.",
                     "preflight": "Sprawdzanie, które rozszerzenia działają z Flarum {version}…",
                     "failed": "Menedżer rozszerzeń nie mógł ustalić, z czym wiązałaby się aktualizacja Flarum. Nic się nie zmieniło.",
@@ -187,8 +182,17 @@
                         "title": "Wersja nightly.",
                         "help": "Do testowania przyszłego wydania: Flarum i dołączone do niego rozszerzenia zostaną razem przeniesione na gałąź rozwojową. Nie do użytku na forum produkcyjnym.",
                         "button": "Wypróbuj wersję nightly",
+                        "confirm_title": "",
                         "confirm": "Czy na pewno chcesz przenieść Flarum i dołączone do niego rozszerzenia na rozwojową wersję nightly? Zmiany w bazie danych zostaną zapisane, a opcja „Wycofaj tę aktualizację” przywróci forum do obecnego wydania."
-                    }
+                    },
+                    "loading": "Sprawdzanie Flarum…"
+                },
+                "checking": "Sprawdzanie…",
+                "starting": "Uruchamianie…",
+                "ago": {
+                    "minutes": "{count, plural, one {# minutę} few {# minuty} many {# minut} other {# minuty}} temu",
+                    "hours": "{count, plural, one {# godzinę} few {# godziny} many {# godzin} other {# godziny}} temu",
+                    "days": "{count, plural, one {# dzień} few {# dni} many {# dni} other {# dnia}} temu"
                 },
                 "global_update_successful": "Wszystkie pakiety zostały zaktualizowane.",
                 "last_update_checked_at": "Ostatnie sprawdzenie aktualizacji: ",
@@ -222,6 +226,8 @@
                     "more": "{shown} i jeszcze {count}"
                 },
                 "details": "Szczegóły aktualizacji",
+                "new_lines": "",
+                "log_label": "",
                 "start_failed": "Nie udało się rozpocząć aktualizacji, a forum nie podało przyczyny. Nic się nie zmieniło.",
                 "phases_label": "Postęp",
                 "phases": {
@@ -242,13 +248,15 @@
                     "assets": "Publikowanie zasobów",
                     "caches": "Czyszczenie pamięci podręcznej",
                     "code_cache": "Czyszczenie pamięci podręcznej kodu PHP",
+                    "other_extensions": "",
                     "check_the_site_again": "Ponowne sprawdzanie strony",
                     "tidy_the_trash": "Porządkowanie starych kopii"
                 },
                 "failed_at": "Przerwano na etapie: {step}",
                 "failed_at_step": "Przerwano na etapie: {phase} → {step}",
                 "roll_back": "Wycofaj tę aktualizację",
-                "rolling_back": "Wycofywanie…",
+                "roll_back_confirm_title": "",
+                "roll_back_confirm_button": "",
                 "roll_back_confirm": "Czy na pewno chcesz przywrócić rozszerzenia zmienione przez tę aktualizację do wersji sprzed niej, razem z plikami composer.json i composer.lock?",
                 "roll_back_confirm_db": "Czy na pewno chcesz przywrócić rozszerzenia zmienione przez tę aktualizację do wersji sprzed niej, razem z plikami composer.json i composer.lock? Ta aktualizacja zmieniła również bazę danych ({count, plural, one {# zmiana} few {# zmiany} many {# zmian} other {# zmiany}}). Wycofanie obejmie również te zmiany, co usunie wszystko, co zostało zapisane w dodanych przez nie elementach.",
                 "rollback_failed": "Serwer nie odpowiedział podczas wycofywania aktualizacji. Jeśli wycofywanie zostało przerwane, forum samo je dokończy – za chwilę odśwież stronę, aby zobaczyć, jak się zakończyło.",
@@ -264,9 +272,12 @@
                 "keep_trying": "Ponawiaj próby",
                 "swapping_now": "Trwa podmiana plików. Forum znów zacznie odpowiadać za kilka sekund.",
                 "stop": "Zatrzymaj aktualizację",
+                "stop_confirm_title": "",
+                "stop_confirm_button": "",
                 "stop_confirm": "Czy na pewno chcesz zatrzymać tę aktualizację? Nie zmieniła ona jeszcze żadnych plików forum, a pliki composer.json i composer.lock wrócą do poprzedniego stanu.",
-                "stopping": "Zatrzymywanie…",
-                "stop_failed": "Nie udało się zatrzymać aktualizacji."
+                "stop_failed": "Nie udało się zatrzymać aktualizacji.",
+                "rolling_back": "Wycofywanie…",
+                "stopping": "Zatrzymywanie…"
             },
             "composer": {
                 "title": "Źródła",
@@ -282,6 +293,7 @@
                     "no_match": "Żadne repozytorium nie pasuje do „{query}”.",
                     "open": "Otwórz w nowej karcie",
                     "remove_named": "Usunąć {name}?",
+                    "remove_confirm": "",
                     "duplicate": "To repozytorium jest już na liście.",
                     "will_add": "Dodaje {name} z {where}.",
                     "types": {
@@ -347,7 +359,8 @@
                 "add_label": "Dodaj dane uwierzytelniające",
                 "edit_label": "Zastąp",
                 "remove_host_label": "Usuń {name}",
-                "remove_q": "Usunąć?",
+                "remove_confirm_title": "",
+                "remove_confirm": "",
                 "submit_button": "Zapisz dane uwierzytelniające",
                 "token_stored": "token zapisany",
                 "username_stored": "nazwa użytkownika: {username}",
@@ -386,6 +399,7 @@
                 "create_gitlab_token": "Utwórz token dostępu GitLab",
                 "github_token_note": "Composer na {forum}",
                 "write_only": "Menedżer rozszerzeń nigdy nie wyświetla zapisanych danych uwierzytelniających – nawet Tobie. Pokazuje tylko, które hosty je mają. Aby zmienić dane uwierzytelniające, wpisz nową wartość – zastąpi ona poprzednią.",
+                "remove_q": "Usunąć?",
                 "delete_confirmation": "Czy na pewno chcesz usunąć tę metodę uwierzytelniania?",
                 "delete_label": "Usuń metodę uwierzytelniania",
                 "remove_button_label": "Usuń metodę uwierzytelniania"
@@ -406,12 +420,13 @@
                 "keep_runs": "lub dla ostatnich",
                 "runs": "aktualizacji",
                 "prune": "Uprzątnij teraz",
-                "pruning": "Porządkowanie…",
                 "saved": "Zapisano.",
                 "rule": "Zachowywane są kopie z ostatnich {days} dni lub z ostatnich {runs} aktualizacji – zależnie od tego, która reguła zachowuje więcej. Kopie ostatniej aktualizacji, aktualizacji w toku oraz wszystkiego, co zmieniło się w ciągu ostatniej doby, są zawsze zachowywane.",
+                "confirm_title": "",
                 "confirm": "Czy na pewno chcesz usunąć {count, plural, one {# element} few {# elementy} many {# elementów} other {# elementu}} i zwolnić {size}? Należą do aktualizacji, których nie można już wycofać z tego ekranu. Ostatnią aktualizację nadal będzie można wycofać.",
                 "done": "{count, plural, =0 {Nie było nic do usunięcia.} one {Usunięto # element i zwolniono {size}.} few {Usunięto # elementy i zwolniono {size}.} many {Usunięto # elementów i zwolniono {size}.} other {Usunięto # elementu i zwolniono {size}.}}",
-                "failed": "Menedżer rozszerzeń nie mógł odczytać swoich kopii do wycofywania aktualizacji."
+                "failed": "Menedżer rozszerzeń nie mógł odczytać swoich kopii do wycofywania aktualizacji.",
+                "pruning": "Porządkowanie…"
             },
             "host": {
                 "title": "Ten serwer",
@@ -527,6 +542,13 @@
                 "abandoned_replaced": "Pakiet {package} jest porzucony – zamiast niego użyj {replacement}.",
                 "advice_memory": "Poproś dostawcę hostingu o zwiększenie memory_limit dla tej witryny (256 MB w zupełności wystarczy) lub aktualizuj mniej rozszerzeń naraz.",
                 "advice_time": "Composer zachowuje to, co pobrał, więc ponowne kliknięcie „Aktualizuj” za jakiś czas często pozwala dojść dalej. Jeśli proces nadal będzie przerywany, poproś dostawcę hostingu o zwiększenie max_execution_time dla tej witryny (120 sekund w zupełności wystarczy) lub o zezwolenie na proc_open, aby Composer mógł działać w osobnym procesie.",
+                "after_update_cut_off": "",
+                "after_update_failed": "",
+                "after_update_none": "",
+                "after_update_ran": "",
+                "after_update_unknown": "",
+                "after_update_unreadable": "",
+                "after_update_unwritable": "",
                 "and_more": " i jeszcze {count}",
                 "assets_published": "Zasoby opublikowane",
                 "autoloader_copy_failed": "Nie udało się zapisać kopii autoloadera, więc Composer nie został uruchomiony.",
@@ -558,6 +580,13 @@
                 "missing": "Nie znaleziono samego Composera. Jest dostarczany z menedżerem rozszerzeń, więc zwykle oznacza to niepełną instalację – ponowna instalacja rozszerzenia powinna go przywrócić.",
                 "needs_git": "Composer musiał uruchomić gita (dla repozytorium Git lub path), a ten serwer nie pozwala PHP uruchamiać innych programów. W przypadku repozytorium GitHub lub GitLab dodaj token dostępu w sekcji „Menedżer rozszerzeń → Źródła”, aby Composer korzystał z ich API zamiast z gita. W innym przypadku zainstaluj pakiet z repozytorium Composera (Packagist, Private Packagist lub Satis).",
                 "no_archive": "Brak archiwum do pobrania dla {package}. Pakiet jest prawdopodobnie zainstalowany ze źródeł lub z repozytorium path, czego menedżer rozszerzeń nie może pobrać.",
+                "no_download": "",
+                "no_download_path": "",
+                "no_download_metapackage": "",
+                "no_download_one_by_one": "",
+                "no_download_way_out": "",
+                "no_download_raise_by_hand": "",
+                "no_download_way_out_then_flarum": "",
                 "nothing_changed_install": "Nic się nie zmieniło – ten pakiet jest już zainstalowany w tej wersji.",
                 "nothing_changed_remove": "Nic się nie zmieniło – ta witryna nie wymagała tego pakietu bezpośrednio.",
                 "nothing_moved_pinned": "Nic się nie zmieniło, ponieważ {pins}. Nie można zainstalować nowszej wersji, dopóki to wymaganie się nie zmieni.",
@@ -665,6 +694,7 @@
                 "no_response": "brak odpowiedzi"
             },
             "capability": {
+                "check_broken": "",
                 "disk_free": "Dysk: {gb} GB wolnego miejsca",
                 "disk_unknown": "Dysk: nieznane",
                 "disk_why": "Poprzednie wersje zastępowanych pakietów są zachowywane, aby można było wycofać zmiany. Wymaga to miejsca tylko na to, co się zmieniło, a nie na drugą kopię wszystkich plików.",
@@ -681,6 +711,7 @@
                 "opcache_restart": "Ten serwer nigdy nie wczytuje ponownie zmienionych plików, a pamięci podręcznej nie można stąd wyczyścić, więc aby aktualizacja zaczęła działać, trzeba zrestartować PHP-FPM.",
                 "summary_full": "Na tym serwerze wszystko działa. Aktualizacja zachowuje poprzednie wersje wszystkich zastępowanych pakietów, więc można ją wycofać.",
                 "summary_none": "Ten serwer nie ma wystarczająco dużo pamięci, aby Composer mógł ustalić, czego wymaga aktualizacja. Wszystko inne jest gotowe – poproś dostawcę hostingu o zwiększenie memory_limit do 256 MB.",
+                "summary_refused": "",
                 "summary_targeted": "Tutaj możesz aktualizować rozszerzenia pojedynczo. Aktualizacja samego Flarum wymaga nieco więcej pamięci, niż pozwala ten serwer.",
                 "time_limit": "Limit czasu wykonania: {seconds} s",
                 "time_limit_why": "To nie problem. Menedżer rozszerzeń wykonuje jeden mały krok na żądanie, więc aktualizacja trwająca dziesięć minut zakończy się nawet na serwerze, który przerywa każde żądanie po {seconds} s.",
@@ -764,11 +795,15 @@
                 "busy": "Ta aktualizacja nadal wykonuje jeden z kroków, więc nie można jej jeszcze wycofać. Spróbuj ponownie za minutę.",
                 "copies_gone": "Nie można wycofać tej aktualizacji: nie ma już kopii sprzed niej (pakiety: {packages}).",
                 "core_changed": "Od czasu tej aktualizacji samo Flarum zostało zaktualizowane, więc nie można jej wycofać: jej stare pliki były przeznaczone dla poprzedniej wersji Flarum.",
+                "lock_changed": "",
+                "manifests_changed": "",
                 "move_aside_failed": "Nie udało się przenieść {path} w inne miejsce podczas wycofywania",
                 "nothing": "Nie ma nic do wycofania.",
                 "newer_run": "Od tego czasu rozpoczęto inną aktualizację, więc niczego nie wycofano. Odśwież stronę, aby ją zobaczyć.",
                 "not_writable": "Niczego nie wycofano: użytkownik serwera WWW nie może przenieść tych katalogów, zwykle dlatego, że jakieś polecenie zostało uruchomione jako root. Przywróć mu prawa własności, a następnie spróbuj ponownie:\n{paths}",
+                "nothing_moved": "",
                 "nothing_changed": "Ta aktualizacja nie zdążyła niczego zmienić, więc nie ma czego wycofywać.",
+                "put_back_when_stopped": "",
                 "put_back_failed": "Nie udało się przywrócić {file} z {from}",
                 "remove_failed": "Nie udało się usunąć {path} podczas wycofywania",
                 "restore_failed": "Nie udało się przywrócić {from} do {to}",
@@ -832,6 +867,27 @@
                 "no_storage": "Nie poproszono aktualizatora Flarum o aktualizację bazy danych: otrzymuje on jednorazowy token zamiast danych dostępowych do bazy danych, a ta witryna nie ma katalogu storage, w którym można by go przechować. Zamiast tego zaktualizuj Flarum z wiersza poleceń za pomocą php flarum extension-manager:update.",
                 "token_refused": "Aktualizator Flarum nie zaakceptował jednorazowego tokenu, więc baza danych nie została zaktualizowana. Token jest sprawdzany przed uruchomieniem Flarum na podstawie pliku config.php i katalogu storage położonych obok katalogu vendor/. Jeśli w Twojej witrynie znajdują się one gdzie indziej, zaktualizuj Flarum z wiersza poleceń za pomocą php flarum extension-manager:update.",
                 "unreachable": "Aktualizator Flarum nie zaktualizował bazy danych (nie udało się z nim połączyć: {error})."
+            }
+        }
+    },
+    "flarum-audit": {
+        "lib": {
+            "browser": {
+                "extension_manager": {
+                    "run_started": "",
+                    "run_finished": "",
+                    "run_failed": "",
+                    "run_stopped": "",
+                    "run_rolled_back": "",
+                    "repository_added": "",
+                    "repository_removed": "",
+                    "stability_changed": "",
+                    "credential_saved": "",
+                    "credential_removed": "",
+                    "php_path_changed": "",
+                    "retention_changed": "",
+                    "copies_pruned": ""
+                }
             }
         }
     }

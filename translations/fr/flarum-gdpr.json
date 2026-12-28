@@ -100,6 +100,14 @@
                     "delete_description": "Supprime l'historique des courriels non distribués de l'utilisateur.",
                     "export_description": "Exporte l'historique des courriels non distribués et des signalements de spam de l'utilisateur."
                 },
+                "erasurerequests": {
+                    "delete_description": "",
+                    "export_description": ""
+                },
+                "exports": {
+                    "delete_description": "",
+                    "export_description": ""
+                },
                 "forum": {
                     "export_description": "Exporte le titre du forum, l'URL, le nom d'utilisateur, l'adresse de courriel et la date du jour."
                 },
@@ -148,6 +156,10 @@
             "export_available": {
                 "subject": "Exportation de données disponible",
                 "body": "Vous avez demandé l'exportation des données du compte de {username}. Cette exportation a été générée avec succès et est désormais disponible :\n\n{url}\n\nCette exportation restera disponible jusqu'au {destroys_at}.\n"
+            },
+            "exported_by_other": {
+                "subject": "",
+                "body": ""
             }
         },
         "forum": {
@@ -179,6 +191,7 @@
             },
             "process_erasure": {
                 "confirm": "Êtes-vous sûr de vouloir effacer le compte de {name} en mode {mode} ?",
+                "confirm_title": "",
                 "title": "Traiter la demande d'effacement",
                 "text": "{name} a demandé l'effacement de son compte.",
                 "comments_label": "Commentaires (facultatif)",

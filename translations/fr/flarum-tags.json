@@ -11,11 +11,13 @@
             "edit_tag": {
                 "color_label": "=> core.ref.color",
                 "delete_tag_button": "Supprimer l'étiquette",
+                "delete_tag_confirm_button": "",
                 "default_sort_label": "Tri par défaut",
                 "default_sort_none": "Utiliser le tri par défaut du forum",
                 "default_sort_text": "Comment les discussions de cette étiquette sont-elles classées lorsqu'un utilisateur arrive sans avoir choisi lui-même un critère de tri.",
                 "default_sort_unavailable": "{sort} (n'est plus disponible)",
                 "delete_tag_confirmation": "Êtes-vous sûr de vouloir supprimer cette étiquette ? Les discussions publiées sous cette étiquette ne seront pas supprimées.",
+                "delete_tag_confirmation_title": "",
                 "description_label": "Description",
                 "hide_label": "Masquer de la liste de toutes les discussions",
                 "icon_label": "=> core.ref.icon",
@@ -72,7 +74,8 @@
         },
         "api": {
             "cannot_change_is_primary_message": "Pour définir une étiquette comme principale ou secondaire, il suffit de modifier l'ordre des étiquettes.",
-            "parent_must_be_primary_message": "Le parent doit être une étiquette principale qui n'est pas elle-même un enfant."
+            "parent_must_be_primary_message": "Le parent doit être une étiquette principale qui n'est pas elle-même un enfant.",
+            "parent_tag_required_message": ""
         },
         "forum": {
             "all_tags": {

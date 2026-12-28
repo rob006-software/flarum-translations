@@ -100,6 +100,14 @@
                     "delete_description": "",
                     "export_description": ""
                 },
+                "erasurerequests": {
+                    "delete_description": "",
+                    "export_description": ""
+                },
+                "exports": {
+                    "delete_description": "",
+                    "export_description": ""
+                },
                 "forum": {
                     "export_description": "Forum başlığını, bağlantıyı, kullanıcı adını, e-postayı ve geçerli tarihi dışa aktarır."
                 },
@@ -148,6 +156,10 @@
             "export_available": {
                 "subject": "Veri aktarımı mevcut",
                 "body": "{username} kullanıcısına ait hesap verilerinin dışa aktarılmasını talep ettiniz. Bu dışa aktarma başarıyla oluşturuldu ve artık kullanılabilir durumda:\n\n{url}\n\nBu dışa aktarma {destroys_at} tarihine kadar kullanılabilir kalacaktır.\n"
+            },
+            "exported_by_other": {
+                "subject": "",
+                "body": ""
             }
         },
         "forum": {
@@ -179,6 +191,7 @@
             },
             "process_erasure": {
                 "confirm": "{name} adlı kişinin hesabını {mode} modunda silmek istediğinizden emin misiniz?",
+                "confirm_title": "",
                 "title": "Silme isteğini işle",
                 "text": "{name} hesabının silinmesini talep etti.",
                 "comments_label": "Yorumlar (isteğe bağlı)",

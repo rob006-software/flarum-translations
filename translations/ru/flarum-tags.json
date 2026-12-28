@@ -11,11 +11,13 @@
             "edit_tag": {
                 "color_label": "=> core.ref.color",
                 "delete_tag_button": "Удалить",
+                "delete_tag_confirm_button": "",
                 "default_sort_label": "Сортировка по умолчанию",
                 "default_sort_none": "Использовать настройки форума по умолчанию",
                 "default_sort_text": "Как упорядочиваются темы по этому тегу, если пользователь заходит на страницу, не выбрав сортировку.",
                 "default_sort_unavailable": "{sort} (больше не доступно)",
                 "delete_tag_confirmation": "Удалить тег? Темы из этого тега не будут удалены.",
+                "delete_tag_confirmation_title": "",
                 "description_label": "Описание",
                 "hide_label": "Скрыть темы с этим тегом из общего списка",
                 "icon_label": "=> core.ref.icon",
@@ -72,7 +74,8 @@
         },
         "api": {
             "cannot_change_is_primary_message": "",
-            "parent_must_be_primary_message": ""
+            "parent_must_be_primary_message": "",
+            "parent_tag_required_message": ""
         },
         "forum": {
             "all_tags": {

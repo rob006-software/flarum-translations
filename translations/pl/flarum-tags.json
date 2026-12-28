@@ -11,11 +11,13 @@
             "edit_tag": {
                 "color_label": "=> core.ref.color",
                 "delete_tag_button": "Usuń tag",
+                "delete_tag_confirm_button": "",
                 "default_sort_label": "Domyślne sortowanie",
                 "default_sort_none": "Zgodne z ustawieniami forum",
                 "default_sort_text": "Kolejność dyskusji z tym tagiem, gdy użytkownik nie wybierze innego sortowania.",
                 "default_sort_unavailable": "{sort} (już niedostępne)",
                 "delete_tag_confirmation": "Czy na pewno chcesz usunąć ten tag? Dyskusje oznaczone tym tagiem NIE zostaną usunięte.",
+                "delete_tag_confirmation_title": "",
                 "description_label": "Opis",
                 "hide_label": "Ukryj z „Wszystkie dyskusje”",
                 "icon_label": "=> core.ref.icon",
@@ -72,7 +74,8 @@
         },
         "api": {
             "cannot_change_is_primary_message": "Tag staje się główny lub dodatkowy poprzez zmianę kolejności tagów.",
-            "parent_must_be_primary_message": "Tag nadrzędny musi być tagiem głównym, który sam nie jest tagiem podrzędnym."
+            "parent_must_be_primary_message": "Tag nadrzędny musi być tagiem głównym, który sam nie jest tagiem podrzędnym.",
+            "parent_tag_required_message": ""
         },
         "forum": {
             "all_tags": {

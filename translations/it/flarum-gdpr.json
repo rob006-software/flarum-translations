@@ -99,6 +99,14 @@
                     "delete_description": "",
                     "export_description": ""
                 },
+                "erasurerequests": {
+                    "delete_description": "",
+                    "export_description": ""
+                },
+                "exports": {
+                    "delete_description": "",
+                    "export_description": ""
+                },
                 "forum": {
                     "export_description": "Esporta il titolo del forum, l'URL, il nome utente, l'e-mail e la data corrente."
                 },
@@ -147,6 +155,10 @@
             "export_available": {
                 "subject": "Esportazione dati disponibile",
                 "body": ""
+            },
+            "exported_by_other": {
+                "subject": "",
+                "body": ""
             }
         },
         "forum": {
@@ -178,6 +190,7 @@
             },
             "process_erasure": {
                 "confirm": "Sei sicuro di voler cancellare l'account di {name} con modalità {mode}?",
+                "confirm_title": "",
                 "title": "Processa richiesta di cancellazione",
                 "text": "{name} ha richiesto la cancellazione dell'account.",
                 "comments_label": "Commenti (opzionali)",

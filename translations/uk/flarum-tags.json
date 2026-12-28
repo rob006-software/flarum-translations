@@ -11,11 +11,13 @@
             "edit_tag": {
                 "color_label": "=> core.ref.color",
                 "delete_tag_button": "Видалити тег",
+                "delete_tag_confirm_button": "",
                 "default_sort_label": "Типове сортування",
                 "default_sort_none": "Використовувати типове сортування форуму",
                 "default_sort_text": "Порядок обговорень із цим тегом, коли відвідувач ще не вибрав спосіб сортування.",
                 "default_sort_unavailable": "{sort} (більше не доступно)",
                 "delete_tag_confirmation": "Ви впевнені, що хочете видалити тег? Обговорення з цим тегом не буде видалено.",
+                "delete_tag_confirmation_title": "",
                 "description_label": "Опис",
                 "hide_label": "Приховати зі списку обговорень",
                 "icon_label": "=> core.ref.icon",
@@ -72,7 +74,8 @@
         },
         "api": {
             "cannot_change_is_primary_message": "Щоб зробити тег основним або другорядним, змініть порядок тегів.",
-            "parent_must_be_primary_message": ""
+            "parent_must_be_primary_message": "",
+            "parent_tag_required_message": ""
         },
         "forum": {
             "all_tags": {

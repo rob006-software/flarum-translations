@@ -11,11 +11,13 @@
             "edit_tag": {
                 "color_label": "=> core.ref.color",
                 "delete_tag_button": "Verwijder categorie",
+                "delete_tag_confirm_button": "",
                 "default_sort_label": "Standaard sortering",
                 "default_sort_none": "Gebruik de standaard van het forum",
                 "default_sort_text": "Zo worden de discussies van deze tag gesorteerd als iemand zelf geen sortering kiest.",
                 "default_sort_unavailable": "{sort} (niet meer beschikbaar)",
                 "delete_tag_confirmation": "Weet je zeker dat je deze categorie wilt verwijderen? De bijbehorende discussies zullen NIET verwijderd worden.",
+                "delete_tag_confirmation_title": "",
                 "description_label": "Beschrijving",
                 "hide_label": "Verbergen voor alle discussies",
                 "icon_label": "=> core.ref.icon",
@@ -72,7 +74,8 @@
         },
         "api": {
             "cannot_change_is_primary_message": "Een tag wordt primair of secundair door de volgorde van de tags aan te passen.",
-            "parent_must_be_primary_message": ""
+            "parent_must_be_primary_message": "",
+            "parent_tag_required_message": ""
         },
         "forum": {
             "all_tags": {

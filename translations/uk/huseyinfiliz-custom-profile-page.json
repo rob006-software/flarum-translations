@@ -1,13 +1,30 @@
 {
     "huseyinfiliz-custom-profile-page": {
         "admin": {
+            "tabs": {
+                "general": "",
+                "template": "",
+                "pages": ""
+            },
+            "sections": {
+                "appearance": "",
+                "appearance_description": "",
+                "formatting": "",
+                "formatting_description": "",
+                "template": "",
+                "template_description": ""
+            },
             "settings": {
                 "tab_title": "Назва вкладки профілю",
                 "tab_icon": "Піктограма вкладки (клас Font Awesome)",
                 "tab_icon_help": "Наприклад: fas fa-file-alt, fas fa-user, fas fa-star",
                 "url_slug": "Сегмент URL",
                 "url_slug_help": "Шлях до власної сторінки. Наприклад, «customPage» дає шлях /u/username/customPage. Використовуйте лише літери, цифри, дефіси й підкреслення.",
+                "url_slug_invalid": "",
+                "url_slug_reserved": "",
+                "preview_label": "",
                 "content_format": "Формат вмісту",
+                "content_format_invalid": "",
                 "format_markdown": "Markdown",
                 "format_html": "HTML",
                 "format_text": "Звичайний текст",
@@ -17,6 +34,24 @@
                 "default_template_help": "Цей вміст автоматично з’явиться в редакторі, коли користувач уперше створить власну сторінку. Залиште поле порожнім, щоб редактор відкривався без вмісту.",
                 "enable_media_embeds": "Вбудовувати медіа",
                 "enable_media_embeds_help": "Автоматично перетворює посилання YouTube на вбудовані відеопрогравачі. Якщо вимкнено, посилання відображатимуться як звичайні текстові посилання."
+            },
+            "pages": {
+                "title": "",
+                "refresh": "",
+                "count": "",
+                "column_user": "",
+                "column_preview": "",
+                "column_updated": "",
+                "column_actions": "",
+                "empty": "",
+                "empty_content": "",
+                "unknown_user": "",
+                "view_button": "",
+                "delete_button": "",
+                "delete_confirm": "",
+                "deleted_message": "",
+                "load_more": "",
+                "load_error": ""
             },
             "permissions": {
                 "edit_own": "Редагувати власну сторінку профілю",
@@ -41,7 +76,21 @@
                 "error": "Не вдалося зберегти зміни. Спробуйте ще раз.",
                 "markdown_help": "Можна використовувати розмітку Markdown: **жирний текст**, *курсив*, [посилання](url), `code` тощо.",
                 "html_help": "Можна використовувати такі теги HTML: {tags}",
-                "text_help": "Лише звичайний текст. Розмітка HTML і Markdown недоступна."
+                "text_help": "Лише звичайний текст. Розмітка HTML і Markdown недоступна.",
+                "toolbar": {
+                    "heading": "",
+                    "bold": "",
+                    "italic": "",
+                    "strikethrough": "",
+                    "quote": "",
+                    "spoiler": "",
+                    "code": "",
+                    "link": "",
+                    "image": "",
+                    "bulleted_list": "",
+                    "numbered_list": "",
+                    "mention": ""
+                }
             },
             "errors": {
                 "permission_denied": "У вас немає дозволу на перегляд цієї сторінки",

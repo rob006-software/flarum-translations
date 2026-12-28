@@ -11,11 +11,13 @@
             "edit_tag": {
                 "color_label": "=> core.ref.color",
                 "delete_tag_button": "刪除標籤",
+                "delete_tag_confirm_button": "",
                 "default_sort_label": "默認排序",
                 "default_sort_none": "默認",
                 "default_sort_text": "使用者未自行選擇排序方式時，此標籤的討論將以此順序顯示。",
                 "default_sort_unavailable": "{sort}（已不可用）",
                 "delete_tag_confirmation": "確定要刪除此標籤？此標籤下的貼文將不會被刪除。",
+                "delete_tag_confirmation_title": "",
                 "description_label": "說明",
                 "hide_label": "從「全部貼文」中隱藏",
                 "icon_label": "=> core.ref.icon",
@@ -72,7 +74,8 @@
         },
         "api": {
             "cannot_change_is_primary_message": "",
-            "parent_must_be_primary_message": ""
+            "parent_must_be_primary_message": "",
+            "parent_tag_required_message": ""
         },
         "forum": {
             "all_tags": {

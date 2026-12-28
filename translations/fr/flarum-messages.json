@@ -75,9 +75,12 @@
                     "recipients": "Participants",
                     "remove_button": "Retirer {name}",
                     "remove_confirmation": "Retirer {name} de cette conversation ? Ils ne pourront plus la consulter ni être informés des nouveaux messages, à moins qu’ils ne soient ajoutés à nouveau. Ce qu'ils ont écrit resteront toutefois visibles.",
+                    "remove_confirmation_title": "",
                     "title": "Détails de la conversation"
                 },
+                "leave_confirm_button": "",
                 "leave_confirmation": "Quitter cette conversation ? Vous ne la verrez plus et ne serez plus informé(e) des nouveaux messages qui y sont publiés. Ce que vous avez écrit reste visible pour les autres.",
+                "leave_confirmation_title": "",
                 "members_button": "{count, plural, one {# membre} other {# membres}}",
                 "back_label": "Revenir en arrière"
             },
@@ -106,8 +109,10 @@
             "message_controls": {
                 "delete_button": "=> core.ref.delete",
                 "delete_confirmation": "Êtes-vous sûr de vouloir supprimer ce message ? Il peut être restauré.",
+                "delete_confirmation_title": "",
                 "delete_forever_button": "=> core.ref.delete_forever",
                 "delete_forever_confirmation": "Êtes-vous sûr de vouloir supprimer définitivement ce message ? Cette action est irréversible.",
+                "delete_forever_confirmation_title": "",
                 "edit_button": "=> core.ref.edit",
                 "report_button": "Signaler",
                 "restore_button": "=> core.ref.restore"

@@ -3,9 +3,9 @@
         "admin": {
             "actions": {
                 "add": "Hinzufügen",
-                "cancel": "Abbrechen",
                 "remove": "Entfernen",
-                "save": "Speichern"
+                "save": "Speichern",
+                "cancel": "Abbrechen"
             },
             "page": {
                 "load_failed": "Der Extension Manager konnte nicht geladen werden. Seine API hat nicht geantwortet – überprüfe die Browserkonsole und das Fehlerprotokoll deines Forums, um festzustellen, was schiefgelaufen ist.",
@@ -17,14 +17,12 @@
                     "title": "Erweiterungen suchen",
                     "search": "Packagist nach Flarum-Erweiterungen durchsuchen",
                     "search_button": "Suchen",
-                    "searching": "Wird gesucht…",
                     "hint": "Auf Packagist veröffentlichte Flarum-Erweiterungen, sortiert nach der häufigsten Nutzung. Nicht mehr gepflegte Erweiterungen werden nur bei der Suche angezeigt.",
                     "against": "Mit der Flarum-Version {version} abgeglichen, auf der dieses Forum läuft.",
                     "no_match": "Auf Packagist gibt es keine Treffer für „{query}“.",
                     "empty_results": "Packagist hat keine Ergebnisse geliefert. Das ist ungewöhnlich – vielleicht macht es gerade eine kleine Pause.",
                     "server_error": "Die Suche konnte nicht durchgeführt werden. Möglicherweise ist Packagist von diesem Server aus nicht erreichbar.",
                     "show_more": "Mehr anzeigen",
-                    "loading_more": "Wird geladen…",
                     "open_packagist": "{name} auf Packagist",
                     "tabs": {
                         "label": "Anzeigen",
@@ -63,6 +61,8 @@
                         "prerelease": "{version} – eine Vorabversion",
                         "checking": "Wird geprüft…"
                     },
+                    "searching": "Wird gesucht…",
+                    "loading_more": "Wird geladen…",
                     "description": "Füge deinem Flarum-Forum mit Erweiterungen neue Funktionen und Integrationen hinzu.",
                     "sort": {
                         "top": "Meistgeladen",
@@ -131,9 +131,11 @@
                 "already_installed": "installiert",
                 "update": "Aktualisieren",
                 "update_one": "{name} aktualisieren",
+                "repin_confirm_title": "",
                 "repin_confirm": "Dieses Forum erfordert eine bestimmte Version {count, plural, one {einer Erweiterung} other {von # Erweiterungen}}; daher kann eine neuere Version erst installiert werden, wenn diese Anforderung geändert wird. Wenn du fortfährst, wird die Datei „composer.json“ aktualisiert, sodass die neue Version vorausgesetzt wird, bevor etwas heruntergeladen wird. Durch ein Rollback wird die Anforderung wieder auf den ursprünglichen Stand zurückgesetzt.",
                 "remove": "Deinstallieren",
                 "remove_files": "Dateien entfernen",
+                "remove_confirm_title": "",
                 "remove_confirm": "Sollen die Dateien von {name} von diesem Server entfernt werden? Dies ist der Schritt, den Composer übernehmen würde. Die alten Dateien bleiben erhalten, sodass der Vorgang rückgängig gemacht werden kann. Die Datenbanktabellen und Einstellungen bleiben unberührt – diese werden über die Flarum-eigene Schaltfläche „Purge“ entfernt. Es lohnt sich, diesen Schritt zuerst durchzuführen, wenn du nicht vorhast, zurückzukommen.",
                 "enabled": "aktiviert",
                 "disabled": "deaktiviert",
@@ -162,14 +164,7 @@
                 "check_now": "Jetzt prüfen",
                 "check_for_updates": "Nach Updates suchen",
                 "check_overdue": "Suche nach Aktualisierungen, um die neuesten Sicherheitskorrekturen und Funktionen für deine Erweiterungen zu erhalten.",
-                "checking": "Wird geprüft…",
                 "update_all": "Alle {count} aktualisieren",
-                "starting": "Wird gestartet…",
-                "ago": {
-                    "minutes": "vor {count, plural, one {# Minute} other {# Minuten}}",
-                    "hours": "vor {count, plural, one {# Stunde} other {# Stunden}}",
-                    "days": "vor {count, plural, one {# Tag} other {# Tagen}}"
-                },
                 "banner": {
                     "title": "{count, plural, one {# Paket hat} other {# Pakete haben}} eine neuere Version",
                     "details": "Das bedeutet jedoch nicht immer, dass du es installieren kannst – was sich sonst noch ändern muss und ob etwas die Installation verhindert, wird bei deiner Installationsanfrage geklärt.{checked, select, yes { Zuletzt geprüft {when}.} other {}}{uncheckable, plural, =0 {} one { # Paket konnte überhaupt nicht geprüft werden.} other { # Pakete konnten überhaupt nicht geprüft werden.}}",
@@ -179,10 +174,10 @@
                 },
                 "flarum": "Flarum selbst",
                 "core": {
-                    "loading": "Flarum wird geprüft…",
                     "running": "Dieses Forum verwendet Flarum {version}.",
                     "current": "Keine neuere Flarum-Version seit der letzten Überprüfung veröffentlicht.",
                     "update_to": "Flarum auf {version} aktualisieren",
+                    "confirm_title": "",
                     "confirm": "Flarum von {from} auf {to} aktualisieren?{count, plural, =0 {} one { # unten aufgeführte Erweiterung wird dabei aktualisiert, da ihre aktuelle Version das neue Flarum nicht unterstützt.} other { # unten aufgeführten Erweiterungen werden dabei aktualisiert, da ihre aktuellen Versionen das neue Flarum nicht unterstützen.}} Sollte die Website danach nicht funktionieren, wird alles wieder zurückgesetzt.",
                     "preflight": "Es wird geprüft, welche deiner Erweiterungen mit Flarum {version} kompatibel sind…",
                     "failed": "Der Extension Manager konnte nicht ermitteln, was ein Upgrade von Flarum mit sich bringen würde. Es hat sich nichts geändert.",
@@ -199,8 +194,17 @@
                         "title": "Nightly Build.",
                         "help": "Um zu testen, wie die nächste Version aussehen wird: Flarum und die darin enthaltenen Erweiterungen werden gemeinsam in den Entwicklungszweig verschoben. Nicht für ein Live-Forum geeignet.",
                         "button": "Nightly Build ausprobieren",
+                        "confirm_title": "",
                         "confirm": "Flarum und die darin enthaltenen Erweiterungen in den nächtlichen Entwicklungs-Build verschieben? Die Datenbankänderungen werden protokolliert, und mit „Aktualisierung rückgängig machen“ wird das Forum auf die aktuelle Version zurückgesetzt."
-                    }
+                    },
+                    "loading": "Flarum wird geprüft…"
+                },
+                "checking": "Wird geprüft…",
+                "starting": "Wird gestartet…",
+                "ago": {
+                    "minutes": "vor {count, plural, one {# Minute} other {# Minuten}}",
+                    "hours": "vor {count, plural, one {# Stunde} other {# Stunden}}",
+                    "days": "vor {count, plural, one {# Tag} other {# Tagen}}"
                 },
                 "global_update_successful": "Alle Pakete erfolgreich aktualisiert.",
                 "last_update_checked_at": "Letzte Überprüfung auf Updates: ",
@@ -234,6 +238,8 @@
                     "more": "{shown} und {count} weitere"
                 },
                 "details": "Details zur Aktualisierung",
+                "new_lines": "",
+                "log_label": "",
                 "start_failed": "Die Aktualisierung konnte nicht gestartet werden, und im Forum wurde kein Grund dafür genannt. Es hat sich nichts geändert.",
                 "phases_label": "Fortschritt",
                 "phases": {
@@ -254,13 +260,15 @@
                     "assets": "Assets veröffentlichen",
                     "caches": "Caches leeren",
                     "code_cache": "PHP Code-Cache leeren",
+                    "other_extensions": "",
                     "check_the_site_again": "Erneute Überprüfung der Website",
                     "tidy_the_trash": "Aufräumen alter Kopien"
                 },
                 "failed_at": "Abgebrochen während: {step}",
                 "failed_at_step": "Abgebrochen während: {phase} → {step}",
                 "roll_back": "Diese Aktualisierung rückgängig machen",
-                "rolling_back": "Wird rückgängig gemacht…",
+                "roll_back_confirm_title": "",
+                "roll_back_confirm_button": "",
                 "roll_back_confirm": "Sollen die durch dieses Aktualisierung geänderten Erweiterungen wieder auf die vorherigen Versionen zurückgesetzt werden, ebenso wie „composer.json“ und „composer.lock“?",
                 "roll_back_confirm_db": "",
                 "rollback_failed": "Die Antwort des Rückgängig-Vorgangs blieb aus. Falls die Verbindung unterbrochen wurde, schließt das Forum den Beitrag automatisch ab: Lade die Seite in einem Moment neu, um zu sehen, wie es ausgegangen ist.",
@@ -276,9 +284,11 @@
                 "keep_trying": "",
                 "swapping_now": "",
                 "stop": "Aktualisierung stoppen",
+                "stop_confirm_title": "",
+                "stop_confirm_button": "",
                 "stop_confirm": "",
-                "stopping": "",
-                "stop_failed": ""
+                "stop_failed": "",
+                "rolling_back": "Wird rückgängig gemacht…"
             },
             "composer": {
                 "title": "Quellen",
@@ -294,6 +304,7 @@
                     "no_match": "Kein Repository gefunden, das mit „{query}“ übereinstimmt.",
                     "open": "In neuem Tab öffnen",
                     "remove_named": "{name} entfernen?",
+                    "remove_confirm": "",
                     "duplicate": "Dieses Repository wurde bereits eingetragen.",
                     "will_add": "Fügt {name} von {where} hinzu.",
                     "types": {
@@ -359,7 +370,8 @@
                 "add_label": "Anmeldedaten hinzufügen",
                 "edit_label": "Ersetzen",
                 "remove_host_label": "{name} entfernen",
-                "remove_q": "Entfernen?",
+                "remove_confirm_title": "",
+                "remove_confirm": "",
                 "submit_button": "Anmeldedaten speichern",
                 "token_stored": "Token gespeichert",
                 "username_stored": "Benutzername {username}",
@@ -398,6 +410,7 @@
                 "create_gitlab_token": "GitLab-Zugangstoken erstellen",
                 "github_token_note": "Composer auf {forum}",
                 "write_only": "Der Extension Manager zeigt gespeicherte Anmeldedaten niemals an – auch dir nicht. Er zeigt lediglich an, für welche Hosts Anmeldedaten vorhanden sind. Um Anmeldedaten zu ändern, gib den neuen Wert ein; dieser ersetzt den alten.",
+                "remove_q": "Entfernen?",
                 "delete_confirmation": "Sind sie sicher, dass sie diese Authentifizierungsmethode löschen möchten?",
                 "delete_label": "Authentifizierungsmethode löschen",
                 "remove_button_label": "Authentifizierungsmethode entfernen"
@@ -418,12 +431,13 @@
                 "keep_runs": "oder die letzten",
                 "runs": "Aktualisierungen",
                 "prune": "Jetzt aufräumen",
-                "pruning": "Wird aufgeräumt…",
                 "saved": "Gespeichert.",
                 "rule": "",
+                "confirm_title": "",
                 "confirm": "",
                 "done": "",
-                "failed": "Der Extension Manager konnte seine Rollback-Kopien nicht lesen."
+                "failed": "Der Extension Manager konnte seine Rollback-Kopien nicht lesen.",
+                "pruning": "Wird aufgeräumt…"
             },
             "host": {
                 "title": "Dieser Host",
@@ -539,6 +553,13 @@
                 "abandoned_replaced": "",
                 "advice_memory": "",
                 "advice_time": "",
+                "after_update_cut_off": "",
+                "after_update_failed": "",
+                "after_update_none": "",
+                "after_update_ran": "",
+                "after_update_unknown": "",
+                "after_update_unreadable": "",
+                "after_update_unwritable": "",
                 "and_more": "und {count} weitere",
                 "assets_published": "Assets veröffentlicht",
                 "autoloader_copy_failed": "",
@@ -570,6 +591,13 @@
                 "missing": "",
                 "needs_git": "",
                 "no_archive": "Für {package} steht kein Archiv zum Herunterladen zur Verfügung. Es wurde wahrscheinlich aus dem Quellcode oder aus einem Repository installiert, auf das der Erweiterungsmanager nicht zugreifen kann.",
+                "no_download": "",
+                "no_download_path": "",
+                "no_download_metapackage": "",
+                "no_download_one_by_one": "",
+                "no_download_way_out": "",
+                "no_download_raise_by_hand": "",
+                "no_download_way_out_then_flarum": "",
                 "nothing_changed_install": "Es hat sich nichts geändert – dieses Paket ist in dieser Version bereits installiert.",
                 "nothing_changed_remove": "",
                 "nothing_moved_pinned": "",
@@ -677,6 +705,7 @@
                 "no_response": "keine Antwort"
             },
             "capability": {
+                "check_broken": "",
                 "disk_free": "Speicherplatz: {gb} GB frei",
                 "disk_unknown": "Speicherplatz: unbekannt",
                 "disk_why": "",
@@ -693,6 +722,7 @@
                 "opcache_restart": "",
                 "summary_full": "",
                 "summary_none": "",
+                "summary_refused": "",
                 "summary_targeted": "",
                 "time_limit": "Ausführungslimit: {seconds} Sekunden",
                 "time_limit_why": "",
@@ -775,11 +805,15 @@
                 "busy": "",
                 "copies_gone": "",
                 "core_changed": "",
+                "lock_changed": "",
+                "manifests_changed": "",
                 "move_aside_failed": "",
                 "nothing": "",
                 "newer_run": "",
                 "not_writable": "",
+                "nothing_moved": "",
                 "nothing_changed": "",
+                "put_back_when_stopped": "",
                 "put_back_failed": "",
                 "remove_failed": "{path} konnte während des Rollbacks nicht entfernt werden",
                 "restore_failed": "{from} konnte nicht zu {to} wiederhergestellt werden",
@@ -843,6 +877,27 @@
                 "no_storage": "",
                 "token_refused": "",
                 "unreachable": ""
+            }
+        }
+    },
+    "flarum-audit": {
+        "lib": {
+            "browser": {
+                "extension_manager": {
+                    "run_started": "",
+                    "run_finished": "",
+                    "run_failed": "",
+                    "run_stopped": "",
+                    "run_rolled_back": "",
+                    "repository_added": "",
+                    "repository_removed": "",
+                    "stability_changed": "",
+                    "credential_saved": "",
+                    "credential_removed": "",
+                    "php_path_changed": "",
+                    "retention_changed": "",
+                    "copies_pruned": ""
+                }
             }
         }
     }

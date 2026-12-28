@@ -99,6 +99,14 @@
                     "delete_description": "",
                     "export_description": ""
                 },
+                "erasurerequests": {
+                    "delete_description": "",
+                    "export_description": ""
+                },
+                "exports": {
+                    "delete_description": "",
+                    "export_description": ""
+                },
                 "forum": {
                     "export_description": "匯出論壇標題、網址、使用者名稱、電子郵件和目前日期。"
                 },
@@ -147,6 +155,10 @@
             "export_available": {
                 "subject": "支援數據匯出",
                 "body": ""
+            },
+            "exported_by_other": {
+                "subject": "",
+                "body": ""
             }
         },
         "forum": {
@@ -178,6 +190,7 @@
             },
             "process_erasure": {
                 "confirm": "您確定要在 {mode} 模式下刪除 {name} 的帳戶嗎？",
+                "confirm_title": "",
                 "title": "處理擦除請求",
                 "text": "{name} 已要求刪除帳號。",
                 "comments_label": "評論（可選）",

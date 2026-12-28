@@ -3,7 +3,6 @@
         "admin": {
             "actions": {
                 "add": "",
-                "cancel": "",
                 "remove": "",
                 "save": ""
             },
@@ -17,14 +16,12 @@
                     "title": "Bővítmények",
                     "search": "Keresés…",
                     "search_button": "",
-                    "searching": "",
                     "hint": "",
                     "against": "",
                     "no_match": "",
                     "empty_results": "Úgy tűnik, hogy nem érhetők el bővítmények.",
                     "server_error": "A szolgáltatás jelenleg nem érhető el, próbálja újra később.",
                     "show_more": "",
-                    "loading_more": "",
                     "open_packagist": "",
                     "tabs": {
                         "label": "",
@@ -119,9 +116,11 @@
                 "already_installed": "Ez a bővítmény már telepítve van",
                 "update": "Frissítés",
                 "update_one": "",
+                "repin_confirm_title": "",
                 "repin_confirm": "",
                 "remove": "Eltávolítás",
                 "remove_files": "",
+                "remove_confirm_title": "",
                 "remove_confirm": "",
                 "enabled": "",
                 "disabled": "",
@@ -150,27 +149,19 @@
                 "check_now": "",
                 "check_for_updates": "Frissítések keresése",
                 "check_overdue": "",
-                "checking": "",
                 "update_all": "",
-                "starting": "",
-                "ago": {
-                    "minutes": "",
-                    "hours": "",
-                    "days": ""
-                },
                 "banner": {
                     "title": "",
                     "details": "",
                     "more": "",
-                    "open": "",
-                    "dismiss": ""
+                    "open": ""
                 },
                 "flarum": "Flarum Core",
                 "core": {
-                    "loading": "",
                     "running": "",
                     "current": "",
                     "update_to": "",
+                    "confirm_title": "",
                     "confirm": "",
                     "preflight": "",
                     "failed": "",
@@ -187,6 +178,7 @@
                         "title": "",
                         "help": "",
                         "button": "",
+                        "confirm_title": "",
                         "confirm": ""
                     }
                 },
@@ -222,6 +214,8 @@
                     "more": ""
                 },
                 "details": "",
+                "new_lines": "",
+                "log_label": "",
                 "start_failed": "",
                 "phases_label": "",
                 "phases": {
@@ -242,13 +236,15 @@
                     "assets": "",
                     "caches": "",
                     "code_cache": "",
+                    "other_extensions": "",
                     "check_the_site_again": "",
                     "tidy_the_trash": ""
                 },
                 "failed_at": "",
                 "failed_at_step": "",
                 "roll_back": "",
-                "rolling_back": "",
+                "roll_back_confirm_title": "",
+                "roll_back_confirm_button": "",
                 "roll_back_confirm": "",
                 "roll_back_confirm_db": "",
                 "rollback_failed": "",
@@ -264,8 +260,9 @@
                 "keep_trying": "",
                 "swapping_now": "",
                 "stop": "",
+                "stop_confirm_title": "",
+                "stop_confirm_button": "",
                 "stop_confirm": "",
-                "stopping": "",
                 "stop_failed": ""
             },
             "composer": {
@@ -282,6 +279,7 @@
                     "no_match": "",
                     "open": "",
                     "remove_named": "",
+                    "remove_confirm": "",
                     "duplicate": "",
                     "will_add": "",
                     "types": {
@@ -347,7 +345,8 @@
                 "add_label": "Új hitelesítési módszer",
                 "edit_label": "Hitelesítési módszer szerkesztése",
                 "remove_host_label": "",
-                "remove_q": "",
+                "remove_confirm_title": "",
+                "remove_confirm": "",
                 "submit_button": "",
                 "token_stored": "",
                 "username_stored": "",
@@ -406,9 +405,9 @@
                 "keep_runs": "",
                 "runs": "",
                 "prune": "",
-                "pruning": "",
                 "saved": "",
                 "rule": "",
+                "confirm_title": "",
                 "confirm": "",
                 "done": "",
                 "failed": ""
@@ -527,6 +526,13 @@
                 "abandoned_replaced": "",
                 "advice_memory": "",
                 "advice_time": "",
+                "after_update_cut_off": "",
+                "after_update_failed": "",
+                "after_update_none": "",
+                "after_update_ran": "",
+                "after_update_unknown": "",
+                "after_update_unreadable": "",
+                "after_update_unwritable": "",
                 "and_more": "",
                 "assets_published": "",
                 "autoloader_copy_failed": "",
@@ -558,6 +564,13 @@
                 "missing": "",
                 "needs_git": "",
                 "no_archive": "",
+                "no_download": "",
+                "no_download_path": "",
+                "no_download_metapackage": "",
+                "no_download_one_by_one": "",
+                "no_download_way_out": "",
+                "no_download_raise_by_hand": "",
+                "no_download_way_out_then_flarum": "",
                 "nothing_changed_install": "",
                 "nothing_changed_remove": "",
                 "nothing_moved_pinned": "",
@@ -664,6 +677,7 @@
                 "no_response": ""
             },
             "capability": {
+                "check_broken": "",
                 "disk_free": "",
                 "disk_unknown": "",
                 "disk_why": "",
@@ -680,6 +694,7 @@
                 "opcache_restart": "",
                 "summary_full": "",
                 "summary_none": "",
+                "summary_refused": "",
                 "summary_targeted": "",
                 "time_limit": "",
                 "time_limit_why": "",
@@ -762,11 +777,15 @@
                 "busy": "",
                 "copies_gone": "",
                 "core_changed": "",
+                "lock_changed": "",
+                "manifests_changed": "",
                 "move_aside_failed": "",
                 "nothing": "",
                 "newer_run": "",
                 "not_writable": "",
+                "nothing_moved": "",
                 "nothing_changed": "",
+                "put_back_when_stopped": "",
                 "put_back_failed": "",
                 "remove_failed": "",
                 "restore_failed": "",
@@ -830,6 +849,27 @@
                 "no_storage": "",
                 "token_refused": "",
                 "unreachable": ""
+            }
+        }
+    },
+    "flarum-audit": {
+        "lib": {
+            "browser": {
+                "extension_manager": {
+                    "run_started": "",
+                    "run_finished": "",
+                    "run_failed": "",
+                    "run_stopped": "",
+                    "run_rolled_back": "",
+                    "repository_added": "",
+                    "repository_removed": "",
+                    "stability_changed": "",
+                    "credential_saved": "",
+                    "credential_removed": "",
+                    "php_path_changed": "",
+                    "retention_changed": "",
+                    "copies_pruned": ""
+                }
             }
         }
     }

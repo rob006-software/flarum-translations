@@ -99,6 +99,14 @@
                     "delete_description": "",
                     "export_description": ""
                 },
+                "erasurerequests": {
+                    "delete_description": "",
+                    "export_description": ""
+                },
+                "exports": {
+                    "delete_description": "",
+                    "export_description": ""
+                },
                 "forum": {
                     "export_description": "يقوم بتصدير عنوان المنتدى، وعنوان URL، واسم المستخدم، والبريد الإلكتروني، والتاريخ الحالي."
                 },
@@ -147,6 +155,10 @@
             "export_available": {
                 "subject": "تصدير البيانات متاح",
                 "body": ""
+            },
+            "exported_by_other": {
+                "subject": "",
+                "body": ""
             }
         },
         "forum": {
@@ -178,6 +190,7 @@
             },
             "process_erasure": {
                 "confirm": "هل أنت متأكد أنك تريد مسح حساب {name} في وضع {mode}؟",
+                "confirm_title": "",
                 "title": " عملية طلب المسح",
                 "text": "طلب {name} مسح الحساب.",
                 "comments_label": "التعليقات (اختياري)",

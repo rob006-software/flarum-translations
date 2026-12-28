@@ -75,9 +75,12 @@
                     "recipients": "Participantes",
                     "remove_button": "Remover {name}",
                     "remove_confirmation": "Remover {name} desta conversa? Essa pessoa deixará de a ver e de ser notificada sobre novas mensagens, a menos que alguém a adicione novamente. O que ela escreveu permanece.",
+                    "remove_confirmation_title": "",
                     "title": "Detalhes da conversa"
                 },
+                "leave_confirm_button": "",
                 "leave_confirmation": "Sair desta conversa? Deixará de a ver e de ser notificado sobre novas mensagens nela. O que escreveu permanece visível para os outros.",
+                "leave_confirmation_title": "",
                 "members_button": "{count, plural, one {# membro} other {# membros}}"
             },
             "header": {
@@ -105,8 +108,10 @@
             "message_controls": {
                 "delete_button": "=> core.ref.delete",
                 "delete_confirmation": "Tem a certeza de que pretende eliminar esta mensagem? Pode ser restaurada.",
+                "delete_confirmation_title": "",
                 "delete_forever_button": "=> core.ref.delete_forever",
                 "delete_forever_confirmation": "Tem a certeza de que pretende eliminar esta mensagem permanentemente? Esta ação não pode ser desfeita.",
+                "delete_forever_confirmation_title": "",
                 "edit_button": "=> core.ref.edit",
                 "report_button": "Denunciar",
                 "restore_button": "=> core.ref.restore"

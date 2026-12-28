@@ -11,11 +11,13 @@
             "edit_tag": {
                 "color_label": "=> core.ref.color",
                 "delete_tag_button": "Dzēst birku",
+                "delete_tag_confirm_button": "",
                 "default_sort_label": "",
                 "default_sort_none": "",
                 "default_sort_text": "",
                 "default_sort_unavailable": "",
                 "delete_tag_confirmation": "Vai tiešām vēlaties dzēst šo birku? Diskusijas, kas atzīmētas ar šo birku, NETIKS dzēstas.",
+                "delete_tag_confirmation_title": "",
                 "description_label": "Apraksts",
                 "hide_label": "Slēpt diskusijas ar šo birku no vispārējā saraksta (Visām diskusijām)",
                 "icon_label": "=> core.ref.icon",
@@ -72,7 +74,8 @@
         },
         "api": {
             "cannot_change_is_primary_message": "",
-            "parent_must_be_primary_message": ""
+            "parent_must_be_primary_message": "",
+            "parent_tag_required_message": ""
         },
         "forum": {
             "all_tags": {

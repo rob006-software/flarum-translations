@@ -36,7 +36,17 @@
                 "api_request": "Başka bir uzantı için API koruması mı istiyorsunuz? <a>Gizli Profil tartışmasına</a> yorum yaparak destek talebinde bulunabilirsiniz. Lütfen uzantının adını ve sayfasının bağlantısını ekleyin.",
                 "option_everyone": "Herkes",
                 "option_members": "Yalnızca üyeler",
-                "option_private": "Gizli"
+                "option_private": "Gizli",
+                "hide_user_card_label": "",
+                "hide_user_card_help": "",
+                "lockdown_mode_label": "",
+                "lockdown_tabs": "",
+                "lockdown_full": "",
+                "lockdown_member": "",
+                "lockdown_help_tabs": "",
+                "lockdown_help_full": "",
+                "lockdown_help_member": "",
+                "lockdown_admin_fallback_note": ""
             },
             "permissions": {
                 "bypass_profile_visibility": "Profil görünürlüğü kısıtlamalarını aş"
@@ -62,7 +72,11 @@
                     "private_profile_help": "Yöneticinin seçtiği profil sekmelerini kimlerin görebileceğini belirle. Avatarın ve profil üstbilgin görünür kalır. Sen ve görünürlük kısıtlamalarını aşma izni olan kullanıcılar erişmeye devam edebilirsiniz.",
                     "private_profile_help_members": "Etkinleştirildiğinde, yöneticinin seçtiği profil sayfalarını yalnızca giriş yapmış üyeler görüntüleyebilir. Ziyaretçilerden giriş yapmaları istenir.",
                     "private_profile_help_private": "Etkinleştirildiğinde, yöneticinin seçtiği profil sayfalarını yalnızca sen, yöneticiler ve görünürlük kısıtlamalarını aşma izni olan kullanıcılar görüntüleyebilir.",
+                    "private_profile_help_full_members": "",
+                    "private_profile_help_full_private": "",
                     "private_profile_help_public": "Devre dışı bırakıldığında bu profil sayfaları herkese açık olur. Avatarın ve profil üstbilgin her iki durumda da görünür kalır.",
+                    "full_lockdown_description": "",
+                    "full_lockdown_help": "",
                     "option_default": "Forumun varsayılanı ({level})",
                     "option_everyone": "Herkes",
                     "option_members": "Yalnızca üyeler",
@@ -70,7 +84,12 @@
                 }
             },
             "profile_is_private": "Bu profil gizli.",
-            "profile_members_only": "Bu profili yalnızca üyeler görüntüleyebilir. Görüntülemek için lütfen giriş yapın."
+            "profile_members_only": "Bu profili yalnızca üyeler görüntüleyebilir. Görüntülemek için lütfen giriş yapın.",
+            "locked_title": "",
+            "locked_description": "",
+            "locked_members_only": "",
+            "card_is_private": "",
+            "card_members_only": ""
         }
     }
 }

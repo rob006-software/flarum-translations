@@ -1,13 +1,30 @@
 {
     "huseyinfiliz-custom-profile-page": {
         "admin": {
+            "tabs": {
+                "general": "",
+                "template": "",
+                "pages": ""
+            },
+            "sections": {
+                "appearance": "",
+                "appearance_description": "",
+                "formatting": "",
+                "formatting_description": "",
+                "template": "",
+                "template_description": ""
+            },
             "settings": {
                 "tab_title": "ชื่อแท็บ Profile",
                 "tab_icon": "Tab Icon (FontAwesome class)",
                 "tab_icon_help": "ตัวอย่าง: fas fa-file-alt, fas fa-user, fas fa-star",
                 "url_slug": "URL Slug",
                 "url_slug_help": "เส้นทาง URL สำหรับหน้าเพิ่มเติม (เช่น 'customPage' ทำให้ /u/username/customPage) ใช้เฉพาะตัวอักษร ตัวเลข ขีดกลาง และเครื่องหมายขีดเส้นใต้",
+                "url_slug_invalid": "",
+                "url_slug_reserved": "",
+                "preview_label": "",
                 "content_format": "รูปแบบเนื้อหา",
+                "content_format_invalid": "",
                 "format_markdown": "Markdown",
                 "format_html": "HTML",
                 "format_text": "Plain Text",
@@ -17,6 +34,24 @@
                 "default_template_help": "เนื้อหานี้จะปรากฏโดยอัตโนมัติใน editor เมื่อผู้ใช้สร้าง custom page เป็นครั้งแรก ปล่อยว่างไว้สำหรับ editor ว่างเปล่า",
                 "enable_media_embeds": "เปิดใช้งาน Media Embeds",
                 "enable_media_embeds_help": "แปลง YouTube links ไปยัง embedded video players โดยอัตโนมัติ หากปิดใช้งาน ลิงก์จะแสดงเป็น regular text links"
+            },
+            "pages": {
+                "title": "",
+                "refresh": "",
+                "count": "",
+                "column_user": "",
+                "column_preview": "",
+                "column_updated": "",
+                "column_actions": "",
+                "empty": "",
+                "empty_content": "",
+                "unknown_user": "",
+                "view_button": "",
+                "delete_button": "",
+                "delete_confirm": "",
+                "deleted_message": "",
+                "load_more": "",
+                "load_error": ""
             },
             "permissions": {
                 "edit_own": "แก้ไข custom profile page ของตนเอง",
@@ -41,7 +76,21 @@
                 "error": "ล้มเหลวในการบันทึกการเปลี่ยนแปลง โปรดลองอีกครั้ง",
                 "markdown_help": "คุณสามารถใช้ Markdown formatting: **bold**, *italic*, [link](url), `code` เป็นต้น",
                 "html_help": "คุณสามารถใช้ HTML tags ต่อไปนี้: {tags}",
-                "text_help": "Plain text เท่านั้น ไม่อนุญาต HTML หรือ Markdown formatting"
+                "text_help": "Plain text เท่านั้น ไม่อนุญาต HTML หรือ Markdown formatting",
+                "toolbar": {
+                    "heading": "",
+                    "bold": "",
+                    "italic": "",
+                    "strikethrough": "",
+                    "quote": "",
+                    "spoiler": "",
+                    "code": "",
+                    "link": "",
+                    "image": "",
+                    "bulleted_list": "",
+                    "numbered_list": "",
+                    "mention": ""
+                }
             },
             "errors": {
                 "permission_denied": "คุณไม่มีสิทธิ์ในการดูหน้านี้",

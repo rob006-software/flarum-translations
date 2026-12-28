@@ -1,13 +1,30 @@
 {
     "huseyinfiliz-custom-profile-page": {
         "admin": {
+            "tabs": {
+                "general": "",
+                "template": "",
+                "pages": ""
+            },
+            "sections": {
+                "appearance": "",
+                "appearance_description": "",
+                "formatting": "",
+                "formatting_description": "",
+                "template": "",
+                "template_description": ""
+            },
             "settings": {
                 "tab_title": "Название страницы в профиле",
                 "tab_icon": "Иконка страницы",
                 "tab_icon_help": "Примеры: fas fa-file-alt, fas fa-user, fas fa-star",
                 "url_slug": "Ссылка",
                 "url_slug_help": "URL-путь для пользовательской страницы (например, «customPage» создаст адрес /u/имя_пользователя/customPage). Используйте только буквы, цифры, дефисы и подчёркивание.",
+                "url_slug_invalid": "",
+                "url_slug_reserved": "",
+                "preview_label": "",
                 "content_format": "Формат контента",
+                "content_format_invalid": "",
                 "format_markdown": "Markdown",
                 "format_html": "HTML",
                 "format_text": "Обычный текст",
@@ -17,6 +34,24 @@
                 "default_template_help": "Это содержимое автоматически появится в редакторе, когда пользователи впервые создадут пользовательскую страницу. Оставьте пустым, чтобы создавалась чистая страница.",
                 "enable_media_embeds": "Включить встраивание медиа",
                 "enable_media_embeds_help": "Автоматически преобразовывать ссылки YouTube во встроенный видеоплеер. Если функция отключена, ссылки будут отображаться как обычный текст."
+            },
+            "pages": {
+                "title": "",
+                "refresh": "",
+                "count": "",
+                "column_user": "",
+                "column_preview": "",
+                "column_updated": "",
+                "column_actions": "",
+                "empty": "",
+                "empty_content": "",
+                "unknown_user": "",
+                "view_button": "",
+                "delete_button": "",
+                "delete_confirm": "",
+                "deleted_message": "",
+                "load_more": "",
+                "load_error": ""
             },
             "permissions": {
                 "edit_own": "Редактирование собственной кастомной страницы",
@@ -41,7 +76,21 @@
                 "error": "Не удалось сохранить. Попробуйте ещё раз.",
                 "markdown_help": "Можно использовать форматирование Markdown: **bold**, *italic*, [link](url), `code` и другие.",
                 "html_help": "Можно использовать следующие HTML-теги: {tags}",
-                "text_help": "Только обычный текст."
+                "text_help": "Только обычный текст.",
+                "toolbar": {
+                    "heading": "",
+                    "bold": "",
+                    "italic": "",
+                    "strikethrough": "",
+                    "quote": "",
+                    "spoiler": "",
+                    "code": "",
+                    "link": "",
+                    "image": "",
+                    "bulleted_list": "",
+                    "numbered_list": "",
+                    "mention": ""
+                }
             },
             "errors": {
                 "permission_denied": "Недостаточно прав для просмотра страницы",

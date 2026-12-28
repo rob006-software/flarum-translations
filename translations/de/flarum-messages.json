@@ -75,9 +75,12 @@
                     "recipients": "Teilnehmer",
                     "remove_button": "{name} entfernen",
                     "remove_confirmation": "{name} aus dieser Unterhaltung entfernen? Die Person sieht diese Unterhaltung dann nicht mehr und wird auch nicht über neue Nachrichten darin benachrichtigt, es sei denn, jemand fügt sie erneut hinzu. Ihre bisherigen Beiträge bleiben erhalten.",
+                    "remove_confirmation_title": "",
                     "title": "Konversationsdetails"
                 },
+                "leave_confirm_button": "",
                 "leave_confirmation": "Diese Unterhaltung verlassen? Dann wirst du sie nicht mehr sehen und auch nicht mehr über neue Nachrichten darin benachrichtigt. Was du geschrieben hast, bleibt für die anderen sichtbar.",
+                "leave_confirmation_title": "",
                 "members_button": "{count, plural, one {# Mitglied} other {# Mitglieder}}",
                 "back_label": "Zurück"
             },
@@ -106,8 +109,10 @@
             "message_controls": {
                 "delete_button": "=> core.ref.delete",
                 "delete_confirmation": "Möchtest du diese Nachricht wirklich löschen? Sie kann wiederhergestellt werden.",
+                "delete_confirmation_title": "",
                 "delete_forever_button": "=> core.ref.delete_forever",
                 "delete_forever_confirmation": "Möchtest du diese Nachricht wirklich endgültig löschen? Diese Aktion kann nicht rückgängig gemacht werden.",
+                "delete_forever_confirmation_title": "",
                 "edit_button": "=> core.ref.edit",
                 "report_button": "Melden",
                 "restore_button": "=> core.ref.restore"

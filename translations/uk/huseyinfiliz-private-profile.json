@@ -36,7 +36,17 @@
                 "api_request": "Потрібен захист API для іншого розширення? Залиште запит в <a>обговоренні Private Profile</a>. Укажіть назву розширення й додайте посилання на його сторінку.",
                 "option_everyone": "Усі",
                 "option_members": "Лише для учасників",
-                "option_private": "Приватний"
+                "option_private": "Приватний",
+                "hide_user_card_label": "",
+                "hide_user_card_help": "",
+                "lockdown_mode_label": "",
+                "lockdown_tabs": "",
+                "lockdown_full": "",
+                "lockdown_member": "",
+                "lockdown_help_tabs": "",
+                "lockdown_help_full": "",
+                "lockdown_help_member": "",
+                "lockdown_admin_fallback_note": ""
             },
             "permissions": {
                 "bypass_profile_visibility": "Обходити обмеження видимості профілю"
@@ -62,7 +72,11 @@
                     "private_profile_help": "Виберіть, хто може переглядати вкладки профілю, вибрані адміністратором. Ваш аватар і заголовок профілю залишаються видимими. Ви й користувачі з дозволом обходити обмеження зберігаєте доступ.",
                     "private_profile_help_members": "Якщо ввімкнено, вибрані адміністратором сторінки профілю можуть переглядати лише учасники, які ввійшли. Гості побачать прохання увійти.",
                     "private_profile_help_private": "Якщо ввімкнено, вибрані адміністратором сторінки профілю можете переглядати лише ви, адміністратори й користувачі з дозволом обходити обмеження.",
+                    "private_profile_help_full_members": "",
+                    "private_profile_help_full_private": "",
                     "private_profile_help_public": "Якщо вимкнено, ці сторінки профілю загальнодоступні. Ваш аватар і заголовок профілю видно в обох випадках.",
+                    "full_lockdown_description": "",
+                    "full_lockdown_help": "",
                     "option_default": "Типово для форуму ({level})",
                     "option_everyone": "Усі",
                     "option_members": "Лише для учасників",
@@ -70,7 +84,12 @@
                 }
             },
             "profile_is_private": "Цей профіль є приватним.",
-            "profile_members_only": "Цей профіль може переглядати лише учасник форуму. Увійдіть, щоб переглянути його."
+            "profile_members_only": "Цей профіль може переглядати лише учасник форуму. Увійдіть, щоб переглянути його.",
+            "locked_title": "",
+            "locked_description": "",
+            "locked_members_only": "",
+            "card_is_private": "",
+            "card_members_only": ""
         }
     }
 }

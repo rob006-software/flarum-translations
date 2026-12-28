@@ -11,11 +11,13 @@
             "edit_tag": {
                 "color_label": "",
                 "delete_tag_button": "",
+                "delete_tag_confirm_button": "",
                 "default_sort_label": "",
                 "default_sort_none": "",
                 "default_sort_text": "",
                 "default_sort_unavailable": "",
                 "delete_tag_confirmation": "",
+                "delete_tag_confirmation_title": "",
                 "description_label": "",
                 "hide_label": "",
                 "icon_label": "",
@@ -72,7 +74,8 @@
         },
         "api": {
             "cannot_change_is_primary_message": "",
-            "parent_must_be_primary_message": ""
+            "parent_must_be_primary_message": "",
+            "parent_tag_required_message": ""
         },
         "forum": {
             "all_tags": {

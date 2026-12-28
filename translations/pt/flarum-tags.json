@@ -11,11 +11,13 @@
             "edit_tag": {
                 "color_label": "=> core.ref.color",
                 "delete_tag_button": "Eliminar Etiqueta",
+                "delete_tag_confirm_button": "",
                 "default_sort_label": "Ordenação predefinida",
                 "default_sort_none": "Usar a opção predefinida do fórum",
                 "default_sort_text": "Como as discussões desta etiqueta são ordenadas quando alguém chega sem ter escolhido, por si próprio, um critério de ordenação.",
                 "default_sort_unavailable": "{sort} (já não está disponível)",
                 "delete_tag_confirmation": "Tem a certeza de que pretende eliminar esta etiqueta? As discussões da etiqueta NÃO serão eliminadas.",
+                "delete_tag_confirmation_title": "",
                 "description_label": "Descrição",
                 "hide_label": "Esconder de Todas as Discussões",
                 "icon_label": "=> core.ref.icon",
@@ -72,7 +74,8 @@
         },
         "api": {
             "cannot_change_is_primary_message": "Uma etiqueta torna-se primária ou secundária alterando a sua ordem.",
-            "parent_must_be_primary_message": "O elemento-pai deve ser uma etiqueta principal que não seja, ela própria, um elemento-filho."
+            "parent_must_be_primary_message": "O elemento-pai deve ser uma etiqueta principal que não seja, ela própria, um elemento-filho.",
+            "parent_tag_required_message": ""
         },
         "forum": {
             "all_tags": {

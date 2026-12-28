@@ -1,13 +1,30 @@
 {
     "huseyinfiliz-custom-profile-page": {
         "admin": {
+            "tabs": {
+                "general": "",
+                "template": "",
+                "pages": ""
+            },
+            "sections": {
+                "appearance": "",
+                "appearance_description": "",
+                "formatting": "",
+                "formatting_description": "",
+                "template": "",
+                "template_description": ""
+            },
             "settings": {
                 "tab_title": "Profil lap címe",
                 "tab_icon": "Lapikon (FontAwesome osztály)",
                 "tab_icon_help": "Például: fas fa-file-alt, fas fa-user, fas fa-star",
                 "url_slug": "Keresőbarát webcím",
                 "url_slug_help": "Az egyéni oldal webcíme (például a „customPage”-ből /u/username/customPage lesz). Csak betűt, számot, kötőjelet és aláhúzást használjon.",
+                "url_slug_invalid": "",
+                "url_slug_reserved": "",
+                "preview_label": "",
                 "content_format": "Tartalomformátum",
+                "content_format_invalid": "",
                 "format_markdown": "Markdown",
                 "format_html": "HTML",
                 "format_text": "Egyszerű szöveg",
@@ -17,6 +34,24 @@
                 "default_template_help": "Ez a tartalom automatikusan meg fog jelenni a szerkesztőben, ha a felhasználók létrehozzák az első egyéni oldalukat. Hagyja üresen, hogy üres maradjon a szerkesztő.",
                 "enable_media_embeds": "Médiabeágyazások engedélyezése",
                 "enable_media_embeds_help": "YouTube-hivatkozások automatikus átalakítása beágyazott videólejátszóvá. Ha ki van kapcsolva, akkor a hivatkozások szokásos szöveghivatkozásként jelennek meg."
+            },
+            "pages": {
+                "title": "",
+                "refresh": "",
+                "count": "",
+                "column_user": "",
+                "column_preview": "",
+                "column_updated": "",
+                "column_actions": "",
+                "empty": "",
+                "empty_content": "",
+                "unknown_user": "",
+                "view_button": "",
+                "delete_button": "",
+                "delete_confirm": "",
+                "deleted_message": "",
+                "load_more": "",
+                "load_error": ""
             },
             "permissions": {
                 "edit_own": "Saját egyéni profiloldal szerkesztése",
@@ -41,7 +76,21 @@
                 "error": "Nem sikerült a változtatások mentése. Próbálja újra.",
                 "markdown_help": "Használhat Markdown formázást: **félkövér**, *dőlt*, [hivatkozás](webcím), `kód` stb.",
                 "html_help": "Használhatja a következő HTML-címkéket: {tags}",
-                "text_help": "Csak egyszerű szöveg. A HTML vagy Markdown formázás nem támogatott."
+                "text_help": "Csak egyszerű szöveg. A HTML vagy Markdown formázás nem támogatott.",
+                "toolbar": {
+                    "heading": "",
+                    "bold": "",
+                    "italic": "",
+                    "strikethrough": "",
+                    "quote": "",
+                    "spoiler": "",
+                    "code": "",
+                    "link": "",
+                    "image": "",
+                    "bulleted_list": "",
+                    "numbered_list": "",
+                    "mention": ""
+                }
             },
             "errors": {
                 "permission_denied": "Nincs engedélye, hogy megtekintse ezt az oldalt",
