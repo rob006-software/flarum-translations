@@ -2,41 +2,41 @@
     "flarum-flags": {
         "admin": {
             "permissions": {
-                "flag_posts_label": "Sinalizar posts",
-                "view_flags_label": "Ver posts sinalizados"
+                "flag_posts_label": "Denunciar posts",
+                "view_flags_label": "Ver posts denunciados"
             },
             "settings": {
-                "flag_own_posts_label": "Permitir que os utilizadores sinalizem as suas próprias publicações",
+                "flag_own_posts_label": "Permitir que os utilizadores denunciem as suas próprias publicações",
                 "guidelines_url_label": "URL das Regras da Comunidade",
-                "title": "Configurações de Sinalização"
+                "title": "Configurações de Denúncias"
             }
         },
         "forum": {
             "flag_post": {
-                "confirmation_message": "Obrigado por sinalizar este post. Nossos moderadores olharão ele.",
+                "confirmation_message": "Obrigado por denunciar este post. Os nossos moderadores irão analisar a situação.",
                 "dismiss_button": "=> core.ref.okay",
-                "reason_details_label": "",
+                "reason_details_label": "Detalhes",
                 "reason_details_placeholder": "Detalhes adicionais (opcional)",
                 "reason_inappropriate_label": "Inapropriado",
                 "reason_inappropriate_text": "Este post é ofensivo, abusivo, ou viola nossas <a>regras da comunidade</a>.",
-                "reason_inappropriate_text_no_guidelines": "Esta publicação é ofensivo ou abusivo.",
-                "reason_missing_message": "Forneça alguns detalhes para nossos moderadores.",
+                "reason_inappropriate_text_no_guidelines": "Este post é ofensivo ou abusivo.",
+                "reason_missing_message": "Por favor, forneça alguns detalhes para os nossos moderadores.",
                 "reason_off_topic_label": "Fora do Assunto",
-                "reason_off_topic_text": "Este post não é relevante à discussão atual e deve ser movido para outro lugar.",
-                "reason_other_label": "Outro",
+                "reason_off_topic_text": "Este post não é relevante para a discussão atual e deve ser movido para outro local.",
+                "reason_other_label": "Outro (por favor, especifique)",
                 "reason_spam_label": "Spam",
                 "reason_spam_text": "Este post é uma propaganda.",
                 "submit_button": "=> flarum-flags.ref.flag_post",
                 "title": "=> flarum-flags.ref.flag_post"
             },
             "flagged_posts": {
-                "empty_text": "Sem Sinalizações",
+                "empty_text": "Sem Denúncias",
                 "item_text": "{username} em <em>{discussion}</em>",
                 "title": "=> flarum-flags.ref.flagged_posts",
                 "tooltip": "=> flarum-flags.ref.flagged_posts"
             },
             "post": {
-                "dismiss_flag_button": "Desfazer Sinalização",
+                "dismiss_flag_button": "Dispensar Denúncia",
                 "flagged_by_text": "{username} sinalizou",
                 "flagged_by_with_reason_text": "{username} sinalizou como {reason}"
             },
