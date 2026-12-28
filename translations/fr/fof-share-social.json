@@ -8,22 +8,22 @@
                 },
                 "link": {
                     "label": "Lien",
-                    "description": ""
+                    "description": "L'adresse qui est partagée, et si les utilisateurs peuvent la copier."
                 },
                 "networks": {
-                    "label": "",
-                    "description": ""
+                    "label": "Réseaux activés",
+                    "description": "Un espace où les utilisateurs peuvent partager des discussions. Des extensions peuvent ajouter des fonctionnalités supplémentaires."
                 }
             },
             "settings": {
                 "canonical-urls": "Utiliser des URL canoniques pour le partage",
                 "plain-copy": "Afficher la copie de l'URL en clair",
                 "default-option": "Option de partage par défaut",
-                "default-option-help": "Le choix d'une option par défaut convertira la fenêtre en un bouton déroulant.\nSi l'option « Partage natif » est sélectionnée, elle ne sera affichée que si le navigateur la prend en charge, sinon la fenêtre d'origine sera rétablie.\n"
+                "default-option-help": "Le choix d'une option par défaut convertira la fenêtre en un bouton déroulant. L'option doit également être activée dans l'onglet « Réseaux », sinon la fenêtre est utilisée.\nLa fonction « Partage natif » nécessite également un navigateur qui la prenne en charge ; et utilise la fenêtre dans tous les autres cas.\n"
             },
             "tabs": {
-                "general": "",
-                "networks": ""
+                "general": "Général",
+                "networks": "Réseaux"
             }
         },
         "forum": {
@@ -34,18 +34,18 @@
             "modal": {
                 "title": "Partager",
                 "copy_button": "Copier",
-                "copy_success": "",
-                "copy_error": "",
-                "url_label": ""
+                "copy_success": "Lien copié.",
+                "copy_error": "Impossible de copier le lien. Sélectionnez-le et copiez-le manuellement.",
+                "url_label": "Lien vers cette discussion"
             },
-            "share_error": ""
+            "share_error": "Échec du partage. Veuillez réessayer."
         },
         "lib": {
             "networks": {
                 "facebook": "Facebook",
                 "twitter": "X (anciennement Twitter)",
-                "bluesky": "",
-                "mastodon": "",
+                "bluesky": "Bluesky",
+                "mastodon": "Mastodon",
                 "linkedin": "LinkedIn",
                 "reddit": "Reddit",
                 "whatsapp": "WhatsApp",
