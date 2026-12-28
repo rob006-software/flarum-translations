@@ -1613,6 +1613,9 @@ return [
 		'beta' => 'https://raw.githubusercontent.com/u0-ani-nya/ani-nya_i18n/1.3.5-beta/locale/en.yml',
 		'__builtInLanguages' => ['zh_Hans'],
 	],
+	'unirate-currency' => [
+		'tag' => 'https://raw.githubusercontent.com/rob-unirateapi/flarum-unirate/v0.1.0/locale/en.yml',
+	],
 	'vlssu-cravatar' => [
 		'tag' => 'https://raw.githubusercontent.com/vlssu/flarum-cravatar/v2.0.0/resources/locale/en.yml',
 		'__builtInLanguages' => ['zh_Hans'],
