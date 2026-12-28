@@ -188,6 +188,10 @@ return [
 	'datlechin-who-replied' => [
 		'tag' => 'https://raw.githubusercontent.com/datlechin/flarum-who-replied/v2.0.0/locale/en.yml',
 	],
+	'dshovchko-image-migrate' => [
+		'tag' => 'https://raw.githubusercontent.com/dshovchko/flarum-image-migrate/v2.0.0/locale/en.yml',
+		'__builtInLanguages' => ['uk'],
+	],
 	'edgeinfinity-dice' => [
 		'tag' => 'https://raw.githubusercontent.com/edgeinfinity1/flarum-dice/v0.1.1/locale/en.yml',
 		'__builtInLanguages' => ['zh_Hans'],
