@@ -5,8 +5,8 @@
             "seeds": "Seeds:",
             "leeches": "Leeches:",
             "completed": "Heruntergeladen:",
-            "size": "Größe:",
-            "clicks": "Klicks:",
+            "size": "Größe",
+            "clicks": "Klicks",
             "checking": "",
             "checked": "",
             "checked_silent": "",
@@ -40,7 +40,7 @@
             "rename": {
                 "tooltip": "Torrent umbenennen",
                 "modal_title": "Torrent umbenennen",
-                "label": "Benutzerdefinierter Name:",
+                "label": "Name in diesem Beitrag",
                 "save": "Speichern",
                 "restore": "Ursprünglichen Namen wiederherstellen",
                 "cancel": "Abbrechen"
@@ -56,7 +56,7 @@
                 "not_author": "",
                 "invalid_name": "",
                 "rename_failed": "",
-                "invalid_magnet": "Ungültiges Magnet-Link-Format",
+                "invalid_magnet": "Dies ist kein gültiger Magnet-Link.",
                 "no_trackers": "Der Magnet-Link enthält keine Tracker",
                 "no_http_trackers": "Es sind keine HTTP(S)-Tracker verfügbar",
                 "no_response": "Kein Tracker hat geantwortet",
