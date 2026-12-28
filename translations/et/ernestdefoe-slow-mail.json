@@ -19,7 +19,7 @@
                 "daily_limit_help": "",
                 "new_pals_daily": "",
                 "new_pals_daily_help": "",
-                "privacy": "",
+                "privacy": "Privaatsus",
                 "privacy_help": "",
                 "backup": "",
                 "backup_help": ""
@@ -30,56 +30,56 @@
             "page": {
                 "title": "",
                 "intro": "",
-                "write": "",
+                "write": "Kirjuta kiri",
                 "back": "",
                 "guest": ""
             },
             "tabs": {
-                "inbox": "",
-                "outbox": "",
-                "pals": "",
+                "inbox": "Saabunud",
+                "outbox": "Väljuvad",
+                "pals": "Kirjasõbrad",
                 "reports": ""
             },
             "envelope": {
-                "from": "",
-                "to": "",
-                "someone": "",
-                "arrived": "",
+                "from": "Saatja",
+                "to": "Saaja",
+                "someone": "Endine liige",
+                "arrived": "Saabunud {date}",
                 "travelled": "",
-                "new": "",
-                "reply": ""
+                "new": "Uus",
+                "reply": "Vasta"
             },
             "inbox": {
-                "empty": "",
+                "empty": "Sinu kirjakastu on tühi.",
                 "empty_hint": ""
             },
             "outbox": {
                 "empty": "",
                 "empty_hint": "",
-                "sent": "",
-                "arrives_in": "",
-                "delivered": "",
-                "returned": ""
+                "sent": "Saadetud {date}",
+                "arrives_in": "Saabub {time}",
+                "delivered": "Kohale toimetatud {date}",
+                "returned": "Tagastatud saatjale"
             },
             "letter": {
-                "sent": "",
-                "sent_from": "",
+                "sent": "Saadetud {date}",
+                "sent_from": "Saadetud {date} kohast {place}",
                 "arrived": "",
                 "unreadable": "",
-                "reply": "",
-                "all_letters": "",
+                "reply": "Vasta",
+                "all_letters": "Kõik kirjad",
                 "put_away": "",
                 "block": "",
                 "block_confirm": "",
                 "blocked": "",
                 "unblocked": "",
-                "skip": "",
+                "skip": "Ava see kohe",
                 "report": ""
             },
             "report": {
                 "title": "",
                 "explain": "",
-                "reason": "",
+                "reason": "Mis on valesti (valikuline)",
                 "block": "",
                 "send": "",
                 "done": ""
@@ -88,71 +88,71 @@
                 "intro": "",
                 "none": "",
                 "line": "",
-                "sender_profile": "",
-                "resolve": ""
+                "sender_profile": "Saatja profiil",
+                "resolve": "Valmis"
             },
             "write": {
-                "title": "",
+                "title": "Kirjuta kiri",
                 "reply_title": "",
-                "search": "",
-                "no_results": "",
-                "change": "",
-                "stamp": "",
-                "letter": "",
-                "placeholder": "",
-                "count": "",
+                "search": "Kirjuta liikme nimi",
+                "no_results": "Kedagi sellise nimega pole.",
+                "change": "Muuda",
+                "stamp": "Vali mark",
+                "letter": "Sinu kiri",
+                "placeholder": "Tere {name},",
+                "count": "{count} / {max}",
                 "measuring": "",
                 "takes": "",
                 "route": "",
                 "no_map": "",
-                "send": "",
+                "send": "Saada see",
                 "sent": "",
-                "done": ""
+                "done": "Armas"
             },
             "pals": {
                 "none": "",
                 "meta": "",
-                "write": ""
+                "write": "Kirjuta kasutajale {name}"
             },
             "pal": {
                 "title": "",
                 "count": "",
-                "block": "",
+                "block": "Peata kirjutamine",
                 "unblock": ""
             },
             "seek": {
                 "title": "",
                 "intro": "",
-                "interests": "",
+                "interests": "Sinu huvid",
                 "interests_placeholder": "",
                 "where": "",
                 "region": {
                     "anywhere": "",
-                    "country": "",
-                    "continent": "",
-                    "far": ""
+                    "country": "Minu riigis",
+                    "continent": "Minu kontinendil",
+                    "far": "Teisel kontinendil"
                 },
                 "needs_map": "",
                 "join": "",
-                "save": "",
+                "save": "Salvesta",
                 "listed": "",
-                "edit": "",
+                "edit": "Muuda",
                 "stop": "",
                 "no_matches": "",
-                "write": ""
+                "write": "Kirjuta"
             },
             "settings": {
                 "accept": "",
-                "accept_everyone": "",
+                "accept_everyone": "Kõik",
                 "accept_pals": "",
-                "accept_nobody": "",
+                "accept_nobody": "Mitte keegi",
                 "accept_help": "",
                 "notify_arrived": "",
                 "notify_delivered": "",
                 "notify_reported": ""
             },
             "controls": {
-                "write": ""
+                "write": "Kirjuta kiri"
             },
             "notification": {
                 "arrived": "",
@@ -160,24 +160,24 @@
                 "reported": ""
             },
             "time": {
-                "within_hour": "",
+                "within_hour": "vähem kui tund",
                 "hours": "",
                 "days": ""
             },
             "stamps": {
-                "home": "",
-                "lighthouse": "",
-                "mountain": "",
-                "wave": "",
-                "balloon": "",
-                "fox": "",
-                "cactus": "",
-                "blossom": "",
-                "aurora": "",
-                "owl": "",
-                "teapot": "",
+                "home": "Kodu",
+                "lighthouse": "Majakas",
+                "mountain": "Mägine koidik",
+                "wave": "Suur laine",
+                "balloon": "Õhupall",
+                "fox": "Rebane",
+                "cactus": "Kõrbe õieke",
+                "blossom": "Kirsiõis",
+                "aurora": "Virmalised",
+                "owl": "Öine öökull",
+                "teapot": "Teekann",
                 "moon": "",
-                "whale": ""
+                "whale": "Vaal"
             },
             "errors": {
                 "slow_mail_not_accepting": "",
@@ -191,15 +191,15 @@
                 "slow_mail_already_listed": "",
                 "slow_mail_in_transit": "",
                 "slow_mail_key_missing": "",
-                "not_found": "",
-                "generic": ""
+                "not_found": "See kiri pole siin.",
+                "generic": "Midagi läks valesti. Palun proovi uuesti."
             }
         },
         "email": {
             "arrived": {
                 "subject": "",
                 "body": "",
-                "open": ""
+                "open": "Ava see"
             }
         },
         "lib": {
