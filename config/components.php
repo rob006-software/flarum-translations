@@ -1278,7 +1278,7 @@ return [
 		'tag' => 'https://linkrobins.com/KBExit/flarum-referral/raw/v2.0.1/locale/en.yml',
 	],
 	'kbexit-shoutbox' => [
-		'tag' => 'https://linkrobins.com/KBExit/flarum-shoutbox/raw/v2.0.2/locale/en.yml',
+		'tag' => 'https://linkrobins.com/KBExit/flarum-shoutbox/raw/v2.0.3/locale/en.yml',
 	],
 	'kbexit-support' => [
 		'tag' => 'https://linkrobins.com/KBExit/flarum-support/raw/v2.1.0/locale/en.yml',
