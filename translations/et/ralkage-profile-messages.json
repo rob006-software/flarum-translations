@@ -2,7 +2,7 @@
     "ralkage-profile-messages": {
         "admin": {
             "permissions": {
-                "post_label": "",
+                "post_label": "Postita profiili sõnumeid",
                 "delete_own_label": "Oma profiilisõnumite kustutamine",
                 "edit_any_label": "Kõigi profiilisõnumite muutmine"
             }
@@ -15,38 +15,38 @@
             },
             "composer": {
                 "placeholder": "",
-                "submit_button": "",
-                "save_button": "",
+                "submit_button": "Postita sõnum",
+                "save_button": "Salvesta muudatused",
                 "heading": "",
                 "reply_heading": "",
-                "edit_heading": "",
+                "edit_heading": "Muuda sõnumit",
                 "confirm_exit": "",
-                "posted_message": "",
-                "preview_heading": "",
-                "saved_message": "",
-                "validation_empty": "",
-                "validation_too_long": "",
+                "posted_message": "Sinu sõnum on postitatud.",
+                "preview_heading": "Eelvaade",
+                "saved_message": "Sinu sõnumit on uuendatud.",
+                "validation_empty": "Sõnum ei saa olla tühi.",
+                "validation_too_long": "Sõnum ei saa olla pikem kui 2000 märki.",
                 "validation_blocked": ""
             },
             "message": {
-                "delete_button": "",
+                "delete_button": "Kustuta",
                 "delete_confirm": "",
-                "edit_button": "",
-                "reply_button": "",
-                "reply_placeholder": "",
-                "reply_submit": "",
+                "edit_button": "Muuda",
+                "reply_button": "Vasta",
+                "reply_placeholder": "Kirjuta vastus...",
+                "reply_submit": "Vasta",
                 "report_button": "",
-                "permalink_button": "",
-                "permalink_copied": "",
+                "permalink_button": "Püsilink",
+                "permalink_copied": "Link kopeeriti lõpikelauale.",
                 "show_replies": "",
-                "hide_replies": ""
+                "hide_replies": "Peida vastused"
             },
             "report": {
                 "title": "",
-                "reason_inappropriate": "",
-                "reason_spam": "",
-                "reason_harassment": "",
-                "reason_other": "",
+                "reason_inappropriate": "Sobimatu sisu",
+                "reason_spam": "Rämpspostitus",
+                "reason_harassment": "Kiusamine",
+                "reason_other": "Muu",
                 "detail_placeholder": "",
                 "submit_button": "",
                 "success": "",
@@ -58,8 +58,8 @@
                 "new_profile_message_reply_text": ""
             },
             "settings": {
-                "profile_heading": "",
-                "notify_new_profile_message_label": "",
+                "profile_heading": "Profiil",
+                "notify_new_profile_message_label": "Keegi postitab minu profiilile",
                 "block_profile_messages_label": "",
                 "default_view_label": ""
             }
