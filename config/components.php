@@ -208,6 +208,9 @@ return [
 	'ekumanov-markdown-tables' => [
 		'tag' => 'https://raw.githubusercontent.com/ekumanov/flarum-ext-markdown-tables/v1.0.5/locale/en.yml',
 	],
+	'ekumanov-menu-dot' => [
+		'tag' => 'https://raw.githubusercontent.com/ekumanov/flarum-ext-menu-dot/v1.0.6/resources/locale/en.yml',
+	],
 	'ekumanov-new-posts-notice' => [
 		'tag' => 'https://raw.githubusercontent.com/ekumanov/flarum-ext-new-posts-notice/v2.2.3/locale/en.yml',
 	],
