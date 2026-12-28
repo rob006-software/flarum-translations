@@ -732,7 +732,7 @@ return [
 		'tag' => 'https://raw.githubusercontent.com/flarum/gdpr/v2.1.1/resources/locale/en.yml',
 	],
 	'flarum-likes' => [
-		'tag' => 'https://raw.githubusercontent.com/flarum/likes/v2.1.0/locale/en.yml',
+		'tag' => 'https://raw.githubusercontent.com/flarum/likes/v2.1.1/locale/en.yml',
 	],
 	'flarum-lock' => [
 		'tag' => 'https://raw.githubusercontent.com/flarum/lock/v2.1.0/locale/en.yml',
