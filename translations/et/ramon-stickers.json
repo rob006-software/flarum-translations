@@ -8,50 +8,50 @@
                 "show_tooltip_help": ""
             },
             "upload": {
-                "failed": "",
-                "failed_with_error": ""
+                "failed": "Üleslaadimine ebaõnnestus",
+                "failed_with_error": "Üleslaadimine ebaõnnestus: {error}"
             },
             "sticker_section": {
                 "heading_title": "Kleepekad",
                 "import_button": "Impordi",
-                "export_button": "",
-                "export_error": "",
+                "export_button": "Ekspordi ZIP",
+                "export_error": "Eksportimine ebaõnnestus. Palun proovi uuesti.",
                 "import_zip_message": "",
                 "import_stickers_message": "",
-                "importing_message": "",
+                "importing_message": "Importimine, palun oota...",
                 "import_result": "",
-                "import_error_message": "",
+                "import_error_message": "Importimine ebaõnnestus: {error}",
                 "import_unreadable_response": "",
-                "import_invalid_json": "",
-                "network_error": "",
-                "bulk_upload_button": "",
+                "import_invalid_json": "Vigane JSON fail: {error}",
+                "network_error": "Võrgu viga",
+                "bulk_upload_button": "Laadi üles mitu",
                 "bulk_upload_category_prompt": "",
-                "bulk_upload_default_category": "",
-                "bulk_upload_progress": "",
+                "bulk_upload_default_category": "Kleepekad",
+                "bulk_upload_progress": "Üleslaadimine {current}/{total}...",
                 "bulk_upload_done": "",
                 "select_button": "Vali",
                 "cancel_select_button": "Loobu",
-                "delete_selected_button": "",
+                "delete_selected_button": "Kustuta ({count})",
                 "delete_selected_confirm": "",
                 "delete_selected_error": "",
                 "edit_sticker": {
-                    "modal_title": "",
-                    "edit_button": "",
-                    "sticker_category_label": "",
-                    "category_name_label": "",
+                    "modal_title": "Lisa kleepekas",
+                    "edit_button": "Muuda kleepekat",
+                    "sticker_category_label": "Kategooria kood",
+                    "category_name_label": "Kategooria nimi",
                     "sticker_title_label": "",
                     "text_to_replace_label": "",
-                    "path_or_url_label": "",
+                    "path_or_url_label": "Asukoht või URL",
                     "category_help": "",
-                    "upload_label": "",
-                    "upload_button": "",
+                    "upload_label": "Laadi fail üles",
+                    "upload_button": "Vali fail",
                     "upload_help": "",
                     "preview_alt": "Eelvaade",
                     "submit_button": "=> core.ref.save_changes",
-                    "delete_sticker_button": "",
+                    "delete_sticker_button": "Kustuta kleepekas",
                     "delete_sticker_confirmation": "",
                     "saved_message": "=> core.admin.settings.saved_message",
-                    "deleted_message": "",
+                    "deleted_message": "Kleepekas on kustutatud.",
                     "save_error": "",
                     "tgs_notice_title": "",
                     "tgs_notice_body": "",
@@ -59,29 +59,29 @@
                     "external_anim_notice_body": ""
                 },
                 "sticker_list": {
-                    "add_button": "",
+                    "add_button": "Lisa kleepekas",
                     "all_tab": "Kõik",
                     "load_more_button": "=> core.forum.post_stream.load_more_button",
                     "move_category_error": "",
-                    "move_up": "",
-                    "move_down": "",
-                    "rename_button": "",
-                    "rename_code_placeholder": "",
-                    "rename_name_placeholder": "",
+                    "move_up": "Liiguta üles",
+                    "move_down": "Liiguta alla",
+                    "rename_button": "Nimeta kategooria ümber",
+                    "rename_code_placeholder": "kategooria_kood",
+                    "rename_name_placeholder": "Näidatav nimi",
                     "rename_save_button": "Salvesta",
                     "rename_cancel_button": "Loobu",
                     "rename_empty_error": "",
-                    "rename_error": "",
+                    "rename_error": "Ümbernimetamine ebaõnnestus.",
                     "anim_lib": ""
                 }
             }
         },
         "forum": {
             "composer": {
-                "sticker_tooltip": ""
+                "sticker_tooltip": "Sisesta kleepekas"
             },
             "picker": {
-                "no_stickers": ""
+                "no_stickers": "Ühtegi kleepekat ei leitud"
             }
         }
     }
