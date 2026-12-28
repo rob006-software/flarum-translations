@@ -37,24 +37,24 @@
             },
             "post": {
                 "dismiss_flag_button": "Dispensar Denúncia",
-                "flagged_by_text": "{username} sinalizou",
-                "flagged_by_with_reason_text": "{username} sinalizou como {reason}"
+                "flagged_by_text": "Denunciado por {username}",
+                "flagged_by_with_reason_text": "Denunciado por {username} como {reason}"
             },
             "post_controls": {
-                "flag_button": "Sinalizar"
+                "flag_button": "Denunciar"
             }
         },
         "ref": {
-            "flag_post": "Sinalizar Post",
-            "flagged_posts": "Posts Sinalizados"
+            "flag_post": "Denunciar Post",
+            "flagged_posts": "Posts Denunciados"
         }
     },
     "flarum-audit": {
         "lib": {
             "browser": {
                 "post": {
-                    "dismissed_flags": "Descartou as sinalizações do {post} de {postuser} em {discussion}",
-                    "flagged": "Sinalizou o {post} de {postuser} como {reason} em {discussion}"
+                    "dismissed_flags": "Denúncias dispensadas do {post} de {postuser} em {discussion}",
+                    "flagged": "Denunciou o {post} de {postuser} como {reason} em {discussion}"
                 }
             }
         }
