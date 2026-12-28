@@ -1606,7 +1606,7 @@ return [
 		'__builtInLanguages' => ['pl'],
 	],
 	'tryhackx-topic-rating' => [
-		'tag' => 'https://raw.githubusercontent.com/TryHackX/flarum-topic-rating/v2.7.7/locale/en.yml',
+		'tag' => 'https://raw.githubusercontent.com/TryHackX/flarum-topic-rating/v2.7.8/locale/en.yml',
 		'__builtInLanguages' => ['pl'],
 	],
 	'u0-ani-nya-ani-nya_i18n' => [
