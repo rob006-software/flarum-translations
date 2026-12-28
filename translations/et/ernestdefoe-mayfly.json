@@ -7,7 +7,7 @@
                 "3600": "1 tund",
                 "86400": "1 päev",
                 "604800": "1 nädal",
-                "2419200": ""
+                "2419200": "4 nädalat"
             }
         },
         "forum": {
@@ -15,7 +15,7 @@
                 "sent": "",
                 "read": "",
                 "forced": "",
-                "change_button": ""
+                "change_button": "Muuda"
             },
             "controls": {
                 "timer_button": ""
@@ -23,30 +23,30 @@
             "timer_modal": {
                 "title": "",
                 "intro": "",
-                "duration_label": "",
+                "duration_label": "Kustuta sõnumid",
                 "mode_label": "",
-                "mode_sent": "",
+                "mode_sent": "Saatmine",
                 "mode_sent_help": "",
-                "mode_read": "",
+                "mode_read": "Lugemine",
                 "mode_read_help": "",
                 "honesty": "",
-                "save_button": ""
+                "save_button": "Salvesta"
             },
             "chip": {
                 "starts_when_read": "",
                 "label": "",
-                "days": "",
-                "hours": "",
+                "days": "{count}p",
+                "hours": "{count}h",
                 "minutes": ""
             },
             "event": {
                 "on_sent": "",
                 "on_read": "",
                 "off": "",
-                "someone": ""
+                "someone": "Keegi"
             },
             "dialog_list": {
-                "no_messages": "",
+                "no_messages": "Sõnumeid pole",
                 "disappeared": "",
                 "timed_label": ""
             }
@@ -76,8 +76,8 @@
                 "forced_label": "",
                 "forced_help": "",
                 "forced_mode_label": "",
-                "mode_sent": "",
-                "mode_read": "",
+                "mode_sent": "Saatmine",
+                "mode_read": "Lugemine",
                 "limits_heading": "",
                 "limits_text": ""
             }
