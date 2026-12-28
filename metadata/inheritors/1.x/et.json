@@ -1670,12 +1670,21 @@
     "ffans-creator-declarations.json": {
         "ffans-creator-declarations": {
             "forum": {
+                "display": {
+                    "declaration_separator": "d41d8cd98f00b204e9800998ecf8427e 3149e48366e2cde626334831bd6f8bd5",
+                    "reference_notice": "d41d8cd98f00b204e9800998ecf8427e 092f62733c70015c57dd5a8c749602e2",
+                    "reference_summary": "d41d8cd98f00b204e9800998ecf8427e b54d2b19fba685992b4e2bb2142115f1",
+                    "repost_notice": "d41d8cd98f00b204e9800998ecf8427e 7a927b545e91d67420b7f05a040f17dc"
+                },
                 "info_modal": {
+                    "author_note": "d41d8cd98f00b204e9800998ecf8427e f5c037ca23eaad8663b800f9774ebcf9",
+                    "heading": "d41d8cd98f00b204e9800998ecf8427e 04ef8db8c2961bc31aa4420452df36ff",
                     "reference": "d41d8cd98f00b204e9800998ecf8427e 2cb945df942d2d6a4a3591c1805d2630",
                     "source": "d41d8cd98f00b204e9800998ecf8427e 46e8d71e3f5daeddf050ba31ab1adf10"
                 },
                 "modal": {
-                    "link_title_placeholder": "d41d8cd98f00b204e9800998ecf8427e 3b43a81b940dccdf245c608ee46f9ac1"
+                    "link_title_placeholder": "d41d8cd98f00b204e9800998ecf8427e 3b43a81b940dccdf245c608ee46f9ac1",
+                    "selection_count": "d41d8cd98f00b204e9800998ecf8427e af405b3e647c77684c33ac6ec189277b"
                 }
             },
             "lib": {
@@ -1687,8 +1696,26 @@
                     "ai_generated": {
                         "label": "d41d8cd98f00b204e9800998ecf8427e cb5e6c47c8733ca892320d833fed7166"
                     },
+                    "fictional": {
+                        "label": "d41d8cd98f00b204e9800998ecf8427e d9aa1474bc4e57651071d6275f30217e"
+                    },
                     "original": {
                         "label": "d41d8cd98f00b204e9800998ecf8427e caef8ea7cce2f3f77f465810b058f9c5"
+                    },
+                    "personal_opinion": {
+                        "label": "d41d8cd98f00b204e9800998ecf8427e 70df8e720ef23bdde3bb3b1e670927be"
+                    },
+                    "professional": {
+                        "label": "d41d8cd98f00b204e9800998ecf8427e 48574ed2cccda01abe1f43e9e38598e5"
+                    },
+                    "reference": {
+                        "label": "d41d8cd98f00b204e9800998ecf8427e f6d2a5243687300bbbdd55a9c27081a6"
+                    },
+                    "repost": {
+                        "label": "d41d8cd98f00b204e9800998ecf8427e 6f686e11b2324fe5999d87393d5e4b8f"
+                    },
+                    "sensitive": {
+                        "label": "d41d8cd98f00b204e9800998ecf8427e 8371b0e9b727b25a7df82eebe41bc76e"
                     }
                 }
             }
@@ -8859,6 +8886,10 @@
     "kbexit-link-gate.json": {
         "linkrobins-link-gate": {
             "admin": {
+                "settings": {
+                    "fallback_label": "d41d8cd98f00b204e9800998ecf8427e 17c2f1d9b3e3cf6a9aba232f4c64f749",
+                    "html_label": "d41d8cd98f00b204e9800998ecf8427e 3263e3aa4d5d5ae1d26b623d24370a0e"
+                },
                 "translations": {
                     "label": "f5c3d3692fd266a3329a03831a2a1e63 f5c3d3692fd266a3329a03831a2a1e63"
                 }
@@ -9924,10 +9955,41 @@
             "admin": {
                 "permissions": {
                     "delete_own_label": "d41d8cd98f00b204e9800998ecf8427e b4ab887dcee4f8b4e1d67556efa81d95",
-                    "edit_any_label": "d41d8cd98f00b204e9800998ecf8427e 7d8514ba5942d8e446cd5fc1953c7bbe"
+                    "edit_any_label": "d41d8cd98f00b204e9800998ecf8427e 7d8514ba5942d8e446cd5fc1953c7bbe",
+                    "post_label": "d41d8cd98f00b204e9800998ecf8427e aab23b0a4b30280b31ca7404c6600da7"
                 }
             },
             "forum": {
+                "composer": {
+                    "edit_heading": "d41d8cd98f00b204e9800998ecf8427e 1d1c68223ac651d1a8fbd4f073ae2dbf",
+                    "posted_message": "d41d8cd98f00b204e9800998ecf8427e a0cbb77215d8e0cde9abecca225d94b9",
+                    "preview_heading": "d41d8cd98f00b204e9800998ecf8427e 31d20873296ae28b0acb1e85426b01eb",
+                    "save_button": "d41d8cd98f00b204e9800998ecf8427e 74de1b567a9eb714bd1b27b9142f7142",
+                    "saved_message": "d41d8cd98f00b204e9800998ecf8427e 472dd9092ff7db58cdd44fb1f7bab0f4",
+                    "submit_button": "d41d8cd98f00b204e9800998ecf8427e 72cbd489d7d19a5e4029cc9ffd9adf07",
+                    "validation_empty": "d41d8cd98f00b204e9800998ecf8427e 045e878638f7d119328fd385cf552aba",
+                    "validation_too_long": "d41d8cd98f00b204e9800998ecf8427e d1116291ad7bfee0fcd1540ad5336bc9"
+                },
+                "message": {
+                    "delete_button": "d41d8cd98f00b204e9800998ecf8427e d5c28b1c857d9e7a5bde5963ef154813",
+                    "edit_button": "d41d8cd98f00b204e9800998ecf8427e 2181165ed371873df83de3b122e79464",
+                    "hide_replies": "d41d8cd98f00b204e9800998ecf8427e d87d93c40f066ff7781f68dd693d64fd",
+                    "permalink_button": "d41d8cd98f00b204e9800998ecf8427e c4848abff59a94b6c2f211167eb4aef6",
+                    "permalink_copied": "d41d8cd98f00b204e9800998ecf8427e 127144ae15ba2c5c0df19549996c1bf4",
+                    "reply_button": "d41d8cd98f00b204e9800998ecf8427e afecc0afa6f2df7cae139f3975051f0e",
+                    "reply_placeholder": "d41d8cd98f00b204e9800998ecf8427e 94463a9cd2596bae1b7537a75a3475a3",
+                    "reply_submit": "d41d8cd98f00b204e9800998ecf8427e afecc0afa6f2df7cae139f3975051f0e"
+                },
+                "report": {
+                    "reason_harassment": "d41d8cd98f00b204e9800998ecf8427e b4d594a32be7486909a9bb4698394f69",
+                    "reason_inappropriate": "d41d8cd98f00b204e9800998ecf8427e 2303a82ca11d08d13e59e917599d3a8c",
+                    "reason_other": "d41d8cd98f00b204e9800998ecf8427e 0d86e2dc10b8a9662a895dbeee51cdac",
+                    "reason_spam": "d41d8cd98f00b204e9800998ecf8427e b14e4ff2f4a054a6cb80b8fe6e8401c1"
+                },
+                "settings": {
+                    "notify_new_profile_message_label": "d41d8cd98f00b204e9800998ecf8427e eb6ff00819dff5d0e2582611427e3313",
+                    "profile_heading": "d41d8cd98f00b204e9800998ecf8427e ef6caa658ba7ffc69a6c071bc9c80a25"
+                },
                 "user": {
                     "messages_link": "d41d8cd98f00b204e9800998ecf8427e 3521446c6e1756d8f3bffa68727d5846",
                     "messages_load_more_button": "d41d8cd98f00b204e9800998ecf8427e 863d301a32bd9bbd4a6089886a2bbb2e"
