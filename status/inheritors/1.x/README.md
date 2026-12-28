@@ -19,7 +19,7 @@ are fully in sync and are not listed here.
 | [Japanese](ja.md) (`ja`) | 22 | 0 | 2 |
 | [Persian](fa.md) (`fa`) | 1 | 5 | 3 |
 | [Polish](pl.md) (`pl`) | 1 | 0 | 1 |
-| [Portuguese](pt.md) (`pt`) | 0 | 1310 | 45 |
+| [Portuguese](pt.md) (`pt`) | 0 | 1309 | 45 |
 | [Spanish](es.md) (`es`) | 10 | 8 | 3 |
 | [Spanish (formal)](es@formal.md) (`es@formal`) | 10 | 8 | 3 |
 | [Ukrainian](uk.md) (`uk`) | 40 | 14 | 6 |

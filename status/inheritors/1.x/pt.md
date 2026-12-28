@@ -2,7 +2,7 @@
 
 Translations for Portuguese (`pt`) are inherited from Flarum 1.x, but they can be adjusted
 independently after inheritance. This page lists all strings which have the same source string on both
-sides, but do not match between them: **0** are translated differently and **1310** are
+sides, but do not match between them: **0** are translated differently and **1309** are
 translated only in `pt`. Altogether they cover **45** components.
 
 <!-- {% raw %} -->
@@ -42,7 +42,7 @@ translated only in `pt`. Altogether they cover **45** components.
 | `fof-profile-image-crop` | [3](#fof-profile-image-crop-missing) |
 | `fof-pwa` | [17](#fof-pwa-missing) |
 | `fof-seo` | [95](#fof-seo-missing) |
-| `fof-share-social` | [20](#fof-share-social-missing) |
+| `fof-share-social` | [19](#fof-share-social-missing) |
 | `fof-signature` | [17](#fof-signature-missing) |
 | `fof-sitemap` | [4](#fof-sitemap-missing) |
 | `fof-split` | [1](#fof-split-missing) |
@@ -5890,18 +5890,6 @@ These strings are translated only in `pt`, so there is nothing to inherit from F
 
 ```diff
 +Opção de partilha predefinida
-```
-
-#### [`fof-share-social.admin.settings.default-option-help`](https://weblate.rob006.net/translate/flarum2/fof-share-social/pt/?q=context%3A%3D%22fof-share-social.admin.settings.default-option-help%22)
-
-> Choosing a default option will convert the modal into a dropdown button.
-> If "Native Share" is selected, it will only be shown if the browser supports it, otherwise behavior reverts to original modal.
->
-
-```diff
-+Escolher uma opção predefinida transforma o modal num botão com menu suspenso.
-+Se "Partilha nativa" for selecionado, ele só será apresentado se o browser for compatível; caso contrário, o comportamento volta ao modal original.
-+
 ```
 
 #### [`fof-share-social.admin.settings.plain-copy`](https://weblate.rob006.net/translate/flarum2/fof-share-social/pt/?q=context%3A%3D%22fof-share-social.admin.settings.plain-copy%22)
