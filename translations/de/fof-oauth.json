@@ -10,7 +10,7 @@
                 "advanced": {
                     "heading": "Erweitert",
                     "log-oauth-errors-label": "OAuth-Fehler protokollieren",
-                    "log-oauth-errors-help": "Sofern aktiviert, werden OAuth-Fehler im Flarum log erfasst. Dies kann beim Debuggen von OAuth-Problemen hilfreich sein, beinhaltet aber möglicherweise sensible Informationen."
+                    "log-oauth-errors-help": "Unerwartete OAuth-Fehler werden immer in das Flarum-Protokoll geschrieben. Wenn diese Option aktiviert ist, werden auch erwartete Fehler protokolliert, wie beispielsweise ein abgelaufener Anmeldeversuch oder ein bereits verknüpftes Konto."
                 },
                 "only_icons_label": "Nur die Symbole ohne Text auf den Einloggen-Buttons (alternatives Layout) anzeigen",
                 "update_email_from_provider_label": "E-Mail Adresse vom Anbieter aktualisieren",
@@ -130,10 +130,10 @@
                 "bad_verification_code": "Ungültiges oder abgelaufenes Verifizierungs-Token. Bitte versuche es erneut.",
                 "invalid_state": "Ungültiger Zustand. Bitte versuche es erneut.",
                 "already_linked": "Dieses Konto ist bereits mit einem anderen Benutzer verknüpft.",
-                "invalid_email": "",
+                "invalid_email": "Der Anbieter hat keine E-Mail-Adresse angegeben. Bitte überprüfe, ob in deinem Konto eine bestätigte E-Mail-Adresse hinterlegt ist, und versuche es dann erneut.",
                 "provider_misconfigured": "Diese Anmeldemethode ist nicht korrekt eingerichtet. Bitte wende dich an die Administratoren des Forums.",
-                "provider_unavailable": "",
-                "unknown": ""
+                "provider_unavailable": "Der Anmeldeanbieter konnte nicht erreicht werden. Bitte versuche es später erneut.",
+                "unknown": "Bei der Anmeldung über diesen Anbieter ist ein Fehler aufgetreten. Bitte kehre zurück und versuche es erneut."
             }
         },
         "email": {
