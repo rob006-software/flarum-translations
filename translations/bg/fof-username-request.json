@@ -74,6 +74,7 @@
                 "empty_text": "Няма намерени заявки за промяна на името.",
                 "nickname_item_text": "{name} поиска промяна на псевдонима",
                 "nickname_exerpt": "Заявен псевдоним: {requestedName}",
+                "outdated_message": "",
                 "tooltip": "=> fof-username-request.ref.name_change_requests",
                 "title": "=> fof-username-request.ref.name_change_requests",
                 "username_item_text": "{name} поиска промяна на потребителско име",
@@ -95,6 +96,9 @@
             "username_change_request": "Искане за промяна на потребителско име",
             "username_change_requests": "Искания за промяна на потребителско име"
         },
+        "api": {
+            "account_anonymized": ""
+        },
         "email": {
             "body": {
                 "noReasonProvided": "Не е посочена причина.",
@@ -104,6 +108,17 @@
             "subject": {
                 "approved": "{display_name} одобри промяната на вашето потребителско име на {requested_username}",
                 "rejected": "{display_name} отхвърли промяната на вашето потребителско име на {requested_username}"
+            }
+        }
+    },
+    "flarum-gdpr": {
+        "lib": {
+            "data": {
+                "usernamerequests": {
+                    "export_description": "",
+                    "anonymize_description": "",
+                    "delete_description": ""
+                }
             }
         }
     }

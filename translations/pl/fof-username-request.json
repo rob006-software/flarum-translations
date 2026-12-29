@@ -74,6 +74,7 @@
                 "empty_text": "Nie znaleziono żadnych próśb o zmianę nazwy.",
                 "nickname_item_text": "{name} poprosił o zmianę pseudonimu",
                 "nickname_exerpt": "Wnioskowany pseudonim: {requestedName}",
+                "outdated_message": "",
                 "tooltip": "=> fof-username-request.ref.name_change_requests",
                 "title": "=> fof-username-request.ref.name_change_requests",
                 "username_item_text": "{name} poprosił o zmianę nazwy użytkownika",
@@ -95,6 +96,9 @@
             "username_change_request": "Prośba o zmianę nazwy użytkownika",
             "username_change_requests": "Prośby o zmianę nazwy użytkownika"
         },
+        "api": {
+            "account_anonymized": ""
+        },
         "email": {
             "body": {
                 "noReasonProvided": "Nie podano powodu.",
@@ -104,6 +108,17 @@
             "subject": {
                 "approved": "{display_name} zatwierdził zmianę nazwy użytkownika na {requested_username}",
                 "rejected": "{display_name} odrzucił zmianę nazwy użytkownika na {requested_username}"
+            }
+        }
+    },
+    "flarum-gdpr": {
+        "lib": {
+            "data": {
+                "usernamerequests": {
+                    "export_description": "",
+                    "anonymize_description": "",
+                    "delete_description": ""
+                }
             }
         }
     }

@@ -74,6 +74,7 @@
                 "empty_text": "No name change requests found.",
                 "nickname_item_text": "{name} requested a nickname change",
                 "nickname_exerpt": "Requested nickname: {requestedName}",
+                "outdated_message": "This request was changed, withdrawn or already decided, so your decision wasn't saved. The list has been updated.",
                 "tooltip": "=> fof-username-request.ref.name_change_requests",
                 "title": "=> fof-username-request.ref.name_change_requests",
                 "username_item_text": "{name} requested a username change",
@@ -95,6 +96,9 @@
             "username_change_request": "Username Change Request",
             "username_change_requests": "Username Change Requests"
         },
+        "api": {
+            "account_anonymized": "This account has been anonymized, so its name can't be changed."
+        },
         "email": {
             "body": {
                 "noReasonProvided": "No reason provided.",
@@ -104,6 +108,17 @@
             "subject": {
                 "approved": "{display_name} approved your username change to {requested_username}",
                 "rejected": "{display_name} rejected your username change to {requested_username}"
+            }
+        }
+    },
+    "flarum-gdpr": {
+        "lib": {
+            "data": {
+                "usernamerequests": {
+                    "export_description": "Your username and nickname change requests, with the decision and its reason.",
+                    "anonymize_description": "Your username and nickname requests are deleted, including those already decided.",
+                    "delete_description": "=> flarum-gdpr.lib.data.usernamerequests.anonymize_description"
+                }
             }
         }
     }

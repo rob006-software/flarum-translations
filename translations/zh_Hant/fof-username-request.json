@@ -74,6 +74,7 @@
                 "empty_text": "暫無申請。",
                 "nickname_item_text": "{name} 申請更改暱稱",
                 "nickname_exerpt": "申請暱稱：{requestedName}",
+                "outdated_message": "",
                 "tooltip": "=> fof-username-request.ref.name_change_requests",
                 "title": "=> fof-username-request.ref.name_change_requests",
                 "username_item_text": "{name} 申請更改用戶名",
@@ -95,6 +96,9 @@
             "username_change_request": "用戶名更改申請",
             "username_change_requests": "用戶名更改申請"
         },
+        "api": {
+            "account_anonymized": ""
+        },
         "email": {
             "body": {
                 "noReasonProvided": "沒有提供理由。",
@@ -104,6 +108,17 @@
             "subject": {
                 "approved": "{display_name} 已核准您將使用者名稱變更為 {requested_username}",
                 "rejected": "{display_name} 拒絕了您將使用者名稱變更為 {requested_username}"
+            }
+        }
+    },
+    "flarum-gdpr": {
+        "lib": {
+            "data": {
+                "usernamerequests": {
+                    "export_description": "",
+                    "anonymize_description": "",
+                    "delete_description": ""
+                }
             }
         }
     }

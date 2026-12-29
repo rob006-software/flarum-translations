@@ -74,6 +74,7 @@
                 "empty_text": "Aktuell gibt es keine offenen Anfragen, Namen zu ändern.",
                 "nickname_item_text": "{name} hat die Änderung des Spitznamens angefordert",
                 "nickname_exerpt": "Angeforderter Spitzname: {requestedName}",
+                "outdated_message": "",
                 "tooltip": "=> fof-username-request.ref.name_change_requests",
                 "title": "=> fof-username-request.ref.name_change_requests",
                 "username_item_text": "{name} hat die Änderung des Benutzernamens angefordert",
@@ -113,6 +114,9 @@
                 "deleted": "Deine Anfrage wurde gelöscht."
             }
         },
+        "api": {
+            "account_anonymized": ""
+        },
         "email": {
             "body": {
                 "noReasonProvided": "Kein Grund angegeben.",
@@ -122,6 +126,17 @@
             "subject": {
                 "approved": "{display_name} hat deine Namensänderung zu {requested_username} genehmigt",
                 "rejected": "{display_name} hat deine Namensänderung zu {requested_username} abgelehnt"
+            }
+        }
+    },
+    "flarum-gdpr": {
+        "lib": {
+            "data": {
+                "usernamerequests": {
+                    "export_description": "",
+                    "anonymize_description": "",
+                    "delete_description": ""
+                }
             }
         }
     }

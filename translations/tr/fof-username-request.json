@@ -74,6 +74,7 @@
                 "empty_text": "İsim değişikliği talebi bulunamadı.",
                 "nickname_item_text": "{name} bir takma ad değişikliği istedi",
                 "nickname_exerpt": "İstenen takma ad: {requestedName}",
+                "outdated_message": "",
                 "tooltip": "=> fof-username-request.ref.name_change_requests",
                 "title": "=> fof-username-request.ref.name_change_requests",
                 "username_item_text": "{name} bir kullanıcı adı değişikliği istedi",
@@ -95,6 +96,9 @@
             "username_change_request": "Kullanıcı Adı Değiştirme İsteği",
             "username_change_requests": "Kullanıcı Adı Değişikliği İstekleri"
         },
+        "api": {
+            "account_anonymized": ""
+        },
         "email": {
             "body": {
                 "noReasonProvided": "Herhangi bir neden belirtilmedi.",
@@ -104,6 +108,17 @@
             "subject": {
                 "approved": "{display_name}, kullanıcı adınızın {requested_username} olarak değiştirilmesini onayladı",
                 "rejected": "{display_name}, kullanıcı adı değişikliğinizi {requested_username} olarak reddetti"
+            }
+        }
+    },
+    "flarum-gdpr": {
+        "lib": {
+            "data": {
+                "usernamerequests": {
+                    "export_description": "",
+                    "anonymize_description": "",
+                    "delete_description": ""
+                }
             }
         }
     }

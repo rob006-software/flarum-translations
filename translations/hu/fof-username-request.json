@@ -74,6 +74,7 @@
                 "empty_text": "Nem található névmódosítási kérés.",
                 "nickname_item_text": "{name} becenév-módosítást kért",
                 "nickname_exerpt": "Kért becenév: {requestedName}",
+                "outdated_message": "",
                 "tooltip": "=> fof-username-request.ref.name_change_requests",
                 "title": "=> fof-username-request.ref.name_change_requests",
                 "username_item_text": "{name} felhasználónév-módosítást kért",
@@ -95,6 +96,9 @@
             "username_change_request": "Felhasználónév-módosítási kérés",
             "username_change_requests": "Felhasználónév-módosítási kérések"
         },
+        "api": {
+            "account_anonymized": ""
+        },
         "email": {
             "body": {
                 "noReasonProvided": "Nincs ok megadva.",
@@ -104,6 +108,17 @@
             "subject": {
                 "approved": "{display_name} engedélyezte a kérését, hogy a következő legyen a felhasználóneve: „{requested_username}”",
                 "rejected": "{display_name} elutasította a kérését, hogy a következő legyen a felhasználóneve: „{requested_username}”"
+            }
+        }
+    },
+    "flarum-gdpr": {
+        "lib": {
+            "data": {
+                "usernamerequests": {
+                    "export_description": "",
+                    "anonymize_description": "",
+                    "delete_description": ""
+                }
             }
         }
     }

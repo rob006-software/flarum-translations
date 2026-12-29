@@ -74,6 +74,7 @@
                 "empty_text": "Δεν βρέθηκαν αιτήματα αλλαγής ονόματος.",
                 "nickname_item_text": "Ο χρήστης {name} ζήτησε την αλλαγή του nickname",
                 "nickname_exerpt": "Ζητήθηκε το nickname: {requestedName}",
+                "outdated_message": "",
                 "tooltip": "=> fof-username-request.ref.name_change_requests",
                 "title": "=> fof-username-request.ref.name_change_requests",
                 "username_item_text": "Ο χρήστης {name} ζήτησε την αλλαγή του username",
@@ -95,6 +96,9 @@
             "username_change_request": "Αίτημα αλλαγής Username",
             "username_change_requests": "Αιτήματα αλλαγής Username"
         },
+        "api": {
+            "account_anonymized": ""
+        },
         "email": {
             "body": {
                 "noReasonProvided": "",
@@ -104,6 +108,17 @@
             "subject": {
                 "approved": "",
                 "rejected": ""
+            }
+        }
+    },
+    "flarum-gdpr": {
+        "lib": {
+            "data": {
+                "usernamerequests": {
+                    "export_description": "",
+                    "anonymize_description": "",
+                    "delete_description": ""
+                }
             }
         }
     }

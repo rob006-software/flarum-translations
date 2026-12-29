@@ -74,6 +74,7 @@
                 "empty_text": "No hi ha peticions de canvi de nom.",
                 "nickname_item_text": "{name} ha demanat un canvi de sobrenom",
                 "nickname_exerpt": "Sobrenom demanat: {requestedName}",
+                "outdated_message": "",
                 "tooltip": "=> fof-username-request.ref.name_change_requests",
                 "title": "=> fof-username-request.ref.name_change_requests",
                 "username_item_text": "{name} ha demanat un canvi de nom d'usuari",
@@ -95,6 +96,9 @@
             "username_change_request": "Petició de canvi de nom d'usuari",
             "username_change_requests": "Peticions de canvi de nom d'usuari"
         },
+        "api": {
+            "account_anonymized": ""
+        },
         "email": {
             "body": {
                 "noReasonProvided": "No s'ha especificat cap motiu.",
@@ -104,6 +108,17 @@
             "subject": {
                 "approved": "{display_name} ha aprovat el teu canvi de nom d'usuari a {requested_username}",
                 "rejected": "{display_name} ha rebutjat el teu canvi de nom d'usuari a {requested_username}"
+            }
+        }
+    },
+    "flarum-gdpr": {
+        "lib": {
+            "data": {
+                "usernamerequests": {
+                    "export_description": "",
+                    "anonymize_description": "",
+                    "delete_description": ""
+                }
             }
         }
     }

@@ -74,6 +74,7 @@
                 "empty_text": "Nimen vaihtopyyntöjä ei löytynyt.",
                 "nickname_item_text": "{name} pyysi nimimerkin vaihtoa",
                 "nickname_exerpt": "Pyydetty nimimerkki: {requestedName}",
+                "outdated_message": "",
                 "tooltip": "=> fof-username-request.ref.name_change_requests",
                 "title": "=> fof-username-request.ref.name_change_requests",
                 "username_item_text": "{name} pyysi käyttäjätunnuksen vaihtoa",
@@ -95,6 +96,9 @@
             "username_change_request": "Käyttäjätunnuksen vaihtopyyntö",
             "username_change_requests": "Käyttäjätunnuksien vaihtopyynnöt"
         },
+        "api": {
+            "account_anonymized": ""
+        },
         "email": {
             "body": {
                 "noReasonProvided": "Syytä ei annettu.",
@@ -104,6 +108,17 @@
             "subject": {
                 "approved": "{display_name} hyväksyi käyttäjätunnuksen vaihdon tunnukseksi {requested_username}",
                 "rejected": "{display_name} hylkäsi käyttäjätunnuksen vaihdon tunnukseksi {requested_username}"
+            }
+        }
+    },
+    "flarum-gdpr": {
+        "lib": {
+            "data": {
+                "usernamerequests": {
+                    "export_description": "",
+                    "anonymize_description": "",
+                    "delete_description": ""
+                }
             }
         }
     }

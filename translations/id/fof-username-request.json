@@ -74,6 +74,7 @@
                 "empty_text": "Tidak ditemukan adanya permohonan perubahan nama.",
                 "nickname_item_text": "{name} mengajukan permohonan perubahan nickname",
                 "nickname_exerpt": "Nickname yang diajukan: {requestedName}",
+                "outdated_message": "",
                 "tooltip": "=> fof-username-request.ref.name_change_requests",
                 "title": "=> fof-username-request.ref.name_change_requests",
                 "username_item_text": "{name} mengajukan perubahan username",
@@ -95,6 +96,9 @@
             "username_change_request": "Permohonan Perubahan Username",
             "username_change_requests": "Permohonan Perubahan Username"
         },
+        "api": {
+            "account_anonymized": ""
+        },
         "email": {
             "body": {
                 "noReasonProvided": "Tidak ada alasan yang diberikan.",
@@ -104,6 +108,17 @@
             "subject": {
                 "approved": "{display_name} menyetujui perubahan username Anda menjadi {requested_username}",
                 "rejected": "{display_name} menolak perubahan username Anda menjadi {requested_username}"
+            }
+        }
+    },
+    "flarum-gdpr": {
+        "lib": {
+            "data": {
+                "usernamerequests": {
+                    "export_description": "",
+                    "anonymize_description": "",
+                    "delete_description": ""
+                }
             }
         }
     }

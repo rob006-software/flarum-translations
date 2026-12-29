@@ -74,6 +74,7 @@
                 "empty_text": "Запитів на зміну назви не знайдено.",
                 "nickname_item_text": "Користувач {name} попросив змінити своє псевдо",
                 "nickname_exerpt": "Запитуване псевдо: {requestedName}",
+                "outdated_message": "",
                 "tooltip": "=> fof-username-request.ref.name_change_requests",
                 "title": "=> fof-username-request.ref.name_change_requests",
                 "username_item_text": "{name} подав запит на зміну імені користувача",
@@ -95,6 +96,9 @@
             "username_change_request": "Запит на зміну імені користувача",
             "username_change_requests": "Запити на зміну імені користувача"
         },
+        "api": {
+            "account_anonymized": ""
+        },
         "email": {
             "body": {
                 "noReasonProvided": "Причина не вказана.",
@@ -104,6 +108,17 @@
             "subject": {
                 "approved": "Користувач {display_name} схвалив зміну вашого імені користувача на {requested_username}",
                 "rejected": "Користувач {display_name} відхілив зміну вашого імені користувача на {requested_username}"
+            }
+        }
+    },
+    "flarum-gdpr": {
+        "lib": {
+            "data": {
+                "usernamerequests": {
+                    "export_description": "",
+                    "anonymize_description": "",
+                    "delete_description": ""
+                }
             }
         }
     }
