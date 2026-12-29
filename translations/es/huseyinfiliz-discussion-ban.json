@@ -5,11 +5,25 @@
                 "ban_users_label": "Vetar usuarios de las discusiones"
             },
             "settings": {
+                "tabs": {
+                    "general": ""
+                },
+                "controls_section_title": "",
+                "controls_section_description": "",
+                "behavior_section_title": "",
+                "behavior_section_description": "",
                 "show_in_discussion_controls": "Mostrar «Vetar de la discusión» en los controles de la discusión",
+                "show_in_discussion_controls_help": "",
                 "show_in_discussion_sidebar": "Mostrar el botón «Veto en discusión» en la barra lateral",
+                "show_in_discussion_sidebar_help": "",
                 "show_in_post_controls": "Mostrar «Vetar de la discusión» en los controles de la publicación",
+                "show_in_post_controls_help": "",
                 "hide_discussions_from_banned": "Ocultar discusiones por completo a los usuarios vetados (comportamiento error 404)",
-                "send_notifications": "Enviar notificaciones al vetar o levantar el veto a un usuario en una discusión"
+                "hide_discussions_from_banned_help": "",
+                "hide_posts_on_ban": "",
+                "hide_posts_on_ban_help": "",
+                "send_notifications": "Enviar notificaciones al vetar o levantar el veto a un usuario en una discusión",
+                "send_notifications_help": ""
             }
         },
         "forum": {
@@ -46,12 +60,15 @@
                 "reason_label": "Motivo (opcional)",
                 "reason_placeholder": "¿Por qué se veta a este usuario de la discusión?",
                 "reason_help": "Este motivo será visible para los moderadores en el listado de usuarios vetados.",
+                "hide_posts_label": "",
+                "hide_posts_help": "",
                 "submit": "Vetar usuario",
                 "ban_success": "El usuario ha sido vetado de esta discusión.",
                 "unban_success": "Se ha levantado el veto del usuario.",
                 "no_bans": "No hay usuarios vetados actualmente en esta discusión.",
                 "banned_by": "Vetado por {username}",
                 "unban": "Levantar veto",
+                "confirm_unban_title": "",
                 "confirm_unban": "¿Está seguro de que desea levantar el veto a este usuario? Sus publicaciones ocultas volverán a ser visibles."
             }
         }

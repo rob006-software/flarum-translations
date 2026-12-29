@@ -79,6 +79,7 @@
                 "group_label": "",
                 "nickname_item_text": "{name} ləqəb dəyişikliyi tələb etdi",
                 "nickname_exerpt": "Tələb olunan ləqəb: {requestedName}",
+                "outdated_message": "",
                 "tooltip": "=> fof-username-request.ref.name_change_requests",
                 "title": "=> fof-username-request.ref.name_change_requests",
                 "username_item_text": "{name} istifadəçi adının dəyişdirilməsini tələb etdi",
@@ -101,6 +102,10 @@
             "nickname_change_requests": "Ləqəb Dəyişikliyi Tələbləri",
             "username_change_request": "İstifadəçi adının dəyişdirilməsi tələbi",
             "username_change_requests": "İstifadəçi Adı Dəyişikliyi Tələbləri"
+        },
+        "api": {
+            "account_anonymized": "",
+            "nicknames_disabled": ""
         },
         "email": {
             "body": {
@@ -135,6 +140,17 @@
                 "types": {
                     "usernameRequestApproved": "",
                     "usernameRequestRejected": ""
+                }
+            }
+        }
+    },
+    "flarum-gdpr": {
+        "lib": {
+            "data": {
+                "usernamerequests": {
+                    "export_description": "",
+                    "anonymize_description": "",
+                    "delete_description": ""
                 }
             }
         }

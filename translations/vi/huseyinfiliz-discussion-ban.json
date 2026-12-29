@@ -5,11 +5,25 @@
                 "ban_users_label": "Cấm người dùng khỏi cuộc thảo luận"
             },
             "settings": {
+                "tabs": {
+                    "general": ""
+                },
+                "controls_section_title": "",
+                "controls_section_description": "",
+                "behavior_section_title": "",
+                "behavior_section_description": "",
                 "show_in_discussion_controls": "Hiện \"Cấm khỏi cuộc thảo luận\" trong các nút điều khiển cuộc thảo luận",
+                "show_in_discussion_controls_help": "",
                 "show_in_discussion_sidebar": "Hiện nút \"Cấm khỏi cuộc thảo luận\" ở thanh bên của cuộc thảo luận",
+                "show_in_discussion_sidebar_help": "",
                 "show_in_post_controls": "Hiện \"Cấm khỏi cuộc thảo luận\" trong các nút điều khiển bài viết",
+                "show_in_post_controls_help": "",
                 "hide_discussions_from_banned": "Ẩn hoàn toàn cuộc thảo luận với người bị cấm (hoạt động như lỗi 404)",
-                "send_notifications": "Gửi thông báo khi một người dùng bị cấm hoặc được bỏ cấm khỏi một cuộc thảo luận"
+                "hide_discussions_from_banned_help": "",
+                "hide_posts_on_ban": "",
+                "hide_posts_on_ban_help": "",
+                "send_notifications": "Gửi thông báo khi một người dùng bị cấm hoặc được bỏ cấm khỏi một cuộc thảo luận",
+                "send_notifications_help": ""
             }
         },
         "forum": {
@@ -46,12 +60,15 @@
                 "reason_label": "Lý do (không bắt buộc)",
                 "reason_placeholder": "Vì sao người dùng này bị cấm khỏi cuộc thảo luận này?",
                 "reason_help": "Lý do này sẽ hiển thị với các điều hành viên trong danh sách người bị cấm.",
+                "hide_posts_label": "",
+                "hide_posts_help": "",
                 "submit": "Cấm người dùng",
                 "ban_success": "Người dùng đã bị cấm khỏi cuộc thảo luận này.",
                 "unban_success": "Lệnh cấm với người dùng đã được gỡ bỏ.",
                 "no_bans": "Hiện không có người dùng nào bị cấm khỏi cuộc thảo luận này.",
                 "banned_by": "Bị cấm bởi {username}",
                 "unban": "Bỏ cấm",
+                "confirm_unban_title": "",
                 "confirm_unban": "Bạn có chắc chắn muốn bỏ cấm người dùng này không? Những bài viết bị ẩn của họ sẽ được khôi phục."
             }
         }

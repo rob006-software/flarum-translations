@@ -5,11 +5,25 @@
                 "ban_users_label": "Ban users from discussions"
             },
             "settings": {
-                "show_in_discussion_controls": "Show \"Ban from discussion\" in discussion controls",
-                "show_in_discussion_sidebar": "Show \"Discussion Ban\" button in discussion sidebar",
-                "show_in_post_controls": "Show \"Ban from discussion\" in post controls",
-                "hide_discussions_from_banned": "Hide discussions completely from banned users (404 behavior)",
-                "send_notifications": "Send notifications when a user is banned or unbanned from a discussion"
+                "tabs": {
+                    "general": "General"
+                },
+                "controls_section_title": "Moderation Controls",
+                "controls_section_description": "Choose where discussion ban actions appear for authorized moderators.",
+                "behavior_section_title": "Ban Behavior & Notifications",
+                "behavior_section_description": "Configure visibility, default post handling, and alerts when users are banned or unbanned.",
+                "show_in_discussion_controls": "Show in discussion controls",
+                "show_in_discussion_controls_help": "Add a \"Ban from discussion\" item to the discussion moderation menu.",
+                "show_in_discussion_sidebar": "Show in discussion sidebar",
+                "show_in_discussion_sidebar_help": "Display a \"Discussion Ban\" button with the active ban count in the discussion sidebar.",
+                "show_in_post_controls": "Show in post controls",
+                "show_in_post_controls_help": "Add quick ban and unban actions to individual post moderation menus.",
+                "hide_discussions_from_banned": "Hide discussions from banned users",
+                "hide_discussions_from_banned_help": "Completely hide discussions from banned users (404 behavior) instead of leaving them read-only.",
+                "hide_posts_on_ban": "Hide previous posts by default",
+                "hide_posts_on_ban_help": "Sets the default state for hiding a user's existing visible posts when creating a discussion ban.",
+                "send_notifications": "Send ban and unban notifications",
+                "send_notifications_help": "Send an alert notification when a user is banned or unbanned from a discussion."
             }
         },
         "forum": {
@@ -46,13 +60,16 @@
                 "reason_label": "Reason (optional)",
                 "reason_placeholder": "Why is this user being banned from this discussion?",
                 "reason_help": "This reason will be visible to moderators in the banned users list.",
+                "hide_posts_label": "Hide previous posts in this discussion",
+                "hide_posts_help": "Hide this user's existing visible posts in this discussion. They will be restored if the ban is removed.",
                 "submit": "Ban User",
                 "ban_success": "User has been banned from this discussion.",
                 "unban_success": "User ban has been removed.",
                 "no_bans": "No users are currently banned from this discussion.",
                 "banned_by": "Banned by {username}",
                 "unban": "Unban",
-                "confirm_unban": "Are you sure you want to unban this user? Their hidden posts will be restored."
+                "confirm_unban_title": "Unban user?",
+                "confirm_unban": "Are you sure you want to unban this user? Any posts hidden by this ban will be restored."
             }
         }
     },

@@ -5,11 +5,25 @@
                 "ban_users_label": "Exclure des utilisateurs des discussions"
             },
             "settings": {
+                "tabs": {
+                    "general": ""
+                },
+                "controls_section_title": "",
+                "controls_section_description": "",
+                "behavior_section_title": "",
+                "behavior_section_description": "",
                 "show_in_discussion_controls": "Afficher « Exclure de la discussion » dans les commandes de discussion",
+                "show_in_discussion_controls_help": "",
                 "show_in_discussion_sidebar": "Afficher le bouton « Exclusion » dans la barre latérale de discussion",
+                "show_in_discussion_sidebar_help": "",
                 "show_in_post_controls": "Afficher « Exclure de la discussion » dans les commandes de publication",
+                "show_in_post_controls_help": "",
                 "hide_discussions_from_banned": "Masquer complètement les discussions aux utilisateurs bannis (comportement 404)",
-                "send_notifications": "Envoyer des notifications lorsqu'un utilisateur est exclu ou réintégré dans une discussion"
+                "hide_discussions_from_banned_help": "",
+                "hide_posts_on_ban": "",
+                "hide_posts_on_ban_help": "",
+                "send_notifications": "Envoyer des notifications lorsqu'un utilisateur est exclu ou réintégré dans une discussion",
+                "send_notifications_help": ""
             }
         },
         "forum": {
@@ -46,12 +60,15 @@
                 "reason_label": "Motif (facultatif)",
                 "reason_placeholder": "Pourquoi cet utilisateur est-il exclu de cette discussion ?",
                 "reason_help": "Ce motif sera visible par les modérateurs dans la liste des utilisateurs exclus.",
+                "hide_posts_label": "",
+                "hide_posts_help": "",
                 "submit": "Exclure un utilisateur",
                 "ban_success": "L'utilisateur a été exclu de cette discussion.",
                 "unban_success": "L'exclusion de l'utilisateur a été levée.",
                 "no_bans": "Aucun utilisateur n'est actuellement exclu de cette discussion.",
                 "banned_by": "Exclu par {username}",
                 "unban": "Réintégrer",
+                "confirm_unban_title": "",
                 "confirm_unban": "Êtes-vous sûr de vouloir réintégrer cet utilisateur ? Ses messages masqués seront restaurés."
             }
         }

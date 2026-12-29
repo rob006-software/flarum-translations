@@ -79,6 +79,7 @@
                 "group_label": "Yêu cầu",
                 "nickname_item_text": "{name} đã yêu cầu thay đổi biệt hiệu",
                 "nickname_exerpt": "Biệt hiệu yêu cầu: {requestedName}",
+                "outdated_message": "",
                 "tooltip": "=> fof-username-request.ref.name_change_requests",
                 "title": "=> fof-username-request.ref.name_change_requests",
                 "username_item_text": "{name} đã yêu cầu thay đổi tên người dùng",
@@ -101,6 +102,10 @@
             "nickname_change_requests": "Yêu cầu thay đổi biệt hiệu",
             "username_change_request": "Yêu cầu thay đổi tên người dùng",
             "username_change_requests": "Yêu cầu thay đổi tên người dùng"
+        },
+        "api": {
+            "account_anonymized": "",
+            "nicknames_disabled": ""
         },
         "email": {
             "body": {
@@ -135,6 +140,17 @@
                 "types": {
                     "usernameRequestApproved": "",
                     "usernameRequestRejected": ""
+                }
+            }
+        }
+    },
+    "flarum-gdpr": {
+        "lib": {
+            "data": {
+                "usernamerequests": {
+                    "export_description": "",
+                    "anonymize_description": "",
+                    "delete_description": ""
                 }
             }
         }

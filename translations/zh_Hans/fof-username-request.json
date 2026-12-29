@@ -79,6 +79,7 @@
                 "group_label": "更名申请",
                 "nickname_item_text": "{name} 申请更改昵称",
                 "nickname_exerpt": "新昵称：{requestedName}",
+                "outdated_message": "",
                 "tooltip": "=> fof-username-request.ref.name_change_requests",
                 "title": "=> fof-username-request.ref.name_change_requests",
                 "username_item_text": "{name} 申请更改用户名",
@@ -101,6 +102,10 @@
             "nickname_change_requests": "昵称更改申请",
             "username_change_request": "用户名更改申请",
             "username_change_requests": "用户名更改申请"
+        },
+        "api": {
+            "account_anonymized": "",
+            "nicknames_disabled": ""
         },
         "email": {
             "body": {
@@ -135,6 +140,17 @@
                 "types": {
                     "usernameRequestApproved": "",
                     "usernameRequestRejected": ""
+                }
+            }
+        }
+    },
+    "flarum-gdpr": {
+        "lib": {
+            "data": {
+                "usernamerequests": {
+                    "export_description": "",
+                    "anonymize_description": "",
+                    "delete_description": ""
                 }
             }
         }

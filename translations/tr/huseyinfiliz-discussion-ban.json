@@ -5,11 +5,25 @@
                 "ban_users_label": "Kullanıcıları tartışmalardan yasakla"
             },
             "settings": {
+                "tabs": {
+                    "general": ""
+                },
+                "controls_section_title": "",
+                "controls_section_description": "",
+                "behavior_section_title": "",
+                "behavior_section_description": "",
                 "show_in_discussion_controls": "Tartışma kontrollerinde \"Tartışmadan Yasakla\" seçeneğini göster",
+                "show_in_discussion_controls_help": "",
                 "show_in_discussion_sidebar": "Tartışma kenar çubuğunda \"Tartışma Yasağı\" düğmesini göster",
+                "show_in_discussion_sidebar_help": "",
                 "show_in_post_controls": "Gönderi kontrollerinde \"Tartışmadan Yasakla\" seçeneğini göster",
+                "show_in_post_controls_help": "",
                 "hide_discussions_from_banned": "Tartışmaları yasaklanan kullanıcılardan tamamen gizle (404 hatası gösterilir)",
-                "send_notifications": "Bir kullanıcı tartışmadan yasaklandığında veya yasağı kaldırıldığında bildirim gönder"
+                "hide_discussions_from_banned_help": "",
+                "hide_posts_on_ban": "",
+                "hide_posts_on_ban_help": "",
+                "send_notifications": "Bir kullanıcı tartışmadan yasaklandığında veya yasağı kaldırıldığında bildirim gönder",
+                "send_notifications_help": ""
             }
         },
         "forum": {
@@ -46,12 +60,15 @@
                 "reason_label": "Gerekçe (isteğe bağlı)",
                 "reason_placeholder": "Bu kullanıcı neden tartışmadan yasaklanıyor?",
                 "reason_help": "Bu gerekçe, yasaklanan kullanıcılar listesinde moderatörlere gösterilir.",
+                "hide_posts_label": "",
+                "hide_posts_help": "",
                 "submit": "Kullanıcıyı Yasakla",
                 "ban_success": "Kullanıcı bu tartışmadan yasaklandı.",
                 "unban_success": "Kullanıcının tartışma yasağı kaldırıldı.",
                 "no_bans": "Bu tartışmadan yasaklanan kullanıcı bulunmuyor.",
                 "banned_by": "{username} tarafından yasaklandı",
                 "unban": "Yasağı Kaldır",
+                "confirm_unban_title": "",
                 "confirm_unban": "Bu kullanıcının tartışma yasağını kaldırmak istediğinizden emin misiniz? Gizlenen gönderileri yeniden görünür olacaktır."
             }
         }

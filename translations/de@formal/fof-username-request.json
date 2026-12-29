@@ -79,6 +79,7 @@
                 "group_label": "Anfragen",
                 "nickname_item_text": "{name} hat die Änderung des Spitznamens angefordert",
                 "nickname_exerpt": "Angeforderter Spitzname: {requestedName}",
+                "outdated_message": "",
                 "tooltip": "=> fof-username-request.ref.name_change_requests",
                 "title": "=> fof-username-request.ref.name_change_requests",
                 "username_item_text": "{name} hat die Änderung des Benutzernamens angefordert",
@@ -101,6 +102,10 @@
             "nickname_change_requests": "Anträge auf Spitznamensänderung",
             "username_change_request": "Änderung des Benutzernamens beantragen",
             "username_change_requests": "Anträge auf Benutzernamensänderung"
+        },
+        "api": {
+            "account_anonymized": "",
+            "nicknames_disabled": ""
         },
         "email": {
             "body": {
@@ -135,6 +140,17 @@
                 "types": {
                     "usernameRequestApproved": "Bestätigungen deiner Anfragen zur Änderung des Benutzernamens",
                     "usernameRequestRejected": "Ablehnungen deiner Anfragen zur Änderung des Benutzernamens"
+                }
+            }
+        }
+    },
+    "flarum-gdpr": {
+        "lib": {
+            "data": {
+                "usernamerequests": {
+                    "export_description": "",
+                    "anonymize_description": "",
+                    "delete_description": ""
                 }
             }
         }

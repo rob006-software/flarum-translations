@@ -79,6 +79,7 @@
                 "group_label": "",
                 "nickname_item_text": "{name} ขอเปลี่ยนชื่อเล่น",
                 "nickname_exerpt": "ชื่อเล่นที่ขอ: {requestedName}",
+                "outdated_message": "",
                 "tooltip": "=> fof-username-request.ref.name_change_requests",
                 "title": "=> fof-username-request.ref.name_change_requests",
                 "username_item_text": "{name} ขอเปลี่ยนชื่อผู้ใช้",
@@ -101,6 +102,10 @@
             "nickname_change_requests": "คำขอเปลี่ยนชื่อเล่น",
             "username_change_request": "คำขอเปลี่ยนชื่อผู้ใช้",
             "username_change_requests": "คำขอเปลี่ยนชื่อผู้ใช้"
+        },
+        "api": {
+            "account_anonymized": "",
+            "nicknames_disabled": ""
         },
         "email": {
             "body": {
@@ -135,6 +140,17 @@
                 "types": {
                     "usernameRequestApproved": "",
                     "usernameRequestRejected": ""
+                }
+            }
+        }
+    },
+    "flarum-gdpr": {
+        "lib": {
+            "data": {
+                "usernamerequests": {
+                    "export_description": "",
+                    "anonymize_description": "",
+                    "delete_description": ""
                 }
             }
         }

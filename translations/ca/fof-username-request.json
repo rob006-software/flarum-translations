@@ -79,6 +79,7 @@
                 "group_label": "",
                 "nickname_item_text": "{name} ha demanat un canvi de sobrenom",
                 "nickname_exerpt": "Sobrenom demanat: {requestedName}",
+                "outdated_message": "",
                 "tooltip": "=> fof-username-request.ref.name_change_requests",
                 "title": "=> fof-username-request.ref.name_change_requests",
                 "username_item_text": "{name} ha demanat un canvi de nom d'usuari",
@@ -101,6 +102,10 @@
             "nickname_change_requests": "Peticions de canvi de sobrenom",
             "username_change_request": "Petició de canvi de nom d'usuari",
             "username_change_requests": "Peticions de canvi de nom d'usuari"
+        },
+        "api": {
+            "account_anonymized": "",
+            "nicknames_disabled": ""
         },
         "email": {
             "body": {
@@ -135,6 +140,17 @@
                 "types": {
                     "usernameRequestApproved": "",
                     "usernameRequestRejected": ""
+                }
+            }
+        }
+    },
+    "flarum-gdpr": {
+        "lib": {
+            "data": {
+                "usernamerequests": {
+                    "export_description": "",
+                    "anonymize_description": "",
+                    "delete_description": ""
                 }
             }
         }

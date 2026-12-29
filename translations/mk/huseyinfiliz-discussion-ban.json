@@ -5,11 +5,25 @@
                 "ban_users_label": ""
             },
             "settings": {
+                "tabs": {
+                    "general": ""
+                },
+                "controls_section_title": "",
+                "controls_section_description": "",
+                "behavior_section_title": "",
+                "behavior_section_description": "",
                 "show_in_discussion_controls": "",
+                "show_in_discussion_controls_help": "",
                 "show_in_discussion_sidebar": "",
+                "show_in_discussion_sidebar_help": "",
                 "show_in_post_controls": "",
+                "show_in_post_controls_help": "",
                 "hide_discussions_from_banned": "",
-                "send_notifications": ""
+                "hide_discussions_from_banned_help": "",
+                "hide_posts_on_ban": "",
+                "hide_posts_on_ban_help": "",
+                "send_notifications": "",
+                "send_notifications_help": ""
             }
         },
         "forum": {
@@ -46,12 +60,15 @@
                 "reason_label": "",
                 "reason_placeholder": "",
                 "reason_help": "",
+                "hide_posts_label": "",
+                "hide_posts_help": "",
                 "submit": "",
                 "ban_success": "",
                 "unban_success": "",
                 "no_bans": "",
                 "banned_by": "",
                 "unban": "",
+                "confirm_unban_title": "",
                 "confirm_unban": ""
             }
         }
