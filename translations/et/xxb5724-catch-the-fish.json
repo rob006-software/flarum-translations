@@ -5,7 +5,7 @@
                 "add": "Lisa",
                 "edit": "Muuda",
                 "delete": "Kustuta",
-                "fishes": "",
+                "fishes": "Kalad",
                 "rounds": ""
             },
             "nav": {
@@ -16,7 +16,7 @@
                 "title": ""
             },
             "new-fish-modal": {
-                "title": ""
+                "title": "Uus kala"
             },
             "edit-round-modal": {
                 "title": ""
@@ -25,7 +25,7 @@
                 "title": ""
             },
             "caught-fish-modal": {
-                "title": "",
+                "title": "Püüdsid kala!",
                 "named-by": "",
                 "placed-by": "",
                 "congratulation": "",
@@ -33,17 +33,17 @@
                 "name-help": "",
                 "placement-help": "",
                 "submit-name-place-later": "",
-                "submit-name": "",
+                "submit-name": "Salvesta nimi",
                 "submit-place-later": "",
-                "submit-continue": "",
+                "submit-continue": "Jätka",
                 "submit-name-place-random": "",
                 "submit-place-random": ""
             },
             "edit-round": {
                 "name": "",
                 "name-help": "",
-                "starts-at": "",
-                "ends-at": "",
+                "starts-at": "Alguse aeg",
+                "ends-at": "Lõpu aeg",
                 "starting-pack": "",
                 "starting-pack-help": "",
                 "create": "",
@@ -52,12 +52,12 @@
                 "delete-confirmation": ""
             },
             "edit-fish": {
-                "name": "",
+                "name": "Nimi",
                 "name-help": "",
-                "create": "",
-                "save": "",
-                "delete": "",
-                "delete-confirmation": ""
+                "create": "Loo kala",
+                "save": "Salvesta kala",
+                "delete": "Kustuta kala",
+                "delete-confirmation": "Kas kustutada kala \"{name}\"?"
             },
             "moving-fish": {
                 "login": ""
@@ -76,41 +76,41 @@
                 "time": ""
             },
             "table-round": {
-                "loading": "",
+                "loading": "Laadimine...",
                 "title": "",
                 "new": "",
-                "name": "",
-                "start": "",
-                "end": "",
-                "actions": "",
-                "edit": "",
-                "fishes": ""
+                "name": "Nimi",
+                "start": "Alates",
+                "end": "Kuni",
+                "actions": "Tegevused",
+                "edit": "Muuda",
+                "fishes": "Kalad"
             },
             "table-fish": {
-                "loading": "",
+                "loading": "Laadimine...",
                 "title": "",
-                "new": "",
-                "image": "",
-                "name": "",
+                "new": "Uus kala",
+                "image": "Pilt",
+                "name": "Nimi",
                 "user-name": "",
                 "user-place": "",
                 "placement": "",
-                "actions": "",
-                "edit": "",
-                "no-user-name": "",
-                "no-user-place": "",
-                "upload": "",
+                "actions": "Tegevused",
+                "edit": "Muuda",
+                "no-user-name": "Ilma nimeta",
+                "no-user-place": "Juhuslik",
+                "upload": "Laadi üles uus pilt",
                 "new-from-image": ""
             },
             "table-ranking": {
-                "loading": "",
+                "loading": "Laadimine...",
                 "title": "",
-                "rank": "",
-                "count": "",
-                "user": ""
+                "rank": "Nimi",
+                "count": "Püütud kalad",
+                "user": "Kasutaja"
             },
             "page-ranking": {
-                "title": "",
+                "title": "HInnangud",
                 "permission": "",
                 "nothing": ""
             },
@@ -121,24 +121,24 @@
         },
         "admin": {
             "settings": {
-                "user": "",
+                "user": "Kasutajad",
                 "user-age": "",
                 "user-probability": "",
-                "discussion": "",
+                "discussion": "Vestlused",
                 "discussion-age": "",
                 "discussion-tags": "",
                 "discussion-tags-unavailable": "",
                 "discussion-tags-help": "",
                 "tags-header": {
-                    "tag": "",
-                    "probability": ""
+                    "tag": "Silt",
+                    "probability": "Tõesnäosus"
                 },
                 "tags-control": {
-                    "choose": "",
-                    "add": "",
-                    "down": "",
-                    "up": "",
-                    "delete": ""
+                    "choose": "Vali silt",
+                    "add": "Lisa valgesse nimekirja",
+                    "down": "Liiguta alla",
+                    "up": "Liiguta üles",
+                    "delete": "Eemalda valgest nimekirjast"
                 },
                 "tags-fallback": {
                     "last-line": "",
@@ -147,13 +147,13 @@
                 "post": "",
                 "post-age": "",
                 "post-probability": "",
-                "general": "",
+                "general": "Üldine",
                 "time-to-place": "",
                 "alert-round": "",
                 "animate-flip": ""
             },
             "permissions": {
-                "visible": "",
+                "visible": "Kalade nägemine",
                 "list-rankings": "",
                 "participate": "",
                 "choose-place": "",
