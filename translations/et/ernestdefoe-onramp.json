@@ -25,41 +25,41 @@
                     "button": ""
                 },
                 "nickname": {
-                    "title": "",
+                    "title": "Vali näidatav nimi",
                     "description": "",
-                    "button": ""
+                    "button": "Määra näidatav nimi"
                 },
                 "email_confirmed": {
-                    "title": "",
+                    "title": "Kinnita oma e-posti aadressi",
                     "description": "",
-                    "button": ""
+                    "button": "Kontrolli minu e-posti seadeid"
                 },
                 "read": {
                     "title": "",
                     "description": "",
-                    "button": ""
+                    "button": "Sirvi vestluseid"
                 },
                 "discussion": {
                     "title": "",
                     "title_in_tag": "",
                     "description": "",
-                    "button": ""
+                    "button": "Alusta vestlust"
                 },
                 "reply": {
                     "title": "",
                     "title_in_tag": "",
                     "description": "",
-                    "button": ""
+                    "button": "Leia vestlus"
                 },
                 "visit": {
-                    "title": "",
+                    "title": "Külasta lehte",
                     "description": "",
-                    "button": ""
+                    "button": "Vii mind sinna"
                 },
                 "mention": {
                     "title": "",
                     "description": "",
-                    "button": ""
+                    "button": "Leia vestlus"
                 },
                 "like_given": {
                     "title": "",
@@ -69,32 +69,32 @@
                 "like_received": {
                     "title": "",
                     "description": "",
-                    "button": ""
+                    "button": "Liitu vestlusega"
                 },
                 "reaction_given": {
                     "title": "",
                     "description": "",
-                    "button": ""
+                    "button": "Leia postitus"
                 },
                 "upvote_given": {
                     "title": "",
                     "description": "",
-                    "button": ""
+                    "button": "Leia postitus"
                 },
                 "best_answer": {
                     "title": "",
                     "description": "",
-                    "button": ""
+                    "button": "Leia küsimus"
                 },
                 "follow_discussion": {
                     "title": "",
                     "description": "",
-                    "button": ""
+                    "button": "Leia vestlus"
                 },
                 "follow_tag": {
                     "title": "",
                     "description": "",
-                    "button": ""
+                    "button": "Vaata silte"
                 },
                 "poll_vote": {
                     "title": "",
@@ -104,17 +104,17 @@
                 "upload": {
                     "title": "",
                     "description": "",
-                    "button": ""
+                    "button": "Leia vestlus"
                 },
                 "message": {
                     "title": "",
                     "description": "",
-                    "button": ""
+                    "button": "Ava sõnumid"
                 },
                 "private_discussion": {
                     "title": "",
                     "description": "",
-                    "button": ""
+                    "button": "Ava privaatsed vestlused"
                 },
                 "streak": {
                     "title": "",
@@ -136,13 +136,13 @@
         "forum": {
             "launcher": {
                 "label": "",
-                "title": "",
+                "title": "Sinu teekond",
                 "sub": "",
-                "next": "",
-                "see_all": ""
+                "next": "Järgmine",
+                "see_all": "Vaata kogu oma teekonda"
             },
             "page": {
-                "title": "",
+                "title": "Sinu teekond",
                 "intro": "",
                 "graduated_title": "",
                 "graduated_text": "",
@@ -156,8 +156,8 @@
             },
             "step": {
                 "required": "",
-                "skip": "",
-                "skipped": "",
+                "skip": "Jäta vahele",
+                "skipped": "Vahele jäetud",
                 "undo_skip": "",
                 "progress": "",
                 "points": "",
@@ -180,7 +180,7 @@
                 "notify_reminder": ""
             },
             "widget": {
-                "title": ""
+                "title": "Sinu teekond"
             },
             "member": {
                 "tab": "",
@@ -188,35 +188,35 @@
                 "status_open": "",
                 "status_graduated": "",
                 "status_closed": "",
-                "started": "",
-                "finished": "",
-                "tick": "",
+                "started": "Alustanud",
+                "finished": "lõpetanud",
+                "tick": "Märgi tehtukd",
                 "tick_confirm": "",
-                "start": "",
+                "start": "Alusta teekonda",
                 "close": "",
-                "reopen": "",
+                "reopen": "Too see tagasi",
                 "reset": "",
                 "reset_confirm": ""
             }
         },
         "admin": {
             "widgets": {
-                "journey": ""
+                "journey": "Sinu teekond"
             },
             "permissions": {
                 "view_members": ""
             },
             "tabs": {
-                "steps": "",
-                "settings": "",
+                "steps": "Teekond",
+                "settings": "Seaded",
                 "funnel": ""
             },
-            "load_failed": "",
+            "load_failed": "Sinu teekonna laadimine ebaõnnestus.",
             "needs_gamification": "",
             "needs_points": "",
             "needs_badges": "",
-            "export": "",
-            "import": "",
+            "export": "Ekspordi",
+            "import": "Impordi",
             "import_invalid": "",
             "presets": {
                 "choose": "",
@@ -232,23 +232,23 @@
                 "edit": "",
                 "delete": "",
                 "delete_confirm": "",
-                "drag": "",
-                "type": "",
+                "drag": "Järjekorra muutmiseks lohista",
+                "type": "Miida liige teeb",
                 "from_extension": "",
-                "count": "",
+                "count": "Kui mitu korda",
                 "count_sections": "",
                 "count_sections_help": "",
                 "tag": "",
                 "any_tag": "",
-                "path": "",
+                "path": "Leht",
                 "path_help": "",
-                "title": "",
+                "title": "Pealkiri",
                 "description": "",
-                "button_label": "",
-                "button_url": "",
+                "button_label": "Nupu tekst",
+                "button_url": "Nupu link",
                 "button_url_placeholder": "",
-                "icon": "",
-                "points": "",
+                "icon": "Ikoon",
+                "points": "Punktid",
                 "points_short": "",
                 "xp": "",
                 "xp_short": "",
@@ -256,11 +256,11 @@
                 "badge": "",
                 "no_badge": "",
                 "has_badge": "",
-                "required": "",
-                "required_short": "",
+                "required": "Nõutud",
+                "required_short": "Nõutud",
                 "required_help": "",
                 "enabled": "",
-                "off": "",
+                "off": "Välja lülitatud",
                 "unavailable": "",
                 "save": ""
             },
@@ -269,10 +269,10 @@
                 "bio": "",
                 "nickname": "",
                 "email_confirmed": "",
-                "read": "",
-                "discussion": "",
-                "reply": "",
-                "visit": "",
+                "read": "Loe vestlusi",
+                "discussion": "Alusta vestluseid",
+                "reply": "Vasta vestlustele",
+                "visit": "Külasta lehte",
                 "mention": "",
                 "like_given": "",
                 "like_received": "",
@@ -300,11 +300,11 @@
                 "reward_xp": "",
                 "reward_badge": "",
                 "reward_badge_help": "",
-                "reward_group": "",
+                "reward_group": "Lisa gruppi",
                 "reward_group_help": "",
-                "no_group": "",
+                "no_group": "Gruppi pole",
                 "reminders_heading": "",
-                "reminders": "",
+                "reminders": "Saada meelespäid",
                 "reminders_help": "",
                 "reminder_days": "",
                 "reminder_days_help": "",
