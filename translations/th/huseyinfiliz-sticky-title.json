@@ -2,26 +2,12 @@
     "huseyinfiliz-sticky-title": {
         "admin": {
             "settings": {
-                "title": "Sticky Title Settings",
-                "mobile_section_title": "Mobile Settings",
-                "mobile_scroll_label": "Mobile Discussion Title Display",
-                "mobile_scroll_help": "เลือกเมื่อแสดงชื่อ discussion ใน mobile header",
-                "mobile_scroll_options": {
-                    "always": "Always Show",
-                    "scroll_down": "Show When Scrolling Down",
-                    "scroll_up": "Show When Scrolling Up",
-                    "never": "Never Show"
-                },
-                "scrubber_section_title": "Scrubber Settings",
-                "scrubber_replace_original_label": "Replace \"Original Post\" with Discussion Title",
-                "scrubber_replace_original_help": "เลือกที่จะแสดงชื่อ discussion แทน \"Original Post\"",
-                "scrubber_replace_options": {
-                    "never": "Never Replace",
-                    "mobile": "Mobile Only",
-                    "desktop": "Desktop Only",
-                    "both": "Both Mobile & Desktop"
+                "tabs": {
+                    "display": "",
+                    "integrations": ""
                 },
                 "web_section_title": "Desktop Settings",
+                "web_section_description": "",
                 "web_scrubber_title_label": "Show Title Above Scrubber",
                 "web_scrubber_title_help": "แสดงชื่อ discussion เหนือ scrubber บน desktop",
                 "tag_color_style_label": "Tag Color Style",
@@ -31,11 +17,42 @@
                     "text": "Text Color Only",
                     "border": "Border Color Only"
                 },
-                "fof_pages_section_title": "FoF Pages Settings",
+                "mobile_section_title": "Mobile Settings",
+                "mobile_section_description": "",
+                "mobile_header_enabled_label": "",
+                "mobile_header_enabled_help": "",
+                "mobile_scroll_label": "Mobile Discussion Title Display",
+                "mobile_scroll_help": "เลือกเมื่อแสดงชื่อ discussion ใน mobile header",
+                "mobile_scroll_options": {
+                    "always": "Always Show",
+                    "scroll_down": "Show When Scrolling Down",
+                    "scroll_up": "Show When Scrolling Up",
+                    "never": "Never Show"
+                },
+                "scrubber_section_title": "Scrubber Settings",
+                "scrubber_section_description": "",
+                "scrubber_replace_mobile_label": "",
+                "scrubber_replace_mobile_help": "",
+                "scrubber_replace_tablet_label": "",
+                "scrubber_replace_tablet_help": "",
+                "scrubber_replace_desktop_label": "",
+                "scrubber_replace_desktop_help": "",
+                "integrations_section_title": "",
+                "integrations_section_description": "",
                 "fof_pages_header_label": "Show Page Title in Mobile Header",
                 "fof_pages_header_help": "แสดง page title ใน mobile header เมื่อดู FoF Pages",
                 "blog_header_label": "Show Blog Title in Mobile Header",
                 "blog_header_help": "แสดง blog article title ใน mobile header เมื่อดู blog posts",
+                "title": "Sticky Title Settings",
+                "scrubber_replace_original_label": "Replace \"Original Post\" with Discussion Title",
+                "scrubber_replace_original_help": "เลือกที่จะแสดงชื่อ discussion แทน \"Original Post\"",
+                "scrubber_replace_options": {
+                    "never": "Never Replace",
+                    "mobile": "Mobile Only",
+                    "desktop": "Desktop Only",
+                    "both": "Both Mobile & Desktop"
+                },
+                "fof_pages_section_title": "FoF Pages Settings",
                 "save_settings": "Save Settings"
             }
         }

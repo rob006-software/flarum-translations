@@ -2,26 +2,12 @@
     "huseyinfiliz-sticky-title": {
         "admin": {
             "settings": {
-                "title": "Налаштування закріпленого заголовка",
-                "mobile_section_title": "Налаштування для мобільних пристроїв",
-                "mobile_scroll_label": "Показ заголовка обговорення на мобільних пристроях",
-                "mobile_scroll_help": "Виберіть, коли показувати заголовок обговорення у верхній панелі мобільного інтерфейсу.",
-                "mobile_scroll_options": {
-                    "always": "Завжди показувати",
-                    "scroll_down": "Показувати під час прокручування вниз",
-                    "scroll_up": "Показувати під час прокручування вгору",
-                    "never": "Ніколи не показувати"
-                },
-                "scrubber_section_title": "Налаштування смуги навігації дописами",
-                "scrubber_replace_original_label": "Замінювати «Перший допис» заголовком обговорення",
-                "scrubber_replace_original_help": "Виберіть, де показувати заголовок обговорення замість напису «Перший допис».",
-                "scrubber_replace_options": {
-                    "never": "Ніколи не замінювати",
-                    "mobile": "Лише на мобільних пристроях",
-                    "desktop": "Лише на комп’ютерах",
-                    "both": "На мобільних пристроях і комп’ютерах"
+                "tabs": {
+                    "display": "",
+                    "integrations": ""
                 },
                 "web_section_title": "Налаштування для комп’ютерів",
+                "web_section_description": "",
                 "web_scrubber_title_label": "Показувати заголовок над смугою навігації дописами",
                 "web_scrubber_title_help": "Показує заголовок обговорення над смугою навігації дописами на комп’ютерах.",
                 "tag_color_style_label": "Спосіб відображення кольору тегів",
@@ -31,11 +17,42 @@
                     "text": "Лише колір тексту",
                     "border": "Лише колір рамки"
                 },
-                "fof_pages_section_title": "Налаштування FoF Pages",
+                "mobile_section_title": "Налаштування для мобільних пристроїв",
+                "mobile_section_description": "",
+                "mobile_header_enabled_label": "",
+                "mobile_header_enabled_help": "",
+                "mobile_scroll_label": "Показ заголовка обговорення на мобільних пристроях",
+                "mobile_scroll_help": "Виберіть, коли показувати заголовок обговорення у верхній панелі мобільного інтерфейсу.",
+                "mobile_scroll_options": {
+                    "always": "Завжди показувати",
+                    "scroll_down": "Показувати під час прокручування вниз",
+                    "scroll_up": "Показувати під час прокручування вгору",
+                    "never": "Ніколи не показувати"
+                },
+                "scrubber_section_title": "Налаштування смуги навігації дописами",
+                "scrubber_section_description": "",
+                "scrubber_replace_mobile_label": "",
+                "scrubber_replace_mobile_help": "",
+                "scrubber_replace_tablet_label": "",
+                "scrubber_replace_tablet_help": "",
+                "scrubber_replace_desktop_label": "",
+                "scrubber_replace_desktop_help": "",
+                "integrations_section_title": "",
+                "integrations_section_description": "",
                 "fof_pages_header_label": "Показувати назву сторінки у верхній панелі мобільного інтерфейсу",
                 "fof_pages_header_help": "Показує назву сторінки у верхній панелі мобільного інтерфейсу під час перегляду сторінок FoF Pages.",
                 "blog_header_label": "Показувати заголовок статті у верхній панелі мобільного інтерфейсу",
                 "blog_header_help": "Показує заголовок статті у верхній панелі мобільного інтерфейсу під час перегляду дописів блогу.",
+                "title": "Налаштування закріпленого заголовка",
+                "scrubber_replace_original_label": "Замінювати «Перший допис» заголовком обговорення",
+                "scrubber_replace_original_help": "Виберіть, де показувати заголовок обговорення замість напису «Перший допис».",
+                "scrubber_replace_options": {
+                    "never": "Ніколи не замінювати",
+                    "mobile": "Лише на мобільних пристроях",
+                    "desktop": "Лише на комп’ютерах",
+                    "both": "На мобільних пристроях і комп’ютерах"
+                },
+                "fof_pages_section_title": "Налаштування FoF Pages",
                 "save_settings": "Зберегти налаштування"
             }
         }
