@@ -39,15 +39,15 @@
                 "window_open": "",
                 "window_ended": "",
                 "filter": {
-                    "all": "",
-                    "missing": "",
+                    "all": "Kõik",
+                    "missing": "Puudub",
                     "spares": ""
                 }
             },
             "sticker": {
                 "you_have": "",
                 "they_have": "",
-                "you_need": "",
+                "you_need": "Sul pole veel seda.",
                 "they_need": "",
                 "offer_spare": "",
                 "ask": "",
@@ -60,7 +60,7 @@
             "trade": {
                 "title": "",
                 "to": "",
-                "change": "",
+                "change": "Vaheta",
                 "search_placeholder": "",
                 "you_give": "",
                 "you_get": "",
@@ -86,16 +86,16 @@
                 "you_give": "",
                 "you_get": "",
                 "nothing": "",
-                "accept": "",
-                "decline": "",
-                "cancel": "",
+                "accept": "Aktsepteeri",
+                "decline": "Lükka tagasi",
+                "cancel": "Võta tagasi",
                 "accepted_alert": "",
                 "status": {
-                    "accepted": "",
-                    "declined": "",
+                    "accepted": "Valmis",
+                    "declined": "Tagasi lükatud",
                     "cancelled": "",
                     "failed": "",
-                    "expired": ""
+                    "expired": "Aegunud"
                 }
             },
             "board": {
@@ -109,16 +109,16 @@
                 "pack_label": "",
                 "pack_count": "",
                 "tap": "",
-                "opening": "",
+                "opening": "Avamine…",
                 "left": "",
                 "flip": "",
-                "flip_all": "",
-                "new": "",
+                "flip_all": "Näita kõiki",
+                "new": "Uus",
                 "completed": "",
                 "summary_new": "",
                 "summary_none": "",
                 "next": "",
-                "see_album": "",
+                "see_album": "Vaata minu albumit",
                 "none_title": "",
                 "none_text": ""
             },
@@ -126,12 +126,12 @@
                 "label": ""
             },
             "profile": {
-                "nav": "",
+                "nav": "Kleepsud",
                 "showcase": "",
                 "summary": ""
             },
             "react": {
-                "button": "",
+                "button": "Kleeps",
                 "title": "",
                 "none": "",
                 "go": "",
@@ -148,10 +148,10 @@
         },
         "admin": {
             "rarity": {
-                "common": "",
-                "rare": "",
-                "epic": "",
-                "legendary": ""
+                "common": "=> ernestdefoe-sticker-book.forum.rarity.common",
+                "rare": "=> ernestdefoe-sticker-book.forum.rarity.rare",
+                "epic": "=> ernestdefoe-sticker-book.forum.rarity.epic",
+                "legendary": "=> ernestdefoe-sticker-book.forum.rarity.legendary"
             },
             "sets": {
                 "title": "",
@@ -159,36 +159,36 @@
                 "empty": "",
                 "add_starter": "",
                 "starter_added": "",
-                "add_set": "",
-                "add_sticker": "",
-                "hidden": "",
+                "add_set": "Uus komplekt",
+                "add_sticker": "Lisa kleeps",
+                "hidden": "Peidetud",
                 "sticker_count": "",
                 "badge_tag": "",
                 "owners": "",
-                "move_up": "",
-                "move_down": "",
-                "edit": "",
-                "name": "",
-                "description": "",
+                "move_up": "Liiguta üles",
+                "move_down": "Liiguta alla",
+                "edit": "Muuda",
+                "name": "Nimi",
+                "description": "Kirjeldus (valikuline)",
                 "no_badge": "",
                 "badge_option": "",
                 "badges_help": "",
                 "visible": "",
-                "available_from": "",
-                "available_until": "",
+                "available_from": "Saadaval alates",
+                "available_until": "Saadaval kuni",
                 "window_help": "",
-                "window_from_tag": "",
-                "window_until_tag": "",
-                "art": "",
-                "replace_art": "",
-                "save": "",
-                "cancel": "",
-                "delete": "",
+                "window_from_tag": "Alates {date}",
+                "window_until_tag": "Kuni {date}",
+                "art": "Kleepsu pilt",
+                "replace_art": "Asenda pilt (valikuline)",
+                "save": "Salvesta",
+                "cancel": "Loobu",
+                "delete": "Kustuta",
                 "delete_set_confirm": "",
                 "delete_sticker_confirm": "",
                 "gift_title": "",
                 "gift_help": "",
-                "gift_username": "",
+                "gift_username": "Kasutajanimi",
                 "gift_send": "",
                 "gift_sent": ""
             },
@@ -199,10 +199,10 @@
                 "pack_size": "",
                 "odds": "",
                 "odds_help": "",
-                "odds_common": "",
-                "odds_rare": "",
-                "odds_epic": "",
-                "odds_legendary": "",
+                "odds_common": "Tavaline",
+                "odds_rare": "Haruldane",
+                "odds_epic": "Eepiline",
+                "odds_legendary": "Legendaarne",
                 "pity": "",
                 "pity_help": "",
                 "guarantee_rare": "",
@@ -245,7 +245,7 @@
                 "sticker_post_not_found": "",
                 "sticker_not_yours": "",
                 "sticker_name_invalid": "",
-                "sticker_art_required": "",
+                "sticker_art_required": "Vali kleepsu pilt.",
                 "sticker_user_not_found": "",
                 "sticker_trade_too_new": ""
             },
@@ -254,25 +254,25 @@
                     "name": "",
                     "description": "",
                     "fox": {
-                        "name": ""
+                        "name": "Rebane"
                     },
                     "owl": {
-                        "name": ""
+                        "name": "Öökull"
                     },
                     "hedgehog": {
-                        "name": ""
+                        "name": "Siil"
                     },
                     "raccoon": {
-                        "name": ""
+                        "name": "Pesukaru"
                     },
                     "bear-cub": {
-                        "name": ""
+                        "name": "Karupoed"
                     },
                     "bunny": {
-                        "name": ""
+                        "name": "Jänes"
                     },
                     "frog": {
-                        "name": ""
+                        "name": "Konn"
                     },
                     "golden-stag": {
                         "name": ""
@@ -282,7 +282,7 @@
                     "name": "",
                     "description": "",
                     "rocket": {
-                        "name": ""
+                        "name": "Rakett"
                     },
                     "astronaut-helmet": {
                         "name": ""
@@ -291,19 +291,19 @@
                         "name": ""
                     },
                     "ufo": {
-                        "name": ""
+                        "name": "UFO"
                     },
                     "moon-face": {
-                        "name": ""
+                        "name": "Unine kuu"
                     },
                     "comet": {
-                        "name": ""
+                        "name": "Komeet"
                     },
                     "alien-buddy": {
                         "name": ""
                     },
                     "supernova": {
-                        "name": ""
+                        "name": "Supernoova"
                     }
                 },
                 "snack-attack": {
@@ -316,19 +316,19 @@
                         "name": ""
                     },
                     "sushi-roll": {
-                        "name": ""
+                        "name": "Sushi rull"
                     },
                     "pizza-slice": {
-                        "name": ""
+                        "name": "Pitsatükk"
                     },
                     "coffee-cup": {
-                        "name": ""
+                        "name": "Kohvikruus"
                     },
                     "avocado": {
-                        "name": ""
+                        "name": "Avokaado"
                     },
                     "ice-cream-cone": {
-                        "name": ""
+                        "name": "Jäätis"
                     },
                     "golden-pancake-stack": {
                         "name": ""
@@ -338,10 +338,10 @@
                     "name": "",
                     "description": "",
                     "first": {
-                        "name": ""
+                        "name": "Esimene!"
                     },
                     "plus-one": {
-                        "name": ""
+                        "name": "+1"
                     },
                     "bump": {
                         "name": ""
@@ -353,7 +353,7 @@
                         "name": ""
                     },
                     "404": {
-                        "name": ""
+                        "name": "404"
                     },
                     "mod-hammer": {
                         "name": ""
