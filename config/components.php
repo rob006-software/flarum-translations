@@ -477,7 +477,7 @@ return [
 		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/mobiletab/2.1.2/resources/locale/en.yml',
 	],
 	'ernestdefoe-moments' => [
-		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/moments/1.1.1/locale/en.yml',
+		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/moments/1.1.2/locale/en.yml',
 	],
 	'ernestdefoe-mural' => [
 		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/mural/1.0.1/locale/en.yml',
