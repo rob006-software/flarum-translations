@@ -101,12 +101,12 @@
                     "export_description": "Exportiert den Verlauf der E-Mail-Bounce-Meldungen und Spam-Beschwerden des Benutzers."
                 },
                 "erasurerequests": {
-                    "delete_description": "",
-                    "export_description": ""
+                    "delete_description": "Speichert den Löschantrag des Nutzers als Eintrag, zusammen mit etwaigen Anmerkungen des Moderators. Die IP-Adresse, von der aus der Antrag bestätigt wurde, wird 90 Tage nach der Bestätigung gelöscht, der Grund 90 Tage nach der Löschung.",
+                    "export_description": "Exportiert den Löschantrag des Nutzers, sofern dieser einen gestellt hat, und derjenige, der den Export anfordert, kann diesen einsehen. Die Daten beschränken sich auf Status, Grund, Daten und die IP-Adresse, von der aus der Antrag bestätigt wurde."
                 },
                 "exports": {
-                    "delete_description": "",
-                    "export_description": ""
+                    "delete_description": "Entfernt die IP-Adresse und den Browser aus den Exportdateien, die der Benutzer heruntergeladen hat.",
+                    "export_description": "Gibt eine Aufstellung der vom Benutzer angeforderten Exporte aus. Die Daten beschränken sich auf die Datumsangaben sowie die IP-Adresse und den Browser, mit denen sie heruntergeladen wurden."
                 },
                 "forum": {
                     "export_description": "Exportiert den Titel des Forums, die URL, den Benutzernamen, die E-Mail und das aktuelle Datum."
@@ -158,8 +158,8 @@
                 "body": "Du hast einen Export der Kontodaten für {username} angefordert. Dieser Export wurde erfolgreich erstellt und steht nun zur Verfügung:\n\n{url}\n\nDieser Export bleibt bis {destroys_at} verfügbar.\n"
             },
             "exported_by_other": {
-                "subject": "",
-                "body": ""
+                "subject": "Deine Daten wurden exportiert",
+                "body": "Ein Moderator oder Administrator von {forum} hat eine Kopie der in deinem Konto {username} gespeicherten Daten exportiert.\n\nFalls du darum gebeten hast, brauchst du nichts weiter zu unternehmen. Falls damit nicht gerechnet hast, wende sich bitte an die Administratoren des Forums.\n"
             }
         },
         "forum": {
@@ -190,8 +190,8 @@
                 "request_erasure_help": "Wenn du die Löschung beantragst, werden dein Konto und alle damit verbundenen Daten endgültig gelöscht. Dieser Vorgang kann nicht rückgängig gemacht werden. Vergewissere dich, bevor du fortfährst, dass du alle Inhalte, die du behalten möchtest, gespeichert hast."
             },
             "process_erasure": {
-                "confirm": "Bist du sicher, dass du das Konto von {name} unter dem {mode}-Modus löschen möchtest?",
-                "confirm_title": "",
+                "confirm": "Das Konto wird im {mode}-Modus gelöscht. Diese Aktion kann nicht rückgängig gemacht werden.",
+                "confirm_title": "Konto von {name} löschen?",
                 "title": "Löschantrag bearbeiten",
                 "text": "{name} hat die Löschung seines Kontos beantragt.",
                 "comments_label": "Kommentare (optional)",
