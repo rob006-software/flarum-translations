@@ -480,7 +480,7 @@ return [
 		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/moments/1.1.2/locale/en.yml',
 	],
 	'ernestdefoe-mural' => [
-		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/mural/1.0.1/locale/en.yml',
+		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/mural/1.0.2/locale/en.yml',
 	],
 	'ernestdefoe-nameplate' => [
 		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/nameplate/1.2.1/locale/en.yml',
