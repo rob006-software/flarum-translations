@@ -358,7 +358,7 @@ Prilagodite izgled <ins>svog </ins>foruma dodavanjem <del>vašeg</del><ins>sopst
 
 #### [`core.admin.edit_group.delete_confirmation`](https://weblate.rob006.net/translate/flarum2/core/sr_Latn/?q=context%3A%3D%22core.admin.edit_group.delete_confirmation%22)
 
-> Are you sure you want to delete this group? The group members will NOT be deleted.
+> The group members will NOT be deleted.
 
 ```diff
 -Da li ste sigurni da želite da obrišete ovu grupu? Članovi grupe neće biti obrisani.
@@ -460,7 +460,7 @@ Pošalji <del>test</del><ins>probnu</ins> <del>imejl</del><ins>e-poštu</ins>
 
 #### [`core.admin.email.send_test_mail_text`](https://weblate.rob006.net/translate/flarum2/core/sr_Latn/?q=context%3A%3D%22core.admin.email.send_test_mail_text%22)
 
-> This will send an email using the above configuration to your email, {email}.
+> This will send an email using your saved configuration to your email, {email}.
 
 ```diff
 -Ovo će poslati imejl koristeći gornju konfiguraciju na vašu adresu, {email}.
@@ -482,7 +482,7 @@ Ovo <del>će</del><ins>će</ins> poslati <del>imejl</del><ins>probnu</ins> <del
 
 #### [`core.admin.extension.confirm_purge`](https://weblate.rob006.net/translate/flarum2/core/sr_Latn/?q=context%3A%3D%22core.admin.extension.confirm_purge%22)
 
-> Purging will remove all database entries and assets related to the extension. It will not uninstall the extension; that must be done via Composer. Are you sure you want to continue?
+> Purging will remove all database entries and assets related to the extension. It will not uninstall the extension; that must be done via Composer.
 
 ```diff
 -Uklanjanje će izbrisati sve unose baze podataka i sredstva u vezi sa ekstenzijom. Neće deinstalirati ekstenziju; to se mora uraditi preko Composera. Da li ste sigurni da želite da nastavite?
@@ -1114,7 +1114,7 @@ Režim <del>preko </del>celog ekrana
 
 #### [`core.forum.composer_discussion.discard_confirmation`](https://weblate.rob006.net/translate/flarum2/core/sr_Latn/?q=context%3A%3D%22core.forum.composer_discussion.discard_confirmation%22)
 
-> You have not posted your discussion. Do you wish to discard it?
+> Discard your unposted discussion?
 
 ```diff
 -Niste objavili diskusiju. Da li želite da je poništite?
@@ -1156,7 +1156,7 @@ Naslov <del>diskusije</del><ins>teme</ins>
 
 #### [`core.forum.composer_edit.discard_confirmation`](https://weblate.rob006.net/translate/flarum2/core/sr_Latn/?q=context%3A%3D%22core.forum.composer_edit.discard_confirmation%22)
 
-> You have not saved your changes. Do you wish to discard them?
+> Discard your unsaved changes?
 
 ```diff
 -Niste zabeležili vaše promene. Da li želite da ih poništite?
@@ -1189,7 +1189,7 @@ Niste <del>zabeležili vaše</del><ins>sačuvali</ins> <del>promene.</del><ins>i
 
 #### [`core.forum.composer_reply.discard_confirmation`](https://weblate.rob006.net/translate/flarum2/core/sr_Latn/?q=context%3A%3D%22core.forum.composer_reply.discard_confirmation%22)
 
-> You have not posted your reply. Do you wish to discard it?
+> Discard your unposted reply?
 
 ```diff
 -Niste objavili vašu poruku. Da li želite da je poništite?
@@ -1242,7 +1242,7 @@ Nemate dozvolu da <del>odgovorite u ovoj diskusiji.</del><ins>odgovorite.</ins>
 
 #### [`core.forum.discussion_controls.delete_confirmation`](https://weblate.rob006.net/translate/flarum2/core/sr_Latn/?q=context%3A%3D%22core.forum.discussion_controls.delete_confirmation%22)
 
-> Are you sure you want to delete this discussion?
+> The discussion and all of its posts will be deleted. This action cannot be undone.
 
 ```diff
 -Da li ste sigurni da želite da izbrišete ovu diskusiju?
@@ -1423,7 +1423,7 @@ Uključi <del>/</del><ins>ili</ins> isključi <del>padajući</del><ins>padajuć
 
 #### [`core.forum.index.mark_all_as_read_confirmation`](https://weblate.rob006.net/translate/flarum2/core/sr_Latn/?q=context%3A%3D%22core.forum.index.mark_all_as_read_confirmation%22)
 
-> Are you sure you want to mark all discussions as read?
+> Mark all discussions as read?
 
 ```diff
 -Da li ste sigurni da želite da obeležite sve diskusije kao pročitane?
@@ -1558,7 +1558,7 @@ Nemate nalog? <del>&lt;a&gt;Pridružite se&lt;/a&gt;</del><ins>&lt;a&gt;Registra
 
 #### [`core.forum.post_controls.delete_confirmation`](https://weblate.rob006.net/translate/flarum2/core/sr_Latn/?q=context%3A%3D%22core.forum.post_controls.delete_confirmation%22)
 
-> Are you sure you want to delete this post forever? This action cannot be undone.
+> The post will be deleted. This action cannot be undone.
 
 ```diff
 -Da li želite da obrišete ovu poruku zauvek? Ova radnja ne može biti opozvana.
@@ -1569,7 +1569,7 @@ Da li <del>želite</del><ins>ste sigurni</ins> da <del>obrišete</del><ins>želi
 
 #### [`core.forum.post_controls.hide_confirmation`](https://weblate.rob006.net/translate/flarum2/core/sr_Latn/?q=context%3A%3D%22core.forum.post_controls.hide_confirmation%22)
 
-> Are you sure you want to delete this post?
+> Delete this post?
 
 ```diff
 -Da li ste sigurni da želite da obrišete ovu poruku?
@@ -1724,7 +1724,7 @@ Izgleda da ovde nema <del>poruka.</del><ins>odgovora.</ins>
 
 #### [`core.forum.user_controls.delete_confirmation`](https://weblate.rob006.net/translate/flarum2/core/sr_Latn/?q=context%3A%3D%22core.forum.user_controls.delete_confirmation%22)
 
-> Are you sure you want to delete this user? The user's posts will NOT be deleted.
+> The user's posts will NOT be deleted.
 
 ```diff
 -Da li ste sigurni da želite da obrišete ovog korisnika? Njegove poruke NEĆE biti obrisane.
@@ -2536,7 +2536,7 @@ Ovaj nadimak je <del>nevažeći.</del><ins>nevažeći.</ins> Molimo kontaktiraj
 
 #### [`flarum-tags.admin.edit_tag.delete_tag_confirmation`](https://weblate.rob006.net/translate/flarum2/flarum-tags/sr_Latn/?q=context%3A%3D%22flarum-tags.admin.edit_tag.delete_tag_confirmation%22)
 
-> Are you sure you want to delete this tag? The tag's discussions will NOT be deleted.
+> The tag's discussions will NOT be deleted.
 
 ```diff
 -Da li ste sigurni da želite da izbrišete ovaj tag? Diskusije pod ovim tagom NEĆE biti izbrisane.

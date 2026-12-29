@@ -2,8 +2,8 @@
 
 Translations for Estonian (`et`) are inherited from Flarum 1.x, but they can be adjusted
 independently after inheritance. This page lists all strings which have the same source string on both
-sides, but do not match between them: **7** are translated differently and **1366** are
-translated only in `et`. Altogether they cover **80** components.
+sides, but do not match between them: **7** are translated differently and **1404** are
+translated only in `et`. Altogether they cover **81** components.
 
 <!-- {% raw %} -->
 
@@ -16,7 +16,7 @@ translated only in `et`. Altogether they cover **80** components.
 | `datlechin-passkey` | 0 | [14](#datlechin-passkey-missing) |
 | `el-choco-admin-console` | 0 | [50](#el-choco-admin-console-missing) |
 | `ernestdefoe-aurora` | 0 | [20](#ernestdefoe-aurora-missing) |
-| `ffans-creator-declarations` | 0 | [7](#ffans-creator-declarations-missing) |
+| `ffans-creator-declarations` | 0 | [20](#ffans-creator-declarations-missing) |
 | `ffans-threadmarks` | 0 | [21](#ffans-threadmarks-missing) |
 | `flarum-audit` | 0 | [39](#flarum-audit-missing) |
 | `flarum-gdpr` | 0 | [1](#flarum-gdpr-missing) |
@@ -65,6 +65,7 @@ translated only in `et`. Altogether they cover **80** components.
 | `kbexit-badge-labels` | 0 | [11](#kbexit-badge-labels-missing) |
 | `kbexit-birdseye` | 0 | [49](#kbexit-birdseye-missing) |
 | `kbexit-discussion-banners` | 0 | [4](#kbexit-discussion-banners-missing) |
+| `kbexit-link-gate` | 0 | [2](#kbexit-link-gate-missing) |
 | `michaelbelgium-ai-autoreply` | 0 | [3](#michaelbelgium-ai-autoreply-missing) |
 | `peopleinside-antiflood` | 0 | [7](#peopleinside-antiflood-missing) |
 | `peopleinside-fla-powcaptcha` | 0 | [46](#peopleinside-fla-powcaptcha-missing) |
@@ -82,7 +83,7 @@ translated only in `et`. Altogether they cover **80** components.
 | `ralkage-cap-captcha` | 0 | [10](#ralkage-cap-captcha-missing) |
 | `ralkage-civility-filter` | 0 | [44](#ralkage-civility-filter-missing) |
 | `ralkage-linked-accounts` | 0 | [54](#ralkage-linked-accounts-missing) |
-| `ralkage-profile-messages` | 0 | [4](#ralkage-profile-messages-missing) |
+| `ralkage-profile-messages` | 0 | [27](#ralkage-profile-messages-missing) |
 | `resofire-blog-cards` | 0 | [25](#resofire-blog-cards-missing) |
 | `resofire-digest-mail` | 0 | [6](#resofire-digest-mail-missing) |
 | `resofire-menu-control` | [1](#resofire-menu-control) | 0 |
@@ -902,6 +903,54 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 
 ### `ffans-creator-declarations` (missing)
 
+#### [`ffans-creator-declarations.forum.display.declaration_separator`](https://weblate.rob006.net/translate/flarum2/ffans-creator-declarations/et/?q=context%3A%3D%22ffans-creator-declarations.forum.display.declaration_separator%22)
+
+> ; 
+
+```diff
++; 
+```
+
+#### [`ffans-creator-declarations.forum.display.reference_notice`](https://weblate.rob006.net/translate/flarum2/ffans-creator-declarations/et/?q=context%3A%3D%22ffans-creator-declarations.forum.display.reference_notice%22)
+
+> This content references {source}.
+
+```diff
++See sisu viitab allikale {source}.
+```
+
+#### [`ffans-creator-declarations.forum.display.reference_summary`](https://weblate.rob006.net/translate/flarum2/ffans-creator-declarations/et/?q=context%3A%3D%22ffans-creator-declarations.forum.display.reference_summary%22)
+
+> Content was referenced or quoted
+
+```diff
++Sisule viidati või seda tsiteeriti
+```
+
+#### [`ffans-creator-declarations.forum.display.repost_notice`](https://weblate.rob006.net/translate/flarum2/ffans-creator-declarations/et/?q=context%3A%3D%22ffans-creator-declarations.forum.display.repost_notice%22)
+
+> This content comes from {source}.
+
+```diff
++See sisu tuleb allikast {source}.
+```
+
+#### [`ffans-creator-declarations.forum.info_modal.author_note`](https://weblate.rob006.net/translate/flarum2/ffans-creator-declarations/et/?q=context%3A%3D%22ffans-creator-declarations.forum.info_modal.author_note%22)
+
+> Author's note: 
+
+```diff
++Autori märkus: 
+```
+
+#### [`ffans-creator-declarations.forum.info_modal.heading`](https://weblate.rob006.net/translate/flarum2/ffans-creator-declarations/et/?q=context%3A%3D%22ffans-creator-declarations.forum.info_modal.heading%22)
+
+> Why am I seeing this notice?
+
+```diff
++Miks ma seda teadet näen?
+```
+
 #### [`ffans-creator-declarations.forum.info_modal.reference`](https://weblate.rob006.net/translate/flarum2/ffans-creator-declarations/et/?q=context%3A%3D%22ffans-creator-declarations.forum.info_modal.reference%22)
 
 > Reference: 
@@ -924,6 +973,14 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 
 ```diff
 +Lingi nimi (valikuline)
+```
+
+#### [`ffans-creator-declarations.forum.modal.selection_count`](https://weblate.rob006.net/translate/flarum2/ffans-creator-declarations/et/?q=context%3A%3D%22ffans-creator-declarations.forum.modal.selection_count%22)
+
+> Selected {selected} / {max}
+
+```diff
++Valitud {selected} / {max}
 ```
 
 #### [`ffans-creator-declarations.lib.categories.authenticity`](https://weblate.rob006.net/translate/flarum2/ffans-creator-declarations/et/?q=context%3A%3D%22ffans-creator-declarations.lib.categories.authenticity%22)
@@ -950,12 +1007,60 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 +AI-ga loodud sisu
 ```
 
+#### [`ffans-creator-declarations.lib.declarations.fictional.label`](https://weblate.rob006.net/translate/flarum2/ffans-creator-declarations/et/?q=context%3A%3D%22ffans-creator-declarations.lib.declarations.fictional.label%22)
+
+> Fictional or staged content
+
+```diff
++Väljamõeldud või lavastatud sisu
+```
+
 #### [`ffans-creator-declarations.lib.declarations.original.label`](https://weblate.rob006.net/translate/flarum2/ffans-creator-declarations/et/?q=context%3A%3D%22ffans-creator-declarations.lib.declarations.original.label%22)
 
 > Original content
 
 ```diff
 +Originaalsisu
+```
+
+#### [`ffans-creator-declarations.lib.declarations.personal_opinion.label`](https://weblate.rob006.net/translate/flarum2/ffans-creator-declarations/et/?q=context%3A%3D%22ffans-creator-declarations.lib.declarations.personal_opinion.label%22)
+
+> Personal opinions or perspectives
+
+```diff
++Isiklikud arvamused või vaatenurgad
+```
+
+#### [`ffans-creator-declarations.lib.declarations.professional.label`](https://weblate.rob006.net/translate/flarum2/ffans-creator-declarations/et/?q=context%3A%3D%22ffans-creator-declarations.lib.declarations.professional.label%22)
+
+> Dangerous behavior; do not imitate
+
+```diff
++Ohtlik käitumine. Ära jäljenda
+```
+
+#### [`ffans-creator-declarations.lib.declarations.reference.label`](https://weblate.rob006.net/translate/flarum2/ffans-creator-declarations/et/?q=context%3A%3D%22ffans-creator-declarations.lib.declarations.reference.label%22)
+
+> Referenced or quoted content
+
+```diff
++Viidatud või tsiteeritud sisu
+```
+
+#### [`ffans-creator-declarations.lib.declarations.repost.label`](https://weblate.rob006.net/translate/flarum2/ffans-creator-declarations/et/?q=context%3A%3D%22ffans-creator-declarations.lib.declarations.repost.label%22)
+
+> Reposted content
+
+```diff
++Uuesti postitatud sisu
+```
+
+#### [`ffans-creator-declarations.lib.declarations.sensitive.label`](https://weblate.rob006.net/translate/flarum2/ffans-creator-declarations/et/?q=context%3A%3D%22ffans-creator-declarations.lib.declarations.sensitive.label%22)
+
+> Potentially disturbing
+
+```diff
++Otentsiaalselt häiriv
 ```
 
 
@@ -7987,6 +8092,25 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 ```
 
 
+### `kbexit-link-gate` (missing)
+
+#### [`linkrobins-link-gate.admin.settings.fallback_label`](https://weblate.rob006.net/translate/flarum2/kbexit-link-gate/et/?q=context%3A%3D%22linkrobins-link-gate.admin.settings.fallback_label%22)
+
+> Plain wording
+
+```diff
++Lihtne sõnastus
+```
+
+#### [`linkrobins-link-gate.admin.settings.html_label`](https://weblate.rob006.net/translate/flarum2/kbexit-link-gate/et/?q=context%3A%3D%22linkrobins-link-gate.admin.settings.html_label%22)
+
+> What to show instead
+
+```diff
++Mida selle asemel näidata
+```
+
+
 ### `michaelbelgium-ai-autoreply` (missing)
 
 #### [`michaelbelgium-ai-autoreply.admin.settings.api_key_label`](https://weblate.rob006.net/translate/flarum2/michaelbelgium-ai-autoreply/et/?q=context%3A%3D%22michaelbelgium-ai-autoreply.admin.settings.api_key_label%22)
@@ -10811,6 +10935,190 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 
 ```diff
 +Kõigi profiilisõnumite muutmine
+```
+
+#### [`ralkage-profile-messages.admin.permissions.post_label`](https://weblate.rob006.net/translate/flarum2/ralkage-profile-messages/et/?q=context%3A%3D%22ralkage-profile-messages.admin.permissions.post_label%22)
+
+> Post profile messages
+
+```diff
++Postita profiili sõnumeid
+```
+
+#### [`ralkage-profile-messages.forum.composer.edit_heading`](https://weblate.rob006.net/translate/flarum2/ralkage-profile-messages/et/?q=context%3A%3D%22ralkage-profile-messages.forum.composer.edit_heading%22)
+
+> Edit Message
+
+```diff
++Muuda sõnumit
+```
+
+#### [`ralkage-profile-messages.forum.composer.posted_message`](https://weblate.rob006.net/translate/flarum2/ralkage-profile-messages/et/?q=context%3A%3D%22ralkage-profile-messages.forum.composer.posted_message%22)
+
+> Your message has been posted.
+
+```diff
++Sinu sõnum on postitatud.
+```
+
+#### [`ralkage-profile-messages.forum.composer.preview_heading`](https://weblate.rob006.net/translate/flarum2/ralkage-profile-messages/et/?q=context%3A%3D%22ralkage-profile-messages.forum.composer.preview_heading%22)
+
+> Preview
+
+```diff
++Eelvaade
+```
+
+#### [`ralkage-profile-messages.forum.composer.save_button`](https://weblate.rob006.net/translate/flarum2/ralkage-profile-messages/et/?q=context%3A%3D%22ralkage-profile-messages.forum.composer.save_button%22)
+
+> Save Changes
+
+```diff
++Salvesta muudatused
+```
+
+#### [`ralkage-profile-messages.forum.composer.saved_message`](https://weblate.rob006.net/translate/flarum2/ralkage-profile-messages/et/?q=context%3A%3D%22ralkage-profile-messages.forum.composer.saved_message%22)
+
+> Your message has been updated.
+
+```diff
++Sinu sõnumit on uuendatud.
+```
+
+#### [`ralkage-profile-messages.forum.composer.submit_button`](https://weblate.rob006.net/translate/flarum2/ralkage-profile-messages/et/?q=context%3A%3D%22ralkage-profile-messages.forum.composer.submit_button%22)
+
+> Post Message
+
+```diff
++Postita sõnum
+```
+
+#### [`ralkage-profile-messages.forum.composer.validation_empty`](https://weblate.rob006.net/translate/flarum2/ralkage-profile-messages/et/?q=context%3A%3D%22ralkage-profile-messages.forum.composer.validation_empty%22)
+
+> Message cannot be empty.
+
+```diff
++Sõnum ei saa olla tühi.
+```
+
+#### [`ralkage-profile-messages.forum.composer.validation_too_long`](https://weblate.rob006.net/translate/flarum2/ralkage-profile-messages/et/?q=context%3A%3D%22ralkage-profile-messages.forum.composer.validation_too_long%22)
+
+> Message cannot exceed 2000 characters.
+
+```diff
++Sõnum ei saa olla pikem kui 2000 märki.
+```
+
+#### [`ralkage-profile-messages.forum.message.delete_button`](https://weblate.rob006.net/translate/flarum2/ralkage-profile-messages/et/?q=context%3A%3D%22ralkage-profile-messages.forum.message.delete_button%22)
+
+> Delete
+
+```diff
++Kustuta
+```
+
+#### [`ralkage-profile-messages.forum.message.edit_button`](https://weblate.rob006.net/translate/flarum2/ralkage-profile-messages/et/?q=context%3A%3D%22ralkage-profile-messages.forum.message.edit_button%22)
+
+> Edit
+
+```diff
++Muuda
+```
+
+#### [`ralkage-profile-messages.forum.message.hide_replies`](https://weblate.rob006.net/translate/flarum2/ralkage-profile-messages/et/?q=context%3A%3D%22ralkage-profile-messages.forum.message.hide_replies%22)
+
+> Hide replies
+
+```diff
++Peida vastused
+```
+
+#### [`ralkage-profile-messages.forum.message.permalink_button`](https://weblate.rob006.net/translate/flarum2/ralkage-profile-messages/et/?q=context%3A%3D%22ralkage-profile-messages.forum.message.permalink_button%22)
+
+> Permalink
+
+```diff
++Püsilink
+```
+
+#### [`ralkage-profile-messages.forum.message.permalink_copied`](https://weblate.rob006.net/translate/flarum2/ralkage-profile-messages/et/?q=context%3A%3D%22ralkage-profile-messages.forum.message.permalink_copied%22)
+
+> Link copied to clipboard.
+
+```diff
++Link kopeeriti lõpikelauale.
+```
+
+#### [`ralkage-profile-messages.forum.message.reply_button`](https://weblate.rob006.net/translate/flarum2/ralkage-profile-messages/et/?q=context%3A%3D%22ralkage-profile-messages.forum.message.reply_button%22)
+
+> Reply
+
+```diff
++Vasta
+```
+
+#### [`ralkage-profile-messages.forum.message.reply_placeholder`](https://weblate.rob006.net/translate/flarum2/ralkage-profile-messages/et/?q=context%3A%3D%22ralkage-profile-messages.forum.message.reply_placeholder%22)
+
+> Write a reply...
+
+```diff
++Kirjuta vastus...
+```
+
+#### [`ralkage-profile-messages.forum.message.reply_submit`](https://weblate.rob006.net/translate/flarum2/ralkage-profile-messages/et/?q=context%3A%3D%22ralkage-profile-messages.forum.message.reply_submit%22)
+
+> Reply
+
+```diff
++Vasta
+```
+
+#### [`ralkage-profile-messages.forum.report.reason_harassment`](https://weblate.rob006.net/translate/flarum2/ralkage-profile-messages/et/?q=context%3A%3D%22ralkage-profile-messages.forum.report.reason_harassment%22)
+
+> Harassment
+
+```diff
++Kiusamine
+```
+
+#### [`ralkage-profile-messages.forum.report.reason_inappropriate`](https://weblate.rob006.net/translate/flarum2/ralkage-profile-messages/et/?q=context%3A%3D%22ralkage-profile-messages.forum.report.reason_inappropriate%22)
+
+> Inappropriate content
+
+```diff
++Sobimatu sisu
+```
+
+#### [`ralkage-profile-messages.forum.report.reason_other`](https://weblate.rob006.net/translate/flarum2/ralkage-profile-messages/et/?q=context%3A%3D%22ralkage-profile-messages.forum.report.reason_other%22)
+
+> Other
+
+```diff
++Muu
+```
+
+#### [`ralkage-profile-messages.forum.report.reason_spam`](https://weblate.rob006.net/translate/flarum2/ralkage-profile-messages/et/?q=context%3A%3D%22ralkage-profile-messages.forum.report.reason_spam%22)
+
+> Spam
+
+```diff
++Rämpspostitus
+```
+
+#### [`ralkage-profile-messages.forum.settings.notify_new_profile_message_label`](https://weblate.rob006.net/translate/flarum2/ralkage-profile-messages/et/?q=context%3A%3D%22ralkage-profile-messages.forum.settings.notify_new_profile_message_label%22)
+
+> Someone posts on my profile
+
+```diff
++Keegi postitab minu profiilile
+```
+
+#### [`ralkage-profile-messages.forum.settings.profile_heading`](https://weblate.rob006.net/translate/flarum2/ralkage-profile-messages/et/?q=context%3A%3D%22ralkage-profile-messages.forum.settings.profile_heading%22)
+
+> Profile
+
+```diff
++Profiil
 ```
 
 #### [`ralkage-profile-messages.forum.user.messages_link`](https://weblate.rob006.net/translate/flarum2/ralkage-profile-messages/et/?q=context%3A%3D%22ralkage-profile-messages.forum.user.messages_link%22)

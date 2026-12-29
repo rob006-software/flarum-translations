@@ -2,61 +2,792 @@
 
 Translations for Portuguese (`pt`) are inherited from Flarum 1.x, but they can be adjusted
 independently after inheritance. This page lists all strings which have the same source string on both
-sides, but do not match between them: **0** are translated differently and **1309** are
-translated only in `pt`. Altogether they cover **45** components.
+sides, but do not match between them: **67** are translated differently and **1308** are
+translated only in `pt`. Altogether they cover **49** components.
 
 <!-- {% raw %} -->
 
 
 ## Contents
 
-| Component | Missing translations |
-| --- | --- |
-| `core` | [33](#core-missing) |
-| `flarum-audit` | [92](#flarum-audit-missing) |
-| `flarum-extension-manager` | [7](#flarum-extension-manager-missing) |
-| `flarum-gdpr` | [73](#flarum-gdpr-missing) |
-| `flarum-sticky` | [1](#flarum-sticky-missing) |
-| `flarum-suspend` | [11](#flarum-suspend-missing) |
-| `fof-anti-spam` | [52](#fof-anti-spam-missing) |
-| `fof-ban-ips` | [44](#fof-ban-ips-missing) |
-| `fof-byobu` | [17](#fof-byobu-missing) |
-| `fof-default-group` | [1](#fof-default-group-missing) |
-| `fof-default-user-preferences` | [11](#fof-default-user-preferences-missing) |
-| `fof-discussion-thumbnail` | [1](#fof-discussion-thumbnail-missing) |
-| `fof-disposable-emails` | [1](#fof-disposable-emails-missing) |
-| `fof-first-post-approval` | [7](#fof-first-post-approval-missing) |
-| `fof-follow-tags` | [34](#fof-follow-tags-missing) |
-| `fof-formatting` | [7](#fof-formatting-missing) |
-| `fof-horizon` | [11](#fof-horizon-missing) |
-| `fof-ignore-users` | [9](#fof-ignore-users-missing) |
-| `fof-links` | [15](#fof-links-missing) |
-| `fof-masquerade` | [39](#fof-masquerade-missing) |
-| `fof-merge-discussions` | [21](#fof-merge-discussions-missing) |
-| `fof-moderator-notes` | [1](#fof-moderator-notes-missing) |
-| `fof-moderator-warnings` | [4](#fof-moderator-warnings-missing) |
-| `fof-move-posts` | [29](#fof-move-posts-missing) |
-| `fof-oauth` | [14](#fof-oauth-missing) |
-| `fof-pages` | [29](#fof-pages-missing) |
-| `fof-polls` | [32](#fof-polls-missing) |
-| `fof-profile-image-crop` | [3](#fof-profile-image-crop-missing) |
-| `fof-pwa` | [17](#fof-pwa-missing) |
-| `fof-seo` | [95](#fof-seo-missing) |
-| `fof-share-social` | [19](#fof-share-social-missing) |
-| `fof-signature` | [17](#fof-signature-missing) |
-| `fof-sitemap` | [4](#fof-sitemap-missing) |
-| `fof-split` | [1](#fof-split-missing) |
-| `fof-terms` | [48](#fof-terms-missing) |
-| `fof-upload` | [144](#fof-upload-missing) |
-| `fof-user-bio` | [12](#fof-user-bio-missing) |
-| `fof-username-request` | [67](#fof-username-request-missing) |
-| `fof-webhooks` | [73](#fof-webhooks-missing) |
-| `huseyinfiliz-diff` | [64](#huseyinfiliz-diff-missing) |
-| `ianm-follow-users` | [47](#ianm-follow-users-missing) |
-| `ianm-html-head` | [7](#ianm-html-head-missing) |
-| `ianm-twofactor` | [64](#ianm-twofactor-missing) |
-| `tapao-auto-ai-moderation` | [28](#tapao-auto-ai-moderation-missing) |
-| `validation` | [3](#validation-missing) |
+| Component | Different translations | Missing translations |
+| --- | --- | --- |
+| `core` | 0 | [33](#core-missing) |
+| `flarum-audit` | 0 | [92](#flarum-audit-missing) |
+| `flarum-extension-manager` | 0 | [7](#flarum-extension-manager-missing) |
+| `flarum-flags` | [15](#flarum-flags) | 0 |
+| `flarum-gdpr` | 0 | [72](#flarum-gdpr-missing) |
+| `flarum-likes` | [8](#flarum-likes) | 0 |
+| `flarum-mentions` | [9](#flarum-mentions) | 0 |
+| `flarum-sticky` | 0 | [1](#flarum-sticky-missing) |
+| `flarum-suspend` | 0 | [11](#flarum-suspend-missing) |
+| `flarum-tags` | [34](#flarum-tags) | 0 |
+| `fof-anti-spam` | 0 | [52](#fof-anti-spam-missing) |
+| `fof-ban-ips` | 0 | [44](#fof-ban-ips-missing) |
+| `fof-byobu` | 0 | [17](#fof-byobu-missing) |
+| `fof-default-group` | 0 | [1](#fof-default-group-missing) |
+| `fof-default-user-preferences` | 0 | [11](#fof-default-user-preferences-missing) |
+| `fof-discussion-thumbnail` | 0 | [1](#fof-discussion-thumbnail-missing) |
+| `fof-disposable-emails` | 0 | [1](#fof-disposable-emails-missing) |
+| `fof-first-post-approval` | 0 | [7](#fof-first-post-approval-missing) |
+| `fof-follow-tags` | 0 | [34](#fof-follow-tags-missing) |
+| `fof-formatting` | 0 | [7](#fof-formatting-missing) |
+| `fof-horizon` | 0 | [11](#fof-horizon-missing) |
+| `fof-ignore-users` | 0 | [9](#fof-ignore-users-missing) |
+| `fof-links` | 0 | [15](#fof-links-missing) |
+| `fof-masquerade` | 0 | [39](#fof-masquerade-missing) |
+| `fof-merge-discussions` | 0 | [21](#fof-merge-discussions-missing) |
+| `fof-moderator-notes` | 0 | [1](#fof-moderator-notes-missing) |
+| `fof-moderator-warnings` | 0 | [4](#fof-moderator-warnings-missing) |
+| `fof-move-posts` | 0 | [29](#fof-move-posts-missing) |
+| `fof-oauth` | 0 | [14](#fof-oauth-missing) |
+| `fof-pages` | 0 | [29](#fof-pages-missing) |
+| `fof-polls` | 0 | [32](#fof-polls-missing) |
+| `fof-profile-image-crop` | 0 | [3](#fof-profile-image-crop-missing) |
+| `fof-pwa` | 0 | [17](#fof-pwa-missing) |
+| `fof-seo` | 0 | [95](#fof-seo-missing) |
+| `fof-share-social` | 0 | [19](#fof-share-social-missing) |
+| `fof-signature` | 0 | [17](#fof-signature-missing) |
+| `fof-sitemap` | 0 | [4](#fof-sitemap-missing) |
+| `fof-split` | 0 | [1](#fof-split-missing) |
+| `fof-terms` | 0 | [48](#fof-terms-missing) |
+| `fof-upload` | [1](#fof-upload) | [144](#fof-upload-missing) |
+| `fof-user-bio` | 0 | [12](#fof-user-bio-missing) |
+| `fof-username-request` | 0 | [67](#fof-username-request-missing) |
+| `fof-webhooks` | 0 | [73](#fof-webhooks-missing) |
+| `huseyinfiliz-diff` | 0 | [64](#huseyinfiliz-diff-missing) |
+| `ianm-follow-users` | 0 | [47](#ianm-follow-users-missing) |
+| `ianm-html-head` | 0 | [7](#ianm-html-head-missing) |
+| `ianm-twofactor` | 0 | [64](#ianm-twofactor-missing) |
+| `tapao-auto-ai-moderation` | 0 | [28](#tapao-auto-ai-moderation-missing) |
+| `validation` | 0 | [3](#validation-missing) |
+
+
+## Different translations
+
+Each entry contains the English source string, followed by a diff between the translation from Flarum 1.x (`-` line) and the translation from `pt` (`+` line). Changed words are additionally marked as <del>removed</del> and <ins>added</ins> below the diff.
+
+
+### `flarum-flags`
+
+#### [`flarum-flags.admin.permissions.flag_posts_label`](https://weblate.rob006.net/translate/flarum2/flarum-flags/pt/?q=context%3A%3D%22flarum-flags.admin.permissions.flag_posts_label%22)
+
+> Flag posts
+
+```diff
+-Sinalizar posts
++Denunciar posts
+```
+
+<del>Sinalizar</del><ins>Denunciar</ins> posts
+
+#### [`flarum-flags.admin.permissions.view_flags_label`](https://weblate.rob006.net/translate/flarum2/flarum-flags/pt/?q=context%3A%3D%22flarum-flags.admin.permissions.view_flags_label%22)
+
+> View flagged posts
+
+```diff
+-Ver posts sinalizados
++Ver posts denunciados
+```
+
+Ver posts <del>sinalizados</del><ins>denunciados</ins>
+
+#### [`flarum-flags.admin.settings.flag_own_posts_label`](https://weblate.rob006.net/translate/flarum2/flarum-flags/pt/?q=context%3A%3D%22flarum-flags.admin.settings.flag_own_posts_label%22)
+
+> Allow users to flag their own posts
+
+```diff
+-Permitir que os utilizadores sinalizem as suas próprias publicações
++Permitir que os utilizadores denunciem as suas próprias publicações
+```
+
+Permitir que os utilizadores <del>sinalizem</del><ins>denunciem</ins> as suas próprias publicações
+
+#### [`flarum-flags.admin.settings.title`](https://weblate.rob006.net/translate/flarum2/flarum-flags/pt/?q=context%3A%3D%22flarum-flags.admin.settings.title%22)
+
+> Flags Settings
+
+```diff
+-Configurações de Sinalização
++Configurações de Denúncias
+```
+
+Configurações de <del>Sinalização</del><ins>Denúncias</ins>
+
+#### [`flarum-flags.forum.flag_post.confirmation_message`](https://weblate.rob006.net/translate/flarum2/flarum-flags/pt/?q=context%3A%3D%22flarum-flags.forum.flag_post.confirmation_message%22)
+
+> Thank you for flagging this post. Our moderators will look into it.
+
+```diff
+-Obrigado por sinalizar este post. Nossos moderadores olharão ele.
++Obrigado por denunciar este post. Os nossos moderadores irão analisar a situação.
+```
+
+Obrigado por <del>sinalizar</del><ins>denunciar</ins> este post. <del>Nossos</del><ins>Os nossos</ins> moderadores <del>olharão</del><ins>irão</ins> <del>ele.</del><ins>analisar a situação.</ins>
+
+#### [`flarum-flags.forum.flag_post.reason_missing_message`](https://weblate.rob006.net/translate/flarum2/flarum-flags/pt/?q=context%3A%3D%22flarum-flags.forum.flag_post.reason_missing_message%22)
+
+> Please provide some details for our moderators.
+
+```diff
+-Forneça alguns detalhes para nossos moderadores.
++Por favor, forneça alguns detalhes para os nossos moderadores.
+```
+
+<del>Forneça</del><ins>Por favor, forneça</ins> alguns detalhes para<ins> os</ins> nossos moderadores.
+
+#### [`flarum-flags.forum.flag_post.reason_off_topic_text`](https://weblate.rob006.net/translate/flarum2/flarum-flags/pt/?q=context%3A%3D%22flarum-flags.forum.flag_post.reason_off_topic_text%22)
+
+> This post is not relevant to the current discussion and should be moved elsewhere.
+
+```diff
+-Este post não é relevante à discussão atual e deve ser movido para outro lugar.
++Este post não é relevante para a discussão atual e deve ser movido para outro local.
+```
+
+Este post não é relevante <del>à</del><ins>para a</ins> discussão atual e deve ser movido para outro <del>lugar.</del><ins>local.</ins>
+
+#### [`flarum-flags.forum.flag_post.reason_other_label`](https://weblate.rob006.net/translate/flarum2/flarum-flags/pt/?q=context%3A%3D%22flarum-flags.forum.flag_post.reason_other_label%22)
+
+> Other (please specify)
+
+```diff
+-Outro
++Outro (por favor, especifique)
+```
+
+Outro<ins> (por favor, especifique)</ins>
+
+#### [`flarum-flags.forum.flagged_posts.empty_text`](https://weblate.rob006.net/translate/flarum2/flarum-flags/pt/?q=context%3A%3D%22flarum-flags.forum.flagged_posts.empty_text%22)
+
+> No Flags
+
+```diff
+-Sem Sinalizações
++Sem Denúncias
+```
+
+Sem <del>Sinalizações</del><ins>Denúncias</ins>
+
+#### [`flarum-flags.forum.post.dismiss_flag_button`](https://weblate.rob006.net/translate/flarum2/flarum-flags/pt/?q=context%3A%3D%22flarum-flags.forum.post.dismiss_flag_button%22)
+
+> Dismiss Flag
+
+```diff
+-Desfazer Sinalização
++Dispensar Denúncia
+```
+
+#### [`flarum-flags.forum.post.flagged_by_text`](https://weblate.rob006.net/translate/flarum2/flarum-flags/pt/?q=context%3A%3D%22flarum-flags.forum.post.flagged_by_text%22)
+
+> Flagged by {username}
+
+```diff
+-{username} sinalizou
++Denunciado por {username}
+```
+
+#### [`flarum-flags.forum.post.flagged_by_with_reason_text`](https://weblate.rob006.net/translate/flarum2/flarum-flags/pt/?q=context%3A%3D%22flarum-flags.forum.post.flagged_by_with_reason_text%22)
+
+> Flagged by {username} as {reason}
+
+```diff
+-{username} sinalizou como {reason}
++Denunciado por {username} como {reason}
+```
+
+<del>{username}</del><ins>Denunciado</ins> <del>sinalizou</del><ins>por {username}</ins> como {reason}
+
+#### [`flarum-flags.forum.post_controls.flag_button`](https://weblate.rob006.net/translate/flarum2/flarum-flags/pt/?q=context%3A%3D%22flarum-flags.forum.post_controls.flag_button%22)
+
+> Flag
+
+```diff
+-Sinalizar
++Denunciar
+```
+
+#### [`flarum-flags.ref.flag_post`](https://weblate.rob006.net/translate/flarum2/flarum-flags/pt/?q=context%3A%3D%22flarum-flags.ref.flag_post%22)
+
+> Flag Post
+
+```diff
+-Sinalizar Post
++Denunciar Post
+```
+
+<del>Sinalizar</del><ins>Denunciar</ins> Post
+
+#### [`flarum-flags.ref.flagged_posts`](https://weblate.rob006.net/translate/flarum2/flarum-flags/pt/?q=context%3A%3D%22flarum-flags.ref.flagged_posts%22)
+
+> Flagged Posts
+
+```diff
+-Posts Sinalizados
++Posts Denunciados
+```
+
+Posts <del>Sinalizados</del><ins>Denunciados</ins>
+
+
+### `flarum-likes`
+
+#### [`flarum-likes.admin.permissions.like_posts_label`](https://weblate.rob006.net/translate/flarum2/flarum-likes/pt/?q=context%3A%3D%22flarum-likes.admin.permissions.like_posts_label%22)
+
+> Like posts
+
+```diff
+-Gostar publicações
++Gostar de posts
+```
+
+Gostar <del>publicações</del><ins>de posts</ins>
+
+#### [`flarum-likes.admin.settings.like_own_posts_help`](https://weblate.rob006.net/translate/flarum2/flarum-likes/pt/?q=context%3A%3D%22flarum-likes.admin.settings.like_own_posts_help%22)
+
+> When enabled, subject to permission, users may 'like' their own posts on the forum. To prevent users placing a 'like' on their own posts, disable this setting.
+
+```diff
+-Quando activo, sujeito a permissões, os utilizadores podem 'gostar' das suas publicações no forum. Para prevenir que os utilizadores 'gostem' nas suas publicações, desactivem esta opção.
++Quando ativada, e mediante a devida permissão, os utilizadores podem colocar um "gosto" nos seus próprios posts no fórum. Para impedir que os utilizadores coloquem um "gosto" nos seus próprios posts, desative esta opção.
+```
+
+Quando <del>activo,</del><ins>ativada,</ins> <del>sujeito</del><ins>e mediante</ins> a <del>permissões,</del><ins>devida permissão,</ins> os utilizadores podem <del>'gostar'</del><ins>colocar</ins> <del>das</del><ins>um</ins> <del>suas</del><ins>"gosto"</ins> <del>publicações</del><ins>nos seus próprios posts</ins> no <del>forum.</del><ins>fórum.</ins> Para <del>prevenir</del><ins>impedir</ins> que os utilizadores <del>'gostem'</del><ins>coloquem</ins> <del>nas</del><ins>um</ins> <del>suas</del><ins>"gosto"</ins> <del>publicações,</del><ins>nos</ins> <del>desactivem</del><ins>seus próprios posts, desative</ins> esta opção.
+
+#### [`flarum-likes.admin.settings.like_own_posts_label`](https://weblate.rob006.net/translate/flarum2/flarum-likes/pt/?q=context%3A%3D%22flarum-likes.admin.settings.like_own_posts_label%22)
+
+> Users may like their own posts
+
+```diff
+-Os utilizadores podem fazer like nas próprias publicações
++Os utilizadores podem gostar dos seus próprios posts
+```
+
+Os utilizadores podem <del>fazer</del><ins>gostar</ins> <del>like</del><ins>dos</ins> <del>nas</del><ins>seus</ins> <del>próprias</del><ins>próprios</ins> <del>publicações</del><ins>posts</ins>
+
+#### [`flarum-likes.forum.notifications.post_liked_text`](https://weblate.rob006.net/translate/flarum2/flarum-likes/pt/?q=context%3A%3D%22flarum-likes.forum.notifications.post_liked_text%22)
+
+> {username} liked your post
+
+```diff
+-{username} curtiu seu post
++{username} gostou do seu post
+```
+
+{username} <del>curtiu</del><ins>gostou do</ins> seu post
+
+#### [`flarum-likes.forum.post.like_link`](https://weblate.rob006.net/translate/flarum2/flarum-likes/pt/?q=context%3A%3D%22flarum-likes.forum.post.like_link%22)
+
+> Like
+
+```diff
+-Curtir
++Gostar
+```
+
+#### [`flarum-likes.forum.post.liked_by_self_text`](https://weblate.rob006.net/translate/flarum2/flarum-likes/pt/?q=context%3A%3D%22flarum-likes.forum.post.liked_by_self_text%22)
+
+> {users} like this.
+
+```diff
+-{users} curtiu isso.
++{users} gostam disto.
+```
+
+{users} <del>curtiu</del><ins>gostam</ins> <del>isso.</del><ins>disto.</ins>
+
+#### [`flarum-likes.forum.post.liked_by_text`](https://weblate.rob006.net/translate/flarum2/flarum-likes/pt/?q=context%3A%3D%22flarum-likes.forum.post.liked_by_text%22)
+
+> {count, plural, one {{users} likes this} other {{users} like this}}.
+
+```diff
+-{count, plural, one {{users} curtiu isso} other {{users} curtiram isso}}.
++{count, plural, one {{users} gostou disto} other {{users} gostaram disto}}.
+```
+
+{count, plural, one {{users} <del>curtiu</del><ins>gostou</ins> <del>isso}</del><ins>disto}</ins> other {{users} <del>curtiram</del><ins>gostaram</ins> <del>isso}}.</del><ins>disto}}.</ins>
+
+#### [`flarum-likes.forum.settings.notify_post_liked_label`](https://weblate.rob006.net/translate/flarum2/flarum-likes/pt/?q=context%3A%3D%22flarum-likes.forum.settings.notify_post_liked_label%22)
+
+> Someone likes one of my posts
+
+```diff
+-Alguém curtiu um dos meus posts
++Alguém gostou de um dos meus posts
+```
+
+Alguém <del>curtiu</del><ins>gostou de</ins> um dos meus posts
+
+
+### `flarum-mentions`
+
+#### [`flarum-mentions.email.group_mentioned.subject`](https://weblate.rob006.net/translate/flarum2/flarum-mentions/pt/?q=context%3A%3D%22flarum-mentions.email.group_mentioned.subject%22)
+
+> {mentioner\_display\_name} mentioned a group you're a member of in {title}
+
+```diff
+-{mentioner_display_name} mencionou um grupo no qual és membro em {title}
++{mentioner_display_name} mencionou um grupo do qual és membro em {title}
+```
+
+{mentioner\_display\_name} mencionou um grupo <del>no</del><ins>do</ins> qual és membro em {title}
+
+#### [`flarum-mentions.email.post_mentioned.subject`](https://weblate.rob006.net/translate/flarum2/flarum-mentions/pt/?q=context%3A%3D%22flarum-mentions.email.post_mentioned.subject%22)
+
+> {replier\_display\_name} replied to your post in {title}
+
+```diff
+-{replier_display_name} respondeu á tua mensagem em {title}
++{replier_display_name} respondeu ao teu post em {title}
+```
+
+{replier\_display\_name} respondeu <del>á</del><ins>ao</ins> <del>tua</del><ins>teu</ins> <del>mensagem</del><ins>post</ins> em {title}
+
+#### [`flarum-mentions.forum.mentioned_by.title`](https://weblate.rob006.net/translate/flarum2/flarum-mentions/pt/?q=context%3A%3D%22flarum-mentions.forum.mentioned_by.title%22)
+
+> Replies to this post
+
+```diff
+-Responder a esta mensagem
++Responder a este post
+```
+
+Responder a <del>esta</del><ins>este</ins> <del>mensagem</del><ins>post</ins>
+
+#### [`flarum-mentions.forum.post.mentioned_by_more_text`](https://weblate.rob006.net/translate/flarum2/flarum-mentions/pt/?q=context%3A%3D%22flarum-mentions.forum.post.mentioned_by_more_text%22)
+
+> {count} more replies.
+
+```diff
+-{count} respostas.
++Mais {count} respostas.
+```
+
+<ins>Mais </ins>{count} respostas.
+
+#### [`flarum-mentions.forum.post.mentioned_by_self_text`](https://weblate.rob006.net/translate/flarum2/flarum-mentions/pt/?q=context%3A%3D%22flarum-mentions.forum.post.mentioned_by_self_text%22)
+
+> {users} replied to this.
+
+```diff
+-Responderam a isso {users}.
++{users} responderam a isto.
+```
+
+#### [`flarum-mentions.forum.post.mentioned_by_text`](https://weblate.rob006.net/translate/flarum2/flarum-mentions/pt/?q=context%3A%3D%22flarum-mentions.forum.post.mentioned_by_text%22)
+
+> {users} replied to this.
+
+```diff
+-Responderam a isso {users}.
++{users} responderam a isto.
+```
+
+#### [`flarum-mentions.forum.settings.notify_group_mentioned_label`](https://weblate.rob006.net/translate/flarum2/flarum-mentions/pt/?q=context%3A%3D%22flarum-mentions.forum.settings.notify_group_mentioned_label%22)
+
+> Someone mentions a group I'm a member of in a post
+
+```diff
+-Alguém menciona um grupo do qual sou membro numa mensagem
++Alguém mencionou um grupo do qual sou membro num post
+```
+
+Alguém <del>menciona</del><ins>mencionou</ins> um grupo do qual sou membro <del>numa</del><ins>num</ins> <del>mensagem</del><ins>post</ins>
+
+#### [`flarum-mentions.forum.settings.notify_post_mentioned_label`](https://weblate.rob006.net/translate/flarum2/flarum-mentions/pt/?q=context%3A%3D%22flarum-mentions.forum.settings.notify_post_mentioned_label%22)
+
+> Someone replies to one of my posts
+
+```diff
+-Alguém responde a um de meus posts
++Alguém respondeu a um de meus posts
+```
+
+Alguém <del>responde</del><ins>respondeu</ins> a um de meus posts
+
+#### [`flarum-mentions.forum.settings.notify_user_mentioned_label`](https://weblate.rob006.net/translate/flarum2/flarum-mentions/pt/?q=context%3A%3D%22flarum-mentions.forum.settings.notify_user_mentioned_label%22)
+
+> Someone mentions me in a post
+
+```diff
+-Alguém me menciona em um post
++Alguém me mencionou num post
+```
+
+Alguém me <del>menciona em</del><ins>mencionou</ins> <del>um</del><ins>num</ins> post
+
+
+### `flarum-tags`
+
+#### [`flarum-tags.admin.edit_tag.delete_tag_button`](https://weblate.rob006.net/translate/flarum2/flarum-tags/pt/?q=context%3A%3D%22flarum-tags.admin.edit_tag.delete_tag_button%22)
+
+> Delete Tag
+
+```diff
+-Apagar Tag
++Eliminar Etiqueta
+```
+
+#### [`flarum-tags.admin.edit_tag.icon_label`](https://weblate.rob006.net/translate/flarum2/flarum-tags/pt/?q=context%3A%3D%22flarum-tags.admin.edit_tag.icon_label%22)
+
+> =&gt; core.ref.icon
+
+```diff
+-Ícone
++=> core.ref.icon
+```
+
+#### [`flarum-tags.admin.edit_tag.title`](https://weblate.rob006.net/translate/flarum2/flarum-tags/pt/?q=context%3A%3D%22flarum-tags.admin.edit_tag.title%22)
+
+> Create Tag
+
+```diff
+-Criar Tag
++Criar Etiqueta
+```
+
+Criar <del>Tag</del><ins>Etiqueta</ins>
+
+#### [`flarum-tags.admin.nav.tags_text`](https://weblate.rob006.net/translate/flarum2/flarum-tags/pt/?q=context%3A%3D%22flarum-tags.admin.nav.tags_text%22)
+
+> Manage the list of tags available to organise discussions with.
+
+```diff
+-Administre a lista de tags disponíveis para organizar discussões.
++Gerir a lista de etiquetas disponíveis para organizar discussões.
+```
+
+<del>Administre</del><ins>Gerir</ins> a lista de <del>tags</del><ins>etiquetas</ins> disponíveis para organizar discussões.
+
+#### [`flarum-tags.admin.permissions.allow_edit_tags_label`](https://weblate.rob006.net/translate/flarum2/flarum-tags/pt/?q=context%3A%3D%22flarum-tags.admin.permissions.allow_edit_tags_label%22)
+
+> Allow tag editing
+
+```diff
+-Permitir edição de Tag
++Permitir edição de Etiqueta
+```
+
+Permitir edição de <del>Tag</del><ins>Etiqueta</ins>
+
+#### [`flarum-tags.admin.permissions.bypass_tag_counts_label`](https://weblate.rob006.net/translate/flarum2/flarum-tags/pt/?q=context%3A%3D%22flarum-tags.admin.permissions.bypass_tag_counts_label%22)
+
+> Bypass tag requirements
+
+```diff
+-Ultrapassar os requisitos de Tags
++Ultrapassar os requisitos de etiquetas
+```
+
+Ultrapassar os requisitos de <del>Tags</del><ins>etiquetas</ins>
+
+#### [`flarum-tags.admin.permissions.restrict_by_tag_heading`](https://weblate.rob006.net/translate/flarum2/flarum-tags/pt/?q=context%3A%3D%22flarum-tags.admin.permissions.restrict_by_tag_heading%22)
+
+> Restrict by Tag
+
+```diff
+-Restringir por Tag
++Restringir por Etiquetas
+```
+
+Restringir por <del>Tag</del><ins>Etiquetas</ins>
+
+#### [`flarum-tags.admin.permissions.tag_discussions_label`](https://weblate.rob006.net/translate/flarum2/flarum-tags/pt/?q=context%3A%3D%22flarum-tags.admin.permissions.tag_discussions_label%22)
+
+> Tag discussions
+
+```diff
+-Escolher Tag para discussões
++Discussões com etiquetas
+```
+
+#### [`flarum-tags.admin.tag_settings.required_primary_heading`](https://weblate.rob006.net/translate/flarum2/flarum-tags/pt/?q=context%3A%3D%22flarum-tags.admin.tag_settings.required_primary_heading%22)
+
+> Required Number of Primary Tags
+
+```diff
+-Número Exigido de Tags Primárias
++Número Obrigatório de Etiquetas Principais
+```
+
+Número <del>Exigido</del><ins>Obrigatório</ins> de <del>Tags</del><ins>Etiquetas</ins> <del>Primárias</del><ins>Principais</ins>
+
+#### [`flarum-tags.admin.tag_settings.required_primary_text`](https://weblate.rob006.net/translate/flarum2/flarum-tags/pt/?q=context%3A%3D%22flarum-tags.admin.tag_settings.required_primary_text%22)
+
+> Enter the minimum and maximum number of primary tags that may be applied to a discussion.
+
+```diff
+-Entre com o número mínimo e máximo de tags primárias que podem ser aplicadas a uma discussão.
++Introduza o número mínimo e máximo de etiquetas principais que podem ser aplicadas a uma discussão.
+```
+
+<del>Entre com</del><ins>Introduza</ins> o número mínimo e máximo de <del>tags</del><ins>etiquetas</ins> <del>primárias</del><ins>principais</ins> que podem ser aplicadas a uma discussão.
+
+#### [`flarum-tags.admin.tag_settings.required_secondary_heading`](https://weblate.rob006.net/translate/flarum2/flarum-tags/pt/?q=context%3A%3D%22flarum-tags.admin.tag_settings.required_secondary_heading%22)
+
+> Required Number of Secondary Tags
+
+```diff
+-Número Exigido de Tags Secundárias
++Número Obrigatório de Etiquetas Secundárias
+```
+
+Número <del>Exigido</del><ins>Obrigatório</ins> de <del>Tags</del><ins>Etiquetas</ins> Secundárias
+
+#### [`flarum-tags.admin.tag_settings.required_secondary_text`](https://weblate.rob006.net/translate/flarum2/flarum-tags/pt/?q=context%3A%3D%22flarum-tags.admin.tag_settings.required_secondary_text%22)
+
+> Enter the minimum and maximum number of secondary tags that may be applied to a discussion.
+
+```diff
+-Entre com o número mínimo e máximo de tags secundárias que podem ser aplicadas a uma discussão.
++Introduza o número mínimo e máximo de etiquetas secundárias que podem ser aplicadas a uma discussão.
+```
+
+<del>Entre com</del><ins>Introduza</ins> o número mínimo e máximo de <del>tags</del><ins>etiquetas</ins> secundárias que podem ser aplicadas a uma discussão.
+
+#### [`flarum-tags.admin.tag_settings.title`](https://weblate.rob006.net/translate/flarum2/flarum-tags/pt/?q=context%3A%3D%22flarum-tags.admin.tag_settings.title%22)
+
+> Tag Settings
+
+```diff
+-Configurações de Tag
++Configurações de Etiquetas
+```
+
+Configurações de <del>Tag</del><ins>Etiquetas</ins>
+
+#### [`flarum-tags.admin.tags.about_tags_text`](https://weblate.rob006.net/translate/flarum2/flarum-tags/pt/?q=context%3A%3D%22flarum-tags.admin.tags.about_tags_text%22)
+
+> Tags are used to categorize discussions. Primary tags are like traditional forum categories: they can be arranged in a two-level hierarchy. Secondary tags do not have hierarchy or order, and are useful for micro-categorization.
+
+```diff
+-Tags são utilizadas para categorizar discussões. Tags primárias são como categorias tradicionais de fórum: elas podem ser organizadas numa hierarquia de dois níveis. Tags secundárias não possuem hierarquia ou ordem, e são úteis para micro-categorização.
++As etiquetas são utilizadas para categorizar discussões. As etiquetas primárias funcionam como as categorias tradicionais de um fórum: podem ser organizadas numa hierarquia de dois níveis. As etiquetas secundárias não possuem hierarquia nem ordem, sendo úteis para uma micro-categorização.
+```
+
+<del>Tags</del><ins>As etiquetas</ins> são utilizadas para categorizar discussões. <del>Tags</del><ins>As etiquetas</ins> primárias <del>são</del><ins>funcionam</ins> como<ins> as</ins> categorias tradicionais de <del>fórum:</del><ins>um</ins> <del>elas</del><ins>fórum:</ins> podem ser organizadas numa hierarquia de dois níveis. <del>Tags</del><ins>As etiquetas</ins> secundárias não possuem hierarquia <del>ou</del><ins>nem</ins> ordem,<del> e</del> <del>são</del><ins>sendo</ins> úteis para<ins> uma</ins> micro-categorização.
+
+#### [`flarum-tags.admin.tags.create_primary_tag_button`](https://weblate.rob006.net/translate/flarum2/flarum-tags/pt/?q=context%3A%3D%22flarum-tags.admin.tags.create_primary_tag_button%22)
+
+> Create Primary Tag
+
+```diff
+-Criar Tag Primária
++Criar Etiqueta Principal
+```
+
+Criar <del>Tag</del><ins>Etiqueta</ins> <del>Primária</del><ins>Principal</ins>
+
+#### [`flarum-tags.admin.tags.create_secondary_tag_button`](https://weblate.rob006.net/translate/flarum2/flarum-tags/pt/?q=context%3A%3D%22flarum-tags.admin.tags.create_secondary_tag_button%22)
+
+> Create Secondary Tag
+
+```diff
+-Cria Tag secundária
++Criar Etiqueta Secundária
+```
+
+#### [`flarum-tags.admin.tags.edit_tag_label`](https://weblate.rob006.net/translate/flarum2/flarum-tags/pt/?q=context%3A%3D%22flarum-tags.admin.tags.edit_tag_label%22)
+
+> Edit Tag {tag}
+
+```diff
+-Editar Tag {tag}
++Editar Etiqueta {tag}
+```
+
+Editar <del>Tag</del><ins>Etiqueta</ins> {tag}
+
+#### [`flarum-tags.admin.tags.primary_heading`](https://weblate.rob006.net/translate/flarum2/flarum-tags/pt/?q=context%3A%3D%22flarum-tags.admin.tags.primary_heading%22)
+
+> Primary Tags
+
+```diff
+-Tags Primárias
++Etiquetas Principais
+```
+
+#### [`flarum-tags.admin.tags.secondary_heading`](https://weblate.rob006.net/translate/flarum2/flarum-tags/pt/?q=context%3A%3D%22flarum-tags.admin.tags.secondary_heading%22)
+
+> Secondary Tags
+
+```diff
+-Tags Secundárias
++Etiquetas Secundárias
+```
+
+<del>Tags</del><ins>Etiquetas</ins> Secundárias
+
+#### [`flarum-tags.admin.tags.settings_heading`](https://weblate.rob006.net/translate/flarum2/flarum-tags/pt/?q=context%3A%3D%22flarum-tags.admin.tags.settings_heading%22)
+
+> Settings
+
+```diff
+-Definições
++Configurações
+```
+
+#### [`flarum-tags.forum.all_tags.meta_description_text`](https://weblate.rob006.net/translate/flarum2/flarum-tags/pt/?q=context%3A%3D%22flarum-tags.forum.all_tags.meta_description_text%22)
+
+> All Tags
+
+```diff
+-Todas as Tags
++Todas as Etiquetas
+```
+
+Todas as <del>Tags</del><ins>Etiquetas</ins>
+
+#### [`flarum-tags.forum.choose_tags.edit_title`](https://weblate.rob006.net/translate/flarum2/flarum-tags/pt/?q=context%3A%3D%22flarum-tags.forum.choose_tags.edit_title%22)
+
+> Edit Tags for {title}
+
+```diff
+-Edite as Tags de {title}
++Edite as Etiquetas de {title}
+```
+
+Edite as <del>Tags</del><ins>Etiquetas</ins> de {title}
+
+#### [`flarum-tags.forum.choose_tags.title`](https://weblate.rob006.net/translate/flarum2/flarum-tags/pt/?q=context%3A%3D%22flarum-tags.forum.choose_tags.title%22)
+
+> Choose Tags for Your Discussion
+
+```diff
+-Escolha Tags para Sua Discussão
++Escolha Etiquetas para a sua Discussão
+```
+
+Escolha <del>Tags</del><ins>Etiquetas</ins> para <del>Sua</del><ins>a sua</ins> Discussão
+
+#### [`flarum-tags.forum.discussion_controls.edit_tags_button`](https://weblate.rob006.net/translate/flarum2/flarum-tags/pt/?q=context%3A%3D%22flarum-tags.forum.discussion_controls.edit_tags_button%22)
+
+> Edit Tags
+
+```diff
+-Editar Tags
++Editar Etiquetas
+```
+
+Editar <del>Tags</del><ins>Etiquetas</ins>
+
+#### [`flarum-tags.forum.header.back_to_tags_tooltip`](https://weblate.rob006.net/translate/flarum2/flarum-tags/pt/?q=context%3A%3D%22flarum-tags.forum.header.back_to_tags_tooltip%22)
+
+> Back to Tag List
+
+```diff
+-Voltar a Lista de Tags
++Voltar à Lista de Etiquetas
+```
+
+Voltar <del>a</del><ins>à</ins> Lista de <del>Tags</del><ins>Etiquetas</ins>
+
+#### [`flarum-tags.forum.index.untagged_link`](https://weblate.rob006.net/translate/flarum2/flarum-tags/pt/?q=context%3A%3D%22flarum-tags.forum.index.untagged_link%22)
+
+> Untagged
+
+```diff
+-Sem tags
++Sem etiquetas
+```
+
+Sem <del>tags</del><ins>etiquetas</ins>
+
+#### [`flarum-tags.forum.post_stream.tags_text`](https://weblate.rob006.net/translate/flarum2/flarum-tags/pt/?q=context%3A%3D%22flarum-tags.forum.post_stream.tags_text%22)
+
+> {count, plural, one {{tags} tag} other {{tags} tags}}
+
+```diff
+-{count, plural, one {{tags} tag} other {{tags} tags}}
++{count, plural, one {{tags} etiqueta} other {{tags} etiquetas}}
+```
+
+{count, plural, one {{tags} <del>tag}</del><ins>etiqueta}</ins> other {{tags} <del>tags}}</del><ins>etiquetas}}</ins>
+
+#### [`flarum-tags.forum.tag.meta_description_text`](https://weblate.rob006.net/translate/flarum2/flarum-tags/pt/?q=context%3A%3D%22flarum-tags.forum.tag.meta_description_text%22)
+
+> All discussions with the {tag} tag
+
+```diff
+-Todas as discussões com a tag {tag}
++Todas as discussões com a etiqueta {tag}
+```
+
+Todas as discussões com a <del>tag</del><ins>etiqueta</ins> {tag}
+
+#### [`flarum-tags.lib.deleted_tag_text`](https://weblate.rob006.net/translate/flarum2/flarum-tags/pt/?q=context%3A%3D%22flarum-tags.lib.deleted_tag_text%22)
+
+> Deleted
+
+```diff
+-Apagada
++Eliminada
+```
+
+#### [`flarum-tags.lib.tag_selection_modal.bypass_requirements`](https://weblate.rob006.net/translate/flarum2/flarum-tags/pt/?q=context%3A%3D%22flarum-tags.lib.tag_selection_modal.bypass_requirements%22)
+
+> Bypass tag requirements
+
+```diff
+-Ultrapassar Tag necessária
++Ultrapassar requisitos de etiquetas
+```
+
+Ultrapassar <del>Tag</del><ins>requisitos</ins> <del>necessária</del><ins>de etiquetas</ins>
+
+#### [`flarum-tags.lib.tag_selection_modal.choose_primary_placeholder`](https://weblate.rob006.net/translate/flarum2/flarum-tags/pt/?q=context%3A%3D%22flarum-tags.lib.tag_selection_modal.choose_primary_placeholder%22)
+
+> {count, plural, one {Choose a primary tag} other {Choose # primary tags}}
+
+```diff
+-{count, plural, one {Escolhe a Tag primária} other {Escolhe # Tags primarias}}
++{count, plural, one {Escolha uma etiqueta principal} other {Escolha # etiquetas principais}}
+```
+
+{count, plural, one <del>{Escolhe</del><ins>{Escolha</ins> <del>a</del><ins>uma</ins> <del>Tag</del><ins>etiqueta</ins> <del>primária}</del><ins>principal}</ins> other <del>{Escolhe</del><ins>{Escolha</ins> # <del>Tags</del><ins>etiquetas</ins> <del>primarias}}</del><ins>principais}}</ins>
+
+#### [`flarum-tags.ref.choose_tags`](https://weblate.rob006.net/translate/flarum2/flarum-tags/pt/?q=context%3A%3D%22flarum-tags.ref.choose_tags%22)
+
+> Choose Tags
+
+```diff
+-Escolha as Tags
++Escolher Etiquetas
+```
+
+#### [`flarum-tags.ref.choose_tags_placeholder`](https://weblate.rob006.net/translate/flarum2/flarum-tags/pt/?q=context%3A%3D%22flarum-tags.ref.choose_tags_placeholder%22)
+
+> {count, plural, one {Choose 1 more tag} other {Choose # more tags}}
+
+```diff
+-{count, plural, one {Escolhe mais # tag} other {Escolhe mais # tags}}
++{count, plural, one {Escolha mais 1 etiqueta} other {Escolha mais # etiquetas}}
+```
+
+{count, plural, one <del>{Escolhe</del><ins>{Escolha</ins> mais <del>#</del><ins>1</ins> <del>tag}</del><ins>etiqueta}</ins> other <del>{Escolhe</del><ins>{Escolha</ins> mais # <del>tags}}</del><ins>etiquetas}}</ins>
+
+#### [`flarum-tags.ref.tags`](https://weblate.rob006.net/translate/flarum2/flarum-tags/pt/?q=context%3A%3D%22flarum-tags.ref.tags%22)
+
+> Tags
+
+```diff
+-Tags
++Etiquetas
+```
+
+
+### `fof-upload`
+
+#### [`flarum-gdpr.lib.data.uploads.anonymize_description`](https://weblate.rob006.net/translate/flarum2/fof-upload/pt/?q=context%3A%3D%22flarum-gdpr.lib.data.uploads.anonymize_description%22)
+
+> Removes the user reference from the uploaded files. The files themselves remain accessible to users that could view them pre-anonymization.
+
+```diff
+-Remover a referência ao utilizador dos ficheiros enviados. Os próprios ficheiros permanecerão acessíveis aos utilizadores que podiam visualizar antes da anonimização.
++Remove a referência ao utilizador dos ficheiros carregados. Os ficheiros, por sua vez, permanecem acessíveis aos utilizadores que os podiam visualizar antes da anonimização.
+```
+
+<del>Remover</del><ins>Remove</ins> a referência ao utilizador dos ficheiros <del>enviados.</del><ins>carregados.</ins> Os <del>próprios</del><ins>ficheiros,</ins> <del>ficheiros</del><ins>por</ins> <del>permanecerão</del><ins>sua vez, permanecem</ins> acessíveis aos utilizadores que<ins> os</ins> podiam visualizar antes da anonimização.
 
 
 ## Missing translations
@@ -1423,14 +2154,6 @@ These strings are translated only in `pt`, so there is nothing to inherit from F
 
 ```diff
 +Comentários (opcional)
-```
-
-#### [`flarum-gdpr.forum.process_erasure.confirm`](https://weblate.rob006.net/translate/flarum2/flarum-gdpr/pt/?q=context%3A%3D%22flarum-gdpr.forum.process_erasure.confirm%22)
-
-> Are you sure you want to erase {name}'s account under {mode} mode?
-
-```diff
-+Tem a certeza de que pretende eliminar a conta de {name} no modo {mode}?
 ```
 
 #### [`flarum-gdpr.forum.process_erasure.confirmed_at`](https://weblate.rob006.net/translate/flarum2/flarum-gdpr/pt/?q=context%3A%3D%22flarum-gdpr.forum.process_erasure.confirmed_at%22)
@@ -6633,7 +7356,9 @@ These strings are translated only in `pt`, so there is nothing to inherit from F
 >
 
 ```diff
-+Por predefinição, a extensão Upload escolhe uma extensão de ficheiro segura com base no tipo MIME. Alguns ficheiros ZIP ou com dados binários podem receber uma extensão genérica em vez da esperada. Introduza, separadas por vírgulas, as extensões de ficheiro que pretende manter exatamente como estão.
++Por predefinição, a funcionalidade de carregamento selecionará uma extensão de ficheiro segura com base no tipo MIME.
++Para alguns tipos de ficheiros baseados em ZIP ou dados binários, isto pode resultar na utilização de extensões genéricas em vez da extensão esperada.
++Aqui, pode introduzir uma lista, separada por vírgulas, de extensões de ficheiro que serão mantidas inalteradas.
 +
 ```
 
@@ -6653,7 +7378,7 @@ These strings are translated only in `pt`, so there is nothing to inherit from F
 >
 
 ```diff
-+Desativa o registo de cada transferência efetuada pelos utilizadores. Se mantiver o registo ativo, poderá consultar o número de transferências e outras métricas.
++Desative o registo de todas as transferências efetuadas pelos utilizadores do seu fórum. Mantê-lo ativado permitir-lhe-á visualizar o número de transferências e outras métricas num futuro próximo.
 +
 ```
 
@@ -6663,7 +7388,7 @@ These strings are translated only in `pt`, so there is nothing to inherit from F
 >
 
 ```diff
-+A proteção contra ligações diretas impede transferências iniciadas noutros sítios. O método atual requer um token CSRF e o ID da publicação.
++A proteção Hotlink previne abrir transferências a partir de outros sites. O método atual requer um token CSRF e o ID da publicação.
 +
 ```
 
@@ -6673,7 +7398,7 @@ These strings are translated only in `pt`, so there is nothing to inherit from F
 >
 
 ```diff
-+Os modelos de transferência definem como os uploads são mostrados no fórum, ex.: como pré-visualizações ou botões. Disponíveis atualmente:
++Os modelos de transferência (download templates) são a forma como os ficheiros enviados são apresentados no seu fórum, por exemplo, sob a forma de pré-visualizações ou botões. Atualmente disponíveis:
 +
 ```
 
@@ -6683,7 +7408,7 @@ These strings are translated only in `pt`, so there is nothing to inherit from F
 >
 
 ```diff
-+Escolha se pretende redimensionar as imagens antes de as carregar. Pode definir uma largura e uma altura máximas em píxeis. O redimensionamento mantém as proporções das imagens.
++Escolha se pretende redimensionar as suas imagens antes de serem carregadas. Pode definir uma largura e altura máximas, em píxeis. O processo de redimensionamento mantém a proporção das imagens.
 +
 ```
 
@@ -6693,7 +7418,7 @@ These strings are translated only in `pt`, so there is nothing to inherit from F
 >
 
 ```diff
-+Escolha se as imagens receberão uma marca de água durante o upload. As marcas de água são adicionadas a imagens que não sejam GIF, com base nas preferências abaixo.
++Escolha se as imagens terão uma marca de água adicionada durante o carregamento. As marcas de água são adicionadas a ficheiros que não sejam GIF, com base nas suas preferências abaixo.
 +
 ```
 
@@ -7074,7 +7799,7 @@ These strings are translated only in `pt`, so there is nothing to inherit from F
 > Shared uploads
 
 ```diff
-+Uploads partilhados
++Carregamentos partilhados
 ```
 
 #### [`fof-upload.admin.pane.description`](https://weblate.rob006.net/translate/flarum2/fof-upload/pt/?q=context%3A%3D%22fof-upload.admin.pane.description%22)
@@ -7082,7 +7807,7 @@ These strings are translated only in `pt`, so there is nothing to inherit from F
 > Set up uploading services and preferences.
 
 ```diff
-+Configure serviços e preferências de upload.
++Configure os serviços e as preferências de carregamento.
 ```
 
 #### [`fof-upload.admin.pane.title`](https://weblate.rob006.net/translate/flarum2/fof-upload/pt/?q=context%3A%3D%22fof-upload.admin.pane.title%22)
@@ -7090,7 +7815,7 @@ These strings are translated only in `pt`, so there is nothing to inherit from F
 > Upload
 
 ```diff
-+Upload
++Carregar
 ```
 
 #### [`fof-upload.admin.permissions.access_shared_label`](https://weblate.rob006.net/translate/flarum2/fof-upload/pt/?q=context%3A%3D%22fof-upload.admin.permissions.access_shared_label%22)
@@ -7133,9 +7858,9 @@ These strings are translated only in `pt`, so there is nothing to inherit from F
 >
 
 ```diff
-+Uploads partilhados são ficheiros que podem ser usados por todos os utilizadores do fórum. Eles não ficam anexados a nenhum publicação, mas podem ser inseridos em publicações pelo gestor de multimédia.
++Carregamentos partilhados são ficheiros que podem ser usados por todos os utilizadores do fórum. Eles não ficam anexados a nenhum publicação, mas podem ser inseridos em publicações pelo gestor de multimédia.
 +
-+<strong>Aviso:</strong> uploads partilhados não são protegidos por nenhuma permissão. Qualquer pessoa com o URL pode vê-los.
++<strong>Aviso:</strong> uploads partilhados não são protegidos por nenhuma permissão. Qualquer pessoa com o link pode vê-los.
 +
 ```
 
@@ -7152,7 +7877,7 @@ These strings are translated only in `pt`, so there is nothing to inherit from F
 > Shared uploads
 
 ```diff
-+Uploads partilhados
++Carregamentos partilhados
 ```
 
 #### [`fof-upload.admin.shared-uploads.upload-new-button`](https://weblate.rob006.net/translate/flarum2/fof-upload/pt/?q=context%3A%3D%22fof-upload.admin.shared-uploads.upload-new-button%22)

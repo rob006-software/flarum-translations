@@ -637,7 +637,7 @@ No se <del>pudieron</del><ins>han podido</ins> cargar los anuncios. <del>Intént
 
 #### [`core.admin.appearance.color_scheme_label`](https://weblate.rob006.net/translate/flarum2/core/es@formal/?q=context%3A%3D%22core.admin.appearance.color_scheme_label%22)
 
-> Color Scheme (default)
+> Default Color Scheme
 
 ```diff
 -Esquema de colores (predeterminado)
@@ -648,7 +648,7 @@ No se <del>pudieron</del><ins>han podido</ins> cargar los anuncios. <del>Intént
 
 #### [`core.admin.appearance.color_schemes.auto_mode_label`](https://weblate.rob006.net/translate/flarum2/core/es@formal/?q=context%3A%3D%22core.admin.appearance.color_schemes.auto_mode_label%22)
 
-> User system or configured preference
+> System preference
 
 ```diff
 -Sistema de usuario o preferencia configurada
@@ -767,7 +767,7 @@ Sube una imagen para que <del>sea</del><ins>se</ins> <del>mostrada</del><ins>mue
 
 #### [`core.admin.appearance.show_theme_selector_help`](https://weblate.rob006.net/translate/flarum2/core/es@formal/?q=context%3A%3D%22core.admin.appearance.show_theme_selector_help%22)
 
-> Let users switch between the available color schemes from a control in the header.
+> Guests can only switch from here. Members can also switch in their settings.
 
 ```diff
 -Permite a los usuarios cambiar entre los esquemas de color disponibles mediante un control en la cabecera.
@@ -1159,7 +1159,7 @@ Personaliza la apariencia de tu foro añadiendo tu propio código <del>Less/CSS<
 
 #### [`core.admin.edit_group.delete_confirmation`](https://weblate.rob006.net/translate/flarum2/core/es@formal/?q=context%3A%3D%22core.admin.edit_group.delete_confirmation%22)
 
-> Are you sure you want to delete this group? The group members will NOT be deleted.
+> The group members will NOT be deleted.
 
 ```diff
 -¿Estás seguro de que deseas eliminar este grupo? Los usuarios que pertenecen al grupo NO serán eliminados.
@@ -1302,7 +1302,7 @@ Esta extensión ha sido <del>reemplazada</del><ins>sustituida</ins> por {replace
 
 #### [`core.admin.extension.confirm_purge`](https://weblate.rob006.net/translate/flarum2/core/es@formal/?q=context%3A%3D%22core.admin.extension.confirm_purge%22)
 
-> Purging will remove all database entries and assets related to the extension. It will not uninstall the extension; that must be done via Composer. Are you sure you want to continue?
+> Purging will remove all database entries and assets related to the extension. It will not uninstall the extension; that must be done via Composer.
 
 ```diff
 -Al purgar, se eliminarán todas las entradas en la base de datos y datos asociados a la extensión. Este proceso no desinstalará la extensión, pues esto debe completarse mediante Composer ¿Realmente deseas continuar?
@@ -1635,7 +1635,7 @@ Otras <del>Extensiones</del><ins>extensiones</ins>
 
 #### [`core.admin.permissions.remove_scope_confirmation`](https://weblate.rob006.net/translate/flarum2/core/es@formal/?q=context%3A%3D%22core.admin.permissions.remove_scope_confirmation%22)
 
-> Are you sure you want to remove the {scope} scope?
+> Remove the {scope} scope?
 
 ```diff
 -¿Estás seguro de eliminar el alcance de {scope}?
@@ -2002,7 +2002,7 @@ Vista <del>preliminar</del><ins>previa</ins>
 
 #### [`core.forum.composer_discussion.discard_confirmation`](https://weblate.rob006.net/translate/flarum2/core/es@formal/?q=context%3A%3D%22core.forum.composer_discussion.discard_confirmation%22)
 
-> You have not posted your discussion. Do you wish to discard it?
+> Discard your unposted discussion?
 
 ```diff
 -Aún no has publicado tu discusión. ¿Estás seguro de que deseas descartarla?
@@ -2013,7 +2013,7 @@ Aún no has publicado tu discusión. <del>¿Estás seguro de</del><ins>¿Seguro<
 
 #### [`core.forum.composer_edit.discard_confirmation`](https://weblate.rob006.net/translate/flarum2/core/es@formal/?q=context%3A%3D%22core.forum.composer_edit.discard_confirmation%22)
 
-> You have not saved your changes. Do you wish to discard them?
+> Discard your unsaved changes?
 
 ```diff
 -Aún no has publicado tus cambios. ¿Estás seguro de que deseas descartarlos?
@@ -2035,7 +2035,7 @@ Se <del>realizó</del><ins>han</ins> <del>tu</del><ins>guardado</ins> <del>edici
 
 #### [`core.forum.composer_reply.discard_confirmation`](https://weblate.rob006.net/translate/flarum2/core/es@formal/?q=context%3A%3D%22core.forum.composer_reply.discard_confirmation%22)
 
-> You have not posted your reply. Do you wish to discard it?
+> Discard your unposted reply?
 
 ```diff
 -Aún no has publicado tu respuesta. ¿Estás seguro de que desea descartarla?
@@ -2068,7 +2068,7 @@ Tu respuesta <del>fue</del><ins>se</ins> <del>publicada.</del><ins>ha publicado.
 
 #### [`core.forum.discussion_controls.delete_confirmation`](https://weblate.rob006.net/translate/flarum2/core/es@formal/?q=context%3A%3D%22core.forum.discussion_controls.delete_confirmation%22)
 
-> Are you sure you want to delete this discussion?
+> The discussion and all of its posts will be deleted. This action cannot be undone.
 
 ```diff
 -¿Estás seguro de que deseas eliminar esta discusión?
@@ -2134,7 +2134,7 @@ Cambiar <del>la configuración</del><ins>el</ins> <del>regional</del><ins>idioma
 
 #### [`core.forum.index.mark_all_as_read_confirmation`](https://weblate.rob006.net/translate/flarum2/core/es@formal/?q=context%3A%3D%22core.forum.index.mark_all_as_read_confirmation%22)
 
-> Are you sure you want to mark all discussions as read?
+> Mark all discussions as read?
 
 ```diff
 -¿Estás seguro de que deseas marcar todas las discusiones como leídas?
@@ -2185,7 +2185,7 @@ Cambiar <del>la configuración</del><ins>el</ins> <del>regional</del><ins>idioma
 
 #### [`core.forum.notifications.delete_all_confirm`](https://weblate.rob006.net/translate/flarum2/core/es@formal/?q=context%3A%3D%22core.forum.notifications.delete_all_confirm%22)
 
-> Are you sure you want to delete all notifications? This action is not reversible
+> This action cannot be undone.
 
 ```diff
 -¿Estás seguro de que quieres eliminar todas las notificaciones? Esta acción no es reversible
@@ -2207,7 +2207,7 @@ Marcar como <del>leído</del><ins>leída</ins>
 
 #### [`core.forum.post_controls.delete_confirmation`](https://weblate.rob006.net/translate/flarum2/core/es@formal/?q=context%3A%3D%22core.forum.post_controls.delete_confirmation%22)
 
-> Are you sure you want to delete this post forever? This action cannot be undone.
+> The post will be deleted. This action cannot be undone.
 
 ```diff
 -¿Estás seguro de que deseas eliminar este mensaje para siempre? Esta acción no se puede deshacer.
@@ -2218,7 +2218,7 @@ Marcar como <del>leído</del><ins>leída</ins>
 
 #### [`core.forum.post_controls.hide_confirmation`](https://weblate.rob006.net/translate/flarum2/core/es@formal/?q=context%3A%3D%22core.forum.post_controls.hide_confirmation%22)
 
-> Are you sure you want to delete this post?
+> Delete this post?
 
 ```diff
 -¿Estás seguro de que deseas eliminar este mensaje?
@@ -2379,7 +2379,7 @@ Permitir que otros vean <del>que</del><ins>cuándo</ins> estás conectado
 
 #### [`core.forum.user_controls.delete_confirmation`](https://weblate.rob006.net/translate/flarum2/core/es@formal/?q=context%3A%3D%22core.forum.user_controls.delete_confirmation%22)
 
-> Are you sure you want to delete this user? The user's posts will NOT be deleted.
+> The user's posts will NOT be deleted.
 
 ```diff
 -¿Estás seguro de que quieres eliminar este usuario? Las publicaciones del usuario NO serán eliminadas.
@@ -3491,7 +3491,7 @@ Recibir un <del>email</del><ins>e-mail</ins> cuando haya nuevas publicaciones
 
 #### [`flarum-tags.admin.edit_tag.delete_tag_confirmation`](https://weblate.rob006.net/translate/flarum2/flarum-tags/es@formal/?q=context%3A%3D%22flarum-tags.admin.edit_tag.delete_tag_confirmation%22)
 
-> Are you sure you want to delete this tag? The tag's discussions will NOT be deleted.
+> The tag's discussions will NOT be deleted.
 
 ```diff
 -¿Estás seguro de que quieres eliminar esta etiqueta? Las discusiones de la etiqueta NO serán eliminadas.

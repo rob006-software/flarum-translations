@@ -405,14 +405,14 @@ Sofern der &lt;code&gt;Debugmodus&lt;/code&gt; aktiv ist, wird Flarum seine &lt;
 
 #### [`core.admin.edit_group.delete_confirmation`](https://weblate.rob006.net/translate/flarum2/core/de@formal/?q=context%3A%3D%22core.admin.edit_group.delete_confirmation%22)
 
-> Are you sure you want to delete this group? The group members will NOT be deleted.
+> The group members will NOT be deleted.
 
 ```diff
--Bist du sicher, dass du diese Gruppe löschen möchtest? Die Mitglieder der Gruppe werden nicht gelöscht.
+-Die Mitglieder der Gruppe werden NICHT gelöscht.
 +Sind Sie sicher, dass Sie diese Gruppe löschen möchten? Die Mitglieder der Gruppe werden nicht gelöscht.
 ```
 
-<del>Bist</del><ins>Sind</ins> <del>du</del><ins>Sie</ins> sicher, dass <del>du</del><ins>Sie</ins> diese Gruppe löschen <del>möchtest?</del><ins>möchten?</ins> Die Mitglieder der Gruppe werden nicht gelöscht.
+<ins>Sind Sie sicher, dass Sie diese Gruppe löschen möchten? </ins>Die Mitglieder der Gruppe werden <del>NICHT</del><ins>nicht</ins> gelöscht.
 
 #### [`core.admin.email.description`](https://weblate.rob006.net/translate/flarum2/core/de@formal/?q=context%3A%3D%22core.admin.email.description%22)
 
@@ -449,7 +449,7 @@ Flarum sendet derzeit keine E-Mails. Bitte <del>überprüfe</del><ins>überprüf
 
 #### [`core.admin.email.send_test_mail_text`](https://weblate.rob006.net/translate/flarum2/core/de@formal/?q=context%3A%3D%22core.admin.email.send_test_mail_text%22)
 
-> This will send an email using the above configuration to your email, {email}.
+> This will send an email using your saved configuration to your email, {email}.
 
 ```diff
 -Versende eine E-Mail mit der gegebenen Konfiguration an deine Adresse, {email}.
@@ -482,7 +482,7 @@ Diese Erweiterung wurde durch {replacement} ersetzt. <del>Ziehe in</del><ins>Erw
 
 #### [`core.admin.extension.confirm_purge`](https://weblate.rob006.net/translate/flarum2/core/de@formal/?q=context%3A%3D%22core.admin.extension.confirm_purge%22)
 
-> Purging will remove all database entries and assets related to the extension. It will not uninstall the extension; that must be done via Composer. Are you sure you want to continue?
+> Purging will remove all database entries and assets related to the extension. It will not uninstall the extension; that must be done via Composer.
 
 ```diff
 -Die Bereinigung entfernt sämtliche Datenbankeinträge und Assets, die sich auf die Erweiterung beziehen. Die Erweiterung wird nicht deinstalliert; dies muss über Composer geschehen. Bist du sicher, dass du fortfahren willst?
@@ -765,25 +765,25 @@ Das <ins>von Ihnen </ins>eingegebene Passwort ist falsch.
 
 #### [`core.forum.composer_discussion.discard_confirmation`](https://weblate.rob006.net/translate/flarum2/core/de@formal/?q=context%3A%3D%22core.forum.composer_discussion.discard_confirmation%22)
 
-> You have not posted your discussion. Do you wish to discard it?
+> Discard your unposted discussion?
 
 ```diff
--Dein Beitrag wurde nicht versendet. Möchtest du ihn verwerfen?
+-Nicht veröffentlichte Diskussion verwerfen?
 +Ihr Beitrag wurde nicht versendet. Möchten Sie ihn verwerfen?
 ```
 
-<del>Dein</del><ins>Ihr</ins> Beitrag wurde nicht versendet. <del>Möchtest</del><ins>Möchten</ins> <del>du</del><ins>Sie</ins> ihn verwerfen?
+<del>Nicht</del><ins>Ihr</ins> <del>veröffentlichte</del><ins>Beitrag</ins> <del>Diskussion</del><ins>wurde nicht versendet. Möchten Sie ihn</ins> verwerfen?
 
 #### [`core.forum.composer_edit.discard_confirmation`](https://weblate.rob006.net/translate/flarum2/core/de@formal/?q=context%3A%3D%22core.forum.composer_edit.discard_confirmation%22)
 
-> You have not saved your changes. Do you wish to discard them?
+> Discard your unsaved changes?
 
 ```diff
--Deine Änderungen wurden nicht übernommen. Möchtest du sie verwerfen?
+-Deine ungespeicherten Änderungen verwerfen?
 +Ihre Änderungen wurden nicht übernommen. Möchten Sie sie verwerfen?
 ```
 
-<del>Deine</del><ins>Ihre</ins> Änderungen wurden nicht übernommen. <del>Möchtest</del><ins>Möchten</ins> <del>du</del><ins>Sie</ins> sie verwerfen?
+<del>Deine ungespeicherten</del><ins>Ihre</ins> Änderungen<ins> wurden nicht übernommen. Möchten Sie sie</ins> verwerfen?
 
 #### [`core.forum.composer_edit.edited_message`](https://weblate.rob006.net/translate/flarum2/core/de@formal/?q=context%3A%3D%22core.forum.composer_edit.edited_message%22)
 
@@ -798,14 +798,14 @@ Das <ins>von Ihnen </ins>eingegebene Passwort ist falsch.
 
 #### [`core.forum.composer_reply.discard_confirmation`](https://weblate.rob006.net/translate/flarum2/core/de@formal/?q=context%3A%3D%22core.forum.composer_reply.discard_confirmation%22)
 
-> You have not posted your reply. Do you wish to discard it?
+> Discard your unposted reply?
 
 ```diff
--Deine Antwort wurde nicht versendet. Möchtest du sie verwerfen?
+-Deine nicht veröffentlichte Antwort verwerfen?
 +Ihre Antwort wurde nicht versendet. Möchten Sie sie verwerfen?
 ```
 
-<del>Deine</del><ins>Ihre</ins> Antwort wurde nicht versendet. <del>Möchtest</del><ins>Möchten</ins> <del>du</del><ins>Sie</ins> sie verwerfen?
+<del>Deine</del><ins>Ihre Antwort wurde</ins> nicht <del>veröffentlichte</del><ins>versendet.</ins> <del>Antwort</del><ins>Möchten Sie sie</ins> verwerfen?
 
 #### [`core.forum.composer_reply.posted_message`](https://weblate.rob006.net/translate/flarum2/core/de@formal/?q=context%3A%3D%22core.forum.composer_reply.posted_message%22)
 
@@ -831,14 +831,14 @@ Das <ins>von Ihnen </ins>eingegebene Passwort ist falsch.
 
 #### [`core.forum.discussion_controls.delete_confirmation`](https://weblate.rob006.net/translate/flarum2/core/de@formal/?q=context%3A%3D%22core.forum.discussion_controls.delete_confirmation%22)
 
-> Are you sure you want to delete this discussion?
+> The discussion and all of its posts will be deleted. This action cannot be undone.
 
 ```diff
--Möchtest du die Diskussion wirklich löschen?
+-Möchtest du die Diskussion und alle Beiträge darin wirklich löschen? Dieser Vorgang kann nicht rückgängig gemacht werden.
 +Möchten Sie diese Diskussion wirklich löschen?
 ```
 
-<del>Möchtest</del><ins>Möchten</ins> <del>du</del><ins>Sie</ins> <del>die</del><ins>diese</ins> Diskussion wirklich löschen?
+<del>Möchtest</del><ins>Möchten</ins> <del>du</del><ins>Sie</ins> <del>die</del><ins>diese</ins> Diskussion<del> und alle Beiträge darin</del> wirklich löschen?<del> Dieser Vorgang kann nicht rückgängig gemacht werden.</del>
 
 #### [`core.forum.discussion_list.unread_replies_a11y_label`](https://weblate.rob006.net/translate/flarum2/core/de@formal/?q=context%3A%3D%22core.forum.discussion_list.unread_replies_a11y_label%22)
 
@@ -875,47 +875,47 @@ Bitte <del>gib</del><ins>geben</ins> <del>deine</del><ins>Sie Ihre</ins> E-Mail-
 
 #### [`core.forum.index.mark_all_as_read_confirmation`](https://weblate.rob006.net/translate/flarum2/core/de@formal/?q=context%3A%3D%22core.forum.index.mark_all_as_read_confirmation%22)
 
-> Are you sure you want to mark all discussions as read?
+> Mark all discussions as read?
 
 ```diff
--Bist du dir sicher, dass du alle Diskussionen als gelesen markieren willst?
+-Alle Diskussionen als gelesen markieren?
 +Sind Sie sicher, dass Sie alle Diskussionen als gelesen markieren möchten?
 ```
 
-<del>Bist du</del><ins>Sind</ins> <del>dir</del><ins>Sie</ins> sicher, dass <del>du</del><ins>Sie</ins> alle Diskussionen als gelesen markieren <del>willst?</del><ins>möchten?</ins>
+<del>Alle</del><ins>Sind Sie sicher, dass Sie alle</ins> Diskussionen als gelesen <del>markieren?</del><ins>markieren möchten?</ins>
 
 #### [`core.forum.notifications.delete_all_confirm`](https://weblate.rob006.net/translate/flarum2/core/de@formal/?q=context%3A%3D%22core.forum.notifications.delete_all_confirm%22)
 
-> Are you sure you want to delete all notifications? This action is not reversible
+> This action cannot be undone.
 
 ```diff
--Möchtest du wirklich alle Benachrichtigungen löschen? Dieser Vorgang kann nicht rückgängig gemacht werden.
+-Dieser Vorgang kann nicht rückgängig gemacht werden.
 +Möchten Sie wirklich alle Benachrichtigungen löschen? Dieser Vorgang kann nicht rückgängig gemacht werden.
 ```
 
-<del>Möchtest</del><ins>Möchten</ins> <del>du</del><ins>Sie</ins> wirklich alle Benachrichtigungen löschen? Dieser Vorgang kann nicht rückgängig gemacht werden.
+<ins>Möchten Sie wirklich alle Benachrichtigungen löschen? </ins>Dieser Vorgang kann nicht rückgängig gemacht werden.
 
 #### [`core.forum.post_controls.delete_confirmation`](https://weblate.rob006.net/translate/flarum2/core/de@formal/?q=context%3A%3D%22core.forum.post_controls.delete_confirmation%22)
 
-> Are you sure you want to delete this post forever? This action cannot be undone.
+> The post will be deleted. This action cannot be undone.
 
 ```diff
--Bist du dir sicher, dass du diesen Beitrag für immer löschen willst? Dies kann nicht rückgängig gemacht werden.
+-Dieser Beitrag wird dauerhaft gelöscht. Dies kann nicht rückgängig gemacht werden.
 +Sind Sie sicher, dass Sie diesen Beitrag dauerhaft löschen möchten? Dies kann nicht rückgängig gemacht werden.
 ```
 
-<del>Bist du</del><ins>Sind</ins> <del>dir</del><ins>Sie</ins> sicher, dass <del>du</del><ins>Sie</ins> diesen Beitrag<del> für</del> <del>immer</del><ins>dauerhaft</ins> löschen <del>willst?</del><ins>möchten?</ins> Dies kann nicht rückgängig gemacht werden.
+<del>Dieser</del><ins>Sind</ins> <del>Beitrag</del><ins>Sie</ins> <del>wird</del><ins>sicher, dass Sie diesen Beitrag</ins> dauerhaft <del>gelöscht.</del><ins>löschen möchten?</ins> Dies kann nicht rückgängig gemacht werden.
 
 #### [`core.forum.post_controls.hide_confirmation`](https://weblate.rob006.net/translate/flarum2/core/de@formal/?q=context%3A%3D%22core.forum.post_controls.hide_confirmation%22)
 
-> Are you sure you want to delete this post?
+> Delete this post?
 
 ```diff
--Bist du dir sicher, dass du diesen Beitrag löschen willst?
+-Diesen Beitrag löschen?
 +Sind Sie sicher, dass Sie diesen Beitrag löschen möchten?
 ```
 
-<del>Bist du</del><ins>Sind</ins> <del>dir</del><ins>Sie</ins> sicher, dass <del>du</del><ins>Sie</ins> diesen Beitrag löschen <del>willst?</del><ins>möchten?</ins>
+<del>Diesen</del><ins>Sind Sie sicher, dass Sie diesen</ins> Beitrag <del>löschen?</del><ins>löschen möchten?</ins>
 
 #### [`core.forum.security.cannot_terminate_current_session`](https://weblate.rob006.net/translate/flarum2/core/de@formal/?q=context%3A%3D%22core.forum.security.cannot_terminate_current_session%22)
 
@@ -2071,7 +2071,7 @@ Jemand hat <del>dich</del><ins>Sie</ins> in einem Beitrag erwähnt
 
 #### [`flarum-messages.forum.composer.discard_confirmation`](https://weblate.rob006.net/translate/flarum2/flarum-messages/de@formal/?q=context%3A%3D%22flarum-messages.forum.composer.discard_confirmation%22)
 
-> You have not sent your message. Are you sure you want to discard it?
+> Discard your unsent message?
 
 ```diff
 -Du hast deine Nachricht nicht gesendet. Möchtest du sie wirklich verwerfen?

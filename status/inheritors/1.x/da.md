@@ -2,7 +2,7 @@
 
 Translations for Danish (`da`) are inherited from Flarum 1.x, but they can be adjusted
 independently after inheritance. This page lists all strings which have the same source string on both
-sides, but do not match between them: **2** are translated differently and **346** are
+sides, but do not match between them: **2** are translated differently and **344** are
 translated only in `da`. Altogether they cover **10** components.
 
 <!-- {% raw %} -->
@@ -12,7 +12,7 @@ translated only in `da`. Altogether they cover **10** components.
 
 | Component | Different translations | Missing translations |
 | --- | --- | --- |
-| `core` | [1](#core) | [54](#core-missing) |
+| `core` | [1](#core) | [52](#core-missing) |
 | `flarum-bbcode` | 0 | [1](#flarum-bbcode-missing) |
 | `flarum-flags` | 0 | [5](#flarum-flags-missing) |
 | `flarum-likes` | 0 | [1](#flarum-likes-missing) |
@@ -240,14 +240,6 @@ These strings are translated only in `da`, so there is nothing to inherit from F
 +Tilbagekald
 ```
 
-#### [`core.forum.security.revoke_access_token_confirmation`](https://weblate.rob006.net/translate/flarum2/core/da/?q=context%3A%3D%22core.forum.security.revoke_access_token_confirmation%22)
-
-> =&gt; core.ref.generic\_confirmation\_message
-
-```diff
-+=> core.ref.generic_confirmation_message
-```
-
 #### [`core.forum.security.session_terminated`](https://weblate.rob006.net/translate/flarum2/core/da/?q=context%3A%3D%22core.forum.security.session_terminated%22)
 
 > {count, plural, one {Session terminated} other {# Sessions terminated}}.
@@ -286,14 +278,6 @@ These strings are translated only in `da`, so there is nothing to inherit from F
 
 ```diff
 +Afslut alle andre sessioner
-```
-
-#### [`core.forum.security.terminate_all_other_sessions_confirmation`](https://weblate.rob006.net/translate/flarum2/core/da/?q=context%3A%3D%22core.forum.security.terminate_all_other_sessions_confirmation%22)
-
-> =&gt; core.ref.generic\_confirmation\_message
-
-```diff
-+=> core.ref.generic_confirmation_message
 ```
 
 #### [`core.forum.security.terminate_session`](https://weblate.rob006.net/translate/flarum2/core/da/?q=context%3A%3D%22core.forum.security.terminate_session%22)

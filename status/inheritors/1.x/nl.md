@@ -2,8 +2,8 @@
 
 Translations for Dutch (`nl`) are inherited from Flarum 1.x, but they can be adjusted
 independently after inheritance. This page lists all strings which have the same source string on both
-sides, but do not match between them: **0** are translated differently and **146** are
-translated only in `nl`. Altogether they cover **7** components.
+sides, but do not match between them: **0** are translated differently and **210** are
+translated only in `nl`. Altogether they cover **8** components.
 
 <!-- {% raw %} -->
 
@@ -18,6 +18,7 @@ translated only in `nl`. Altogether they cover **7** components.
 | `fof-impersonate` | [8](#fof-impersonate-missing) |
 | `fof-polls` | [27](#fof-polls-missing) |
 | `fof-reactions` | [38](#fof-reactions-missing) |
+| `huseyinfiliz-diff` | [64](#huseyinfiliz-diff-missing) |
 | `ianm-follow-users` | [47](#ianm-follow-users-missing) |
 
 
@@ -835,6 +836,521 @@ These strings are translated only in `nl`, so there is nothing to inherit from F
 
 ```diff
 +Je emoji is omgezet
+```
+
+
+### `huseyinfiliz-diff` (missing)
+
+#### [`huseyinfiliz-diff.admin.permissions.deleteEditHistory`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-diff/nl/?q=context%3A%3D%22huseyinfiliz-diff.admin.permissions.deleteEditHistory%22)
+
+> Delete others edit history
+
+```diff
++Bewerkingsgeschiedenis van anderen verwijderen
+```
+
+#### [`huseyinfiliz-diff.admin.permissions.rollbackEditHistory`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-diff/nl/?q=context%3A%3D%22huseyinfiliz-diff.admin.permissions.rollbackEditHistory%22)
+
+> Rollback others edit history
+
+```diff
++Bewerkingsgeschiedenis van anderen terugzetten
+```
+
+#### [`huseyinfiliz-diff.admin.permissions.selfDeleteEditHistory`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-diff/nl/?q=context%3A%3D%22huseyinfiliz-diff.admin.permissions.selfDeleteEditHistory%22)
+
+> Delete own edit history
+
+```diff
++Eigen bewerkingsgeschiedenis verwijderen
+```
+
+#### [`huseyinfiliz-diff.admin.permissions.selfRollbackEditHistory`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-diff/nl/?q=context%3A%3D%22huseyinfiliz-diff.admin.permissions.selfRollbackEditHistory%22)
+
+> Rollback own edit history
+
+```diff
++Eigen bewerkingsgeschiedenis terugzetten
+```
+
+#### [`huseyinfiliz-diff.admin.permissions.viewEditHistory`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-diff/nl/?q=context%3A%3D%22huseyinfiliz-diff.admin.permissions.viewEditHistory%22)
+
+> View edit history
+
+```diff
++Bewerkingsgeschiedenis bekijken
+```
+
+#### [`huseyinfiliz-diff.admin.settings.archiveInfo`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-diff/nl/?q=context%3A%3D%22huseyinfiliz-diff.admin.settings.archiveInfo%22)
+
+> Keep in mind that you can disable both options and run &lt;code&gt;php flarum diff:archive&lt;/code&gt; command to archive old revisions manually.
+
+```diff
++Je kunt ook beide opties uitzetten en oude versies handmatig archiveren met <code>php flarum diff:archive</code>.
+```
+
+#### [`huseyinfiliz-diff.admin.settings.archiveOlds`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-diff/nl/?q=context%3A%3D%22huseyinfiliz-diff.admin.settings.archiveOlds%22)
+
+> Archive old revisions
+
+```diff
++Oude versies archiveren
+```
+
+#### [`huseyinfiliz-diff.admin.settings.archiveOldsInfo`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-diff/nl/?q=context%3A%3D%22huseyinfiliz-diff.admin.settings.archiveOldsInfo%22)
+
+> If &lt;strong&gt;x ≥ A&lt;/strong&gt;, first &lt;strong&gt;y=mx+b&lt;/strong&gt; revisions for the post will be stored as merged &amp; compressed. The &lt;strong&gt;x&lt;/strong&gt; refers to post's revision count. Float values of &lt;strong&gt;y&lt;/strong&gt; will be rounded to the next lowest integer value.
+
+```diff
++Als <strong>x ≥ A</strong>, worden de eerste <strong>y=mx+b</strong> versies van het bericht samengevoegd en gecomprimeerd opgeslagen. <strong>x</strong> is het aantal versies van het bericht. Decimale waarden van <strong>y</strong> worden naar beneden afgerond.
+```
+
+#### [`huseyinfiliz-diff.admin.settings.charLevel`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-diff/nl/?q=context%3A%3D%22huseyinfiliz-diff.admin.settings.charLevel%22)
+
+> Char-level
+
+```diff
++Per teken
+```
+
+#### [`huseyinfiliz-diff.admin.settings.dbOptimisation`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-diff/nl/?q=context%3A%3D%22huseyinfiliz-diff.admin.settings.dbOptimisation%22)
+
+> Database Optimisation
+
+```diff
++Database-optimalisatie
+```
+
+#### [`huseyinfiliz-diff.admin.settings.detailLevel`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-diff/nl/?q=context%3A%3D%22huseyinfiliz-diff.admin.settings.detailLevel%22)
+
+> Detail Level
+
+```diff
++Detailniveau
+```
+
+#### [`huseyinfiliz-diff.admin.settings.lineLevel`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-diff/nl/?q=context%3A%3D%22huseyinfiliz-diff.admin.settings.lineLevel%22)
+
+> Line-level
+
+```diff
++Per regel
+```
+
+#### [`huseyinfiliz-diff.admin.settings.mainPostOnly`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-diff/nl/?q=context%3A%3D%22huseyinfiliz-diff.admin.settings.mainPostOnly%22)
+
+> Store main post's revisions only
+
+```diff
++Bewaar alleen versies van het openingsbericht
+```
+
+#### [`huseyinfiliz-diff.admin.settings.mergeThreshold`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-diff/nl/?q=context%3A%3D%22huseyinfiliz-diff.admin.settings.mergeThreshold%22)
+
+> Merge Threshold for the Combined Renderer
+
+```diff
++Samenvoegdrempel voor de gecombineerde weergave
+```
+
+#### [`huseyinfiliz-diff.admin.settings.mergeThresholdHelp`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-diff/nl/?q=context%3A%3D%22huseyinfiliz-diff.admin.settings.mergeThresholdHelp%22)
+
+> This determines whether a replace-type block should be merged or not depending on the content changed ratio, which values between 0 and 1.
+
+```diff
++Bepaalt of een vervangen blok wordt samengevoegd, afhankelijk van het aandeel gewijzigde inhoud (een waarde tussen 0 en 1).
+```
+
+#### [`huseyinfiliz-diff.admin.settings.neighborLines`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-diff/nl/?q=context%3A%3D%22huseyinfiliz-diff.admin.settings.neighborLines%22)
+
+> Neighbor Lines
+
+```diff
++Omliggende regels
+```
+
+#### [`huseyinfiliz-diff.admin.settings.neighborLinesHelp`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-diff/nl/?q=context%3A%3D%22huseyinfiliz-diff.admin.settings.neighborLinesHelp%22)
+
+> Specify the neighbor line count that you want to show.
+
+```diff
++Het aantal regels rond een wijziging dat getoond wordt.
+```
+
+#### [`huseyinfiliz-diff.admin.settings.noneLevel`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-diff/nl/?q=context%3A%3D%22huseyinfiliz-diff.admin.settings.noneLevel%22)
+
+> None-level
+
+```diff
++Geen
+```
+
+#### [`huseyinfiliz-diff.admin.settings.onlyUnsigned`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-diff/nl/?q=context%3A%3D%22huseyinfiliz-diff.admin.settings.onlyUnsigned%22)
+
+> Only &lt;strong&gt;unsigned integers&lt;/strong&gt; are allowed!
+
+```diff
++Alleen <strong>positieve gehele getallen</strong> zijn toegestaan!
+```
+
+#### [`huseyinfiliz-diff.admin.settings.separateBlock`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-diff/nl/?q=context%3A%3D%22huseyinfiliz-diff.admin.settings.separateBlock%22)
+
+> Show a separator between different diff hunks in HTML renderers
+
+```diff
++Toon een scheiding tussen verschillende blokken in de HTML-weergaven
+```
+
+#### [`huseyinfiliz-diff.admin.settings.textFormatting`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-diff/nl/?q=context%3A%3D%22huseyinfiliz-diff.admin.settings.textFormatting%22)
+
+> Enable text formatting for previews
+
+```diff
++Opmaak tonen in voorbeelden
+```
+
+#### [`huseyinfiliz-diff.admin.settings.title`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-diff/nl/?q=context%3A%3D%22huseyinfiliz-diff.admin.settings.title%22)
+
+> Diff Settings
+
+```diff
++Diff-instellingen
+```
+
+#### [`huseyinfiliz-diff.admin.settings.useCrons`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-diff/nl/?q=context%3A%3D%22huseyinfiliz-diff.admin.settings.useCrons%22)
+
+> Use crons to archive old revisions
+
+```diff
++Oude versies archiveren met een cronjob
+```
+
+#### [`huseyinfiliz-diff.admin.settings.useCronsHelp`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-diff/nl/?q=context%3A%3D%22huseyinfiliz-diff.admin.settings.useCronsHelp%22)
+
+> You must add Cron entry to your server to make this option work. It'll work weekly on sundays at 02:00 AM. If you disable this option and enable above, all of the post's revisions will be scanned for archiving when the related post is revised.
+
+```diff
++Hiervoor moet je een cronjob op je server toevoegen. Die draait wekelijks op zondag om 02:00. Als je deze optie uitzet en de optie hierboven aan, worden alle versies van een bericht op archivering gecontroleerd zodra het bericht bewerkt wordt.
+```
+
+#### [`huseyinfiliz-diff.admin.settings.usePoint`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-diff/nl/?q=context%3A%3D%22huseyinfiliz-diff.admin.settings.usePoint%22)
+
+> Use &lt;strong&gt;point&lt;/strong&gt; as decimal seperator for float values.
+
+```diff
++Gebruik een <strong>punt</strong> als decimaalteken.
+```
+
+#### [`huseyinfiliz-diff.admin.settings.wordLevel`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-diff/nl/?q=context%3A%3D%22huseyinfiliz-diff.admin.settings.wordLevel%22)
+
+> Word-level
+
+```diff
++Per woord
+```
+
+#### [`huseyinfiliz-diff.forum.confirmDelete`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-diff/nl/?q=context%3A%3D%22huseyinfiliz-diff.forum.confirmDelete%22)
+
+> Are you sure you want to delete this edit's contents from the history?
+
+```diff
++Weet je zeker dat je de inhoud van deze bewerking uit de geschiedenis wilt verwijderen?
+```
+
+#### [`huseyinfiliz-diff.forum.confirmRollback`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-diff/nl/?q=context%3A%3D%22huseyinfiliz-diff.forum.confirmRollback%22)
+
+> Are you sure you want to change your current post?
+
+```diff
++Weet je zeker dat je je huidige bericht wilt wijzigen?
+```
+
+#### [`huseyinfiliz-diff.forum.createdInfo`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-diff/nl/?q=context%3A%3D%22huseyinfiliz-diff.forum.createdInfo%22)
+
+> {username} created {ago}
+
+```diff
++{username} plaatste dit {ago}
+```
+
+#### [`huseyinfiliz-diff.forum.deleteButton`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-diff/nl/?q=context%3A%3D%22huseyinfiliz-diff.forum.deleteButton%22)
+
+> =&gt; core.forum.post\_controls.delete\_button
+
+```diff
++=> core.forum.post_controls.delete_button
+```
+
+#### [`huseyinfiliz-diff.forum.deleteErrorMessage`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-diff/nl/?q=context%3A%3D%22huseyinfiliz-diff.forum.deleteErrorMessage%22)
+
+> Deletion of edit's contents failed.
+
+```diff
++Verwijderen van de inhoud van de bewerking is mislukt.
+```
+
+#### [`huseyinfiliz-diff.forum.deleteSuccessMessage`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-diff/nl/?q=context%3A%3D%22huseyinfiliz-diff.forum.deleteSuccessMessage%22)
+
+> Edit's contents were deleted.
+
+```diff
++De inhoud van de bewerking is verwijderd.
+```
+
+#### [`huseyinfiliz-diff.forum.deletedInfo`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-diff/nl/?q=context%3A%3D%22huseyinfiliz-diff.forum.deletedInfo%22)
+
+> {username} deleted this content {ago}
+
+```diff
++{username} heeft deze inhoud {ago} verwijderd
+```
+
+#### [`huseyinfiliz-diff.forum.deletedText`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-diff/nl/?q=context%3A%3D%22huseyinfiliz-diff.forum.deletedText%22)
+
+> (deleted)
+
+```diff
++(verwijderd)
+```
+
+#### [`huseyinfiliz-diff.forum.differences.currentContent`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-diff/nl/?q=context%3A%3D%22huseyinfiliz-diff.forum.differences.currentContent%22)
+
+> =&gt; huseyinfiliz-diff.ref.currentContent
+
+```diff
++=> huseyinfiliz-diff.ref.currentContent
+```
+
+#### [`huseyinfiliz-diff.forum.differences.originalContent`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-diff/nl/?q=context%3A%3D%22huseyinfiliz-diff.forum.differences.originalContent%22)
+
+> =&gt; huseyinfiliz-diff.ref.originalContent
+
+```diff
++=> huseyinfiliz-diff.ref.originalContent
+```
+
+#### [`huseyinfiliz-diff.forum.differences.revisionWithNumber`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-diff/nl/?q=context%3A%3D%22huseyinfiliz-diff.forum.differences.revisionWithNumber%22)
+
+> =&gt; huseyinfiliz-diff.ref.revisionWithNumber
+
+```diff
++=> huseyinfiliz-diff.ref.revisionWithNumber
+```
+
+#### [`huseyinfiliz-diff.forum.differences.sentence`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-diff/nl/?q=context%3A%3D%22huseyinfiliz-diff.forum.differences.sentence%22)
+
+> You're viewing differences between {old} and {new}
+
+```diff
++Je bekijkt de verschillen tussen {old} en {new}
+```
+
+#### [`huseyinfiliz-diff.forum.editedInfo`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-diff/nl/?q=context%3A%3D%22huseyinfiliz-diff.forum.editedInfo%22)
+
+> =&gt; core.forum.post.edited\_tooltip
+
+```diff
++=> core.forum.post.edited_tooltip
+```
+
+#### [`huseyinfiliz-diff.forum.editedText`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-diff/nl/?q=context%3A%3D%22huseyinfiliz-diff.forum.editedText%22)
+
+> =&gt; core.forum.post.edited\_text
+
+```diff
++=> core.forum.post.edited_text
+```
+
+#### [`huseyinfiliz-diff.forum.emptyText`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-diff/nl/?q=context%3A%3D%22huseyinfiliz-diff.forum.emptyText%22)
+
+> No Revisions
+
+```diff
++Geen eerdere versies
+```
+
+#### [`huseyinfiliz-diff.forum.noDiff`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-diff/nl/?q=context%3A%3D%22huseyinfiliz-diff.forum.noDiff%22)
+
+> No differences found between these two contents.
+
+```diff
++Geen verschillen gevonden tussen deze twee versies.
+```
+
+#### [`huseyinfiliz-diff.forum.optionsButton`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-diff/nl/?q=context%3A%3D%22huseyinfiliz-diff.forum.optionsButton%22)
+
+> Options
+
+```diff
++Opties
+```
+
+#### [`huseyinfiliz-diff.forum.previewMode.currentContent`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-diff/nl/?q=context%3A%3D%22huseyinfiliz-diff.forum.previewMode.currentContent%22)
+
+> =&gt; huseyinfiliz-diff.ref.currentContent
+
+```diff
++=> huseyinfiliz-diff.ref.currentContent
+```
+
+#### [`huseyinfiliz-diff.forum.previewMode.originalContent`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-diff/nl/?q=context%3A%3D%22huseyinfiliz-diff.forum.previewMode.originalContent%22)
+
+> =&gt; huseyinfiliz-diff.ref.originalContent
+
+```diff
++=> huseyinfiliz-diff.ref.originalContent
+```
+
+#### [`huseyinfiliz-diff.forum.previewMode.revisionWithNumber`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-diff/nl/?q=context%3A%3D%22huseyinfiliz-diff.forum.previewMode.revisionWithNumber%22)
+
+> =&gt; huseyinfiliz-diff.ref.revisionWithNumber
+
+```diff
++=> huseyinfiliz-diff.ref.revisionWithNumber
+```
+
+#### [`huseyinfiliz-diff.forum.previewMode.sentence`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-diff/nl/?q=context%3A%3D%22huseyinfiliz-diff.forum.previewMode.sentence%22)
+
+> You're previewing {content}
+
+```diff
++Je bekijkt een voorbeeld van {content}
+```
+
+#### [`huseyinfiliz-diff.forum.revertChangesButton`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-diff/nl/?q=context%3A%3D%22huseyinfiliz-diff.forum.revertChangesButton%22)
+
+> Revert Changes
+
+```diff
++Wijzigingen terugdraaien
+```
+
+#### [`huseyinfiliz-diff.forum.revisionInfo`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-diff/nl/?q=context%3A%3D%22huseyinfiliz-diff.forum.revisionInfo%22)
+
+> Edited {revisionCount, plural, one {{revisionCount} time} other {{revisionCount} times}}, newest at the top
+
+```diff
++{revisionCount, plural, one {{revisionCount} keer} other {{revisionCount} keer}} bewerkt, nieuwste bovenaan
+```
+
+#### [`huseyinfiliz-diff.forum.revisions`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-diff/nl/?q=context%3A%3D%22huseyinfiliz-diff.forum.revisions%22)
+
+> {revisionCount, plural, one {{revisionCount} revision} other {{revisionCount} revisions}}
+
+```diff
++{revisionCount, plural, one {{revisionCount} versie} other {{revisionCount} versies}}
+```
+
+#### [`huseyinfiliz-diff.forum.rollbackButton`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-diff/nl/?q=context%3A%3D%22huseyinfiliz-diff.forum.rollbackButton%22)
+
+> Rollback to Revision {number}
+
+```diff
++Terugzetten naar versie {number}
+```
+
+#### [`huseyinfiliz-diff.forum.rollbackErrorMessage`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-diff/nl/?q=context%3A%3D%22huseyinfiliz-diff.forum.rollbackErrorMessage%22)
+
+> Reverting of changes failed.
+
+```diff
++Terugdraaien van de wijzigingen is mislukt.
+```
+
+#### [`huseyinfiliz-diff.forum.rollbackSuccessMessage`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-diff/nl/?q=context%3A%3D%22huseyinfiliz-diff.forum.rollbackSuccessMessage%22)
+
+> Your changes were reverted.
+
+```diff
++Je wijzigingen zijn teruggedraaid.
+```
+
+#### [`huseyinfiliz-diff.forum.rollbackToOriginalButton`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-diff/nl/?q=context%3A%3D%22huseyinfiliz-diff.forum.rollbackToOriginalButton%22)
+
+> Rollback to Original
+
+```diff
++Terugzetten naar originele versie
+```
+
+#### [`huseyinfiliz-diff.forum.tooltips.combined`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-diff/nl/?q=context%3A%3D%22huseyinfiliz-diff.forum.tooltips.combined%22)
+
+> Combined
+
+```diff
++Gecombineerd
+```
+
+#### [`huseyinfiliz-diff.forum.tooltips.inline`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-diff/nl/?q=context%3A%3D%22huseyinfiliz-diff.forum.tooltips.inline%22)
+
+> Line by Line
+
+```diff
++Regel voor regel
+```
+
+#### [`huseyinfiliz-diff.forum.tooltips.mostRecent`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-diff/nl/?q=context%3A%3D%22huseyinfiliz-diff.forum.tooltips.mostRecent%22)
+
+> most recent
+
+```diff
++meest recent
+```
+
+#### [`huseyinfiliz-diff.forum.tooltips.originalContent`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-diff/nl/?q=context%3A%3D%22huseyinfiliz-diff.forum.tooltips.originalContent%22)
+
+> =&gt; huseyinfiliz-diff.ref.originalContent
+
+```diff
++=> huseyinfiliz-diff.ref.originalContent
+```
+
+#### [`huseyinfiliz-diff.forum.tooltips.preview`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-diff/nl/?q=context%3A%3D%22huseyinfiliz-diff.forum.tooltips.preview%22)
+
+> =&gt; core.forum.composer.preview\_tooltip
+
+```diff
++=> core.forum.composer.preview_tooltip
+```
+
+#### [`huseyinfiliz-diff.forum.tooltips.revisionWithNumber`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-diff/nl/?q=context%3A%3D%22huseyinfiliz-diff.forum.tooltips.revisionWithNumber%22)
+
+> =&gt; huseyinfiliz-diff.ref.revisionWithNumber
+
+```diff
++=> huseyinfiliz-diff.ref.revisionWithNumber
+```
+
+#### [`huseyinfiliz-diff.forum.tooltips.sideBySide`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-diff/nl/?q=context%3A%3D%22huseyinfiliz-diff.forum.tooltips.sideBySide%22)
+
+> Side by Side
+
+```diff
++Naast elkaar
+```
+
+#### [`huseyinfiliz-diff.ref.currentContent`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-diff/nl/?q=context%3A%3D%22huseyinfiliz-diff.ref.currentContent%22)
+
+> current content
+
+```diff
++huidige versie
+```
+
+#### [`huseyinfiliz-diff.ref.originalContent`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-diff/nl/?q=context%3A%3D%22huseyinfiliz-diff.ref.originalContent%22)
+
+> original content
+
+```diff
++originele versie
+```
+
+#### [`huseyinfiliz-diff.ref.revisionWithNumber`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-diff/nl/?q=context%3A%3D%22huseyinfiliz-diff.ref.revisionWithNumber%22)
+
+> revision {number}
+
+```diff
++versie {number}
 ```
 
 

@@ -8,10 +8,10 @@ are fully in sync and are not listed here.
 | Language | Different translations | Missing translations | Components |
 | --- | --- | --- | --- |
 | [Chinese (Traditional)](zh_Hant.md) (`zh_Hant`) | 3 | 0 | 1 |
-| [Czech](cs.md) (`cs`) | 37 | 128 | 15 |
-| [Danish](da.md) (`da`) | 2 | 346 | 10 |
-| [Dutch](nl.md) (`nl`) | 0 | 146 | 7 |
-| [Estonian](et.md) (`et`) | 7 | 1366 | 80 |
+| [Czech](cs.md) (`cs`) | 31 | 128 | 15 |
+| [Danish](da.md) (`da`) | 2 | 344 | 10 |
+| [Dutch](nl.md) (`nl`) | 0 | 210 | 8 |
+| [Estonian](et.md) (`et`) | 7 | 1404 | 81 |
 | [French](fr.md) (`fr`) | 1 | 0 | 1 |
 | [German](de.md) (`de`) | 9 | 20 | 7 |
 | [German (formal)](de@formal.md) (`de@formal`) | 8 | 20 | 6 |
@@ -19,7 +19,7 @@ are fully in sync and are not listed here.
 | [Japanese](ja.md) (`ja`) | 22 | 0 | 2 |
 | [Persian](fa.md) (`fa`) | 1 | 5 | 3 |
 | [Polish](pl.md) (`pl`) | 1 | 0 | 1 |
-| [Portuguese](pt.md) (`pt`) | 0 | 1309 | 45 |
+| [Portuguese](pt.md) (`pt`) | 67 | 1308 | 49 |
 | [Spanish](es.md) (`es`) | 10 | 8 | 3 |
 | [Spanish (formal)](es@formal.md) (`es@formal`) | 10 | 8 | 3 |
 | [Ukrainian](uk.md) (`uk`) | 40 | 14 | 6 |

@@ -2,7 +2,7 @@
 
 Translations for Czech (`cs`) are inherited from Flarum 1.x, but they can be adjusted
 independently after inheritance. This page lists all strings which have the same source string on both
-sides, but do not match between them: **37** are translated differently and **128** are
+sides, but do not match between them: **31** are translated differently and **128** are
 translated only in `cs`. Altogether they cover **15** components.
 
 <!-- {% raw %} -->
@@ -12,8 +12,8 @@ translated only in `cs`. Altogether they cover **15** components.
 
 | Component | Different translations | Missing translations |
 | --- | --- | --- |
-| `core` | [18](#core) | [8](#core-missing) |
-| `flarum-tags` | [3](#flarum-tags) | 0 |
+| `core` | [13](#core) | [8](#core-missing) |
+| `flarum-tags` | [2](#flarum-tags) | 0 |
 | `fof-byobu` | [2](#fof-byobu) | 0 |
 | `fof-follow-tags` | 0 | [8](#fof-follow-tags-missing) |
 | `fof-impersonate` | 0 | [5](#fof-impersonate-missing) |
@@ -46,17 +46,6 @@ Each entry contains the English source string, followed by a diff between the tr
 ```
 
 <del>Smazat</del><ins>Odstranit</ins> skupinu
-
-#### [`core.admin.edit_group.delete_confirmation`](https://weblate.rob006.net/translate/flarum2/core/cs/?q=context%3A%3D%22core.admin.edit_group.delete_confirmation%22)
-
-> Are you sure you want to delete this group? The group members will NOT be deleted.
-
-```diff
--Opravdu chcete smazat tuto skupinu? Její členové odstraněni nebudou.
-+Opravdu chcete odstranit tuto skupinu? Její členové odstraněni nebudou.
-```
-
-Opravdu chcete <del>smazat</del><ins>odstranit</ins> tuto skupinu? Její členové odstraněni nebudou.
 
 #### [`core.admin.permissions.allow_hide_own_posts_label`](https://weblate.rob006.net/translate/flarum2/core/cs/?q=context%3A%3D%22core.admin.permissions.allow_hide_own_posts_label%22)
 
@@ -113,17 +102,6 @@ Povolit <del>mazání</del><ins>odstraňování</ins> vlastních příspěvků
 
 <del>Smazat</del><ins>Odstranit</ins> příspěvky
 
-#### [`core.forum.discussion_controls.delete_confirmation`](https://weblate.rob006.net/translate/flarum2/core/cs/?q=context%3A%3D%22core.forum.discussion_controls.delete_confirmation%22)
-
-> Are you sure you want to delete this discussion?
-
-```diff
--Opravdu chcete tuto diskuzi smazat?
-+Opravdu chcete tuto diskuzi odstranit?
-```
-
-Opravdu chcete tuto diskuzi <del>smazat?</del><ins>odstranit?</ins>
-
 #### [`core.forum.notifications.delete_all_tooltip`](https://weblate.rob006.net/translate/flarum2/core/cs/?q=context%3A%3D%22core.forum.notifications.delete_all_tooltip%22)
 
 > Delete all notifications
@@ -134,39 +112,6 @@ Opravdu chcete tuto diskuzi <del>smazat?</del><ins>odstranit?</ins>
 ```
 
 <del>Smazat</del><ins>Odstranit</ins> všechna oznámení
-
-#### [`core.forum.post_controls.delete_confirmation`](https://weblate.rob006.net/translate/flarum2/core/cs/?q=context%3A%3D%22core.forum.post_controls.delete_confirmation%22)
-
-> Are you sure you want to delete this post forever? This action cannot be undone.
-
-```diff
--Opravdu chcete navždy smazat tento příspěvek? Tuto akci nelze vzít zpět.
-+Opravdu chcete tento příspěvek navždy odstranit? Tuto akci nelze vzít zpět.
-```
-
-Opravdu chcete <del>navždy</del><ins>tento</ins> <del>smazat</del><ins>příspěvek</ins> <del>tento</del><ins>navždy</ins> <del>příspěvek?</del><ins>odstranit?</ins> Tuto akci nelze vzít zpět.
-
-#### [`core.forum.post_controls.hide_confirmation`](https://weblate.rob006.net/translate/flarum2/core/cs/?q=context%3A%3D%22core.forum.post_controls.hide_confirmation%22)
-
-> Are you sure you want to delete this post?
-
-```diff
--Opravdu chcete smazat tento příspěvek?
-+Opravdu chcete odstranit tento příspěvek?
-```
-
-Opravdu chcete <del>smazat</del><ins>odstranit</ins> tento příspěvek?
-
-#### [`core.forum.user_controls.delete_confirmation`](https://weblate.rob006.net/translate/flarum2/core/cs/?q=context%3A%3D%22core.forum.user_controls.delete_confirmation%22)
-
-> Are you sure you want to delete this user? The user's posts will NOT be deleted.
-
-```diff
--Opravdu chcete uživatele smazat? Příspěvky tohoto uživatele NEBUDOU smazány.
-+Opravdu chcete uživatele odstranit? Příspěvky tohoto uživatele odstraněny NEBUDOU.
-```
-
-Opravdu chcete uživatele <del>smazat?</del><ins>odstranit?</ins> Příspěvky tohoto uživatele <del>NEBUDOU</del><ins>odstraněny</ins> <del>smazány.</del><ins>NEBUDOU.</ins>
 
 #### [`core.forum.user_controls.delete_error_message`](https://weblate.rob006.net/translate/flarum2/core/cs/?q=context%3A%3D%22core.forum.user_controls.delete_error_message%22)
 
@@ -243,17 +188,6 @@ Uživatel &lt;i&gt;{username} ({email})&lt;/i&gt; byl <del>smazán</del><ins>ods
 ```
 
 <del>Smazat</del><ins>Odstranit</ins> štítek
-
-#### [`flarum-tags.admin.edit_tag.delete_tag_confirmation`](https://weblate.rob006.net/translate/flarum2/flarum-tags/cs/?q=context%3A%3D%22flarum-tags.admin.edit_tag.delete_tag_confirmation%22)
-
-> Are you sure you want to delete this tag? The tag's discussions will NOT be deleted.
-
-```diff
--Opravdu chcete smazat tento štítek? Diskuze s tímto štítkem smazány NEBUDOU.
-+Opravdu chcete odstranit tento štítek? Diskuze s tímto štítkem odstraněny NEBUDOU.
-```
-
-Opravdu chcete <del>smazat</del><ins>odstranit</ins> tento štítek? Diskuze s tímto štítkem <del>smazány</del><ins>odstraněny</ins> NEBUDOU.
 
 #### [`flarum-tags.lib.deleted_tag_text`](https://weblate.rob006.net/translate/flarum2/flarum-tags/cs/?q=context%3A%3D%22flarum-tags.lib.deleted_tag_text%22)
 
