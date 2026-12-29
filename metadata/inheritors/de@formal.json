@@ -952,7 +952,10 @@
                     "logo_text": "d74002d81eacd75b7f44b398265cf614 7b42d2a08c7da91210a9989292ddeaa2",
                     "offered_color_schemes": {
                         "default_text": "eb6d8ae6f20283755b339c0dc273988b eb6d8ae6f20283755b339c0dc273988b",
+                        "help": "4faa8b5fff8559a07d88457323429ca5 4faa8b5fff8559a07d88457323429ca5",
                         "label": "8f868a389d62e8d6eddec8e921209051 8f868a389d62e8d6eddec8e921209051",
+                        "needed_by_default_text": "18274231e4d6f7fe5f68989bdf4239fe 18274231e4d6f7fe5f68989bdf4239fe",
+                        "needs_light_and_dark_text": "3e1bee28028fc0ad8b0b578127be975b 3e1bee28028fc0ad8b0b578127be975b",
                         "offer_label": "ee94ee180c240873ec3135e62875ec7d ee94ee180c240873ec3135e62875ec7d",
                         "offer_scheme_label": "068dd21d15ac9eecb760ebf806306c85 068dd21d15ac9eecb760ebf806306c85"
                     },
@@ -1199,7 +1202,7 @@
                     "send_test_mail_button": "835fa50f2ec0534ff436a484bf001db5 835fa50f2ec0534ff436a484bf001db5",
                     "send_test_mail_heading": "3c91bd6cb676505cf89878501c9558e6 3c91bd6cb676505cf89878501c9558e6",
                     "send_test_mail_success": "833d4ca9fbb572d51457cee3f337f773 833d4ca9fbb572d51457cee3f337f773",
-                    "send_test_mail_text": "9feeb30c750d4b145099f8aee333fc79 499bdb166fd3d380fd960489f452d95b",
+                    "send_test_mail_text": "e692ec303aba097f0b57fb40e0a6419f 499bdb166fd3d380fd960489f452d95b",
                     "smtp_description": "18dc064c14d946db06c505927b65e60a 18dc064c14d946db06c505927b65e60a",
                     "smtp_heading": "951ebde4c37cf159e7452b00e78f3e91 951ebde4c37cf159e7452b00e78f3e91",
                     "suppress_bounced_help": "a20ca5869e9ce3d0afea16c6f2967578 a20ca5869e9ce3d0afea16c6f2967578",
@@ -1232,7 +1235,7 @@
                     "abandoned_no_replacement": "2edc1cbf7308309531a49affb89f98af 2edc1cbf7308309531a49affb89f98af",
                     "abandoned_with_replacement": "5b7a69fe142a835d09da1a6e52b2db82 0b9a177ec0f0c2be9cca9b10c37b4707",
                     "configure_scopes": "3c55f9a805b524999d1bf7f0cdd28dbb 3c55f9a805b524999d1bf7f0cdd28dbb",
-                    "confirm_purge": "f86f8c6de252602c4a2d7c2f398164e9 6e239c5cd8cf234465044c7fb0c0d26b",
+                    "confirm_purge": "4d168821d749be7840657d3707b7eed4 6e239c5cd8cf234465044c7fb0c0d26b",
                     "confirm_purge_title": "a005208991771cf5856c22db11606621 a005208991771cf5856c22db11606621",
                     "database_driver_mismatch": "637f2756ac658b8f1b8858604504d091 637f2756ac658b8f1b8858604504d091",
                     "deprecated": "2d698d066986540c9b0f8bb98fcb1f45 2d698d066986540c9b0f8bb98fcb1f45",
@@ -1390,10 +1393,15 @@
                     "signup_open_button": "0f9faff1d8a4c904c6dc027edf0d265e 0f9faff1d8a4c904c6dc027edf0d265e"
                 },
                 "queue_health": {
+                    "backlog": {
+                        "label": "e51e7208cb2f94bda7f496f74a41b412 e51e7208cb2f94bda7f496f74a41b412"
+                    },
                     "not_processing": {
                         "label": "2b0e75dfe9a53cf7ed7242fbf5e494b4 2b0e75dfe9a53cf7ed7242fbf5e494b4"
                     },
                     "sync": {
+                        "detail": "54c6e12258b901a44dc2f3c092450ed5 54c6e12258b901a44dc2f3c092450ed5",
+                        "detail_no_scheduler": "47390a4a8f69a86efbaf3ec48b102222 47390a4a8f69a86efbaf3ec48b102222",
                         "label": "5b3d2d0a02e128868c20b272fba36bd9 5b3d2d0a02e128868c20b272fba36bd9"
                     }
                 },
@@ -1627,7 +1635,7 @@
                     "mark_all_as_read_confirmation": "a401ec876ed664b5a90a440c0f5c3118 e954acb009d7815aec010ce1af3df5a9",
                     "mark_all_as_read_tooltip": "e8f65bce842b030775bedde78ef28453 e8f65bce842b030775bedde78ef28453",
                     "mark_filtered_as_read_button": "047a18000958c71064becb2182df42fe 047a18000958c71064becb2182df42fe",
-                    "mark_filtered_as_read_confirmation": "61defe3bf76c1a5357bed3da9d956be6 61defe3bf76c1a5357bed3da9d956be6",
+                    "mark_filtered_as_read_confirmation": "2a509afcbb6e1493c9734046fd2d703c 2a509afcbb6e1493c9734046fd2d703c",
                     "meta_title_text": "fa93b126d1b9a3781a8facaff4f045ff fa93b126d1b9a3781a8facaff4f045ff",
                     "refresh_tooltip": "1049e03e09c8ca66263a53dfe23cf7a7 1049e03e09c8ca66263a53dfe23cf7a7",
                     "skip_to_main_content": "26702fe976ca5f8e477b4ddb1a7736a3 26702fe976ca5f8e477b4ddb1a7736a3",
