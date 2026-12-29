@@ -4,44 +4,44 @@
             "expand": "",
             "collapse": "Peida veatuvastuse riba",
             "resize": "",
-            "empty": "",
+            "empty": "Midagi pole salvesatud.",
             "no_matches": "",
-            "blank": "",
+            "blank": "tühi",
             "yes": "Jah",
             "no": "Ei",
-            "filter_placeholder": "",
+            "filter_placeholder": "Filter…",
             "tabs": {
-                "timeline": "",
-                "queries": "",
-                "messages": "",
-                "request": "",
-                "events": "",
-                "cache": "",
-                "mail": "",
-                "settings": "",
-                "extensions": "",
-                "environment": ""
+                "timeline": "Ajatelg",
+                "queries": "Päringud",
+                "messages": "Sõnumid",
+                "request": "Päring",
+                "events": "Sündmused",
+                "cache": "Vahemälu",
+                "mail": "E-post",
+                "settings": "Seaded",
+                "extensions": "Lisaprogrammid",
+                "environment": "Keskkond"
             },
             "summary": {
-                "duration": "",
-                "queries": "",
-                "memory": "",
+                "duration": "Serveris veedetud aeg",
+                "queries": "Andmebaasi päringud",
+                "memory": "Kõrgeim kasutatud mälu hulk",
                 "round_trip": ""
             },
             "errors": {
                 "expired": "",
-                "failed": "",
+                "failed": "Selle profiili laadimine ebaõnnestus.",
                 "no_data": ""
             },
             "requests": {
-                "toggle": "",
-                "none": "",
+                "toggle": "Vali päring",
+                "none": "Päringut pole",
                 "document": ""
             },
             "timeline": {
-                "total": "",
+                "total": "Kokku",
                 "measures": "",
-                "unfinished": "",
+                "unfinished": "(lõpetamata)",
                 "empty": "",
                 "spans": {
                     "flarum": {
@@ -52,13 +52,13 @@
                 }
             },
             "queries": {
-                "count": "",
-                "duration": "",
-                "duplicates": "",
+                "count": "Päringud",
+                "duration": "Aeg kokku",
+                "duplicates": "Duplikaadid",
                 "filter": "",
-                "preview": "",
-                "bindings": "",
-                "connection": "",
+                "preview": "Parameetritega",
+                "bindings": "Parameetrid",
+                "connection": "Ühendus",
                 "origin": "",
                 "occurrences": "",
                 "dropped": "",
@@ -70,30 +70,30 @@
                 "hide_trace": "",
                 "empty": "",
                 "levels": {
-                    "debug": "",
-                    "info": "",
-                    "warning": "",
-                    "error": ""
+                    "debug": "Veatuvastus",
+                    "info": "Info",
+                    "warning": "Hoiatus",
+                    "error": "Viga"
                 }
             },
             "request": {
-                "method": "",
-                "uri": "",
-                "status": "",
+                "method": "Meetod",
+                "uri": "URI",
+                "status": "Staatus",
                 "route": "",
                 "handler": "",
                 "internal": "",
-                "user": "",
-                "guest": "",
-                "admin": "",
-                "groups": "",
+                "user": "Kasutaja",
+                "guest": "Külaline",
+                "admin": "Administraator",
+                "groups": "Grupid",
                 "authentication": "",
                 "sections": {
-                    "overview": "",
+                    "overview": "Ülevaade",
                     "actor": "",
                     "parameters": "",
                     "query": "",
-                    "json_api": "",
+                    "json_api": "JSON:API",
                     "request_headers": "",
                     "response_headers": ""
                 }
@@ -122,62 +122,62 @@
             },
             "mail": {
                 "count": "",
-                "show": "",
-                "hide": "",
+                "show": "Näita",
+                "hide": "Peida",
                 "empty": "",
                 "statuses": {
-                    "sending": "",
-                    "sent": ""
+                    "sending": "Saatmine",
+                    "sent": "Saadetud"
                 },
                 "headers": {
-                    "from": "",
-                    "to": "",
-                    "cc": "",
-                    "bcc": "",
+                    "from": "Saatja",
+                    "to": "Saaja",
+                    "cc": "Koopia",
+                    "bcc": "Pimekoopia",
                     "reply_to": ""
                 }
             },
             "settings": {
-                "count": "",
-                "groups": "",
-                "filter": "",
+                "count": "Seaded",
+                "groups": "Grupid",
+                "filter": "Filtreeri võtmeid…",
                 "redacted": "",
-                "empty": ""
+                "empty": "Seadeid pole salvestatud."
             },
             "extensions": {
-                "enabled": "",
-                "installed": "",
-                "filter": "",
-                "empty": "",
+                "enabled": "Sisse lülitatud",
+                "installed": "Paigaldatud",
+                "filter": "Filtreeri lisaprogramme…",
+                "empty": "Ühtegi lisaprogrammi pole paigaldatud.",
                 "columns": {
-                    "id": "",
-                    "title": "",
-                    "version": "",
-                    "dependencies": ""
+                    "id": "Lisaprogramm",
+                    "title": "Nimi",
+                    "version": "Versioon",
+                    "dependencies": "Sõltub"
                 }
             },
             "environment": {
-                "empty": "",
+                "empty": "Pole midagi teatada.",
                 "groups": {
-                    "flarum": "",
-                    "php": "",
-                    "drivers": ""
+                    "flarum": "Flarum",
+                    "php": "PHP",
+                    "drivers": "Draiverid"
                 },
                 "keys": {
-                    "version": "",
-                    "url": "",
+                    "version": "Versioon",
+                    "url": "URL",
                     "debug": "",
-                    "maintenance": "",
-                    "sapi": "",
-                    "memory_limit": "",
+                    "maintenance": "Hooldus",
+                    "sapi": "Kasutajaliides",
+                    "memory_limit": "Mälu limiit",
                     "max_execution_time": "",
-                    "opcache": "",
-                    "timezone": "",
-                    "database": "",
-                    "cache": "",
-                    "queue": "",
-                    "session": "",
-                    "mail": ""
+                    "opcache": "OPcache",
+                    "timezone": "Ajavöönd",
+                    "database": "Andmebaas",
+                    "cache": "Vahemälu",
+                    "queue": "Päring",
+                    "session": "Sessioon",
+                    "mail": "E-post"
                 }
             }
         },
@@ -195,11 +195,11 @@
                 "help": ""
             },
             "open_by_default": {
-                "label": "",
+                "label": "Alusta laiendamist",
                 "help": ""
             },
             "collectors": {
-                "label": "",
+                "label": "Paneelid",
                 "help": ""
             },
             "storage": {
