@@ -79,7 +79,7 @@
                 "group_label": "Anfragen",
                 "nickname_item_text": "{name} hat die Änderung des Spitznamens angefordert",
                 "nickname_exerpt": "Angeforderter Spitzname: {requestedName}",
-                "outdated_message": "",
+                "outdated_message": "Dieser Antrag wurde geändert, zurückgezogen oder bereits entschieden, sodass deine Entscheidung nicht gespeichert wurde. Die Liste wurde aktualisiert.",
                 "tooltip": "=> fof-username-request.ref.name_change_requests",
                 "title": "=> fof-username-request.ref.name_change_requests",
                 "username_item_text": "{name} hat die Änderung des Benutzernamens angefordert",
@@ -104,8 +104,8 @@
             "username_change_requests": "Anträge auf Benutzernamensänderung"
         },
         "api": {
-            "account_anonymized": "",
-            "nicknames_disabled": ""
+            "account_anonymized": "Dieses Konto wurde anonymisiert, daher kann sein Name nicht geändert werden.",
+            "nicknames_disabled": "In diesem Forum sind Spitznamen deaktiviert."
         },
         "email": {
             "body": {
@@ -148,9 +148,9 @@
         "lib": {
             "data": {
                 "usernamerequests": {
-                    "export_description": "",
-                    "anonymize_description": "",
-                    "delete_description": ""
+                    "export_description": "Deine Anträge auf Änderung des Benutzernamens und des Spitznamens sowie die Entscheidung und deren Begründung.",
+                    "anonymize_description": "Deine Anträge auf Benutzernamen und Spitznamen wurden gelöscht, einschließlich derjenigen, über die bereits entschieden wurde.",
+                    "delete_description": "=> flarum-gdpr.lib.data.usernamerequests.anonymize_description"
                 }
             }
         }
