@@ -2,7 +2,7 @@
     "ernestdefoe-masthead": {
         "forum": {
             "compose": "Alusta vestlust",
-            "views": "",
+            "views": "{count, plural, one {# vaatamine} other {# vaatamist}}",
             "last_reply": "",
             "strip": {
                 "online": ""
@@ -11,7 +11,7 @@
                 "home": "Avaleht"
             },
             "hero": {
-                "label": "",
+                "label": "Esile tõstetud",
                 "kicker": "Funktsioon",
                 "kicker_tag": "Funtsioon · {tag}",
                 "byline": "",
@@ -23,16 +23,16 @@
                 "empty_settings": ""
             },
             "browse": {
-                "title": "",
-                "subtags": "",
-                "last_post": "",
-                "all": "",
+                "title": "Sirvi foorumit",
+                "subtags": "Alamsildid",
+                "last_post": "Viimased: {title}",
+                "all": "Kõik sektsioonid",
                 "count": "",
                 "latest": ""
             },
             "latest": {
-                "title": "",
-                "tab_latest": "",
+                "title": "Viimased vestlused",
+                "tab_latest": "Viiamsed",
                 "tab_top": "",
                 "empty_latest": "",
                 "empty_top": "",
@@ -46,27 +46,27 @@
                 "empty": ""
             },
             "games": {
-                "title": "",
-                "at": "",
+                "title": "Tulevased mängud",
+                "at": "@ {team}",
                 "live": "",
-                "cta": ""
+                "cta": "Tee oma valik"
             },
             "footer": {
-                "label": "",
+                "label": "Jalus",
                 "powered_by": ""
             },
             "topic": {
                 "breadcrumb": "",
-                "forum": "",
-                "deleted_user": "",
-                "read_time": "",
+                "forum": "Foorum",
+                "deleted_user": "[kustutatud]",
+                "read_time": "{count} minutiline lugemine",
                 "rail_label": "",
-                "rail_best": "",
+                "rail_best": "Parim vastus",
                 "polls_title": "",
                 "participants": "",
                 "jump_best": "",
-                "jump_best_short": "",
-                "copy_link": "",
+                "jump_best_short": "Parim vastus ›",
+                "copy_link": "Kopeeri link",
                 "link_copied": "",
                 "open_picture": "",
                 "share": "",
