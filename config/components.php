@@ -708,7 +708,7 @@ return [
 		'tag' => 'https://raw.githubusercontent.com/flarum/akismet/v2.1.2/locale/en.yml',
 	],
 	'flarum-approval' => [
-		'tag' => 'https://raw.githubusercontent.com/flarum/approval/v2.1.1/locale/en.yml',
+		'tag' => 'https://raw.githubusercontent.com/flarum/approval/v2.1.2/locale/en.yml',
 	],
 	'flarum-audit' => [
 		'tag' => 'https://raw.githubusercontent.com/flarum/audit/v2.1.1/locale/en.yml',
