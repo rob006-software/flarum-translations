@@ -3,7 +3,7 @@
         "forum": {
             "preset": {
                 "heading": "Uudisvoo stiil",
-                "help": "",
+                "help": "Millise paigutusega sulle vestlusi näidatakse. See ei muuda midagi kellegi teise jaoks.",
                 "follow_forum": "Kasuta foorumi vaikeväärtust",
                 "save_failed": "Sinu voo salvestamine ebaõnnestus. Palun proovi uuesti."
             },
@@ -17,11 +17,11 @@
             },
             "composer": {
                 "placeholder": "Alusta vestlust…",
-                "cannot_start": ""
+                "cannot_start": "Sul pole õigusi vestluse alustamiseks"
             },
             "row": {
                 "react_button": "Reageeri",
-                "react_failed": "",
+                "react_failed": "Sinu reaktsiooni ei salvestatud. Proovi hetke pärast uuesti.",
                 "reply_button": "Vasta",
                 "share_button": "Jaga",
                 "share_copied": "Link on kopeeritud",
@@ -30,30 +30,30 @@
                 "see_less": "Vaata vähem",
                 "open_post": "Ava see vestlus",
                 "see_more_loading": "Laadimine…",
-                "replies_failed": ""
+                "replies_failed": "Vastuste laadimine ebaõnnestus. Proovi hetke pärast uuesti."
             },
             "modal": {
-                "title": "",
-                "replies_title": "",
-                "no_replies": "",
-                "reply_button": "",
-                "open_full": ""
+                "title": "{username} postitus",
+                "replies_title": "{count, plural, one {# vastus} other {# vastust}}",
+                "no_replies": "Vastuseid pole veel.",
+                "reply_button": "Kirjuta vastus",
+                "open_full": "Ava täielik leht"
             },
             "rail": {
                 "hashtags_title": "",
-                "hashtags_count": "",
+                "hashtags_count": "{count, plural, one {# postitus} other {# postitust}}",
                 "trending_title": "",
                 "trending_week": "",
                 "trending_month": "",
-                "trending_all": "",
+                "trending_all": "Enim arutletud",
                 "trending_count": ""
             }
         },
         "admin": {
             "settings": {
-                "preset_label": "",
+                "preset_label": "Eelseade",
                 "preset_help": "",
-                "allow_user_preset_label": "",
+                "allow_user_preset_label": "Luba liikmetel enda oma valida",
                 "allow_user_preset_help": "",
                 "widget_hashtags_label": "",
                 "widget_hashtags_help": "",
@@ -61,25 +61,25 @@
                 "hashtag_count_help": "",
                 "feed_density_label": "",
                 "feed_density_help": "",
-                "feed_density_excerpt_media": "",
-                "feed_density_excerpt": "",
-                "feed_density_title": "",
+                "feed_density_excerpt_media": "Väljavõte ja pilt",
+                "feed_density_excerpt": "Ainult väljavõte",
+                "feed_density_title": "Ainult pealkiri",
                 "excerpt_length_label": "",
                 "excerpt_length_help": "",
                 "widget_trending_label": "",
                 "widget_trending_help": "",
-                "engagement_bar_label": "",
+                "engagement_bar_label": "Kaasamise riba",
                 "engagement_bar_help": "",
-                "engagement_bar_auto": "",
-                "engagement_bar_on": "",
-                "engagement_bar_off": ""
+                "engagement_bar_auto": "Automaatne",
+                "engagement_bar_on": "Näita alati",
+                "engagement_bar_off": "Peida"
             }
         },
         "lib": {
             "preset": {
-                "wall": "",
-                "timeline": "",
-                "stream": ""
+                "wall": "Facebooki stiilis — kaardid",
+                "timeline": "X stiilis — read",
+                "stream": "Bluesky stiilis — sisesta read"
             }
         }
     }
