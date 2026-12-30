@@ -31,7 +31,7 @@
                 "no_default_text": "",
                 "no_key_text": "Võtit pole",
                 "region_invalid_message": "",
-                "region_required_message": "",
+                "region_required_message": "\"{name}\" vajab AWS regiooni.",
                 "remove_button": "=> core.ref.remove",
                 "test_button": "Test",
                 "test_unsaved_text": "",
@@ -180,13 +180,13 @@
                 "passed_text": "",
                 "provider_status_text": "",
                 "provider_text": "Teenusepakkuja ütles: {message}",
-                "reply_label": "",
+                "reply_label": "Vastus siiamaani",
                 "seconds_text": "{seconds} s",
-                "streams_text": "",
+                "streams_text": "Vastus jõudis sellele lehele nii nagu see on kirjutatud.",
                 "title": "Testimine {name}",
                 "too_quick_text": "",
                 "usage_text": "",
-                "waiting_text": ""
+                "waiting_text": "Ootame esimesi sõnu…"
             },
             "permissions": {
                 "use_feature_label": ""
