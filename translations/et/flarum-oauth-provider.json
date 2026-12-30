@@ -29,7 +29,7 @@
                 "delete_button": "Kustuta",
                 "rotate_button": "",
                 "delete_confirm": "",
-                "delete_confirm_title": "",
+                "delete_confirm_title": "Kas kustutada see OAuth klient?",
                 "rotate_confirm": "",
                 "rotate_confirm_title": ""
             },
@@ -90,18 +90,18 @@
         },
         "api": {
             "scopes_empty_message": "",
-            "scope_unknown_message": ""
+            "scope_unknown_message": "Tundmatu ulatus: {scope}."
         },
         "forum": {
             "consent": {
                 "title": "Autoriseeri rakendus",
-                "intro": "",
-                "scopes_heading": "",
+                "intro": "Tere {username}, {client} soovib ligipääsu sinu kontole.",
+                "scopes_heading": "See võimaldab sellel:",
                 "approve_button": "Autoriseeri",
                 "deny_button": "Loobu",
-                "from_host": "",
-                "unverified": "",
-                "redirect_host": "",
+                "from_host": "saidilt {host}",
+                "unverified": "kinnitamata, ise allkirjastatud",
+                "redirect_host": "Pärast sinu otsust saadetakse sind hostile {host}.",
                 "details_changed": "",
                 "details_changed_to": ""
             },
@@ -152,9 +152,9 @@
                     "oauth_disconnected_all": ""
                 },
                 "oauth_client": {
-                    "created": "",
-                    "updated": "",
-                    "deleted": "",
+                    "created": "Lisati OAuth klient {client}",
+                    "updated": "Muudeti OAuth klienti {client}",
+                    "deleted": "Kustutati OAuth klient {client}",
                     "secret_rotated": ""
                 }
             }
