@@ -6,21 +6,21 @@
                 "team": "Team",
                 "week": "Woche",
                 "match": "Spiel",
-                "pick": "Auswahl",
+                "pick": "Tipp",
                 "home": "Heim",
                 "away": "Auswärts",
                 "draw": "Unentschieden",
                 "date": "Datum",
                 "points": "Punkte",
                 "status": "Status",
-                "vs": "gegen",
+                "vs": "gg",
                 "result": "Ergebnis",
                 "score": "Punktestand"
             },
             "nav": {
                 "pickem": "Pick'em",
                 "matches": "Spiele",
-                "my_picks": "Meine Auswahl",
+                "my_picks": "Meine Tipps",
                 "leaderboard": "Rangliste",
                 "settings": "Einstellungen",
                 "teams": "Teams",
@@ -30,7 +30,7 @@
             "status": {
                 "scheduled": "Geplant",
                 "closed": "Geschlossen",
-                "finished": "Abgeschlossen",
+                "finished": "Beendet",
                 "pending": "Ausstehend",
                 "correct": "Korrekt",
                 "incorrect": "Falsch"
@@ -59,18 +59,18 @@
                 "away_team": "Gästemannschaft",
                 "select_team": "Mannschaft wählen",
                 "select_season": "Saison wählen",
-                "no_week": "",
-                "allow_draw": "",
+                "no_week": "Keine Woche",
+                "allow_draw": "Unentschieden möglich",
                 "home_score": "",
                 "away_score": "",
-                "search_team": "",
+                "search_team": "Team suchen...",
                 "select_week": "Woche wählen"
             },
             "filters": {
-                "sort": "",
-                "newest": "",
-                "oldest": "",
-                "reset": "",
+                "sort": "Sortieren",
+                "newest": "Neueste zuerst",
+                "oldest": "Älteste zuerst",
+                "reset": "Filter zurücksetzen",
                 "all": "Alle"
             },
             "buttons": {
@@ -87,47 +87,47 @@
                 "enter_result": "Ergebnis eingeben"
             },
             "messages": {
-                "delete_confirm": "",
-                "saved": "",
-                "deleted": "",
-                "result_saved": "",
-                "in_use": "",
-                "login_required": "",
-                "invalid_outcome": "",
+                "delete_confirm": "Möchtest du das wirklich löschen?",
+                "saved": "Erfolgreich gespeichert.",
+                "deleted": "Erfolgreich gelöscht.",
+                "result_saved": "Ergebnis erfolgreich gespeichert.",
+                "in_use": "Kann nicht gelöscht werden, da dieses Element bereits verwendet wird.",
+                "login_required": "Anmelden, um mitzuspielen.",
+                "invalid_outcome": "Ungültige Auswahl.",
                 "scores_required": "",
-                "slug_unique": "",
-                "same_team": "",
-                "no_matches": "",
-                "no_data": ""
+                "slug_unique": "Slug bereits vergeben.",
+                "same_team": "Teams müssen unterschiedlich sein.",
+                "no_matches": "Keine Treffer gefunden.",
+                "no_data": "Es gibt noch keine Einträge hier."
             },
             "pagination": {
-                "page_info": ""
+                "page_info": "Seite {current} von {total}"
             },
             "time": {
-                "minutes_remaining": "",
-                "hours_remaining": "",
-                "days_remaining": ""
+                "minutes_remaining": "{minutes} m verbleibend",
+                "hours_remaining": "{hours} h {minutes} m verbleibend",
+                "days_remaining": "{days} d verbleibend"
             }
         },
         "forum": {
             "picks": {
-                "your_pick": ""
+                "your_pick": "Dein Tipp"
             },
-            "notification": ""
+            "notification": "Ergebnis: {home} {hScore} - {aScore} {away}"
         },
         "admin": {
             "permissions": {
-                "manage": "",
-                "make_picks": "",
-                "view_page": ""
+                "manage": "Tippsystem verwalten",
+                "make_picks": "Tipps abgeben",
+                "view_page": "Pick'em-Seite anzeigen"
             },
             "settings": {
-                "reverse_display_label": "",
-                "reverse_display_help": "",
-                "recalc_help": "",
-                "recalc_btn": "",
-                "recalc_confirm": "",
-                "recalc_queued": ""
+                "reverse_display_label": "Heim/Auswärts Reihenfolge umkehren",
+                "reverse_display_help": "Wenn aktiviert, wird die Auswärtsmannschaft links (bzw. oben) und die Heimmannschaft rechts (bzw. unten) angezeigt. Entspricht dem US-amerikanischen Sportformat (Auswärtsmannschaft @ Heimmannschaft).",
+                "recalc_help": "Berechnet alle Punktestände auf Grundlage der Spielergebnisse neu. Wird im Hintergrund ausgeführt.",
+                "recalc_btn": "Punkte neu berechnen",
+                "recalc_confirm": "Bist du dir sicher? Dieser Vorgang wird im Hintergrund ausgeführt.",
+                "recalc_queued": "Neuberechnung in die Warteschlange eingereiht."
             }
         }
     }
