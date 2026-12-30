@@ -1182,7 +1182,7 @@ return [
 		'tag' => 'https://raw.githubusercontent.com/huseyinfiliz/theme-transitions/1.0/locale/en.yml',
 	],
 	'huseyinfiliz-traderfeedback' => [
-		'tag' => 'https://raw.githubusercontent.com/huseyinfiliz/traderfeedback/v3.2.1/resources/locale/en.yml',
+		'tag' => 'https://raw.githubusercontent.com/huseyinfiliz/traderfeedback/v3.3.0/resources/locale/en.yml',
 	],
 	'ianm-boring-avatars' => [
 		'beta' => 'https://raw.githubusercontent.com/imorland/flarum-ext-boring-avatars/2.0.0-beta.2/locale/en.yml',
