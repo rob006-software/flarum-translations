@@ -36,7 +36,7 @@
                 "recipients_skipped_text": ""
             },
             "composer": {
-                "discard_confirmation": "Sa pole oma sõnumit saatnud. Oled sa kindel, et soovid sellest loobuda?",
+                "discard_confirmation": "Oled sa kindel, et soovid sõnumi saatmisest loobuda?",
                 "placeholder": "Kirjuta sõnum...",
                 "recipients": "Saajad",
                 "submit_button": "Saada sõnum",
@@ -78,9 +78,9 @@
                     "remove_confirmation_title": "",
                     "title": "Vestluse üksikasjad"
                 },
-                "leave_confirm_button": "",
+                "leave_confirm_button": "Lahku",
                 "leave_confirmation": "",
-                "leave_confirmation_title": "",
+                "leave_confirmation_title": "Kas lahkuda sellest vestluses?",
                 "members_button": "{count, plural, one {# liige} other {# liiget}}",
                 "back_label": "Mine tagasi"
             },
@@ -94,7 +94,7 @@
                 "latest_button": "Viimased",
                 "newest_button": "Uusimad",
                 "oldest_button": "Vanimad",
-                "toggle_dropdown_accessible_label": ""
+                "toggle_dropdown_accessible_label": "Muuda vestluse nimekirja sorteerimist"
             },
             "message": {
                 "deleted_text": "See sõnum kustuti.",
@@ -108,25 +108,25 @@
                 }
             },
             "message_controls": {
-                "delete_button": "Kustuta",
-                "delete_confirmation": "Oled sa kindel, et soovid selle sõnumi kustutada? Seda tegevust ei saa tagasi võtta.",
-                "delete_confirmation_title": "",
+                "delete_button": "=> core.ref.delete",
+                "delete_confirmation": "Seda saab taastada.",
+                "delete_confirmation_title": "Kas kustutada see sõnum?",
                 "delete_forever_button": "=> core.ref.delete_forever",
-                "delete_forever_confirmation": "Oled sa kindel, et soovid selle sõnumi jäädavalt kustutada? Seda tegevust ei saa tagasi võtta.",
+                "delete_forever_confirmation": "Seda tegevust ei saa tagasi võtta.",
                 "delete_forever_confirmation_title": "",
                 "edit_button": "=> core.ref.edit",
-                "report_button": "",
+                "report_button": "Sobimatu sõnum",
                 "restore_button": "=> core.ref.restore"
             },
             "message_flags": {
-                "empty_text": "",
+                "empty_text": "Sobimatuid sõnumeid pole",
                 "item_text": "",
-                "load_more_button": "",
+                "load_more_button": "=> core.ref.load_more",
                 "title": ""
             },
             "message_flag_modal": {
                 "dismiss_button": "",
-                "edited_text": "",
+                "edited_text": "(muudetud)",
                 "privacy_text": "",
                 "reported_by_text": "",
                 "reported_by_with_reason_text": "",
@@ -142,7 +142,7 @@
                     "subtitle": "Sinu privaatsed vestlused teiste kasutajatega"
                 },
                 "mark_all_as_read_tooltip": "Märgi kõik loetuks",
-                "no_dialog_text": "",
+                "no_dialog_text": "Vestluse lugemiseks vali vestlus",
                 "refresh_tooltip": "Värskenda",
                 "send_message_button": "Saada sõnum",
                 "stream": {
@@ -165,7 +165,7 @@
             },
             "report_message": {
                 "confirmation_message": "",
-                "dismiss_button": "",
+                "dismiss_button": "=> core.ref.okay",
                 "include_context_help": "",
                 "include_context_label": "",
                 "message_only_help": "",
@@ -249,7 +249,7 @@
                 "messages": {
                     "export_description": "Sinu privaatsõnumid koos saatmise aja ja saatja aadressiga.",
                     "anonymize_description": "Aadressid, millelt su privaatsõnumid on saadetud on eemaldatud. Sõnumid on alles.",
-                    "delete_description": "Sinu privaatsõnumid on kustutatud."
+                    "delete_description": "Sinu privaatsõnumid on kustutatud koos koopiatega, mis oli adminile saadetud teates."
                 }
             }
         }
