@@ -7,9 +7,11 @@
                 "tab_missing": "Missing",
                 "tab_countries": "Countries",
                 "tab_settings": "Settings",
+                "window_label": "Time range",
                 "window_7": "7 days",
                 "window_30": "30 days",
                 "window_90": "90 days",
+                "summary_title": "Summary",
                 "load_failed": "The statistics could not be loaded.",
                 "analytics_disabled": "Language statistics are switched off, so nothing new is being recorded. Anything below was collected before it was switched off.",
                 "card_requests_label": "Pageviews",
@@ -57,6 +59,8 @@
                 "trend_tooltip": "{date}: {requests} pageviews, {visitors} daily visitors"
             },
             "settings": {
+                "section_detection_title": "Detection",
+                "section_detection_description": "Choose how visitor languages are resolved and which fallback to use when no match is found.",
                 "detection_order_label": "Detection order",
                 "detection_order_help": "Which signal is tried first when working out a visitor's language.",
                 "detection_order_browser_ip": "Browser language, then IP country",
@@ -64,6 +68,8 @@
                 "default_locale_label": "Fallback language",
                 "default_locale_help": "Applied when nothing could be detected. Leave this on the forum default to keep Flarum's own behaviour.",
                 "default_locale_forum_default": "Forum default",
+                "section_analytics_title": "Analytics & privacy",
+                "section_analytics_description": "Control aggregated daily statistics collection, bot filtering, and automatic retention.",
                 "enable_analytics_label": "Collect language statistics",
                 "enable_analytics_help": "Records daily aggregated counts of the languages and countries visitors ask for. No IP addresses, request headers or visitor identifiers are stored.",
                 "ignore_bots_label": "Ignore bots and crawlers",
@@ -81,9 +87,11 @@
                 "notice_unavailable": "The bundled IP dataset is missing, so IP country lookup is inactive and only browser language detection will be used."
             },
             "cleanup": {
+                "section_title": "Data maintenance",
                 "command_description": "Delete language detection statistics older than the configured retention period.",
                 "button": "Delete old statistics now",
                 "button_help": "Deletes the rows older than the saved retention period. If you changed the period above, save it first. This cannot be undone.",
+                "confirm_title": "Delete old statistics",
                 "confirm": "Delete every statistics row older than the retention period? This cannot be undone.",
                 "retention_disabled": "Statistics are set to never be deleted, so nothing was removed.",
                 "deleted": "Deleted {count} statistics rows older than {days} days.",

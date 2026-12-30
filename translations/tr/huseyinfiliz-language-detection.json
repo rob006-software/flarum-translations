@@ -7,9 +7,11 @@
                 "tab_missing": "Eksik",
                 "tab_countries": "Ülkeler",
                 "tab_settings": "Ayarlar",
+                "window_label": "",
                 "window_7": "7 gün",
                 "window_30": "30 gün",
                 "window_90": "90 gün",
+                "summary_title": "",
                 "load_failed": "İstatistikler yüklenemedi.",
                 "analytics_disabled": "Dil istatistikleri kapatıldı, bu nedenle yeni veri kaydedilmiyor. Aşağıdaki tüm veriler kapatılmadan önce toplanmıştır.",
                 "card_requests_label": "Sayfa Görüntülemeleri",
@@ -57,6 +59,8 @@
                 "trend_tooltip": "{date}: {requests} sayfa görüntülemesi, {visitors} günlük tekil ziyaretçi"
             },
             "settings": {
+                "section_detection_title": "",
+                "section_detection_description": "",
                 "detection_order_label": "Algılama sırası",
                 "detection_order_help": "Ziyaretçinin dilini belirlerken ilk önce hangi sinyalin deneneceği.",
                 "detection_order_browser_ip": "Önce tarayıcı dili, ardından IP ülkesi",
@@ -64,6 +68,8 @@
                 "default_locale_label": "Yedek dil",
                 "default_locale_help": "Hiçbir dil algılanamadığında uygulanır. Flarum'un varsayılan davranışını korumak için bunu Forum varsayılanı olarak bırakın.",
                 "default_locale_forum_default": "Forum varsayılanı",
+                "section_analytics_title": "",
+                "section_analytics_description": "",
                 "enable_analytics_label": "Dil istatistiklerini topla",
                 "enable_analytics_help": "Ziyaretçilerin talep ettiği dillerin ve ülkelerin günlük toplu sayılarını kaydeder. Hiçbir IP adresi, istek başlığı veya ziyaretçi tanımlayıcısı saklanmaz.",
                 "ignore_bots_label": "Botları ve tarayıcıları yok say",
@@ -81,9 +87,11 @@
                 "notice_unavailable": "Eklentiyle gelen IP veri seti eksik; bu nedenle IP ülke araması devre dışıdır ve yalnızca tarayıcı dili algılaması kullanılacaktır."
             },
             "cleanup": {
+                "section_title": "",
                 "command_description": "Yapılandırılan saklama süresinden daha eski dil algılama istatistiklerini siler.",
                 "button": "Eski istatistikleri şimdi sil",
                 "button_help": "Kaydedilen saklama süresinden eski olan satırları siler. Yukarıdaki süreyi değiştirdiyseniz önce ayarları kaydedin. Bu işlem geri alınamaz.",
+                "confirm_title": "",
                 "confirm": "Saklama süresinden daha eski olan tüm istatistik satırları silinsin mi? Bu işlem geri alınamaz.",
                 "retention_disabled": "İstatistikler asla silinmeyecek şekilde ayarlanmış, bu nedenle hiçbir veri kaldırılmadı.",
                 "deleted": "{days} günden eski {count} istatistik satırı silindi.",

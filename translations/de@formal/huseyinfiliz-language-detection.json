@@ -7,9 +7,11 @@
                 "tab_missing": "Fehlend",
                 "tab_countries": "Länder",
                 "tab_settings": "Einstellungen",
+                "window_label": "",
                 "window_7": "7 Tage",
                 "window_30": "30 Tage",
                 "window_90": "90 Tage",
+                "summary_title": "",
                 "load_failed": "Statistiken konnten nicht geladen werden.",
                 "analytics_disabled": "Sprachstatistiken sind deaktiviert, daher werden keine neuen Daten mehr erfasst. Die folgenden Daten wurden vor der Deaktivierung erfasst.",
                 "card_requests_label": "Seitenaufrufe",
@@ -57,6 +59,8 @@
                 "trend_tooltip": "{date}: {requests} Seitenaufrufe, {visitors} tägliche Besucher"
             },
             "settings": {
+                "section_detection_title": "",
+                "section_detection_description": "",
                 "detection_order_label": "Erkennungsreihenfolge",
                 "detection_order_help": "Welches Signal bei der Ermittlung der Sprache eines Besuchers zuerst geprüft wird.",
                 "detection_order_browser_ip": "Browsersprache, dann Land der IP-Adresse",
@@ -64,6 +68,8 @@
                 "default_locale_label": "Ausweichsprache",
                 "default_locale_help": "Wird angewendet, wenn nichts erkannt wurde. Behalte die Standardeinstellung des Forums bei, um das standardmäßige Verhalten von Flarum beizubehalten.",
                 "default_locale_forum_default": "Forumstandard",
+                "section_analytics_title": "",
+                "section_analytics_description": "",
                 "enable_analytics_label": "Sprachstatistiken erfassen",
                 "enable_analytics_help": "Erfasst täglich die aggregierten Zahlen der Länder und Sprachen, nach denen Besucher fragen. Es werden keine IP-Adressen, Request-Header oder Besucher-Identifikatoren gespeichert.",
                 "ignore_bots_label": "Bots und Crawler ignorieren",
@@ -81,9 +87,11 @@
                 "notice_unavailable": "Der mitgelieferte IP-Datensatz fehlt, daher ist die IP-basierte Länderermittlung deaktiviert und es wird ausschließlich die Spracherkennung des Browsers verwendet."
             },
             "cleanup": {
+                "section_title": "",
                 "command_description": "Lösche Statistiken zur Spracherkennung, die älter sind als die festgelegte Aufbewahrungsfrist.",
                 "button": "Alte Statistiken jetzt löschen",
                 "button_help": "Löscht die Daten, die älter sind als die festgelegte Aufbewahrungsfrist. Wenn du die Frist oben geändert hast, speichere die Änderung bitte zuerst. Dieser Vorgang kann nicht rückgängig gemacht werden.",
+                "confirm_title": "",
                 "confirm": "Alle Statistikdaten löschen, die älter sind als die Aufbewahrungsfrist? Dieser Vorgang kann nicht rückgängig gemacht werden.",
                 "retention_disabled": "Statistiken sind so eingestellt, dass sie niemals gelöscht werden, daher wurde nichts entfernt.",
                 "deleted": "{count} Statistikdaten, die älter als {days} Tage sind, wurden gelöscht.",

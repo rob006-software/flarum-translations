@@ -7,9 +7,11 @@
                 "tab_missing": "缺失语言",
                 "tab_countries": "国家或地区",
                 "tab_settings": "设置",
+                "window_label": "",
                 "window_7": "7 天",
                 "window_30": "30 天",
                 "window_90": "90 天",
+                "summary_title": "",
                 "load_failed": "无法加载统计数据",
                 "analytics_disabled": "语言统计已关闭，因此不会继续记录新数据。下方内容均为关闭前收集的数据。",
                 "card_requests_label": "页面浏览量",
@@ -57,6 +59,8 @@
                 "trend_tooltip": "{date}：{requests} 次页面浏览，{visitors} 位每日访客"
             },
             "settings": {
+                "section_detection_title": "",
+                "section_detection_description": "",
                 "detection_order_label": "检测顺序",
                 "detection_order_help": "确定访客语言时优先采用哪一种信号。",
                 "detection_order_browser_ip": "浏览器语言，其次 IP 所在国家或地区",
@@ -64,6 +68,8 @@
                 "default_locale_label": "备用语言",
                 "default_locale_help": "无法检测到语言时使用。保持「论坛默认」即可沿用 Flarum 默认行为。",
                 "default_locale_forum_default": "论坛默认",
+                "section_analytics_title": "",
+                "section_analytics_description": "",
                 "enable_analytics_label": "收集语言统计",
                 "enable_analytics_help": "按天汇总访客请求的语言和来源国家或地区。不会保存 IP 地址、请求头或访客标识。",
                 "ignore_bots_label": "忽略机器人和爬虫",
@@ -81,9 +87,11 @@
                 "notice_unavailable": "内置 IP 数据集缺失，因此 IP 的国家或地区查询已停用，仅使用浏览器语言进行检测。"
             },
             "cleanup": {
+                "section_title": "",
                 "command_description": "删除超过已设置保留期限的语言检测统计数据。",
                 "button": "立即删除旧统计数据",
                 "button_help": "删除早于当前已保存保留期限的记录。若刚修改上方期限，请先保存设置。此操作无法撤销。",
+                "confirm_title": "",
                 "confirm": "确定要删除所有早于保留期限的统计记录吗？此操作无法撤销。",
                 "retention_disabled": "统计数据设置为永不删除，因此没有删除任何记录。",
                 "deleted": "已删除 {count} 条超过 {days} 天的统计记录",

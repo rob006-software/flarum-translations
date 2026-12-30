@@ -7,9 +7,11 @@
                 "tab_missing": "Còn thiếu",
                 "tab_countries": "Quốc gia",
                 "tab_settings": "Cài đặt",
+                "window_label": "",
                 "window_7": "7 ngày",
                 "window_30": "30 ngày",
                 "window_90": "90 ngày",
+                "summary_title": "",
                 "load_failed": "Không thể tải số liệu thống kê.",
                 "analytics_disabled": "Thống kê ngôn ngữ đang tắt, nên không có dữ liệu mới nào được ghi lại. Mọi số liệu bên dưới được thu thập trước khi tính năng này bị tắt.",
                 "card_requests_label": "Lượt xem trang",
@@ -57,6 +59,8 @@
                 "trend_tooltip": "{date}: {requests} lượt xem trang, {visitors} khách truy cập theo ngày"
             },
             "settings": {
+                "section_detection_title": "",
+                "section_detection_description": "",
                 "detection_order_label": "Thứ tự nhận diện",
                 "detection_order_help": "Tín hiệu nào được thử trước khi xác định ngôn ngữ của khách truy cập.",
                 "detection_order_browser_ip": "Ngôn ngữ trình duyệt, rồi đến quốc gia theo IP",
@@ -64,6 +68,8 @@
                 "default_locale_label": "Ngôn ngữ dự phòng",
                 "default_locale_help": "Được áp dụng khi không nhận diện được gì. Hãy giữ ở mức mặc định của diễn đàn để duy trì hành vi vốn có của Flarum.",
                 "default_locale_forum_default": "Mặc định của diễn đàn",
+                "section_analytics_title": "",
+                "section_analytics_description": "",
                 "enable_analytics_label": "Thu thập thống kê ngôn ngữ",
                 "enable_analytics_help": "Ghi lại số liệu tổng hợp theo ngày về ngôn ngữ và quốc gia mà khách truy cập yêu cầu. Không lưu địa chỉ IP, header của yêu cầu hay bất kỳ định danh khách truy cập nào.",
                 "ignore_bots_label": "Bỏ qua bot và trình thu thập dữ liệu",
@@ -81,9 +87,11 @@
                 "notice_unavailable": "Bộ dữ liệu IP đi kèm bị thiếu, nên việc tra cứu quốc gia theo IP không hoạt động và chỉ nhận diện ngôn ngữ qua trình duyệt."
             },
             "cleanup": {
+                "section_title": "",
                 "command_description": "Xóa các thống kê nhận diện ngôn ngữ cũ hơn thời gian lưu giữ đã cấu hình.",
                 "button": "Xóa thống kê cũ ngay",
                 "button_help": "Xóa những dòng dữ liệu cũ hơn thời gian lưu giữ đã lưu. Nếu bạn vừa thay đổi thời gian ở trên, hãy lưu lại trước. Không thể hoàn tác.",
+                "confirm_title": "",
                 "confirm": "Xóa mọi dòng thống kê cũ hơn thời gian lưu giữ? Không thể hoàn tác.",
                 "retention_disabled": "Thống kê được đặt ở chế độ không bao giờ xóa, nên không có gì bị xóa.",
                 "deleted": "Đã xóa {count} dòng thống kê cũ hơn {days} ngày.",
