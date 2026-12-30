@@ -38,7 +38,7 @@
                     "safe_mode_extensions": "Rozszerzenia, które mogą się uruchamiać w trybie awaryjnym",
                     "safe_mode_extensions_override_help": "To ustawienie jest zastępowane przez klucz <code>safe_mode_extensions</code> w pliku <code>config.php</code>. (<b>{extensions}</b>)",
                     "section_label": "Konserwacja",
-                    "update_help": ""
+                    "update_help": "Gdy nowe pliki Flarum czekają na aktualizację bazy danych, odwiedzający widzą stronę konserwacji zamiast formularza aktualizacji. Włącz tryb konserwacji przed przesłaniem plików, a następnie dokończ aktualizację poleceniem <code>php flarum migrate</code> lub otwierając adres forum z dopisanym na końcu <code>?update</code>."
                 },
                 "fontawesome": {
                     "section_label": "Ikony FontAwesome",
@@ -90,7 +90,7 @@
                     "sync_help": "Aby poprawić wydajność i komfort korzystania z forum, rozważ użycie kolejki opartej na bazie danych. Więcej informacji znajdziesz w dokumentacji."
                 },
                 "search": {
-                    "section_label": "Sterowniki wyszukiwania",
+                    "section_label": "Wyszukiwanie",
                     "driver_heading": "Sterownik wyszukiwania: {model}",
                     "driver_text": "Wybierz sterownik wyszukiwania dla tego typu danych.",
                     "driver_options": {
@@ -139,7 +139,7 @@
                 "title": "Zaawansowane"
             },
             "appearance": {
-                "allow_user_color_scheme_help": "",
+                "allow_user_color_scheme_help": "Gdy ta opcja jest wyłączona, wszyscy widzą domyślny motyw kolorystyczny.",
                 "allow_user_color_scheme_label": "Pozwól użytkownikom wybierać motyw kolorystyczny",
                 "colored_header_label": "Kolorowy nagłówek",
                 "colors_heading": "Kolory",
@@ -158,8 +158,8 @@
                 "edit_footer_button": "=> core.ref.custom_footer_title",
                 "edit_header_button": "=> core.ref.custom_header_title",
                 "email_logo_heading": "Logo w wiadomościach e-mail",
-                "email_logo_height_help": "",
-                "email_logo_height_label": "",
+                "email_logo_height_help": "Wysokość logo w wiadomościach e-mail w pikselach, od 20 do 100. Bardzo szerokie logo będzie niższe, aby się zmieściło. Jeśli logo się nie powiększa lub jest rozmyte, prześlij je ponownie.",
+                "email_logo_height_label": "Wysokość logo w wiadomościach e-mail",
                 "email_logo_text": "Prześlij obraz, który będzie wyświetlany u góry wiadomości e-mail. Zostanie zapisany w formacie obsługiwanym przez wszystkie programy pocztowe. Jeśli nie prześlesz osobnego obrazu, w wiadomościach będzie używana kopia logo forum. Jeśli zamiast logo wyświetla się nazwa forum, prześlij logo ponownie.",
                 "enter_hex_message": "Wpisz kod HEX koloru.",
                 "app_icon_background_help": "Wypełnia przezroczyste części ikony aplikacji na iPhone’ach i iPadach, obszar wokół niej na Androidzie oraz ekran powitalny.",
@@ -180,20 +180,20 @@
                 "logo_dark_mode_heading": "Logo w trybie ciemnym",
                 "logo_dark_mode_text": "Prześlij alternatywne logo, które będzie wyświetlane w trybie ciemnym.",
                 "offered_color_schemes": {
-                    "default_text": "",
-                    "help": "",
-                    "label": "",
-                    "needed_by_default_text": "",
-                    "needs_light_and_dark_text": "",
-                    "offer_label": "",
-                    "offer_scheme_label": ""
+                    "default_text": "Domyślny",
+                    "help": "Wybierz podgląd, aby ustawić dany motyw jako domyślny. Za pomocą przełączników określ, które motywy udostępnić użytkownikom. Jeśli możesz, pozostaw włączony motyw o wysokim kontraście: niektórzy potrzebują go, aby czytać Twoje forum.",
+                    "label": "Motywy kolorystyczne",
+                    "needed_by_default_text": "Wymagany przez motyw domyślny",
+                    "needs_light_and_dark_text": "Wymaga trybu jasnego i trybu ciemnego",
+                    "offer_label": "Udostępniaj",
+                    "offer_scheme_label": "Udostępniaj: {scheme}"
                 },
                 "open_as_app_help": "Telefony otwierają forum z ekranu głównego w osobnym oknie, bez paska narzędzi przeglądarki, i podczas wczytywania wyświetlają ekran powitalny: ikonę aplikacji na tle ekranu powitalnego – tak samo na iPhone’ach, iPadach i Androidzie. Wymaga ikony aplikacji.",
                 "open_as_app_label": "Otwieraj jako aplikację z ekranu głównego",
                 "sections": {
                     "color_schemes": {
-                        "description": "",
-                        "label": ""
+                        "description": "Wygląd forum w trybie jasnym i ciemnym oraz to, co mogą zmieniać użytkownicy.",
+                        "label": "Motywy kolorystyczne"
                     },
                     "custom_code": {
                         "description": "Dodaj własny kod HTML i CSS do każdej strony forum.",
@@ -204,14 +204,14 @@
                         "label": "Logo i ikony"
                     }
                 },
-                "show_theme_selector_help": "Pozwól użytkownikom zmieniać motyw kolorystyczny za pomocą przełącznika w nagłówku.",
-                "show_theme_selector_label": "Pokaż przełącznik motywu",
+                "show_theme_selector_help": "Goście mogą zmieniać motyw tylko w tym miejscu. Zarejestrowani użytkownicy mogą to zrobić również w swoich ustawieniach.",
+                "show_theme_selector_label": "Pokaż przełącznik motywu kolorystycznego w nagłówku",
                 "splash_screen_background_help": "Wypełnia ekran wokół ikony aplikacji – tak samo na iPhone’ach, iPadach i Androidzie. Pozostaw puste, aby użyć koloru tła ikony aplikacji.",
                 "splash_screen_background_label": "Tło ekranu powitalnego",
                 "title": "Wygląd forum",
                 "color_scheme_label": "Domyślny motyw kolorystyczny",
                 "color_schemes": {
-                    "auto_mode_label": "Ustawienia systemu lub użytkownika",
+                    "auto_mode_label": "Zgodnie z ustawieniami systemu",
                     "dark_hc_mode_label": "=> core.ref.dark_hc_mode_label",
                     "dark_mode_label": "=> core.ref.dark_mode_label",
                     "light_hc_mode_label": "=> core.ref.light_hc_mode_label",
@@ -317,18 +317,18 @@
             },
             "queue_health": {
                 "backlog": {
-                    "detail": "",
-                    "label": ""
+                    "detail": "Zadanie w kolejce {queue} czeka od {minutes} min, mimo że proces obsługujący kolejkę działa. Może być zajęty innymi zadaniami lub w ogóle nie obsługiwać kolejki {queue}: proces uruchamiany przez harmonogram obsługuje tylko kolejkę domyślną, więc inne kolejki wymagają własnego procesu. Sprawdź w <code>storage/logs</code>, czy nie ma tam błędów tego procesu. Jeśli kolejka często się opóźnia, możliwe, że kolejka oparta na bazie danych już nie wystarcza Twojemu forum: zobacz <link>dokumentację kolejek</link>.",
+                    "label": "Zadania w kolejce się opóźniają"
                 },
                 "not_processing": {
-                    "detail": "",
-                    "detail_never_run": "",
-                    "label": ""
+                    "detail": "Zadanie w kolejce {queue} czeka od {minutes} min, a żaden proces obsługujący kolejkę nie działa, więc zadania takie jak wysyłanie powiadomień e-mail nie są wykonywane. Sprawdź zadanie cron harmonogramu, które co minutę uruchamia taki proces, lub proces, który uruchamiasz samodzielnie. Proces uruchamiany przez harmonogram obsługuje tylko kolejkę domyślną – inne kolejki wymagają własnego procesu. Zobacz <link>dokumentację harmonogramu zadań</link>.",
+                    "detail_never_run": "Zadanie w kolejce {queue} czeka od {minutes} min, a żaden proces obsługujący kolejkę nie działa. Kolejkę opartą na bazie danych przetwarza harmonogram zadań Flarum, a według danych Flarum nigdy nie został on uruchomiony, więc zadania takie jak wysyłanie powiadomień e-mail nie są wykonywane. Skonfiguruj zadanie cron harmonogramu: zobacz <link>dokumentację harmonogramu zadań</link>. Proces uruchamiany przez harmonogram obsługuje tylko kolejkę domyślną – inne kolejki wymagają własnego procesu.",
+                    "label": "Zadania w kolejce nie są przetwarzane"
                 },
                 "sync": {
-                    "detail": "",
-                    "detail_no_scheduler": "",
-                    "label": ""
+                    "detail": "Forum korzysta z kolejki <code>sync</code>, więc zadania takie jak wysyłanie powiadomień e-mail są wykonywane, gdy odwiedzający czeka na wczytanie strony, i przez cały ten czas zajmują połączenie z bazą danych. To wystarcza do lokalnych testów, ale forum produkcyjne powinno korzystać z prawdziwej kolejki: wbudowanej we Flarum kolejki opartej na bazie danych na małych forach, Redisa na średnich, a Horizona na dużych. Harmonogram zadań działa, więc możesz przejść na kolejkę opartą na bazie danych, ustawiając sterownik kolejki na <code>database</code> w pliku <code>config.php</code>. Zobacz <link>dokumentację kolejek</link>.",
+                    "detail_no_scheduler": "Forum korzysta z kolejki <code>sync</code>, więc zadania takie jak wysyłanie powiadomień e-mail są wykonywane, gdy odwiedzający czeka na wczytanie strony, i przez cały ten czas zajmują połączenie z bazą danych. To wystarcza do lokalnych testów, ale forum produkcyjne powinno korzystać z prawdziwej kolejki: wbudowanej we Flarum kolejki opartej na bazie danych na małych forach, Redisa na średnich, a Horizona na dużych. Kolejkę opartą na bazie danych przetwarza harmonogram zadań Flarum, a według danych Flarum nie był on ostatnio uruchamiany: najpierw upewnij się, że jego zadanie cron jest skonfigurowane, a następnie ustaw sterownik kolejki na <code>database</code> w pliku <code>config.php</code>. Zobacz <link>dokumentację kolejek</link>.",
+                    "label": "Zadania są wykonywane, gdy odwiedzający czekają"
                 }
             },
             "queue_widget": {
@@ -422,7 +422,7 @@
             },
             "streaming-warning": {
                 "check_again_button": "Sprawdź ponownie",
-                "detail": "Ten serwer wstrzymuje odpowiedzi, które powinny trafiać do przeglądarki na bieżąco, i wysyła je dopiero po ich zakończeniu. Postęp operacji, np. czyszczenia pamięci podręcznej, oraz odpowiedzi generowane na bieżąco pojawiają się dopiero na końcu. Wyłącz buforowanie dla tej witryny wszędzie, gdzie jest włączone: output_buffering lub zlib.output_compression w PHP, mod_deflate w Apache (lub flushpackets=on dla PHP-FPM za mod_proxy_fcgi), fastcgi_buffering lub proxy_buffering w nginx albo w serwerze proxy lub CDN przed witryną.",
+                "detail": "Ten serwer wstrzymuje odpowiedzi, które powinny trafiać do przeglądarki na bieżąco, i wysyła je dopiero po ich zakończeniu. Postęp operacji, np. czyszczenia pamięci podręcznej, oraz odpowiedzi generowane na bieżąco pojawiają się dopiero na końcu. Wyłącz buforowanie dla tej witryny wszędzie, gdzie jest włączone: output_buffering w PHP, mod_proxy_fcgi w Apache przed PHP-FPM (ustaw flushpackets=on), fastcgi_buffering lub proxy_buffering w nginx albo w serwerze proxy lub CDN przed witryną.",
                 "label": "Wstrzymywane odpowiedzi"
             },
             "edit_css": {
@@ -438,9 +438,9 @@
             "edit_group": {
                 "color_label": "=> core.ref.color",
                 "delete_button": "Usuń grupę",
-                "delete_confirm_button": "",
-                "delete_confirmation": "Czy na pewno chcesz usunąć tę grupę? Członkowie tej grupy NIE zostaną usunięci.",
-                "delete_confirmation_title": "",
+                "delete_confirm_button": "=> core.ref.delete",
+                "delete_confirmation": "Członkowie tej grupy NIE zostaną usunięci.",
+                "delete_confirmation_title": "Usunąć tę grupę?",
                 "hide_label": "Ukryj na forum",
                 "icon_label": "=> core.ref.icon",
                 "icon_image_label": "=> core.ref.icon_image",
@@ -508,7 +508,7 @@
                 "send_test_mail_button": "Wyślij",
                 "send_test_mail_heading": "Wyślij testowy e-mail",
                 "send_test_mail_success": "Testowa wiadomość e-mail została pomyślnie wysłana!",
-                "send_test_mail_text": "Wiadomość zostanie wysłana przy użyciu powyższej konfiguracji na Twój adres e-mail, {email}.",
+                "send_test_mail_text": "Wiadomość zostanie wysłana przy użyciu zapisanej konfiguracji na Twój adres e-mail, {email}.",
                 "smtp_heading": "Ustawienia SMTP",
                 "smtp_description": "Skonfiguruj połączenie SMTP. Typowe ustawienia: port 587 z TLS lub port 465 z SSL.",
                 "suppress_bounced_label": "Nie wysyłaj e-maili na zwracane adresy",
@@ -539,8 +539,8 @@
                 "abandoned_no_replacement": "To rozszerzenie nie jest już rozwijane przez autora i może nie otrzymać aktualizacji.",
                 "abandoned_with_replacement": "To rozszerzenie zostało zastąpione przez {replacement}. Rozważ migrację do pakietu zastępczego.",
                 "configure_scopes": "Konfiguruj zakresy uprawnień",
-                "confirm_purge": "Wszystkie wpisy w bazie oraz zasoby powiązane z tym rozszerzeniem zostaną usunięte. Samo rozszerzenie nie zostanie odinstalowane, to musi być dokonane za pomocą Composera. Czy chcesz kontynuować?",
-                "confirm_purge_title": "",
+                "confirm_purge": "Wszystkie wpisy w bazie danych oraz zasoby powiązane z tym rozszerzeniem zostaną usunięte. Samo rozszerzenie nie zostanie odinstalowane – trzeba to zrobić za pomocą Composera.",
+                "confirm_purge_title": "Wyczyścić dane tego rozszerzenia?",
                 "database_driver_mismatch": "To rozszerzenie nie obsługuje wybranego sterownika bazy danych.",
                 "deprecated": "Przestarzałe",
                 "disabled": "Wyłączone",
@@ -648,7 +648,7 @@
                 "read_heading": "Czytanie",
                 "remove_scope_button": "=> core.ref.remove",
                 "remove_scope_label": "Usuń zakres uprawnień dla {scope}",
-                "remove_scope_confirmation": "Czy na pewno chcesz usunąć zakres uprawnień „{scope}”?",
+                "remove_scope_confirmation": "Usunąć zakres uprawnień „{scope}”?",
                 "rename_discussions_label": "Zmiana tytułu dyskusji",
                 "reply_to_discussions_label": "Odpowiadanie w dyskusji",
                 "search_users_label": "Wyszukiwanie użytkowników",
@@ -659,7 +659,7 @@
                 "view_hidden_groups_label": "Przeglądanie etykiet ukrytych grup",
                 "view_last_seen_at_label": "Dostęp do daty ostatniej wizyty użytkownika",
                 "view_post_ips_label": "Przeglądanie IP użytkowników",
-                "view_post_source_label": ""
+                "view_post_source_label": "Wyświetlanie sposobu utworzenia posta (API lub połączona aplikacja)"
             },
             "permissions_controls": {
                 "allow_indefinitely_button": "Cały czas",
@@ -748,7 +748,7 @@
                 "send_button": "Wyślij link do zmiany hasła",
                 "text": "Kliknij przycisk poniżej, po czym sprawdź swój e-mail, aby znaleźć link do zresetowania hasła.",
                 "title": "=> core.ref.change_password",
-                "too_many_requests_message": ""
+                "too_many_requests_message": "=> core.ref.too_many_password_reset_requests_message"
             },
             "composer": {
                 "close_tooltip": "Zamknij",
@@ -762,13 +762,13 @@
             },
             "composer_discussion": {
                 "body_placeholder": "Napisz post…",
-                "discard_confirmation": "Nie opublikowałeś swojej dyskusji. Czy chcesz ją porzucić?",
+                "discard_confirmation": "Porzucić nieopublikowaną dyskusję?",
                 "submit_button": "Dodaj dyskusję",
                 "title": "=> core.ref.start_a_discussion",
                 "title_placeholder": "Tytuł dyskusji"
             },
             "composer_edit": {
-                "discard_confirmation": "Nie zapisałeś dokonanych zmian. Czy chcesz je porzucić?",
+                "discard_confirmation": "Porzucić niezapisane zmiany?",
                 "edited_message": "Twoje zmiany zostały zapisane.",
                 "post_link": "Post #{number} w {discussion}",
                 "submit_button": "=> core.ref.save_changes",
@@ -776,7 +776,7 @@
             },
             "composer_reply": {
                 "body_placeholder": "=> core.ref.write_a_reply",
-                "discard_confirmation": "Nie opublikowałeś swojej odpowiedzi. Czy chcesz ją porzucić?",
+                "discard_confirmation": "Porzucić nieopublikowaną odpowiedź?",
                 "posted_message": "Twoja odpowiedź została opublikowana.",
                 "submit_button": "Odpowiedz",
                 "view_button": "=> core.ref.view"
@@ -785,8 +785,8 @@
                 "cannot_reply_button": "Zamknięta",
                 "cannot_reply_text": "Nie masz uprawnień, aby odpowiadać w tej dyskusji.",
                 "delete_button": "=> core.ref.delete",
-                "delete_confirmation": "Czy na pewno chcesz usunąć tę dyskusję?",
-                "delete_confirmation_title": "",
+                "delete_confirmation": "Dyskusja i wszystkie jej posty zostaną usunięte. Tej operacji nie można cofnąć.",
+                "delete_confirmation_title": "Nieodwracalnie usunąć tę dyskusję?",
                 "delete_forever_button": "=> core.ref.delete_forever",
                 "log_in_to_reply_button": "Zaloguj się, aby odpisać",
                 "rename_button": "=> core.ref.rename",
@@ -811,7 +811,7 @@
                 "submit_button": "Odzyskaj hasło",
                 "text": "Wpisz swój adres e-mail, a my wyślemy Ci link do zresetowania hasła.",
                 "title": "Zapomniane hasło",
-                "too_many_requests_message": ""
+                "too_many_requests_message": "=> core.ref.too_many_password_reset_requests_message"
             },
             "header": {
                 "admin_button": "Administracja",
@@ -831,10 +831,10 @@
                 "all_discussions_link": "=> core.ref.all_discussions",
                 "cannot_start_discussion_button": "Nie można rozpocząć dyskusji",
                 "mark_all_as_read_button": "=> core.ref.mark_all_as_read",
-                "mark_all_as_read_confirmation": "Czy na pewno chcesz oznaczyć wszystkie dyskusje jako odczytane?",
+                "mark_all_as_read_confirmation": "Oznaczyć wszystkie dyskusje jako odczytane?",
                 "mark_all_as_read_tooltip": "=> core.ref.mark_all_as_read",
                 "mark_filtered_as_read_button": "Oznacz jako odczytane",
-                "mark_filtered_as_read_confirmation": "Czy na pewno chcesz oznaczyć dyskusje pasujące do bieżących filtrów jako odczytane?",
+                "mark_filtered_as_read_confirmation": "Oznaczyć dyskusje pasujące do bieżących filtrów jako odczytane?",
                 "meta_title_text": "=> core.ref.all_discussions",
                 "refresh_tooltip": "=> core.ref.refresh",
                 "start_discussion_button": "=> core.ref.start_a_discussion",
@@ -863,9 +863,9 @@
                 "username_or_email_placeholder": "=> core.ref.username_or_email_placeholder"
             },
             "notifications": {
-                "delete_all_button": "Usuń wszystkie",
-                "delete_all_confirm": "Czy na pewno chcesz usunąć wszystkie powiadomienia? Tej operacji nie można cofnąć",
-                "delete_all_confirm_title": "",
+                "delete_all_button": "=> core.ref.delete",
+                "delete_all_confirm": "Tej operacji nie można cofnąć.",
+                "delete_all_confirm_title": "Usunąć wszystkie powiadomienia?",
                 "delete_all_tooltip": "Usuń wszystkie powiadomienia",
                 "discussion_renamed_text": "{username} zmienił tytuł dyskusji",
                 "empty_text": "Brak powiadomień",
@@ -886,11 +886,11 @@
             },
             "post_controls": {
                 "delete_button": "=> core.ref.delete",
-                "delete_confirmation": "Czy na pewno chcesz nieodwracalnie usunąć ten post? Tej operacji nie można cofnąć.",
-                "delete_confirmation_title": "",
+                "delete_confirmation": "Post zostanie usunięty. Tej operacji nie można cofnąć.",
+                "delete_confirmation_title": "Nieodwracalnie usunąć ten post?",
                 "delete_forever_button": "=> core.ref.delete_forever",
                 "edit_button": "=> core.ref.edit",
-                "hide_confirmation": "Czy na pewno chcesz usunąć ten post?",
+                "hide_confirmation": "Usunąć ten post?",
                 "restore_button": "=> core.ref.restore",
                 "toggle_dropdown_accessible_label": "Przełącz menu rozwijane z opcjami posta"
             },
@@ -947,17 +947,17 @@
                     "title_placeholder": "Tytuł"
                 },
                 "revoke_access_token": "Unieważnij",
-                "revoke_access_token_confirmation": "=> core.ref.generic_confirmation_message",
-                "revoke_access_token_confirmation_title": "",
+                "revoke_access_token_confirmation": "Tej operacji nie można cofnąć.",
+                "revoke_access_token_confirmation_title": "Unieważnić ten token?",
                 "sessions_heading": "Aktywne sesje",
                 "session_terminated": "{count, plural, one {Zakończono jedną sesję} few {Zakończono # sesje} many {Zakończono # sesji} other {Zakończono # sesji}}.",
                 "session_termination_failed": "Wystąpił błąd podczas kończenia Twoich sesji.",
                 "show_access_token": "Pokaż token",
                 "terminate_all_other_sessions": "Zakończ wszystkie inne sesje",
-                "terminate_all_other_sessions_confirmation": "=> core.ref.generic_confirmation_message",
-                "terminate_all_other_sessions_confirmation_title": "",
+                "terminate_all_other_sessions_confirmation": "Tej operacji nie można cofnąć.",
+                "terminate_all_other_sessions_confirmation_title": "Zakończyć wszystkie inne sesje?",
                 "terminate_session": "Zakończ",
-                "terminate_session_confirmation_title": "",
+                "terminate_session_confirmation_title": "Zakończyć tę sesję?",
                 "title": "=> core.ref.security",
                 "token_revoked": "Token został unieważniony.",
                 "token_item_title": "{title} – {token}",
@@ -1016,8 +1016,8 @@
             "user_controls": {
                 "button": "Opcje",
                 "delete_button": "=> core.ref.delete",
-                "delete_confirmation": "Czy na pewno chcesz usunąć tego użytkownika? Posty napisane przez tego użytkownika NIE zostaną usunięte.",
-                "delete_confirmation_title": "",
+                "delete_confirmation": "Posty napisane przez tego użytkownika NIE zostaną usunięte.",
+                "delete_confirmation_title": "Usunąć tego użytkownika?",
                 "delete_error_message": "Usunięcie użytkownika <i>{username} ({email})</i> nie powiodło się",
                 "delete_success_message": "Użytkownik <i>{username} ({email})</i> został usunięty",
                 "edit_button": "=> core.ref.edit",
@@ -1225,7 +1225,7 @@
                 "gambit_plus_button_a11y_label": "Dodaj filtr uwzględniający",
                 "gambit_minus_button_a11y_label": "Dodaj filtr wykluczający",
                 "title": "Wyszukiwanie",
-                "failed_text": "",
+                "failed_text": "Podczas wyszukiwania coś poszło nie tak.",
                 "no_results_text": "Nie znaleziono pasujących wyników.",
                 "no_search_text": "Jeszcze niczego nie wyszukano.",
                 "options_heading": "Opcje wyszukiwania",
@@ -1487,7 +1487,7 @@
             "title_az": "Tytuł (A–Z)",
             "title_za": "Tytuł (Z–A)",
             "too_many_login_attempts_message": "Zbyt wiele nieudanych prób logowania. Odczekaj kilka minut i spróbuj ponownie.",
-            "too_many_password_reset_requests_message": "",
+            "too_many_password_reset_requests_message": "Zbyt wiele próśb o zmianę hasła. Poczekaj kilka minut, a następnie spróbuj ponownie.",
             "top": "Najbardziej aktywne",
             "username": "Nazwa użytkownika",
             "username_or_email_placeholder": "Nazwa użytkownika lub e-mail",
