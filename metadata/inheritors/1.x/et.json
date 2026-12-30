@@ -2906,12 +2906,43 @@
         }
     },
     "floxum-payments.json": {
+        "core": {
+            "forum": {
+                "index_sort": {
+                    "mostBacked_button": "d41d8cd98f00b204e9800998ecf8427e 28ef3bad0048ac32ab42b9c69538f59f"
+                }
+            }
+        },
         "floxum-payments": {
             "forum": {
                 "accept-terms-modal": {
-                    "continue_button": "d41d8cd98f00b204e9800998ecf8427e 17a64e28bc701cf53bce9bb67fa4b802"
+                    "continue_button": "d41d8cd98f00b204e9800998ecf8427e 17a64e28bc701cf53bce9bb67fa4b802",
+                    "title": "d41d8cd98f00b204e9800998ecf8427e 138b87fc726e71426aa28528df4dd14c"
+                },
+                "access-portal": {
+                    "options": "d41d8cd98f00b204e9800998ecf8427e 9a5b19d1ae94b7d4637d1649141eca02",
+                    "purchase": "d41d8cd98f00b204e9800998ecf8427e 358eab53f4d54adf53ff12f3b99ced19",
+                    "subscribed": "d41d8cd98f00b204e9800998ecf8427e 409a1550fb074f46360e630ca35d2ce2"
+                },
+                "backers-widget": {
+                    "none": "d41d8cd98f00b204e9800998ecf8427e 26f416c536f914d103f2113e7d63eb2f"
+                },
+                "choose-bounty-amount-modal": {
+                    "checkout-control": "d41d8cd98f00b204e9800998ecf8427e a799301d9438f7d7d8bb20f87207de7a"
+                },
+                "nav": {
+                    "user_subscriptions": "d41d8cd98f00b204e9800998ecf8427e e289ddda42a81dad50a8ac1e30eab3be"
+                },
+                "pay-to-post": {
+                    "purchase": "d41d8cd98f00b204e9800998ecf8427e 63d3b975c6a851082e1be88206a896f5",
+                    "purchase-control": "d41d8cd98f00b204e9800998ecf8427e 4c6a4f9aacfb3593aca8a46f17c422fa"
+                },
+                "pay-to-view": {
+                    "purchase-completed": "d41d8cd98f00b204e9800998ecf8427e f629ab79461a9b1e23d89d7b9b32f984",
+                    "purchase-control": "d41d8cd98f00b204e9800998ecf8427e 9cb909ff7984d8f68ee5145c19710cff"
                 },
                 "subscription-card": {
+                    "cancel-control": "d41d8cd98f00b204e9800998ecf8427e 5576f17c742be192e9455f44d3b129e1",
                     "pta": "d41d8cd98f00b204e9800998ecf8427e 862df26e1a4f9a16639d2d0d11fa9774",
                     "ptv": "d41d8cd98f00b204e9800998ecf8427e 9cb909ff7984d8f68ee5145c19710cff"
                 }
