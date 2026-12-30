@@ -702,7 +702,7 @@ return [
 		'__builtInLanguages' => ['zh_Hans'],
 	],
 	'flarum-ai' => [
-		'tag' => 'https://raw.githubusercontent.com/flarum/ai/v2.1.1/locale/en.yml',
+		'tag' => 'https://raw.githubusercontent.com/flarum/ai/v2.1.2/locale/en.yml',
 	],
 	'flarum-akismet' => [
 		'tag' => 'https://raw.githubusercontent.com/flarum/akismet/v2.1.1/locale/en.yml',
