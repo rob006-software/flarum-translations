@@ -1145,6 +1145,9 @@ return [
 	'huseyinfiliz-discussion-ban' => [
 		'tag' => 'https://raw.githubusercontent.com/huseyinfiliz/discussion-ban/2.1.1/locale/en.yml',
 	],
+	'huseyinfiliz-flagify' => [
+		'tag' => 'https://raw.githubusercontent.com/huseyinfiliz/flagify/2.1.0/locale/en.yml',
+	],
 	'huseyinfiliz-language-detection' => [
 		'tag' => 'https://raw.githubusercontent.com/huseyinfiliz/language-detection/2.1.1/locale/en.yml',
 	],
