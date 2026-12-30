@@ -452,11 +452,11 @@ Flarum sendet derzeit keine E-Mails. Bitte <del>überprüfe</del><ins>überprüf
 > This will send an email using your saved configuration to your email, {email}.
 
 ```diff
--Versende eine E-Mail mit der gegebenen Konfiguration an deine Adresse, {email}.
+-Versende eine E-Mail unter Verwendung deiner gespeicherten Einstellungen an deine Adresse {email}.
 +Versenden Sie eine E-Mail mit der gegebenen Konfiguration an Ihre Adresse, {email}.
 ```
 
-<del>Versende</del><ins>Versenden Sie</ins> eine E-Mail mit der gegebenen Konfiguration an <del>deine</del><ins>Ihre</ins> Adresse, {email}.
+<del>Versende</del><ins>Versenden Sie</ins> eine E-Mail<del> unter</del> <del>Verwendung</del><ins>mit</ins> <del>deiner</del><ins>der</ins> <del>gespeicherten</del><ins>gegebenen</ins> <del>Einstellungen</del><ins>Konfiguration</ins> an <del>deine</del><ins>Ihre</ins> <del>Adresse</del><ins>Adresse,</ins> {email}.
 
 #### [`core.admin.email_bounces.not_configured`](https://weblate.rob006.net/translate/flarum2/core/de@formal/?q=context%3A%3D%22core.admin.email_bounces.not_configured%22)
 
@@ -485,11 +485,11 @@ Diese Erweiterung wurde durch {replacement} ersetzt. <del>Ziehe in</del><ins>Erw
 > Purging will remove all database entries and assets related to the extension. It will not uninstall the extension; that must be done via Composer.
 
 ```diff
--Die Bereinigung entfernt sämtliche Datenbankeinträge und Assets, die sich auf die Erweiterung beziehen. Die Erweiterung wird nicht deinstalliert; dies muss über Composer geschehen. Bist du sicher, dass du fortfahren willst?
+-Durch die Bereinigung werden alle Datenbankeinträge und Assets entfernt, die mit der Erweiterung in Zusammenhang stehen. Die Erweiterung wird dabei nicht deinstalliert; dies muss über Composer erfolgen.
 +Die Bereinigung entfernt sämtliche Datenbankeinträge und Assets, die sich auf die Erweiterung beziehen. Die Deinstallation der Erweiterung wird nicht ausgeführt; dies muss über Composer geschehen. Sind Sie sicher, dass Sie fortfahren möchten?
 ```
 
-Die Bereinigung entfernt sämtliche Datenbankeinträge und Assets, die sich auf die Erweiterung beziehen. Die <ins>Deinstallation der </ins>Erweiterung wird nicht <del>deinstalliert;</del><ins>ausgeführt;</ins> dies muss über Composer geschehen. <del>Bist</del><ins>Sind</ins> <del>du</del><ins>Sie</ins> sicher, dass <del>du</del><ins>Sie</ins> fortfahren <del>willst?</del><ins>möchten?</ins>
+<del>Durch die</del><ins>Die</ins> Bereinigung <del>werden</del><ins>entfernt</ins> <del>alle</del><ins>sämtliche</ins> Datenbankeinträge und<del> Assets</del> <del>entfernt,</del><ins>Assets,</ins> die <del>mit</del><ins>sich</ins> <del>der</del><ins>auf die</ins> Erweiterung <del>in</del><ins>beziehen.</ins> <del>Zusammenhang</del><ins>Die</ins> <del>stehen.</del><ins>Deinstallation</ins> <del>Die</del><ins>der</ins> Erweiterung wird<del> dabei</del> nicht <del>deinstalliert;</del><ins>ausgeführt;</ins> dies muss über Composer <del>erfolgen.</del><ins>geschehen. Sind Sie sicher, dass Sie fortfahren möchten?</ins>
 
 #### [`core.admin.extension.enable_to_see`](https://weblate.rob006.net/translate/flarum2/core/de@formal/?q=context%3A%3D%22core.admin.extension.enable_to_see%22)
 
@@ -2074,11 +2074,11 @@ Jemand hat <del>dich</del><ins>Sie</ins> in einem Beitrag erwähnt
 > Discard your unsent message?
 
 ```diff
--Du hast deine Nachricht nicht gesendet. Möchtest du sie wirklich verwerfen?
+-Deine ungesendete Nachricht verwerfen?
 +Sie haben Ihre Nachricht nicht gesendet. Möchten Sie sie wirklich verwerfen?
 ```
 
-<del>Du</del><ins>Sie</ins> <del>hast</del><ins>haben</ins> <del>deine</del><ins>Ihre</ins> Nachricht nicht gesendet. <del>Möchtest</del><ins>Möchten</ins> <del>du</del><ins>Sie</ins> sie wirklich verwerfen?
+<del>Deine</del><ins>Sie</ins> <del>ungesendete</del><ins>haben Ihre</ins> Nachricht<ins> nicht gesendet. Möchten Sie sie wirklich</ins> verwerfen?
 
 #### [`flarum-messages.forum.message_flag_modal.privacy_text`](https://weblate.rob006.net/translate/flarum2/flarum-messages/de@formal/?q=context%3A%3D%22flarum-messages.forum.message_flag_modal.privacy_text%22)
 

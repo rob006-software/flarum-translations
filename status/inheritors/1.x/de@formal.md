@@ -2,8 +2,8 @@
 
 Translations for German (formal) (`de@formal`) are inherited from Flarum 1.x, but they can be adjusted
 independently after inheritance. This page lists all strings which have the same source string on both
-sides, but do not match between them: **8** are translated differently and **20** are
-translated only in `de@formal`. Altogether they cover **6** components.
+sides, but do not match between them: **8** are translated differently and **25** are
+translated only in `de@formal`. Altogether they cover **7** components.
 
 <!-- {% raw %} -->
 
@@ -15,6 +15,7 @@ translated only in `de@formal`. Altogether they cover **6** components.
 | `datlechin-passkey` | 0 | [10](#datlechin-passkey-missing) |
 | `fof-drafts` | [2](#fof-drafts) | 0 |
 | `fof-upload` | [2](#fof-upload) | 0 |
+| `fof-username-request` | 0 | [5](#fof-username-request-missing) |
 | `forumfortress-flarum` | [2](#forumfortress-flarum) | [10](#forumfortress-flarum-missing) |
 | `ianm-follow-users` | [1](#ianm-follow-users) | 0 |
 | `ianm-syndication` | [1](#ianm-syndication) | 0 |
@@ -239,6 +240,49 @@ These strings are translated only in `de@formal`, so there is nothing to inherit
 
 ```diff
 +Das eingegebene Passwort ist falsch.
+```
+
+
+### `fof-username-request` (missing)
+
+#### [`flarum-gdpr.lib.data.usernamerequests.anonymize_description`](https://weblate.rob006.net/translate/flarum2/fof-username-request/de@formal/?q=context%3A%3D%22flarum-gdpr.lib.data.usernamerequests.anonymize_description%22)
+
+> Your username and nickname requests are deleted, including those already decided.
+
+```diff
++Deine Anträge auf Benutzernamen und Spitznamen wurden gelöscht, einschließlich derjenigen, über die bereits entschieden wurde.
+```
+
+#### [`flarum-gdpr.lib.data.usernamerequests.delete_description`](https://weblate.rob006.net/translate/flarum2/fof-username-request/de@formal/?q=context%3A%3D%22flarum-gdpr.lib.data.usernamerequests.delete_description%22)
+
+> =&gt; flarum-gdpr.lib.data.usernamerequests.anonymize\_description
+
+```diff
++=> flarum-gdpr.lib.data.usernamerequests.anonymize_description
+```
+
+#### [`flarum-gdpr.lib.data.usernamerequests.export_description`](https://weblate.rob006.net/translate/flarum2/fof-username-request/de@formal/?q=context%3A%3D%22flarum-gdpr.lib.data.usernamerequests.export_description%22)
+
+> Your username and nickname change requests, with the decision and its reason.
+
+```diff
++Deine Anträge auf Änderung des Benutzernamens und des Spitznamens sowie die Entscheidung und deren Begründung.
+```
+
+#### [`fof-username-request.api.account_anonymized`](https://weblate.rob006.net/translate/flarum2/fof-username-request/de@formal/?q=context%3A%3D%22fof-username-request.api.account_anonymized%22)
+
+> This account has been anonymized, so its name can't be changed.
+
+```diff
++Dieses Konto wurde anonymisiert, daher kann sein Name nicht geändert werden.
+```
+
+#### [`fof-username-request.forum.pending_requests.outdated_message`](https://weblate.rob006.net/translate/flarum2/fof-username-request/de@formal/?q=context%3A%3D%22fof-username-request.forum.pending_requests.outdated_message%22)
+
+> This request was changed, withdrawn or already decided, so your decision wasn't saved. The list has been updated.
+
+```diff
++Dieser Antrag wurde geändert, zurückgezogen oder bereits entschieden, sodass deine Entscheidung nicht gespeichert wurde. Die Liste wurde aktualisiert.
 ```
 
 

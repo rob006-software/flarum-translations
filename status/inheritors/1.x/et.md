@@ -2,8 +2,8 @@
 
 Translations for Estonian (`et`) are inherited from Flarum 1.x, but they can be adjusted
 independently after inheritance. This page lists all strings which have the same source string on both
-sides, but do not match between them: **7** are translated differently and **1404** are
-translated only in `et`. Altogether they cover **81** components.
+sides, but do not match between them: **7** are translated differently and **1505** are
+translated only in `et`. Altogether they cover **80** components.
 
 <!-- {% raw %} -->
 
@@ -57,7 +57,6 @@ translated only in `et`. Altogether they cover **81** components.
 | `huseyinfiliz-leaderboard` | 0 | [5](#huseyinfiliz-leaderboard-missing) |
 | `huseyinfiliz-notificationhub` | 0 | [1](#huseyinfiliz-notificationhub-missing) |
 | `huseyinfiliz-pickem` | 0 | [3](#huseyinfiliz-pickem-missing) |
-| `huseyinfiliz-sticky-title` | 0 | [1](#huseyinfiliz-sticky-title-missing) |
 | `huseyinfiliz-traderfeedback` | 0 | [34](#huseyinfiliz-traderfeedback-missing) |
 | `ianm-gravatar` | 0 | [3](#ianm-gravatar-missing) |
 | `ianm-syndication` | [1](#ianm-syndication) | 0 |
@@ -79,7 +78,7 @@ translated only in `et`. Altogether they cover **81** components.
 | `quasimo-carousel-grids` | 0 | [23](#quasimo-carousel-grids-missing) |
 | `quasimo-tag-sidebar` | 0 | [5](#quasimo-tag-sidebar-missing) |
 | `ralkage-account-lockout` | 0 | [7](#ralkage-account-lockout-missing) |
-| `ralkage-ad-management` | 0 | [3](#ralkage-ad-management-missing) |
+| `ralkage-ad-management` | 0 | [105](#ralkage-ad-management-missing) |
 | `ralkage-cap-captcha` | 0 | [10](#ralkage-cap-captcha-missing) |
 | `ralkage-civility-filter` | 0 | [44](#ralkage-civility-filter-missing) |
 | `ralkage-linked-accounts` | 0 | [54](#ralkage-linked-accounts-missing) |
@@ -6021,7 +6020,7 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 > Could not save ruleset. Check the form for errors.
 
 ```diff
-+Reeglite komplekti salvestamine ebaõnnestus. Vaata vigasid vormil
++Reeglite komplekti salvestamine ebaõnnestus. Vaata vigasid vormil.
 ```
 
 #### [`huoxin-filter-rule-manager.admin.save_success`](https://weblate.rob006.net/translate/flarum2/huoxin-filter-rule-manager/et/?q=context%3A%3D%22huoxin-filter-rule-manager.admin.save_success%22)
@@ -7204,17 +7203,6 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 
 ```diff
 +Nädal
-```
-
-
-### `huseyinfiliz-sticky-title` (missing)
-
-#### [`huseyinfiliz-sticky-title.admin.settings.title`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-sticky-title/et/?q=context%3A%3D%22huseyinfiliz-sticky-title.admin.settings.title%22)
-
-> Sticky Title Settings
-
-```diff
-+Kleepuva pealkirja seaded
 ```
 
 
@@ -10021,12 +10009,516 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 
 ### `ralkage-ad-management` (missing)
 
+#### [`ralkage-ad-management.admin.ads.alt_text`](https://weblate.rob006.net/translate/flarum2/ralkage-ad-management/et/?q=context%3A%3D%22ralkage-ad-management.admin.ads.alt_text%22)
+
+> Alt Text
+
+```diff
++Alt tekst
+```
+
+#### [`ralkage-ad-management.admin.ads.approve`](https://weblate.rob006.net/translate/flarum2/ralkage-ad-management/et/?q=context%3A%3D%22ralkage-ad-management.admin.ads.approve%22)
+
+> Approve
+
+```diff
++Kiida heaks
+```
+
+#### [`ralkage-ad-management.admin.ads.approve_image`](https://weblate.rob006.net/translate/flarum2/ralkage-ad-management/et/?q=context%3A%3D%22ralkage-ad-management.admin.ads.approve_image%22)
+
+> Approve Image Change
+
+```diff
++Kiida pildi muutmine heaks
+```
+
+#### [`ralkage-ad-management.admin.ads.content`](https://weblate.rob006.net/translate/flarum2/ralkage-ad-management/et/?q=context%3A%3D%22ralkage-ad-management.admin.ads.content%22)
+
+> HTML/JS Content
+
+```diff
++HTML/JS sisu
+```
+
+#### [`ralkage-ad-management.admin.ads.create`](https://weblate.rob006.net/translate/flarum2/ralkage-ad-management/et/?q=context%3A%3D%22ralkage-ad-management.admin.ads.create%22)
+
+> Create Ad
+
+```diff
++Loo reklaam
+```
+
+#### [`ralkage-ad-management.admin.ads.edit`](https://weblate.rob006.net/translate/flarum2/ralkage-ad-management/et/?q=context%3A%3D%22ralkage-ad-management.admin.ads.edit%22)
+
+> Edit Ad
+
+```diff
++Muuda reklaami
+```
+
+#### [`ralkage-ad-management.admin.ads.end_date`](https://weblate.rob006.net/translate/flarum2/ralkage-ad-management/et/?q=context%3A%3D%22ralkage-ad-management.admin.ads.end_date%22)
+
+> End Date
+
+```diff
++Lõpu kuupäev
+```
+
+#### [`ralkage-ad-management.admin.ads.filter.active`](https://weblate.rob006.net/translate/flarum2/ralkage-ad-management/et/?q=context%3A%3D%22ralkage-ad-management.admin.ads.filter.active%22)
+
+> Active
+
+```diff
++Aktiivne
+```
+
+#### [`ralkage-ad-management.admin.ads.filter.all`](https://weblate.rob006.net/translate/flarum2/ralkage-ad-management/et/?q=context%3A%3D%22ralkage-ad-management.admin.ads.filter.all%22)
+
+> All
+
+```diff
++Kõik
+```
+
+#### [`ralkage-ad-management.admin.ads.filter.inactive`](https://weblate.rob006.net/translate/flarum2/ralkage-ad-management/et/?q=context%3A%3D%22ralkage-ad-management.admin.ads.filter.inactive%22)
+
+> Inactive
+
+```diff
++Mitteaktiivne
+```
+
+#### [`ralkage-ad-management.admin.ads.filter.pending_review`](https://weblate.rob006.net/translate/flarum2/ralkage-ad-management/et/?q=context%3A%3D%22ralkage-ad-management.admin.ads.filter.pending_review%22)
+
+> Pending Review
+
+```diff
++Ootab ülevaatamist
+```
+
+#### [`ralkage-ad-management.admin.ads.filter.rejected`](https://weblate.rob006.net/translate/flarum2/ralkage-ad-management/et/?q=context%3A%3D%22ralkage-ad-management.admin.ads.filter.rejected%22)
+
+> Rejected
+
+```diff
++Tagasi lükatud
+```
+
+#### [`ralkage-ad-management.admin.ads.group_visibility`](https://weblate.rob006.net/translate/flarum2/ralkage-ad-management/et/?q=context%3A%3D%22ralkage-ad-management.admin.ads.group_visibility%22)
+
+> Group Visibility
+
+```diff
++Grupi nähtavus
+```
+
+#### [`ralkage-ad-management.admin.ads.height`](https://weblate.rob006.net/translate/flarum2/ralkage-ad-management/et/?q=context%3A%3D%22ralkage-ad-management.admin.ads.height%22)
+
+> Height (px)
+
+```diff
++Kõrgus (pikslites)
+```
+
+#### [`ralkage-ad-management.admin.ads.image_url`](https://weblate.rob006.net/translate/flarum2/ralkage-ad-management/et/?q=context%3A%3D%22ralkage-ad-management.admin.ads.image_url%22)
+
+> Image URL
+
+```diff
++Pildi URL
+```
+
+#### [`ralkage-ad-management.admin.ads.is_active`](https://weblate.rob006.net/translate/flarum2/ralkage-ad-management/et/?q=context%3A%3D%22ralkage-ad-management.admin.ads.is_active%22)
+
+> Active
+
+```diff
++Aktiivne
+```
+
+#### [`ralkage-ad-management.admin.ads.link_url`](https://weblate.rob006.net/translate/flarum2/ralkage-ad-management/et/?q=context%3A%3D%22ralkage-ad-management.admin.ads.link_url%22)
+
+> Link URL
+
+```diff
++Lingi URL
+```
+
+#### [`ralkage-ad-management.admin.ads.max_clicks`](https://weblate.rob006.net/translate/flarum2/ralkage-ad-management/et/?q=context%3A%3D%22ralkage-ad-management.admin.ads.max_clicks%22)
+
+> Max Clicks
+
+```diff
++Maks. klikke
+```
+
+#### [`ralkage-ad-management.admin.ads.max_impressions`](https://weblate.rob006.net/translate/flarum2/ralkage-ad-management/et/?q=context%3A%3D%22ralkage-ad-management.admin.ads.max_impressions%22)
+
+> Max Impressions
+
+```diff
++Maks. vaatamisi
+```
+
+#### [`ralkage-ad-management.admin.ads.name`](https://weblate.rob006.net/translate/flarum2/ralkage-ad-management/et/?q=context%3A%3D%22ralkage-ad-management.admin.ads.name%22)
+
+> Ad Name
+
+```diff
++Reklaami nimi
+```
+
+#### [`ralkage-ad-management.admin.ads.owner`](https://weblate.rob006.net/translate/flarum2/ralkage-ad-management/et/?q=context%3A%3D%22ralkage-ad-management.admin.ads.owner%22)
+
+> Ad Owner
+
+```diff
++Reklaami omanik
+```
+
+#### [`ralkage-ad-management.admin.ads.pending_image_badge`](https://weblate.rob006.net/translate/flarum2/ralkage-ad-management/et/?q=context%3A%3D%22ralkage-ad-management.admin.ads.pending_image_badge%22)
+
+> Image Pending
+
+```diff
++Pilt on ootel
+```
+
+#### [`ralkage-ad-management.admin.ads.priority`](https://weblate.rob006.net/translate/flarum2/ralkage-ad-management/et/?q=context%3A%3D%22ralkage-ad-management.admin.ads.priority%22)
+
+> Priority
+
+```diff
++Tähtsus
+```
+
+#### [`ralkage-ad-management.admin.ads.reject`](https://weblate.rob006.net/translate/flarum2/ralkage-ad-management/et/?q=context%3A%3D%22ralkage-ad-management.admin.ads.reject%22)
+
+> Reject
+
+```diff
++Lükka tagasi
+```
+
+#### [`ralkage-ad-management.admin.ads.reject_image`](https://weblate.rob006.net/translate/flarum2/ralkage-ad-management/et/?q=context%3A%3D%22ralkage-ad-management.admin.ads.reject_image%22)
+
+> Reject Image Change
+
+```diff
++Lükka pildi muutmine tagasi
+```
+
+#### [`ralkage-ad-management.admin.ads.select_zone`](https://weblate.rob006.net/translate/flarum2/ralkage-ad-management/et/?q=context%3A%3D%22ralkage-ad-management.admin.ads.select_zone%22)
+
+> Select a zone...
+
+```diff
++Vali piirkond...
+```
+
+#### [`ralkage-ad-management.admin.ads.start_date`](https://weblate.rob006.net/translate/flarum2/ralkage-ad-management/et/?q=context%3A%3D%22ralkage-ad-management.admin.ads.start_date%22)
+
+> Start Date
+
+```diff
++Alguse kuupäev
+```
+
+#### [`ralkage-ad-management.admin.ads.stats.clicks`](https://weblate.rob006.net/translate/flarum2/ralkage-ad-management/et/?q=context%3A%3D%22ralkage-ad-management.admin.ads.stats.clicks%22)
+
+> Clicks
+
+```diff
++Klikke
+```
+
+#### [`ralkage-ad-management.admin.ads.stats.impressions`](https://weblate.rob006.net/translate/flarum2/ralkage-ad-management/et/?q=context%3A%3D%22ralkage-ad-management.admin.ads.stats.impressions%22)
+
+> Impressions
+
+```diff
++Vaatamisi
+```
+
+#### [`ralkage-ad-management.admin.ads.status`](https://weblate.rob006.net/translate/flarum2/ralkage-ad-management/et/?q=context%3A%3D%22ralkage-ad-management.admin.ads.status%22)
+
+> Status
+
+```diff
++Staatus
+```
+
+#### [`ralkage-ad-management.admin.ads.statuses.active`](https://weblate.rob006.net/translate/flarum2/ralkage-ad-management/et/?q=context%3A%3D%22ralkage-ad-management.admin.ads.statuses.active%22)
+
+> Active
+
+```diff
++Aktiivne
+```
+
+#### [`ralkage-ad-management.admin.ads.statuses.inactive`](https://weblate.rob006.net/translate/flarum2/ralkage-ad-management/et/?q=context%3A%3D%22ralkage-ad-management.admin.ads.statuses.inactive%22)
+
+> Inactive
+
+```diff
++Mitteaktiivne
+```
+
+#### [`ralkage-ad-management.admin.ads.statuses.pending_review`](https://weblate.rob006.net/translate/flarum2/ralkage-ad-management/et/?q=context%3A%3D%22ralkage-ad-management.admin.ads.statuses.pending_review%22)
+
+> Pending Review
+
+```diff
++Ootab ülevaatamist
+```
+
+#### [`ralkage-ad-management.admin.ads.statuses.rejected`](https://weblate.rob006.net/translate/flarum2/ralkage-ad-management/et/?q=context%3A%3D%22ralkage-ad-management.admin.ads.statuses.rejected%22)
+
+> Rejected
+
+```diff
++Tagasi lükatud
+```
+
+#### [`ralkage-ad-management.admin.ads.title`](https://weblate.rob006.net/translate/flarum2/ralkage-ad-management/et/?q=context%3A%3D%22ralkage-ad-management.admin.ads.title%22)
+
+> Advertisements
+
+```diff
++Reklaamid
+```
+
+#### [`ralkage-ad-management.admin.ads.type`](https://weblate.rob006.net/translate/flarum2/ralkage-ad-management/et/?q=context%3A%3D%22ralkage-ad-management.admin.ads.type%22)
+
+> Ad Type
+
+```diff
++Reklaami liik
+```
+
+#### [`ralkage-ad-management.admin.ads.types.adsense`](https://weblate.rob006.net/translate/flarum2/ralkage-ad-management/et/?q=context%3A%3D%22ralkage-ad-management.admin.ads.types.adsense%22)
+
+> Google AdSense
+
+```diff
++Google AdSense
+```
+
+#### [`ralkage-ad-management.admin.ads.types.html`](https://weblate.rob006.net/translate/flarum2/ralkage-ad-management/et/?q=context%3A%3D%22ralkage-ad-management.admin.ads.types.html%22)
+
+> HTML
+
+```diff
++HTML
+```
+
+#### [`ralkage-ad-management.admin.ads.types.image`](https://weblate.rob006.net/translate/flarum2/ralkage-ad-management/et/?q=context%3A%3D%22ralkage-ad-management.admin.ads.types.image%22)
+
+> Image
+
+```diff
++Pilt
+```
+
+#### [`ralkage-ad-management.admin.ads.width`](https://weblate.rob006.net/translate/flarum2/ralkage-ad-management/et/?q=context%3A%3D%22ralkage-ad-management.admin.ads.width%22)
+
+> Width (px)
+
+```diff
++Laius (pikslites)
+```
+
+#### [`ralkage-ad-management.admin.ads.zone`](https://weblate.rob006.net/translate/flarum2/ralkage-ad-management/et/?q=context%3A%3D%22ralkage-ad-management.admin.ads.zone%22)
+
+> Zone
+
+```diff
++Piirkond
+```
+
+#### [`ralkage-ad-management.admin.analytics.clicks_by_day`](https://weblate.rob006.net/translate/flarum2/ralkage-ad-management/et/?q=context%3A%3D%22ralkage-ad-management.admin.analytics.clicks_by_day%22)
+
+> Clicks by Day
+
+```diff
++Klikke päevas
+```
+
+#### [`ralkage-ad-management.admin.analytics.clicks_header`](https://weblate.rob006.net/translate/flarum2/ralkage-ad-management/et/?q=context%3A%3D%22ralkage-ad-management.admin.analytics.clicks_header%22)
+
+> Clicks
+
+```diff
++Klikke
+```
+
+#### [`ralkage-ad-management.admin.analytics.date`](https://weblate.rob006.net/translate/flarum2/ralkage-ad-management/et/?q=context%3A%3D%22ralkage-ad-management.admin.analytics.date%22)
+
+> Date
+
+```diff
++Kuupäev
+```
+
+#### [`ralkage-ad-management.admin.analytics.period`](https://weblate.rob006.net/translate/flarum2/ralkage-ad-management/et/?q=context%3A%3D%22ralkage-ad-management.admin.analytics.period%22)
+
+> Period
+
+```diff
++Periood
+```
+
+#### [`ralkage-ad-management.admin.analytics.period_clicks`](https://weblate.rob006.net/translate/flarum2/ralkage-ad-management/et/?q=context%3A%3D%22ralkage-ad-management.admin.analytics.period_clicks%22)
+
+> Clicks (Period)
+
+```diff
++Klikke (perioodil)
+```
+
+#### [`ralkage-ad-management.admin.analytics.periods.30d`](https://weblate.rob006.net/translate/flarum2/ralkage-ad-management/et/?q=context%3A%3D%22ralkage-ad-management.admin.analytics.periods.30d%22)
+
+> Last 30 Days
+
+```diff
++Viimased 30 päeva
+```
+
+#### [`ralkage-ad-management.admin.analytics.periods.7d`](https://weblate.rob006.net/translate/flarum2/ralkage-ad-management/et/?q=context%3A%3D%22ralkage-ad-management.admin.analytics.periods.7d%22)
+
+> Last 7 Days
+
+```diff
++Viimased 7 päeva
+```
+
+#### [`ralkage-ad-management.admin.analytics.periods.90d`](https://weblate.rob006.net/translate/flarum2/ralkage-ad-management/et/?q=context%3A%3D%22ralkage-ad-management.admin.analytics.periods.90d%22)
+
+> Last 90 Days
+
+```diff
++Viiamsed 90 päeva
+```
+
+#### [`ralkage-ad-management.admin.analytics.select_ad`](https://weblate.rob006.net/translate/flarum2/ralkage-ad-management/et/?q=context%3A%3D%22ralkage-ad-management.admin.analytics.select_ad%22)
+
+> Select an advertisement...
+
+```diff
++Vali reklaam...
+```
+
+#### [`ralkage-ad-management.admin.cancel`](https://weblate.rob006.net/translate/flarum2/ralkage-ad-management/et/?q=context%3A%3D%22ralkage-ad-management.admin.cancel%22)
+
+> Cancel
+
+```diff
++Loobu
+```
+
 #### [`ralkage-ad-management.admin.nav.title`](https://weblate.rob006.net/translate/flarum2/ralkage-ad-management/et/?q=context%3A%3D%22ralkage-ad-management.admin.nav.title%22)
 
 > Ad Management
 
 ```diff
 +Reklaamide haldamine
+```
+
+#### [`ralkage-ad-management.admin.permissions.submit_ad`](https://weblate.rob006.net/translate/flarum2/ralkage-ad-management/et/?q=context%3A%3D%22ralkage-ad-management.admin.permissions.submit_ad%22)
+
+> Submit Advertisements
+
+```diff
++Lisa reklaame
+```
+
+#### [`ralkage-ad-management.admin.save`](https://weblate.rob006.net/translate/flarum2/ralkage-ad-management/et/?q=context%3A%3D%22ralkage-ad-management.admin.save%22)
+
+> Save
+
+```diff
++Salvesta
+```
+
+#### [`ralkage-ad-management.admin.settings.compression_method`](https://weblate.rob006.net/translate/flarum2/ralkage-ad-management/et/?q=context%3A%3D%22ralkage-ad-management.admin.settings.compression_method%22)
+
+> Compression Method
+
+```diff
++Pakkimismeetod
+```
+
+#### [`ralkage-ad-management.admin.settings.expiration_body_template`](https://weblate.rob006.net/translate/flarum2/ralkage-ad-management/et/?q=context%3A%3D%22ralkage-ad-management.admin.settings.expiration_body_template%22)
+
+> Body Template
+
+```diff
++Sisu mall
+```
+
+#### [`ralkage-ad-management.admin.settings.expiration_reminder_days`](https://weblate.rob006.net/translate/flarum2/ralkage-ad-management/et/?q=context%3A%3D%22ralkage-ad-management.admin.settings.expiration_reminder_days%22)
+
+> Expiration Reminder (Days)
+
+```diff
++Aegumise meeldetuletus (päevades)
+```
+
+#### [`ralkage-ad-management.admin.settings.expiration_subject_template`](https://weblate.rob006.net/translate/flarum2/ralkage-ad-management/et/?q=context%3A%3D%22ralkage-ad-management.admin.settings.expiration_subject_template%22)
+
+> Subject Template
+
+```diff
++Teema mall
+```
+
+#### [`ralkage-ad-management.admin.settings.expiration_templates_title`](https://weblate.rob006.net/translate/flarum2/ralkage-ad-management/et/?q=context%3A%3D%22ralkage-ad-management.admin.settings.expiration_templates_title%22)
+
+> Expiration Email Templates
+
+```diff
++Aegumise e-posti mallid
+```
+
+#### [`ralkage-ad-management.admin.settings.image_settings_title`](https://weblate.rob006.net/translate/flarum2/ralkage-ad-management/et/?q=context%3A%3D%22ralkage-ad-management.admin.settings.image_settings_title%22)
+
+> Image Settings
+
+```diff
++Pildi seaded
+```
+
+#### [`ralkage-ad-management.admin.settings.notifications_title`](https://weblate.rob006.net/translate/flarum2/ralkage-ad-management/et/?q=context%3A%3D%22ralkage-ad-management.admin.settings.notifications_title%22)
+
+> Email Notifications
+
+```diff
++E-posti teavitused
+```
+
+#### [`ralkage-ad-management.admin.settings.performance_body_template`](https://weblate.rob006.net/translate/flarum2/ralkage-ad-management/et/?q=context%3A%3D%22ralkage-ad-management.admin.settings.performance_body_template%22)
+
+> Body Template
+
+```diff
++Sisu mall
+```
+
+#### [`ralkage-ad-management.admin.settings.track_clicks`](https://weblate.rob006.net/translate/flarum2/ralkage-ad-management/et/?q=context%3A%3D%22ralkage-ad-management.admin.settings.track_clicks%22)
+
+> Track Clicks
+
+```diff
++Jälgi klikke
+```
+
+#### [`ralkage-ad-management.admin.settings.track_impressions`](https://weblate.rob006.net/translate/flarum2/ralkage-ad-management/et/?q=context%3A%3D%22ralkage-ad-management.admin.settings.track_impressions%22)
+
+> Track Impressions
+
+```diff
++Jälgi vaatamisi
 ```
 
 #### [`ralkage-ad-management.admin.tabs.ads`](https://weblate.rob006.net/translate/flarum2/ralkage-ad-management/et/?q=context%3A%3D%22ralkage-ad-management.admin.tabs.ads%22)
@@ -10043,6 +10535,318 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 
 ```diff
 +Seaded
+```
+
+#### [`ralkage-ad-management.admin.zones.ads_count`](https://weblate.rob006.net/translate/flarum2/ralkage-ad-management/et/?q=context%3A%3D%22ralkage-ad-management.admin.zones.ads_count%22)
+
+> Ads
+
+```diff
++Reklaamid
+```
+
+#### [`ralkage-ad-management.admin.zones.create`](https://weblate.rob006.net/translate/flarum2/ralkage-ad-management/et/?q=context%3A%3D%22ralkage-ad-management.admin.zones.create%22)
+
+> Create Zone
+
+```diff
++Loo piirkond
+```
+
+#### [`ralkage-ad-management.admin.zones.default_badge`](https://weblate.rob006.net/translate/flarum2/ralkage-ad-management/et/?q=context%3A%3D%22ralkage-ad-management.admin.zones.default_badge%22)
+
+> Default
+
+```diff
++Vaikimisi
+```
+
+#### [`ralkage-ad-management.admin.zones.description`](https://weblate.rob006.net/translate/flarum2/ralkage-ad-management/et/?q=context%3A%3D%22ralkage-ad-management.admin.zones.description%22)
+
+> Description
+
+```diff
++Kirjeldus
+```
+
+#### [`ralkage-ad-management.admin.zones.dimensions`](https://weblate.rob006.net/translate/flarum2/ralkage-ad-management/et/?q=context%3A%3D%22ralkage-ad-management.admin.zones.dimensions%22)
+
+> Dimensions
+
+```diff
++Mõõdud
+```
+
+#### [`ralkage-ad-management.admin.zones.display_mode`](https://weblate.rob006.net/translate/flarum2/ralkage-ad-management/et/?q=context%3A%3D%22ralkage-ad-management.admin.zones.display_mode%22)
+
+> Display Mode
+
+```diff
++Näitamise režiim
+```
+
+#### [`ralkage-ad-management.admin.zones.display_modes.rotate`](https://weblate.rob006.net/translate/flarum2/ralkage-ad-management/et/?q=context%3A%3D%22ralkage-ad-management.admin.zones.display_modes.rotate%22)
+
+> Rotate
+
+```diff
++Pööra
+```
+
+#### [`ralkage-ad-management.admin.zones.edit`](https://weblate.rob006.net/translate/flarum2/ralkage-ad-management/et/?q=context%3A%3D%22ralkage-ad-management.admin.zones.edit%22)
+
+> Edit Zone
+
+```diff
++Muuda piirkonda
+```
+
+#### [`ralkage-ad-management.admin.zones.is_active`](https://weblate.rob006.net/translate/flarum2/ralkage-ad-management/et/?q=context%3A%3D%22ralkage-ad-management.admin.zones.is_active%22)
+
+> Active
+
+```diff
++Aktiivne
+```
+
+#### [`ralkage-ad-management.admin.zones.label`](https://weblate.rob006.net/translate/flarum2/ralkage-ad-management/et/?q=context%3A%3D%22ralkage-ad-management.admin.zones.label%22)
+
+> Display Label
+
+```diff
++Näidatav silt
+```
+
+#### [`ralkage-ad-management.admin.zones.max_height`](https://weblate.rob006.net/translate/flarum2/ralkage-ad-management/et/?q=context%3A%3D%22ralkage-ad-management.admin.zones.max_height%22)
+
+> Max Height (px)
+
+```diff
++Maks. kõrgus (pikslit)
+```
+
+#### [`ralkage-ad-management.admin.zones.max_width`](https://weblate.rob006.net/translate/flarum2/ralkage-ad-management/et/?q=context%3A%3D%22ralkage-ad-management.admin.zones.max_width%22)
+
+> Max Width (px)
+
+```diff
++Maks. laius (pikslites)
+```
+
+#### [`ralkage-ad-management.admin.zones.name`](https://weblate.rob006.net/translate/flarum2/ralkage-ad-management/et/?q=context%3A%3D%22ralkage-ad-management.admin.zones.name%22)
+
+> Zone Name
+
+```diff
++Piirkonna nimi
+```
+
+#### [`ralkage-ad-management.admin.zones.position`](https://weblate.rob006.net/translate/flarum2/ralkage-ad-management/et/?q=context%3A%3D%22ralkage-ad-management.admin.zones.position%22)
+
+> Position
+
+```diff
++Asukoht
+```
+
+#### [`ralkage-ad-management.admin.zones.positions.above_footer`](https://weblate.rob006.net/translate/flarum2/ralkage-ad-management/et/?q=context%3A%3D%22ralkage-ad-management.admin.zones.positions.above_footer%22)
+
+> Above Footer
+
+```diff
++Jaluse kohal
+```
+
+#### [`ralkage-ad-management.admin.zones.positions.below_header`](https://weblate.rob006.net/translate/flarum2/ralkage-ad-management/et/?q=context%3A%3D%22ralkage-ad-management.admin.zones.positions.below_header%22)
+
+> Below Header
+
+```diff
++Päise all
+```
+
+#### [`ralkage-ad-management.admin.zones.positions.between_posts`](https://weblate.rob006.net/translate/flarum2/ralkage-ad-management/et/?q=context%3A%3D%22ralkage-ad-management.admin.zones.positions.between_posts%22)
+
+> Between Posts
+
+```diff
++Postituste vahel
+```
+
+#### [`ralkage-ad-management.admin.zones.positions.custom`](https://weblate.rob006.net/translate/flarum2/ralkage-ad-management/et/?q=context%3A%3D%22ralkage-ad-management.admin.zones.positions.custom%22)
+
+> Custom
+
+```diff
++Kohandatud
+```
+
+#### [`ralkage-ad-management.admin.zones.positions.footer`](https://weblate.rob006.net/translate/flarum2/ralkage-ad-management/et/?q=context%3A%3D%22ralkage-ad-management.admin.zones.positions.footer%22)
+
+> Footer
+
+```diff
++Jalus
+```
+
+#### [`ralkage-ad-management.admin.zones.positions.header`](https://weblate.rob006.net/translate/flarum2/ralkage-ad-management/et/?q=context%3A%3D%22ralkage-ad-management.admin.zones.positions.header%22)
+
+> Header
+
+```diff
++Päis
+```
+
+#### [`ralkage-ad-management.admin.zones.positions.sidebar`](https://weblate.rob006.net/translate/flarum2/ralkage-ad-management/et/?q=context%3A%3D%22ralkage-ad-management.admin.zones.positions.sidebar%22)
+
+> Sidebar
+
+```diff
++Külgriba
+```
+
+#### [`ralkage-ad-management.admin.zones.sort_order`](https://weblate.rob006.net/translate/flarum2/ralkage-ad-management/et/?q=context%3A%3D%22ralkage-ad-management.admin.zones.sort_order%22)
+
+> Sort Order
+
+```diff
++Sorteerimise järjekord
+```
+
+#### [`ralkage-ad-management.forum.ad.sponsored`](https://weblate.rob006.net/translate/flarum2/ralkage-ad-management/et/?q=context%3A%3D%22ralkage-ad-management.forum.ad.sponsored%22)
+
+> Sponsored
+
+```diff
++Sponsoreeritud
+```
+
+#### [`ralkage-ad-management.forum.ads.alt_text`](https://weblate.rob006.net/translate/flarum2/ralkage-ad-management/et/?q=context%3A%3D%22ralkage-ad-management.forum.ads.alt_text%22)
+
+> Alt Text
+
+```diff
++Alt tekst
+```
+
+#### [`ralkage-ad-management.forum.ads.image_url`](https://weblate.rob006.net/translate/flarum2/ralkage-ad-management/et/?q=context%3A%3D%22ralkage-ad-management.forum.ads.image_url%22)
+
+> Image URL
+
+```diff
++Pildi URL
+```
+
+#### [`ralkage-ad-management.forum.ads.link_url`](https://weblate.rob006.net/translate/flarum2/ralkage-ad-management/et/?q=context%3A%3D%22ralkage-ad-management.forum.ads.link_url%22)
+
+> Link URL
+
+```diff
++Lingi URL
+```
+
+#### [`ralkage-ad-management.forum.ads.name`](https://weblate.rob006.net/translate/flarum2/ralkage-ad-management/et/?q=context%3A%3D%22ralkage-ad-management.forum.ads.name%22)
+
+> Ad Name
+
+```diff
++Reklaami nimi
+```
+
+#### [`ralkage-ad-management.forum.ads.select_zone`](https://weblate.rob006.net/translate/flarum2/ralkage-ad-management/et/?q=context%3A%3D%22ralkage-ad-management.forum.ads.select_zone%22)
+
+> Select a zone...
+
+```diff
++Vali piirkond...
+```
+
+#### [`ralkage-ad-management.forum.ads.zone`](https://weblate.rob006.net/translate/flarum2/ralkage-ad-management/et/?q=context%3A%3D%22ralkage-ad-management.forum.ads.zone%22)
+
+> Zone
+
+```diff
++Piirkond
+```
+
+#### [`ralkage-ad-management.forum.nav.my_ads`](https://weblate.rob006.net/translate/flarum2/ralkage-ad-management/et/?q=context%3A%3D%22ralkage-ad-management.forum.nav.my_ads%22)
+
+> My Ads
+
+```diff
++Minu reklaamid
+```
+
+#### [`ralkage-ad-management.forum.page.cancel`](https://weblate.rob006.net/translate/flarum2/ralkage-ad-management/et/?q=context%3A%3D%22ralkage-ad-management.forum.page.cancel%22)
+
+> Cancel
+
+```diff
++Loobu
+```
+
+#### [`ralkage-ad-management.forum.page.edit_image`](https://weblate.rob006.net/translate/flarum2/ralkage-ad-management/et/?q=context%3A%3D%22ralkage-ad-management.forum.page.edit_image%22)
+
+> Change Image
+
+```diff
++Muuda pilti
+```
+
+#### [`ralkage-ad-management.forum.page.stats`](https://weblate.rob006.net/translate/flarum2/ralkage-ad-management/et/?q=context%3A%3D%22ralkage-ad-management.forum.page.stats%22)
+
+> Stats
+
+```diff
++Statistika
+```
+
+#### [`ralkage-ad-management.forum.page.status.active`](https://weblate.rob006.net/translate/flarum2/ralkage-ad-management/et/?q=context%3A%3D%22ralkage-ad-management.forum.page.status.active%22)
+
+> Active
+
+```diff
++Aktiivne
+```
+
+#### [`ralkage-ad-management.forum.page.status.expired`](https://weblate.rob006.net/translate/flarum2/ralkage-ad-management/et/?q=context%3A%3D%22ralkage-ad-management.forum.page.status.expired%22)
+
+> Expired
+
+```diff
++Aegunud
+```
+
+#### [`ralkage-ad-management.forum.page.status.inactive`](https://weblate.rob006.net/translate/flarum2/ralkage-ad-management/et/?q=context%3A%3D%22ralkage-ad-management.forum.page.status.inactive%22)
+
+> Inactive
+
+```diff
++Mitteaktiivne
+```
+
+#### [`ralkage-ad-management.forum.page.status.pending`](https://weblate.rob006.net/translate/flarum2/ralkage-ad-management/et/?q=context%3A%3D%22ralkage-ad-management.forum.page.status.pending%22)
+
+> Pending Review
+
+```diff
++Ootab ülevaatamist
+```
+
+#### [`ralkage-ad-management.forum.page.status.rejected`](https://weblate.rob006.net/translate/flarum2/ralkage-ad-management/et/?q=context%3A%3D%22ralkage-ad-management.forum.page.status.rejected%22)
+
+> Rejected
+
+```diff
++Tagasi lükatud
+```
+
+#### [`ralkage-ad-management.forum.page.status.scheduled`](https://weblate.rob006.net/translate/flarum2/ralkage-ad-management/et/?q=context%3A%3D%22ralkage-ad-management.forum.page.status.scheduled%22)
+
+> Scheduled
+
+```diff
++Ajastatud
 ```
 
 

@@ -2,7 +2,7 @@
 
 Translations for Portuguese (`pt`) are inherited from Flarum 1.x, but they can be adjusted
 independently after inheritance. This page lists all strings which have the same source string on both
-sides, but do not match between them: **67** are translated differently and **1308** are
+sides, but do not match between them: **67** are translated differently and **1307** are
 translated only in `pt`. Altogether they cover **49** components.
 
 <!-- {% raw %} -->
@@ -40,7 +40,7 @@ translated only in `pt`. Altogether they cover **49** components.
 | `fof-moderator-notes` | 0 | [1](#fof-moderator-notes-missing) |
 | `fof-moderator-warnings` | 0 | [4](#fof-moderator-warnings-missing) |
 | `fof-move-posts` | 0 | [29](#fof-move-posts-missing) |
-| `fof-oauth` | 0 | [14](#fof-oauth-missing) |
+| `fof-oauth` | 0 | [13](#fof-oauth-missing) |
 | `fof-pages` | 0 | [29](#fof-pages-missing) |
 | `fof-polls` | 0 | [32](#fof-polls-missing) |
 | `fof-profile-image-crop` | 0 | [3](#fof-profile-image-crop-missing) |
@@ -5075,14 +5075,6 @@ These strings are translated only in `pt`, so there is nothing to inherit from F
 
 ```diff
 +Avançado
-```
-
-#### [`fof-oauth.admin.settings.advanced.log-oauth-errors-help`](https://weblate.rob006.net/translate/flarum2/fof-oauth/pt/?q=context%3A%3D%22fof-oauth.admin.settings.advanced.log-oauth-errors-help%22)
-
-> If enabled, OAuth errors will be logged to the Flarum log. This may help with debugging OAuth issues, but may also contain sensitive information.
-
-```diff
-+Se ativado, os erros de OAuth serão escritos no registo do Flarum. Isto pode ajudar a depurar problemas de OAuth, mas também pode conter informações sensíveis.
 ```
 
 #### [`fof-oauth.admin.settings.advanced.log-oauth-errors-label`](https://weblate.rob006.net/translate/flarum2/fof-oauth/pt/?q=context%3A%3D%22fof-oauth.admin.settings.advanced.log-oauth-errors-label%22)
