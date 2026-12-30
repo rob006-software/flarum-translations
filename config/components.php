@@ -1134,7 +1134,7 @@ return [
 		'tag' => 'https://raw.githubusercontent.com/huseyinfiliz/awards/2.1.0/resources/locale/en.yml',
 	],
 	'huseyinfiliz-bump' => [
-		'tag' => 'https://raw.githubusercontent.com/huseyinfiliz/bump/2.1.0/locale/en.yml',
+		'tag' => 'https://raw.githubusercontent.com/huseyinfiliz/bump/2.1.1/locale/en.yml',
 	],
 	'huseyinfiliz-custom-profile-page' => [
 		'tag' => 'https://raw.githubusercontent.com/huseyinfiliz/custom-profile-page/2.1.0/locale/en.yml',
