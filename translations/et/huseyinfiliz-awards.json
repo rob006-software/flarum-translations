@@ -4,134 +4,134 @@
             "title": "Auhindade haldamine",
             "nav": {
                 "title": "Auhinnad",
-                "description": ""
+                "description": "Halda kogukonna auhindasid ja hääletamist"
             },
             "tabs": {
                 "awards": "Auhinnad",
-                "categories": "",
+                "categories": "Kategooriad",
                 "nominees": "",
                 "suggestions": "Soovitused",
                 "settings": "Seaded"
             },
             "awards": {
                 "title": "Halda auhindasid",
-                "create": "",
-                "create_title": "",
-                "edit_title": "",
-                "name": "",
-                "year": "",
+                "create": "Loo auhind",
+                "create_title": "Loo uus auhind",
+                "edit_title": "Muuda auhinda",
+                "name": "Auhinna nimi",
+                "year": "Aasta",
                 "starts_at": "",
                 "ends_at": "",
-                "status": "",
-                "status_draft": "",
-                "status_active": "",
-                "status_ended": "",
-                "status_published": "",
+                "status": "Staatus",
+                "status_draft": "Mustand",
+                "status_active": "Aktiivne",
+                "status_ended": "Lõpetatud",
+                "status_published": "Avaldatud",
                 "show_live_votes": "",
                 "show_live_votes_help": "",
                 "image_url": "",
                 "image_url_help": "",
-                "categories": "",
-                "publish": "",
-                "delete_confirm": "",
+                "categories": "Kategooriad",
+                "publish": "Avalda tulemused",
+                "delete_confirm": "Oled sa kindel, et soovid selle auhinna kustutada?",
                 "publish_confirm": "",
-                "empty": ""
+                "empty": "Ühtegi auhinda pole veel loodud"
             },
             "categories": {
-                "title": "",
-                "create": "",
-                "create_title": "",
-                "edit_title": "",
-                "select_award": "",
-                "name": "",
+                "title": "Halda kategooriaid",
+                "create": "Loo kategooria",
+                "create_title": "Loo uus kategooria",
+                "edit_title": "Muuda kategooriat",
+                "select_award": "Vali auhind",
+                "name": "Kategooria nimi",
                 "nominees": "",
                 "allow_other": "",
                 "allow_other_help": "",
                 "delete_confirm": "",
-                "empty": ""
+                "empty": "Kategooriaid ei leitud."
             },
             "nominees": {
                 "title": "",
                 "create": "",
                 "create_title": "",
                 "edit_title": "",
-                "select_category": "",
+                "select_category": "Vali kategooria",
                 "name": "",
                 "description_help": "",
-                "image": "",
-                "image_url": "",
+                "image": "Pilt",
+                "image_url": "Pildi URL",
                 "image_url_help": "",
                 "website_url": "",
                 "website_url_help": "",
                 "adjust_votes": "",
                 "vote_adjustment_title": "",
                 "real_votes": "",
-                "adjustment": "",
+                "adjustment": "Kohandamine",
                 "adjustment_help": "",
                 "displayed_votes": "",
-                "reset": "",
+                "reset": "Nulli",
                 "reset_adjustment": "",
                 "delete_confirm": "",
                 "empty": "",
-                "load_more": ""
+                "load_more": "Laadi rohkem"
             },
             "suggestions": {
                 "title": "",
-                "all_awards": "",
-                "all_categories": "",
-                "empty": "",
-                "name": "",
-                "category": "",
-                "user": "",
-                "date": "",
-                "approve": "",
-                "reject": "",
-                "merge": "",
+                "all_awards": "Kõik auhinnad",
+                "all_categories": "Kõik ategooriad",
+                "empty": "Ootel olevaid soovitusi pole",
+                "name": "Soovitatud nimi",
+                "category": "Kategooria",
+                "user": "Soovitaja",
+                "date": "Kuupäev",
+                "approve": "Kiida heaks",
+                "reject": "Lükka tagasi",
+                "merge": "Liida",
                 "approve_confirm": "",
-                "reject_confirm": "",
-                "merge_title": "",
+                "reject_confirm": "Kas lükata see soovitus tagasi?",
+                "merge_title": "Liida soovitused",
                 "merge_info": "",
                 "select_nominee_label": "",
                 "select_nominee_placeholder": "",
                 "no_nominees": ""
             },
             "settings": {
-                "title": "",
-                "nav_title": "",
+                "title": "Seaded",
+                "nav_title": "Menüükirje nimi",
                 "nav_title_help": "",
-                "nav_icon": "",
+                "nav_icon": "Menüü ikoon",
                 "nav_icon_help": "",
                 "votes_per_category": "",
                 "votes_per_category_help": ""
             },
             "permissions": {
-                "view": "",
+                "view": "Vaata auhindasid",
                 "vote": "",
                 "view_results": "",
-                "manage": ""
+                "manage": "Halda auhindasid"
             }
         },
         "forum": {
             "nav": {
-                "title": "",
-                "categories": "",
-                "all_categories": ""
+                "title": "Auhinnad",
+                "categories": "Kategooriad",
+                "all_categories": "Kõik kategooriad"
             },
             "tabs": {
-                "categories": "",
+                "categories": "Kategooriad",
                 "my_votes": "",
-                "results": ""
+                "results": "Tulemused"
             },
             "page": {
                 "voting_ends": "",
                 "voting_ended": "",
                 "voting_starts": "",
                 "results_published": "",
-                "select_award": "",
+                "select_award": "Vali auhind",
                 "previous_awards": ""
             },
             "voting": {
-                "select": "",
+                "select": "Vali",
                 "voted": "",
                 "change_vote": "",
                 "voting_closed": "",
@@ -149,43 +149,43 @@
                 "last_vote": "",
                 "votes_used": "",
                 "votes_unlimited": "",
-                "change": "",
-                "remove": "",
-                "add_vote": "",
-                "vote_now": "",
-                "no_votes": "",
-                "categories_remaining": ""
+                "change": "Muuda",
+                "remove": "Eemalda",
+                "add_vote": "Lisa hääl",
+                "vote_now": "Hääleta kohe",
+                "no_votes": "Sa pole veel hääletanud",
+                "categories_remaining": "Ilma häälteta kategooriad"
             },
             "progress": {
                 "voted": "",
-                "complete": "",
-                "prev": "",
-                "next": ""
+                "complete": "Valmis!",
+                "prev": "Eelm",
+                "next": "Järgm"
             },
             "hero": {
                 "countdown": "",
-                "voting_ended": "",
+                "voting_ended": "Hääletamine on lõppenud",
                 "results_published": "",
-                "draft_preview": "",
-                "results_preview": ""
+                "draft_preview": "Mustandi eelvaade",
+                "results_preview": "Tulemuste eelvaade"
             },
             "preview": {
                 "admin_only": ""
             },
             "results": {
-                "winner": "",
+                "winner": "Võitja",
                 "runner_up": "",
                 "votes": "",
-                "percentage": "",
-                "view_all": "",
-                "full_results": "",
+                "percentage": "{percent}%",
+                "view_all": "Vaata kõiki tulemusi",
+                "full_results": "Täielikud tulemused",
                 "no_votes": ""
             },
             "prediction": {
                 "title": "",
                 "score": "",
-                "correct": "",
-                "wrong": ""
+                "correct": "Tõene:",
+                "wrong": "Vale:"
             },
             "category": {
                 "nominees_count": "",
@@ -199,23 +199,23 @@
                 "suggest": "",
                 "click_to_suggest": "",
                 "placeholder": "",
-                "submit": "",
+                "submit": "Saada soovitus",
                 "success": "",
                 "already_submitted": "",
                 "pending_count": "",
                 "remaining": "",
                 "no_remaining": "",
-                "my_suggestions": "",
+                "my_suggestions": "Minu soovitused",
                 "no_suggestions": "",
-                "cancel": "",
-                "status_pending": "",
-                "status_approved": "",
-                "status_rejected": "",
-                "status_merged": "",
-                "cancel_confirm": ""
+                "cancel": "Loobu",
+                "status_pending": "Ootel",
+                "status_approved": "Heaks kiidetud",
+                "status_rejected": "Tagasi lükatud",
+                "status_merged": "Liidetud",
+                "cancel_confirm": "Kas tühistada see soovitus?"
             },
             "empty": {
-                "no_awards": "",
+                "no_awards": "Aktiivseid auhindasid pole",
                 "no_awards_description": "",
                 "no_categories": "",
                 "no_nominees": ""
@@ -239,14 +239,14 @@
             "actions": "",
             "votes": "",
             "slug": "",
-            "description": "",
+            "description": "Kirjeldus",
             "sort_order": "",
-            "move_up": "",
-            "move_down": "",
-            "upload_image": "",
-            "upload_success": "",
-            "upload_error": "",
-            "save": ""
+            "move_up": "Liiguta üles",
+            "move_down": "Liiguta alla",
+            "upload_image": "Laadi pilt üles",
+            "upload_success": "Pilt on üles laaditud",
+            "upload_error": "Pildi üleslaadimine ebaõnnestus",
+            "save": "Salvesta muudatused"
         }
     }
 }
