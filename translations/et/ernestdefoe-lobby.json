@@ -7,17 +7,17 @@
                 "accent_amber": "",
                 "accent_blue": "Sinine",
                 "accent_green": "Roheline",
-                "accent_pink": "",
+                "accent_pink": "Roosa",
                 "accent_primary": "Foorumi värv",
                 "show_online_label": "",
                 "show_online_help": "",
                 "online_limit_label": "",
                 "online_limit_help": "",
-                "staff_groups_label": "",
+                "staff_groups_label": "Personali grupid",
                 "staff_groups_help": ""
             },
             "permissions": {
-                "view_online": ""
+                "view_online": "Näeb, kes on veebis"
             }
         },
         "forum": {
@@ -25,13 +25,13 @@
                 "label": "Kanalid",
                 "channels": "Kanalid",
                 "tags": "Sildid",
-                "members": "",
+                "members": "{count, plural, one {{formatted} liige} other {{formatted} liiget}}",
                 "activity": "Tegevus",
                 "messages": "Sõnumid",
-                "unread_messages": "",
+                "unread_messages": "{count, plural, one {# lugemata vestlus} other {# lugemata vestlust}}",
                 "more_tags": "Kõik sildid",
                 "explore": "Sirvi",
-                "mentions": "",
+                "mentions": "{count, plural, one {# lugemata mainimine} other {# lugemata mainimist}}",
                 "unread": "Uus tegevus"
             },
             "presence": {
@@ -51,7 +51,7 @@
                 "following": "Jälgimisel"
             },
             "compose": {
-                "in_channel": "",
+                "in_channel": "Alusta vestlus kanalis #{channel}",
                 "anywhere": "Alusta vestlust"
             },
             "online": {
@@ -59,12 +59,12 @@
                 "empty": "Siin pole praegu mitte kedagi teist.",
                 "staff": "Personal — {count}",
                 "members": "Veebis — {count}",
-                "more": ""
+                "more": "{count, plural, one {ja veel {formatted}} other {ja veel {formatted}}}"
             },
             "topic": {
-                "replies": "",
-                "participants_label": "",
-                "participants": "",
+                "replies": "{count, plural, one {{formatted} vastus} other {{formatted} vastust}}",
+                "participants_label": "{count, plural, one {# osaleja} other {# osalejat}}",
+                "participants": "Osalejaid — {count}",
                 "solved": "Lahendatud",
                 "jump_unread": "",
                 "thread_info": "",
@@ -72,24 +72,24 @@
                 "started_by": "Alustas",
                 "created": "Loodud",
                 "replies_label": "Vastuseid",
-                "jump_to": "",
+                "jump_to": "Mine",
                 "first": "Esimene",
                 "unread": "Lugemata",
-                "latest": "",
-                "online": "",
-                "locked": "",
-                "message_in": "",
-                "message": "",
-                "today": "",
-                "yesterday": "",
-                "new_messages": "",
-                "replying_to": ""
+                "latest": "Viimased",
+                "online": "Veebis",
+                "locked": "Vestlus on lukustatud.",
+                "message_in": "Sõnum #{channel} › {title}",
+                "message": "Sõnum {title}",
+                "today": "Täna",
+                "yesterday": "Eile",
+                "new_messages": "Uued sõnumid",
+                "replying_to": "Vastamine kasutajale {name}"
             },
             "row": {
-                "pinned": "",
-                "replies": "",
-                "last": "",
-                "new_since": ""
+                "pinned": "Kinnitatud",
+                "replies": "{count, plural, one {# vastus} other {# vastust}}",
+                "last": "Viimane {ago}",
+                "new_since": "Uus pärast viimast külastust"
             }
         }
     }
