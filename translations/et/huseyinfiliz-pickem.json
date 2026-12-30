@@ -6,85 +6,85 @@
                 "team": "Meeskond",
                 "week": "Nädal",
                 "match": "",
-                "pick": "",
-                "home": "",
+                "pick": "Vali",
+                "home": "Avaleht",
                 "away": "Eemal",
                 "draw": "",
                 "date": "",
-                "points": "",
-                "status": "",
-                "vs": "",
-                "result": "",
-                "score": ""
+                "points": "Punkte",
+                "status": "Staatus",
+                "vs": "vs",
+                "result": "Tulemus",
+                "score": "Skoor"
             },
             "nav": {
                 "pickem": "",
                 "matches": "",
-                "my_picks": "",
-                "leaderboard": "",
-                "settings": "",
-                "teams": "",
-                "seasons": "",
-                "weeks": ""
+                "my_picks": "Minu valikud",
+                "leaderboard": "Edetabel",
+                "settings": "Seaded",
+                "teams": "Meeskonnad",
+                "seasons": "Hooajad",
+                "weeks": "Nädalad"
             },
             "status": {
-                "scheduled": "",
-                "closed": "",
-                "finished": "",
-                "pending": "",
-                "correct": "",
-                "incorrect": ""
+                "scheduled": "Ajastatud",
+                "closed": "Suletud",
+                "finished": "Lõpetatud",
+                "pending": "Ootel",
+                "correct": "Korrektne",
+                "incorrect": "Ebakorrektne"
             },
             "headers": {
                 "rank": "",
                 "player": "",
-                "correct": "",
-                "total": "",
-                "accuracy": "",
-                "logo": "",
+                "correct": "Korrektne",
+                "total": "Kokku",
+                "accuracy": "Täpsus",
+                "logo": "Logo",
                 "match_date": "",
                 "cutoff_date": "",
                 "slug": "",
-                "name": "",
-                "week_number": ""
+                "name": "Nimi",
+                "week_number": "Nädala number"
             },
             "form": {
-                "name": "",
+                "name": "Nimi",
                 "slug": "",
-                "logo_url": "",
-                "start_date": "",
-                "end_date": "",
+                "logo_url": "Logo URL",
+                "start_date": "Alguse kuupäev",
+                "end_date": "Lõpu kuupäev",
                 "week_number": "",
                 "home_team": "",
                 "away_team": "",
                 "select_team": "",
-                "select_season": "",
+                "select_season": "Vali hooaeg",
                 "no_week": "",
                 "allow_draw": "",
                 "home_score": "",
                 "away_score": "",
-                "search_team": "",
-                "select_week": ""
+                "search_team": "Otsi meeskonda...",
+                "select_week": "Vali nädal"
             },
             "filters": {
-                "sort": "",
-                "newest": "",
-                "oldest": "",
+                "sort": "Sorteeri",
+                "newest": "Uuemad eespool",
+                "oldest": "Vanemad eespool",
                 "reset": "",
-                "all": ""
+                "all": "Kõik"
             },
             "buttons": {
-                "save": "",
-                "edit": "",
-                "delete": "",
-                "create": "",
-                "cancel": "",
-                "load_more": ""
+                "save": "Salvesta",
+                "edit": "Muuda",
+                "delete": "Kustuta",
+                "create": "Loo",
+                "cancel": "Loobu",
+                "load_more": "Laadi rohkem"
             },
             "actions": {
-                "create": "",
-                "edit": "",
-                "enter_result": ""
+                "create": "Loo",
+                "edit": "Muuda",
+                "enter_result": "Sisesta tulemus"
             },
             "messages": {
                 "delete_confirm": "",
@@ -92,11 +92,11 @@
                 "deleted": "",
                 "result_saved": "",
                 "in_use": "",
-                "login_required": "",
-                "invalid_outcome": "",
-                "scores_required": "",
+                "login_required": "Mängimiseks logi palun sisse.",
+                "invalid_outcome": "Vigane valik.",
+                "scores_required": "Sisesta mõlemad punktisummad.",
                 "slug_unique": "",
-                "same_team": "",
+                "same_team": "Meeskonnad peavad olema erinevad.",
                 "no_matches": "",
                 "no_data": ""
             },
@@ -111,13 +111,13 @@
         },
         "forum": {
             "picks": {
-                "your_pick": ""
+                "your_pick": "Sinu valik"
             },
             "notification": ""
         },
         "admin": {
             "permissions": {
-                "manage": "",
+                "manage": "Halda valimis esüsteemi",
                 "make_picks": "",
                 "view_page": ""
             },
