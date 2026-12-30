@@ -890,6 +890,9 @@ return [
 	'fof-geoip' => [
 		'tag' => 'https://raw.githubusercontent.com/FriendsOfFlarum/geoip/2.0.4/resources/locale/en.yml',
 	],
+	'fof-github-autolink' => [
+		'tag' => 'https://raw.githubusercontent.com/FriendsOfFlarum/github-autolink/2.0.0/locale/en.yml',
+	],
 	'fof-github-sponsors' => [
 		'tag' => 'https://raw.githubusercontent.com/FriendsOfFlarum/github-sponsors/2.0.0/resources/locale/en.yml',
 	],
