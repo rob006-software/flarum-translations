@@ -321,8 +321,8 @@
                     "label": "In der Warteschlange befindliche Jobs geraten in Verzug"
                 },
                 "not_processing": {
-                    "detail": "",
-                    "detail_never_run": "",
+                    "detail": "Ein Auftrag in der Warteschlange {queue} wartet bereits seit {minutes} Minuten, und es läuft kein Warteschlangen-Worker, sodass Aufträge wie Benachrichtigungs-E-Mails nicht versendet werden. Überprüfe den Cron-Job des Schedulers, der jede Minute einen Worker startet, oder den Worker, den du selbst ausführst. Der Worker des Schedulers verarbeitet nur die Standardwarteschlange: Andere Warteschlangen benötigen einen eigenen Worker. Weitere Informationen findest du in der <link>Scheduler-Dokumentation</link>.",
+                    "detail_never_run": "Ein Auftrag in der Warteschlange {queue} wartet bereits seit {minutes} Minuten, und es läuft kein Warteschlangen-Prozess. Die Datenbankwarteschlange wird vom Flarum-Scheduler abgearbeitet, und Flarum hat keinen Hinweis darauf, dass der Scheduler läuft, sodass Aufgaben wie Benachrichtigungs-E-Mails nicht versendet werden. Richte den Cron-Job des Schedulers ein: siehe die <link>Scheduler-Dokumentation</link>. Der Scheduler-Worker verarbeitet nur die Standardwarteschlange: Andere Warteschlangen benötigen einen eigenen Worker.",
                     "label": "Jobs in der Warteschlange werden nicht verarbeitet"
                 },
                 "sync": {
@@ -659,7 +659,7 @@
                 "view_hidden_groups_label": "Symbole verborgener Gruppen ansehen",
                 "view_last_seen_at_label": "Zuletzt online einsehen",
                 "view_post_ips_label": "IP-Adressen einsehen",
-                "view_post_source_label": ""
+                "view_post_source_label": "Anzeigen, wie Beiträge erstellt wurden (API oder verbundene App)"
             },
             "permissions_controls": {
                 "allow_indefinitely_button": "Immer",
@@ -1225,7 +1225,7 @@
                 "gambit_plus_button_a11y_label": "Einen Positivfilter hinzufügen",
                 "gambit_minus_button_a11y_label": "Einen Negativfilter hinzufügen",
                 "title": "Suche",
-                "failed_text": "",
+                "failed_text": "Bei dieser Suche ist ein Fehler aufgetreten.",
                 "no_results_text": "Es sieht so aus, als gäbe es hier keine Ergebnisse.",
                 "no_search_text": "Du hast noch nicht nach etwas gesucht.",
                 "options_heading": "Suchoptionen",
