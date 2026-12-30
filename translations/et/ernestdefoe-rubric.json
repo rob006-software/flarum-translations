@@ -39,32 +39,32 @@
             "color_label": "Värv",
             "icon_label": "Ikoon (valikuline)",
             "icon_help": "",
-            "tags_label": "",
+            "tags_label": "Sildid, mille puhul seda saab kasutada",
             "tags_help": "",
-            "staff_only_label": "",
+            "staff_only_label": "Ainult personal",
             "staff_only_help": "",
-            "create_button": "",
-            "save_button": "",
-            "cancel_button": "",
-            "saved": "",
-            "loading_tags": "",
-            "no_tags": "",
-            "tag_search_placeholder": "",
-            "tag_search_none": "",
-            "required_heading": "",
+            "create_button": "Loo eesliide",
+            "save_button": "Salvesta",
+            "cancel_button": "Loobu",
+            "saved": "Salvestatud.",
+            "loading_tags": "Siltide laadimine…",
+            "no_tags": "Ühtegi silti pole veel.",
+            "tag_search_placeholder": "Sildi leidmiseks kirjuta…",
+            "tag_search_none": "Ükski silt ei kattu.",
+            "required_heading": "Nõua eesliidet",
             "required_help": "",
-            "save_required_button": "",
-            "permission_staff_prefixes": ""
+            "save_required_button": "Salvesta",
+            "permission_staff_prefixes": "Kasuta ainult personalile mõeldud eesliiteid"
         },
         "api": {
-            "not_found": "",
+            "not_found": "Seda eesliidet pole enam olemas.",
             "not_allowed_here": "",
             "required": "",
             "invalid_name": "",
-            "invalid_color": "",
+            "invalid_color": "Vali värvi HEX-kood, nt. #2563eb.",
             "invalid_icon": "",
             "invalid_slug": "",
-            "slug_taken": ""
+            "slug_taken": "Teine eesliide juba kasutab seda lingi nime."
         }
     }
 }
