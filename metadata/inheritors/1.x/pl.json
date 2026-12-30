@@ -7053,6 +7053,17 @@
         }
     },
     "fof-username-request.json": {
+        "flarum-gdpr": {
+            "lib": {
+                "data": {
+                    "usernamerequests": {
+                        "anonymize_description": "74350d06db21da064670cfb1b143ff6e 74350d06db21da064670cfb1b143ff6e",
+                        "delete_description": "3dd3b856ac8cabdcada35e0977af6e2a 3dd3b856ac8cabdcada35e0977af6e2a",
+                        "export_description": "2668579c7ff1fe689728c0bd086d2c93 2668579c7ff1fe689728c0bd086d2c93"
+                    }
+                }
+            }
+        },
         "fof-username-request": {
             "admin": {
                 "permissions": {
@@ -7060,6 +7071,9 @@
                     "request_nickname": "2b3fd212df2bd7daf915e599dce3a8b9 2b3fd212df2bd7daf915e599dce3a8b9",
                     "request_username": "aab68b6b64f862db6d6873d492064f60 aab68b6b64f862db6d6873d492064f60"
                 }
+            },
+            "api": {
+                "account_anonymized": "51c734b000d8c4fd2282e01898d5d1e1 51c734b000d8c4fd2282e01898d5d1e1"
             },
             "email": {
                 "body": {
@@ -7106,6 +7120,7 @@
                     "empty_text": "31af32dfcae113a37e15194c56158ef5 31af32dfcae113a37e15194c56158ef5",
                     "nickname_exerpt": "e75cafda40ee0cdfaa8373e79cd9771d e75cafda40ee0cdfaa8373e79cd9771d",
                     "nickname_item_text": "330a57e306f1ff3fd3ddb16567f12991 330a57e306f1ff3fd3ddb16567f12991",
+                    "outdated_message": "9b02397e80e6878d23e96269bd895af2 9b02397e80e6878d23e96269bd895af2",
                     "title": "24ca413a136f0eca7dcd016a76650b98 24ca413a136f0eca7dcd016a76650b98",
                     "tooltip": "24ca413a136f0eca7dcd016a76650b98 24ca413a136f0eca7dcd016a76650b98",
                     "username_exerpt": "7426a7144c54da21f228e7b320bcca11 7426a7144c54da21f228e7b320bcca11",
