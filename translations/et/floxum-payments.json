@@ -2,7 +2,7 @@
     "core": {
         "forum": {
             "index_sort": {
-                "mostBacked_button": ""
+                "mostBacked_button": "Enim toetatud"
             }
         }
     },
@@ -11,7 +11,7 @@
             "accept-terms-modal": {
                 "accept_label": "",
                 "continue_button": "Jätka maksmist",
-                "title": ""
+                "title": "Nõustu tingimustega"
             },
             "stripe": {
                 "interval_once": ""
@@ -22,22 +22,22 @@
                 "pta": "Ligipääsemiseks maksa",
                 "ptb": "",
                 "ptp": "",
-                "cancel-control": "",
+                "cancel-control": "Loobu",
                 "none": ""
             },
             "post_stream": {
                 "bounty_added_text": ""
             },
             "pay-to-view": {
-                "purchase-control": "",
+                "purchase-control": "Vaatamiseks maksa",
                 "purchase-log-in": "",
-                "purchase-completed": "",
+                "purchase-completed": "Lukustamata",
                 "description": ""
             },
             "pay-to-post": {
                 "composer-notice": "",
-                "purchase-control": "",
-                "purchase": "",
+                "purchase-control": "Avaldamiseks maksa",
+                "purchase": "Osta avaldamisõigus",
                 "purchase_required": ""
             },
             "pay-to-bump": {
@@ -51,13 +51,13 @@
             },
             "choose-bounty-amount-modal": {
                 "title": "",
-                "checkout-control": "",
+                "checkout-control": "Kassa",
                 "description": ""
             },
             "backers-widget": {
                 "backers": "",
                 "label": "",
-                "none": "",
+                "none": "Toetajaid pole veel",
                 "pledged": ""
             },
             "tag": {
@@ -68,15 +68,15 @@
                 "description": ""
             },
             "access-portal": {
-                "options": "",
-                "purchase": "",
-                "subscribed": "",
+                "options": "valikud",
+                "purchase": "osta",
+                "subscribed": "tellitud",
                 "empty": "",
                 "empty-admin": ""
             },
             "nav": {
                 "access_portal": "",
-                "user_subscriptions": ""
+                "user_subscriptions": "Tellimused"
             },
             "exceptions": {
                 "out-of-bounds-amount": {
