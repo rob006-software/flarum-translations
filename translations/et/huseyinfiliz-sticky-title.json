@@ -3,21 +3,21 @@
         "admin": {
             "settings": {
                 "tabs": {
-                    "display": "",
-                    "integrations": ""
+                    "display": "Välimus",
+                    "integrations": "Integreerimised"
                 },
-                "web_section_title": "Töölaua seaded",
+                "web_section_title": "Töölaua paneel",
                 "web_section_description": "",
                 "web_scrubber_title_label": "",
                 "web_scrubber_title_help": "",
-                "tag_color_style_label": "",
+                "tag_color_style_label": "Sildi värvi stiil",
                 "tag_color_style_help": "",
                 "tag_color_style_options": {
-                    "background": "",
-                    "text": "",
-                    "border": ""
+                    "background": "Taustavärv (vaikimisi)",
+                    "text": "Ainult teksti värv",
+                    "border": "Ainult piirjoone värv"
                 },
-                "mobile_section_title": "Seaded mobiilil",
+                "mobile_section_title": "Mobiili päis",
                 "mobile_section_description": "",
                 "mobile_header_enabled_label": "",
                 "mobile_header_enabled_help": "",
@@ -33,11 +33,11 @@
                 "scrubber_section_description": "",
                 "scrubber_replace_mobile_label": "",
                 "scrubber_replace_mobile_help": "",
-                "scrubber_replace_tablet_label": "",
+                "scrubber_replace_tablet_label": "Tahvlid (768px – 991px)",
                 "scrubber_replace_tablet_help": "",
-                "scrubber_replace_desktop_label": "",
+                "scrubber_replace_desktop_label": "Töölauad (992px and wider)",
                 "scrubber_replace_desktop_help": "",
-                "integrations_section_title": "",
+                "integrations_section_title": "Kolmanda osapoole integreerimised",
                 "integrations_section_description": "",
                 "fof_pages_header_label": "",
                 "fof_pages_header_help": "",
