@@ -4,19 +4,19 @@
             "settings": {
                 "line_section_heading": "LINE teavitused",
                 "line_connect_button": "Ühenda LINE",
-                "line_disconnect_button": "",
+                "line_disconnect_button": "Katkesta LINE ühendus",
                 "line_connected_as": "Ühendatud kui {name}",
                 "line_linking_description": "",
-                "line_disconnect_confirm": "",
-                "line_error": ""
+                "line_disconnect_confirm": "Oled sa kindel, et soovid oma LINE konto ühenduse katkestada?",
+                "line_error": "LINE-ga ühendumine ebaõnnestus: {error}"
             }
         },
         "admin": {
             "settings": {
                 "line_heading": "LINE teavitused",
-                "line_login_channel_id_label": "",
+                "line_login_channel_id_label": "LINE sisselogimise kanali ID",
                 "line_login_channel_id_help": "",
-                "line_login_channel_secret_label": "",
+                "line_login_channel_secret_label": "LINE sisselogimise kanali salasõna",
                 "line_login_channel_secret_help": "",
                 "line_messaging_token_label": "",
                 "line_messaging_token_help": "",
@@ -36,30 +36,30 @@
         },
         "lib": {
             "notification": {
-                "line_driver_label": ""
+                "line_driver_label": "LINE"
             },
             "line_message": {
-                "notification_postMentioned": "",
-                "notification_userMentioned": "",
-                "notification_postLiked": "",
-                "notification_newPost": "",
-                "notification_privateDiscussion": "",
-                "notification_default": "",
-                "view_post_button": "",
-                "fallback_title": "",
-                "notification_from_user": "",
-                "connection_success_header": "",
-                "connection_success_greeting_name": "",
-                "connection_success_greeting": "",
+                "notification_postMentioned": "💬 Keegi mainis sinu postitust",
+                "notification_userMentioned": "📣 Keegi mainis sind",
+                "notification_postLiked": "❤️ Kellelegi meeldis sinu postitus",
+                "notification_newPost": "🔔 Uus postitus vestluses, mida sa jälgid",
+                "notification_privateDiscussion": "✉️ Said uue privaatsõnumi",
+                "notification_default": "🔔 Uus teavitus foorumist {forum}",
+                "view_post_button": "Vaata postitust",
+                "fallback_title": "Uus teavitus",
+                "notification_from_user": "Kasutajalt {user}",
+                "connection_success_header": "✅ Ühendatud",
+                "connection_success_greeting_name": "Tere {name}!",
+                "connection_success_greeting": "Tere!",
                 "connection_success_body": "",
                 "connection_success_features_intro": "",
-                "connection_success_feature_mention": "",
-                "connection_success_feature_user_mention": "",
-                "connection_success_feature_like": "",
-                "connection_success_feature_new_post": "",
-                "connection_success_settings_hint": "",
-                "connection_success_open_forum": "",
-                "connection_success_alt_text": ""
+                "connection_success_feature_mention": "💬 Mainis sinu postitust",
+                "connection_success_feature_user_mention": "📣 Mainis sind",
+                "connection_success_feature_like": "❤️ Meeldis sinu postitus",
+                "connection_success_feature_new_post": "🔔 Postitused vestluses, mida sa jälgid",
+                "connection_success_settings_hint": "Võid hallata oma teavituste eelistusi oma foorumi seadete lehel.",
+                "connection_success_open_forum": "Ava {forum}",
+                "connection_success_alt_text": "✅ LINE konto ühendatud foorumiga {forum}"
             }
         }
     }
