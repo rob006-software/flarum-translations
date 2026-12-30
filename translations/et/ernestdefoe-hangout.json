@@ -7,7 +7,7 @@
                 "description": ""
             },
             "head": {
-                "here": "",
+                "here": "{count, plural, one {# siin} other {# siin}}",
                 "doors": "",
                 "doors_to": ""
             },
@@ -21,12 +21,12 @@
                 "wave": "Lehvitamine",
                 "laugh": "Naer",
                 "dance": "Tantsimine",
-                "sit": "",
+                "sit": "Istu",
                 "hug": "Kallistus",
                 "more": "Veel…"
             },
             "bar": {
-                "label": "",
+                "label": "Ütle midagi või sisesta käsk",
                 "placeholder": "",
                 "say": "Ütle",
                 "guest": "",
@@ -41,9 +41,9 @@
                 "more": ""
             },
             "tabs": {
-                "room": "",
+                "room": "Ruum",
                 "tells": "",
-                "room_empty": "",
+                "room_empty": "Siin on vaikne. Ütle tere!",
                 "tells_empty": "",
                 "chan_empty": "",
                 "who": "",
@@ -56,17 +56,17 @@
                 "offline": "",
                 "idle": "",
                 "afk": "eemal",
-                "afk_reason": "",
+                "afk_reason": "eemal: {reason}",
                 "total": "",
                 "clock": "",
                 "tell": "",
-                "page": "",
+                "page": "Lehekülg",
                 "walk": "",
-                "wave": "",
-                "profile": "",
-                "friend": "",
+                "wave": "Lehvita",
+                "profile": "Profiil",
+                "friend": "Lisa sõber",
                 "unfriend": "",
-                "ignore": "",
+                "ignore": "Ignoreeri",
                 "unignore": "",
                 "partner": "",
                 "latest": ""
