@@ -8,15 +8,15 @@
                 "maintenance": "Hooldus"
             },
             "permissions": {
-                "view_leaderboard": ""
+                "view_leaderboard": "Vaata edetabelit"
             },
             "modals": {
-                "save": "",
+                "save": "Salvesta",
                 "cancel": "Loobu",
                 "close": "Sulge",
                 "select_groups": "Vali grupid",
-                "select_tags": "",
-                "none_selected": ""
+                "select_tags": "Vali sildid",
+                "none_selected": "Midagi pole valitud"
             },
             "settings": {
                 "leaderboard_name_label": "",
@@ -28,28 +28,28 @@
                 "points_like_given_label": "",
                 "points_reaction_received_label": "",
                 "points_reaction_given_label": "",
-                "points_best_answer_label": "",
+                "points_best_answer_label": "Punktid parima vastuse eest",
                 "points_badge_earned_label": "",
                 "points_upvote_received_label": "",
                 "points_downvote_received_label": "",
-                "excluded_groups_label": "",
+                "excluded_groups_label": "Eiratud grupid",
                 "excluded_groups_help": "",
-                "excluded_tags_label": "",
+                "excluded_tags_label": "Eiratud sildid",
                 "excluded_tags_help": "",
                 "section_core": "",
-                "section_likes": "",
-                "section_reactions": "",
-                "section_best_answer": "",
+                "section_likes": "Meeldimisi",
+                "section_reactions": "Reaktsioone",
+                "section_best_answer": "Parim vastus",
                 "section_badges": "",
                 "section_gamification": "",
-                "extension_not_enabled": "",
-                "recalculate_points_title": "",
+                "extension_not_enabled": "See lisaprogramm pole sisse lülitatud.",
+                "recalculate_points_title": "Arvuta kogu tegevus uuesti",
                 "recalculate_points_help": "",
-                "recalculate_points_button": "",
+                "recalculate_points_button": "Arvuta kogu tegevus uuesti",
                 "recalculate_points_confirm": "",
-                "recalculate_points_success": "",
-                "recalculate_points_failed": "",
-                "recalculate_points_retry": "",
+                "recalculate_points_success": "Kõik tegevused on uuesti arvutatud.",
+                "recalculate_points_failed": "Uuesti arvutamine ebaõnnestus. Võid hiljem uuesti proovida.",
+                "recalculate_points_retry": "Proovi uuesti",
                 "recalculate_points_warning": "",
                 "already_running": "",
                 "recalculate_totals_title": "",
@@ -58,13 +58,13 @@
                 "recalculate_totals_success": "",
                 "points_changed_notice": "",
                 "tags_changed_notice": "",
-                "sync_step_discussion_started": "",
-                "sync_step_post_created": "",
-                "sync_step_like_received": "",
-                "sync_step_like_given": "",
-                "sync_step_reaction_received": "",
-                "sync_step_reaction_given": "",
-                "sync_step_best_answer": "",
+                "sync_step_discussion_started": "Vestluste skännimine...",
+                "sync_step_post_created": "Postituste skännimine...",
+                "sync_step_like_received": "Saadud meeldimiste skännimine...",
+                "sync_step_like_given": "Antud meeldimiste skännimine...",
+                "sync_step_reaction_received": "Saadud reageeringute skännimine...",
+                "sync_step_reaction_given": "Antud reaktsioonide skännimine...",
+                "sync_step_best_answer": "Parimate vastuste skännimine...",
                 "sync_step_vote_received": "",
                 "sync_step_badge_earned": "",
                 "sync_step_rebuild_totals": ""
@@ -73,19 +73,19 @@
         "forum": {
             "permission_denied": "",
             "period": {
-                "daily": "",
-                "weekly": "",
-                "monthly": "",
-                "quarterly": "",
-                "yearly": "",
-                "all": ""
+                "daily": "Igapäevaselt",
+                "weekly": "Iganädalaselt",
+                "monthly": "Igakuiselt",
+                "quarterly": "Kord kvartalis",
+                "yearly": "Iga-aastaselt",
+                "all": "Kogu aeg"
             },
             "podium": {
-                "first": "",
-                "second": "",
-                "third": "",
-                "stat_comments": "",
-                "stat_discussions": "",
+                "first": "1.",
+                "second": "2.",
+                "third": "3.",
+                "stat_comments": "Kommentaarid",
+                "stat_discussions": "Vestlused",
                 "stat_badges": ""
             },
             "contenders": {
@@ -95,10 +95,10 @@
                 "title": ""
             },
             "list": {
-                "rank": "",
-                "points": "",
-                "load_more": "",
-                "no_results": ""
+                "rank": "Koht",
+                "points": "{points} {label}",
+                "load_more": "Näita rohkem",
+                "no_results": "Sellest perioodist tulemusi pole."
             }
         }
     }
