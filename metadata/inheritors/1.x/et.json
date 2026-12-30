@@ -8007,12 +8007,59 @@
                 "modals": {
                     "cancel": "d41d8cd98f00b204e9800998ecf8427e 5576f17c742be192e9455f44d3b129e1",
                     "close": "d41d8cd98f00b204e9800998ecf8427e 576c142dc4514d45671c12fef5294558",
-                    "select_groups": "d41d8cd98f00b204e9800998ecf8427e 300ea546698705631acf67f0918afd31"
+                    "none_selected": "d41d8cd98f00b204e9800998ecf8427e 9c0e96978314c4f275566a204bf77737",
+                    "save": "d41d8cd98f00b204e9800998ecf8427e 768e105a67dde6deaafd88cef5af7d6f",
+                    "select_groups": "d41d8cd98f00b204e9800998ecf8427e 300ea546698705631acf67f0918afd31",
+                    "select_tags": "d41d8cd98f00b204e9800998ecf8427e 5715683ebbb45497b698c7f184bf29b3"
+                },
+                "settings": {
+                    "excluded_groups_label": "d41d8cd98f00b204e9800998ecf8427e 0a9e4c1f9bb581a3ebb5b71319904f3a",
+                    "excluded_tags_label": "d41d8cd98f00b204e9800998ecf8427e f033ad8b9afe49adf83d50f2a39c1211",
+                    "extension_not_enabled": "d41d8cd98f00b204e9800998ecf8427e 3c1210b5802ff5b98749b65570e42257",
+                    "points_best_answer_label": "d41d8cd98f00b204e9800998ecf8427e 2fb50a0a0b29119ac053185be0815ef1",
+                    "recalculate_points_button": "d41d8cd98f00b204e9800998ecf8427e 3542092b55d7e58fc7021a6097b515c3",
+                    "recalculate_points_failed": "d41d8cd98f00b204e9800998ecf8427e 904b810a78a47535fab10113e283de69",
+                    "recalculate_points_retry": "d41d8cd98f00b204e9800998ecf8427e 0eb880a13d41c4eab6c3a9d5010aa9db",
+                    "recalculate_points_success": "d41d8cd98f00b204e9800998ecf8427e 4b5cb1b34ffd02b4e6c72b4a01aef766",
+                    "recalculate_points_title": "d41d8cd98f00b204e9800998ecf8427e 3542092b55d7e58fc7021a6097b515c3",
+                    "section_best_answer": "d41d8cd98f00b204e9800998ecf8427e a384a1961006468540f47eef80fe77b8",
+                    "section_likes": "d41d8cd98f00b204e9800998ecf8427e 0cd4da1693efa04082f56a02a4ffd098",
+                    "section_reactions": "d41d8cd98f00b204e9800998ecf8427e 86d4ba4e761bad024bdc46aa5bd31220",
+                    "sync_step_best_answer": "d41d8cd98f00b204e9800998ecf8427e e00b5054cddec5cbf426a8bf5be0023c",
+                    "sync_step_discussion_started": "d41d8cd98f00b204e9800998ecf8427e e04e07c156a96c24650b7afca820ed43",
+                    "sync_step_like_given": "d41d8cd98f00b204e9800998ecf8427e 1c70478b5097435671f2f6f666978106",
+                    "sync_step_like_received": "d41d8cd98f00b204e9800998ecf8427e 1ee17f828a95f7382b0d8bf3c92235b1",
+                    "sync_step_post_created": "d41d8cd98f00b204e9800998ecf8427e 3d3178b7d6f6574f04a0a635b18937f8",
+                    "sync_step_reaction_given": "d41d8cd98f00b204e9800998ecf8427e 2e193a67d2c66c9637b12a5c40db06d8",
+                    "sync_step_reaction_received": "d41d8cd98f00b204e9800998ecf8427e 8961d0e4c745ecc38705ec31670590d6"
                 },
                 "tabs": {
                     "general": "f825bef227f555799e537e84a63c41b3 f825bef227f555799e537e84a63c41b3",
                     "maintenance": "d41d8cd98f00b204e9800998ecf8427e 8a72d9c38bacfaf6168cada7a2167a11",
                     "points": "d41d8cd98f00b204e9800998ecf8427e 8130a595b40c4eb8b5fbb90d073cc64c"
+                }
+            },
+            "forum": {
+                "list": {
+                    "load_more": "d41d8cd98f00b204e9800998ecf8427e 8103d2c08cb95c455957da7559c9c1f3",
+                    "no_results": "d41d8cd98f00b204e9800998ecf8427e 76cc89659a07479ee20bb0d81c8c34f4",
+                    "points": "d41d8cd98f00b204e9800998ecf8427e 150e62c7ab030b1cf4cc6b8fcb588d17",
+                    "rank": "d41d8cd98f00b204e9800998ecf8427e d4d79ba5332079b32224e11633fa2717"
+                },
+                "period": {
+                    "all": "d41d8cd98f00b204e9800998ecf8427e 7ab8e07226801c8e63ce40ef93ea0fb1",
+                    "daily": "d41d8cd98f00b204e9800998ecf8427e 16fac12e4c7ef96fb53d7a7eb6b4ee0b",
+                    "monthly": "d41d8cd98f00b204e9800998ecf8427e 43fac464b191a4fa766a4ebaf345b848",
+                    "quarterly": "d41d8cd98f00b204e9800998ecf8427e 4a0e449911aae333c0fbe90329cb9f08",
+                    "weekly": "d41d8cd98f00b204e9800998ecf8427e 6c1fd77869ca40e194a96d92bfe775ac",
+                    "yearly": "d41d8cd98f00b204e9800998ecf8427e 44c2a52047e61216e9695c600b30d086"
+                },
+                "podium": {
+                    "first": "d41d8cd98f00b204e9800998ecf8427e 1d41e6f55521cdba4fc73febd09d2eb4",
+                    "second": "d41d8cd98f00b204e9800998ecf8427e 3e35563210f995ee79a073fa882e1fd6",
+                    "stat_comments": "d41d8cd98f00b204e9800998ecf8427e 7f912d3c78276f1748fde52911bc3adf",
+                    "stat_discussions": "d41d8cd98f00b204e9800998ecf8427e 7298e3a2bf1f2bec5a44d65e6bdcce27",
+                    "third": "d41d8cd98f00b204e9800998ecf8427e d9cb741476305f454667e117d9e4f7ba"
                 }
             }
         }
@@ -8166,6 +8213,12 @@
                         "desktop": "4cf87cacef9006726bacb27ae90c9954 4cf87cacef9006726bacb27ae90c9954",
                         "mobile": "659a470d19e79b24411e37e10618db79 659a470d19e79b24411e37e10618db79",
                         "never": "19cb5fc8f39cb8c532fd02edcb09f563 19cb5fc8f39cb8c532fd02edcb09f563"
+                    },
+                    "tag_color_style_label": "d41d8cd98f00b204e9800998ecf8427e 0fa2d4ec2680fc7df9206b5edb3ca3e2",
+                    "tag_color_style_options": {
+                        "background": "d41d8cd98f00b204e9800998ecf8427e fae61889c640798e55643986e72ef0cd",
+                        "border": "d41d8cd98f00b204e9800998ecf8427e 164bfa16538e8e2793a4791ae8d80f21",
+                        "text": "d41d8cd98f00b204e9800998ecf8427e 0825782eebdc6481d3ce30d70dad9301"
                     },
                     "title": "d41d8cd98f00b204e9800998ecf8427e e822d5a60477a987c0d2d284da5e1891",
                     "web_section_title": "a3941a1d7a52a552aea203b5f60953bd a3941a1d7a52a552aea203b5f60953bd"
