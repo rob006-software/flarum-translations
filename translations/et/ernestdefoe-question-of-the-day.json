@@ -4,7 +4,7 @@
             "nav": "Päeva küsimused",
             "page": {
                 "title": "Päeva küsimud",
-                "guest": "",
+                "guest": "Logi sisse, et näha päeva küsimust",
                 "no_permission": "",
                 "none_title": "Täna pole veel küsimusi",
                 "none_text": "",
@@ -16,17 +16,17 @@
                 "back": ""
             },
             "tabs": {
-                "today": "",
-                "archive": "",
-                "queue": "",
+                "today": "Täna",
+                "archive": "Arhiiv",
+                "queue": "Soovita",
                 "streaks": ""
             },
             "card": {
-                "badge": "",
+                "badge": "Päeva küsimus",
                 "suggested_by": "",
                 "placeholder": "",
-                "your_answer": "",
-                "post": "",
+                "your_answer": "Sinu vastus",
+                "post": "Postita minu vastus",
                 "locked": "",
                 "be_first": "",
                 "others": "",
@@ -35,34 +35,34 @@
                 "log_in": "",
                 "no_permission": "",
                 "closed": "",
-                "discussion": "",
-                "hide": "",
-                "next_title": ""
+                "discussion": "Vestlus",
+                "hide": "Peida homseni",
+                "next_title": "Aeg järgmise küsimuseni"
             },
             "answer": {
-                "you": "",
-                "edited": "",
-                "edit": "",
-                "save": "",
-                "cancel": "",
-                "delete": "",
+                "you": "Sina",
+                "edited": "muudetud",
+                "edit": "Muuda",
+                "save": "Salvesta",
+                "cancel": "Loobu",
+                "delete": "Kustuta",
                 "delete_confirm": "",
                 "delete_mine_confirm": "",
                 "deleted_user": "",
-                "reactions": ""
+                "reactions": "Reaktsioonid"
             },
             "answers": {
                 "title": "",
                 "sort_top": "",
-                "sort_new": "",
-                "none": "",
+                "sort_new": "Uus",
+                "none": "Ühtegi vastust pole veel.",
                 "more": ""
             },
             "reaction": {
-                "like": "",
-                "love": "",
-                "haha": "",
-                "fire": "",
+                "like": "Meeldib",
+                "love": "Armastus",
+                "haha": "Naljakas",
+                "fire": "Tuli",
                 "wow": ""
             },
             "top": {
@@ -76,7 +76,7 @@
             "stats": {
                 "streak": "",
                 "best": "",
-                "total": "",
+                "total": "Vastatud",
                 "reminder_on": "",
                 "reminder_off": "",
                 "moderating": ""
@@ -84,13 +84,13 @@
             "archive": {
                 "empty": "",
                 "answers": "",
-                "more": ""
+                "more": "Vanemad küsimused"
             },
             "queue": {
                 "guest": "",
-                "suggest_label": "",
+                "suggest_label": "Soovita küsimust",
                 "suggest_placeholder": "",
-                "suggest_button": "",
+                "suggest_button": "Soovita",
                 "suggest_help": "",
                 "suggested": "",
                 "pending_title": "",
@@ -100,29 +100,29 @@
                 "vote": "",
                 "unvote": "",
                 "own": "",
-                "yours": "",
+                "yours": "Sinu",
                 "withdraw": "",
-                "approve": "",
-                "reject": "",
-                "delete_confirm": ""
+                "approve": "Kiida heaks",
+                "reject": "Lükka tagasi",
+                "delete_confirm": "Kas kustutada see küsimus?"
             },
             "pool": {
                 "add_label": "",
                 "add_placeholder": "",
-                "add_button": "",
+                "add_button": "Lisa",
                 "starter": "",
                 "added": "",
                 "title": "",
                 "help": "",
                 "low": "",
-                "next": "",
-                "suggested_by": "",
+                "next": "Järgmine",
+                "suggested_by": "Soovitaja",
                 "votes": "",
-                "schedule": "",
+                "schedule": "Küsi sellel kuupäeval",
                 "ask_now": "",
                 "ask_now_locked": "",
                 "ask_now_confirm": "",
-                "delete": "",
+                "delete": "Kustuta",
                 "empty": ""
             },
             "streaks": {
@@ -133,8 +133,8 @@
                 "empty": ""
             },
             "time": {
-                "hours_minutes": "",
-                "minutes": ""
+                "hours_minutes": "{hours}h {minutes}m",
+                "minutes": "{minutes}m"
             },
             "notification": {
                 "new": "",
@@ -146,14 +146,14 @@
             },
             "errors": {
                 "generic": "",
-                "not_found": "",
+                "not_found": "See küsimus pole siin.",
                 "closed": "",
                 "already_answered": "",
                 "answer_length": "",
                 "answer_first": "",
                 "own_answer": "",
                 "own_question": "",
-                "reaction": "",
+                "reaction": "See reaktsioon pole saadaval.",
                 "question_length": "",
                 "duplicate": "",
                 "too_many_pending": "",
@@ -167,8 +167,8 @@
         },
         "admin": {
             "settings": {
-                "timezone": "",
-                "timezone_utc": "",
+                "timezone": "Ajavöönd",
+                "timezone_utc": "UTC (määramata)",
                 "timezone_help": "",
                 "hero": "",
                 "hero_help": "",
