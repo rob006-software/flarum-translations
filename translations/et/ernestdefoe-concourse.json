@@ -10,11 +10,11 @@
                 "contributors_period_help": "",
                 "period_day": "Täna",
                 "period_week": "See nädal",
-                "period_month": "",
-                "period_year": "",
+                "period_month": "See kuu",
+                "period_year": "See aasta",
                 "contributors_count_label": "",
-                "contributors_count_help": "",
-                "show_participants_label": "",
+                "contributors_count_help": "1 ja 10 vahel",
+                "show_participants_label": "Näita, kes osalevad",
                 "show_participants_help": "",
                 "footer_links_label": "",
                 "footer_links_help": ""
@@ -22,34 +22,34 @@
         },
         "forum": {
             "sidebar": {
-                "label": "",
-                "home": "",
-                "following": "",
-                "admin": "",
-                "tags": "",
-                "all_tags": "",
-                "more": "",
-                "unread": ""
+                "label": "Foorumi navigeerimine",
+                "home": "Avaleht",
+                "following": "Jälgimine",
+                "admin": "Admin",
+                "tags": "Sildid",
+                "all_tags": "Kõik sildid",
+                "more": "Veel",
+                "unread": "Uus tegevus"
             },
             "head": {
                 "search": ""
             },
             "blocks": {
-                "label": ""
+                "label": "Profiil ja kogukond"
             },
             "profile": {
-                "label": "",
-                "edit": "",
+                "label": "Sinu profiil",
+                "edit": "Muuda profiili",
                 "welcome": ""
             },
             "contributors": {
                 "title": "",
-                "period_label": "",
+                "period_label": "Periood",
                 "period": {
-                    "day": "",
-                    "week": "",
-                    "month": "",
-                    "year": ""
+                    "day": "Täna",
+                    "week": "Iganädalane",
+                    "month": "Igakuine",
+                    "year": "Igaaastane"
                 },
                 "likes": "",
                 "posts": "",
@@ -62,18 +62,18 @@
             },
             "row": {
                 "likes": "",
-                "participants": ""
+                "participants": "{count, plural, one {# inimene osaleb} other {# inimest osaleb}}"
             },
             "panel": {
-                "label": "",
-                "replies": "",
-                "participants": "",
-                "views": ""
+                "label": "Selle vestluse info",
+                "replies": "{count, plural, one {vastus} other {vastust}}",
+                "participants": "{count, plural, one {inimene} other {inimest}}",
+                "views": "{count, plural, one {vaatamine} other {vaatamist}}"
             },
             "phone": {
-                "tabs": "",
-                "messages": "",
-                "more": ""
+                "tabs": "Peamine",
+                "messages": "Sõnumid",
+                "more": "Veel"
             }
         }
     }
