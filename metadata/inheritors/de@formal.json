@@ -17538,12 +17538,22 @@
                     "answered": "ecba96d219c5643353e68c2a4f57a807 ecba96d219c5643353e68c2a4f57a807",
                     "no_response": "442bac78a4684014f51483c1422f79e4 442bac78a4684014f51483c1422f79e4"
                 },
+                "installed": {
+                    "rewrite_failed": "17217a0a3051b2967e4406dc4632e5b5 17217a0a3051b2967e4406dc4632e5b5"
+                },
                 "migrations": {
                     "already_reversed": "d29d6e6e7f500af2630cb102bbbf6487 d29d6e6e7f500af2630cb102bbbf6487",
                     "irreversible": "8fbc8ed45a1bce203fe515abb1e8af1e 8fbc8ed45a1bce203fe515abb1e8af1e"
                 },
+                "opcache": {
+                    "cleared": "df3daaa681b63e024d6921b5995caa98 df3daaa681b63e024d6921b5995caa98"
+                },
                 "permissions": {
                     "and_more": "511ed5623fc1471d163f9d4c7cec18c0 511ed5623fc1471d163f9d4c7cec18c0"
+                },
+                "php": {
+                    "exit_code": "0a5a3dae760e3259b4b7afbd5da78f2f 0a5a3dae760e3259b4b7afbd5da78f2f",
+                    "wrong_sapi": "8f621690f2f8067e9691b3a72fb06403 8f621690f2f8067e9691b3a72fb06403"
                 },
                 "php_path": {
                     "not_absolute": "9d92d6bb49b71d766edf53e04229e88c 9d92d6bb49b71d766edf53e04229e88c"
@@ -31267,6 +31277,7 @@
         "linkrobins-warble": {
             "admin": {
                 "check": {
+                    "advice_worker": "a5a3fd0851f54fba2ce39de88b4a55fd a5a3fd0851f54fba2ce39de88b4a55fd",
                     "endpoint_fail": "42d712d10070ed1c2c3e83047dc08ded 42d712d10070ed1c2c3e83047dc08ded",
                     "endpoint_ok": "a4c8c41f73ccd82520f5e12d9166f8f4 a4c8c41f73ccd82520f5e12d9166f8f4",
                     "interval_auto": "bf7a2d66c7e9eb0e925ccedb6ff66a1d bf7a2d66c7e9eb0e925ccedb6ff66a1d",
@@ -31281,10 +31292,10 @@
                     "queue_working": "bea8704dd068e737043ca47da1202c6b bea8704dd068e737043ca47da1202c6b",
                     "realtime": "a89e27a927b4a3aba92acb4c318e8a7f a89e27a927b4a3aba92acb4c318e8a7f",
                     "realtime_missing": "61593f9ef7c2d9cf00ab7410940f8152 61593f9ef7c2d9cf00ab7410940f8152",
-                    "scheduler_active": "eca1e7e7f90dc500d025e8be712b8ff6 eca1e7e7f90dc500d025e8be712b8ff6",
-                    "scheduler_never": "8ad86b6814dd4fd9c6237869282a2ccd 8ad86b6814dd4fd9c6237869282a2ccd",
+                    "scheduler_active": "122f5d1779991960f3a73a90b48e14c4 122f5d1779991960f3a73a90b48e14c4",
+                    "scheduler_never": "df9462e0f059f25e597700d360f36e9f df9462e0f059f25e597700d360f36e9f",
                     "scheduler_not_needed": "e870a80819a57d389cdfd4cbb1eaa419 e870a80819a57d389cdfd4cbb1eaa419",
-                    "scheduler_stale": "a5a6c5b4b68e98cdd358db64fc636545 a5a6c5b4b68e98cdd358db64fc636545",
+                    "scheduler_stale": "e7fdd2daf70a1700c28a4424fc00d9e5 e7fdd2daf70a1700c28a4424fc00d9e5",
                     "updates_quiet": "a63ed27602c2baa8c68cf1508c0cb6cd a63ed27602c2baa8c68cf1508c0cb6cd",
                     "updates_seen": "dca7b6613607039124ed0e1da0b31759 dca7b6613607039124ed0e1da0b31759",
                     "websocket_leftover": "cd60d50cde9826d62f4fabb41343e874 cd60d50cde9826d62f4fabb41343e874"
