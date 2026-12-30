@@ -3,8 +3,8 @@
         "admin": {
             "settings": {
                 "title": "Seaded",
-                "post_reward_amount": "",
-                "discussion_reward_amount": "",
+                "post_reward_amount": "Uue postituse eest antud raha",
+                "discussion_reward_amount": "Uue vestluse eest antud raha",
                 "money_name": "",
                 "min_post_length": "",
                 "exclude_mentions_from_length": "",
@@ -17,56 +17,56 @@
                 "reward_self_like": ""
             },
             "permissions": {
-                "edit_money_label": "",
-                "disable_money_label": "",
-                "query_others_history": ""
+                "edit_money_label": "Muuda raha",
+                "disable_money_label": "Lülita rahalised auhinnad välja",
+                "query_others_history": "Teiste raha ajaloo vaatamine"
             },
             "remove_money_trigger": [
-                "",
-                "",
-                ""
+                "Ära kunagi eemalda raha",
+                "Kui vestlus või postitus on peidetud või taastatud (vaikeväärtus)",
+                "Kui postitus või vestlus kustutatakse"
             ]
         },
         "forum": {
-            "nav": "",
-            "title": "",
-            "list-empty": "",
+            "nav": "Raha ajalugu",
+            "title": "Raha ajalugu",
+            "list-empty": "Andmeid ei leitud",
             "money-list-load-more": "",
             "money-history": {
                 "discussion-deleted": "",
-                "discussion-hidden": "",
-                "discussion-restored": "",
-                "discussion-reward": "",
-                "manual-adjustment": "",
-                "manual-adjustment-with-reason": "",
-                "post-deleted": "",
-                "post-hidden": "",
-                "post-liked": "",
-                "post-restored": "",
-                "post-reward": "",
-                "post-unliked": ""
+                "discussion-hidden": "Vähendamine vestluse peitmisel",
+                "discussion-restored": "Tasu vestluse taastamise eest",
+                "discussion-reward": "Vestluse tasu",
+                "manual-adjustment": "Saldo käsitsi muutmine",
+                "manual-adjustment-with-reason": "Käsitsi muutmine: {reason}",
+                "post-deleted": "Vähendamine postituse kustutamisel",
+                "post-hidden": "Vähendamine postituse peitmisel",
+                "post-liked": "Postituse meeldimise tasu",
+                "post-restored": "Postituse taastamise tasu",
+                "post-reward": "Postituse tasu",
+                "post-unliked": "Vähendamine postituse mittemeeldimisel"
             },
             "record": {
                 "from": "",
-                "money-out": "",
-                "money-in": "",
-                "money-list-type": "",
-                "money-list-assign-at": "",
-                "money-list-id": "",
-                "money-list-from-user": "",
-                "money-list-target-user": "",
-                "money-list-amount": "",
-                "money-list-transfer-notes": "",
-                "money-list-balance": ""
+                "money-out": "Laadimine",
+                "money-in": "Tasu",
+                "money-list-type": "Liik",
+                "money-list-assign-at": "Aeg",
+                "money-list-id": "ID",
+                "money-list-from-user": "Operaator",
+                "money-list-target-user": "Opereerimise konto",
+                "money-list-amount": "Summa",
+                "money-list-transfer-notes": "Eesmärk",
+                "money-list-balance": "Saldo"
             },
             "user_controls": {
-                "money_button": ""
+                "money_button": "Muuda raha"
             },
             "modal": {
-                "title": "",
-                "current": "",
-                "reason": "",
-                "reason_placeholder": "",
+                "title": "{username} raha",
+                "current": "Praegune:",
+                "reason": "Põhjus /Märkus (valikuline)",
+                "reason_placeholder": "Selgita, miks see muudatus tehti...",
                 "submit_button": "=> core.ref.save_changes"
             }
         }
