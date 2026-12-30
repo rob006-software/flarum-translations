@@ -188,8 +188,8 @@
                     "offer_label": "Udostępniaj",
                     "offer_scheme_label": "Udostępniaj: {scheme}"
                 },
-                "phone_header_logo_help": "",
-                "phone_header_logo_label": "",
+                "phone_header_logo_help": "Nawigacja strony zostanie przeniesiona do wiersza pod logo, który chowa się podczas przewijania w dół i pojawia się ponownie podczas przewijania w górę. Gdy ta opcja jest wyłączona lub telefon jest trzymany poziomo, nawigacja znajduje się w nagłówku, a logo w menu. To nowa funkcja, która może się jeszcze zmienić.",
+                "phone_header_logo_label": "Pokaż logo w nagłówku na telefonach",
                 "open_as_app_help": "Telefony otwierają forum z ekranu głównego w osobnym oknie, bez paska narzędzi przeglądarki, i podczas wczytywania wyświetlają ekran powitalny: ikonę aplikacji na tle ekranu powitalnego – tak samo na iPhone’ach, iPadach i Androidzie. Wymaga ikony aplikacji.",
                 "open_as_app_label": "Otwieraj jako aplikację z ekranu głównego",
                 "sections": {
@@ -206,7 +206,7 @@
                         "label": "Logo i ikony"
                     },
                     "theme_options": {
-                        "label": ""
+                        "label": "Opcje motywu"
                     }
                 },
                 "show_theme_selector_help": "Goście mogą zmieniać motyw tylko w tym miejscu. Zarejestrowani użytkownicy mogą to zrobić również w swoich ustawieniach.",
@@ -748,7 +748,7 @@
                 "incorrect_password_message": "Podane hasło jest nieprawidłowe.",
                 "submit_button": "=> core.ref.save_changes",
                 "title": "=> core.ref.change_email",
-                "too_many_requests_message": ""
+                "too_many_requests_message": "=> core.ref.too_many_attempts_message"
             },
             "change_password": {
                 "send_button": "Wyślij link do zmiany hasła",
@@ -922,7 +922,7 @@
                 "newest_button": "=> core.ref.newest",
                 "oldest_button": "=> core.ref.oldest",
                 "relevance_button": "=> core.ref.relevance",
-                "toggle_dropdown_accessible_label": ""
+                "toggle_dropdown_accessible_label": "Zmień sortowanie listy postów"
             },
             "posts": {
                 "meta_title_text": "Wyniki wyszukiwania postów",
@@ -1493,7 +1493,7 @@
             "start_a_discussion": "Rozpocznij dyskusję",
             "title_az": "Tytuł (A–Z)",
             "title_za": "Tytuł (Z–A)",
-            "too_many_attempts_message": "",
+            "too_many_attempts_message": "Zbyt wiele prób. Odczekaj kilka minut i spróbuj ponownie.",
             "too_many_login_attempts_message": "Zbyt wiele nieudanych prób logowania. Odczekaj kilka minut i spróbuj ponownie.",
             "too_many_password_reset_requests_message": "Zbyt wiele próśb o zmianę hasła. Poczekaj kilka minut, a następnie spróbuj ponownie.",
             "top": "Najbardziej aktywne",
