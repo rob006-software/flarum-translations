@@ -18,14 +18,14 @@
                 "at_label": "",
                 "repeat_label": "",
                 "every_label": "",
-                "hours": "",
-                "days": "",
-                "every_help": "",
-                "times_label": "",
+                "hours": "{count, plural, one {tund} other {tundi}}",
+                "days": "{count, plural, one {päev} other {päeva}}",
+                "every_help": "Vähemalt {hours, plural, one {# tund} other {# tundi}} lahus.",
+                "times_label": "Kui palju kordi",
                 "times_placeholder": "",
                 "limits_help": "",
-                "save_button": "",
-                "cancel_button": "",
+                "save_button": "Salvesta plaan",
+                "cancel_button": "Tühista plaan",
                 "saved_alert": "",
                 "cancelled_alert": ""
             }
@@ -33,22 +33,22 @@
         "lib": {
             "log": {
                 "empty": "",
-                "when": "",
-                "discussion": "",
+                "when": "Millal",
+                "discussion": "Vestlus",
                 "by": "",
-                "how": "",
-                "deleted": "",
-                "more": "",
+                "how": "Kuidas",
+                "deleted": "[kustutatud]",
+                "more": "Laadi rohkem",
                 "source": {
-                    "manual": "",
-                    "scheduled": "",
-                    "auto": ""
+                    "manual": "Käsitsi",
+                    "scheduled": "Planeeritud",
+                    "auto": "Kordamine"
                 }
             }
         },
         "admin": {
             "settings": {
-                "cooldown_label": "",
+                "cooldown_label": "Rahunemine (tundides)",
                 "cooldown_help": "",
                 "daily_label": "",
                 "daily_help": "",
@@ -58,7 +58,7 @@
             "groups": {
                 "label": "",
                 "help": "",
-                "group": "",
+                "group": "Grupp",
                 "cooldown": "",
                 "daily": ""
             },
