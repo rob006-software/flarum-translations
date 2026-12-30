@@ -157,7 +157,7 @@
                 "body": ""
             },
             "exported_by_other": {
-                "subject": "",
+                "subject": "Sinu andmed on eksporditud",
                 "body": ""
             }
         },
@@ -187,11 +187,11 @@
                 "export_data_help": "Andmete eksportimine väljastab allalaaditava faili, milles on kõik sinu kontoga seotud informatsioon. See hõlmab postitusi, kommentaare ja profiili andmeid.",
                 "request_erasure_button": "Kusuta konto",
                 "request_erasure_help": "Andmete kustutamise korral kustutatakse kõik sinu konto ja sellega seotud andmed. See toiming on pöördumatu. Enne jätkamist veendu, et oled salvestanud kõik info mida sa soovid alles hoida.",
-                "view_erasure_request_button": ""
+                "view_erasure_request_button": "Vaata kustutamise päringut"
             },
             "process_erasure": {
-                "confirm": "Oled sa kindel, et soovid kustutada kasutaja {name} konto režiimis {mode}?",
-                "confirm_title": "",
+                "confirm": "See konto kustutatakse {mode} režiimis. Seda tegevust ei saa tagasi võtta.",
+                "confirm_title": "Kas kustutada {name} konto?",
                 "title": "Protsessi kustutamise nõue",
                 "text": "{name} on küsinud konto kustutamist.",
                 "comments_label": "Kommentaarid (valikuline)",
@@ -200,9 +200,9 @@
                 "requested_at": "Päringu kuupäev: {date}",
                 "confirmed_at": "Kinnitatud: {date}",
                 "eligible_at": "Sobib automaatseks töötlemiseks: {date}",
-                "kept_anonymization": "",
-                "kept_deletion": "",
-                "auto_processing_failed": ""
+                "kept_anonymization": "{username} valis kasutaja anonümiseerimise, aga see ebaõnnestus. Automaatne töötlemine kasutab seda meetodit uuesti.",
+                "kept_deletion": "{username} valis kasutaja kustutamise, aga see ebaõnnestus. Automaatne töötlemine kasutab seda meetodit uuesti.",
+                "auto_processing_failed": "Automaatne töötlemine ebaõnnestus mitmel korral ja nõuab käsitsi tegevust."
             },
             "request_erasure": {
                 "title": "Nõua konto kustutamist",
@@ -210,14 +210,14 @@
                 "status": {
                     "awaiting_user_confirmation": "Sa peaks olema saanud kirja, millega saad kinnitada oma konto kustutamise soovi.\n",
                     "user_confirmed": "Oled kinnitanud oma konto kustutamise soovi. See toiming tehakse ära 30 päeva jooksul vastavalt GDPR nõuetele.\n",
-                    "processing": ""
+                    "processing": "Sinu konto kustutamise päring on praegu töötlemisel.\n"
                 },
                 "text": "Kui su soov on kätte saadud ja kinnitanud siis admin vaatab sinu päringu 30 päeva jooksul üle vastavalt GDPR nõuetele.",
                 "password_label": "Kinnita parooli",
                 "reason_label": "Põhjus (valikuline)",
                 "cancel_button": "Tühista päring",
                 "request_button": "Nõua kustutamist",
-                "too_many_requests_message": ""
+                "too_many_requests_message": "=> core.ref.too_many_attempts_message"
             },
             "notification": {
                 "export-ready": "Sinu andmete eksport kasutajakonto {username} andmetega on valmis allalaadimiseks."
