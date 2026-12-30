@@ -14,7 +14,7 @@
             },
             "sections": {
                 "discover": {
-                    "title": "Lisaprogrammid",
+                    "title": "Otsi lisaprogramme",
                     "search": "Otsi teenusest Packagist Flarumi lisaprogrammi",
                     "search_button": "Otsi",
                     "hint": "",
@@ -28,18 +28,18 @@
                     "open_packagist": "{name} saidil Packagist",
                     "tabs": {
                         "label": "Näita",
-                        "all": "Kõik",
+                        "all": "Kõik lisaprogrammid",
                         "themes": "Teemad",
                         "languages": "Keeled",
                         "widgets": "Vidinad",
-                        "libraries": "",
+                        "libraries": "Teegid",
                         "discover": "Avasta",
                         "extensions": "Lisaprogrammid"
                     },
                     "extension": {
                         "downloads": "",
                         "badges": {
-                            "abandoned": "Hüljatud",
+                            "abandoned": "hüljatud",
                             "fof": "Flarumi sõbrad (FoF)",
                             "flarum": "Flarum"
                         },
@@ -57,7 +57,7 @@
                         "incompatible_why": "",
                         "unknown": "ei saanud kontrollida",
                         "needs_stability": "",
-                        "prerelease": "",
+                        "prerelease": "{version} — eelväljalase",
                         "checking": "Kontrollimine…"
                     },
                     "searching": "Otsimine…",
@@ -70,13 +70,13 @@
                     "title": "Paigaldatud ({count})"
                 },
                 "queue": {
-                    "title": "Järjekord",
+                    "title": "Hiljutised uuendused",
                     "flarum": "Flarum",
                     "none": "Ühtegi ülesannet pole veel.",
                     "operations": {
-                        "extension_install": "Paigalda laiendus",
-                        "extension_remove": "Eemalda laiendus",
-                        "extension_update": "Uuenda laiendust",
+                        "extension_install": "Paigaldatud",
+                        "extension_remove": "Eemaldatud",
+                        "extension_update": "Uuendatud",
                         "update_check": "Kontrolli uuendusi",
                         "update_global": "Uuenda kõiki tarkvarapakette",
                         "update_major": "Peamine uuendus",
@@ -84,7 +84,7 @@
                         "why_not": "Analüüsi, miks paketti ei saa uuendada"
                     },
                     "statuses": {
-                        "failure": "Ebaõnnestus",
+                        "failure": "Peatatud",
                         "rolled_back": "Tühistatud",
                         "success": "Korras",
                         "pending": "Ootel",
@@ -116,8 +116,8 @@
                 }
             },
             "extensions": {
-                "install": "Paigalda uus laiendus",
-                "already_installed": "See lisaprogramm on juba paigaldatud",
+                "install": "Paigalda",
+                "already_installed": "paigaldatud",
                 "update": "Uuenda",
                 "update_one": "Uuenda {name}",
                 "repin_confirm_title": "",
@@ -147,7 +147,7 @@
                 "update_hard_label": "Karm uuendus"
             },
             "updater": {
-                "up_to_date": "Ootel uuendusi pole.",
+                "up_to_date": "Kõik kontrollitav on ajakohane.",
                 "some_newer": "",
                 "core_newer": "Flarumil endal on uuem versioon.",
                 "some_newer_and_core": "",
@@ -163,13 +163,13 @@
                     "open": "Vaata",
                     "dismiss": "Mitte nüüd"
                 },
-                "flarum": "Flarumi tuum",
+                "flarum": "Flarum ise",
                 "core": {
                     "running": "See foorum kasutab Flarumi versiooni {version}.",
                     "current": "PÄrast viimast kontrollimist pole uuemat Flarumi versiooni avaldatud.",
                     "update_to": "Uuenda Flarum versioonile {version}",
-                    "confirm_title": "",
-                    "confirm": "Kas uuendada Flarum versioonilt {from} versioonile {to}?{count, plural, =0 {} one { Sellega koos uuendatakse ka # allpool loetletud laiendus, kuna selle praegune versioon ei toeta uut Flarumit.} other { Sellega koos uuendatakse ka # allpool loetletud laiendust, kuna nende praegused versioonid ei toeta uut Flarumit.}} Kui sait pärast seda ei tööta, taastatakse eelmine seis.",
+                    "confirm_title": "Kas uuendada Flarum versioonile {version}?",
+                    "confirm": "Kas uuendada Flarum kohe versioonilt {from}?{count, plural, =0 {} one { Sellega koos uuendatakse ka # allpool loetletud laiendus, kuna selle praegune versioon ei toeta uut Flarumit.} other { Sellega koos uuendatakse ka # allpool loetletud laiendust, kuna nende praegused versioonid ei toeta uut Flarumit.}} Kui sait pärast seda ei tööta, taastatakse eelmine seis.",
                     "preflight": "",
                     "failed": "",
                     "blocked": "",
@@ -230,13 +230,13 @@
                 },
                 "details": "Uuendamise üksikasjad",
                 "new_lines": "",
-                "log_label": "",
+                "log_label": "Uuenduste logi",
                 "start_failed": "",
                 "phases_label": "Edenemine",
                 "phases": {
-                    "plan": "",
+                    "plan": "Kontrollime, et mis muutus",
                     "fetch": "Allalaadimine",
-                    "apply": "",
+                    "apply": "Failide väljavahetamine",
                     "finalise": "Lõpetamine"
                 },
                 "working_out": "",
@@ -245,7 +245,7 @@
                     "check_the_site": "Saidi kontrollimine",
                     "work_out_what_changes": "Vaatame, mis on muutunud",
                     "check_file_permissions": "Faili õiguste kontrollimine",
-                    "put_the_new_files_in_place": "",
+                    "put_the_new_files_in_place": "Uute failide paika panemine",
                     "register": "Composeri sissekannete uuendamine",
                     "migrations": "Andmebaasi kolimise käivitamine",
                     "assets": "",
@@ -253,13 +253,13 @@
                     "code_cache": "PHP koodi vahemälu tühjendamine",
                     "other_extensions": "",
                     "check_the_site_again": "Saidi uuesti kontrollimine",
-                    "tidy_the_trash": ""
+                    "tidy_the_trash": "Vanade koopiate puhastamine"
                 },
-                "failed_at": "",
-                "failed_at_step": "",
+                "failed_at": "See peatus etapis: {step}",
+                "failed_at_step": "See peatus kohas: {phase} → {step}",
                 "roll_back": "Tühista see uuendus",
-                "roll_back_confirm_title": "",
-                "roll_back_confirm_button": "",
+                "roll_back_confirm_title": "Kas tühistada see uuendus?",
+                "roll_back_confirm_button": "Tühista",
                 "roll_back_confirm": "",
                 "roll_back_confirm_db": "",
                 "rollback_failed": "",
@@ -272,22 +272,22 @@
                 "cannot_reach_short": "",
                 "cannot_reach": "",
                 "poll_paused": "",
-                "keep_trying": "",
+                "keep_trying": "Jätka proovimist",
                 "swapping_now": "",
-                "stop": "",
-                "stop_confirm_title": "",
-                "stop_confirm_button": "",
+                "stop": "Peata uuendamine",
+                "stop_confirm_title": "Kas peatada see uuendamine?",
+                "stop_confirm_button": "Peata",
                 "stop_confirm": "",
-                "stop_failed": "",
+                "stop_failed": "Selle uuenduse peatamine ebaõnnestus.",
                 "rolling_back": "Tühistamine…"
             },
             "composer": {
-                "title": "Composer",
+                "title": "Allikad",
                 "config_failed": "",
                 "add_repository_label": "Lisa hoidla",
                 "remove_repository_label": "Eemalda {name}",
                 "repositories": {
-                    "label": "Hoidlad",
+                    "label": "Kuhu Composer vaatab",
                     "help": "Lisa hoidlaid, millest lisaprogramme paigaldada. See on funktsioon asjatundjatele. Ära lisa hoidlaid, mis pole usaldusväärsed, kuna selle kaudu võidakse sinu serveris käivitada pahatahtliku koodi.\n",
                     "none": "",
                     "stat": "",
@@ -299,10 +299,10 @@
                     "duplicate": "See hoidla on juba loetletud.",
                     "will_add": "Lisab {name} hoidlast {where}.",
                     "types": {
-                        "vcs": "vcs",
-                        "composer": "composer",
-                        "path": "kaust",
-                        "artifact": ""
+                        "vcs": "Git hoidla",
+                        "composer": "Composeri hoidla",
+                        "path": "Kaust selles serveris",
+                        "artifact": "Kaust või paki arhiivid"
                     },
                     "type_help": {
                         "vcs": "GitHub, GitLab, Bitbucket või mõni Git host",
@@ -322,14 +322,14 @@
                     }
                 },
                 "minimum_stability": {
-                    "label": "Minimaalne stabiilsus",
+                    "label": "Kui lõpetatud see väljaanne peab olema",
                     "help": "Seda liiki pakette pole lubatud paigaldada. Muuda seda ainult siis kui sa tõesti tead, mida sa teed.",
                     "stat": "",
                     "recommended": "soovitatud",
                     "prefer_stable": "",
                     "prefer_stable_help": "",
                     "options": {
-                        "stable": "Stabiilne (soovitatud)",
+                        "stable": "Stabiilne",
                         "rc": "Väljalaske kandidaat",
                         "beta": "Beeta",
                         "alpha": "Alfa",
@@ -354,17 +354,17 @@
                 "edit_repository_label": "Muuda hoidlat"
             },
             "auth_config": {
-                "title": "Autentimiseviisid",
+                "title": "Autentimine",
                 "help": "",
                 "no_auth_methods_configured": "Ühtegi autentimisviisi pole seadistatud. See on valikuline funktsioon edasijõudnutele, mis võimaldab paigaldada privaatsetest hoidlatest.",
                 "stat": "",
                 "add_label": "Uus autentimisviis",
-                "edit_label": "Muuda autentimisviisi",
+                "edit_label": "Asenda",
                 "remove_host_label": "Eemalda {name}",
                 "remove_confirm_title": "",
                 "remove_confirm": "",
                 "submit_button": "Salvesta kasutajaandmed",
-                "token_stored": "",
+                "token_stored": "kontrollkood on salvestatud",
                 "username_stored": "kasutajanimi {username}",
                 "show": "Näita",
                 "hide": "Peida",
@@ -375,7 +375,7 @@
                     "token": "Kontrollkood"
                 },
                 "add_modal": {
-                    "host_placeholder": "Näidis: bearer.flarum.org",
+                    "host_placeholder": "github.org",
                     "username_placeholder": "kasutajanimi",
                     "secret_placeholder": "kontrollkood või parool",
                     "host_label": "Host",
@@ -385,8 +385,8 @@
                     "unchanged_token_placeholder": "(muutmata)"
                 },
                 "types": {
-                    "github-oauth": "GitHub OAuth",
-                    "gitlab-token": "GitLab kontrollkood",
+                    "github-oauth": "GitHubi kontrollkood",
+                    "gitlab-token": "GitLabi kontrollkood",
                     "bearer": "HTTP Bearer",
                     "http-basic": "Kasutajanimi ja parool",
                     "gitlab-oauth": "GitLab OAuth"
@@ -399,7 +399,7 @@
                 },
                 "create_github_token": "",
                 "create_gitlab_token": "",
-                "github_token_note": "",
+                "github_token_note": "Composer foorumis {forum}",
                 "write_only": "",
                 "remove_q": "Eemaldada?",
                 "delete_confirmation": "Oled sa kindel, et soovid seda autentimisviisi kustutada?",
@@ -409,9 +409,9 @@
             "trash": {
                 "title": "",
                 "help": "",
-                "size": "",
+                "size": "Võtab ruumi",
                 "size_value": "",
-                "freeable": "",
+                "freeable": "Saab nüüd puhastada",
                 "freeable_value": "{size} — {count, plural, one {# kirje} other {# kirjet}}",
                 "freeable_none": "",
                 "last": "Viimati puhastatud",
@@ -421,12 +421,12 @@
                 "days": "päeva",
                 "keep_runs": "",
                 "runs": "uuendused",
-                "prune": "",
+                "prune": "Puhasta kohe",
                 "saved": "Salvestatud.",
                 "rule": "",
                 "confirm_title": "",
                 "confirm": "",
-                "done": "",
+                "done": "{count, plural, =0 {Midagi ei vajanud eemaldamist.} one {Eemaldatu # kirje, vabastati {size}.} other {Eemaldati # kirjet, vabastati {size}.}}",
                 "failed": "",
                 "pruning": "Puhastamine…"
             },
@@ -542,9 +542,9 @@
                 "after_update_cut_off": "",
                 "after_update_failed": "",
                 "after_update_none": "",
-                "after_update_ran": "",
+                "after_update_ran": "Käivitati käsk {command}.",
                 "after_update_unknown": "",
-                "after_update_unreadable": "",
+                "after_update_unreadable": "{path} lugemine ebaõnnestus.",
                 "after_update_unwritable": "",
                 "and_more": "ja veel {count}",
                 "assets_published": "",
@@ -553,20 +553,20 @@
                 "broke_site_restored": "",
                 "caches_cleared": "",
                 "autoload_files_pruned": "",
-                "composer_failed": "",
+                "composer_failed": "Composer ebaõnnestus:",
                 "core_db_failed": "",
                 "core_db_failed_undone": "",
                 "core_db_unchanged": "",
                 "core_moved": "",
                 "core_same_version": "",
                 "downloaded": "{package} laaditi alla",
-                "flarum_command_failed": "",
+                "flarum_command_failed": "Käsk `flarum {command}` ebaõnnestus:",
                 "health_503_waiting": "",
                 "health_down_before": "",
                 "health_no_address": "",
                 "health_not_checked": "",
                 "health_ok_after": "",
-                "health_ok_before": "",
+                "health_ok_before": "Sait vastab enne, kui me alustame.",
                 "health_still_down": "",
                 "limit_joiner": "ja ",
                 "limit_memory": "",
@@ -609,13 +609,13 @@
                 "stopped_memory": "",
                 "stopped_time": "",
                 "stopped_unknown": "",
-                "the_error_was": "",
+                "the_error_was": "Tõrge oli: {error}",
                 "replaced_core_class": "",
                 "tidy_left": "",
                 "tidy_no_storage": "",
                 "tidy_nothing": "",
                 "tidy_removed": "",
-                "tidy_rest_tonight": "",
+                "tidy_rest_tonight": "Ülejäänu puhastatakse täna.",
                 "wait_too_long": "",
                 "waiting_reread": "",
                 "web_cache_cleared": "",
@@ -636,21 +636,21 @@
                 "repo_bad_url": "",
                 "repo_exists": "",
                 "repo_insecure": "",
-                "repo_missing": "",
+                "repo_missing": "Seda hoidlat pole failis composer.json.",
                 "repo_needs_url": "",
                 "repo_path_not_url": "",
                 "repo_type_unsupported": "",
                 "stability_invalid": "",
                 "takes_effect_next_time": "",
                 "unknown_credential_type": "",
-                "unknown_error": ""
+                "unknown_error": "tundmatu tõrge"
             },
             "core": {
                 "no_lock": ""
             },
             "discover": {
                 "unexpected": "",
-                "unreachable": ""
+                "unreachable": "Teenusega Packagist ei saadud ühendust."
             },
             "fetch": {
                 "checksum": "",
@@ -674,7 +674,7 @@
             "fs": {
                 "create_failed": "",
                 "read_failed": "",
-                "remove_failed": "",
+                "remove_failed": "Kausta {path} eemaldamine ebaõnnestus.",
                 "write_failed": ""
             },
             "git": {
@@ -683,9 +683,9 @@
                 "git_only": ""
             },
             "health": {
-                "answered": "",
+                "answered": "Sait vastas {status}.",
                 "asked_directly": "",
-                "never_reached": "",
+                "never_reached": "Saidiga ei saadud kunagi ühendust.",
                 "no_answer": "",
                 "no_response": "vastust pole"
             },
@@ -725,11 +725,11 @@
                 "write_failed": ""
             },
             "migrations": {
-                "already_reversed": "",
+                "already_reversed": "Juba tagasi pööratud: {list}.",
                 "irreversible": "",
                 "irreversible_ext": "",
                 "none_reversed": "",
-                "reversed": "",
+                "reversed": "tagasi võetud andmebaasi muudatus {migration}",
                 "undo_stopped": ""
             },
             "opcache": {
@@ -746,7 +746,7 @@
                 "web_user": "veebiserveri kasutaja"
             },
             "php": {
-                "exit_code": "",
+                "exit_code": "väljumise kood {code}",
                 "wrong_sapi": ""
             },
             "php_path": {
@@ -761,11 +761,11 @@
                 "start_failed": "Ei suutnud käivitada käsku {command}.",
                 "the_command": "käsk",
                 "the_command_start": "Käsk",
-                "timeout": ""
+                "timeout": "{command} ei lõpetanud {seconds} sekundiga."
             },
             "prune": {
                 "base_not_dir": "",
-                "cannot_list": "",
+                "cannot_list": "Kausta {path} nimekirja laadimine ebaõnnestus.",
                 "journal_unreadable": "",
                 "not_inside": "",
                 "not_readable": "Kaust {path} pole loetav.",
@@ -786,14 +786,14 @@
                 "record_put_back": ""
             },
             "rollback": {
-                "already": "",
+                "already": "See uuendus on juba tühistatud.",
                 "busy": "",
                 "copies_gone": "",
                 "core_changed": "",
                 "lock_changed": "",
                 "manifests_changed": "",
                 "move_aside_failed": "",
-                "nothing": "",
+                "nothing": "Pole mingeid samme, mida tagasi võtta.",
                 "newer_run": "",
                 "not_writable": "",
                 "nothing_moved": "",
@@ -827,9 +827,9 @@
                 "stop_too_late": "",
                 "stop_too_late_started": "",
                 "stop_manifests_left": "",
-                "stopped_by": "",
+                "stopped_by": "Peatas {name}",
                 "queue_worker": "järjekorra töötaja",
-                "rolled_back": "",
+                "rolled_back": "Tagasi vanemale versioonile: {undone}",
                 "starting": "Alustamine",
                 "state_move_failed": "",
                 "state_write_failed": "",
@@ -851,7 +851,7 @@
                 "not_a_package": "See pole paki nimi: {package}",
                 "not_direct": "",
                 "not_enough_memory": "",
-                "nothing_selected": "",
+                "nothing_selected": "Midagi polnud valitud ning seega ka midagi ei käivitatud.",
                 "replaced": "",
                 "replaced_by": "",
                 "replaced_unchecked": "",
