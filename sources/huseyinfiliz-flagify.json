@@ -1,0 +1,61 @@
+{
+    "huseyinfiliz-flagify": {
+        "admin": {
+            "permissions": {
+                "bypass_flagify_label": "Exempt from automatic Flagify quarantine"
+            },
+            "settings": {
+                "tab_label": "Settings",
+                "heading": "Flagify moderation settings",
+                "introduction": "Configure how Flagify responds when community user flags reach your threshold. System flags from extensions such as Approval and Akismet are never counted.",
+                "threshold_label": "Flag threshold",
+                "threshold_help": "Number of community user flags required before Flagify takes action on a post.",
+                "action_mode_label": "Action when threshold is reached",
+                "action_mode_hide": "Quarantine (hide post until reviewed)",
+                "action_mode_warn": "Warning banner (collapse with Show anyway toggle)",
+                "action_mode_help_hide": "Posts reaching the threshold are hidden from everyone except their author and moderators who can view flags.",
+                "action_mode_help_warn": "Posts remain publicly accessible behind a collapsible warning notice that readers can expand voluntarily.",
+                "first_post_behavior_label": "Opening post behavior",
+                "first_post_behavior_help": "Choose what happens when the first post of a discussion reaches the flag threshold in quarantine mode.",
+                "first_post_hide_discussion": "Quarantine the entire discussion",
+                "first_post_hide_post_only": "Quarantine the opening post only",
+                "first_post_exempt": "Exempt opening posts from automatic action",
+                "auto_restore_label": "Automatically restore when flags are dismissed",
+                "auto_restore_help": "When enabled, dismissing flags below the threshold automatically clears the quarantine or warning and marks the post as reviewed.",
+                "info_mode_hide": "Quarantine mode isolates posts using Flarum's native privacy flag without touching flarum/approval state. Discussion, user, and tag counters update automatically.",
+                "info_mode_warn": "Warning mode keeps posts public and preserves all forum counters, while displaying a warning banner and collapsing the post body by default.",
+                "info_first_post_hide_discussion": "If an opening post is quarantined, the entire discussion is hidden from public listings and counters until restored.",
+                "info_first_post_hide_post_only": "If an opening post is quarantined, the discussion stays open when replies exist. Single-post discussions remain visible only to the author and flag moderators.",
+                "info_first_post_exempt": "Opening posts are ignored by automatic Flagify actions and must be handled manually by moderators.",
+                "info_review_immunity": "Once a moderator restores a post or dismisses its flags, it cannot be re-quarantined by flags unless the author subsequently edits the post."
+            }
+        },
+        "forum": {
+            "badge": {
+                "quarantined_tooltip": "Hidden pending moderator review"
+            },
+            "post": {
+                "status_hidden": "Under review",
+                "status_warn": "Reported",
+                "quarantined_notice": "This post has been temporarily hidden due to community reports and is awaiting moderator review.",
+                "warned_notice": "This post has been reported by the community and is awaiting moderator review.",
+                "show_anyway_button": "Show post anyway",
+                "hide_button": "Hide post"
+            },
+            "post_controls": {
+                "restore_button": "Restore post",
+                "clear_warning_button": "Clear warning"
+            }
+        }
+    },
+    "flarum-audit": {
+        "lib": {
+            "browser": {
+                "flagify": {
+                    "post_quarantined": "Flagify quarantined {postuser}'s {post} in {discussion}",
+                    "post_restored": "Restored {postuser}'s {post} in {discussion} from Flagify quarantine"
+                }
+            }
+        }
+    }
+}

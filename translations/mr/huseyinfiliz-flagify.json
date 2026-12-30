@@ -1,0 +1,61 @@
+{
+    "huseyinfiliz-flagify": {
+        "admin": {
+            "permissions": {
+                "bypass_flagify_label": ""
+            },
+            "settings": {
+                "tab_label": "",
+                "heading": "",
+                "introduction": "",
+                "threshold_label": "",
+                "threshold_help": "",
+                "action_mode_label": "",
+                "action_mode_hide": "",
+                "action_mode_warn": "",
+                "action_mode_help_hide": "",
+                "action_mode_help_warn": "",
+                "first_post_behavior_label": "",
+                "first_post_behavior_help": "",
+                "first_post_hide_discussion": "",
+                "first_post_hide_post_only": "",
+                "first_post_exempt": "",
+                "auto_restore_label": "",
+                "auto_restore_help": "",
+                "info_mode_hide": "",
+                "info_mode_warn": "",
+                "info_first_post_hide_discussion": "",
+                "info_first_post_hide_post_only": "",
+                "info_first_post_exempt": "",
+                "info_review_immunity": ""
+            }
+        },
+        "forum": {
+            "badge": {
+                "quarantined_tooltip": ""
+            },
+            "post": {
+                "status_hidden": "",
+                "status_warn": "",
+                "quarantined_notice": "",
+                "warned_notice": "",
+                "show_anyway_button": "",
+                "hide_button": ""
+            },
+            "post_controls": {
+                "restore_button": "",
+                "clear_warning_button": ""
+            }
+        }
+    },
+    "flarum-audit": {
+        "lib": {
+            "browser": {
+                "flagify": {
+                    "post_quarantined": "",
+                    "post_restored": ""
+                }
+            }
+        }
+    }
+}
