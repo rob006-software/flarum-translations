@@ -731,7 +731,7 @@
                 "unlimited": "unbegrenzt"
             },
             "installed": {
-                "rewrite_failed": ""
+                "rewrite_failed": "Die Datei „vendor/composer/installed.json“ konnte nicht überschrieben werden."
             },
             "journal": {
                 "append_failed": "",
@@ -748,7 +748,7 @@
                 "undo_stopped": ""
             },
             "opcache": {
-                "cleared": "",
+                "cleared": "Der Compiled-Code-Cache von PHP wurde geleert, damit die neuen Dateien verwendet werden.",
                 "cli_delay": "",
                 "cli_restart": "",
                 "fine": "",
@@ -761,8 +761,8 @@
                 "web_user": ""
             },
             "php": {
-                "exit_code": "",
-                "wrong_sapi": ""
+                "exit_code": "Exit-Code {code}",
+                "wrong_sapi": "meldet SAPI „{sapi}“, kein CLI"
             },
             "php_path": {
                 "not_absolute": "Gib den vollständigen Pfad ein, beginnend mit /.",
