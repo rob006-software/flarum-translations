@@ -8791,11 +8791,15 @@
     "huseyinfiliz-bump.json": {
         "huseyinfiliz-bump": {
             "admin": {
+                "absorber_tags_label": "d41d8cd98f00b204e9800998ecf8427e 97c355a7f532a0b197750a89f0d4af32",
                 "enable_absorber_label": "5e39d9051e21123ca58eb8d40f1ed7c9 5e39d9051e21123ca58eb8d40f1ed7c9",
                 "enable_manual_label": "b8251a67bf6fa616af761e4d4a7c9f2e b8251a67bf6fa616af761e4d4a7c9f2e",
                 "manual_bump_tags_label": "c707108e2a00f675a57e0a3747eb6473 c707108e2a00f675a57e0a3747eb6473",
+                "manual_cooldown_help": "d41d8cd98f00b204e9800998ecf8427e 939d0d71015501c2e49d9117ca2e6816",
+                "manual_cooldown_label": "d41d8cd98f00b204e9800998ecf8427e 29fb9d027df824cf412aabacc759851a",
                 "settings": {
                     "section_absorber": "d1dc662521186161085da43bf09cdc5d d1dc662521186161085da43bf09cdc5d",
+                    "section_bypass": "d41d8cd98f00b204e9800998ecf8427e 2a3de8dd2165a454b8008a0ca8a74d92",
                     "section_manual": "1a5306f291b10bcd2a7e4c730d81c581 1a5306f291b10bcd2a7e4c730d81c581",
                     "section_quota": "ab57791f03958b75af7e8217eacff104 ab57791f03958b75af7e8217eacff104"
                 },
@@ -8812,6 +8816,7 @@
                 "tabs": {
                     "absorber": "59988751eea31359e0983b22e1531b70 59988751eea31359e0983b22e1531b70",
                     "bump": "bee15c7152b97e9e0207c10e75434dee bee15c7152b97e9e0207c10e75434dee",
+                    "group_overrides": "d41d8cd98f00b204e9800998ecf8427e 4580a34bb8d93ff9049261fbb696b388",
                     "recent_bumps": "d238451cb8d641da824b4bcc533b8740 d238451cb8d641da824b4bcc533b8740"
                 }
             }
@@ -9279,6 +9284,27 @@
     },
     "huseyinfiliz-pickem.json": {
         "huseyinfiliz-pickem": {
+            "admin": {
+                "permissions": {
+                    "make_picks": "d41d8cd98f00b204e9800998ecf8427e 160e765ed861b5d1c2fc980003d08863",
+                    "manage": "d41d8cd98f00b204e9800998ecf8427e c1918e2d991ebb45ab46d376bc9be859",
+                    "view_page": "d41d8cd98f00b204e9800998ecf8427e 672018222fc7d588b5965a282488e451"
+                },
+                "settings": {
+                    "recalc_btn": "d41d8cd98f00b204e9800998ecf8427e 869c76f228aadd65e5b503846f0fd2d6",
+                    "recalc_confirm": "d41d8cd98f00b204e9800998ecf8427e 12acbfad98d780531619ca6968ec168a",
+                    "recalc_help": "d41d8cd98f00b204e9800998ecf8427e 5f3c6ff3a34fbd8aec1a836f0932b1bc",
+                    "recalc_queued": "d41d8cd98f00b204e9800998ecf8427e 4ccbe44fcece93bdf3923c24e7241603",
+                    "reverse_display_help": "d41d8cd98f00b204e9800998ecf8427e 30fa356c60127784169058109630a35d",
+                    "reverse_display_label": "d41d8cd98f00b204e9800998ecf8427e e48f20c85a9032eb395c1ffebc75b76b"
+                }
+            },
+            "forum": {
+                "notification": "d41d8cd98f00b204e9800998ecf8427e 3221a78d4445baa1d261766b9b73ebe4",
+                "picks": {
+                    "your_pick": "d41d8cd98f00b204e9800998ecf8427e 652c435038a368fa4af9b2672bc246bc"
+                }
+            },
             "lib": {
                 "actions": {
                     "create": "9a08cb504f9ba9dc0a3075fee8aafca0 9a08cb504f9ba9dc0a3075fee8aafca0",
@@ -9299,25 +9325,32 @@
                     "draw": "44db54b9e29973f6df648e1657ec1e90 44db54b9e29973f6df648e1657ec1e90",
                     "home": "41ec272c9ce7b19a1ba2e6dfd2c38b39 41ec272c9ce7b19a1ba2e6dfd2c38b39",
                     "match": "4bd00b67454fe223db3815ec8994d372 4bd00b67454fe223db3815ec8994d372",
-                    "pick": "c750f9f8d5deaecc9162be3abdb7c95f c750f9f8d5deaecc9162be3abdb7c95f",
+                    "pick": "c750f9f8d5deaecc9162be3abdb7c95f fa287e511ee21b33aa352b30ab09d12b",
                     "points": "41dd6f3f2dc1328049caa0597ae346d0 41dd6f3f2dc1328049caa0597ae346d0",
                     "result": "cbdbdb72014d1074733ebb6e458c3eb8 cbdbdb72014d1074733ebb6e458c3eb8",
                     "score": "766dcd7b0be8fe5f3eec1bb6ab15ccbc 766dcd7b0be8fe5f3eec1bb6ab15ccbc",
                     "season": "ef844630e43838e2ca5ac8d82ad26990 ef844630e43838e2ca5ac8d82ad26990",
                     "status": "ec53a8c4f07baed5d8825072c89799be ec53a8c4f07baed5d8825072c89799be",
                     "team": "ac848fa228f49ba2b8a5fbd76596817d ac848fa228f49ba2b8a5fbd76596817d",
-                    "vs": "f033703ab5bc4bd4d1c3a85830786d2f f033703ab5bc4bd4d1c3a85830786d2f",
+                    "vs": "f033703ab5bc4bd4d1c3a85830786d2f 73c18c59a39b18382081ec00bb456d43",
                     "week": "14098f9512325d19b99b3b99417aed1f 14098f9512325d19b99b3b99417aed1f"
                 },
                 "filters": {
-                    "all": "2bca61615ad4e3e8c668c33b238a99c8 2bca61615ad4e3e8c668c33b238a99c8"
+                    "all": "2bca61615ad4e3e8c668c33b238a99c8 2bca61615ad4e3e8c668c33b238a99c8",
+                    "newest": "d41d8cd98f00b204e9800998ecf8427e 137dfd061c7dea15cd29565ffd5c1d91",
+                    "oldest": "d41d8cd98f00b204e9800998ecf8427e 29038574b40316bb5e0d4bcbf737c01f",
+                    "reset": "d41d8cd98f00b204e9800998ecf8427e cf743faa66b7d448a97fbf86e7ae53d4",
+                    "sort": "d41d8cd98f00b204e9800998ecf8427e a910e0a13c9432d9eb605e533dc796b9"
                 },
                 "form": {
+                    "allow_draw": "d41d8cd98f00b204e9800998ecf8427e 875b530626cbcc5a823665293b2f7b73",
                     "away_team": "4c71f78bf59e41cb8dcb88e17fa791c9 4c71f78bf59e41cb8dcb88e17fa791c9",
                     "end_date": "fe77731bfc60054966a315d6eea6f9a9 fe77731bfc60054966a315d6eea6f9a9",
                     "home_team": "d0d2bff8de6ac407447cbe43afc69a0a d0d2bff8de6ac407447cbe43afc69a0a",
                     "logo_url": "33eff27a68dd70ce8dc82e651c820771 33eff27a68dd70ce8dc82e651c820771",
                     "name": "49ee3087348e8d44e1feda1917443987 49ee3087348e8d44e1feda1917443987",
+                    "no_week": "d41d8cd98f00b204e9800998ecf8427e 7d08ec2b368d85410d00da3e1de642fc",
+                    "search_team": "d41d8cd98f00b204e9800998ecf8427e 24d23d8249cb9bd63b01c5d4c7d2642f",
                     "select_season": "44ea7616b8e9b902a83346576d129249 44ea7616b8e9b902a83346576d129249",
                     "select_team": "0fa0979f14ed40f964d5c8d1a4331c79 0fa0979f14ed40f964d5c8d1a4331c79",
                     "select_week": "0a327b0eb04ee18fe60fb27f65343eda 0a327b0eb04ee18fe60fb27f65343eda",
@@ -9338,23 +9371,44 @@
                     "total": "aef861567249aa92cb5810887bdd3808 aef861567249aa92cb5810887bdd3808",
                     "week_number": "e5c33b0b182b953c8148d374dbbfa07f e5c33b0b182b953c8148d374dbbfa07f"
                 },
+                "messages": {
+                    "delete_confirm": "d41d8cd98f00b204e9800998ecf8427e ab95136b947ee31c7e97c1174bfc3b06",
+                    "deleted": "d41d8cd98f00b204e9800998ecf8427e 8afa697c65702a32c82ff326c5069889",
+                    "in_use": "d41d8cd98f00b204e9800998ecf8427e 9e3daf7f820ba47b1e0b3d1cebf578c1",
+                    "invalid_outcome": "d41d8cd98f00b204e9800998ecf8427e 0568a15415e993dc5e0bc219d2c4c26c",
+                    "login_required": "d41d8cd98f00b204e9800998ecf8427e 4198c798eea05298113b5245162d435b",
+                    "no_data": "d41d8cd98f00b204e9800998ecf8427e ef5926dba723ddb3dba744a0b0a8819d",
+                    "no_matches": "d41d8cd98f00b204e9800998ecf8427e 964df406be6bfb94fad7b3cf0b0977e3",
+                    "result_saved": "d41d8cd98f00b204e9800998ecf8427e 7548a908349fef017258e44550f2be25",
+                    "same_team": "d41d8cd98f00b204e9800998ecf8427e be56a27000e7a4deecbbdcc871efc486",
+                    "saved": "d41d8cd98f00b204e9800998ecf8427e 50f1c53e48ee4eedc38949408797f58e",
+                    "slug_unique": "d41d8cd98f00b204e9800998ecf8427e a985839b8926d8b77099a50c60c6317f"
+                },
                 "nav": {
                     "leaderboard": "3800214dda3839e23e8d96b79069da82 3800214dda3839e23e8d96b79069da82",
                     "matches": "4dbd6bf38858b519ac080da88da20042 4dbd6bf38858b519ac080da88da20042",
-                    "my_picks": "eb8c9417e106f23aca5fa3157c5b6489 eb8c9417e106f23aca5fa3157c5b6489",
+                    "my_picks": "eb8c9417e106f23aca5fa3157c5b6489 5abff431f23451dcaee9edf762b117a9",
                     "pickem": "e3d698da1f0458dc3febd98203c56683 e3d698da1f0458dc3febd98203c56683",
                     "seasons": "d9e2f8a88b4524ad50d3f5ee1ba312f0 d9e2f8a88b4524ad50d3f5ee1ba312f0",
                     "settings": "27014dd1bf5fe7e41ced3bedfc4cd2aa 27014dd1bf5fe7e41ced3bedfc4cd2aa",
                     "teams": "1fe1b6cf4f52930c301b03e5a69c42c2 1fe1b6cf4f52930c301b03e5a69c42c2",
                     "weeks": "1cc332396aa4925d4b7038bc37ee3bdd 1cc332396aa4925d4b7038bc37ee3bdd"
                 },
+                "pagination": {
+                    "page_info": "d41d8cd98f00b204e9800998ecf8427e 39b565157ab13ed9ed0e9131a3725ec9"
+                },
                 "status": {
                     "closed": "3146ef88d34c499e3644508b5f904c72 3146ef88d34c499e3644508b5f904c72",
                     "correct": "62024776921d03fba81992c66cc57897 62024776921d03fba81992c66cc57897",
-                    "finished": "e5a557e11c5934e2ed68ef8e4501ba72 e5a557e11c5934e2ed68ef8e4501ba72",
+                    "finished": "e5a557e11c5934e2ed68ef8e4501ba72 0f863fc032c24a542e3b7e656c3086c9",
                     "incorrect": "1a64b568d9f94a04ae50faaebf6b5544 1a64b568d9f94a04ae50faaebf6b5544",
                     "pending": "785dd3dc38ecc4290d644a7c141e8e99 785dd3dc38ecc4290d644a7c141e8e99",
                     "scheduled": "942313bd3e7044f94de76dd6dc53f9f5 942313bd3e7044f94de76dd6dc53f9f5"
+                },
+                "time": {
+                    "days_remaining": "d41d8cd98f00b204e9800998ecf8427e efe3b98185f1d9bea9a8ff9a4acb72ad",
+                    "hours_remaining": "d41d8cd98f00b204e9800998ecf8427e 3dfd48a89b310b4b255a753e80399be6",
+                    "minutes_remaining": "d41d8cd98f00b204e9800998ecf8427e 9ac6f7290294800889bfba5dbe3eb847"
                 }
             }
         }
