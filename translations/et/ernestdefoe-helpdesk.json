@@ -10,27 +10,27 @@
                 "guides": "",
                 "both": "{first} ja {second}",
                 "placeholder": "",
-                "popular": "",
-                "shortcut": ""
+                "popular": "Populaarne:",
+                "shortcut": "Vajuta / et otsida"
             },
             "topics": {
-                "heading": "",
-                "all": "",
-                "questions": "",
-                "discussions": "",
-                "answered": ""
+                "heading": "Sirvi teemade järgi",
+                "all": "Kõik {count} teemat",
+                "questions": "{count, plural, one {# küsimus} other {# küsimust}}",
+                "discussions": "{count, plural, one {# vestlus} other {# vestlust}}",
+                "answered": "{percent}% vastatud"
             },
             "list": {
-                "heading": "",
+                "heading": "Hiljutised küsimused",
                 "asked_by": "",
                 "replies": ""
             },
             "tree": {
-                "heading": ""
+                "heading": "Teemad"
             },
             "question": {
-                "community": "",
-                "solved": "",
+                "community": "Kogukond",
+                "solved": "Lahendatud",
                 "asked": "",
                 "answers": "",
                 "replies": "",
@@ -41,25 +41,25 @@
                 "question": "",
                 "accepted": "",
                 "answers": "",
-                "replies": ""
+                "replies": "Vastused"
             },
             "solved": {
-                "question": "",
-                "yes": "",
-                "no": "",
+                "question": "Kas see lahendas sinu probleemi?",
+                "yes": "Jah",
+                "no": "Ei",
                 "count": "",
-                "thanks_yes": "",
+                "thanks_yes": "Aitäh! Tore, et see aitas.",
                 "thanks_no": "",
-                "undo": ""
+                "undo": "Tühista"
             },
             "kb": {
-                "heading": ""
+                "heading": "Teadmistebaasist"
             }
         },
         "admin": {
-            "accent_label": "",
+            "accent_label": "Aktsendi värv",
             "accent_help": "",
-            "bar_label": "",
+            "bar_label": "Päise värv",
             "bar_help": "",
             "fonts_label": "",
             "fonts_help": "",
@@ -67,11 +67,11 @@
             "hero_title_help": "",
             "hero_text_label": "",
             "hero_text_help": "",
-            "popular_label": "",
+            "popular_label": "Populaarsed otsingud",
             "popular_help": "",
             "topics_label": "",
             "topics_help": "",
-            "topic_count_label": ""
+            "topic_count_label": "Teema kaardid, mida näidata"
         }
     }
 }
