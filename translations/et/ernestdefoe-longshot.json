@@ -6,7 +6,7 @@
             "profile_tab": "Pakkumised",
             "points_only": "",
             "points_only_long": "",
-            "points": "",
+            "points": "{count, plural, one {# punkt} other {# punkti}}",
             "load_more": "Laadi rohkem",
             "odds_format": {
                 "american": "",
@@ -16,9 +16,9 @@
                 "board": "",
                 "results": "Tulemused",
                 "bets": "Minu pakkumised",
-                "exchange": "",
+                "exchange": "Vaheta",
                 "leaderboard": "Edetabel",
-                "wallet": ""
+                "wallet": "Rahakott"
             },
             "market": {
                 "moneyline": "",
@@ -49,8 +49,8 @@
             "slip": {
                 "title": "",
                 "empty": "",
-                "clear": "",
-                "remove": "",
+                "clear": "Tühjenda",
+                "remove": "Eemalda",
                 "single": "",
                 "parlay": "",
                 "stake": "",
@@ -60,7 +60,7 @@
                 "same_event": "",
                 "place": "",
                 "placed": "",
-                "not_enough": "",
+                "not_enough": "Pole piisavalt punkte",
                 "log_in": "",
                 "no_permission": ""
             },
@@ -71,15 +71,15 @@
                 "to_return": "",
                 "returned": "",
                 "status": {
-                    "open": "",
-                    "won": "",
-                    "lost": "",
+                    "open": "Avatud",
+                    "won": "Võite",
+                    "lost": "Kaotusi",
                     "push": "",
                     "void": ""
                 }
             },
             "bets": {
-                "open": "",
+                "open": "Avatud",
                 "settled": "",
                 "none": "",
                 "private": ""
@@ -88,9 +88,9 @@
                 "title": "",
                 "explain": "",
                 "open": "",
-                "mine": "",
+                "mine": "Minu",
                 "challenges": "",
-                "none": "",
+                "none": "Siin pole pakkumisi.",
                 "none_here": "",
                 "how_to_offer": ""
             },
@@ -108,15 +108,15 @@
                 "cancel_confirm": "",
                 "make_title": "",
                 "make_help": "",
-                "pick": "",
-                "pick_placeholder": "",
+                "pick": "Sinu valik",
+                "pick_placeholder": "Tee valik…",
                 "your_odds": "",
                 "your_stake": "",
                 "challenge": "",
                 "challenge_placeholder": "",
                 "preview": "",
                 "make": "",
-                "send_challenge": "",
+                "send_challenge": "Saada väljakutse",
                 "made": "",
                 "result": {
                     "back": "",
@@ -126,33 +126,33 @@
                 }
             },
             "leaderboard": {
-                "week": "",
-                "month": "",
-                "all": "",
+                "week": "See nädal",
+                "month": "See kuu",
+                "all": "Kogu aeg",
                 "balance": "",
-                "member": "",
-                "profit": "",
-                "settled": "",
+                "member": "Liige",
+                "profit": "Kasum",
+                "settled": "Pakkumised",
                 "win_rate": "",
-                "roi": "",
+                "roi": "ROI",
                 "empty": "",
                 "you": "",
                 "you_balance": ""
             },
             "wallet": {
                 "balance": "",
-                "gamification": "",
+                "gamification": "(sinu foorumi punktid)",
                 "allowance": "",
                 "allowance_add": "",
                 "allowance_topup": "",
-                "no_allowance": "",
+                "no_allowance": "Pole",
                 "collected": "",
                 "max_stake": "",
                 "daily_limit": "",
                 "daily_used": "",
                 "private": "",
-                "ledger": "",
-                "no_ledger": "",
+                "ledger": "Ajalugu",
+                "no_ledger": "Pole veel midagi.",
                 "kind": {
                     "start": "",
                     "allowance": "",
@@ -297,7 +297,7 @@
                 "add_spread": "",
                 "add_total": "",
                 "add_custom": "",
-                "save": ""
+                "save": "Salvesta"
             },
             "score": {
                 "title": "",
@@ -351,7 +351,7 @@
                 "per_minute": "",
                 "paused": "",
                 "last_error": "",
-                "save": "",
+                "save": "Salvesta",
                 "test": "",
                 "test_ok": "",
                 "test_failed": "",
@@ -370,10 +370,10 @@
                 "alt_color": "",
                 "logo": "",
                 "logo_help": "",
-                "save": "",
+                "save": "Salvesta ja lukusta",
                 "unlock": "",
                 "cancel": "",
-                "failed": ""
+                "failed": "Ei saanud meeskonda salvestada."
             },
             "limits": {
                 "title": "",
@@ -383,7 +383,7 @@
                 "daily_limit": "",
                 "allowance": "",
                 "default": "",
-                "save": "",
+                "save": "Salvesta limiidid",
                 "saved": ""
             },
             "grant": {
