@@ -187,7 +187,7 @@
                 "export_data_help": "Złożenie wniosku o eksport danych zapewni Ci możliwość pobrania kopii wszystkich informacji związanych z Twoim kontem. Obejmuje to posty, komentarze i szczegóły profilu.",
                 "request_erasure_button": "Usuń konto",
                 "request_erasure_help": "Usunięcie konta jest nieodwracalne i obejmuje wszystkie powiązane dane. Zanim przejdziesz dalej, upewnij się, że masz zapisane wszystkie treści, które chcesz zachować.",
-                "view_erasure_request_button": ""
+                "view_erasure_request_button": "Zobacz wniosek o usunięcie konta"
             },
             "process_erasure": {
                 "confirm": "Konto zostanie usunięte w trybie {mode}. Tej operacji nie można cofnąć.",
@@ -217,7 +217,7 @@
                 "reason_label": "Powód (opcjonalny)",
                 "cancel_button": "Anuluj wniosek",
                 "request_button": "Złóż wniosek o usunięcie",
-                "too_many_requests_message": ""
+                "too_many_requests_message": "=> core.ref.too_many_attempts_message"
             },
             "notification": {
                 "export-ready": "Twój eksport danych dla {username} jest teraz gotowy do pobrania."
