@@ -31,8 +31,8 @@
                 "4": "",
                 "5": "",
                 "6": "",
-                "7": "",
-                "8": "",
+                "7": "Virmalised",
+                "8": "Päikesevarjutus",
                 "9": "",
                 "10": "",
                 "11": "",
@@ -59,7 +59,7 @@
             },
             "toast": {
                 "ranked_up": "",
-                "title": ""
+                "title": "{rank} · Tase {level}"
             },
             "notification": {
                 "prestige_ready": "",
@@ -72,7 +72,7 @@
             "boost": {
                 "title_2": "",
                 "title_3": "",
-                "until": "",
+                "until": "kuni {time}",
                 "starts": "algab {time}",
                 "in_tag": "sildiga {tag}"
             },
@@ -94,12 +94,12 @@
                 "climb": "",
                 "gained": "",
                 "lifetime": "",
-                "this_week": "",
-                "week_short": "",
-                "quiet": "",
-                "quiet_short": "",
-                "next": "",
-                "max_eternal": "",
+                "this_week": "+{xp} sellel nädalal",
+                "week_short": "+{xp}",
+                "quiet": "Sellel nädalal vaikne",
+                "quiet_short": "vaikne",
+                "next": "{pct}% tasemeni {rank}",
+                "max_eternal": "Tase 100 · Igavik",
                 "can_prestige": "",
                 "banked": "",
                 "rising": "",
@@ -121,18 +121,18 @@
                 "prestige_ready": "",
                 "empty_title_all": "",
                 "empty_all": "",
-                "empty_title_month": "",
+                "empty_title_month": "Värske kuu",
                 "empty_month": "",
-                "empty_title_week": "",
+                "empty_title_week": "Värske nädal",
                 "empty_week": "",
                 "empty_title_prestiged": "",
                 "empty_prestiged": "",
-                "more": ""
+                "more": "Näita rohkem"
             },
             "profile": {
                 "tab": "",
-                "level_of": "",
-                "prestige": "",
+                "level_of": "Tase {level} / {max}",
+                "prestige": "{tier}",
                 "prestige_tier": "",
                 "to_next": "",
                 "progress": "",
@@ -141,7 +141,7 @@
                 "ready_other": "",
                 "banked": "",
                 "lifetime": "",
-                "week": "",
+                "week": "See nädal",
                 "position": "",
                 "emblems": "",
                 "no_emblems": "",
@@ -150,10 +150,10 @@
                 "show_on_board": ""
             },
             "source": {
-                "reply": "",
-                "discussion": "",
+                "reply": "Vastuseid",
+                "discussion": "Uus vestlus",
                 "like": "",
-                "best_answer": "",
+                "best_answer": "Parimad vastused",
                 "visit": "",
                 "streak": "",
                 "kudos": "",
@@ -184,22 +184,22 @@
                 "eternal_text": "",
                 "confirm": "",
                 "confirm_eternal": "",
-                "cancel": "",
+                "cancel": "Mitte nüüd",
                 "done": ""
             },
             "errors": {
                 "renown_prestige_not_ready": "",
                 "renown_not_found": "",
                 "renown_adjust_amount": "",
-                "renown_adjust_reason": "",
+                "renown_adjust_reason": "Anna põhjus.",
                 "renown_adjust_self": "",
                 "renown_boost_dates": "",
                 "renown_boost_multiplier": "",
-                "renown_icon_missing": "",
+                "renown_icon_missing": "Vali ipilt.",
                 "renown_icon_type": "",
                 "renown_icon_too_large": "",
                 "renown_replay_busy": "",
-                "renown_unknown_action": ""
+                "renown_unknown_action": "See on tundmatu toiming."
             },
             "adjust": {
                 "control": "",
@@ -208,7 +208,7 @@
                 "xp": "",
                 "xp_help": "",
                 "reason": "",
-                "submit": "",
+                "submit": "Salvesta",
                 "done": ""
             }
         },
@@ -229,10 +229,10 @@
                 "flarum-likes": "",
                 "ernestdefoe-cadence": "",
                 "ernestdefoe-kudos": "",
-                "ernestdefoe-answers": "",
+                "ernestdefoe-answers": "Vastused",
                 "ernestdefoe-testimonials": "",
                 "ernestdefoe-corkboard": "",
-                "ernestdefoe-panels": "",
+                "ernestdefoe-panels": "Paneelid",
                 "ernestdefoe-syllabus": "",
                 "ernestdefoe-rosette": ""
             },
