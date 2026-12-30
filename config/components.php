@@ -717,7 +717,7 @@ return [
 		'tag' => 'https://raw.githubusercontent.com/flarum/bbcode/v2.1.2/locale/en.yml',
 	],
 	'flarum-deck' => [
-		'tag' => 'https://raw.githubusercontent.com/flarum/deck/v2.1.1/locale/en.yml',
+		'tag' => 'https://raw.githubusercontent.com/flarum/deck/v2.1.2/locale/en.yml',
 	],
 	'flarum-emoji' => [
 		'tag' => 'https://raw.githubusercontent.com/flarum/emoji/v2.1.1/locale/en.yml',
