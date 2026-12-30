@@ -10,7 +10,7 @@
                 "advanced": {
                     "heading": "Zaawansowane",
                     "log-oauth-errors-label": "Loguj błędy OAuth",
-                    "log-oauth-errors-help": "Jeśli to ustawienie jest włączone, błędy OAuth będą rejestrowane w dzienniku Flarum. Może to pomóc w debugowaniu błędów OAuth, ale może również zawierać poufne informacje."
+                    "log-oauth-errors-help": "Nieoczekiwane błędy OAuth są zawsze zapisywane w dzienniku Flarum. Po włączeniu tej opcji będą zapisywane również te spodziewane, np. wygaśnięcie próby logowania lub próba użycia konta, które jest już powiązane."
                 },
                 "only_icons_label": "Pokaż tylko ikony w przyciskach do logowania (alternatywny układ)",
                 "update_email_from_provider_label": "Zaktualizuj adres e-mail od dostawcy",
@@ -124,10 +124,10 @@
                 "bad_verification_code": "Nieprawidłowy lub wygasły token weryfikacyjny. Spróbuj ponownie.",
                 "invalid_state": "Nieprawidłowy status. Spróbuj ponownie.",
                 "already_linked": "To konto jest już powiązane z innym użytkownikiem.",
-                "invalid_email": "",
+                "invalid_email": "Dostawca nie udostępnił adresu e-mail. Sprawdź, czy Twoje konto w tej usłudze ma potwierdzony adres e-mail, a następnie spróbuj ponownie.",
                 "provider_misconfigured": "Ta metoda logowania nie jest poprawnie skonfigurowana. Skontaktuj się z administratorami forum.",
-                "provider_unavailable": "",
-                "unknown": ""
+                "provider_unavailable": "Nie udało się połączyć z dostawcą logowania. Spróbuj ponownie później.",
+                "unknown": "Coś poszło nie tak podczas logowania za pomocą tego dostawcy. Wróć i spróbuj ponownie."
             }
         },
         "email": {

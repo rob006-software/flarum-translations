@@ -36,7 +36,7 @@
                 "recipients_skipped_text": "{count, plural, one {Nie można dodać tego odbiorcy} other {Nie można dodać tych odbiorców}}: {recipients}"
             },
             "composer": {
-                "discard_confirmation": "Wiadomość nie została wysłana. Czy na pewno chcesz ją odrzucić?",
+                "discard_confirmation": "Porzucić niewysłaną wiadomość?",
                 "placeholder": "Napisz wiadomość…",
                 "recipients": "Odbiorcy",
                 "submit_button": "Wyślij wiadomość",
@@ -74,13 +74,13 @@
                     "created_at": "Utworzono",
                     "recipients": "Uczestnicy",
                     "remove_button": "Usuń {name}",
-                    "remove_confirmation": "Czy na pewno chcesz usunąć {name} z tej konwersacji? Nie będzie jej już widzieć ani otrzymywać powiadomień o nowych wiadomościach, dopóki ktoś ponownie nie doda go do konwersacji. Napisane wcześniej wiadomości pozostaną.",
-                    "remove_confirmation_title": "",
+                    "remove_confirmation": "Ta osoba nie będzie już widzieć konwersacji ani otrzymywać powiadomień o nowych wiadomościach, dopóki ktoś nie doda jej ponownie. Napisane wcześniej wiadomości pozostaną.",
+                    "remove_confirmation_title": "Usunąć {name} z tej konwersacji?",
                     "title": "Szczegóły konwersacji"
                 },
-                "leave_confirm_button": "",
-                "leave_confirmation": "Czy na pewno chcesz opuścić tę konwersację? Nie będziesz jej już widzieć ani otrzymywać powiadomień o nowych wiadomościach. Twoje wiadomości pozostaną widoczne dla pozostałych uczestników.",
-                "leave_confirmation_title": "",
+                "leave_confirm_button": "Opuść",
+                "leave_confirmation": "Nie będziesz jej już widzieć ani otrzymywać powiadomień o nowych wiadomościach. Twoje wiadomości pozostaną widoczne dla pozostałych uczestników.",
+                "leave_confirmation_title": "Opuścić tę konwersację?",
                 "members_button": "{count, plural, one {# osoba} few {# osoby} many {# osób} other {# osoby}}",
                 "back_label": "Wróć"
             },
@@ -108,11 +108,11 @@
             },
             "message_controls": {
                 "delete_button": "=> core.ref.delete",
-                "delete_confirmation": "Czy na pewno chcesz usunąć tę wiadomość? Będzie można ją przywrócić.",
-                "delete_confirmation_title": "",
+                "delete_confirmation": "Będzie można ją przywrócić.",
+                "delete_confirmation_title": "Usunąć tę wiadomość?",
                 "delete_forever_button": "=> core.ref.delete_forever",
-                "delete_forever_confirmation": "Czy na pewno chcesz nieodwracalnie usunąć tę wiadomość? Tej operacji nie można cofnąć.",
-                "delete_forever_confirmation_title": "",
+                "delete_forever_confirmation": "Tej operacji nie można cofnąć.",
+                "delete_forever_confirmation_title": "Nieodwracalnie usunąć tę wiadomość?",
                 "edit_button": "=> core.ref.edit",
                 "report_button": "Zgłoś",
                 "restore_button": "=> core.ref.restore"

@@ -152,7 +152,7 @@
             },
             "streaming": {
                 "again_button": "Sprawdź ponownie",
-                "buffered_text": "Ten serwer wstrzymuje strumieniowane odpowiedzi i wysyła je dopiero po ich zakończeniu, więc funkcje generujące odpowiedzi na bieżąco wyświetlają je dopiero na końcu. Wyłącz buforowanie dla tej witryny wszędzie, gdzie jest włączone: output_buffering lub zlib.output_compression w PHP, mod_deflate w Apache (lub flushpackets=on dla PHP-FPM za mod_proxy_fcgi), fastcgi_buffering lub proxy_buffering w nginx albo w serwerze proxy lub CDN przed witryną.",
+                "buffered_text": "Ten serwer wstrzymuje strumieniowane odpowiedzi i wysyła je dopiero po ich zakończeniu, więc funkcje generujące odpowiedzi na bieżąco wyświetlają je dopiero na końcu. Wyłącz buforowanie dla tej witryny wszędzie, gdzie jest włączone: output_buffering w PHP, mod_proxy_fcgi w Apache przed PHP-FPM (ustaw flushpackets=on), fastcgi_buffering lub proxy_buffering w nginx albo w serwerze proxy lub CDN przed witryną.",
                 "checking_text": "Sprawdzanie, czy odpowiedzi trafiają do przeglądarki na bieżąco…",
                 "failed_text": "Nie udało się przeprowadzić sprawdzenia. Spróbuj ponownie.",
                 "label": "Strumieniowane odpowiedzi",

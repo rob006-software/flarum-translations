@@ -28,10 +28,10 @@
                 "edit_button": "Edytuj",
                 "delete_button": "Usuń",
                 "rotate_button": "Wygeneruj nowy sekret",
-                "delete_confirm": "Czy na pewno chcesz usunąć tego klienta OAuth? Wszystkie wydane mu tokeny zostaną unieważnione.",
-                "delete_confirm_title": "",
-                "rotate_confirm": "Czy na pewno chcesz wygenerować nowy sekret tego klienta? Stary sekret natychmiast przestanie działać, wszystkie istniejące tokeny dostępu i odświeżania zostaną unieważnione, a aplikacje korzystające ze starego sekretu będą potrzebowały nowego, aby połączyć się ponownie.",
-                "rotate_confirm_title": ""
+                "delete_confirm": "Wszystkie wydane mu tokeny zostaną unieważnione.",
+                "delete_confirm_title": "Usunąć tego klienta OAuth?",
+                "rotate_confirm": "Stary sekret natychmiast przestanie działać, wszystkie istniejące tokeny dostępu i odświeżania zostaną unieważnione, a aplikacje korzystające ze starego sekretu będą potrzebowały nowego, aby połączyć się ponownie.",
+                "rotate_confirm_title": "Wygenerować nowy sekret tego klienta?"
             },
             "form": {
                 "new_title": "Dodaj klienta OAuth",
@@ -121,12 +121,12 @@
                 "last_used": "Ostatnio użyto",
                 "never_used": "Nigdy",
                 "revoke_button": "Odbierz dostęp",
-                "revoke_confirm": "Czy na pewno chcesz odebrać dostęp aplikacji {client}? Zostanie wylogowana i będzie musiała ponownie poprosić o pozwolenie.",
-                "revoke_confirm_title": "",
+                "revoke_confirm": "Zostanie wylogowana i będzie musiała ponownie poprosić o pozwolenie.",
+                "revoke_confirm_title": "Odebrać dostęp aplikacji {client}?",
                 "revoked": "Aplikacja {client} nie ma już dostępu do Twojego konta.",
                 "revoke_all_button": "Odbierz dostęp wszystkim",
-                "revoke_all_confirm": "Czy na pewno chcesz odebrać dostęp wszystkim połączonym aplikacjom? Każda z nich zostanie wylogowana i będzie musiała ponownie poprosić o pozwolenie.",
-                "revoke_all_confirm_title": "",
+                "revoke_all_confirm": "Każda z nich zostanie wylogowana i będzie musiała ponownie poprosić o pozwolenie.",
+                "revoke_all_confirm_title": "Odebrać dostęp wszystkim połączonym aplikacjom?",
                 "revoked_all": "Żadna aplikacja nie ma już dostępu do Twojego konta."
             }
         }

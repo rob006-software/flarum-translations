@@ -79,7 +79,7 @@
                 "group_label": "Prośby",
                 "nickname_item_text": "{name} poprosił o zmianę pseudonimu",
                 "nickname_exerpt": "Wnioskowany pseudonim: {requestedName}",
-                "outdated_message": "",
+                "outdated_message": "Ta prośba została zmieniona, wycofana lub już rozpatrzona, więc Twoja decyzja nie została zapisana. Lista została zaktualizowana.",
                 "tooltip": "=> fof-username-request.ref.name_change_requests",
                 "title": "=> fof-username-request.ref.name_change_requests",
                 "username_item_text": "{name} poprosił o zmianę nazwy użytkownika",
@@ -104,8 +104,8 @@
             "username_change_requests": "Prośby o zmianę nazwy użytkownika"
         },
         "api": {
-            "account_anonymized": "",
-            "nicknames_disabled": ""
+            "account_anonymized": "To konto zostało zanonimizowane, więc nie można zmienić jego nazwy.",
+            "nicknames_disabled": "Pseudonimy są wyłączone na tym forum."
         },
         "email": {
             "body": {
@@ -148,9 +148,9 @@
         "lib": {
             "data": {
                 "usernamerequests": {
-                    "export_description": "",
-                    "anonymize_description": "",
-                    "delete_description": ""
+                    "export_description": "Twoje prośby o zmianę nazwy użytkownika i pseudonimu wraz z decyzją i jej uzasadnieniem.",
+                    "anonymize_description": "Twoje prośby o zmianę nazwy użytkownika i pseudonimu zostaną usunięte, łącznie z już rozpatrzonymi.",
+                    "delete_description": "=> flarum-gdpr.lib.data.usernamerequests.anonymize_description"
                 }
             }
         }
