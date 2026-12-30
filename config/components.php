@@ -738,7 +738,7 @@ return [
 		'tag' => 'https://raw.githubusercontent.com/flarum/lock/v2.1.2/locale/en.yml',
 	],
 	'flarum-markdown' => [
-		'tag' => 'https://raw.githubusercontent.com/flarum/markdown/v2.1.1/locale/en.yml',
+		'tag' => 'https://raw.githubusercontent.com/flarum/markdown/v2.1.2/locale/en.yml',
 	],
 	'flarum-mcp' => [
 		'tag' => 'https://raw.githubusercontent.com/flarum/mcp/v2.1.1/locale/en.yml',
