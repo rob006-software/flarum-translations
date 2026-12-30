@@ -1146,7 +1146,7 @@ return [
 		'tag' => 'https://raw.githubusercontent.com/huseyinfiliz/discussion-ban/2.1.1/locale/en.yml',
 	],
 	'huseyinfiliz-language-detection' => [
-		'tag' => 'https://raw.githubusercontent.com/huseyinfiliz/language-detection/2.0.1/locale/en.yml',
+		'tag' => 'https://raw.githubusercontent.com/huseyinfiliz/language-detection/2.1.1/locale/en.yml',
 	],
 	'huseyinfiliz-leaderboard' => [
 		'tag' => 'https://raw.githubusercontent.com/huseyinfiliz/leaderboard/2.1.1/locale/en.yml',
