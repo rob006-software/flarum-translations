@@ -186,7 +186,8 @@
                 "export_data_button": "Export Data",
                 "export_data_help": "Requesting data export will provide you with a downloadable copy of all the information associated with your account. This includes posts, comments, and profile details.",
                 "request_erasure_button": "Erase Account",
-                "request_erasure_help": "Requesting erasure will permanently delete your account and all associated data. This action is irreversible. Before proceeding, ensure you have saved any content you wish to keep."
+                "request_erasure_help": "Requesting erasure will permanently delete your account and all associated data. This action is irreversible. Before proceeding, ensure you have saved any content you wish to keep.",
+                "view_erasure_request_button": "View Erasure Request"
             },
             "process_erasure": {
                 "confirm": "The account will be erased under {mode} mode. This action cannot be undone.",
@@ -215,7 +216,8 @@
                 "password_label": "Confirm Password",
                 "reason_label": "Reason (optional)",
                 "cancel_button": "Cancel request",
-                "request_button": "Request erasure"
+                "request_button": "Request erasure",
+                "too_many_requests_message": "=> core.ref.too_many_attempts_message"
             },
             "notification": {
                 "export-ready": "Your data export for {username} is now ready to download."

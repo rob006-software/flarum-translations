@@ -9,6 +9,16 @@
                 "permissions": "Permissions",
                 "integrations": "Integrations"
             },
+            "sections": {
+                "boundaries_title": "Exemptions and lock behavior"
+            },
+            "integrations_help": "Optional extensions detected on this forum and how they integrate with Author Moderation.",
+            "integrations": {
+                "lock_description": "Allow authors to lock and unlock their own discussions with a separate group permission.",
+                "warnings_description": "Suspend additional author permissions when active warning points reach the configured threshold.",
+                "audit_description": "Record author-only reply mode changes in Flarum Audit alongside standard moderation logs.",
+                "tags_description": "Scope author moderation permissions per restricted tag through Flarum Tags."
+            },
             "author_only_help": "Only the discussion author and groups with the bypass permission can reply when this mode is active. Useful for personal journals and progress logs. Reading access is unchanged; locks and other reply restrictions still apply.",
             "moderation_help": "Grant each author capability separately in Permissions. Authors can only use these additional capabilities in discussions they started. Reply moderation includes access to hidden replies in those discussions. Permanent deletion, flags, approval and pinning are not granted.",
             "permissions_help": "Author capabilities apply only in discussions started by that user. Existing staff permissions are unchanged. Author-only management and reply-bypass permissions are separate from the author's own capabilities. Explicit restrictions from other extensions remain in effect.",
@@ -28,7 +38,8 @@
                 "author_only_enabled_help": "Authors also need the group permission. Turning this off suspends restrictions without clearing the saved mode on discussions.",
                 "warning_limit_enabled": "Restrict author permissions based on warning points",
                 "warning_threshold": "Warning point threshold",
-                "warning_threshold_help": "At or above this total, additional author permissions are unavailable. For example, 3 blocks authors with 3 or more active points."
+                "warning_threshold_help": "At or above this total, additional author permissions are unavailable. For example, 3 blocks authors with 3 or more active points.",
+                "invalid_warning_threshold": "The warning point threshold must be a whole number of at least 1."
             },
             "permissions": {
                 "edit_posts": "Edit posts in own discussions",

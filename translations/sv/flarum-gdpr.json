@@ -186,7 +186,8 @@
                 "export_data_button": "Exportera data",
                 "export_data_help": "Om du begär en dataexport får du en nedladdningsbar kopia av all information som är kopplad till ditt konto. Detta inkluderar inlägg, kommentarer och profiluppgifter.",
                 "request_erasure_button": "Radera konto",
-                "request_erasure_help": "Om du begär radering kommer ditt konto och all tillhörande data att tas bort permanent. Denna åtgärd går inte att ångra. Innan du fortsätter bör du se till att du har sparat allt innehåll du vill behålla."
+                "request_erasure_help": "Om du begär radering kommer ditt konto och all tillhörande data att tas bort permanent. Denna åtgärd går inte att ångra. Innan du fortsätter bör du se till att du har sparat allt innehåll du vill behålla.",
+                "view_erasure_request_button": ""
             },
             "process_erasure": {
                 "confirm": "Är du säker på att du vill radera {name}s konto i läget {mode}?",
@@ -215,7 +216,8 @@
                 "password_label": "Bekräfta lösenord",
                 "reason_label": "Orsak (valfritt)",
                 "cancel_button": "Avbryt begäran",
-                "request_button": "Begär radering"
+                "request_button": "Begär radering",
+                "too_many_requests_message": ""
             },
             "notification": {
                 "export-ready": "Din dataexport för {username} är nu redo att laddas ned."

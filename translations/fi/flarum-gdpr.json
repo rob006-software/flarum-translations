@@ -186,7 +186,8 @@
                 "export_data_button": "Vie tiedot",
                 "export_data_help": "Tietojen viennin pyytäminen tarjoaa sinulle ladattavan kopion kaikista tilisi tietoihin liittyvistä tiedoista. Tämä sisältää viestit, kommentit ja profiilitiedot.",
                 "request_erasure_button": "Tyhjennä tili",
-                "request_erasure_help": "Poistopyynnön tekeminen poistaa pysyvästi tilisi ja kaikki siihen liittyvät tiedot. Tämä toimenpide on palautumaton. Ennen jatkamista varmista, että olet tallentanut kaiken sisällön, jonka haluat säilyttää."
+                "request_erasure_help": "Poistopyynnön tekeminen poistaa pysyvästi tilisi ja kaikki siihen liittyvät tiedot. Tämä toimenpide on palautumaton. Ennen jatkamista varmista, että olet tallentanut kaiken sisällön, jonka haluat säilyttää.",
+                "view_erasure_request_button": ""
             },
             "process_erasure": {
                 "confirm": "Haluatko varmasti poistaa käyttäjän {name} tilin käyttäen {mode} tilaa?",
@@ -215,7 +216,8 @@
                 "password_label": "Vahvista salasana",
                 "reason_label": "Syy (valinnainen)",
                 "cancel_button": "Peruuta pyyntö",
-                "request_button": "Pyydä tyhjennystä"
+                "request_button": "Pyydä tyhjennystä",
+                "too_many_requests_message": ""
             },
             "notification": {
                 "export-ready": "Sinun datan vienti käyttäjälle {username} on valmis ladattavaksi."

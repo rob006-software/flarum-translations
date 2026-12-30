@@ -186,7 +186,8 @@
                 "export_data_button": "匯出數據",
                 "export_data_help": "請求數據匯出將為您提供與您的帳戶關聯的所有資訊的可下載副本。這包括帖子、評論和個人資料詳細資訊。",
                 "request_erasure_button": "抹掉帳戶",
-                "request_erasure_help": "請求刪除將永久刪除您的帳戶和所有相關數據。此操作是不可逆的。在繼續之前，請確保您已保存要保留的任何內容。"
+                "request_erasure_help": "請求刪除將永久刪除您的帳戶和所有相關數據。此操作是不可逆的。在繼續之前，請確保您已保存要保留的任何內容。",
+                "view_erasure_request_button": ""
             },
             "process_erasure": {
                 "confirm": "您確定要在 {mode} 模式下刪除 {name} 的帳戶嗎？",
@@ -215,7 +216,8 @@
                 "password_label": "確認密碼",
                 "reason_label": "原因（可選）",
                 "cancel_button": "取消請求",
-                "request_button": "請求刪除"
+                "request_button": "請求刪除",
+                "too_many_requests_message": ""
             },
             "notification": {
                 "export-ready": "您為 {username} 匯出的資料現已可供下載。"

@@ -186,7 +186,8 @@
                 "export_data_button": "Exportar Datos",
                 "export_data_help": "Al solicitar la exportación de datos, obtendrá una copia descargable de toda la información asociada a su cuenta. Esto incluye publicaciones, comentarios y detalles de su perfil.",
                 "request_erasure_button": "Borrar Cuenta",
-                "request_erasure_help": "Al solicitar la eliminación, su cuenta y todos los datos asociados se borrarán de forma permanente. Esta acción es irreversible. Antes de continuar, asegúrese de haber guardado el contenido que desea conservar."
+                "request_erasure_help": "Al solicitar la eliminación, su cuenta y todos los datos asociados se borrarán de forma permanente. Esta acción es irreversible. Antes de continuar, asegúrese de haber guardado el contenido que desea conservar.",
+                "view_erasure_request_button": ""
             },
             "process_erasure": {
                 "confirm": "¿Estás seguro que quieres borrar la cuenta de {name} en el modo {mode}?",
@@ -215,7 +216,8 @@
                 "password_label": "Confirmar Contraseña",
                 "reason_label": "Razón (opcional)",
                 "cancel_button": "Cancelar pedido",
-                "request_button": "Solicitar la eliminación"
+                "request_button": "Solicitar la eliminación",
+                "too_many_requests_message": ""
             },
             "notification": {
                 "export-ready": "Los datos exportados de {username} ya están listos para descargar."

@@ -186,7 +186,8 @@
                 "export_data_button": "Adatok exportálása",
                 "export_data_help": "Az adatok exportálása letölthető másolatot biztosít az összes, a fiókjához kapcsolódó információról. Ez tartalmazza a bejegyzéseket, hozzászólásokat és profiladatokat.",
                 "request_erasure_button": "Fiók törlése",
-                "request_erasure_help": "A törlés kérése végleg törli a fiókot és az összes hozzá kapcsolódó adatot. Ez a művelet végleges. A folytatás előtt győződjön meg arról, hogy minden olyan tartalmaz mentett, melyet meg szeretne tartani."
+                "request_erasure_help": "A törlés kérése végleg törli a fiókot és az összes hozzá kapcsolódó adatot. Ez a művelet végleges. A folytatás előtt győződjön meg arról, hogy minden olyan tartalmaz mentett, melyet meg szeretne tartani.",
+                "view_erasure_request_button": ""
             },
             "process_erasure": {
                 "confirm": "Biztos, hogy törli {name} fiókját „{mode}” mód szerint?",
@@ -215,7 +216,8 @@
                 "password_label": "Jelszó megerősítése",
                 "reason_label": "Ok (nem kötelező)",
                 "cancel_button": "Kérés visszavonása",
-                "request_button": "Törlés kérése"
+                "request_button": "Törlés kérése",
+                "too_many_requests_message": ""
             },
             "notification": {
                 "export-ready": "{username} adatexportja letöltésre kész."

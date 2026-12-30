@@ -186,7 +186,8 @@
                 "export_data_button": "Exporteer gegevens",
                 "export_data_help": "Als je een gegevensexport aanvraagt, krijg je een downloadbare kopie van alle informatie die aan je account is gekoppeld. Dit omvat berichten, commentaar en profielgegevens.",
                 "request_erasure_button": "Wis account",
-                "request_erasure_help": "Een wisverzoek indienen zal je account en bijbehorende gegevens permanent verwijderen. Deze actie is niet onomkeerbaar. Voordat je verder gaat, zorg ervoor dat je alle content die je wilt behouden hebt opgeslagen."
+                "request_erasure_help": "Een wisverzoek indienen zal je account en bijbehorende gegevens permanent verwijderen. Deze actie is niet onomkeerbaar. Voordat je verder gaat, zorg ervoor dat je alle content die je wilt behouden hebt opgeslagen.",
+                "view_erasure_request_button": ""
             },
             "process_erasure": {
                 "confirm": "Weet je zeker dat je {name}'s account wilt wissen onder {mode} modus?",
@@ -215,7 +216,8 @@
                 "password_label": "Bevestig wachtwoord",
                 "reason_label": "Reden (optioneel)",
                 "cancel_button": "Annuleer verzoek",
-                "request_button": "Wisverzoek indienen"
+                "request_button": "Wisverzoek indienen",
+                "too_many_requests_message": ""
             },
             "notification": {
                 "export-ready": "De gegevensexport voor {username} is nu klaar om te worden gedownload."

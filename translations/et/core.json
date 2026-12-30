@@ -188,6 +188,8 @@
                     "offer_label": "Pakkumised",
                     "offer_scheme_label": "Pakkumine {scheme}"
                 },
+                "phone_header_logo_help": "",
+                "phone_header_logo_label": "",
                 "open_as_app_help": "Telefonid avavad foorumi avakuvalt omaette aknas, ilma brauseri tööriistaribata, ning näitavad laadimise ajal laadimisekraani: rakenduse ikooni laadimisekraani taustal – ühtemoodi nii iPhone'ides, iPadides kui ka Androidis. Selleks on vaja rakenduse ikooni.",
                 "open_as_app_label": "Ava kui rakendus avalehelt",
                 "sections": {
@@ -202,6 +204,9 @@
                     "logos": {
                         "description": "Pildid, mille järgi võib sinu saidi ära tunda päises, brauseri vahekaardil ja avalehel.",
                         "label": "Logod ja ikoonid"
+                    },
+                    "theme_options": {
+                        "label": ""
                     }
                 },
                 "show_theme_selector_help": "Luba kasutajatel saidi päises värviskeeme valida.",
@@ -742,7 +747,8 @@
                 "dismiss_button": "=> core.ref.okay",
                 "incorrect_password_message": "Sisestatud parool pole õige.",
                 "submit_button": "=> core.ref.save_changes",
-                "title": "=> core.ref.change_email"
+                "title": "=> core.ref.change_email",
+                "too_many_requests_message": ""
             },
             "change_password": {
                 "send_button": "Saada paroolimuutmise meil",
@@ -915,7 +921,8 @@
             "posts_sort": {
                 "newest_button": "=> core.ref.newest",
                 "oldest_button": "=> core.ref.oldest",
-                "relevance_button": "=> core.ref.relevance"
+                "relevance_button": "=> core.ref.relevance",
+                "toggle_dropdown_accessible_label": ""
             },
             "posts": {
                 "meta_title_text": "Postituste otsimise tulemus",
@@ -1486,6 +1493,7 @@
             "start_a_discussion": "Alusta uut vestlust",
             "title_az": "Pealkiri (A-Z)",
             "title_za": "Pealkiri (Z-A)",
+            "too_many_attempts_message": "",
             "too_many_login_attempts_message": "Liiga palju ebaõnnestunud sisselogimise katseid. Palun oota mõned minutid ja proovi siis uuesti.",
             "too_many_password_reset_requests_message": "Liiga palju parooli taastamise päringuid. Palun oota mõned minutid ja proovi seejärel uuesti.",
             "top": "Üles",

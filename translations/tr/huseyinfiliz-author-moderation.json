@@ -9,6 +9,16 @@
                 "permissions": "İzinler",
                 "integrations": "Entegrasyonlar"
             },
+            "sections": {
+                "boundaries_title": ""
+            },
+            "integrations_help": "",
+            "integrations": {
+                "lock_description": "",
+                "warnings_description": "",
+                "audit_description": "",
+                "tags_description": ""
+            },
             "author_only_help": "Bu mod etkin olduğunda yalnızca tartışmayı başlatan kullanıcı ve kısıtlamayı aşma izni olan gruplar yanıt verebilir. Kişisel günlükler ve ilerleme kayıtları için kullanışlıdır. Tartışmayı okuma izinleri değişmez; kilitler ve diğer yanıt kısıtlamaları geçerli olmaya devam eder.",
             "moderation_help": "Tartışma sahiplerine verilecek ek yetkileri İzinler bölümünden ayrı ayrı belirleyin. Kullanıcılar bu yetkileri yalnızca kendi başlattıkları tartışmalarda kullanabilir. Yanıt moderasyonu, bu tartışmalardaki gizlenmiş yanıtları görüntülemeyi de kapsar. Kalıcı silme, raporları yönetme, onaylama ve sabitleme yetkileri verilmez.",
             "permissions_help": "Tartışma sahibi yetkileri yalnızca kullanıcının başlattığı tartışmalarda geçerlidir. Mevcut yönetici ve moderatör izinleri değişmez. Yalnızca tartışma sahibinin yanıt verebildiği modu yönetme ve bu kısıtlamayı aşarak yanıt verme izinleri, tartışma sahibine verilen diğer yetkilerden bağımsızdır. Diğer uzantıların açıkça uyguladığı kısıtlamalar geçerliliğini korur.",
@@ -28,7 +38,8 @@
                 "author_only_enabled_help": "Tartışma sahiplerinin ilgili grup iznine de sahip olması gerekir. Bu seçenek kapatıldığında, tartışmalarda kayıtlı mod silinmeden yanıt kısıtlamaları askıya alınır.",
                 "warning_limit_enabled": "Uyarı puanlarına göre tartışma sahibi yetkilerini kısıtla",
                 "warning_threshold": "Uyarı puanı sınırı",
-                "warning_threshold_help": "Bu puana ulaşan veya aşan tartışma sahipleri ek yetkilerini kullanamaz. Örneğin sınır 3 olarak belirlenirse 3 veya daha fazla geçerli uyarı puanı olan kullanıcıların ek yetkileri devre dışı kalır."
+                "warning_threshold_help": "Bu puana ulaşan veya aşan tartışma sahipleri ek yetkilerini kullanamaz. Örneğin sınır 3 olarak belirlenirse 3 veya daha fazla geçerli uyarı puanı olan kullanıcıların ek yetkileri devre dışı kalır.",
+                "invalid_warning_threshold": ""
             },
             "permissions": {
                 "edit_posts": "Kendi tartışmalarındaki gönderileri düzenle",

@@ -75,7 +75,9 @@
         "api": {
             "cannot_change_is_primary_message": "Tag staje się główny lub dodatkowy poprzez zmianę kolejności tagów.",
             "parent_must_be_primary_message": "Tag nadrzędny musi być tagiem głównym, który sam nie jest tagiem podrzędnym.",
-            "parent_tag_required_message": "Tagu „{tag}” można użyć tylko razem z jego tagiem nadrzędnym „{parent}”."
+            "parent_tag_required_message": "Tagu „{tag}” można użyć tylko razem z jego tagiem nadrzędnym „{parent}”.",
+            "tag_not_removable_message": "",
+            "tag_unavailable_message": ""
         },
         "forum": {
             "all_tags": {

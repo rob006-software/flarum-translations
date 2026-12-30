@@ -186,7 +186,8 @@
                 "export_data_button": "Esporta Dati",
                 "export_data_help": "La richiesta di esportazione dei dati ti fornirà una copia scaricabile di tutte le informazioni associate al tuo account. Ciò include post, commenti e dettagli del profilo.",
                 "request_erasure_button": "Elimina Account",
-                "request_erasure_help": "La richiesta di cancellazione eliminerà definitivamente il tuo account e tutti i dati associati. Questa azione è irreversibile. Prima di procedere, assicurati di aver salvato tutti i contenuti che desideri conservare."
+                "request_erasure_help": "La richiesta di cancellazione eliminerà definitivamente il tuo account e tutti i dati associati. Questa azione è irreversibile. Prima di procedere, assicurati di aver salvato tutti i contenuti che desideri conservare.",
+                "view_erasure_request_button": ""
             },
             "process_erasure": {
                 "confirm": "Sei sicuro di voler cancellare l'account di {name} con modalità {mode}?",
@@ -215,7 +216,8 @@
                 "password_label": "Conferma Password",
                 "reason_label": "Motivazione (opzionali)",
                 "cancel_button": "Elimina richiesta",
-                "request_button": "Richiedi la cancellazione"
+                "request_button": "Richiedi la cancellazione",
+                "too_many_requests_message": ""
             },
             "notification": {
                 "export-ready": "L'esportazione dei dati per {username} è pronta per il download."

@@ -188,6 +188,8 @@
                     "offer_label": "",
                     "offer_scheme_label": ""
                 },
+                "phone_header_logo_help": "",
+                "phone_header_logo_label": "",
                 "open_as_app_help": "טלפונים פותחים את הפורום ממסך הבית בחלון משלו, ללא סרגל הכלים של הדפדפן, ומציגים מסך פתיחה בזמן הטעינה: סמל האפליקציה על גבי רקע מסך הפתיחה, באופן זהה במכשירי אייפון, אייפד ואנדרואיד. נדרש סמל אפליקציה.",
                 "open_as_app_label": "פתיחה כאפליקציה ממסך הבית",
                 "sections": {
@@ -202,6 +204,9 @@
                     "logos": {
                         "description": "התמונות המזהות את הפורום שלך בכותרת העליונה, בכרטיסיות הדפדפן, בהודעות דואר אלקטרוני ובמסכי הבית.",
                         "label": "לוגואים וסמלים"
+                    },
+                    "theme_options": {
+                        "label": ""
                     }
                 },
                 "show_theme_selector_help": "אפשר למשתמשים לעבור בין ערכות הצבעים הזמינות באמצעות פקד בכותרת העליונה.",
@@ -742,7 +747,8 @@
                 "dismiss_button": "=> core.ref.okay",
                 "incorrect_password_message": "הסיסמא שהכנסת אינה נכונה.",
                 "submit_button": "=> core.ref.save_changes",
-                "title": "=> core.ref.change_email"
+                "title": "=> core.ref.change_email",
+                "too_many_requests_message": ""
             },
             "change_password": {
                 "send_button": "שלח מייל לשחזור סיסמא",
@@ -915,7 +921,8 @@
             "posts_sort": {
                 "newest_button": "=> core.ref.newest",
                 "oldest_button": "=> core.ref.oldest",
-                "relevance_button": "=> core.ref.relevance"
+                "relevance_button": "=> core.ref.relevance",
+                "toggle_dropdown_accessible_label": ""
             },
             "posts": {
                 "meta_title_text": "תוצאות חיפוש תגובות",
@@ -1486,6 +1493,7 @@
             "start_a_discussion": "יצירת דיון",
             "title_az": "כותרת (A–Z)",
             "title_za": "כותרת (Z–A)",
+            "too_many_attempts_message": "",
             "too_many_login_attempts_message": "יותר מדי ניסיונות התחברות כושלים. אנא המתן מספר דקות ונסה שוב.",
             "too_many_password_reset_requests_message": "",
             "top": "מובילים",

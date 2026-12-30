@@ -9,6 +9,16 @@
                 "permissions": "Berechtigungen",
                 "integrations": "Integrationen"
             },
+            "sections": {
+                "boundaries_title": ""
+            },
+            "integrations_help": "",
+            "integrations": {
+                "lock_description": "",
+                "warnings_description": "",
+                "audit_description": "",
+                "tags_description": ""
+            },
             "author_only_help": "Wenn dieser Modus aktiv ist, können nur der Autor der Diskussion und Gruppen mit der Umgehungsberechtigung antworten. Nützlich für persönliche Tagebücher und Fortschrittsprotokolle. Der Lesezugriff bleibt unverändert; Sperren und andere Einschränkungen für Antworten gelten weiterhin.",
             "moderation_help": "Weisen Sie jedem Autor die Berechtigungen separat unter „Berechtigungen“ zu. Autoren können diese zusätzlichen Berechtigungen nur in den von ihnen gestarteten Diskussionen nutzen. Die Moderation von Antworten umfasst den Zugriff auf ausgeblendete Antworten in diesen Diskussionen. Die Berechtigungen „Dauerhaft löschen“, „Melden“, „Genehmigen“ und „Anheften“ werden nicht gewährt.",
             "permissions_help": "Die Berechtigungen des Autors gelten nur für Diskussionen, die von diesem Benutzer gestartet wurden. Bestehende Berechtigungen für Mitarbeiter bleiben unverändert. Die Berechtigungen zur Verwaltung ausschließlich durch den Autor und zum Umgehen der Antwortpflicht sind von den eigenen Berechtigungen des Autors getrennt. Explizite Einschränkungen durch andere Erweiterungen bleiben weiterhin gültig.",
@@ -28,7 +38,8 @@
                 "author_only_enabled_help": "Auch Autoren benötigen die Gruppenberechtigung. Durch Deaktivieren dieser Option werden die Einschränkungen ausgesetzt, ohne dass der gespeicherte Modus für Diskussionen zurückgesetzt wird.",
                 "warning_limit_enabled": "Autorenrechte anhand von Warnpunkten einschränken",
                 "warning_threshold": "Schwellenwert für Warnmeldungen",
-                "warning_threshold_help": "Ab dieser Gesamtzahl sind keine weiteren Autorenberechtigungen mehr verfügbar. Beispielsweise werden Autoren mit 3 oder mehr aktiven Punkten gesperrt."
+                "warning_threshold_help": "Ab dieser Gesamtzahl sind keine weiteren Autorenberechtigungen mehr verfügbar. Beispielsweise werden Autoren mit 3 oder mehr aktiven Punkten gesperrt.",
+                "invalid_warning_threshold": ""
             },
             "permissions": {
                 "edit_posts": "Beiträge in eigenen Diskussionen bearbeiten",

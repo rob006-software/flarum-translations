@@ -188,6 +188,8 @@
                     "offer_label": "Udostępniaj",
                     "offer_scheme_label": "Udostępniaj: {scheme}"
                 },
+                "phone_header_logo_help": "",
+                "phone_header_logo_label": "",
                 "open_as_app_help": "Telefony otwierają forum z ekranu głównego w osobnym oknie, bez paska narzędzi przeglądarki, i podczas wczytywania wyświetlają ekran powitalny: ikonę aplikacji na tle ekranu powitalnego – tak samo na iPhone’ach, iPadach i Androidzie. Wymaga ikony aplikacji.",
                 "open_as_app_label": "Otwieraj jako aplikację z ekranu głównego",
                 "sections": {
@@ -202,6 +204,9 @@
                     "logos": {
                         "description": "Obrazy identyfikujące Twoje forum w nagłówku, kartach przeglądarki, wiadomościach e-mail i na ekranach głównych telefonów.",
                         "label": "Logo i ikony"
+                    },
+                    "theme_options": {
+                        "label": ""
                     }
                 },
                 "show_theme_selector_help": "Goście mogą zmieniać motyw tylko w tym miejscu. Zarejestrowani użytkownicy mogą to zrobić również w swoich ustawieniach.",
@@ -742,7 +747,8 @@
                 "dismiss_button": "=> core.ref.okay",
                 "incorrect_password_message": "Podane hasło jest nieprawidłowe.",
                 "submit_button": "=> core.ref.save_changes",
-                "title": "=> core.ref.change_email"
+                "title": "=> core.ref.change_email",
+                "too_many_requests_message": ""
             },
             "change_password": {
                 "send_button": "Wyślij link do zmiany hasła",
@@ -915,7 +921,8 @@
             "posts_sort": {
                 "newest_button": "=> core.ref.newest",
                 "oldest_button": "=> core.ref.oldest",
-                "relevance_button": "=> core.ref.relevance"
+                "relevance_button": "=> core.ref.relevance",
+                "toggle_dropdown_accessible_label": ""
             },
             "posts": {
                 "meta_title_text": "Wyniki wyszukiwania postów",
@@ -1486,6 +1493,7 @@
             "start_a_discussion": "Rozpocznij dyskusję",
             "title_az": "Tytuł (A–Z)",
             "title_za": "Tytuł (Z–A)",
+            "too_many_attempts_message": "",
             "too_many_login_attempts_message": "Zbyt wiele nieudanych prób logowania. Odczekaj kilka minut i spróbuj ponownie.",
             "too_many_password_reset_requests_message": "Zbyt wiele próśb o zmianę hasła. Poczekaj kilka minut, a następnie spróbuj ponownie.",
             "top": "Najbardziej aktywne",

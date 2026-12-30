@@ -186,7 +186,8 @@
                 "export_data_button": "Ekspor Data",
                 "export_data_help": "Meminta ekspor data akan memberi Anda salinan yang dapat di-download dari semua informasi yang terkait dengan akun Anda. Ini termasuk postingan, komentar, dan detail profil.",
                 "request_erasure_button": "Hapus Akun",
-                "request_erasure_help": "Meminta penghapusan akan menghapus akun Anda dan semua data terkait secara permanen. Tindakan ini tidak dapat dibatalkan. Sebelum melanjutkan, pastikan Anda telah menyimpan konten apa pun yang ingin Anda simpan."
+                "request_erasure_help": "Meminta penghapusan akan menghapus akun Anda dan semua data terkait secara permanen. Tindakan ini tidak dapat dibatalkan. Sebelum melanjutkan, pastikan Anda telah menyimpan konten apa pun yang ingin Anda simpan.",
+                "view_erasure_request_button": ""
             },
             "process_erasure": {
                 "confirm": "Apakah Anda yakin ingin menghapus akun {name} dalam mode {mode}?",
@@ -215,7 +216,8 @@
                 "password_label": "Konfirmasi Password",
                 "reason_label": "Alasan (opsional)",
                 "cancel_button": "Batalkan permintaan",
-                "request_button": "Meminta penghapusan"
+                "request_button": "Meminta penghapusan",
+                "too_many_requests_message": ""
             },
             "notification": {
                 "export-ready": "Ekspor data Anda untuk {username} sekarang siap untuk di-download."

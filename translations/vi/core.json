@@ -188,6 +188,8 @@
                     "offer_label": "",
                     "offer_scheme_label": ""
                 },
+                "phone_header_logo_help": "",
+                "phone_header_logo_label": "",
                 "open_as_app_help": "",
                 "open_as_app_label": "",
                 "sections": {
@@ -201,6 +203,9 @@
                     },
                     "logos": {
                         "description": "",
+                        "label": ""
+                    },
+                    "theme_options": {
                         "label": ""
                     }
                 },
@@ -740,7 +745,8 @@
                 "dismiss_button": "=> core.ref.okay",
                 "incorrect_password_message": "Mật khẩu bạn nhập không chính xác.",
                 "submit_button": "=> core.ref.save_changes",
-                "title": "=> core.ref.change_email"
+                "title": "=> core.ref.change_email",
+                "too_many_requests_message": ""
             },
             "change_password": {
                 "send_button": "Gửi email đặt lại mật khẩu",
@@ -913,7 +919,8 @@
             "posts_sort": {
                 "newest_button": "=> core.ref.newest",
                 "oldest_button": "=> core.ref.oldest",
-                "relevance_button": "=> core.ref.relevance"
+                "relevance_button": "=> core.ref.relevance",
+                "toggle_dropdown_accessible_label": ""
             },
             "posts": {
                 "meta_title_text": "Kết quả tìm kiếm bài viết",
@@ -1484,6 +1491,7 @@
             "start_a_discussion": "Tạo cuộc thảo luận",
             "title_az": "Tiêu đề (A–Z)",
             "title_za": "Tiêu đề (Z–A)",
+            "too_many_attempts_message": "",
             "too_many_login_attempts_message": "",
             "too_many_password_reset_requests_message": "",
             "top": "Nổi bật",

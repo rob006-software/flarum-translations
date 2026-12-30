@@ -186,7 +186,8 @@
                 "export_data_button": "Ekspordi andmed",
                 "export_data_help": "Andmete eksportimine väljastab allalaaditava faili, milles on kõik sinu kontoga seotud informatsioon. See hõlmab postitusi, kommentaare ja profiili andmeid.",
                 "request_erasure_button": "Kusuta konto",
-                "request_erasure_help": "Andmete kustutamise korral kustutatakse kõik sinu konto ja sellega seotud andmed. See toiming on pöördumatu. Enne jätkamist veendu, et oled salvestanud kõik info mida sa soovid alles hoida."
+                "request_erasure_help": "Andmete kustutamise korral kustutatakse kõik sinu konto ja sellega seotud andmed. See toiming on pöördumatu. Enne jätkamist veendu, et oled salvestanud kõik info mida sa soovid alles hoida.",
+                "view_erasure_request_button": ""
             },
             "process_erasure": {
                 "confirm": "Oled sa kindel, et soovid kustutada kasutaja {name} konto režiimis {mode}?",
@@ -215,7 +216,8 @@
                 "password_label": "Kinnita parooli",
                 "reason_label": "Põhjus (valikuline)",
                 "cancel_button": "Tühista päring",
-                "request_button": "Nõua kustutamist"
+                "request_button": "Nõua kustutamist",
+                "too_many_requests_message": ""
             },
             "notification": {
                 "export-ready": "Sinu andmete eksport kasutajakonto {username} andmetega on valmis allalaadimiseks."

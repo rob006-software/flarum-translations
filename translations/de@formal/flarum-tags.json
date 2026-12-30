@@ -75,7 +75,9 @@
         "api": {
             "cannot_change_is_primary_message": "Ein Tag wird durch Ändern der Tag-Reihenfolge als primäres oder sekundäres Tag festgelegt.",
             "parent_must_be_primary_message": "Das übergeordnete Tag muss ein Haupttag sein, das selbst kein untergeordnetes Tag ist.",
-            "parent_tag_required_message": "Das Tag „{tag}“ kann nur zusammen mit seinem übergeordneten Tag „{parent}“ verwendet werden."
+            "parent_tag_required_message": "Das Tag „{tag}“ kann nur zusammen mit seinem übergeordneten Tag „{parent}“ verwendet werden.",
+            "tag_not_removable_message": "",
+            "tag_unavailable_message": ""
         },
         "forum": {
             "all_tags": {

@@ -186,7 +186,8 @@
                 "export_data_button": "导出数据",
                 "export_data_help": "申请导出所有账号数据，包括帖子、回复和个人资料等。",
                 "request_erasure_button": "擦除账号数据",
-                "request_erasure_help": "申请删除账号数据，此操作无法撤销。请提前备份希望保留的内容。"
+                "request_erasure_help": "申请删除账号数据，此操作无法撤销。请提前备份希望保留的内容。",
+                "view_erasure_request_button": ""
             },
             "process_erasure": {
                 "confirm": "确定要以“{mode}”方式擦除 {name} 的账号数据吗？",
@@ -215,7 +216,8 @@
                 "password_label": "确认密码",
                 "reason_label": "申请理由（可选）",
                 "cancel_button": "取消请求",
-                "request_button": "提交请求"
+                "request_button": "提交请求",
+                "too_many_requests_message": ""
             },
             "notification": {
                 "export-ready": "{username} 的数据导出已准备好，请下载。"

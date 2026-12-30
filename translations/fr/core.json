@@ -188,6 +188,8 @@
                     "offer_label": "",
                     "offer_scheme_label": ""
                 },
+                "phone_header_logo_help": "",
+                "phone_header_logo_label": "",
                 "open_as_app_help": "Sur les téléphones, le forum s'ouvre depuis l'écran d'accueil dans une fenêtre distincte, sans la barre d'outils du navigateur, et affiche un écran de démarrage pendant le chargement : l'icône de l'application apparaît en arrière-plan de cet écran, qu'il s'agisse d'un iPhone, d'un iPad ou d'un Android. Une icône d'application est nécessaire.",
                 "open_as_app_label": "Ouvrir en tant qu'application depuis l'écran d'accueil",
                 "sections": {
@@ -202,6 +204,9 @@
                     "logos": {
                         "description": "Les images qui permettent d'identifier votre forum dans l'en-tête, les onglets du navigateur, les courriels et les écrans d'accueil.",
                         "label": "Logos & Icônes"
+                    },
+                    "theme_options": {
+                        "label": ""
                     }
                 },
                 "show_theme_selector_help": "Permettre aux utilisateurs de basculer entre les thèmes disponibles à l'aide d'un élément de contrôle situé dans l'en-tête.",
@@ -742,7 +747,8 @@
                 "dismiss_button": "=> core.ref.okay",
                 "incorrect_password_message": "Le mot de passe que vous avez spécifié est incorrect.",
                 "submit_button": "=> core.ref.save_changes",
-                "title": "=> core.ref.change_email"
+                "title": "=> core.ref.change_email",
+                "too_many_requests_message": ""
             },
             "change_password": {
                 "send_button": "Envoyer le courriel de réinitialisation",
@@ -915,7 +921,8 @@
             "posts_sort": {
                 "newest_button": "=> core.ref.newest",
                 "oldest_button": "=> core.ref.oldest",
-                "relevance_button": "=> core.ref.relevance"
+                "relevance_button": "=> core.ref.relevance",
+                "toggle_dropdown_accessible_label": ""
             },
             "posts": {
                 "meta_title_text": "Résultats de la recherche",
@@ -1486,6 +1493,7 @@
             "start_a_discussion": "Nouvelle discussion",
             "title_az": "Titre (A–Z)",
             "title_za": "Titre (Z–A)",
+            "too_many_attempts_message": "",
             "too_many_login_attempts_message": "Trop de tentatives de connexion infructueuses. Veuillez patienter quelques minutes, puis réessayez.",
             "too_many_password_reset_requests_message": "",
             "top": "Popularité",

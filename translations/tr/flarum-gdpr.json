@@ -187,7 +187,8 @@
                 "export_data_button": "Verilerinizi Dışa Aktarın",
                 "export_data_help": "Veri dışa aktarımını talep etmek, hesabınızla ilişkili tüm bilgilerin indirilebilir bir kopyasını sağlayacaktır. Buna gönderiler, yorumlar ve profil ayrıntıları dahildir.",
                 "request_erasure_button": "Hesabı Silin",
-                "request_erasure_help": "Silme talebinde bulunmak hesabınızı ve ilişkili tüm verileri kalıcı olarak silecektir. Bu eylem geri alınamaz. Devam etmeden önce, saklamak istediğiniz tüm içerikleri kaydettiğinizden emin olun."
+                "request_erasure_help": "Silme talebinde bulunmak hesabınızı ve ilişkili tüm verileri kalıcı olarak silecektir. Bu eylem geri alınamaz. Devam etmeden önce, saklamak istediğiniz tüm içerikleri kaydettiğinizden emin olun.",
+                "view_erasure_request_button": ""
             },
             "process_erasure": {
                 "confirm": "{name} adlı kişinin hesabını {mode} modunda silmek istediğinizden emin misiniz?",
@@ -216,7 +217,8 @@
                 "password_label": "Şifrenizi Doğrulayın",
                 "reason_label": "Sebep (isteğe bağlı)",
                 "cancel_button": "İsteği iptal et",
-                "request_button": "Silme isteği"
+                "request_button": "Silme isteği",
+                "too_many_requests_message": ""
             },
             "notification": {
                 "export-ready": "{username} için veri aktarımınız artık indirilmeye hazır."

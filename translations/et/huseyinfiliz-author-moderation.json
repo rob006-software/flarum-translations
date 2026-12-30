@@ -9,6 +9,16 @@
                 "permissions": "Õigused",
                 "integrations": "Integreerimised"
             },
+            "sections": {
+                "boundaries_title": ""
+            },
+            "integrations_help": "",
+            "integrations": {
+                "lock_description": "",
+                "warnings_description": "",
+                "audit_description": "",
+                "tags_description": ""
+            },
             "author_only_help": "",
             "moderation_help": "",
             "permissions_help": "",
@@ -28,7 +38,8 @@
                 "author_only_enabled_help": "",
                 "warning_limit_enabled": "",
                 "warning_threshold": "Hoiatuspunkti lävi",
-                "warning_threshold_help": ""
+                "warning_threshold_help": "",
+                "invalid_warning_threshold": ""
             },
             "permissions": {
                 "edit_posts": "",

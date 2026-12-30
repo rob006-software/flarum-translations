@@ -186,7 +186,8 @@
                 "export_data_button": "Exportovat data",
                 "export_data_help": "Požádáním o export dat získáte ke stažení kopii všech informací spojených s vaším účtem. Zahrnuje to příspěvky, komentáře i údaje profilu.",
                 "request_erasure_button": "Vymazat účet",
-                "request_erasure_help": "Požádáním o výmaz bude váš účet a všechna související data trvale odstraněna. Tato akce je nevratná. Před pokračováním se ujistěte, že máte uložený veškerý obsah, který si chcete ponechat."
+                "request_erasure_help": "Požádáním o výmaz bude váš účet a všechna související data trvale odstraněna. Tato akce je nevratná. Před pokračováním se ujistěte, že máte uložený veškerý obsah, který si chcete ponechat.",
+                "view_erasure_request_button": ""
             },
             "process_erasure": {
                 "confirm": "Opravdu chcete vymazat účet uživatele {name} v režimu {mode}?",
@@ -215,7 +216,8 @@
                 "password_label": "Potvrďte heslo",
                 "reason_label": "Důvod (volitelné)",
                 "cancel_button": "Zrušit žádost",
-                "request_button": "Požádat o výmaz"
+                "request_button": "Požádat o výmaz",
+                "too_many_requests_message": ""
             },
             "notification": {
                 "export-ready": "Export dat uživatele {username} je připraven ke stažení."

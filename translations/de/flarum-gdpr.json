@@ -187,7 +187,8 @@
                 "export_data_button": "Daten exportieren",
                 "export_data_help": "Wenn du den Datenexport anforderst, erhältst du eine herunterladbare Kopie aller mit deinem Konto verbundenen Informationen. Dazu gehören Beiträge, Kommentare und Profilangaben.",
                 "request_erasure_button": "Konto löschen",
-                "request_erasure_help": "Wenn du die Löschung beantragst, werden dein Konto und alle damit verbundenen Daten endgültig gelöscht. Dieser Vorgang kann nicht rückgängig gemacht werden. Vergewissere dich, bevor du fortfährst, dass du alle Inhalte, die du behalten möchtest, gespeichert hast."
+                "request_erasure_help": "Wenn du die Löschung beantragst, werden dein Konto und alle damit verbundenen Daten endgültig gelöscht. Dieser Vorgang kann nicht rückgängig gemacht werden. Vergewissere dich, bevor du fortfährst, dass du alle Inhalte, die du behalten möchtest, gespeichert hast.",
+                "view_erasure_request_button": ""
             },
             "process_erasure": {
                 "confirm": "Das Konto wird im {mode}-Modus gelöscht. Diese Aktion kann nicht rückgängig gemacht werden.",
@@ -216,7 +217,8 @@
                 "password_label": "Passwort bestätigen",
                 "reason_label": "Begründung (optional)",
                 "cancel_button": "Anfrage abbrechen",
-                "request_button": "Löschung beantragen"
+                "request_button": "Löschung beantragen",
+                "too_many_requests_message": ""
             },
             "notification": {
                 "export-ready": "Dein Datenexport für {username} ist bereit zum Download."
