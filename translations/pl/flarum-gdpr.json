@@ -100,12 +100,12 @@
                     "export_description": "Eksportuje historię zwrotów wiadomości e-mail i zgłoszeń spamu użytkownika."
                 },
                 "erasurerequests": {
-                    "delete_description": "",
-                    "export_description": ""
+                    "delete_description": "Zachowuje wniosek użytkownika o usunięcie konta w celach ewidencyjnych, wraz z ewentualnym komentarzem moderatora. Adres IP, z którego potwierdzono wniosek, jest usuwany 90 dni po potwierdzeniu, a powód – 90 dni po usunięciu konta.",
+                    "export_description": "Eksportuje wniosek użytkownika o usunięcie konta, jeśli został złożony, a osoba zlecająca eksport może go zobaczyć. Dane ograniczone do statusu, powodu, dat i adresu IP, z którego potwierdzono wniosek."
                 },
                 "exports": {
-                    "delete_description": "",
-                    "export_description": ""
+                    "delete_description": "Usuwa adres IP i informacje o przeglądarce z eksportów pobranych przez użytkownika.",
+                    "export_description": "Eksportuje listę eksportów, o które wnioskował użytkownik. Dane ograniczone do dat oraz adresu IP i przeglądarki użytych do pobrania."
                 },
                 "forum": {
                     "export_description": "Eksportuje tytuł forum, URL, nazwę użytkownika, e-mail i bieżącą datę."
@@ -157,8 +157,8 @@
                 "body": "Przygotowaliśmy eksport danych konta użytkownika {username}. Możesz go pobrać pod poniższym adresem:\n\n{url}\n\nEksport będzie dostępny do {destroys_at}.\n"
             },
             "exported_by_other": {
-                "subject": "",
-                "body": ""
+                "subject": "Twoje dane zostały wyeksportowane",
+                "body": "Moderator lub administrator forum {forum} wyeksportował kopię danych przechowywanych na Twoim koncie {username}.\n\nJeśli zrobił to na Twoją prośbę, nie musisz nic robić. Jeśli nie spodziewałeś się tego, skontaktuj się z administratorami forum.\n"
             }
         },
         "forum": {
@@ -189,8 +189,8 @@
                 "request_erasure_help": "Usunięcie konta jest nieodwracalne i obejmuje wszystkie powiązane dane. Zanim przejdziesz dalej, upewnij się, że masz zapisane wszystkie treści, które chcesz zachować."
             },
             "process_erasure": {
-                "confirm": "Czy na pewno chcesz usunąć konto {name} w trybie {mode}?",
-                "confirm_title": "",
+                "confirm": "Konto zostanie usunięte w trybie {mode}. Tej operacji nie można cofnąć.",
+                "confirm_title": "Usunąć konto {name}?",
                 "title": "Przetwarzanie żądania usunięcia",
                 "text": "{name} zażądał usunięcia konta.",
                 "comments_label": "Komentarze (opcjonalne)",
