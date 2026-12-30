@@ -7772,14 +7772,61 @@
     "huoxin-money-with-history.json": {
         "huoxin-money-with-history": {
             "admin": {
+                "permissions": {
+                    "disable_money_label": "d41d8cd98f00b204e9800998ecf8427e f0ececbc1392ef0628640b3713dd9900",
+                    "edit_money_label": "d41d8cd98f00b204e9800998ecf8427e a11db30968e6fbb6073efdba86857c08",
+                    "query_others_history": "d41d8cd98f00b204e9800998ecf8427e 9adebade2880555a42d0d638b60a3516"
+                },
+                "remove_money_trigger": [
+                    "d41d8cd98f00b204e9800998ecf8427e 3f3fb4b4776c972fe57365c68b35e597",
+                    "d41d8cd98f00b204e9800998ecf8427e ee5000ea7eda5edeac0d629dffab5978",
+                    "d41d8cd98f00b204e9800998ecf8427e 0e5c4c004008a76c2e9e3b62607930b1"
+                ],
                 "settings": {
+                    "discussion_reward_amount": "d41d8cd98f00b204e9800998ecf8427e b3548fcdcc8b7c8d519b7e18bc882cd0",
+                    "post_reward_amount": "d41d8cd98f00b204e9800998ecf8427e 72f5e76ba8d6aad424d49fc339958cc1",
                     "remove_money_trigger": "d41d8cd98f00b204e9800998ecf8427e d7f9004365a5683844c027ab8b5018cc",
                     "title": "a3317fc60ac1d0394cea23b86972cafe a3317fc60ac1d0394cea23b86972cafe"
                 }
             },
             "forum": {
+                "list-empty": "d41d8cd98f00b204e9800998ecf8427e bb27391c28bac866dae8bca38d609c6f",
                 "modal": {
-                    "submit_button": "d41d8cd98f00b204e9800998ecf8427e 1e382d5477484d2b130acaf315f1fc5d"
+                    "current": "d41d8cd98f00b204e9800998ecf8427e 28a814f1ca58c417c7ee8e81bcf59caa",
+                    "reason": "d41d8cd98f00b204e9800998ecf8427e e4d637d85b4d442f0dde54c3fb015942",
+                    "reason_placeholder": "d41d8cd98f00b204e9800998ecf8427e 3ecdbdfd530b33e69b64b26d72b5ee96",
+                    "submit_button": "d41d8cd98f00b204e9800998ecf8427e 1e382d5477484d2b130acaf315f1fc5d",
+                    "title": "d41d8cd98f00b204e9800998ecf8427e c0bf38c85ebef9ad8fb91d3cd3981db6"
+                },
+                "money-history": {
+                    "discussion-hidden": "d41d8cd98f00b204e9800998ecf8427e 49bc25edd71d1c75b6ea3524a5c7e865",
+                    "discussion-restored": "d41d8cd98f00b204e9800998ecf8427e 9206a5b8247bffbbb59ebced89604707",
+                    "discussion-reward": "d41d8cd98f00b204e9800998ecf8427e 749b1a708dd0276dee0bc9f6b913a890",
+                    "manual-adjustment": "d41d8cd98f00b204e9800998ecf8427e 6d698d98414da391bbeb3722636b8d8d",
+                    "manual-adjustment-with-reason": "d41d8cd98f00b204e9800998ecf8427e f3289ebe3f62497c33a132682225c0b5",
+                    "post-deleted": "d41d8cd98f00b204e9800998ecf8427e d7d3edd1df9ef4a32dacb614f6ae590d",
+                    "post-hidden": "d41d8cd98f00b204e9800998ecf8427e 807bcd407a1e03fc76dd9eb48a98264d",
+                    "post-liked": "d41d8cd98f00b204e9800998ecf8427e 84b6e003eb4193b0f03a1812eaeaacad",
+                    "post-restored": "d41d8cd98f00b204e9800998ecf8427e 7cd0847ecc7c3297358c42a70ba44122",
+                    "post-reward": "d41d8cd98f00b204e9800998ecf8427e 0a012d7d63277a8a63188120610e4256",
+                    "post-unliked": "d41d8cd98f00b204e9800998ecf8427e 4aa71d434e2b391c02ae6fd711d064e4"
+                },
+                "nav": "d41d8cd98f00b204e9800998ecf8427e 2417d49a0cfe08ba325ac2e2a5b24d47",
+                "record": {
+                    "money-in": "d41d8cd98f00b204e9800998ecf8427e 6c13424fa5804862cc6ea377e7afcdb6",
+                    "money-list-amount": "d41d8cd98f00b204e9800998ecf8427e 82fbfd42d9f7304e431b0798a04e61a1",
+                    "money-list-assign-at": "d41d8cd98f00b204e9800998ecf8427e 651714fffc291ba7228f2ee61f8b548e",
+                    "money-list-balance": "d41d8cd98f00b204e9800998ecf8427e 5a4fcf47e60b3a0ffb9caa61114a6d32",
+                    "money-list-from-user": "d41d8cd98f00b204e9800998ecf8427e 304d066273915b658791331e424b6fba",
+                    "money-list-id": "d41d8cd98f00b204e9800998ecf8427e b718adec73e04ce3ec720dd11a06a308",
+                    "money-list-target-user": "d41d8cd98f00b204e9800998ecf8427e e1bc60f03533e7c0516e1f4adac66a91",
+                    "money-list-transfer-notes": "d41d8cd98f00b204e9800998ecf8427e 20a7e7964e53ad9fa89da08605ef8b62",
+                    "money-list-type": "d41d8cd98f00b204e9800998ecf8427e aef79cd31597b9f9ccbdd4371e63d6d3",
+                    "money-out": "d41d8cd98f00b204e9800998ecf8427e 0797f32bc894b72604bc94389d38aef8"
+                },
+                "title": "d41d8cd98f00b204e9800998ecf8427e 2417d49a0cfe08ba325ac2e2a5b24d47",
+                "user_controls": {
+                    "money_button": "d41d8cd98f00b204e9800998ecf8427e a11db30968e6fbb6073efdba86857c08"
                 }
             }
         }
