@@ -880,6 +880,7 @@ Missing extension? Read [this](https://github.com/rob006-software/flarum-transla
 | [`fof-frontpage`](https://weblate.rob006.net/projects/flarum2/fof-frontpage) | [`fof/frontpage`](https://github.com/FriendsOfFlarum/frontpage) |
 | [`fof-gamification`](https://weblate.rob006.net/projects/flarum2/fof-gamification) | [`fof/gamification`](https://github.com/FriendsOfFlarum/gamification) |
 | [`fof-geoip`](https://weblate.rob006.net/projects/flarum2/fof-geoip) | [`fof/geoip`](https://github.com/FriendsOfFlarum/geoip) |
+| [`fof-github-autolink`](https://weblate.rob006.net/projects/flarum2/fof-github-autolink) | [`fof/github-autolink`](https://github.com/FriendsOfFlarum/github-autolink) |
 | [`fof-github-sponsors`](https://weblate.rob006.net/projects/flarum2/fof-github-sponsors) | [`fof/github-sponsors`](https://github.com/FriendsOfFlarum/github-sponsors) |
 | [`fof-horizon`](https://weblate.rob006.net/projects/flarum2/fof-horizon) | [`fof/horizon`](https://github.com/FriendsOfFlarum/horizon) |
 | [`fof-html-errors`](https://weblate.rob006.net/projects/flarum2/fof-html-errors) | [`fof/html-errors`](https://github.com/FriendsOfFlarum/html-errors) |
