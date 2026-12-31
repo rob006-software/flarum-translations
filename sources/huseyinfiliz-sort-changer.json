@@ -1,0 +1,27 @@
+{
+    "huseyinfiliz-sort-changer": {
+        "admin": {
+            "tabs": {
+                "general": "General",
+                "integrations": "Integrations"
+            },
+            "sections": {
+                "default_sort_title": "Default Discussion Sort",
+                "default_sort_description": "Choose how discussions are ordered when visitors open your forum without selecting a sort option.",
+                "behavior_title": "Sticky Behavior",
+                "behavior_description": "Control how stickied discussions interact with the configured default sort order.",
+                "tags_title": "Flarum Tags",
+                "tags_description": "Optionally extend your forum's default sort order to tag pages that do not define their own default sort."
+            },
+            "settings": {
+                "default_sort_label": "Default Sort Order",
+                "default_sort_help": "Options are loaded dynamically from Flarum core and any installed extensions that register discussion sorts. Visitors can still switch to any other sort, including Latest.",
+                "sort_unavailable": "{sort} (no longer available)",
+                "pin_stickies_label": "Keep stickied discussions on top",
+                "pin_stickies_help": "When enabled, stickied discussions remain pinned above the default sort order (compatible with flarum/sticky and stickiest). Disable to enforce strict sort ordering on the default view.",
+                "apply_to_tags_label": "Apply to tag pages without a custom default sort",
+                "apply_to_tags_help": "When enabled, tag pages using \"Use the forum default\" will inherit the sort order chosen above. Tags with their own default sort are never overridden."
+            }
+        }
+    }
+}

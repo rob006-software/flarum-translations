@@ -1,0 +1,91 @@
+{
+    "huseyinfiliz-guest": {
+        "lib": {
+            "gambits": {
+                "users": {
+                    "guest": {
+                        "key": "guest"
+                    }
+                }
+            }
+        },
+        "admin": {
+            "tabs": {
+                "general": "General",
+                "security": "Security",
+                "maintenance": "Maintenance"
+            },
+            "sections": {
+                "accounts_title": "Guest Accounts",
+                "accounts_description": "Control guest naming, post limits, and what temporary guest accounts can do.",
+                "rate_limiting_title": "Rate Limiting & Client IP",
+                "rate_limiting_description": "Protect your forum from automated guest account creation and configure proxy header handling safely.",
+                "moderation_title": "Moderation",
+                "moderation_description": "Route guest submissions through Flarum Approval before they appear publicly.",
+                "cleanup_title": "Inactive Account Cleanup",
+                "cleanup_description": "Automatically remove stale temporary guest accounts on a daily schedule."
+            },
+            "settings": {
+                "username_label": "Guest username prefix",
+                "username_help": "Prefix used when generating temporary guest usernames (letters, digits, underscores, or hyphens; defaults to Guest).",
+                "max_posts_label": "Maximum posts per guest",
+                "max_posts_help": "Maximum number of comment posts a guest account can publish before converting to a permanent account. Editing existing posts remains allowed.",
+                "allow_discussions_label": "Allow guests to start discussions",
+                "allow_discussions_help": "When disabled, guests can only reply to existing discussions.",
+                "allow_conversion_label": "Allow guests to convert to member accounts",
+                "allow_conversion_help": "Let guests claim a permanent username, email, and password while keeping their existing posts.",
+                "show_badge_label": "Show guest badge",
+                "show_badge_help": "Display a Guest badge next to temporary guest accounts on posts and profile cards.",
+                "ip_header_label": "Client IP source header",
+                "ip_header_help": "Only select a proxy header if your server is strictly behind that trusted proxy and blocks spoofed headers from reaching PHP.",
+                "ip_header_options": {
+                    "remote_addr": "REMOTE_ADDR (direct — recommended)",
+                    "cf_connecting_ip": "CF-Connecting-IP (Cloudflare)",
+                    "x_forwarded_for": "X-Forwarded-For (reverse proxy)"
+                },
+                "rate_limit_max_label": "Max guest logins per IP",
+                "rate_limit_max_help": "Maximum number of new guest accounts allowed from a single IP address per window.",
+                "rate_limit_window_label": "Rate limit window (minutes)",
+                "rate_limit_window_help": "Time window in minutes for the per-IP guest login limit.",
+                "require_approval_label": "Require approval for guest posts",
+                "require_approval_help": "Require moderator approval for all discussions and replies created by guests.",
+                "require_approval_missing_extension": "Enable the Flarum Approval extension to enforce moderation approval on guest content.",
+                "prune_enabled_label": "Enable automatic cleanup",
+                "prune_enabled_help": "Automatically run guest:prune daily via Flarum's scheduler.",
+                "prune_days_label": "Inactivity threshold (days)",
+                "prune_days_help": "Delete guest accounts that have been inactive for at least this many days.",
+                "prune_mode_label": "Cleanup scope",
+                "prune_mode_help": "Choose whether to remove only guests with no posts or all inactive guests (posts are preserved anonymously).",
+                "prune_mode_options": {
+                    "without_posts": "Only guests without posts",
+                    "all": "All inactive guests (preserve posts)"
+                }
+            }
+        },
+        "forum": {
+            "login_button": "Guest Login",
+            "guest_badge": "Guest",
+            "modal_title": "Welcome, Guest",
+            "welcome_message": "You are browsing with a temporary guest account. You can publish up to {max} posts without registering.",
+            "welcome_reply_only": "Guests can reply to existing discussions, but cannot start new ones.",
+            "modal_understood": "Got it!",
+            "create_account_button": "Create Account",
+            "notice_remaining": "You are using a temporary guest account ({remaining} of {max} posts remaining).",
+            "notice_limit_reached": "You have reached your guest limit of {max} posts.",
+            "settings_guest_heading": "Temporary Guest Account",
+            "settings_guest_text": "Email and password changes are unavailable for temporary guest accounts. Convert to a permanent account to keep your posts and unlock full access.",
+            "convert_modal_title": "Create Permanent Account",
+            "convert_modal_help": "Choose a username, email address, and password to keep all of your guest posts under a permanent member account.",
+            "convert_username_label": "Username",
+            "convert_email_label": "Email",
+            "convert_password_label": "Password",
+            "convert_submit_button": "Create Account",
+            "convert_success": "Your guest account has been converted! Please check your email to confirm your address.",
+            "convert_reserved_email_error": "Please enter a real email address instead of a reserved guest domain.",
+            "max_posts_reached": "You have reached the maximum of {max} posts for guest users. Please create an account to continue.",
+            "login_error": "Guest login failed. Please try again.",
+            "login_disabled_error": "Guest login is currently disabled because registrations are closed.",
+            "rate_limit_error": "Too many guest login attempts. Please wait a while before trying again."
+        }
+    }
+}

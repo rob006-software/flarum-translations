@@ -1,0 +1,91 @@
+{
+    "huseyinfiliz-guest": {
+        "lib": {
+            "gambits": {
+                "users": {
+                    "guest": {
+                        "key": ""
+                    }
+                }
+            }
+        },
+        "admin": {
+            "tabs": {
+                "general": "",
+                "security": "",
+                "maintenance": ""
+            },
+            "sections": {
+                "accounts_title": "",
+                "accounts_description": "",
+                "rate_limiting_title": "",
+                "rate_limiting_description": "",
+                "moderation_title": "",
+                "moderation_description": "",
+                "cleanup_title": "",
+                "cleanup_description": ""
+            },
+            "settings": {
+                "username_label": "",
+                "username_help": "",
+                "max_posts_label": "",
+                "max_posts_help": "",
+                "allow_discussions_label": "",
+                "allow_discussions_help": "",
+                "allow_conversion_label": "",
+                "allow_conversion_help": "",
+                "show_badge_label": "",
+                "show_badge_help": "",
+                "ip_header_label": "",
+                "ip_header_help": "",
+                "ip_header_options": {
+                    "remote_addr": "",
+                    "cf_connecting_ip": "",
+                    "x_forwarded_for": ""
+                },
+                "rate_limit_max_label": "",
+                "rate_limit_max_help": "",
+                "rate_limit_window_label": "",
+                "rate_limit_window_help": "",
+                "require_approval_label": "",
+                "require_approval_help": "",
+                "require_approval_missing_extension": "",
+                "prune_enabled_label": "",
+                "prune_enabled_help": "",
+                "prune_days_label": "",
+                "prune_days_help": "",
+                "prune_mode_label": "",
+                "prune_mode_help": "",
+                "prune_mode_options": {
+                    "without_posts": "",
+                    "all": ""
+                }
+            }
+        },
+        "forum": {
+            "login_button": "",
+            "guest_badge": "",
+            "modal_title": "",
+            "welcome_message": "",
+            "welcome_reply_only": "",
+            "modal_understood": "",
+            "create_account_button": "",
+            "notice_remaining": "",
+            "notice_limit_reached": "",
+            "settings_guest_heading": "",
+            "settings_guest_text": "",
+            "convert_modal_title": "",
+            "convert_modal_help": "",
+            "convert_username_label": "",
+            "convert_email_label": "",
+            "convert_password_label": "",
+            "convert_submit_button": "",
+            "convert_success": "",
+            "convert_reserved_email_error": "",
+            "max_posts_reached": "",
+            "login_error": "",
+            "login_disabled_error": "",
+            "rate_limit_error": ""
+        }
+    }
+}
