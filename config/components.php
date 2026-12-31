@@ -1178,6 +1178,9 @@ return [
 	'huseyinfiliz-simple-dark-mode' => [
 		'tag' => 'https://raw.githubusercontent.com/huseyinfiliz/simple-dark-mode/1.0/locale/en.yml',
 	],
+	'huseyinfiliz-sort-changer' => [
+		'tag' => 'https://raw.githubusercontent.com/huseyinfiliz/sort-changer/2.1.2/locale/en.yml',
+	],
 	'huseyinfiliz-stickiest' => [
 		'tag' => 'https://raw.githubusercontent.com/huseyinfiliz/stickiest/2.2.0/locale/en.yml',
 	],
