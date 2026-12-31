@@ -2,8 +2,8 @@
 
 Translations for Estonian (`et`) are inherited from Flarum 1.x, but they can be adjusted
 independently after inheritance. This page lists all strings which have the same source string on both
-sides, but do not match between them: **7** are translated differently and **1505** are
-translated only in `et`. Altogether they cover **80** components.
+sides, but do not match between them: **7** are translated differently and **1812** are
+translated only in `et`. Altogether they cover **81** components.
 
 <!-- {% raw %} -->
 
@@ -17,10 +17,10 @@ translated only in `et`. Altogether they cover **80** components.
 | `el-choco-admin-console` | 0 | [50](#el-choco-admin-console-missing) |
 | `ernestdefoe-aurora` | 0 | [20](#ernestdefoe-aurora-missing) |
 | `ffans-creator-declarations` | 0 | [20](#ffans-creator-declarations-missing) |
-| `ffans-threadmarks` | 0 | [21](#ffans-threadmarks-missing) |
+| `ffans-threadmarks` | 0 | [22](#ffans-threadmarks-missing) |
 | `flarum-audit` | 0 | [39](#flarum-audit-missing) |
 | `flarum-gdpr` | 0 | [1](#flarum-gdpr-missing) |
-| `floxum-payments` | 0 | [3](#floxum-payments-missing) |
+| `floxum-payments` | 0 | [16](#floxum-payments-missing) |
 | `fof-badges` | 0 | [155](#fof-badges-missing) |
 | `fof-best-answer` | 0 | [8](#fof-best-answer-missing) |
 | `fof-blog` | 0 | [6](#fof-blog-missing) |
@@ -48,22 +48,23 @@ translated only in `et`. Altogether they cover **80** components.
 | `forumfortress-flarum` | 0 | [1](#forumfortress-flarum-missing) |
 | `huoxin-filter-rule-manager` | 0 | [110](#huoxin-filter-rule-manager-missing) |
 | `huoxin-money-reward` | 0 | [16](#huoxin-money-reward-missing) |
-| `huoxin-money-with-history` | 0 | [2](#huoxin-money-with-history-missing) |
-| `huseyinfiliz-awards` | 0 | [6](#huseyinfiliz-awards-missing) |
+| `huoxin-money-with-history` | 0 | [39](#huoxin-money-with-history-missing) |
+| `huseyinfiliz-awards` | 0 | [90](#huseyinfiliz-awards-missing) |
 | `huseyinfiliz-bump` | 0 | [31](#huseyinfiliz-bump-missing) |
 | `huseyinfiliz-custom-profile-page` | 0 | [34](#huseyinfiliz-custom-profile-page-missing) |
 | `huseyinfiliz-diff` | 0 | [13](#huseyinfiliz-diff-missing) |
-| `huseyinfiliz-language-detection` | 0 | [6](#huseyinfiliz-language-detection-missing) |
-| `huseyinfiliz-leaderboard` | 0 | [5](#huseyinfiliz-leaderboard-missing) |
+| `huseyinfiliz-language-detection` | 0 | [30](#huseyinfiliz-language-detection-missing) |
+| `huseyinfiliz-leaderboard` | 0 | [42](#huseyinfiliz-leaderboard-missing) |
 | `huseyinfiliz-notificationhub` | 0 | [1](#huseyinfiliz-notificationhub-missing) |
-| `huseyinfiliz-pickem` | 0 | [3](#huseyinfiliz-pickem-missing) |
+| `huseyinfiliz-pickem` | 0 | [54](#huseyinfiliz-pickem-missing) |
+| `huseyinfiliz-sticky-title` | 0 | [4](#huseyinfiliz-sticky-title-missing) |
 | `huseyinfiliz-traderfeedback` | 0 | [34](#huseyinfiliz-traderfeedback-missing) |
 | `ianm-gravatar` | 0 | [3](#ianm-gravatar-missing) |
 | `ianm-syndication` | [1](#ianm-syndication) | 0 |
 | `import-ai-webhook-notification` | 0 | [6](#import-ai-webhook-notification-missing) |
 | `kbexit-badge-labels` | 0 | [11](#kbexit-badge-labels-missing) |
 | `kbexit-birdseye` | 0 | [49](#kbexit-birdseye-missing) |
-| `kbexit-discussion-banners` | 0 | [4](#kbexit-discussion-banners-missing) |
+| `kbexit-discussion-banners` | 0 | [36](#kbexit-discussion-banners-missing) |
 | `kbexit-link-gate` | 0 | [2](#kbexit-link-gate-missing) |
 | `michaelbelgium-ai-autoreply` | 0 | [3](#michaelbelgium-ai-autoreply-missing) |
 | `peopleinside-antiflood` | 0 | [7](#peopleinside-antiflood-missing) |
@@ -88,7 +89,7 @@ translated only in `et`. Altogether they cover **80** components.
 | `resofire-menu-control` | [1](#resofire-menu-control) | 0 |
 | `tapao-auto-ai-moderation` | 0 | [19](#tapao-auto-ai-moderation-missing) |
 | `tapao-custom-landing-page` | [1](#tapao-custom-landing-page) | 0 |
-| `tapao-line-notification` | 0 | [4](#tapao-line-notification-missing) |
+| `tapao-line-notification` | 0 | [28](#tapao-line-notification-missing) |
 | `vlssu-cravatar` | 0 | [2](#vlssu-cravatar-missing) |
 | `walsgit-recycle-bin` | [1](#walsgit-recycle-bin) | 0 |
 | `yippy-auth-ldap` | 0 | [7](#yippy-auth-ldap-missing) |
@@ -1233,6 +1234,14 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 +=> ffans-threadmarks.ref.key
 ```
 
+#### [`ffans-threadmarks.ref.save`](https://weblate.rob006.net/translate/flarum2/ffans-threadmarks/et/?q=context%3A%3D%22ffans-threadmarks.ref.save%22)
+
+> Save
+
+```diff
++Salvesta
+```
+
 
 ### `flarum-audit` (missing)
 
@@ -1562,12 +1571,116 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 
 ### `floxum-payments` (missing)
 
+#### [`core.forum.index_sort.mostBacked_button`](https://weblate.rob006.net/translate/flarum2/floxum-payments/et/?q=context%3A%3D%22core.forum.index_sort.mostBacked_button%22)
+
+> Most backed
+
+```diff
++Enim toetatud
+```
+
 #### [`floxum-payments.forum.accept-terms-modal.continue_button`](https://weblate.rob006.net/translate/flarum2/floxum-payments/et/?q=context%3A%3D%22floxum-payments.forum.accept-terms-modal.continue_button%22)
 
 > Continue Payment
 
 ```diff
 +Jätka maksmist
+```
+
+#### [`floxum-payments.forum.accept-terms-modal.title`](https://weblate.rob006.net/translate/flarum2/floxum-payments/et/?q=context%3A%3D%22floxum-payments.forum.accept-terms-modal.title%22)
+
+> Accept Terms
+
+```diff
++Nõustu tingimustega
+```
+
+#### [`floxum-payments.forum.access-portal.options`](https://weblate.rob006.net/translate/flarum2/floxum-payments/et/?q=context%3A%3D%22floxum-payments.forum.access-portal.options%22)
+
+> options
+
+```diff
++valikud
+```
+
+#### [`floxum-payments.forum.access-portal.purchase`](https://weblate.rob006.net/translate/flarum2/floxum-payments/et/?q=context%3A%3D%22floxum-payments.forum.access-portal.purchase%22)
+
+> purchase
+
+```diff
++osta
+```
+
+#### [`floxum-payments.forum.access-portal.subscribed`](https://weblate.rob006.net/translate/flarum2/floxum-payments/et/?q=context%3A%3D%22floxum-payments.forum.access-portal.subscribed%22)
+
+> subscribed
+
+```diff
++tellitud
+```
+
+#### [`floxum-payments.forum.backers-widget.none`](https://weblate.rob006.net/translate/flarum2/floxum-payments/et/?q=context%3A%3D%22floxum-payments.forum.backers-widget.none%22)
+
+> No backers yet.
+
+```diff
++Toetajaid pole veel
+```
+
+#### [`floxum-payments.forum.choose-bounty-amount-modal.checkout-control`](https://weblate.rob006.net/translate/flarum2/floxum-payments/et/?q=context%3A%3D%22floxum-payments.forum.choose-bounty-amount-modal.checkout-control%22)
+
+> Checkout
+
+```diff
++Kassa
+```
+
+#### [`floxum-payments.forum.nav.user_subscriptions`](https://weblate.rob006.net/translate/flarum2/floxum-payments/et/?q=context%3A%3D%22floxum-payments.forum.nav.user_subscriptions%22)
+
+> Subscriptions
+
+```diff
++Tellimused
+```
+
+#### [`floxum-payments.forum.pay-to-post.purchase`](https://weblate.rob006.net/translate/flarum2/floxum-payments/et/?q=context%3A%3D%22floxum-payments.forum.pay-to-post.purchase%22)
+
+> Purchase to Publish
+
+```diff
++Osta avaldamisõigus
+```
+
+#### [`floxum-payments.forum.pay-to-post.purchase-control`](https://weblate.rob006.net/translate/flarum2/floxum-payments/et/?q=context%3A%3D%22floxum-payments.forum.pay-to-post.purchase-control%22)
+
+> Pay to Publish
+
+```diff
++Avaldamiseks maksa
+```
+
+#### [`floxum-payments.forum.pay-to-view.purchase-completed`](https://weblate.rob006.net/translate/flarum2/floxum-payments/et/?q=context%3A%3D%22floxum-payments.forum.pay-to-view.purchase-completed%22)
+
+> Unlocked
+
+```diff
++Lukustamata
+```
+
+#### [`floxum-payments.forum.pay-to-view.purchase-control`](https://weblate.rob006.net/translate/flarum2/floxum-payments/et/?q=context%3A%3D%22floxum-payments.forum.pay-to-view.purchase-control%22)
+
+> Pay to View
+
+```diff
++Vaatamiseks maksa
+```
+
+#### [`floxum-payments.forum.subscription-card.cancel-control`](https://weblate.rob006.net/translate/flarum2/floxum-payments/et/?q=context%3A%3D%22floxum-payments.forum.subscription-card.cancel-control%22)
+
+> Cancel
+
+```diff
++Loobu
 ```
 
 #### [`floxum-payments.forum.subscription-card.pta`](https://weblate.rob006.net/translate/flarum2/floxum-payments/et/?q=context%3A%3D%22floxum-payments.forum.subscription-card.pta%22)
@@ -6373,12 +6486,108 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 
 ### `huoxin-money-with-history` (missing)
 
+#### [`huoxin-money-with-history.admin.permissions.disable_money_label`](https://weblate.rob006.net/translate/flarum2/huoxin-money-with-history/et/?q=context%3A%3D%22huoxin-money-with-history.admin.permissions.disable_money_label%22)
+
+> Disable money reward
+
+```diff
++Lülita rahalised auhinnad välja
+```
+
+#### [`huoxin-money-with-history.admin.permissions.edit_money_label`](https://weblate.rob006.net/translate/flarum2/huoxin-money-with-history/et/?q=context%3A%3D%22huoxin-money-with-history.admin.permissions.edit_money_label%22)
+
+> Edit money
+
+```diff
++Muuda raha
+```
+
+#### [`huoxin-money-with-history.admin.permissions.query_others_history`](https://weblate.rob006.net/translate/flarum2/huoxin-money-with-history/et/?q=context%3A%3D%22huoxin-money-with-history.admin.permissions.query_others_history%22)
+
+> View Others' Money History
+
+```diff
++Teiste raha ajaloo vaatamine
+```
+
+#### [`huoxin-money-with-history.admin.remove_money_trigger.0`](https://weblate.rob006.net/translate/flarum2/huoxin-money-with-history/et/?q=context%3A%3D%22huoxin-money-with-history.admin.remove_money_trigger.0%22)
+
+> Never remove money
+
+```diff
++Ära kunagi eemalda raha
+```
+
+#### [`huoxin-money-with-history.admin.remove_money_trigger.1`](https://weblate.rob006.net/translate/flarum2/huoxin-money-with-history/et/?q=context%3A%3D%22huoxin-money-with-history.admin.remove_money_trigger.1%22)
+
+> When a discussion/post is hidden or restored (default)
+
+```diff
++Kui vestlus või postitus on peidetud või taastatud (vaikeväärtus)
+```
+
+#### [`huoxin-money-with-history.admin.remove_money_trigger.2`](https://weblate.rob006.net/translate/flarum2/huoxin-money-with-history/et/?q=context%3A%3D%22huoxin-money-with-history.admin.remove_money_trigger.2%22)
+
+> When a discussion/post is deleted
+
+```diff
++Kui postitus või vestlus kustutatakse
+```
+
+#### [`huoxin-money-with-history.admin.settings.discussion_reward_amount`](https://weblate.rob006.net/translate/flarum2/huoxin-money-with-history/et/?q=context%3A%3D%22huoxin-money-with-history.admin.settings.discussion_reward_amount%22)
+
+> Money given for a new discussion
+
+```diff
++Uue vestluse eest antud raha
+```
+
+#### [`huoxin-money-with-history.admin.settings.post_reward_amount`](https://weblate.rob006.net/translate/flarum2/huoxin-money-with-history/et/?q=context%3A%3D%22huoxin-money-with-history.admin.settings.post_reward_amount%22)
+
+> Money given for a new post
+
+```diff
++Uue postituse eest antud raha
+```
+
 #### [`huoxin-money-with-history.admin.settings.remove_money_trigger`](https://weblate.rob006.net/translate/flarum2/huoxin-money-with-history/et/?q=context%3A%3D%22huoxin-money-with-history.admin.settings.remove_money_trigger%22)
 
 > Automatically update money
 
 ```diff
 +Uuenda raha automaatselt
+```
+
+#### [`huoxin-money-with-history.forum.list-empty`](https://weblate.rob006.net/translate/flarum2/huoxin-money-with-history/et/?q=context%3A%3D%22huoxin-money-with-history.forum.list-empty%22)
+
+> No records found
+
+```diff
++Andmeid ei leitud
+```
+
+#### [`huoxin-money-with-history.forum.modal.current`](https://weblate.rob006.net/translate/flarum2/huoxin-money-with-history/et/?q=context%3A%3D%22huoxin-money-with-history.forum.modal.current%22)
+
+> Current:
+
+```diff
++Praegune:
+```
+
+#### [`huoxin-money-with-history.forum.modal.reason`](https://weblate.rob006.net/translate/flarum2/huoxin-money-with-history/et/?q=context%3A%3D%22huoxin-money-with-history.forum.modal.reason%22)
+
+> Reason / Note (optional)
+
+```diff
++Põhjus /Märkus (valikuline)
+```
+
+#### [`huoxin-money-with-history.forum.modal.reason_placeholder`](https://weblate.rob006.net/translate/flarum2/huoxin-money-with-history/et/?q=context%3A%3D%22huoxin-money-with-history.forum.modal.reason_placeholder%22)
+
+> Explain why this adjustment was made...
+
+```diff
++Selgita, miks see muudatus tehti...
 ```
 
 #### [`huoxin-money-with-history.forum.modal.submit_button`](https://weblate.rob006.net/translate/flarum2/huoxin-money-with-history/et/?q=context%3A%3D%22huoxin-money-with-history.forum.modal.submit_button%22)
@@ -6389,8 +6598,312 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 +=> core.ref.save_changes
 ```
 
+#### [`huoxin-money-with-history.forum.modal.title`](https://weblate.rob006.net/translate/flarum2/huoxin-money-with-history/et/?q=context%3A%3D%22huoxin-money-with-history.forum.modal.title%22)
+
+> {username}'s money
+
+```diff
++{username} raha
+```
+
+#### [`huoxin-money-with-history.forum.money-history.discussion-hidden`](https://weblate.rob006.net/translate/flarum2/huoxin-money-with-history/et/?q=context%3A%3D%22huoxin-money-with-history.forum.money-history.discussion-hidden%22)
+
+> Discussion hidden deduction
+
+```diff
++Vähendamine vestluse peitmisel
+```
+
+#### [`huoxin-money-with-history.forum.money-history.discussion-restored`](https://weblate.rob006.net/translate/flarum2/huoxin-money-with-history/et/?q=context%3A%3D%22huoxin-money-with-history.forum.money-history.discussion-restored%22)
+
+> Discussion restore reward
+
+```diff
++Tasu vestluse taastamise eest
+```
+
+#### [`huoxin-money-with-history.forum.money-history.discussion-reward`](https://weblate.rob006.net/translate/flarum2/huoxin-money-with-history/et/?q=context%3A%3D%22huoxin-money-with-history.forum.money-history.discussion-reward%22)
+
+> Discussion reward
+
+```diff
++Vestluse tasu
+```
+
+#### [`huoxin-money-with-history.forum.money-history.manual-adjustment`](https://weblate.rob006.net/translate/flarum2/huoxin-money-with-history/et/?q=context%3A%3D%22huoxin-money-with-history.forum.money-history.manual-adjustment%22)
+
+> Manual balance adjustment
+
+```diff
++Saldo käsitsi muutmine
+```
+
+#### [`huoxin-money-with-history.forum.money-history.manual-adjustment-with-reason`](https://weblate.rob006.net/translate/flarum2/huoxin-money-with-history/et/?q=context%3A%3D%22huoxin-money-with-history.forum.money-history.manual-adjustment-with-reason%22)
+
+> Manual adjustment: {reason}
+
+```diff
++Käsitsi muutmine: {reason}
+```
+
+#### [`huoxin-money-with-history.forum.money-history.post-deleted`](https://weblate.rob006.net/translate/flarum2/huoxin-money-with-history/et/?q=context%3A%3D%22huoxin-money-with-history.forum.money-history.post-deleted%22)
+
+> Post deletion deduction
+
+```diff
++Vähendamine postituse kustutamisel
+```
+
+#### [`huoxin-money-with-history.forum.money-history.post-hidden`](https://weblate.rob006.net/translate/flarum2/huoxin-money-with-history/et/?q=context%3A%3D%22huoxin-money-with-history.forum.money-history.post-hidden%22)
+
+> Post hidden deduction
+
+```diff
++Vähendamine postituse peitmisel
+```
+
+#### [`huoxin-money-with-history.forum.money-history.post-liked`](https://weblate.rob006.net/translate/flarum2/huoxin-money-with-history/et/?q=context%3A%3D%22huoxin-money-with-history.forum.money-history.post-liked%22)
+
+> Post like reward
+
+```diff
++Postituse meeldimise tasu
+```
+
+#### [`huoxin-money-with-history.forum.money-history.post-restored`](https://weblate.rob006.net/translate/flarum2/huoxin-money-with-history/et/?q=context%3A%3D%22huoxin-money-with-history.forum.money-history.post-restored%22)
+
+> Post restore reward
+
+```diff
++Postituse taastamise tasu
+```
+
+#### [`huoxin-money-with-history.forum.money-history.post-reward`](https://weblate.rob006.net/translate/flarum2/huoxin-money-with-history/et/?q=context%3A%3D%22huoxin-money-with-history.forum.money-history.post-reward%22)
+
+> Post reward
+
+```diff
++Postituse tasu
+```
+
+#### [`huoxin-money-with-history.forum.money-history.post-unliked`](https://weblate.rob006.net/translate/flarum2/huoxin-money-with-history/et/?q=context%3A%3D%22huoxin-money-with-history.forum.money-history.post-unliked%22)
+
+> Post unlike deduction
+
+```diff
++Vähendamine postituse mittemeeldimisel
+```
+
+#### [`huoxin-money-with-history.forum.nav`](https://weblate.rob006.net/translate/flarum2/huoxin-money-with-history/et/?q=context%3A%3D%22huoxin-money-with-history.forum.nav%22)
+
+> Money History
+
+```diff
++Raha ajalugu
+```
+
+#### [`huoxin-money-with-history.forum.record.money-in`](https://weblate.rob006.net/translate/flarum2/huoxin-money-with-history/et/?q=context%3A%3D%22huoxin-money-with-history.forum.record.money-in%22)
+
+> Reward
+
+```diff
++Tasu
+```
+
+#### [`huoxin-money-with-history.forum.record.money-list-amount`](https://weblate.rob006.net/translate/flarum2/huoxin-money-with-history/et/?q=context%3A%3D%22huoxin-money-with-history.forum.record.money-list-amount%22)
+
+> Amount
+
+```diff
++Summa
+```
+
+#### [`huoxin-money-with-history.forum.record.money-list-assign-at`](https://weblate.rob006.net/translate/flarum2/huoxin-money-with-history/et/?q=context%3A%3D%22huoxin-money-with-history.forum.record.money-list-assign-at%22)
+
+> Time
+
+```diff
++Aeg
+```
+
+#### [`huoxin-money-with-history.forum.record.money-list-balance`](https://weblate.rob006.net/translate/flarum2/huoxin-money-with-history/et/?q=context%3A%3D%22huoxin-money-with-history.forum.record.money-list-balance%22)
+
+> Balance
+
+```diff
++Saldo
+```
+
+#### [`huoxin-money-with-history.forum.record.money-list-from-user`](https://weblate.rob006.net/translate/flarum2/huoxin-money-with-history/et/?q=context%3A%3D%22huoxin-money-with-history.forum.record.money-list-from-user%22)
+
+> Operator
+
+```diff
++Operaator
+```
+
+#### [`huoxin-money-with-history.forum.record.money-list-id`](https://weblate.rob006.net/translate/flarum2/huoxin-money-with-history/et/?q=context%3A%3D%22huoxin-money-with-history.forum.record.money-list-id%22)
+
+> ID
+
+```diff
++ID
+```
+
+#### [`huoxin-money-with-history.forum.record.money-list-target-user`](https://weblate.rob006.net/translate/flarum2/huoxin-money-with-history/et/?q=context%3A%3D%22huoxin-money-with-history.forum.record.money-list-target-user%22)
+
+> Operation account
+
+```diff
++Opereerimise konto
+```
+
+#### [`huoxin-money-with-history.forum.record.money-list-transfer-notes`](https://weblate.rob006.net/translate/flarum2/huoxin-money-with-history/et/?q=context%3A%3D%22huoxin-money-with-history.forum.record.money-list-transfer-notes%22)
+
+> Purpose
+
+```diff
++Eesmärk
+```
+
+#### [`huoxin-money-with-history.forum.record.money-list-type`](https://weblate.rob006.net/translate/flarum2/huoxin-money-with-history/et/?q=context%3A%3D%22huoxin-money-with-history.forum.record.money-list-type%22)
+
+> Type
+
+```diff
++Liik
+```
+
+#### [`huoxin-money-with-history.forum.record.money-out`](https://weblate.rob006.net/translate/flarum2/huoxin-money-with-history/et/?q=context%3A%3D%22huoxin-money-with-history.forum.record.money-out%22)
+
+> Charging
+
+```diff
++Laadimine
+```
+
+#### [`huoxin-money-with-history.forum.title`](https://weblate.rob006.net/translate/flarum2/huoxin-money-with-history/et/?q=context%3A%3D%22huoxin-money-with-history.forum.title%22)
+
+> Money History
+
+```diff
++Raha ajalugu
+```
+
+#### [`huoxin-money-with-history.forum.user_controls.money_button`](https://weblate.rob006.net/translate/flarum2/huoxin-money-with-history/et/?q=context%3A%3D%22huoxin-money-with-history.forum.user_controls.money_button%22)
+
+> Edit money
+
+```diff
++Muuda raha
+```
+
 
 ### `huseyinfiliz-awards` (missing)
+
+#### [`huseyinfiliz-awards.admin.awards.categories`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-awards/et/?q=context%3A%3D%22huseyinfiliz-awards.admin.awards.categories%22)
+
+> Categories
+
+```diff
++Kategooriad
+```
+
+#### [`huseyinfiliz-awards.admin.awards.create`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-awards/et/?q=context%3A%3D%22huseyinfiliz-awards.admin.awards.create%22)
+
+> Create Award
+
+```diff
++Loo auhind
+```
+
+#### [`huseyinfiliz-awards.admin.awards.create_title`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-awards/et/?q=context%3A%3D%22huseyinfiliz-awards.admin.awards.create_title%22)
+
+> Create New Award
+
+```diff
++Loo uus auhind
+```
+
+#### [`huseyinfiliz-awards.admin.awards.delete_confirm`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-awards/et/?q=context%3A%3D%22huseyinfiliz-awards.admin.awards.delete_confirm%22)
+
+> Are you sure you want to delete this award?
+
+```diff
++Oled sa kindel, et soovid selle auhinna kustutada?
+```
+
+#### [`huseyinfiliz-awards.admin.awards.edit_title`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-awards/et/?q=context%3A%3D%22huseyinfiliz-awards.admin.awards.edit_title%22)
+
+> Edit Award
+
+```diff
++Muuda auhinda
+```
+
+#### [`huseyinfiliz-awards.admin.awards.empty`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-awards/et/?q=context%3A%3D%22huseyinfiliz-awards.admin.awards.empty%22)
+
+> No awards created yet.
+
+```diff
++Ühtegi auhinda pole veel loodud
+```
+
+#### [`huseyinfiliz-awards.admin.awards.name`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-awards/et/?q=context%3A%3D%22huseyinfiliz-awards.admin.awards.name%22)
+
+> Award Name
+
+```diff
++Auhinna nimi
+```
+
+#### [`huseyinfiliz-awards.admin.awards.publish`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-awards/et/?q=context%3A%3D%22huseyinfiliz-awards.admin.awards.publish%22)
+
+> Publish Results
+
+```diff
++Avalda tulemused
+```
+
+#### [`huseyinfiliz-awards.admin.awards.status`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-awards/et/?q=context%3A%3D%22huseyinfiliz-awards.admin.awards.status%22)
+
+> Status
+
+```diff
++Staatus
+```
+
+#### [`huseyinfiliz-awards.admin.awards.status_active`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-awards/et/?q=context%3A%3D%22huseyinfiliz-awards.admin.awards.status_active%22)
+
+> Active
+
+```diff
++Aktiivne
+```
+
+#### [`huseyinfiliz-awards.admin.awards.status_draft`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-awards/et/?q=context%3A%3D%22huseyinfiliz-awards.admin.awards.status_draft%22)
+
+> Draft
+
+```diff
++Mustand
+```
+
+#### [`huseyinfiliz-awards.admin.awards.status_ended`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-awards/et/?q=context%3A%3D%22huseyinfiliz-awards.admin.awards.status_ended%22)
+
+> Ended
+
+```diff
++Lõpetatud
+```
+
+#### [`huseyinfiliz-awards.admin.awards.status_published`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-awards/et/?q=context%3A%3D%22huseyinfiliz-awards.admin.awards.status_published%22)
+
+> Published
+
+```diff
++Avaldatud
+```
 
 #### [`huseyinfiliz-awards.admin.awards.title`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-awards/et/?q=context%3A%3D%22huseyinfiliz-awards.admin.awards.title%22)
 
@@ -6398,6 +6911,78 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 
 ```diff
 +Halda auhindasid
+```
+
+#### [`huseyinfiliz-awards.admin.awards.year`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-awards/et/?q=context%3A%3D%22huseyinfiliz-awards.admin.awards.year%22)
+
+> Year
+
+```diff
++Aasta
+```
+
+#### [`huseyinfiliz-awards.admin.categories.create`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-awards/et/?q=context%3A%3D%22huseyinfiliz-awards.admin.categories.create%22)
+
+> Create Category
+
+```diff
++Loo kategooria
+```
+
+#### [`huseyinfiliz-awards.admin.categories.create_title`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-awards/et/?q=context%3A%3D%22huseyinfiliz-awards.admin.categories.create_title%22)
+
+> Create New Category
+
+```diff
++Loo uus kategooria
+```
+
+#### [`huseyinfiliz-awards.admin.categories.edit_title`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-awards/et/?q=context%3A%3D%22huseyinfiliz-awards.admin.categories.edit_title%22)
+
+> Edit Category
+
+```diff
++Muuda kategooriat
+```
+
+#### [`huseyinfiliz-awards.admin.categories.empty`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-awards/et/?q=context%3A%3D%22huseyinfiliz-awards.admin.categories.empty%22)
+
+> No categories found.
+
+```diff
++Kategooriaid ei leitud.
+```
+
+#### [`huseyinfiliz-awards.admin.categories.name`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-awards/et/?q=context%3A%3D%22huseyinfiliz-awards.admin.categories.name%22)
+
+> Category Name
+
+```diff
++Kategooria nimi
+```
+
+#### [`huseyinfiliz-awards.admin.categories.select_award`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-awards/et/?q=context%3A%3D%22huseyinfiliz-awards.admin.categories.select_award%22)
+
+> Select Award
+
+```diff
++Vali auhind
+```
+
+#### [`huseyinfiliz-awards.admin.categories.title`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-awards/et/?q=context%3A%3D%22huseyinfiliz-awards.admin.categories.title%22)
+
+> Manage Categories
+
+```diff
++Halda kategooriaid
+```
+
+#### [`huseyinfiliz-awards.admin.nav.description`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-awards/et/?q=context%3A%3D%22huseyinfiliz-awards.admin.nav.description%22)
+
+> Manage community awards and voting
+
+```diff
++Halda kogukonna auhindasid ja hääletamist
 ```
 
 #### [`huseyinfiliz-awards.admin.nav.title`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-awards/et/?q=context%3A%3D%22huseyinfiliz-awards.admin.nav.title%22)
@@ -6408,12 +6993,180 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 +Auhinnad
 ```
 
+#### [`huseyinfiliz-awards.admin.nominees.adjustment`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-awards/et/?q=context%3A%3D%22huseyinfiliz-awards.admin.nominees.adjustment%22)
+
+> Adjustment
+
+```diff
++Kohandamine
+```
+
+#### [`huseyinfiliz-awards.admin.nominees.image`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-awards/et/?q=context%3A%3D%22huseyinfiliz-awards.admin.nominees.image%22)
+
+> Image
+
+```diff
++Pilt
+```
+
+#### [`huseyinfiliz-awards.admin.nominees.image_url`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-awards/et/?q=context%3A%3D%22huseyinfiliz-awards.admin.nominees.image_url%22)
+
+> Image URL
+
+```diff
++Pildi URL
+```
+
+#### [`huseyinfiliz-awards.admin.nominees.reset`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-awards/et/?q=context%3A%3D%22huseyinfiliz-awards.admin.nominees.reset%22)
+
+> Reset
+
+```diff
++Nulli
+```
+
+#### [`huseyinfiliz-awards.admin.nominees.select_category`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-awards/et/?q=context%3A%3D%22huseyinfiliz-awards.admin.nominees.select_category%22)
+
+> Select Category
+
+```diff
++Vali kategooria
+```
+
+#### [`huseyinfiliz-awards.admin.permissions.manage`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-awards/et/?q=context%3A%3D%22huseyinfiliz-awards.admin.permissions.manage%22)
+
+> Manage Awards
+
+```diff
++Halda auhindasid
+```
+
+#### [`huseyinfiliz-awards.admin.permissions.view`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-awards/et/?q=context%3A%3D%22huseyinfiliz-awards.admin.permissions.view%22)
+
+> View Awards
+
+```diff
++Vaata auhindasid
+```
+
+#### [`huseyinfiliz-awards.admin.settings.nav_icon`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-awards/et/?q=context%3A%3D%22huseyinfiliz-awards.admin.settings.nav_icon%22)
+
+> Navigation Icon
+
+```diff
++Menüü ikoon
+```
+
+#### [`huseyinfiliz-awards.admin.settings.nav_title`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-awards/et/?q=context%3A%3D%22huseyinfiliz-awards.admin.settings.nav_title%22)
+
+> Navigation Title
+
+```diff
++Menüükirje nimi
+```
+
+#### [`huseyinfiliz-awards.admin.settings.title`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-awards/et/?q=context%3A%3D%22huseyinfiliz-awards.admin.settings.title%22)
+
+> Settings
+
+```diff
++Seaded
+```
+
+#### [`huseyinfiliz-awards.admin.suggestions.approve`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-awards/et/?q=context%3A%3D%22huseyinfiliz-awards.admin.suggestions.approve%22)
+
+> Approve
+
+```diff
++Kiida heaks
+```
+
+#### [`huseyinfiliz-awards.admin.suggestions.category`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-awards/et/?q=context%3A%3D%22huseyinfiliz-awards.admin.suggestions.category%22)
+
+> Category
+
+```diff
++Kategooria
+```
+
+#### [`huseyinfiliz-awards.admin.suggestions.date`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-awards/et/?q=context%3A%3D%22huseyinfiliz-awards.admin.suggestions.date%22)
+
+> Date
+
+```diff
++Kuupäev
+```
+
+#### [`huseyinfiliz-awards.admin.suggestions.empty`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-awards/et/?q=context%3A%3D%22huseyinfiliz-awards.admin.suggestions.empty%22)
+
+> No pending suggestions
+
+```diff
++Ootel olevaid soovitusi pole
+```
+
+#### [`huseyinfiliz-awards.admin.suggestions.merge`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-awards/et/?q=context%3A%3D%22huseyinfiliz-awards.admin.suggestions.merge%22)
+
+> Merge
+
+```diff
++Liida
+```
+
+#### [`huseyinfiliz-awards.admin.suggestions.merge_title`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-awards/et/?q=context%3A%3D%22huseyinfiliz-awards.admin.suggestions.merge_title%22)
+
+> Merge Suggestion
+
+```diff
++Liida soovitused
+```
+
+#### [`huseyinfiliz-awards.admin.suggestions.name`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-awards/et/?q=context%3A%3D%22huseyinfiliz-awards.admin.suggestions.name%22)
+
+> Suggested Name
+
+```diff
++Soovitatud nimi
+```
+
+#### [`huseyinfiliz-awards.admin.suggestions.reject`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-awards/et/?q=context%3A%3D%22huseyinfiliz-awards.admin.suggestions.reject%22)
+
+> Reject
+
+```diff
++Lükka tagasi
+```
+
+#### [`huseyinfiliz-awards.admin.suggestions.reject_confirm`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-awards/et/?q=context%3A%3D%22huseyinfiliz-awards.admin.suggestions.reject_confirm%22)
+
+> Reject this suggestion?
+
+```diff
++Kas lükata see soovitus tagasi?
+```
+
+#### [`huseyinfiliz-awards.admin.suggestions.user`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-awards/et/?q=context%3A%3D%22huseyinfiliz-awards.admin.suggestions.user%22)
+
+> Submitted By
+
+```diff
++Soovitaja
+```
+
 #### [`huseyinfiliz-awards.admin.tabs.awards`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-awards/et/?q=context%3A%3D%22huseyinfiliz-awards.admin.tabs.awards%22)
 
 > Awards
 
 ```diff
 +Auhinnad
+```
+
+#### [`huseyinfiliz-awards.admin.tabs.categories`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-awards/et/?q=context%3A%3D%22huseyinfiliz-awards.admin.tabs.categories%22)
+
+> Categories
+
+```diff
++Kategooriad
 ```
 
 #### [`huseyinfiliz-awards.admin.tabs.settings`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-awards/et/?q=context%3A%3D%22huseyinfiliz-awards.admin.tabs.settings%22)
@@ -6438,6 +7191,334 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 
 ```diff
 +Auhindade haldamine
+```
+
+#### [`huseyinfiliz-awards.forum.empty.no_awards`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-awards/et/?q=context%3A%3D%22huseyinfiliz-awards.forum.empty.no_awards%22)
+
+> No Active Awards
+
+```diff
++Aktiivseid auhindasid pole
+```
+
+#### [`huseyinfiliz-awards.forum.hero.draft_preview`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-awards/et/?q=context%3A%3D%22huseyinfiliz-awards.forum.hero.draft_preview%22)
+
+> Draft Preview
+
+```diff
++Mustandi eelvaade
+```
+
+#### [`huseyinfiliz-awards.forum.hero.results_preview`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-awards/et/?q=context%3A%3D%22huseyinfiliz-awards.forum.hero.results_preview%22)
+
+> Results Preview
+
+```diff
++Tulemuste eelvaade
+```
+
+#### [`huseyinfiliz-awards.forum.hero.voting_ended`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-awards/et/?q=context%3A%3D%22huseyinfiliz-awards.forum.hero.voting_ended%22)
+
+> Voting has ended
+
+```diff
++Hääletamine on lõppenud
+```
+
+#### [`huseyinfiliz-awards.forum.my_votes.add_vote`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-awards/et/?q=context%3A%3D%22huseyinfiliz-awards.forum.my_votes.add_vote%22)
+
+> Add Vote
+
+```diff
++Lisa hääl
+```
+
+#### [`huseyinfiliz-awards.forum.my_votes.categories_remaining`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-awards/et/?q=context%3A%3D%22huseyinfiliz-awards.forum.my_votes.categories_remaining%22)
+
+> Categories Without Votes
+
+```diff
++Ilma häälteta kategooriad
+```
+
+#### [`huseyinfiliz-awards.forum.my_votes.change`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-awards/et/?q=context%3A%3D%22huseyinfiliz-awards.forum.my_votes.change%22)
+
+> Change
+
+```diff
++Muuda
+```
+
+#### [`huseyinfiliz-awards.forum.my_votes.no_votes`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-awards/et/?q=context%3A%3D%22huseyinfiliz-awards.forum.my_votes.no_votes%22)
+
+> You haven't voted yet
+
+```diff
++Sa pole veel hääletanud
+```
+
+#### [`huseyinfiliz-awards.forum.my_votes.remove`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-awards/et/?q=context%3A%3D%22huseyinfiliz-awards.forum.my_votes.remove%22)
+
+> Remove
+
+```diff
++Eemalda
+```
+
+#### [`huseyinfiliz-awards.forum.my_votes.vote_now`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-awards/et/?q=context%3A%3D%22huseyinfiliz-awards.forum.my_votes.vote_now%22)
+
+> Vote Now
+
+```diff
++Hääleta kohe
+```
+
+#### [`huseyinfiliz-awards.forum.nav.all_categories`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-awards/et/?q=context%3A%3D%22huseyinfiliz-awards.forum.nav.all_categories%22)
+
+> All Categories
+
+```diff
++Kõik kategooriad
+```
+
+#### [`huseyinfiliz-awards.forum.nav.categories`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-awards/et/?q=context%3A%3D%22huseyinfiliz-awards.forum.nav.categories%22)
+
+> Categories
+
+```diff
++Kategooriad
+```
+
+#### [`huseyinfiliz-awards.forum.nav.title`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-awards/et/?q=context%3A%3D%22huseyinfiliz-awards.forum.nav.title%22)
+
+> Awards
+
+```diff
++Auhinnad
+```
+
+#### [`huseyinfiliz-awards.forum.other.cancel`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-awards/et/?q=context%3A%3D%22huseyinfiliz-awards.forum.other.cancel%22)
+
+> Cancel
+
+```diff
++Loobu
+```
+
+#### [`huseyinfiliz-awards.forum.other.cancel_confirm`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-awards/et/?q=context%3A%3D%22huseyinfiliz-awards.forum.other.cancel_confirm%22)
+
+> Cancel this suggestion?
+
+```diff
++Kas tühistada see soovitus?
+```
+
+#### [`huseyinfiliz-awards.forum.other.my_suggestions`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-awards/et/?q=context%3A%3D%22huseyinfiliz-awards.forum.other.my_suggestions%22)
+
+> My Suggestions
+
+```diff
++Minu soovitused
+```
+
+#### [`huseyinfiliz-awards.forum.other.status_approved`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-awards/et/?q=context%3A%3D%22huseyinfiliz-awards.forum.other.status_approved%22)
+
+> Approved
+
+```diff
++Heaks kiidetud
+```
+
+#### [`huseyinfiliz-awards.forum.other.status_merged`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-awards/et/?q=context%3A%3D%22huseyinfiliz-awards.forum.other.status_merged%22)
+
+> Merged
+
+```diff
++Liidetud
+```
+
+#### [`huseyinfiliz-awards.forum.other.status_pending`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-awards/et/?q=context%3A%3D%22huseyinfiliz-awards.forum.other.status_pending%22)
+
+> Pending
+
+```diff
++Ootel
+```
+
+#### [`huseyinfiliz-awards.forum.other.status_rejected`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-awards/et/?q=context%3A%3D%22huseyinfiliz-awards.forum.other.status_rejected%22)
+
+> Rejected
+
+```diff
++Tagasi lükatud
+```
+
+#### [`huseyinfiliz-awards.forum.other.submit`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-awards/et/?q=context%3A%3D%22huseyinfiliz-awards.forum.other.submit%22)
+
+> Submit Suggestion
+
+```diff
++Saada soovitus
+```
+
+#### [`huseyinfiliz-awards.forum.page.select_award`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-awards/et/?q=context%3A%3D%22huseyinfiliz-awards.forum.page.select_award%22)
+
+> Select Award
+
+```diff
++Vali auhind
+```
+
+#### [`huseyinfiliz-awards.forum.prediction.correct`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-awards/et/?q=context%3A%3D%22huseyinfiliz-awards.forum.prediction.correct%22)
+
+> Correct:
+
+```diff
++Tõene:
+```
+
+#### [`huseyinfiliz-awards.forum.prediction.wrong`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-awards/et/?q=context%3A%3D%22huseyinfiliz-awards.forum.prediction.wrong%22)
+
+> Wrong:
+
+```diff
++Vale:
+```
+
+#### [`huseyinfiliz-awards.forum.progress.complete`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-awards/et/?q=context%3A%3D%22huseyinfiliz-awards.forum.progress.complete%22)
+
+> Complete!
+
+```diff
++Valmis!
+```
+
+#### [`huseyinfiliz-awards.forum.progress.next`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-awards/et/?q=context%3A%3D%22huseyinfiliz-awards.forum.progress.next%22)
+
+> Next
+
+```diff
++Järgm
+```
+
+#### [`huseyinfiliz-awards.forum.progress.prev`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-awards/et/?q=context%3A%3D%22huseyinfiliz-awards.forum.progress.prev%22)
+
+> Prev
+
+```diff
++Eelm
+```
+
+#### [`huseyinfiliz-awards.forum.results.full_results`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-awards/et/?q=context%3A%3D%22huseyinfiliz-awards.forum.results.full_results%22)
+
+> Full Results
+
+```diff
++Täielikud tulemused
+```
+
+#### [`huseyinfiliz-awards.forum.results.percentage`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-awards/et/?q=context%3A%3D%22huseyinfiliz-awards.forum.results.percentage%22)
+
+> {percent}%
+
+```diff
++{percent}%
+```
+
+#### [`huseyinfiliz-awards.forum.results.view_all`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-awards/et/?q=context%3A%3D%22huseyinfiliz-awards.forum.results.view_all%22)
+
+> View All Results
+
+```diff
++Vaata kõiki tulemusi
+```
+
+#### [`huseyinfiliz-awards.forum.results.winner`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-awards/et/?q=context%3A%3D%22huseyinfiliz-awards.forum.results.winner%22)
+
+> Winner
+
+```diff
++Võitja
+```
+
+#### [`huseyinfiliz-awards.forum.tabs.categories`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-awards/et/?q=context%3A%3D%22huseyinfiliz-awards.forum.tabs.categories%22)
+
+> Categories
+
+```diff
++Kategooriad
+```
+
+#### [`huseyinfiliz-awards.forum.tabs.results`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-awards/et/?q=context%3A%3D%22huseyinfiliz-awards.forum.tabs.results%22)
+
+> Results
+
+```diff
++Tulemused
+```
+
+#### [`huseyinfiliz-awards.forum.voting.select`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-awards/et/?q=context%3A%3D%22huseyinfiliz-awards.forum.voting.select%22)
+
+> Select
+
+```diff
++Vali
+```
+
+#### [`huseyinfiliz-awards.lib.description`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-awards/et/?q=context%3A%3D%22huseyinfiliz-awards.lib.description%22)
+
+> Description
+
+```diff
++Kirjeldus
+```
+
+#### [`huseyinfiliz-awards.lib.move_down`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-awards/et/?q=context%3A%3D%22huseyinfiliz-awards.lib.move_down%22)
+
+> Move Down
+
+```diff
++Liiguta alla
+```
+
+#### [`huseyinfiliz-awards.lib.move_up`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-awards/et/?q=context%3A%3D%22huseyinfiliz-awards.lib.move_up%22)
+
+> Move Up
+
+```diff
++Liiguta üles
+```
+
+#### [`huseyinfiliz-awards.lib.save`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-awards/et/?q=context%3A%3D%22huseyinfiliz-awards.lib.save%22)
+
+> Save Changes
+
+```diff
++Salvesta muudatused
+```
+
+#### [`huseyinfiliz-awards.lib.upload_error`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-awards/et/?q=context%3A%3D%22huseyinfiliz-awards.lib.upload_error%22)
+
+> Failed to upload image
+
+```diff
++Pildi üleslaadimine ebaõnnestus
+```
+
+#### [`huseyinfiliz-awards.lib.upload_image`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-awards/et/?q=context%3A%3D%22huseyinfiliz-awards.lib.upload_image%22)
+
+> Upload Image
+
+```diff
++Laadi pilt üles
+```
+
+#### [`huseyinfiliz-awards.lib.upload_success`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-awards/et/?q=context%3A%3D%22huseyinfiliz-awards.lib.upload_success%22)
+
+> Image uploaded successfully
+
+```diff
++Pilt on üles laaditud
 ```
 
 
@@ -7076,12 +8157,124 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 
 ### `huseyinfiliz-language-detection` (missing)
 
+#### [`huseyinfiliz-language-detection.admin.cleanup.button`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-language-detection/et/?q=context%3A%3D%22huseyinfiliz-language-detection.admin.cleanup.button%22)
+
+> Delete old statistics now
+
+```diff
++Kustuta vana statistika kohe
+```
+
+#### [`huseyinfiliz-language-detection.admin.dashboard.card_countries_label`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-language-detection/et/?q=context%3A%3D%22huseyinfiliz-language-detection.admin.dashboard.card_countries_label%22)
+
+> Countries
+
+```diff
++Riigid
+```
+
+#### [`huseyinfiliz-language-detection.admin.dashboard.card_requests_label`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-language-detection/et/?q=context%3A%3D%22huseyinfiliz-language-detection.admin.dashboard.card_requests_label%22)
+
+> Pageviews
+
+```diff
++Lehevaatamisi
+```
+
+#### [`huseyinfiliz-language-detection.admin.dashboard.card_unstated_label`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-language-detection/et/?q=context%3A%3D%22huseyinfiliz-language-detection.admin.dashboard.card_unstated_label%22)
+
+> No preference
+
+```diff
++Pole eelistust
+```
+
+#### [`huseyinfiliz-language-detection.admin.dashboard.card_visitors_label`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-language-detection/et/?q=context%3A%3D%22huseyinfiliz-language-detection.admin.dashboard.card_visitors_label%22)
+
+> Daily visitors
+
+```diff
++Päevaseid külastajaid
+```
+
+#### [`huseyinfiliz-language-detection.admin.dashboard.countries_column_country`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-language-detection/et/?q=context%3A%3D%22huseyinfiliz-language-detection.admin.dashboard.countries_column_country%22)
+
+> Country
+
+```diff
++Riik
+```
+
+#### [`huseyinfiliz-language-detection.admin.dashboard.countries_column_requests`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-language-detection/et/?q=context%3A%3D%22huseyinfiliz-language-detection.admin.dashboard.countries_column_requests%22)
+
+> Pageviews
+
+```diff
++Lehevaatamisi
+```
+
+#### [`huseyinfiliz-language-detection.admin.dashboard.countries_column_visitors`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-language-detection/et/?q=context%3A%3D%22huseyinfiliz-language-detection.admin.dashboard.countries_column_visitors%22)
+
+> Daily visitors
+
+```diff
++Päevaseid külastusi
+```
+
+#### [`huseyinfiliz-language-detection.admin.dashboard.languages_no_preference`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-language-detection/et/?q=context%3A%3D%22huseyinfiliz-language-detection.admin.dashboard.languages_no_preference%22)
+
+> No language stated
+
+```diff
++Ühtegi keelt pole märgitud
+```
+
 #### [`huseyinfiliz-language-detection.admin.dashboard.load_failed`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-language-detection/et/?q=context%3A%3D%22huseyinfiliz-language-detection.admin.dashboard.load_failed%22)
 
 > The statistics could not be loaded.
 
 ```diff
 +Statistika laadimine ebaõnnestus.
+```
+
+#### [`huseyinfiliz-language-detection.admin.dashboard.missing_column_language`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-language-detection/et/?q=context%3A%3D%22huseyinfiliz-language-detection.admin.dashboard.missing_column_language%22)
+
+> Language
+
+```diff
++Keel
+```
+
+#### [`huseyinfiliz-language-detection.admin.dashboard.missing_column_package`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-language-detection/et/?q=context%3A%3D%22huseyinfiliz-language-detection.admin.dashboard.missing_column_package%22)
+
+> Language pack
+
+```diff
++Keelepakk
+```
+
+#### [`huseyinfiliz-language-detection.admin.dashboard.missing_column_requests`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-language-detection/et/?q=context%3A%3D%22huseyinfiliz-language-detection.admin.dashboard.missing_column_requests%22)
+
+> Pageviews
+
+```diff
++Lehevaatamisi
+```
+
+#### [`huseyinfiliz-language-detection.admin.dashboard.missing_column_visitors`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-language-detection/et/?q=context%3A%3D%22huseyinfiliz-language-detection.admin.dashboard.missing_column_visitors%22)
+
+> Daily visitors
+
+```diff
++Päevaseid külastusi
+```
+
+#### [`huseyinfiliz-language-detection.admin.dashboard.missing_no_package`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-language-detection/et/?q=context%3A%3D%22huseyinfiliz-language-detection.admin.dashboard.missing_no_package%22)
+
+> No single language pack
+
+```diff
++Ühtegi keelepakki pole
 ```
 
 #### [`huseyinfiliz-language-detection.admin.dashboard.tab_countries`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-language-detection/et/?q=context%3A%3D%22huseyinfiliz-language-detection.admin.dashboard.tab_countries%22)
@@ -7108,6 +8301,22 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 +Puudub
 ```
 
+#### [`huseyinfiliz-language-detection.admin.dashboard.tab_settings`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-language-detection/et/?q=context%3A%3D%22huseyinfiliz-language-detection.admin.dashboard.tab_settings%22)
+
+> Settings
+
+```diff
++Seaded
+```
+
+#### [`huseyinfiliz-language-detection.admin.dashboard.trend_title`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-language-detection/et/?q=context%3A%3D%22huseyinfiliz-language-detection.admin.dashboard.trend_title%22)
+
+> Pageviews per day
+
+```diff
++Lehevaatamisi päeva kohta
+```
+
 #### [`huseyinfiliz-language-detection.admin.dashboard.window_30`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-language-detection/et/?q=context%3A%3D%22huseyinfiliz-language-detection.admin.dashboard.window_30%22)
 
 > 30 days
@@ -7116,12 +8325,76 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 +30 päeva
 ```
 
+#### [`huseyinfiliz-language-detection.admin.dashboard.window_7`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-language-detection/et/?q=context%3A%3D%22huseyinfiliz-language-detection.admin.dashboard.window_7%22)
+
+> 7 days
+
+```diff
++7 päeva
+```
+
 #### [`huseyinfiliz-language-detection.admin.dashboard.window_90`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-language-detection/et/?q=context%3A%3D%22huseyinfiliz-language-detection.admin.dashboard.window_90%22)
 
 > 90 days
 
 ```diff
 +90 päeva
+```
+
+#### [`huseyinfiliz-language-detection.admin.settings.default_locale_label`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-language-detection/et/?q=context%3A%3D%22huseyinfiliz-language-detection.admin.settings.default_locale_label%22)
+
+> Fallback language
+
+```diff
++Tagavara keel
+```
+
+#### [`huseyinfiliz-language-detection.admin.settings.enable_analytics_label`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-language-detection/et/?q=context%3A%3D%22huseyinfiliz-language-detection.admin.settings.enable_analytics_label%22)
+
+> Collect language statistics
+
+```diff
++Kogu keele statistikat
+```
+
+#### [`huseyinfiliz-language-detection.admin.settings.retention_days_180`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-language-detection/et/?q=context%3A%3D%22huseyinfiliz-language-detection.admin.settings.retention_days_180%22)
+
+> 180 days
+
+```diff
++180 päeva
+```
+
+#### [`huseyinfiliz-language-detection.admin.settings.retention_days_30`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-language-detection/et/?q=context%3A%3D%22huseyinfiliz-language-detection.admin.settings.retention_days_30%22)
+
+> 30 days
+
+```diff
++30 päeva
+```
+
+#### [`huseyinfiliz-language-detection.admin.settings.retention_days_365`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-language-detection/et/?q=context%3A%3D%22huseyinfiliz-language-detection.admin.settings.retention_days_365%22)
+
+> 365 days
+
+```diff
++365 päeva
+```
+
+#### [`huseyinfiliz-language-detection.admin.settings.retention_days_90`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-language-detection/et/?q=context%3A%3D%22huseyinfiliz-language-detection.admin.settings.retention_days_90%22)
+
+> 90 days
+
+```diff
++90 päeva
+```
+
+#### [`huseyinfiliz-language-detection.admin.settings.retention_days_never`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-language-detection/et/?q=context%3A%3D%22huseyinfiliz-language-detection.admin.settings.retention_days_never%22)
+
+> Never delete
+
+```diff
++Ära kustuta kunagi
 ```
 
 
@@ -7143,12 +8416,188 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 +Sulge
 ```
 
+#### [`huseyinfiliz-leaderboard.admin.modals.none_selected`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-leaderboard/et/?q=context%3A%3D%22huseyinfiliz-leaderboard.admin.modals.none_selected%22)
+
+> None selected
+
+```diff
++Midagi pole valitud
+```
+
+#### [`huseyinfiliz-leaderboard.admin.modals.save`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-leaderboard/et/?q=context%3A%3D%22huseyinfiliz-leaderboard.admin.modals.save%22)
+
+> Save
+
+```diff
++Salvesta
+```
+
 #### [`huseyinfiliz-leaderboard.admin.modals.select_groups`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-leaderboard/et/?q=context%3A%3D%22huseyinfiliz-leaderboard.admin.modals.select_groups%22)
 
 > Select Groups
 
 ```diff
 +Vali grupid
+```
+
+#### [`huseyinfiliz-leaderboard.admin.modals.select_tags`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-leaderboard/et/?q=context%3A%3D%22huseyinfiliz-leaderboard.admin.modals.select_tags%22)
+
+> Select Tags
+
+```diff
++Vali sildid
+```
+
+#### [`huseyinfiliz-leaderboard.admin.settings.excluded_groups_label`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-leaderboard/et/?q=context%3A%3D%22huseyinfiliz-leaderboard.admin.settings.excluded_groups_label%22)
+
+> Excluded Groups
+
+```diff
++Eiratud grupid
+```
+
+#### [`huseyinfiliz-leaderboard.admin.settings.excluded_tags_label`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-leaderboard/et/?q=context%3A%3D%22huseyinfiliz-leaderboard.admin.settings.excluded_tags_label%22)
+
+> Excluded Tags
+
+```diff
++Eiratud sildid
+```
+
+#### [`huseyinfiliz-leaderboard.admin.settings.extension_not_enabled`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-leaderboard/et/?q=context%3A%3D%22huseyinfiliz-leaderboard.admin.settings.extension_not_enabled%22)
+
+> This extension is not enabled.
+
+```diff
++See lisaprogramm pole sisse lülitatud.
+```
+
+#### [`huseyinfiliz-leaderboard.admin.settings.points_best_answer_label`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-leaderboard/et/?q=context%3A%3D%22huseyinfiliz-leaderboard.admin.settings.points_best_answer_label%22)
+
+> Points for best answer
+
+```diff
++Punktid parima vastuse eest
+```
+
+#### [`huseyinfiliz-leaderboard.admin.settings.recalculate_points_button`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-leaderboard/et/?q=context%3A%3D%22huseyinfiliz-leaderboard.admin.settings.recalculate_points_button%22)
+
+> Recalculate All Activity
+
+```diff
++Arvuta kogu tegevus uuesti
+```
+
+#### [`huseyinfiliz-leaderboard.admin.settings.recalculate_points_failed`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-leaderboard/et/?q=context%3A%3D%22huseyinfiliz-leaderboard.admin.settings.recalculate_points_failed%22)
+
+> Recalculation failed. You can try again.
+
+```diff
++Uuesti arvutamine ebaõnnestus. Võid hiljem uuesti proovida.
+```
+
+#### [`huseyinfiliz-leaderboard.admin.settings.recalculate_points_retry`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-leaderboard/et/?q=context%3A%3D%22huseyinfiliz-leaderboard.admin.settings.recalculate_points_retry%22)
+
+> Try Again
+
+```diff
++Proovi uuesti
+```
+
+#### [`huseyinfiliz-leaderboard.admin.settings.recalculate_points_success`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-leaderboard/et/?q=context%3A%3D%22huseyinfiliz-leaderboard.admin.settings.recalculate_points_success%22)
+
+> All activity recalculated successfully.
+
+```diff
++Kõik tegevused on uuesti arvutatud.
+```
+
+#### [`huseyinfiliz-leaderboard.admin.settings.recalculate_points_title`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-leaderboard/et/?q=context%3A%3D%22huseyinfiliz-leaderboard.admin.settings.recalculate_points_title%22)
+
+> Recalculate All Activity
+
+```diff
++Arvuta kogu tegevus uuesti
+```
+
+#### [`huseyinfiliz-leaderboard.admin.settings.section_best_answer`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-leaderboard/et/?q=context%3A%3D%22huseyinfiliz-leaderboard.admin.settings.section_best_answer%22)
+
+> Best Answer
+
+```diff
++Parim vastus
+```
+
+#### [`huseyinfiliz-leaderboard.admin.settings.section_likes`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-leaderboard/et/?q=context%3A%3D%22huseyinfiliz-leaderboard.admin.settings.section_likes%22)
+
+> Likes
+
+```diff
++Meeldimisi
+```
+
+#### [`huseyinfiliz-leaderboard.admin.settings.section_reactions`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-leaderboard/et/?q=context%3A%3D%22huseyinfiliz-leaderboard.admin.settings.section_reactions%22)
+
+> Reactions
+
+```diff
++Reaktsioone
+```
+
+#### [`huseyinfiliz-leaderboard.admin.settings.sync_step_best_answer`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-leaderboard/et/?q=context%3A%3D%22huseyinfiliz-leaderboard.admin.settings.sync_step_best_answer%22)
+
+> Scanning best answers...
+
+```diff
++Parimate vastuste skännimine...
+```
+
+#### [`huseyinfiliz-leaderboard.admin.settings.sync_step_discussion_started`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-leaderboard/et/?q=context%3A%3D%22huseyinfiliz-leaderboard.admin.settings.sync_step_discussion_started%22)
+
+> Scanning discussions...
+
+```diff
++Vestluste skännimine...
+```
+
+#### [`huseyinfiliz-leaderboard.admin.settings.sync_step_like_given`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-leaderboard/et/?q=context%3A%3D%22huseyinfiliz-leaderboard.admin.settings.sync_step_like_given%22)
+
+> Scanning likes given...
+
+```diff
++Antud meeldimiste skännimine...
+```
+
+#### [`huseyinfiliz-leaderboard.admin.settings.sync_step_like_received`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-leaderboard/et/?q=context%3A%3D%22huseyinfiliz-leaderboard.admin.settings.sync_step_like_received%22)
+
+> Scanning likes received...
+
+```diff
++Saadud meeldimiste skännimine...
+```
+
+#### [`huseyinfiliz-leaderboard.admin.settings.sync_step_post_created`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-leaderboard/et/?q=context%3A%3D%22huseyinfiliz-leaderboard.admin.settings.sync_step_post_created%22)
+
+> Scanning posts...
+
+```diff
++Postituste skännimine...
+```
+
+#### [`huseyinfiliz-leaderboard.admin.settings.sync_step_reaction_given`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-leaderboard/et/?q=context%3A%3D%22huseyinfiliz-leaderboard.admin.settings.sync_step_reaction_given%22)
+
+> Scanning reactions given...
+
+```diff
++Antud reaktsioonide skännimine...
+```
+
+#### [`huseyinfiliz-leaderboard.admin.settings.sync_step_reaction_received`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-leaderboard/et/?q=context%3A%3D%22huseyinfiliz-leaderboard.admin.settings.sync_step_reaction_received%22)
+
+> Scanning reactions received...
+
+```diff
++Saadud reageeringute skännimine...
 ```
 
 #### [`huseyinfiliz-leaderboard.admin.tabs.maintenance`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-leaderboard/et/?q=context%3A%3D%22huseyinfiliz-leaderboard.admin.tabs.maintenance%22)
@@ -7167,6 +8616,126 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 +Punktid
 ```
 
+#### [`huseyinfiliz-leaderboard.forum.list.load_more`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-leaderboard/et/?q=context%3A%3D%22huseyinfiliz-leaderboard.forum.list.load_more%22)
+
+> Show More
+
+```diff
++Näita rohkem
+```
+
+#### [`huseyinfiliz-leaderboard.forum.list.no_results`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-leaderboard/et/?q=context%3A%3D%22huseyinfiliz-leaderboard.forum.list.no_results%22)
+
+> No results for this period.
+
+```diff
++Sellest perioodist tulemusi pole.
+```
+
+#### [`huseyinfiliz-leaderboard.forum.list.points`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-leaderboard/et/?q=context%3A%3D%22huseyinfiliz-leaderboard.forum.list.points%22)
+
+> {points} {label}
+
+```diff
++{points} {label}
+```
+
+#### [`huseyinfiliz-leaderboard.forum.list.rank`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-leaderboard/et/?q=context%3A%3D%22huseyinfiliz-leaderboard.forum.list.rank%22)
+
+> Rank
+
+```diff
++Koht
+```
+
+#### [`huseyinfiliz-leaderboard.forum.period.all`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-leaderboard/et/?q=context%3A%3D%22huseyinfiliz-leaderboard.forum.period.all%22)
+
+> All Time
+
+```diff
++Kogu aeg
+```
+
+#### [`huseyinfiliz-leaderboard.forum.period.daily`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-leaderboard/et/?q=context%3A%3D%22huseyinfiliz-leaderboard.forum.period.daily%22)
+
+> Daily
+
+```diff
++Igapäevaselt
+```
+
+#### [`huseyinfiliz-leaderboard.forum.period.monthly`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-leaderboard/et/?q=context%3A%3D%22huseyinfiliz-leaderboard.forum.period.monthly%22)
+
+> Monthly
+
+```diff
++Igakuiselt
+```
+
+#### [`huseyinfiliz-leaderboard.forum.period.quarterly`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-leaderboard/et/?q=context%3A%3D%22huseyinfiliz-leaderboard.forum.period.quarterly%22)
+
+> Quarterly
+
+```diff
++Kord kvartalis
+```
+
+#### [`huseyinfiliz-leaderboard.forum.period.weekly`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-leaderboard/et/?q=context%3A%3D%22huseyinfiliz-leaderboard.forum.period.weekly%22)
+
+> Weekly
+
+```diff
++Iganädalaselt
+```
+
+#### [`huseyinfiliz-leaderboard.forum.period.yearly`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-leaderboard/et/?q=context%3A%3D%22huseyinfiliz-leaderboard.forum.period.yearly%22)
+
+> Yearly
+
+```diff
++Iga-aastaselt
+```
+
+#### [`huseyinfiliz-leaderboard.forum.podium.first`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-leaderboard/et/?q=context%3A%3D%22huseyinfiliz-leaderboard.forum.podium.first%22)
+
+> 1st
+
+```diff
++1.
+```
+
+#### [`huseyinfiliz-leaderboard.forum.podium.second`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-leaderboard/et/?q=context%3A%3D%22huseyinfiliz-leaderboard.forum.podium.second%22)
+
+> 2nd
+
+```diff
++2.
+```
+
+#### [`huseyinfiliz-leaderboard.forum.podium.stat_comments`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-leaderboard/et/?q=context%3A%3D%22huseyinfiliz-leaderboard.forum.podium.stat_comments%22)
+
+> Comments
+
+```diff
++Kommentaarid
+```
+
+#### [`huseyinfiliz-leaderboard.forum.podium.stat_discussions`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-leaderboard/et/?q=context%3A%3D%22huseyinfiliz-leaderboard.forum.podium.stat_discussions%22)
+
+> Discussions
+
+```diff
++Vestlused
+```
+
+#### [`huseyinfiliz-leaderboard.forum.podium.third`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-leaderboard/et/?q=context%3A%3D%22huseyinfiliz-leaderboard.forum.podium.third%22)
+
+> 3rd
+
+```diff
++3.
+```
+
 
 ### `huseyinfiliz-notificationhub` (missing)
 
@@ -7181,12 +8750,148 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 
 ### `huseyinfiliz-pickem` (missing)
 
+#### [`huseyinfiliz-pickem.admin.permissions.manage`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-pickem/et/?q=context%3A%3D%22huseyinfiliz-pickem.admin.permissions.manage%22)
+
+> Manage pick'em system
+
+```diff
++Halda valimis esüsteemi
+```
+
+#### [`huseyinfiliz-pickem.forum.picks.your_pick`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-pickem/et/?q=context%3A%3D%22huseyinfiliz-pickem.forum.picks.your_pick%22)
+
+> Your Pick
+
+```diff
++Sinu valik
+```
+
+#### [`huseyinfiliz-pickem.lib.actions.create`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-pickem/et/?q=context%3A%3D%22huseyinfiliz-pickem.lib.actions.create%22)
+
+> Create
+
+```diff
++Loo
+```
+
+#### [`huseyinfiliz-pickem.lib.actions.edit`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-pickem/et/?q=context%3A%3D%22huseyinfiliz-pickem.lib.actions.edit%22)
+
+> Edit
+
+```diff
++Muuda
+```
+
+#### [`huseyinfiliz-pickem.lib.actions.enter_result`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-pickem/et/?q=context%3A%3D%22huseyinfiliz-pickem.lib.actions.enter_result%22)
+
+> Enter Result
+
+```diff
++Sisesta tulemus
+```
+
+#### [`huseyinfiliz-pickem.lib.buttons.cancel`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-pickem/et/?q=context%3A%3D%22huseyinfiliz-pickem.lib.buttons.cancel%22)
+
+> Cancel
+
+```diff
++Loobu
+```
+
+#### [`huseyinfiliz-pickem.lib.buttons.create`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-pickem/et/?q=context%3A%3D%22huseyinfiliz-pickem.lib.buttons.create%22)
+
+> Create
+
+```diff
++Loo
+```
+
+#### [`huseyinfiliz-pickem.lib.buttons.delete`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-pickem/et/?q=context%3A%3D%22huseyinfiliz-pickem.lib.buttons.delete%22)
+
+> Delete
+
+```diff
++Kustuta
+```
+
+#### [`huseyinfiliz-pickem.lib.buttons.edit`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-pickem/et/?q=context%3A%3D%22huseyinfiliz-pickem.lib.buttons.edit%22)
+
+> Edit
+
+```diff
++Muuda
+```
+
+#### [`huseyinfiliz-pickem.lib.buttons.load_more`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-pickem/et/?q=context%3A%3D%22huseyinfiliz-pickem.lib.buttons.load_more%22)
+
+> Load More
+
+```diff
++Laadi rohkem
+```
+
+#### [`huseyinfiliz-pickem.lib.buttons.save`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-pickem/et/?q=context%3A%3D%22huseyinfiliz-pickem.lib.buttons.save%22)
+
+> Save
+
+```diff
++Salvesta
+```
+
 #### [`huseyinfiliz-pickem.lib.common.away`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-pickem/et/?q=context%3A%3D%22huseyinfiliz-pickem.lib.common.away%22)
 
 > Away
 
 ```diff
 +Eemal
+```
+
+#### [`huseyinfiliz-pickem.lib.common.home`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-pickem/et/?q=context%3A%3D%22huseyinfiliz-pickem.lib.common.home%22)
+
+> Home
+
+```diff
++Avaleht
+```
+
+#### [`huseyinfiliz-pickem.lib.common.pick`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-pickem/et/?q=context%3A%3D%22huseyinfiliz-pickem.lib.common.pick%22)
+
+> Pick
+
+```diff
++Vali
+```
+
+#### [`huseyinfiliz-pickem.lib.common.points`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-pickem/et/?q=context%3A%3D%22huseyinfiliz-pickem.lib.common.points%22)
+
+> Points
+
+```diff
++Punkte
+```
+
+#### [`huseyinfiliz-pickem.lib.common.result`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-pickem/et/?q=context%3A%3D%22huseyinfiliz-pickem.lib.common.result%22)
+
+> Result
+
+```diff
++Tulemus
+```
+
+#### [`huseyinfiliz-pickem.lib.common.score`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-pickem/et/?q=context%3A%3D%22huseyinfiliz-pickem.lib.common.score%22)
+
+> Score
+
+```diff
++Skoor
+```
+
+#### [`huseyinfiliz-pickem.lib.common.status`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-pickem/et/?q=context%3A%3D%22huseyinfiliz-pickem.lib.common.status%22)
+
+> Status
+
+```diff
++Staatus
 ```
 
 #### [`huseyinfiliz-pickem.lib.common.team`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-pickem/et/?q=context%3A%3D%22huseyinfiliz-pickem.lib.common.team%22)
@@ -7197,12 +8902,319 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 +Meeskond
 ```
 
+#### [`huseyinfiliz-pickem.lib.common.vs`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-pickem/et/?q=context%3A%3D%22huseyinfiliz-pickem.lib.common.vs%22)
+
+> vs
+
+```diff
++vs
+```
+
 #### [`huseyinfiliz-pickem.lib.common.week`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-pickem/et/?q=context%3A%3D%22huseyinfiliz-pickem.lib.common.week%22)
 
 > Week
 
 ```diff
 +Nädal
+```
+
+#### [`huseyinfiliz-pickem.lib.filters.all`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-pickem/et/?q=context%3A%3D%22huseyinfiliz-pickem.lib.filters.all%22)
+
+> All
+
+```diff
++Kõik
+```
+
+#### [`huseyinfiliz-pickem.lib.filters.newest`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-pickem/et/?q=context%3A%3D%22huseyinfiliz-pickem.lib.filters.newest%22)
+
+> Newest First
+
+```diff
++Uuemad eespool
+```
+
+#### [`huseyinfiliz-pickem.lib.filters.oldest`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-pickem/et/?q=context%3A%3D%22huseyinfiliz-pickem.lib.filters.oldest%22)
+
+> Oldest First
+
+```diff
++Vanemad eespool
+```
+
+#### [`huseyinfiliz-pickem.lib.filters.sort`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-pickem/et/?q=context%3A%3D%22huseyinfiliz-pickem.lib.filters.sort%22)
+
+> Sort
+
+```diff
++Sorteeri
+```
+
+#### [`huseyinfiliz-pickem.lib.form.end_date`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-pickem/et/?q=context%3A%3D%22huseyinfiliz-pickem.lib.form.end_date%22)
+
+> End Date
+
+```diff
++Lõpu kuupäev
+```
+
+#### [`huseyinfiliz-pickem.lib.form.logo_url`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-pickem/et/?q=context%3A%3D%22huseyinfiliz-pickem.lib.form.logo_url%22)
+
+> Logo URL
+
+```diff
++Logo URL
+```
+
+#### [`huseyinfiliz-pickem.lib.form.name`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-pickem/et/?q=context%3A%3D%22huseyinfiliz-pickem.lib.form.name%22)
+
+> Name
+
+```diff
++Nimi
+```
+
+#### [`huseyinfiliz-pickem.lib.form.search_team`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-pickem/et/?q=context%3A%3D%22huseyinfiliz-pickem.lib.form.search_team%22)
+
+> Search Team...
+
+```diff
++Otsi meeskonda...
+```
+
+#### [`huseyinfiliz-pickem.lib.form.select_season`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-pickem/et/?q=context%3A%3D%22huseyinfiliz-pickem.lib.form.select_season%22)
+
+> Select Season
+
+```diff
++Vali hooaeg
+```
+
+#### [`huseyinfiliz-pickem.lib.form.select_week`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-pickem/et/?q=context%3A%3D%22huseyinfiliz-pickem.lib.form.select_week%22)
+
+> Select Week
+
+```diff
++Vali nädal
+```
+
+#### [`huseyinfiliz-pickem.lib.form.start_date`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-pickem/et/?q=context%3A%3D%22huseyinfiliz-pickem.lib.form.start_date%22)
+
+> Start Date
+
+```diff
++Alguse kuupäev
+```
+
+#### [`huseyinfiliz-pickem.lib.headers.accuracy`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-pickem/et/?q=context%3A%3D%22huseyinfiliz-pickem.lib.headers.accuracy%22)
+
+> Accuracy
+
+```diff
++Täpsus
+```
+
+#### [`huseyinfiliz-pickem.lib.headers.correct`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-pickem/et/?q=context%3A%3D%22huseyinfiliz-pickem.lib.headers.correct%22)
+
+> Correct
+
+```diff
++Korrektne
+```
+
+#### [`huseyinfiliz-pickem.lib.headers.logo`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-pickem/et/?q=context%3A%3D%22huseyinfiliz-pickem.lib.headers.logo%22)
+
+> Logo
+
+```diff
++Logo
+```
+
+#### [`huseyinfiliz-pickem.lib.headers.name`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-pickem/et/?q=context%3A%3D%22huseyinfiliz-pickem.lib.headers.name%22)
+
+> Name
+
+```diff
++Nimi
+```
+
+#### [`huseyinfiliz-pickem.lib.headers.total`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-pickem/et/?q=context%3A%3D%22huseyinfiliz-pickem.lib.headers.total%22)
+
+> Total
+
+```diff
++Kokku
+```
+
+#### [`huseyinfiliz-pickem.lib.headers.week_number`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-pickem/et/?q=context%3A%3D%22huseyinfiliz-pickem.lib.headers.week_number%22)
+
+> Week Number
+
+```diff
++Nädala number
+```
+
+#### [`huseyinfiliz-pickem.lib.messages.invalid_outcome`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-pickem/et/?q=context%3A%3D%22huseyinfiliz-pickem.lib.messages.invalid_outcome%22)
+
+> Invalid selection.
+
+```diff
++Vigane valik.
+```
+
+#### [`huseyinfiliz-pickem.lib.messages.login_required`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-pickem/et/?q=context%3A%3D%22huseyinfiliz-pickem.lib.messages.login_required%22)
+
+> Please login to play.
+
+```diff
++Mängimiseks logi palun sisse.
+```
+
+#### [`huseyinfiliz-pickem.lib.messages.same_team`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-pickem/et/?q=context%3A%3D%22huseyinfiliz-pickem.lib.messages.same_team%22)
+
+> Teams must be different.
+
+```diff
++Meeskonnad peavad olema erinevad.
+```
+
+#### [`huseyinfiliz-pickem.lib.messages.scores_required`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-pickem/et/?q=context%3A%3D%22huseyinfiliz-pickem.lib.messages.scores_required%22)
+
+> Enter both scores.
+
+```diff
++Sisesta mõlemad punktisummad.
+```
+
+#### [`huseyinfiliz-pickem.lib.nav.leaderboard`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-pickem/et/?q=context%3A%3D%22huseyinfiliz-pickem.lib.nav.leaderboard%22)
+
+> Leaderboard
+
+```diff
++Edetabel
+```
+
+#### [`huseyinfiliz-pickem.lib.nav.my_picks`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-pickem/et/?q=context%3A%3D%22huseyinfiliz-pickem.lib.nav.my_picks%22)
+
+> My Picks
+
+```diff
++Minu valikud
+```
+
+#### [`huseyinfiliz-pickem.lib.nav.seasons`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-pickem/et/?q=context%3A%3D%22huseyinfiliz-pickem.lib.nav.seasons%22)
+
+> Seasons
+
+```diff
++Hooajad
+```
+
+#### [`huseyinfiliz-pickem.lib.nav.settings`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-pickem/et/?q=context%3A%3D%22huseyinfiliz-pickem.lib.nav.settings%22)
+
+> Settings
+
+```diff
++Seaded
+```
+
+#### [`huseyinfiliz-pickem.lib.nav.teams`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-pickem/et/?q=context%3A%3D%22huseyinfiliz-pickem.lib.nav.teams%22)
+
+> Teams
+
+```diff
++Meeskonnad
+```
+
+#### [`huseyinfiliz-pickem.lib.nav.weeks`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-pickem/et/?q=context%3A%3D%22huseyinfiliz-pickem.lib.nav.weeks%22)
+
+> Weeks
+
+```diff
++Nädalad
+```
+
+#### [`huseyinfiliz-pickem.lib.status.closed`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-pickem/et/?q=context%3A%3D%22huseyinfiliz-pickem.lib.status.closed%22)
+
+> Closed
+
+```diff
++Suletud
+```
+
+#### [`huseyinfiliz-pickem.lib.status.correct`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-pickem/et/?q=context%3A%3D%22huseyinfiliz-pickem.lib.status.correct%22)
+
+> Correct
+
+```diff
++Korrektne
+```
+
+#### [`huseyinfiliz-pickem.lib.status.finished`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-pickem/et/?q=context%3A%3D%22huseyinfiliz-pickem.lib.status.finished%22)
+
+> Finished
+
+```diff
++Lõpetatud
+```
+
+#### [`huseyinfiliz-pickem.lib.status.incorrect`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-pickem/et/?q=context%3A%3D%22huseyinfiliz-pickem.lib.status.incorrect%22)
+
+> Incorrect
+
+```diff
++Ebakorrektne
+```
+
+#### [`huseyinfiliz-pickem.lib.status.pending`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-pickem/et/?q=context%3A%3D%22huseyinfiliz-pickem.lib.status.pending%22)
+
+> Pending
+
+```diff
++Ootel
+```
+
+#### [`huseyinfiliz-pickem.lib.status.scheduled`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-pickem/et/?q=context%3A%3D%22huseyinfiliz-pickem.lib.status.scheduled%22)
+
+> Scheduled
+
+```diff
++Ajastatud
+```
+
+
+### `huseyinfiliz-sticky-title` (missing)
+
+#### [`huseyinfiliz-sticky-title.admin.settings.tag_color_style_label`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-sticky-title/et/?q=context%3A%3D%22huseyinfiliz-sticky-title.admin.settings.tag_color_style_label%22)
+
+> Tag Color Style
+
+```diff
++Sildi värvi stiil
+```
+
+#### [`huseyinfiliz-sticky-title.admin.settings.tag_color_style_options.background`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-sticky-title/et/?q=context%3A%3D%22huseyinfiliz-sticky-title.admin.settings.tag_color_style_options.background%22)
+
+> Background Color (Default)
+
+```diff
++Taustavärv (vaikimisi)
+```
+
+#### [`huseyinfiliz-sticky-title.admin.settings.tag_color_style_options.border`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-sticky-title/et/?q=context%3A%3D%22huseyinfiliz-sticky-title.admin.settings.tag_color_style_options.border%22)
+
+> Border Color Only
+
+```diff
++Ainult piirjoone värv
+```
+
+#### [`huseyinfiliz-sticky-title.admin.settings.tag_color_style_options.text`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-sticky-title/et/?q=context%3A%3D%22huseyinfiliz-sticky-title.admin.settings.tag_color_style_options.text%22)
+
+> Text Color Only
+
+```diff
++Ainult teksti värv
 ```
 
 
@@ -8077,6 +10089,262 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 
 ```diff
 +Vestluse all
+```
+
+#### [`linkrobins-discussion-banners.admin.settings.bottom_short`](https://weblate.rob006.net/translate/flarum2/kbexit-discussion-banners/et/?q=context%3A%3D%22linkrobins-discussion-banners.admin.settings.bottom_short%22)
+
+> Bottom
+
+```diff
++All
+```
+
+#### [`linkrobins-discussion-banners.admin.settings.color_label`](https://weblate.rob006.net/translate/flarum2/kbexit-discussion-banners/et/?q=context%3A%3D%22linkrobins-discussion-banners.admin.settings.color_label%22)
+
+> Accent color
+
+```diff
++Aktsendi värv
+```
+
+#### [`linkrobins-discussion-banners.admin.settings.content_label`](https://weblate.rob006.net/translate/flarum2/kbexit-discussion-banners/et/?q=context%3A%3D%22linkrobins-discussion-banners.admin.settings.content_label%22)
+
+> Banner content (HTML)
+
+```diff
++Bänneri sisu (HTML)
+```
+
+#### [`linkrobins-discussion-banners.admin.settings.delete`](https://weblate.rob006.net/translate/flarum2/kbexit-discussion-banners/et/?q=context%3A%3D%22linkrobins-discussion-banners.admin.settings.delete%22)
+
+> Delete banner
+
+```diff
++Kustuta bänner
+```
+
+#### [`linkrobins-discussion-banners.admin.settings.icon_emoji`](https://weblate.rob006.net/translate/flarum2/kbexit-discussion-banners/et/?q=context%3A%3D%22linkrobins-discussion-banners.admin.settings.icon_emoji%22)
+
+> Emoji
+
+```diff
++Emoji
+```
+
+#### [`linkrobins-discussion-banners.admin.settings.icon_emoji_placeholder`](https://weblate.rob006.net/translate/flarum2/kbexit-discussion-banners/et/?q=context%3A%3D%22linkrobins-discussion-banners.admin.settings.icon_emoji_placeholder%22)
+
+> Type or paste
+
+```diff
++Trüki või aseta
+```
+
+#### [`linkrobins-discussion-banners.admin.settings.icon_image`](https://weblate.rob006.net/translate/flarum2/kbexit-discussion-banners/et/?q=context%3A%3D%22linkrobins-discussion-banners.admin.settings.icon_image%22)
+
+> Uploaded image
+
+```diff
++Üles laetud pildid
+```
+
+#### [`linkrobins-discussion-banners.admin.settings.icon_label`](https://weblate.rob006.net/translate/flarum2/kbexit-discussion-banners/et/?q=context%3A%3D%22linkrobins-discussion-banners.admin.settings.icon_label%22)
+
+> Icon
+
+```diff
++Ikoon
+```
+
+#### [`linkrobins-discussion-banners.admin.settings.icon_none`](https://weblate.rob006.net/translate/flarum2/kbexit-discussion-banners/et/?q=context%3A%3D%22linkrobins-discussion-banners.admin.settings.icon_none%22)
+
+> No icon
+
+```diff
++Ikoon ipole
+```
+
+#### [`linkrobins-discussion-banners.admin.settings.icon_remove`](https://weblate.rob006.net/translate/flarum2/kbexit-discussion-banners/et/?q=context%3A%3D%22linkrobins-discussion-banners.admin.settings.icon_remove%22)
+
+> Remove
+
+```diff
++Eemalda
+```
+
+#### [`linkrobins-discussion-banners.admin.settings.icon_replace_image`](https://weblate.rob006.net/translate/flarum2/kbexit-discussion-banners/et/?q=context%3A%3D%22linkrobins-discussion-banners.admin.settings.icon_replace_image%22)
+
+> Replace image
+
+```diff
++Asenda pilt
+```
+
+#### [`linkrobins-discussion-banners.admin.settings.icon_upload_image`](https://weblate.rob006.net/translate/flarum2/kbexit-discussion-banners/et/?q=context%3A%3D%22linkrobins-discussion-banners.admin.settings.icon_upload_image%22)
+
+> Upload image
+
+```diff
++Laadi pilt üles
+```
+
+#### [`linkrobins-discussion-banners.admin.settings.label_label`](https://weblate.rob006.net/translate/flarum2/kbexit-discussion-banners/et/?q=context%3A%3D%22linkrobins-discussion-banners.admin.settings.label_label%22)
+
+> Small heading
+
+```diff
++Väike pealkiri
+```
+
+#### [`linkrobins-discussion-banners.admin.settings.placement_label`](https://weblate.rob006.net/translate/flarum2/kbexit-discussion-banners/et/?q=context%3A%3D%22linkrobins-discussion-banners.admin.settings.placement_label%22)
+
+> Where it appears
+
+```diff
++Kus seda näidatakse
+```
+
+#### [`linkrobins-discussion-banners.admin.settings.scope_all`](https://weblate.rob006.net/translate/flarum2/kbexit-discussion-banners/et/?q=context%3A%3D%22linkrobins-discussion-banners.admin.settings.scope_all%22)
+
+> All discussions
+
+```diff
++Kõik vestlused
+```
+
+#### [`linkrobins-discussion-banners.admin.settings.scope_label`](https://weblate.rob006.net/translate/flarum2/kbexit-discussion-banners/et/?q=context%3A%3D%22linkrobins-discussion-banners.admin.settings.scope_label%22)
+
+> Which discussions
+
+```diff
++Millised vestlused
+```
+
+#### [`linkrobins-discussion-banners.admin.settings.stream_every_label`](https://weblate.rob006.net/translate/flarum2/kbexit-discussion-banners/et/?q=context%3A%3D%22linkrobins-discussion-banners.admin.settings.stream_every_label%22)
+
+> Show after every N posts
+
+```diff
++Näidatakse pärast igat N postitust
+```
+
+#### [`linkrobins-discussion-banners.admin.settings.stream_heading`](https://weblate.rob006.net/translate/flarum2/kbexit-discussion-banners/et/?q=context%3A%3D%22linkrobins-discussion-banners.admin.settings.stream_heading%22)
+
+> Between posts
+
+```diff
++Postituste vahel
+```
+
+#### [`linkrobins-discussion-banners.admin.settings.stream_short`](https://weblate.rob006.net/translate/flarum2/kbexit-discussion-banners/et/?q=context%3A%3D%22linkrobins-discussion-banners.admin.settings.stream_short%22)
+
+> Between posts
+
+```diff
++Postituste vahel
+```
+
+#### [`linkrobins-discussion-banners.admin.settings.summary_all`](https://weblate.rob006.net/translate/flarum2/kbexit-discussion-banners/et/?q=context%3A%3D%22linkrobins-discussion-banners.admin.settings.summary_all%22)
+
+> In every discussion
+
+```diff
++Igas vestluses
+```
+
+#### [`linkrobins-discussion-banners.admin.settings.summary_discussion_many`](https://weblate.rob006.net/translate/flarum2/kbexit-discussion-banners/et/?q=context%3A%3D%22linkrobins-discussion-banners.admin.settings.summary_discussion_many%22)
+
+> {count} discussions
+
+```diff
++{count} vestlust
+```
+
+#### [`linkrobins-discussion-banners.admin.settings.summary_discussion_one`](https://weblate.rob006.net/translate/flarum2/kbexit-discussion-banners/et/?q=context%3A%3D%22linkrobins-discussion-banners.admin.settings.summary_discussion_one%22)
+
+> 1 discussion
+
+```diff
++1 vestlus
+```
+
+#### [`linkrobins-discussion-banners.admin.settings.summary_tag_many`](https://weblate.rob006.net/translate/flarum2/kbexit-discussion-banners/et/?q=context%3A%3D%22linkrobins-discussion-banners.admin.settings.summary_tag_many%22)
+
+> {count} tags
+
+```diff
++{count} silti
+```
+
+#### [`linkrobins-discussion-banners.admin.settings.summary_tag_one`](https://weblate.rob006.net/translate/flarum2/kbexit-discussion-banners/et/?q=context%3A%3D%22linkrobins-discussion-banners.admin.settings.summary_tag_one%22)
+
+> 1 tag
+
+```diff
++1 silt
+```
+
+#### [`linkrobins-discussion-banners.admin.settings.target_tags_label`](https://weblate.rob006.net/translate/flarum2/kbexit-discussion-banners/et/?q=context%3A%3D%22linkrobins-discussion-banners.admin.settings.target_tags_label%22)
+
+> Tags
+
+```diff
++Sildid
+```
+
+#### [`linkrobins-discussion-banners.admin.settings.target_tags_loading`](https://weblate.rob006.net/translate/flarum2/kbexit-discussion-banners/et/?q=context%3A%3D%22linkrobins-discussion-banners.admin.settings.target_tags_loading%22)
+
+> Loading tags...
+
+```diff
++Siltide laadimine...
+```
+
+#### [`linkrobins-discussion-banners.admin.settings.top_heading`](https://weblate.rob006.net/translate/flarum2/kbexit-discussion-banners/et/?q=context%3A%3D%22linkrobins-discussion-banners.admin.settings.top_heading%22)
+
+> Above the discussion
+
+```diff
++Vestluse kohal
+```
+
+#### [`linkrobins-discussion-banners.admin.settings.top_short`](https://weblate.rob006.net/translate/flarum2/kbexit-discussion-banners/et/?q=context%3A%3D%22linkrobins-discussion-banners.admin.settings.top_short%22)
+
+> Top
+
+```diff
++Üleval
+```
+
+#### [`linkrobins-discussion-banners.admin.settings.visibility_everyone`](https://weblate.rob006.net/translate/flarum2/kbexit-discussion-banners/et/?q=context%3A%3D%22linkrobins-discussion-banners.admin.settings.visibility_everyone%22)
+
+> Everyone
+
+```diff
++Kõik
+```
+
+#### [`linkrobins-discussion-banners.admin.settings.visibility_guests`](https://weblate.rob006.net/translate/flarum2/kbexit-discussion-banners/et/?q=context%3A%3D%22linkrobins-discussion-banners.admin.settings.visibility_guests%22)
+
+> Guests only
+
+```diff
++Ainult külalised
+```
+
+#### [`linkrobins-discussion-banners.admin.settings.visibility_label`](https://weblate.rob006.net/translate/flarum2/kbexit-discussion-banners/et/?q=context%3A%3D%22linkrobins-discussion-banners.admin.settings.visibility_label%22)
+
+> Who sees it
+
+```diff
++Kes seda näevad
+```
+
+#### [`linkrobins-discussion-banners.admin.settings.visibility_members`](https://weblate.rob006.net/translate/flarum2/kbexit-discussion-banners/et/?q=context%3A%3D%22linkrobins-discussion-banners.admin.settings.visibility_members%22)
+
+> Logged-in users only
+
+```diff
++Ainult sisseloginud kasutajad
 ```
 
 
@@ -12361,6 +14629,22 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 +LINE teavitused
 ```
 
+#### [`tapao-line-notification.admin.settings.line_login_channel_id_label`](https://weblate.rob006.net/translate/flarum2/tapao-line-notification/et/?q=context%3A%3D%22tapao-line-notification.admin.settings.line_login_channel_id_label%22)
+
+> LINE Login Channel ID
+
+```diff
++LINE sisselogimise kanali ID
+```
+
+#### [`tapao-line-notification.admin.settings.line_login_channel_secret_label`](https://weblate.rob006.net/translate/flarum2/tapao-line-notification/et/?q=context%3A%3D%22tapao-line-notification.admin.settings.line_login_channel_secret_label%22)
+
+> LINE Login Channel Secret
+
+```diff
++LINE sisselogimise kanali salasõna
+```
+
 #### [`tapao-line-notification.forum.settings.line_connect_button`](https://weblate.rob006.net/translate/flarum2/tapao-line-notification/et/?q=context%3A%3D%22tapao-line-notification.forum.settings.line_connect_button%22)
 
 > Connect LINE
@@ -12377,12 +14661,188 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 +Ühendatud kui {name}
 ```
 
+#### [`tapao-line-notification.forum.settings.line_disconnect_button`](https://weblate.rob006.net/translate/flarum2/tapao-line-notification/et/?q=context%3A%3D%22tapao-line-notification.forum.settings.line_disconnect_button%22)
+
+> Disconnect LINE
+
+```diff
++Katkesta LINE ühendus
+```
+
+#### [`tapao-line-notification.forum.settings.line_disconnect_confirm`](https://weblate.rob006.net/translate/flarum2/tapao-line-notification/et/?q=context%3A%3D%22tapao-line-notification.forum.settings.line_disconnect_confirm%22)
+
+> Are you sure you want to disconnect your LINE account?
+
+```diff
++Oled sa kindel, et soovid oma LINE konto ühenduse katkestada?
+```
+
+#### [`tapao-line-notification.forum.settings.line_error`](https://weblate.rob006.net/translate/flarum2/tapao-line-notification/et/?q=context%3A%3D%22tapao-line-notification.forum.settings.line_error%22)
+
+> Failed to connect LINE: {error}
+
+```diff
++LINE-ga ühendumine ebaõnnestus: {error}
+```
+
 #### [`tapao-line-notification.forum.settings.line_section_heading`](https://weblate.rob006.net/translate/flarum2/tapao-line-notification/et/?q=context%3A%3D%22tapao-line-notification.forum.settings.line_section_heading%22)
 
 > LINE Notification
 
 ```diff
 +LINE teavitused
+```
+
+#### [`tapao-line-notification.lib.line_message.connection_success_alt_text`](https://weblate.rob006.net/translate/flarum2/tapao-line-notification/et/?q=context%3A%3D%22tapao-line-notification.lib.line_message.connection_success_alt_text%22)
+
+> ✅ LINE account connected to {forum}
+
+```diff
++✅ LINE konto ühendatud foorumiga {forum}
+```
+
+#### [`tapao-line-notification.lib.line_message.connection_success_feature_like`](https://weblate.rob006.net/translate/flarum2/tapao-line-notification/et/?q=context%3A%3D%22tapao-line-notification.lib.line_message.connection_success_feature_like%22)
+
+> ❤️ Likes your post
+
+```diff
++❤️ Meeldis sinu postitus
+```
+
+#### [`tapao-line-notification.lib.line_message.connection_success_feature_mention`](https://weblate.rob006.net/translate/flarum2/tapao-line-notification/et/?q=context%3A%3D%22tapao-line-notification.lib.line_message.connection_success_feature_mention%22)
+
+> 💬 Mentions your post
+
+```diff
++💬 Mainis sinu postitust
+```
+
+#### [`tapao-line-notification.lib.line_message.connection_success_feature_new_post`](https://weblate.rob006.net/translate/flarum2/tapao-line-notification/et/?q=context%3A%3D%22tapao-line-notification.lib.line_message.connection_success_feature_new_post%22)
+
+> 🔔 Posts in a discussion you follow
+
+```diff
++🔔 Postitused vestluses, mida sa jälgid
+```
+
+#### [`tapao-line-notification.lib.line_message.connection_success_feature_user_mention`](https://weblate.rob006.net/translate/flarum2/tapao-line-notification/et/?q=context%3A%3D%22tapao-line-notification.lib.line_message.connection_success_feature_user_mention%22)
+
+> 📣 Mentions you
+
+```diff
++📣 Mainis sind
+```
+
+#### [`tapao-line-notification.lib.line_message.connection_success_greeting`](https://weblate.rob006.net/translate/flarum2/tapao-line-notification/et/?q=context%3A%3D%22tapao-line-notification.lib.line_message.connection_success_greeting%22)
+
+> Hello!
+
+```diff
++Tere!
+```
+
+#### [`tapao-line-notification.lib.line_message.connection_success_greeting_name`](https://weblate.rob006.net/translate/flarum2/tapao-line-notification/et/?q=context%3A%3D%22tapao-line-notification.lib.line_message.connection_success_greeting_name%22)
+
+> Hello {name}!
+
+```diff
++Tere {name}!
+```
+
+#### [`tapao-line-notification.lib.line_message.connection_success_header`](https://weblate.rob006.net/translate/flarum2/tapao-line-notification/et/?q=context%3A%3D%22tapao-line-notification.lib.line_message.connection_success_header%22)
+
+> ✅ Connection Successful
+
+```diff
++✅ Ühendatud
+```
+
+#### [`tapao-line-notification.lib.line_message.connection_success_open_forum`](https://weblate.rob006.net/translate/flarum2/tapao-line-notification/et/?q=context%3A%3D%22tapao-line-notification.lib.line_message.connection_success_open_forum%22)
+
+> Open {forum}
+
+```diff
++Ava {forum}
+```
+
+#### [`tapao-line-notification.lib.line_message.connection_success_settings_hint`](https://weblate.rob006.net/translate/flarum2/tapao-line-notification/et/?q=context%3A%3D%22tapao-line-notification.lib.line_message.connection_success_settings_hint%22)
+
+> You can manage your notification preferences in the forum Settings page.
+
+```diff
++Võid hallata oma teavituste eelistusi oma foorumi seadete lehel.
+```
+
+#### [`tapao-line-notification.lib.line_message.fallback_title`](https://weblate.rob006.net/translate/flarum2/tapao-line-notification/et/?q=context%3A%3D%22tapao-line-notification.lib.line_message.fallback_title%22)
+
+> New Notification
+
+```diff
++Uus teavitus
+```
+
+#### [`tapao-line-notification.lib.line_message.notification_default`](https://weblate.rob006.net/translate/flarum2/tapao-line-notification/et/?q=context%3A%3D%22tapao-line-notification.lib.line_message.notification_default%22)
+
+> 🔔 New notification from {forum}
+
+```diff
++🔔 Uus teavitus foorumist {forum}
+```
+
+#### [`tapao-line-notification.lib.line_message.notification_newPost`](https://weblate.rob006.net/translate/flarum2/tapao-line-notification/et/?q=context%3A%3D%22tapao-line-notification.lib.line_message.notification_newPost%22)
+
+> 🔔 New post in a discussion you follow
+
+```diff
++🔔 Uus postitus vestluses, mida sa jälgid
+```
+
+#### [`tapao-line-notification.lib.line_message.notification_postLiked`](https://weblate.rob006.net/translate/flarum2/tapao-line-notification/et/?q=context%3A%3D%22tapao-line-notification.lib.line_message.notification_postLiked%22)
+
+> ❤️ Someone liked your post
+
+```diff
++❤️ Kellelegi meeldis sinu postitus
+```
+
+#### [`tapao-line-notification.lib.line_message.notification_postMentioned`](https://weblate.rob006.net/translate/flarum2/tapao-line-notification/et/?q=context%3A%3D%22tapao-line-notification.lib.line_message.notification_postMentioned%22)
+
+> 💬 Someone mentioned your post
+
+```diff
++💬 Keegi mainis sinu postitust
+```
+
+#### [`tapao-line-notification.lib.line_message.notification_privateDiscussion`](https://weblate.rob006.net/translate/flarum2/tapao-line-notification/et/?q=context%3A%3D%22tapao-line-notification.lib.line_message.notification_privateDiscussion%22)
+
+> ✉️ You received a private message
+
+```diff
++✉️ Said uue privaatsõnumi
+```
+
+#### [`tapao-line-notification.lib.line_message.notification_userMentioned`](https://weblate.rob006.net/translate/flarum2/tapao-line-notification/et/?q=context%3A%3D%22tapao-line-notification.lib.line_message.notification_userMentioned%22)
+
+> 📣 Someone mentioned you
+
+```diff
++📣 Keegi mainis sind
+```
+
+#### [`tapao-line-notification.lib.line_message.view_post_button`](https://weblate.rob006.net/translate/flarum2/tapao-line-notification/et/?q=context%3A%3D%22tapao-line-notification.lib.line_message.view_post_button%22)
+
+> View Post
+
+```diff
++Vaata postitust
+```
+
+#### [`tapao-line-notification.lib.notification.line_driver_label`](https://weblate.rob006.net/translate/flarum2/tapao-line-notification/et/?q=context%3A%3D%22tapao-line-notification.lib.notification.line_driver_label%22)
+
+> LINE
+
+```diff
++LINE
 ```
 
 
