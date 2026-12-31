@@ -932,6 +932,9 @@ return [
 	'huseyinfiliz-private-profile' => [
 		'tag' => 'https://raw.githubusercontent.com/huseyinfiliz/private-profile/v1.1/locale/en.yml',
 	],
+	'huseyinfiliz-sort-changer' => [
+		'tag' => 'https://raw.githubusercontent.com/huseyinfiliz/sort-changer/v2/locale/en.yml',
+	],
 	'huseyinfiliz-stickiest' => [
 		'tag' => 'https://raw.githubusercontent.com/huseyinfiliz/stickiest/1.1.0/locale/en.yml',
 	],
