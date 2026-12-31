@@ -914,6 +914,9 @@ return [
 	'huseyinfiliz-flagify' => [
 		'tag' => 'https://raw.githubusercontent.com/huseyinfiliz/flagify/0.1/locale/en.yml',
 	],
+	'huseyinfiliz-guest' => [
+		'tag' => 'https://raw.githubusercontent.com/huseyinfiliz/guest/v2.1/locale/en.yml',
+	],
 	'huseyinfiliz-language-detection' => [
 		'tag' => 'https://raw.githubusercontent.com/huseyinfiliz/language-detection/1.1.1/locale/en.yml',
 	],
