@@ -10,14 +10,14 @@
                 "integrations": "Integrationen"
             },
             "sections": {
-                "boundaries_title": ""
+                "boundaries_title": "Ausnahmen und Sperrverhalten"
             },
-            "integrations_help": "",
+            "integrations_help": "In diesem Forum erkannte optionale Erweiterungen und deren Integration in die Autorenmoderation.",
             "integrations": {
-                "lock_description": "",
-                "warnings_description": "",
-                "audit_description": "",
-                "tags_description": ""
+                "lock_description": "Autoren die Möglichkeit geben, ihre eigenen Diskussionen mithilfe einer separaten Gruppenberechtigung zu sperren und zu entsperren.",
+                "warnings_description": "Zusätzliche Autorenberechtigungen aussetzen, wenn die Anzahl der aktiven Warnpunkte den eingestellten Schwellenwert erreicht.",
+                "audit_description": "Erfasse Änderungen im Modus „Antworten nur vom Autor“ in Flarum Audit zusätzlich zu den üblichen Moderationsprotokollen.",
+                "tags_description": "Festlegen der Moderationsberechtigungen für Autoren pro eingeschränktem Tag über Flarum Tags."
             },
             "author_only_help": "Wenn dieser Modus aktiv ist, können nur der Autor der Diskussion und Gruppen mit der Umgehungsberechtigung antworten. Nützlich für persönliche Tagebücher und Fortschrittsprotokolle. Der Lesezugriff bleibt unverändert; Sperren und andere Einschränkungen für Antworten gelten weiterhin.",
             "moderation_help": "Weisen Sie jedem Autor die Berechtigungen separat unter „Berechtigungen“ zu. Autoren können diese zusätzlichen Berechtigungen nur in den von ihnen gestarteten Diskussionen nutzen. Die Moderation von Antworten umfasst den Zugriff auf ausgeblendete Antworten in diesen Diskussionen. Die Berechtigungen „Dauerhaft löschen“, „Melden“, „Genehmigen“ und „Anheften“ werden nicht gewährt.",
@@ -39,7 +39,7 @@
                 "warning_limit_enabled": "Autorenrechte anhand von Warnpunkten einschränken",
                 "warning_threshold": "Schwellenwert für Warnmeldungen",
                 "warning_threshold_help": "Ab dieser Gesamtzahl sind keine weiteren Autorenberechtigungen mehr verfügbar. Beispielsweise werden Autoren mit 3 oder mehr aktiven Punkten gesperrt.",
-                "invalid_warning_threshold": ""
+                "invalid_warning_threshold": "Der Schwellenwert für den Warnpunkt muss eine ganze Zahl von mindestens 1 sein."
             },
             "permissions": {
                 "edit_posts": "Beiträge in eigenen Diskussionen bearbeiten",
