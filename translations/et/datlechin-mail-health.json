@@ -1,59 +1,59 @@
 {
     "datlechin-mail-health": {
         "admin": {
-            "tab": "",
+            "tab": "Tervis",
             "page": {
                 "text": "",
-                "button": ""
+                "button": "Ava tervise vahekaart"
             },
             "alert": {
                 "text": "",
-                "button": ""
+                "button": "Vaata miks"
             },
             "status": {
-                "ok": "",
-                "warning": "",
-                "error": "",
-                "unknown": ""
+                "ok": "OK:",
+                "warning": "Hoiatus:",
+                "error": "Probleem:",
+                "unknown": "Märkus:"
             },
             "checks": {
-                "title": "",
+                "title": "Seaded ja domeen",
                 "help": "",
-                "run_button": "",
+                "run_button": "Käivita kontrollid",
                 "unsaved": "",
-                "connection_title": "",
-                "domain_title": "",
+                "connection_title": "Ühendus",
+                "domain_title": "Domeen",
                 "sending": {
-                    "title": "",
+                    "title": "Saatmine",
                     "ok": "",
                     "invalid": "",
                     "disabled": ""
                 },
                 "from": {
-                    "title": "",
+                    "title": "Aadressilt",
                     "ok": "",
                     "invalid": "",
                     "local": "",
                     "mailbox": ""
                 },
                 "server": {
-                    "title": "",
+                    "title": "Meiliserver",
                     "not_smtp": ""
                 },
                 "host": {
-                    "title": "",
-                    "ok": "",
+                    "title": "Serveri nimi",
+                    "ok": "Leiti {host}.",
                     "not_found": ""
                 },
                 "port": {
-                    "title": "",
-                    "ok": "",
+                    "title": "Port",
+                    "ok": "{host} vastab pordil {port}.",
                     "timeout": "",
                     "refused": ""
                 },
                 "handshake": {
-                    "title": "",
-                    "ok": "",
+                    "title": "Krüpteerimine",
+                    "ok": "Ühendus on krüpteeritud.",
                     "not_offered": "",
                     "plain": "",
                     "needs_ssl": "",
@@ -62,15 +62,15 @@
                     "failed": ""
                 },
                 "login": {
-                    "title": "",
-                    "ok": "",
+                    "title": "Sisseligimine",
+                    "ok": "Loginud sisse kui {username}.",
                     "no_username": "",
                     "not_offered": "",
                     "failed": ""
                 },
                 "domain": {
-                    "title": "",
-                    "ok": "",
+                    "title": "Domeen",
+                    "ok": "{domain} on olemas.",
                     "missing": "",
                     "local": "",
                     "mailbox": "",
@@ -78,9 +78,9 @@
                     "dns_failed": ""
                 },
                 "spf": {
-                    "title": "",
+                    "title": "SPF",
                     "ok": "",
-                    "provider": "",
+                    "provider": "Sinu e-posti teenusepakkuja hoolitseb selle eest.",
                     "missing": "",
                     "no_servers": "",
                     "multiple": "",
@@ -90,13 +90,13 @@
                     "dns_failed": ""
                 },
                 "dkim": {
-                    "title": "",
+                    "title": "DKIM",
                     "ok": "",
                     "not_found": "",
                     "dns_failed": ""
                 },
                 "dmarc": {
-                    "title": "",
+                    "title": "DMARC",
                     "enforced": "",
                     "none": "",
                     "missing": "",
@@ -106,17 +106,17 @@
                 }
             },
             "test": {
-                "title": "",
+                "title": "Testi kohaletoimetamist",
                 "help": "",
-                "email_label": "",
+                "email_label": "Saada testikiri aadressile",
                 "email_help": "",
-                "send_button": "",
+                "send_button": "Saada",
                 "sent": "",
-                "not_sent": "",
+                "not_sent": "Kirja ei saadetud",
                 "source_label": "",
                 "source_help": "",
                 "source_not_found": "",
-                "unknown_domain": "",
+                "unknown_domain": "tundmatu domeen",
                 "unknown_server": "",
                 "verdict": {
                     "good": "",
@@ -126,7 +126,7 @@
                 "spf": {
                     "pass": "",
                     "fail": "",
-                    "none": ""
+                    "none": "SPF sissekannet ei leitud."
                 },
                 "dkim": {
                     "pass": "",
@@ -143,8 +143,8 @@
                 "title": "",
                 "help": "",
                 "empty": "",
-                "count": "",
-                "last": "",
+                "count": "{count, plural, one {# e-post} other {# e-posti}}",
+                "last": "Viimane ebaõnnestus {time}.",
                 "last_resolved": "",
                 "users": "",
                 "users_more": "",
@@ -154,7 +154,7 @@
             }
         },
         "email": {
-            "subject": "",
+            "subject": "{forum}: e-posti test",
             "body": ""
         },
         "lib": {
