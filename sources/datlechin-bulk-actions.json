@@ -1,0 +1,74 @@
+{
+    "datlechin-bulk-actions": {
+        "admin": {
+            "permissions": {
+                "use_label": "Use bulk actions"
+            }
+        },
+        "forum": {
+            "bar": {
+                "close_button": "Stop selecting",
+                "label": "Bulk actions",
+                "partial_action_text": "{action} ({applicable}/{total})",
+                "progress_text": "Working, {done} of {total} done",
+                "select_all_button": "Select all {count} loaded",
+                "selected_button": "{count} selected",
+                "stop_button": "Stop"
+            },
+            "delete": {
+                "elsewhere_text": "{count, plural, one {# of them is not on this page.} other {# of them are not on this page.}}",
+                "message": "This can't be undone."
+            },
+            "discussions": {
+                "addTags_button": "Add Tags",
+                "addTags_success": "{count, plural, one {Tags added to # discussion.} other {Tags added to # discussions.}}",
+                "addTags_title": "{count, plural, one {Add Tags to # Discussion} other {Add Tags to # Discussions}}",
+                "delete_success": "{count, plural, one {# discussion deleted forever.} other {# discussions deleted forever.}}",
+                "delete_title": "{count, plural, one {Delete # discussion forever?} other {Delete # discussions forever?}}",
+                "hide_success": "{count, plural, one {# discussion deleted.} other {# discussions deleted.}}",
+                "lock_success": "{count, plural, one {# discussion locked.} other {# discussions locked.}}",
+                "markAsRead_button": "Mark as Read",
+                "markAsRead_success": "{count, plural, one {# discussion marked as read.} other {# discussions marked as read.}}",
+                "removeTags_button": "Remove Tags",
+                "removeTags_success": "{count, plural, one {Tags removed from # discussion.} other {Tags removed from # discussions.}}",
+                "removeTags_title": "{count, plural, one {Remove Tags from # Discussion} other {Remove Tags from # Discussions}}",
+                "replaceTags_button": "Replace Tags",
+                "replaceTags_success": "{count, plural, one {Tags replaced on # discussion.} other {Tags replaced on # discussions.}}",
+                "replaceTags_title": "{count, plural, one {Replace Tags on # Discussion} other {Replace Tags on # Discussions}}",
+                "restore_success": "{count, plural, one {# discussion restored.} other {# discussions restored.}}",
+                "sticky_success": "{count, plural, one {# discussion stickied.} other {# discussions stickied.}}",
+                "unlock_success": "{count, plural, one {# discussion unlocked.} other {# discussions unlocked.}}",
+                "unsticky_success": "{count, plural, one {# discussion unstickied.} other {# discussions unstickied.}}"
+            },
+            "index": {
+                "select_tooltip": "Select Discussions"
+            },
+            "posts": {
+                "approve_success": "{count, plural, one {# post approved.} other {# posts approved.}}",
+                "delete_success": "{count, plural, one {# post deleted forever.} other {# posts deleted forever.}}",
+                "delete_title": "{count, plural, one {Delete # post forever?} other {Delete # posts forever?}}",
+                "hide_success": "{count, plural, one {# post deleted.} other {# posts deleted.}}",
+                "restore_success": "{count, plural, one {# post restored.} other {# posts restored.}}"
+            },
+            "result": {
+                "details_button": "Details",
+                "failed_discussions_message": "{count, plural, one {# discussion could not be changed.} other {# discussions could not be changed.}}",
+                "failed_posts_message": "{count, plural, one {# post could not be changed.} other {# posts could not be changed.}}",
+                "retry_button": "Retry",
+                "undo_button": "Undo"
+            },
+            "selected_items": {
+                "remove_label": "Remove from selection: {title}"
+            },
+            "selection": {
+                "discussion_label": "Select discussion: {title}",
+                "post_label": "Select post #{number} by {username}",
+                "replace_button": "Clear and Continue",
+                "replace_discussions_message": "{count, plural, one {# discussion is selected. Discussions and posts can't be selected together, so it will be deselected.} other {# discussions are selected. Discussions and posts can't be selected together, so they will be deselected.}}",
+                "replace_posts_message": "{count, plural, one {# post is selected. Discussions and posts can't be selected together, so it will be deselected.} other {# posts are selected. Discussions and posts can't be selected together, so they will be deselected.}}",
+                "replace_title": "Clear the current selection?",
+                "select_button": "Select"
+            }
+        }
+    }
+}

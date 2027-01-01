@@ -1,0 +1,82 @@
+{
+    "datlechin-anonymous": {
+        "admin": {
+            "uninstall_note": "Disabling this extension shows anonymous posts as written by \"[deleted]\", and enabling it again brings their labels back. Purging its data deletes who wrote them for good.",
+            "load_more_button": "Load More",
+            "post_gone": "Deleted post",
+            "post_link": "{title}, post {number}",
+            "columns": {
+                "post": "Post",
+                "actor": "By",
+                "date": "Date"
+            },
+            "reveals": {
+                "title": "Revealed Authors",
+                "help": "Each time somebody looked up who wrote an anonymous post. Who they found isn't kept here.",
+                "reason": "Reason",
+                "empty": "No author has been revealed."
+            },
+            "blocks": {
+                "title": "Blocked from Posting Anonymously",
+                "help": "The post each block was made from. Who wrote it isn't shown, and the person can still post under their own name. Somebody blocked through two posts stays blocked until both are removed.",
+                "actions": "Actions",
+                "empty": "Nobody is blocked.",
+                "remove_button": "Unblock",
+                "remove_confirmation": "Let whoever wrote this post write anonymously again?"
+            },
+            "permissions": {
+                "start_label": "Start discussions anonymously",
+                "reply_label": "Reply to discussions anonymously",
+                "block_label": "Block people from posting anonymously",
+                "reveal_label": "See who wrote anonymous posts"
+            }
+        },
+        "forum": {
+            "composer": {
+                "switch_label": "Post anonymously",
+                "submit_button": "Post Anonymously",
+                "named_warning": "You posted here anonymously before. This reply will show your name.",
+                "confirm_title": "Show Your Name?",
+                "confirm_message": "You posted in this discussion anonymously. A reply under your own name can make it clear who wrote those posts.",
+                "confirm_button": "Show My Name"
+            },
+            "post": {
+                "own_name": "{username} (you)",
+                "starter_badge": "Started this discussion"
+            },
+            "post_controls": {
+                "reveal_button": "Reveal Author",
+                "block_button": "Block from Posting Anonymously",
+                "unblock_button": "Unblock from Posting Anonymously"
+            },
+            "reveal": {
+                "title": "Reveal Author",
+                "help": "Your name and reason are logged, and everyone who can reveal authors can read them.",
+                "reason_label": "Reason",
+                "submit_button": "Reveal",
+                "ip_label": "IP address",
+                "no_ip": "Not kept",
+                "logged": "This is shown once. To see it again, you have to give a reason again."
+            },
+            "block": {
+                "title": "Block from Posting Anonymously?",
+                "message": "Whoever wrote this post will no longer be able to post anonymously anywhere on the forum. You won't be told who it is, and they can still post under their own name.",
+                "submit_button": "Block",
+                "done_message": "Blocked from posting anonymously.",
+                "undone_message": "Unblocked from posting anonymously."
+            }
+        },
+        "lib": {
+            "name": "Anonymous",
+            "numbered_name": "Anonymous {number}",
+            "not_allowed": "You can't post anonymously here. To post under your own name, turn off \"Post anonymously\".",
+            "author_gone": "This person's account no longer exists.",
+            "gdpr": {
+                "export_description": "Exports the posts the user wrote anonymously, with the IP address while it is kept. When somebody else asks for the export and may not see who wrote anonymous posts, they are left out.",
+                "anonymize_description": "Removes the link between the user and their anonymous posts for good. The posts stay, still anonymous.",
+                "delete_description": "Deletes the posts the user wrote anonymously.",
+                "left_out": "Anonymous posts are not part of this export, because whoever asked for it may not see who wrote them."
+            }
+        }
+    }
+}
