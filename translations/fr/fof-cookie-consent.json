@@ -16,27 +16,27 @@
                 },
                 "colors": {
                     "label": "Couleurs",
-                    "description": ""
+                    "description": "La bannière et la fenêtre de dialogue des préférences s'adaptent au thème de votre forum, y compris\nen mode sombre. Définissez une couleur uniquement pour la remplacer ; laissez vide pour qu'elle soit héritée. Une fois définie, la couleur reste\nla même en mode clair et en mode sombre, veillez donc à définir à la fois une couleur d’arrière-plan et une couleur de texte. \nSi vous ne définissez qu'une couleur d'arrière-plan, le texte sera affiché en noir ou en blanc afin de\nrester lisible.\n"
                 }
             },
             "settings": {
-                "learnMoreLinkUrl": "Lien",
-                "learnMoreLinkUrl_help": "Laissez ce champ vide pour masquer le lien.",
+                "learnMoreLinkUrl": "Lien « En savoir plus »",
+                "learnMoreLinkUrl_help": "L'adresse de votre politique de confidentialité, par exemple. Laissez vide pour masquer le lien.",
                 "layout": "Mise en page",
                 "layout_help": "Contrôle la forme de la bannière de consentement.",
                 "position": "Position",
                 "equalWeightButtons": "Accorder le même poids aux deux boutons",
                 "equalWeightButtons_help": "Recommandé. Le fait de présenter les boutons « Accepter » et « Refuser » de manière identique évite d'inciter les visiteurs à accepter.",
-                "footerLink": "",
-                "footerLink_help": "",
+                "footerLink": "Afficher un lien dans le pied de page",
+                "footerLink_help": "Permet aux visiteurs de rouvrir leurs préférences en matière de cookies depuis n'importe quelle page. Laissez cette option désactivée si votre thème ou une autre extension ajoute déjà un lien.",
                 "sweepUndeclared": "Supprimer les cookies qu'aucune extension n'a déclarés",
-                "sweepUndeclared_help": "Lorsqu'un visiteur décline, les cookies qu'aucune extension n'a déclarés\nvia l'extension de consentement aux cookies sont également supprimés. Cela intercepte les traceurs provenant\nd'extensions qui ne l'ont pas adoptée — mais cela supprimera également les cookies dont\nune extension a réellement besoin, ce qui pourrait la rendre inutilisable. Utilisez la liste d'autorisation ci-dessous\npour les préserver.\n",
+                "sweepUndeclared_help": "Lorsqu'un visiteur décline, il efface également les cookies qu'aucune extension n'a déclarés. \nCela permet de bloquer les traceurs, mais effacera également les cookies dont une extension a réellement\nbesoin, ce qui pourrait entraîner son dysfonctionnement. Utilisez la liste blanche ci-dessous pour les préserver.\n",
                 "allowedCookies": "Ne jamais supprimer ces cookies",
                 "allowedCookies_help": "Un nom par ligne. Encadrez-le par des barres obliques pour définir un motif, p. ex. /^app_/.\nLes cookies créés par Flarum sont toujours conservés.\n",
                 "backgroundColor": "Arrière-plan",
                 "textColor": "Texte",
-                "button_background": "",
-                "button_text": "",
+                "button_background": "Arrière-plan du bouton",
+                "button_text": "Texte du bouton",
                 "layouts": {
                     "box": "Boîte",
                     "box_wide": "Boîte (large)",
