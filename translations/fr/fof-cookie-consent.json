@@ -3,19 +3,19 @@
         "admin": {
             "sections": {
                 "banner": {
-                    "label": "",
-                    "description": ""
+                    "label": "Bannière",
+                    "description": "S'affiche jusqu'à ce qu'un visiteur réponde. Son libellé se trouve dans les fichiers de langue\nde cette extension, il peut donc être traduit. Remplacez-le avec FoF Linguist\nou un pack de langue.\n"
                 },
                 "preferences": {
-                    "label": "",
-                    "description": ""
+                    "label": "Préférences",
+                    "description": "La fenêtre de dialogue où les visiteurs voient quels cookies sont utilisés et peuvent modifier leur choix."
                 },
                 "undeclared": {
-                    "label": "",
-                    "description": ""
+                    "label": "Cookies non déclarés",
+                    "description": "Cookies provenant d'extensions qui n'ont pas adopté le prolongateur de consentement aux cookies."
                 },
                 "colors": {
-                    "label": "",
+                    "label": "Couleurs",
                     "description": ""
                 }
             },
