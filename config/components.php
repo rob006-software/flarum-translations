@@ -771,7 +771,7 @@ return [
 		'tag' => 'https://raw.githubusercontent.com/FriendsOfFlarum/top-posters-widget/1.0.0/locale/en.yml',
 	],
 	'fof-upgrade-advisor' => [
-		'tag' => 'https://raw.githubusercontent.com/FriendsOfFlarum/upgrade-advisor/1.0.5/locale/en.yml',
+		'tag' => 'https://raw.githubusercontent.com/FriendsOfFlarum/upgrade-advisor/1.0.6/locale/en.yml',
 	],
 	'fof-upload' => [
 		'tag' => 'https://raw.githubusercontent.com/FriendsOfFlarum/upload/1.9.1/resources/locale/en.yml',
