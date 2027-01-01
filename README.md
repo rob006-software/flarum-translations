@@ -979,6 +979,7 @@ Missing extension? Read [this](https://github.com/rob006-software/flarum-transla
 | [`datlechin-keyboard-shortcuts`](https://weblate.rob006.net/projects/flarum2/datlechin-keyboard-shortcuts) | [`datlechin/flarum-keyboard-shortcuts`](https://github.com/datlechin/flarum-keyboard-shortcuts) |
 | [`datlechin-link-clicks`](https://weblate.rob006.net/projects/flarum2/datlechin-link-clicks) | [`datlechin/flarum-link-clicks`](https://github.com/datlechin/flarum-link-clicks) |
 | [`datlechin-link-preview`](https://weblate.rob006.net/projects/flarum2/datlechin-link-preview) | [`datlechin/flarum-link-preview`](https://github.com/datlechin/flarum-link-preview) |
+| [`datlechin-mail-health`](https://weblate.rob006.net/projects/flarum2/datlechin-mail-health) | [`datlechin/flarum-mail-health`](https://github.com/datlechin/flarum-mail-health) |
 | [`datlechin-mermaid`](https://weblate.rob006.net/projects/flarum2/datlechin-mermaid) | [`datlechin/flarum-mermaid`](https://github.com/datlechin/flarum-mermaid) |
 | [`datlechin-more-discussions`](https://weblate.rob006.net/projects/flarum2/datlechin-more-discussions) | [`datlechin/flarum-more-discussions`](https://github.com/datlechin/flarum-more-discussions) |
 | [`datlechin-oauth-envato`](https://weblate.rob006.net/projects/flarum2/datlechin-oauth-envato) | [`datlechin/flarum-oauth-envato`](https://github.com/datlechin/flarum-oauth-envato) |
