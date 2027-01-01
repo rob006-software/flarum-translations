@@ -2,18 +2,18 @@
     "flectar-fancybox": {
         "admin": {
             "settings": {
-                "carousels_label": "",
-                "carousels_help": "",
-                "counter_label": "",
-                "counter_help": "",
-                "thumbnails_label": "",
-                "thumbnails_help": "",
-                "lightbox_thumbnails_label": "",
-                "lightbox_thumbnails_help": "",
-                "download_label": "",
-                "download_help": "",
-                "skip_gifs_label": "",
-                "skip_gifs_help": ""
+                "carousels_label": "Näita üksteise järel olevaid pilte karussellina",
+                "carousels_help": "Kui see on välja lülitatud, näidatakse pilte postituses üksteise alla. Lightboxis avanevad nad ikka.",
+                "counter_label": "Näita karussellides piltide arvu",
+                "counter_help": "Näitab nurgas praeguse pildi numbrit ja piltide koguarvu, nt. \"1 / 5\".",
+                "thumbnails_label": "Näita karusselli all pisipilte",
+                "thumbnails_help": "Lisab karusselli alla väikese rea pisipiltidest, et kasutajad näeksid, mis muud pildid karussellis on ja liikuda otse teisele pildile.",
+                "lightbox_thumbnails_label": "Näita pisipilte",
+                "lightbox_thumbnails_help": "Lisab Lightboxi alla väikese rea pisipiltidest, kui pilte on rohkem kui üks.",
+                "download_label": "Näita lightboxis allalaadimise nuppu",
+                "download_help": "Teistel saitidel olevad pildid avanevad hoopis uuel vahekaardil, kuna brauser ei luba neid alla laadida.",
+                "skip_gifs_label": "Jäta GIF-id välja",
+                "skip_gifs_help": "GIF-e näidatakse ainult postituses. Neid ei avata Lightboxis või karussellis."
             }
         }
     }
