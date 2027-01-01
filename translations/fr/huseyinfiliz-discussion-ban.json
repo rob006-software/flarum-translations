@@ -21,9 +21,9 @@
                 "hide_discussions_from_banned": "Masquer les discussions aux utilisateurs exclus",
                 "hide_discussions_from_banned_help": "Masquer complètement les discussions aux utilisateurs exclus (comportement 404) au lieu de les laisser en lecture seule.",
                 "hide_posts_on_ban": "Masquer les messages précédents par défaut",
-                "hide_posts_on_ban_help": "",
+                "hide_posts_on_ban_help": "Définit l'état par défaut permettant de masquer les messages visibles existants d'un utilisateur lors de son exclusion.",
                 "send_notifications": "Envoyer des notifications d'exclusion et de réintégration",
-                "send_notifications_help": ""
+                "send_notifications_help": "Envoie une notification d'alerte lorsqu'un utilisateur est exclu ou réintégré dans une discussion."
             }
         },
         "forum": {
@@ -60,15 +60,15 @@
                 "reason_label": "Motif (facultatif)",
                 "reason_placeholder": "Pourquoi cet utilisateur est-il exclu de cette discussion ?",
                 "reason_help": "Ce motif sera visible par les modérateurs dans la liste des utilisateurs exclus.",
-                "hide_posts_label": "",
-                "hide_posts_help": "",
+                "hide_posts_label": "Masquer les messages précédents dans cette discussion",
+                "hide_posts_help": "Masquer les messages visibles de cet utilisateur dans cette discussion. Ils seront restaurés si l'exclusion est levée.",
                 "submit": "Exclure un utilisateur",
                 "ban_success": "L'utilisateur a été exclu de cette discussion.",
                 "unban_success": "L'exclusion de l'utilisateur a été levée.",
                 "no_bans": "Aucun utilisateur n'est actuellement exclu de cette discussion.",
                 "banned_by": "Exclu par {username}",
                 "unban": "Réintégrer",
-                "confirm_unban_title": "",
+                "confirm_unban_title": "Réintégrer l'utilisateur ?",
                 "confirm_unban": "Êtes-vous sûr de vouloir réintégrer cet utilisateur ? Tous les messages masqués en raison de cette exclusion seront restaurés."
             }
         }
