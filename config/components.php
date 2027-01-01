@@ -798,7 +798,7 @@ return [
 		'tag' => 'https://raw.githubusercontent.com/forumaker/magicread/2c7a9aeafdebfbbd0d4a592b8146813a178c976e/resources/locale/en.yml',
 	],
 	'forumaker-magicslider' => [
-		'tag' => 'https://raw.githubusercontent.com/forumaker/magicslider/1.4.0/resources/locale/en.yml',
+		'tag' => 'https://raw.githubusercontent.com/forumaker/magicslider/84e9e80b0458de97e72ae6b421aefb7079204e71/resources/locale/en.yml',
 	],
 	'forumfortress-flarum' => [
 		'tag' => 'https://raw.githubusercontent.com/Forum-Fortress/flarum/v1.4.13/locale/en.yml',
