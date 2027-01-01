@@ -2,31 +2,31 @@
     "datlechin-anonymous": {
         "admin": {
             "uninstall_note": "",
-            "load_more_button": "",
-            "post_gone": "",
+            "load_more_button": "Laadi rohkem",
+            "post_gone": "Kustutatud postitus",
             "post_link": "",
             "columns": {
-                "post": "",
+                "post": "Postitus",
                 "actor": "",
-                "date": ""
+                "date": "Kuupäev"
             },
             "reveals": {
                 "title": "",
                 "help": "",
-                "reason": "",
+                "reason": "Põhjus",
                 "empty": ""
             },
             "blocks": {
                 "title": "",
                 "help": "",
-                "actions": "",
-                "empty": "",
-                "remove_button": "",
+                "actions": "Tegevused",
+                "empty": "Kedagi pole blokeeritud.",
+                "remove_button": "Eemalda blokeerind",
                 "remove_confirmation": ""
             },
             "permissions": {
-                "start_label": "",
-                "reply_label": "",
+                "start_label": "Alusta vestlusi anonüümselt",
+                "reply_label": "Vasta vestlustele anonüümselt",
                 "block_label": "",
                 "reveal_label": ""
             }
@@ -38,39 +38,39 @@
                 "named_warning": "",
                 "confirm_title": "",
                 "confirm_message": "",
-                "confirm_button": ""
+                "confirm_button": "Näita minu nime"
             },
             "post": {
-                "own_name": "",
-                "starter_badge": ""
+                "own_name": "{username} (sina)",
+                "starter_badge": "Alustas seda vestlust"
             },
             "post_controls": {
-                "reveal_button": "",
+                "reveal_button": "Näita autorit",
                 "block_button": "",
                 "unblock_button": ""
             },
             "reveal": {
-                "title": "",
+                "title": "Näita autorit",
                 "help": "",
-                "reason_label": "",
+                "reason_label": "Põhjus",
                 "submit_button": "",
-                "ip_label": "",
-                "no_ip": "",
+                "ip_label": "IP aadress",
+                "no_ip": "Ei säilitata",
                 "logged": ""
             },
             "block": {
                 "title": "",
                 "message": "",
-                "submit_button": "",
+                "submit_button": "Blokeeri",
                 "done_message": "",
                 "undone_message": ""
             }
         },
         "lib": {
-            "name": "",
+            "name": "Anonüümne",
             "numbered_name": "",
             "not_allowed": "",
-            "author_gone": "",
+            "author_gone": "Selle kasutaja kontot pole enam olemas.",
             "gdpr": {
                 "export_description": "",
                 "anonymize_description": "",
