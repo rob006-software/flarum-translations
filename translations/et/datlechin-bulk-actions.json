@@ -2,37 +2,37 @@
     "datlechin-bulk-actions": {
         "admin": {
             "permissions": {
-                "use_label": ""
+                "use_label": "Kasuta hulgitoiminguid"
             }
         },
         "forum": {
             "bar": {
-                "close_button": "",
-                "label": "",
-                "partial_action_text": "",
-                "progress_text": "",
-                "select_all_button": "",
-                "selected_button": "",
-                "stop_button": ""
+                "close_button": "Peata valimine",
+                "label": "Hulgitoimingud",
+                "partial_action_text": "{action} ({applicable}/{total})",
+                "progress_text": "Töös, {done} tehtud. Kokku {total}",
+                "select_all_button": "Vali kõik {count} laaditud",
+                "selected_button": "{count} valitud",
+                "stop_button": "Peata"
             },
             "delete": {
-                "elsewhere_text": "",
-                "message": ""
+                "elsewhere_text": "{count, plural, one {# neist pole siin lehel.} other {# neist pole siin lehel.}}",
+                "message": "Seda ei saa tagasi võtta."
             },
             "discussions": {
-                "addTags_button": "",
-                "addTags_success": "",
-                "addTags_title": "",
-                "delete_success": "",
-                "delete_title": "",
-                "hide_success": "",
-                "lock_success": "",
-                "markAsRead_button": "",
-                "markAsRead_success": "",
-                "removeTags_button": "",
-                "removeTags_success": "",
+                "addTags_button": "Lisa silte",
+                "addTags_success": "{count, plural, one {Silti lisati # vestlusele.} other {Silti lisati # vestlusele.}}",
+                "addTags_title": "{count, plural, one {Lisa silte # vestlusele} other {Lisa silte # vestlusele}}",
+                "delete_success": "{count, plural, one {# vestlus kustutati jäädavalt.} other {# vestlust kustutati jäädavalt.}}",
+                "delete_title": "{count, plural, one {Kas kustutada jäädavalt # vestlus?} other {Kas kustutada jäädavalt # vestlust?}}",
+                "hide_success": "{count, plural, one {# vestlus kustutati.} other {# vestlust kustutati.}}",
+                "lock_success": "{count, plural, one {# vestlus lukustati.} other {#  vestlust lukustati.}}",
+                "markAsRead_button": "Märgi loetuks",
+                "markAsRead_success": "{count, plural, one {# vestlus märgiti loetuks.} other {# vestlust märgiti loetuks.}}",
+                "removeTags_button": "Eemalda sildid",
+                "removeTags_success": "{count, plural, one {Silti eemaldati # vestlusest.} other {Silti eemaldati # vestlusest.}}",
                 "removeTags_title": "",
-                "replaceTags_button": "",
+                "replaceTags_button": "Asenda sildid",
                 "replaceTags_success": "",
                 "replaceTags_title": "",
                 "restore_success": "",
@@ -41,33 +41,33 @@
                 "unsticky_success": ""
             },
             "index": {
-                "select_tooltip": ""
+                "select_tooltip": "Vali vestlused"
             },
             "posts": {
-                "approve_success": "",
-                "delete_success": "",
+                "approve_success": "{count, plural, one {# postitus kiideti heaks.} other {# postitust kiideti heaks.}}",
+                "delete_success": "{count, plural, one {# postitus kustutati jäädavalt.} other {# postitust kustutati jäädavalt.}}",
                 "delete_title": "",
-                "hide_success": "",
-                "restore_success": ""
+                "hide_success": "{count, plural, one {# postitus kustutati.} other {# postitust kustutati.}}",
+                "restore_success": "{count, plural, one {# postitus taastati.} other {# postitust taastati.}}"
             },
             "result": {
-                "details_button": "",
-                "failed_discussions_message": "",
-                "failed_posts_message": "",
-                "retry_button": "",
-                "undo_button": ""
+                "details_button": "Üksikasjad",
+                "failed_discussions_message": "{count, plural, one {# vestluse muutmine ebaõnnestus.} other {# vestluse muutmine ebaõnnestus.}}",
+                "failed_posts_message": "{count, plural, one {# postituse muutmine ebaõnnestus.} other {# postituse muutmine ebaõnnestus.}}",
+                "retry_button": "Proovi uuesti",
+                "undo_button": "Tühista"
             },
             "selected_items": {
-                "remove_label": ""
+                "remove_label": "Eemalda valikust: {title}"
             },
             "selection": {
-                "discussion_label": "",
-                "post_label": "",
-                "replace_button": "",
+                "discussion_label": "Vali vestlus: {title}",
+                "post_label": "Vali kasutaja {username} postitus {number}",
+                "replace_button": "Tühjenda ja jätka",
                 "replace_discussions_message": "",
                 "replace_posts_message": "",
-                "replace_title": "",
-                "select_button": ""
+                "replace_title": "Kas tühjendada praegune valik?",
+                "select_button": "Vali"
             }
         }
     }
