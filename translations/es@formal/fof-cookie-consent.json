@@ -6,10 +6,6 @@
                     "label": "",
                     "description": ""
                 },
-                "preferences": {
-                    "label": "",
-                    "description": ""
-                },
                 "undeclared": {
                     "label": "",
                     "description": ""
@@ -27,8 +23,6 @@
                 "position": "Posición",
                 "equalWeightButtons": "Dar el mismo peso a ambos botones",
                 "equalWeightButtons_help": "Recomendado. Dar el mismo estilo a los botones de aceptar y rechazar evita inducir a los visitantes a aceptar.",
-                "footerLink": "",
-                "footerLink_help": "",
                 "sweepUndeclared": "Borrar las cookies que ninguna extensión haya declarado",
                 "sweepUndeclared_help": "Cuando un visitante rechaza, borra también las cookies que ninguna extensión haya declarado a través del sistema de consentimiento de cookies. Esto detecta rastreadores de extensiones que no lo hayan adoptado, pero también borrará cookies que una extensión realmente necesita, lo que podría hacerla fallar. Usa la lista de permitidos a continuación para eximir aquellas que desees.\n",
                 "allowedCookies": "Nunca borrar estas cookies",
@@ -82,10 +76,15 @@
                 "title": "Preferencias de cookies",
                 "save": "Guardar preferencias",
                 "description": "Las cookies son pequeños archivos que este sitio almacena en tu navegador. A continuación se muestra qué se almacena y por qué. Puedes cambiar tu elección en cualquier momento.",
+                "description_no_choices": "",
                 "cookie_table": {
                     "name": "Cookie",
                     "description": "Propósito"
                 }
+            },
+            "settings": {
+                "heading": "",
+                "description": ""
             },
             "cookies": {
                 "flarum_session": "Te mantiene conectado mientras navegas.",

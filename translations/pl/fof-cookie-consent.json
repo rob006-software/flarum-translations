@@ -6,10 +6,6 @@
                     "label": "",
                     "description": ""
                 },
-                "preferences": {
-                    "label": "",
-                    "description": ""
-                },
                 "undeclared": {
                     "label": "",
                     "description": ""
@@ -27,8 +23,6 @@
                 "position": "Położenie",
                 "equalWeightButtons": "Nadaj obu przyciskom równą wagę",
                 "equalWeightButtons_help": "Zalecane. Identyczny wygląd przycisków akceptacji i odrzucenia sprawia, że odwiedzający nie są nakłaniani do akceptacji.",
-                "footerLink": "",
-                "footerLink_help": "",
                 "sweepUndeclared": "Usuwaj pliki cookie, których nie zadeklarowało żadne rozszerzenie",
                 "sweepUndeclared_help": "Gdy odwiedzający odmówi zgody, usuwaj również pliki cookie, których żadne rozszerzenie nie zadeklarowało za pomocą extendera zgody na pliki cookie. Pozwala to wyłapać mechanizmy śledzące z rozszerzeń, które z niego nie korzystają, ale usunie też pliki cookie naprawdę potrzebne niektórym rozszerzeniom, co może zakłócić ich działanie. Aby je zachować, użyj poniższej listy dozwolonych.\n",
                 "allowedCookies": "Nigdy nie usuwaj tych plików cookie",
@@ -82,10 +76,15 @@
                 "title": "Preferencje plików cookie",
                 "save": "Zapisz preferencje",
                 "description": "Pliki cookie to małe pliki, które ta strona zapisuje w Twojej przeglądarce. Poniżej znajdziesz informacje, co jest zapisywane i w jakim celu. Swój wybór możesz zmienić w dowolnym momencie.",
+                "description_no_choices": "",
                 "cookie_table": {
                     "name": "Plik cookie",
                     "description": "Cel"
                 }
+            },
+            "settings": {
+                "heading": "",
+                "description": ""
             },
             "cookies": {
                 "flarum_session": "Utrzymuje Twoje zalogowanie podczas przeglądania strony.",

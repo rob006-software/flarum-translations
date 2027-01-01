@@ -6,10 +6,6 @@
                     "label": "",
                     "description": ""
                 },
-                "preferences": {
-                    "label": "",
-                    "description": ""
-                },
                 "undeclared": {
                     "label": "",
                     "description": ""
@@ -27,8 +23,6 @@
                 "position": "Asukoht",
                 "equalWeightButtons": "Anna mõlemale nupule võrdne kaal",
                 "equalWeightButtons_help": "Soovitatud. Nõustumise ja keeldumise nuppude ühesugune kujundus väldib külastajate suunamist nõustumise poole.",
-                "footerLink": "",
-                "footerLink_help": "",
                 "sweepUndeclared": "Kustuta küpsised, mida ükski laiendus pole deklareerinud",
                 "sweepUndeclared_help": "Kui külastaja keeldub, kustutatakse ka küpsised, mida ükski lisaprogramm pole\nküpsiste nõusoleku lisaprogrammi kaudu deklareerinud. See püüab kinni jälgijad\nlisaprogrammidest, mis pole seda veel kasutusele võtnud — kuid kustutab ka küpsised,\nmida mõni lisaprogramm tegelikult vajab, mis võib selle töö rikkuda. Nende\nsäästmiseks kasuta allolevat lubatud küpsiste nimekirja.\n",
                 "allowedCookies": "Ära kustuta neid küpsiseid",
@@ -82,10 +76,15 @@
                 "title": "Küpsise eelistused",
                 "save": "Salvesta eelistused",
                 "description": "Küpsised on väikesed failid, mille see sait sinu veebisirvijas salvestab. Allpool on kirjas, mida ja miks salvestatakse. Saad oma valikut igal ajal muuta.",
+                "description_no_choices": "",
                 "cookie_table": {
                     "name": "Küpsised",
                     "description": "Eesmärk"
                 }
+            },
+            "settings": {
+                "heading": "",
+                "description": ""
             },
             "cookies": {
                 "flarum_session": "Hoiab sind sirvimise ajal sisselogituna.",

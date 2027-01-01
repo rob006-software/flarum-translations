@@ -6,10 +6,6 @@
                     "label": "Bannière",
                     "description": "S'affiche jusqu'à ce qu'un visiteur réponde. Son libellé se trouve dans les fichiers de langue\nde cette extension, il peut donc être traduit. Remplacez-le avec FoF Linguist\nou un pack de langue.\n"
                 },
-                "preferences": {
-                    "label": "Préférences",
-                    "description": "La fenêtre de dialogue où les visiteurs voient quels cookies sont utilisés et peuvent modifier leur choix."
-                },
                 "undeclared": {
                     "label": "Cookies non déclarés",
                     "description": "Cookies provenant d'extensions qui n'ont pas adopté le prolongateur de consentement aux cookies."
@@ -17,6 +13,10 @@
                 "colors": {
                     "label": "Couleurs",
                     "description": "La bannière et la fenêtre de dialogue des préférences s'adaptent au thème de votre forum, y compris\nen mode sombre. Définissez une couleur uniquement pour la remplacer ; laissez vide pour qu'elle soit héritée. Une fois définie, la couleur reste\nla même en mode clair et en mode sombre, veillez donc à définir à la fois une couleur d’arrière-plan et une couleur de texte. \nSi vous ne définissez qu'une couleur d'arrière-plan, le texte sera affiché en noir ou en blanc afin de\nrester lisible.\n"
+                },
+                "preferences": {
+                    "label": "Préférences",
+                    "description": "La fenêtre de dialogue où les visiteurs voient quels cookies sont utilisés et peuvent modifier leur choix."
                 }
             },
             "settings": {
@@ -27,8 +27,6 @@
                 "position": "Position",
                 "equalWeightButtons": "Accorder le même poids aux deux boutons",
                 "equalWeightButtons_help": "Recommandé. Le fait de présenter les boutons « Accepter » et « Refuser » de manière identique évite d'inciter les visiteurs à accepter.",
-                "footerLink": "Afficher un lien dans le pied de page",
-                "footerLink_help": "Permet aux visiteurs de rouvrir leurs préférences en matière de cookies depuis n'importe quelle page. Laissez cette option désactivée si votre thème ou une autre extension ajoute déjà un lien.",
                 "sweepUndeclared": "Supprimer les cookies qu'aucune extension n'a déclarés",
                 "sweepUndeclared_help": "Lorsqu'un visiteur décline, il efface également les cookies qu'aucune extension n'a déclarés. \nCela permet de bloquer les traceurs, mais effacera également les cookies dont une extension a réellement\nbesoin, ce qui pourrait entraîner son dysfonctionnement. Utilisez la liste blanche ci-dessous pour les préserver.\n",
                 "allowedCookies": "Ne jamais supprimer ces cookies",
@@ -57,6 +55,8 @@
                     "bottom_center": "En bas au centre",
                     "bottom_right": "En bas à droite"
                 },
+                "footerLink": "Afficher un lien dans le pied de page",
+                "footerLink_help": "Permet aux visiteurs de rouvrir leurs préférences en matière de cookies depuis n'importe quelle page. Laissez cette option désactivée si votre thème ou une autre extension ajoute déjà un lien.",
                 "configuration_title": "Options de configuration",
                 "configuration_button_title": "Lien « En savoir plus »",
                 "text_help": "Le texte affiché aux visiteurs se trouve dans les fichiers de langue de cette extension ; il peut donc\nêtre traduit. Vous pouvez le remplacer à l'aide de FoF Linguist ou d'un pack de langue.\n",
@@ -82,10 +82,15 @@
                 "title": "Préférences en matière de cookies",
                 "save": "Enregistrer vos préférences",
                 "description": "Les cookies sont de petits fichiers que ce site stocke dans votre navigateur. Découvrez ci-dessous ce qui est stocké et pourquoi. Vous pouvez modifier votre choix à tout moment.",
+                "description_no_choices": "",
                 "cookie_table": {
                     "name": "Cookie",
                     "description": "Finalité"
                 }
+            },
+            "settings": {
+                "heading": "",
+                "description": ""
             },
             "cookies": {
                 "flarum_session": "Vous garde connecté pendant que vous naviguez.",

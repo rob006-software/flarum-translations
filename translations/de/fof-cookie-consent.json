@@ -6,10 +6,6 @@
                     "label": "",
                     "description": ""
                 },
-                "preferences": {
-                    "label": "",
-                    "description": ""
-                },
                 "undeclared": {
                     "label": "",
                     "description": ""
@@ -27,8 +23,6 @@
                 "position": "Position",
                 "equalWeightButtons": "Beide Schaltflächen gleiche darstellen",
                 "equalWeightButtons_help": "Empfohlen. Wenn die Optionen „Akzeptieren“ und „Ablehnen“ identisch dargestellt werden, wird vermieden, dass Besucher durch die Darstellung verleitet werden, zuzustimmen.",
-                "footerLink": "",
-                "footerLink_help": "",
                 "sweepUndeclared": "Cookies löschen, die durch keine Erweiterung deklariert wurden",
                 "sweepUndeclared_help": "Wenn ein Besucher die Zustimmung verweigert, lösche auch Cookies, die keine Erweiterung\nüber den Cookie-Einwilligungs-Extender gemeldet hat. Dadurch werden Tracker von\nErweiterungen erfasst, die diesen nicht implementiert haben – allerdings werden dabei auch Cookies gelöscht, die eine\nErweiterung tatsächlich benötigt, was zu Funktionsstörungen führen kann. Nutze die untenstehende Zulassungsliste,\num für diese eine Ausnahme zu erstellen.\n",
                 "allowedCookies": "Diese Cookies nie löschen",
@@ -82,10 +76,15 @@
                 "title": "Cookie-Einstellungen",
                 "save": "Einstellungen speichern",
                 "description": "Cookies sind kleine Dateien, die diese Website in deinem Browser speichert. Nachfolgend erfährest du, welche Daten gespeichert werden und warum. Du kannst deine Einstellungen jederzeit ändern.",
+                "description_no_choices": "",
                 "cookie_table": {
                     "name": "Cookie",
                     "description": "Zweck"
                 }
+            },
+            "settings": {
+                "heading": "",
+                "description": ""
             },
             "cookies": {
                 "flarum_session": "Behält dich während des Surfens angemeldet.",

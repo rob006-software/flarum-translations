@@ -6,10 +6,6 @@
                     "label": "",
                     "description": ""
                 },
-                "preferences": {
-                    "label": "",
-                    "description": ""
-                },
                 "undeclared": {
                     "label": "",
                     "description": ""
@@ -27,8 +23,6 @@
                 "position": "Vị trí",
                 "equalWeightButtons": "Cho hai nút có trọng lượng ngang nhau",
                 "equalWeightButtons_help": "Được khuyến nghị. Việc tạo kiểu giống hệt nhau cho nút chấp nhận và từ chối giúp tránh hướng khách truy cập nghiêng về phía chấp nhận.",
-                "footerLink": "",
-                "footerLink_help": "",
                 "sweepUndeclared": "Xóa những cookie chưa được tiện ích nào khai báo",
                 "sweepUndeclared_help": "Khi khách truy cập từ chối, hãy xóa luôn những cookie mà không tiện ích nào khai báo\nqua bộ mở rộng cookie consent. Cách này bắt được các công cụ theo dõi từ\nnhững tiện ích chưa hỗ trợ — nhưng cũng sẽ xóa cả những cookie mà một\ntiện ích thực sự cần, và có thể làm nó hỏng. Hãy dùng danh sách cho phép bên dưới\nđể giữ lại chúng.\n",
                 "allowedCookies": "Không bao giờ xóa những cookie này",
@@ -82,10 +76,15 @@
                 "title": "Tùy chọn cookie",
                 "save": "Lưu tùy chọn",
                 "description": "Cookie là những tệp nhỏ mà trang này lưu trong trình duyệt của bạn. Bên dưới là những gì được lưu và vì sao. Bạn có thể thay đổi lựa chọn bất cứ lúc nào.",
+                "description_no_choices": "",
                 "cookie_table": {
                     "name": "Cookie",
                     "description": "Mục đích"
                 }
+            },
+            "settings": {
+                "heading": "",
+                "description": ""
             },
             "cookies": {
                 "flarum_session": "Giữ cho bạn luôn đăng nhập trong lúc duyệt diễn đàn.",

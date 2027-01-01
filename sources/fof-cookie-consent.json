@@ -6,10 +6,6 @@
                     "label": "Banner",
                     "description": "Shown until a visitor answers. Its wording lives in this extension's\nlanguage files, so it can be translated. Override it with FoF Linguist\nor a language pack.\n"
                 },
-                "preferences": {
-                    "label": "Preferences",
-                    "description": "The dialog where visitors see which cookies are used and change their choice."
-                },
                 "undeclared": {
                     "label": "Undeclared cookies",
                     "description": "Cookies from extensions that haven't adopted the cookie consent extender."
@@ -27,8 +23,6 @@
                 "position": "Position",
                 "equalWeightButtons": "Give both buttons equal weight",
                 "equalWeightButtons_help": "Recommended. Styling accept and decline identically avoids nudging visitors toward accepting.",
-                "footerLink": "Show a link in the footer",
-                "footerLink_help": "Lets visitors reopen their cookie preferences from any page. Leave this off if your theme or another extension already adds a link. To place one yourself, in a menu or custom HTML for example, link to #cookie-settings.",
                 "sweepUndeclared": "Erase cookies no extension has declared",
                 "sweepUndeclared_help": "When a visitor declines, also erase cookies that no extension declared.\nThis catches trackers, but will also erase cookies an extension genuinely\nneeds, which may break it. Use the allow list below to spare those.\n",
                 "allowedCookies": "Never erase these cookies",
@@ -72,10 +66,15 @@
                 "title": "Cookie preferences",
                 "save": "Save preferences",
                 "description": "Cookies are small files this site stores in your browser. Below is what is stored and why. You can change your choice at any time.",
+                "description_no_choices": "Cookies are small files this site stores in your browser. Below is what is stored and why.",
                 "cookie_table": {
                     "name": "Cookie",
                     "description": "Purpose"
                 }
+            },
+            "settings": {
+                "heading": "Cookies",
+                "description": "See which cookies this forum stores in your browser, and manage your preferences."
             },
             "cookies": {
                 "flarum_session": "Keeps you signed in while you browse.",
