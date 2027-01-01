@@ -49,7 +49,7 @@ return [
 		'__builtInLanguages' => ['ar', 'bg', 'bn', 'ca', 'cs', 'da', 'de', 'el', 'es', 'fa', 'fi', 'fil', 'fr', 'gu', 'he', 'hi', 'hr', 'hu', 'id', 'it', 'ja', 'ko', 'mr', 'ms', 'nb', 'nl', 'pa', 'pl', 'pt', 'pt_BR', 'ro', 'ru', 'sk', 'sr', 'sr_Latn', 'sv', 'sw', 'ta', 'te', 'th', 'tr', 'uk', 'ur', 'vi', 'zh_Hans', 'zh_Hant'],
 	],
 	'automatio-automatio' => [
-		'tag' => 'https://raw.githubusercontent.com/automatio-co/flarum-automatio/v1.0.0/locale/en.yml',
+		'tag' => 'https://raw.githubusercontent.com/automatio-co/flarum-automatio/v1.0.1/locale/en.yml',
 	],
 	'captchala-flarum' => [
 		'tag' => 'https://raw.githubusercontent.com/Captcha-La/captchala-flarum/v1.1.1/resources/locale/en.yml',
