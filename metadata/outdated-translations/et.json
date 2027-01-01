@@ -1,4 +1,8 @@
 {
+    "core": {
+        "core.admin.basics.show_post_source_label": "2027-01-01",
+        "core.admin.basics.show_post_source_text": "2027-01-01"
+    },
     "andrexdd-read-time": {
         "andrexdd-read-time.forum.discussion_list.read_time_a11y_label": "2026-12-13"
     },
@@ -123,6 +127,7 @@
         "ernestdefoe-marginalia.forum.toolbar.highlight": "2026-12-20"
     },
     "flarum-extension-manager": {
+        "flarum-extension-manager.admin.actions.cancel": "2027-01-01",
         "flarum-extension-manager.admin.auth_config.add_modal.host_label": "2026-12-27",
         "flarum-extension-manager.admin.auth_config.add_modal.submit_button": "2026-12-27",
         "flarum-extension-manager.admin.auth_config.add_modal.token_label": "2026-12-27",
@@ -131,6 +136,7 @@
         "flarum-extension-manager.admin.auth_config.delete_confirmation": "2026-12-27",
         "flarum-extension-manager.admin.auth_config.delete_label": "2026-12-27",
         "flarum-extension-manager.admin.auth_config.remove_button_label": "2026-12-27",
+        "flarum-extension-manager.admin.auth_config.remove_q": "2027-01-01",
         "flarum-extension-manager.admin.auth_config.types.gitlab-oauth": "2026-12-27",
         "flarum-extension-manager.admin.composer.delete_repository_confirmation": "2026-12-27",
         "flarum-extension-manager.admin.composer.delete_repository_label": "2026-12-27",
@@ -162,8 +168,11 @@
         "flarum-extension-manager.admin.major_updater.failure.why": "2026-12-27",
         "flarum-extension-manager.admin.major_updater.title": "2026-12-27",
         "flarum-extension-manager.admin.major_updater.update": "2026-12-27",
+        "flarum-extension-manager.admin.run.rolling_back": "2027-01-01",
         "flarum-extension-manager.admin.sections.discover.extension.badges.flarum": "2026-12-27",
         "flarum-extension-manager.admin.sections.discover.extension.badges.fof": "2026-12-27",
+        "flarum-extension-manager.admin.sections.discover.loading_more": "2027-01-01",
+        "flarum-extension-manager.admin.sections.discover.searching": "2027-01-01",
         "flarum-extension-manager.admin.sections.discover.sort.top": "2026-12-27",
         "flarum-extension-manager.admin.sections.discover.tabs.discover": "2026-12-27",
         "flarum-extension-manager.admin.sections.discover.tabs.extensions": "2026-12-27",
@@ -194,10 +203,18 @@
         "flarum-extension-manager.admin.settings.task_retention_days": "2026-12-27",
         "flarum-extension-manager.admin.settings.task_retention_days_help": "2026-12-27",
         "flarum-extension-manager.admin.settings.title": "2026-12-27",
+        "flarum-extension-manager.admin.trash.pruning": "2027-01-01",
         "flarum-extension-manager.admin.update_successful": "2026-12-27",
+        "flarum-extension-manager.admin.updater.ago.days": "2027-01-01",
+        "flarum-extension-manager.admin.updater.ago.hours": "2027-01-01",
+        "flarum-extension-manager.admin.updater.ago.minutes": "2027-01-01",
+        "flarum-extension-manager.admin.updater.banner.dismiss": "2027-01-01",
+        "flarum-extension-manager.admin.updater.checking": "2027-01-01",
+        "flarum-extension-manager.admin.updater.core.loading": "2027-01-01",
         "flarum-extension-manager.admin.updater.global_update_successful": "2026-12-27",
         "flarum-extension-manager.admin.updater.last_update_checked_at": "2026-12-27",
         "flarum-extension-manager.admin.updater.run_global_update": "2026-12-27",
+        "flarum-extension-manager.admin.updater.starting": "2027-01-01",
         "flarum-extension-manager.admin.updater.updater_help": "2026-12-27",
         "flarum-extension-manager.admin.updater.updater_title": "2026-12-27",
         "flarum-extension-manager.admin.why_not_modal.title": "2026-12-27"
@@ -225,6 +242,18 @@
         "fof-byobu.admin.settings.general.help": "2026-08-02",
         "fof-byobu.admin.settings.icon.heading": "2026-08-02",
         "fof-byobu.admin.settings.icon.help": "2026-08-02"
+    },
+    "fof-cookie-consent": {
+        "fof-cookie-consent.admin.settings.appearance_title": "2027-01-01",
+        "fof-cookie-consent.admin.settings.buttonBackgroundColor": "2027-01-01",
+        "fof-cookie-consent.admin.settings.buttonTextColor": "2027-01-01",
+        "fof-cookie-consent.admin.settings.catchall_title": "2027-01-01",
+        "fof-cookie-consent.admin.settings.colors_help": "2027-01-01",
+        "fof-cookie-consent.admin.settings.configuration_button_title": "2027-01-01",
+        "fof-cookie-consent.admin.settings.configuration_title": "2027-01-01",
+        "fof-cookie-consent.admin.settings.text_help": "2027-01-01",
+        "fof-cookie-consent.admin.settings.theme_dismiss_title": "2027-01-01",
+        "fof-cookie-consent.admin.settings.theme_popup_title": "2027-01-01"
     },
     "fof-geoip": {
         "fof-geoip.forum.alerts.ip_copied": "2026-06-14",
@@ -376,6 +405,15 @@
     "fof-user-directory": {
         "fof-user-directory.lib.sort.least_posts": "2026-08-16",
         "fof-user-directory.lib.sort.most_posts": "2026-08-16"
+    },
+    "huseyinfiliz-sticky-title": {
+        "huseyinfiliz-sticky-title.admin.settings.mobile_scroll_options.never": "2027-01-01",
+        "huseyinfiliz-sticky-title.admin.settings.save_settings": "2027-01-01",
+        "huseyinfiliz-sticky-title.admin.settings.scrubber_replace_options.both": "2027-01-01",
+        "huseyinfiliz-sticky-title.admin.settings.scrubber_replace_options.desktop": "2027-01-01",
+        "huseyinfiliz-sticky-title.admin.settings.scrubber_replace_options.mobile": "2027-01-01",
+        "huseyinfiliz-sticky-title.admin.settings.scrubber_replace_options.never": "2027-01-01",
+        "huseyinfiliz-sticky-title.admin.settings.title": "2027-01-01"
     },
     "ianm-html-head": {
         "ianm-html-head.admin.modal.header_label": "2026-04-19",
