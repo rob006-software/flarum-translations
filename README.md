@@ -1159,6 +1159,7 @@ Missing extension? Read [this](https://github.com/rob006-software/flarum-transla
 | [`ffans-geetest`](https://weblate.rob006.net/projects/flarum2/ffans-geetest) | [`ffans/geetest`](https://github.com/FFans/geetest) |
 | [`ffans-link-guard`](https://weblate.rob006.net/projects/flarum2/ffans-link-guard) | [`ffans/link-guard`](https://github.com/FFans/link-guard) |
 | [`ffans-threadmarks`](https://weblate.rob006.net/projects/flarum2/ffans-threadmarks) | [`ffans/threadmarks`](https://github.com/FFans/threadmarks) |
+| [`flectar-fancybox`](https://weblate.rob006.net/projects/flarum2/flectar-fancybox) | [`flectar/flarum-fancybox`](https://github.com/flectar/flarum-ext-fancybox) |
 | [`flectar-turnstile`](https://weblate.rob006.net/projects/flarum2/flectar-turnstile) | [`flectar/flarum-turnstile`](https://github.com/flectar/flarum-ext-turnstile) |
 | [`floxum-ad-units`](https://weblate.rob006.net/projects/flarum2/floxum-ad-units) | [`floxum/ad-units`](https://gitlab.com/floxum/extensions/flarum-ext-ad-units) |
 | [`floxum-payments`](https://weblate.rob006.net/projects/flarum2/floxum-payments) | [`floxum/payments`](https://gitlab.com/floxum/extensions/flarum-ext-payments) |
