@@ -1,0 +1,168 @@
+{
+    "datlechin-mail-health": {
+        "admin": {
+            "tab": "",
+            "page": {
+                "text": "",
+                "button": ""
+            },
+            "alert": {
+                "text": "",
+                "button": ""
+            },
+            "status": {
+                "ok": "",
+                "warning": "",
+                "error": "",
+                "unknown": ""
+            },
+            "checks": {
+                "title": "",
+                "help": "",
+                "run_button": "",
+                "unsaved": "",
+                "connection_title": "",
+                "domain_title": "",
+                "sending": {
+                    "title": "",
+                    "ok": "",
+                    "invalid": "",
+                    "disabled": ""
+                },
+                "from": {
+                    "title": "",
+                    "ok": "",
+                    "invalid": "",
+                    "local": "",
+                    "mailbox": ""
+                },
+                "server": {
+                    "title": "",
+                    "not_smtp": ""
+                },
+                "host": {
+                    "title": "",
+                    "ok": "",
+                    "not_found": ""
+                },
+                "port": {
+                    "title": "",
+                    "ok": "",
+                    "timeout": "",
+                    "refused": ""
+                },
+                "handshake": {
+                    "title": "",
+                    "ok": "",
+                    "not_offered": "",
+                    "plain": "",
+                    "needs_ssl": "",
+                    "needs_tls": "",
+                    "certificate": "",
+                    "failed": ""
+                },
+                "login": {
+                    "title": "",
+                    "ok": "",
+                    "no_username": "",
+                    "not_offered": "",
+                    "failed": ""
+                },
+                "domain": {
+                    "title": "",
+                    "ok": "",
+                    "missing": "",
+                    "local": "",
+                    "mailbox": "",
+                    "dns_disabled": "",
+                    "dns_failed": ""
+                },
+                "spf": {
+                    "title": "",
+                    "ok": "",
+                    "provider": "",
+                    "missing": "",
+                    "no_servers": "",
+                    "multiple": "",
+                    "invalid": "",
+                    "incomplete": "",
+                    "too_many_lookups": "",
+                    "dns_failed": ""
+                },
+                "dkim": {
+                    "title": "",
+                    "ok": "",
+                    "not_found": "",
+                    "dns_failed": ""
+                },
+                "dmarc": {
+                    "title": "",
+                    "enforced": "",
+                    "none": "",
+                    "missing": "",
+                    "multiple": "",
+                    "invalid": "",
+                    "dns_failed": ""
+                }
+            },
+            "test": {
+                "title": "",
+                "help": "",
+                "email_label": "",
+                "email_help": "",
+                "send_button": "",
+                "sent": "",
+                "not_sent": "",
+                "source_label": "",
+                "source_help": "",
+                "source_not_found": "",
+                "unknown_domain": "",
+                "unknown_server": "",
+                "verdict": {
+                    "good": "",
+                    "partial": "",
+                    "bad": ""
+                },
+                "spf": {
+                    "pass": "",
+                    "fail": "",
+                    "none": ""
+                },
+                "dkim": {
+                    "pass": "",
+                    "fail": "",
+                    "none": ""
+                },
+                "dmarc": {
+                    "pass": "",
+                    "fail": "",
+                    "none": ""
+                }
+            },
+            "failures": {
+                "title": "",
+                "help": "",
+                "empty": "",
+                "count": "",
+                "last": "",
+                "last_resolved": "",
+                "users": "",
+                "users_more": "",
+                "bounces": "",
+                "clear_button": "",
+                "clear_confirmation": ""
+            }
+        },
+        "email": {
+            "subject": "",
+            "body": ""
+        },
+        "lib": {
+            "gdpr": {
+                "export_description": "",
+                "anonymize_description": "",
+                "delete_description": ""
+            }
+        }
+    }
+}

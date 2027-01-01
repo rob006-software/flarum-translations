@@ -1,0 +1,168 @@
+{
+    "datlechin-mail-health": {
+        "admin": {
+            "tab": "Health",
+            "page": {
+                "text": "The checks are in the Health tab of the Email page.",
+                "button": "Open the Health tab"
+            },
+            "alert": {
+                "text": "{count, plural, one {# email} other {# emails}} could not be sent in the last 24 hours, and none has gone out since.",
+                "button": "See why"
+            },
+            "status": {
+                "ok": "OK:",
+                "warning": "Warning:",
+                "error": "Problem:",
+                "unknown": "Note:"
+            },
+            "checks": {
+                "title": "Settings and domain",
+                "help": "Checks the saved email settings. No email is sent.",
+                "run_button": "Run checks",
+                "unsaved": "Save your changes first. The checks use the saved settings.",
+                "connection_title": "Connection",
+                "domain_title": "Domain",
+                "sending": {
+                    "title": "Sending",
+                    "ok": "The email driver is set up.",
+                    "invalid": "The email driver isn't fully set up, so Flarum sends nothing. Fill in its settings in the Sending tab.",
+                    "disabled": "The selected driver doesn't send emails. Choose another one in the Sending tab."
+                },
+                "from": {
+                    "title": "From address",
+                    "ok": "Emails come from {address}.",
+                    "invalid": "{address} isn't a valid email address.",
+                    "local": "{domain} isn't a public domain, so most servers refuse emails from {address}. Use an address at your own domain.",
+                    "mailbox": "Only {domain}'s own servers can send emails from {address}. Use an address at your own domain, or send through {domain}'s SMTP server."
+                },
+                "server": {
+                    "title": "Mail server",
+                    "not_smtp": "This driver can't be checked without sending an email. Send a test email below."
+                },
+                "host": {
+                    "title": "Server name",
+                    "ok": "{host} was found.",
+                    "not_found": "{host} doesn't exist, or your server can't look it up. Check the host for typos."
+                },
+                "port": {
+                    "title": "Port",
+                    "ok": "{host} answers on port {port}.",
+                    "timeout": "No answer from {host} on port {port}. Many hosting companies block outgoing email ports. Ask yours, try port 587 or 2525, or use a driver that sends over HTTPS, such as Mailgun or Postmark.",
+                    "refused": "{host} refuses connections on port {port}. Check the port. Your hosting company may also be blocking it."
+                },
+                "handshake": {
+                    "title": "Encryption",
+                    "ok": "The connection is encrypted.",
+                    "not_offered": "The server doesn't offer encryption, so your password and emails are sent in plain text.",
+                    "plain": "Encryption is turned off, so your password and emails are sent in plain text. That's only fine for a server on the same machine.",
+                    "needs_ssl": "Port 465 needs SSL. Change Encryption to SSL.",
+                    "needs_tls": "Port {port} doesn't start with SSL. Change Encryption to TLS, or use port 465.",
+                    "certificate": "The server's certificate isn't trusted. Check that the host is the name on the certificate.",
+                    "failed": "The server answered, but the connection could not be set up."
+                },
+                "login": {
+                    "title": "Login",
+                    "ok": "Logged in as {username}.",
+                    "no_username": "No username is set, so logging in was skipped. Most mail servers need one.",
+                    "not_offered": "The server doesn't accept logins on this connection, so {username} wasn't checked. It may need encryption first.",
+                    "failed": "The server didn't accept the username or password for {username}. Some providers, such as Gmail, need an app password."
+                },
+                "domain": {
+                    "title": "Domain",
+                    "ok": "{domain} exists.",
+                    "missing": "{domain} has no MX or A record, so many servers refuse its emails.",
+                    "local": "{domain} isn't a public domain, so there is nothing to check.",
+                    "mailbox": "{domain} isn't your domain, so its records aren't yours to change.",
+                    "dns_disabled": "Your hosting company has turned off DNS lookups in PHP. Send a test email below instead.",
+                    "dns_failed": "The records of {domain} could not be looked up. Try again in a moment."
+                },
+                "spf": {
+                    "title": "SPF",
+                    "ok": "{domain} says which servers may send its emails.",
+                    "provider": "Your email provider takes care of this.",
+                    "missing": "{domain} has no SPF record, so others can't tell which servers may send its emails. Your email provider can give you one.",
+                    "no_servers": "The SPF record of {domain} says that no server may send its emails. Add the one your email provider gives you.",
+                    "multiple": "{domain} has more than one SPF record, which makes all of them invalid. Merge them into one.",
+                    "invalid": "The SPF record of {domain} can't be read.",
+                    "incomplete": "The SPF record of {domain} refers to a record that can't be read.",
+                    "too_many_lookups": "The SPF record of {domain} needs more than 10 DNS lookups, which makes it invalid. Remove services you no longer use, or send from a subdomain.",
+                    "dns_failed": "The SPF record of {domain} could not be looked up. Try again in a moment."
+                },
+                "dkim": {
+                    "title": "DKIM",
+                    "ok": "{domain} has a DKIM key named {selector}. Send a test email to see whether your emails are signed with it.",
+                    "not_found": "No DKIM key of {domain} was found under the usual names. It may have another name. Send a test email to be sure.",
+                    "dns_failed": "The DKIM keys of {domain} could not be looked up. Try again in a moment."
+                },
+                "dmarc": {
+                    "title": "DMARC",
+                    "enforced": "{policy, select, reject {Emails from {domain} that fail SPF and DKIM should be refused.} other {Emails from {domain} that fail SPF and DKIM should go to spam.}}",
+                    "none": "{domain} has a DMARC record that only monitors.",
+                    "missing": "{domain} has no DMARC record. Gmail and Outlook require one from large senders. \"v=DMARC1; p=none\" is enough to start.",
+                    "multiple": "{domain} has more than one DMARC record, so all of them are ignored. Keep one.",
+                    "invalid": "The DMARC record of {domain} has no valid policy.",
+                    "dns_failed": "The DMARC record of {domain} could not be looked up. Try again in a moment."
+                }
+            },
+            "test": {
+                "title": "Test delivery",
+                "help": "A server can accept an email and still drop it. Only the inbox that receives it can tell you how it was judged.",
+                "email_label": "Send a test email to",
+                "email_help": "Use an inbox outside your own domain, such as Gmail or Outlook.",
+                "send_button": "Send",
+                "sent": "Sent to {email}. Look in the spam folder too.",
+                "not_sent": "The email was not sent",
+                "source_label": "Headers of the email you received",
+                "source_help": "In Gmail, open the email's menu and choose Show original. In Outlook, choose View, then View message source. Copy everything and paste it here. It stays in your browser.",
+                "source_not_found": "No Authentication-Results header was found. Make sure you copied the headers, not the text of the email.",
+                "unknown_domain": "an unknown domain",
+                "unknown_server": "The receiving server",
+                "verdict": {
+                    "good": "{server} confirmed that this email really comes from {domain}. It can still land in spam because of its content or your server's reputation.",
+                    "partial": "{server} accepted part of the checks. Set up DMARC so that others can confirm your emails are yours.",
+                    "bad": "{server} could not confirm that this email comes from your domain, so your emails are likely to be refused or land in spam."
+                },
+                "spf": {
+                    "pass": "The server that sent this email may send for {domain}.",
+                    "fail": "The server that sent this email isn't listed in the SPF record of {domain} ({result}).",
+                    "none": "No SPF record was found."
+                },
+                "dkim": {
+                    "pass": "The email is signed by {domain}.",
+                    "fail": "The signature of {domain} isn't valid ({result}).",
+                    "none": "The email isn't signed. Turn on DKIM at your email provider."
+                },
+                "dmarc": {
+                    "pass": "The email matches {domain}, the domain in the From address.",
+                    "fail": "Neither SPF nor DKIM passed for {domain}, the domain in the From address ({result}).",
+                    "none": "No DMARC record was found."
+                }
+            },
+            "failures": {
+                "title": "Emails that could not be sent",
+                "help": "From the last 30 days, grouped by reason. The emails themselves are not kept.",
+                "empty": "No failed emails.",
+                "count": "{count, plural, one {# email} other {# emails}}",
+                "last": "Last failed {time}.",
+                "last_resolved": "Last failed {time}. Emails have gone out since.",
+                "users": "Not received by {users}.",
+                "users_more": "Not received by {users} and {count} more.",
+                "bounces": "Emails that were sent and came back are in the <a>Bounces tab</a>.",
+                "clear_button": "Clear list",
+                "clear_confirmation": "Delete the list of emails that could not be sent?"
+            }
+        },
+        "email": {
+            "subject": "{forum}: email test",
+            "body": "This is a test from your forum's Email settings. To see how your email service judged it, copy its headers and paste them in the Health tab."
+        },
+        "lib": {
+            "gdpr": {
+                "export_description": "The times an email to the user could not be sent, and why.",
+                "anonymize_description": "Removes the link between the user and emails that could not be sent.",
+                "delete_description": "Deletes the records of emails to the user that could not be sent."
+            }
+        }
+    }
+}
