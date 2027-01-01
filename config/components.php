@@ -776,6 +776,9 @@ return [
 	'flarum-tags' => [
 		'tag' => 'https://raw.githubusercontent.com/flarum/tags/v2.1.2/locale/en.yml',
 	],
+	'flectar-fancybox' => [
+		'tag' => 'https://raw.githubusercontent.com/flectar/flarum-ext-fancybox/3.1.0/locale/en.yml',
+	],
 	'flectar-turnstile' => [
 		'tag' => 'https://raw.githubusercontent.com/flectar/flarum-ext-turnstile/2.0.2/locale/en.yml',
 	],
