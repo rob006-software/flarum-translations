@@ -795,7 +795,7 @@ return [
 		'tag' => 'https://raw.githubusercontent.com/forumaker/magicbb/8d963bea6ce5fad31884584e6e7af72ec1215442/resources/locale/en.yml',
 	],
 	'forumaker-magicread' => [
-		'tag' => 'https://raw.githubusercontent.com/forumaker/magicread/1.4.0/resources/locale/en.yml',
+		'tag' => 'https://raw.githubusercontent.com/forumaker/magicread/2c7a9aeafdebfbbd0d4a592b8146813a178c976e/resources/locale/en.yml',
 	],
 	'forumaker-magicslider' => [
 		'tag' => 'https://raw.githubusercontent.com/forumaker/magicslider/1.4.0/resources/locale/en.yml',
