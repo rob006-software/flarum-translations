@@ -1029,7 +1029,7 @@ return [
 		'tag' => 'https://raw.githubusercontent.com/FriendsOfFlarum/translate/2.1.2/locale/en.yml',
 	],
 	'fof-upgrade-advisor' => [
-		'tag' => 'https://raw.githubusercontent.com/FriendsOfFlarum/upgrade-advisor/2.0.0/locale/en.yml',
+		'tag' => 'https://raw.githubusercontent.com/FriendsOfFlarum/upgrade-advisor/2.0.1/locale/en.yml',
 	],
 	'fof-upload' => [
 		'tag' => 'https://raw.githubusercontent.com/FriendsOfFlarum/upload/2.1.4/resources/locale/en.yml',
