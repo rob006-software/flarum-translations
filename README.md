@@ -968,11 +968,14 @@ Missing extension? Read [this](https://github.com/rob006-software/flarum-transla
 | [`datlechin-add-like-controls`](https://weblate.rob006.net/projects/flarum2/datlechin-add-like-controls) | [`datlechin/flarum-add-like-controls`](https://github.com/datlechin/flarum-add-like-controls) |
 | [`datlechin-ai`](https://weblate.rob006.net/projects/flarum2/datlechin-ai) | [`datlechin/flarum-ai`](https://github.com/datlechin/flarum-ai) |
 | [`datlechin-ai-summarize`](https://weblate.rob006.net/projects/flarum2/datlechin-ai-summarize) | [`datlechin/flarum-ai-summarize`](https://github.com/datlechin/flarum-ai-summarize) |
+| [`datlechin-anonymous`](https://weblate.rob006.net/projects/flarum2/datlechin-anonymous) | [`datlechin/flarum-anonymous`](https://github.com/datlechin/flarum-anonymous) |
 | [`datlechin-bbcode-hide-content`](https://weblate.rob006.net/projects/flarum2/datlechin-bbcode-hide-content) | [`datlechin/flarum-bbcode-hide-content`](https://github.com/datlechin/flarum-bbcode-hide-content) |
 | [`datlechin-birthdays`](https://weblate.rob006.net/projects/flarum2/datlechin-birthdays) | [`datlechin/flarum-birthdays`](https://github.com/datlechin/flarum-birthdays) |
+| [`datlechin-bulk-actions`](https://weblate.rob006.net/projects/flarum2/datlechin-bulk-actions) | [`datlechin/flarum-bulk-actions`](https://github.com/datlechin/flarum-bulk-actions) |
 | [`datlechin-copy-links`](https://weblate.rob006.net/projects/flarum2/datlechin-copy-links) | [`datlechin/flarum-copy-links`](https://github.com/datlechin/flarum-copy-links) |
 | [`datlechin-debugbar`](https://weblate.rob006.net/projects/flarum2/datlechin-debugbar) | [`datlechin/flarum-debugbar`](https://github.com/datlechin/flarum-debugbar) |
 | [`datlechin-discussion-overview`](https://weblate.rob006.net/projects/flarum2/datlechin-discussion-overview) | [`datlechin/flarum-discussion-overview`](https://github.com/datlechin/flarum-discussion-overview) |
+| [`datlechin-katex`](https://weblate.rob006.net/projects/flarum2/datlechin-katex) | [`datlechin/flarum-katex`](https://github.com/datlechin/flarum-katex) |
 | [`datlechin-keyboard-shortcuts`](https://weblate.rob006.net/projects/flarum2/datlechin-keyboard-shortcuts) | [`datlechin/flarum-keyboard-shortcuts`](https://github.com/datlechin/flarum-keyboard-shortcuts) |
 | [`datlechin-link-clicks`](https://weblate.rob006.net/projects/flarum2/datlechin-link-clicks) | [`datlechin/flarum-link-clicks`](https://github.com/datlechin/flarum-link-clicks) |
 | [`datlechin-link-preview`](https://weblate.rob006.net/projects/flarum2/datlechin-link-preview) | [`datlechin/flarum-link-preview`](https://github.com/datlechin/flarum-link-preview) |
