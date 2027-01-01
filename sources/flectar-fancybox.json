@@ -1,0 +1,20 @@
+{
+    "flectar-fancybox": {
+        "admin": {
+            "settings": {
+                "carousels_label": "Show consecutive images as a carousel",
+                "carousels_help": "When off, images in posts stay one below the other. They still open in the lightbox.",
+                "counter_label": "Show an image counter on carousels",
+                "counter_help": "Shows the number of the current image and how many there are in the corner, e.g. \"1 / 5\".",
+                "thumbnails_label": "Show thumbnails below carousels",
+                "thumbnails_help": "Adds a row of small previews under each carousel in a post, so readers can see what else is in it and jump to an image.",
+                "lightbox_thumbnails_label": "Show thumbnails in the lightbox",
+                "lightbox_thumbnails_help": "Adds a row of small previews at the bottom of the lightbox when there is more than one image.",
+                "download_label": "Show a download button in the lightbox",
+                "download_help": "Images hosted on other sites open in a new tab instead, because browsers don't let a page download them.",
+                "skip_gifs_label": "Leave GIFs out",
+                "skip_gifs_help": "GIFs in posts play where they are. They don't open in the lightbox or become part of a carousel."
+            }
+        }
+    }
+}
