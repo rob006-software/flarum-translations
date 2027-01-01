@@ -2,8 +2,8 @@
 
 Translations for German (formal) (`de@formal`) are inherited from German informal variant, but they can be adjusted
 independently after inheritance. This page lists all strings which have the same source string on both
-sides, but do not match between them: **342** are translated differently and **3** are
-translated only in `de@formal`. Altogether they cover **56** components.
+sides, but do not match between them: **341** are translated differently and **3** are
+translated only in `de@formal`. Altogether they cover **57** components.
 
 <!-- {% raw %} -->
 
@@ -21,6 +21,7 @@ translated only in `de@formal`. Altogether they cover **56** components.
 | `ernestdefoe-roleplay` | [1](#ernestdefoe-roleplay) | 0 |
 | `ernestdefoe-social-groups` | 0 | [3](#ernestdefoe-social-groups-missing) |
 | `flarum-approval` | [2](#flarum-approval) | 0 |
+| `flarum-audit` | [1](#flarum-audit) | 0 |
 | `flarum-emoji` | [1](#flarum-emoji) | 0 |
 | `flarum-extension-manager` | [4](#flarum-extension-manager) | 0 |
 | `flarum-flags` | [5](#flarum-flags) | 0 |
@@ -36,7 +37,6 @@ translated only in `de@formal`. Altogether they cover **56** components.
 | `flarum-tags` | [5](#flarum-tags) | 0 |
 | `fof-badges` | [1](#fof-badges) | 0 |
 | `fof-byobu` | [14](#fof-byobu) | 0 |
-| `fof-cookie-consent` | [3](#fof-cookie-consent) | 0 |
 | `fof-discussion-templates` | [3](#fof-discussion-templates) | 0 |
 | `fof-doorman` | [1](#fof-doorman) | 0 |
 | `fof-drafts` | [1](#fof-drafts) | 0 |
@@ -66,6 +66,7 @@ translated only in `de@formal`. Altogether they cover **56** components.
 | `ramon-canela` | [10](#ramon-canela) | 0 |
 | `resofire-digest-mail` | [1](#resofire-digest-mail) | 0 |
 | `stezkoy-time-of-magic` | [7](#stezkoy-time-of-magic) | 0 |
+| `tryhackx-topic-rating` | [1](#tryhackx-topic-rating) | 0 |
 | `walsgit-recycle-bin` | [2](#walsgit-recycle-bin) | 0 |
 | `yippy-auth-ldap` | [3](#yippy-auth-ldap) | 0 |
 
@@ -486,10 +487,10 @@ Diese Erweiterung wurde durch {replacement} ersetzt. <del>Ziehe in</del><ins>Erw
 
 ```diff
 -Durch die Bereinigung werden alle Datenbankeinträge und Assets entfernt, die mit der Erweiterung in Zusammenhang stehen. Die Erweiterung wird dabei nicht deinstalliert; dies muss über Composer erfolgen.
-+Die Bereinigung entfernt sämtliche Datenbankeinträge und Assets, die sich auf die Erweiterung beziehen. Die Deinstallation der Erweiterung wird nicht ausgeführt; dies muss über Composer geschehen. Sind Sie sicher, dass Sie fortfahren möchten?
++Die Bereinigung entfernt sämtliche Datenbankeinträge und Assets, die sich auf die Erweiterung beziehen. Die Erweiterung wird nicht deinstalliert; dies muss über Composer geschehen.
 ```
 
-<del>Durch die</del><ins>Die</ins> Bereinigung <del>werden</del><ins>entfernt</ins> <del>alle</del><ins>sämtliche</ins> Datenbankeinträge und<del> Assets</del> <del>entfernt,</del><ins>Assets,</ins> die <del>mit</del><ins>sich</ins> <del>der</del><ins>auf die</ins> Erweiterung <del>in</del><ins>beziehen.</ins> <del>Zusammenhang</del><ins>Die</ins> <del>stehen.</del><ins>Deinstallation</ins> <del>Die</del><ins>der</ins> Erweiterung wird<del> dabei</del> nicht <del>deinstalliert;</del><ins>ausgeführt;</ins> dies muss über Composer <del>erfolgen.</del><ins>geschehen. Sind Sie sicher, dass Sie fortfahren möchten?</ins>
+<del>Durch die</del><ins>Die</ins> Bereinigung <del>werden</del><ins>entfernt</ins> <del>alle</del><ins>sämtliche</ins> Datenbankeinträge und<del> Assets</del> <del>entfernt,</del><ins>Assets,</ins> die<del> mit</del> <del>der</del><ins>sich</ins> <del>Erweiterung</del><ins>auf</ins> <del>in</del><ins>die</ins> <del>Zusammenhang</del><ins>Erweiterung</ins> <del>stehen.</del><ins>beziehen.</ins> Die Erweiterung wird<del> dabei</del> nicht deinstalliert; dies muss über Composer <del>erfolgen.</del><ins>geschehen.</ins>
 
 #### [`core.admin.extension.enable_to_see`](https://weblate.rob006.net/translate/flarum2/core/de@formal/?q=context%3A%3D%22core.admin.extension.enable_to_see%22)
 
@@ -835,10 +836,10 @@ Das <ins>von Ihnen </ins>eingegebene Passwort ist falsch.
 
 ```diff
 -Möchtest du die Diskussion und alle Beiträge darin wirklich löschen? Dieser Vorgang kann nicht rückgängig gemacht werden.
-+Möchten Sie diese Diskussion wirklich löschen?
++Die Diskussion und alle darin enthaltenen Beiträge werden gelöscht. Diese Aktion kann nicht rückgängig gemacht werden.
 ```
 
-<del>Möchtest</del><ins>Möchten</ins> <del>du</del><ins>Sie</ins> <del>die</del><ins>diese</ins> Diskussion<del> und alle Beiträge darin</del> wirklich löschen?<del> Dieser Vorgang kann nicht rückgängig gemacht werden.</del>
+<del>Möchtest du die</del><ins>Die</ins> Diskussion und alle<del> Beiträge</del> darin <del>wirklich</del><ins>enthaltenen</ins> <del>löschen?</del><ins>Beiträge</ins> <del>Dieser</del><ins>werden</ins> <del>Vorgang</del><ins>gelöscht. Diese Aktion</ins> kann nicht rückgängig gemacht werden.
 
 #### [`core.forum.discussion_list.unread_replies_a11y_label`](https://weblate.rob006.net/translate/flarum2/core/de@formal/?q=context%3A%3D%22core.forum.discussion_list.unread_replies_a11y_label%22)
 
@@ -1554,6 +1555,18 @@ Auf eine Diskussion <del>antworten </del>ohne Genehmigung<ins> antworten</ins>
 ```
 
 <del>Diskussion starten</del><ins>Diskussionen</ins> ohne Genehmigung<ins> starten</ins>
+
+
+### `flarum-audit`
+
+#### [`flarum-audit.lib.browser.user.password_confirmation_failed`](https://weblate.rob006.net/translate/flarum2/flarum-audit/de@formal/?q=context%3A%3D%22flarum-audit.lib.browser.user.password_confirmation_failed%22)
+
+> Failed to confirm {username}'s password
+
+```diff
+-Bestätigung des Passworts von {username} fehlgeschlagen
++Passwort für {username} konnte nicht bestätigt werden
+```
 
 
 ### `flarum-emoji`
@@ -2517,52 +2530,6 @@ Diese Diskussion wird nur für die Nutzer sichtbar sein, die <del>du</del><ins>S
 ```
 
 {username} hat eine neue private Diskussion mit <del>dir</del><ins>Ihnen</ins> begonnen
-
-
-### `fof-cookie-consent`
-
-#### [`fof-cookie-consent.admin.settings.colors_help`](https://weblate.rob006.net/translate/flarum2/fof-cookie-consent/de@formal/?q=context%3A%3D%22fof-cookie-consent.admin.settings.colors_help%22)
-
-> The banner follows your forum's theme, including dark mode. Set a colour
-> only to override it — leave blank to inherit. A colour you set stays the
-> same in light and dark mode, so set a background along with any text
-> colour. If you set only a background, its text is made black or white to
-> stay readable.
->
-
-```diff
--Das Banner passt sich dem Design deines Forums an, einschließlich des Dunkelmodus. Legen eine Farbe
--fest, um das Design zu überschreiben – lasse das Feld leer, um die Standardeinstellung zu übernehmen.
--Eine von dir festgelegte Farbe bleibt im Hell- und Dunkelmodus gleich; lege daher neben der Textfarbe
--auch eine Hintergrundfarbe fest. Wenn du nur einen Hintergrund festlegst, wird der Text schwarz oder
--weiß dargestellt, um die Lesbarkeit zu gewährleisten.
-+Das Banner passt sich dem Design Ihres Forums an, einschließlich des Dunkelmodus. Legen Sie eine Farbe
-+fest, um das Design zu überschreiben – lassen Sie das Feld leer, um die Standardeinstellung zu übernehmen.
-+Eine von Ihnen festgelegte Farbe bleibt im Hell- und Dunkelmodus gleich; legen Sie daher neben der Textfarbe
-+auch eine Hintergrundfarbe fest. Wenn Sie nur einen Hintergrund festlegen, wird der Text schwarz oder weiß
-+dargestellt, um die Lesbarkeit zu gewährleisten.
-
-```
-
-Das Banner passt sich dem Design <del>deines</del><ins>Ihres</ins> Forums an, einschließlich des Dunkelmodus. Legen<ins> Sie</ins> eine Farbe<br />fest, um das Design zu überschreiben – <del>lasse</del><ins>lassen Sie</ins> das Feld leer, um die Standardeinstellung zu übernehmen.<br />Eine von <del>dir</del><ins>Ihnen</ins> festgelegte Farbe bleibt im Hell- und Dunkelmodus gleich; <del>lege</del><ins>legen Sie</ins> daher neben der Textfarbe<br />auch eine Hintergrundfarbe fest. Wenn <del>du</del><ins>Sie</ins> nur einen Hintergrund <del>festlegst,</del><ins>festlegen,</ins> wird der Text schwarz oder<del><br />weiß</del> <ins>weiß<br /></ins>dargestellt, um die Lesbarkeit zu gewährleisten.<br />
-
-#### [`fof-cookie-consent.admin.settings.configuration_title`](https://weblate.rob006.net/translate/flarum2/fof-cookie-consent/de@formal/?q=context%3A%3D%22fof-cookie-consent.admin.settings.configuration_title%22)
-
-> Configuration Options
-
-```diff
--Einstellmöglichkeiten
-+Einstellungen
-```
-
-#### [`fof-cookie-consent.admin.settings.theme_popup_title`](https://weblate.rob006.net/translate/flarum2/fof-cookie-consent/de@formal/?q=context%3A%3D%22fof-cookie-consent.admin.settings.theme_popup_title%22)
-
-> Popup Colors
-
-```diff
--Popup-Farben
-+Farben für Popups
-```
 
 
 ### `fof-discussion-templates`
@@ -4355,6 +4322,20 @@ Kirschblütenblätter des Frühlings, die über <del>deine</del><ins>Ihre</ins> 
 ```
 
 Legt fest, wie sich visuelle Effekte in <del>deinem</del><ins>Ihrem</ins> Konto verhalten.
+
+
+### `tryhackx-topic-rating`
+
+#### [`tryhackx-topic-rating.admin.settings.secondary_solo_help`](https://weblate.rob006.net/translate/flarum2/tryhackx-topic-rating/de@formal/?q=context%3A%3D%22tryhackx-topic-rating.admin.settings.secondary_solo_help%22)
+
+> Choose the tags in which such topics can be rated.
+
+```diff
+-Wähle die Tags aus, unter denen solche Themen bewertet werden können.
++Wählen Sie die Tags aus, unter denen solche Diskussionen bewertet werden können.
+```
+
+<del>Wähle</del><ins>Wählen Sie</ins> die Tags aus, unter denen solche <del>Themen</del><ins>Diskussionen</ins> bewertet werden können.
 
 
 ### `walsgit-recycle-bin`

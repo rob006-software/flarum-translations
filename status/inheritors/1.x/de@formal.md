@@ -2,7 +2,7 @@
 
 Translations for German (formal) (`de@formal`) are inherited from Flarum 1.x, but they can be adjusted
 independently after inheritance. This page lists all strings which have the same source string on both
-sides, but do not match between them: **13** are translated differently and **63** are
+sides, but do not match between them: **13** are translated differently and **66** are
 translated only in `de@formal`. Altogether they cover **10** components.
 
 <!-- {% raw %} -->
@@ -19,7 +19,7 @@ translated only in `de@formal`. Altogether they cover **10** components.
 | `fof-username-request` | 0 | [5](#fof-username-request-missing) |
 | `forumfortress-flarum` | [2](#forumfortress-flarum) | [10](#forumfortress-flarum-missing) |
 | `huseyinfiliz-bump` | 0 | [5](#huseyinfiliz-bump-missing) |
-| `huseyinfiliz-pickem` | [4](#huseyinfiliz-pickem) | [33](#huseyinfiliz-pickem-missing) |
+| `huseyinfiliz-pickem` | [4](#huseyinfiliz-pickem) | [36](#huseyinfiliz-pickem-missing) |
 | `ianm-follow-users` | [1](#ianm-follow-users) | 0 |
 | `ianm-syndication` | [1](#ianm-syndication) | 0 |
 
@@ -600,6 +600,22 @@ These strings are translated only in `de@formal`, so there is nothing to inherit
 +Unentschieden möglich
 ```
 
+#### [`huseyinfiliz-pickem.lib.form.away_score`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-pickem/de@formal/?q=context%3A%3D%22huseyinfiliz-pickem.lib.form.away_score%22)
+
+> Away Score
+
+```diff
++Gastpunkte
+```
+
+#### [`huseyinfiliz-pickem.lib.form.home_score`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-pickem/de@formal/?q=context%3A%3D%22huseyinfiliz-pickem.lib.form.home_score%22)
+
+> Home Score
+
+```diff
++Heimpunkte
+```
+
 #### [`huseyinfiliz-pickem.lib.form.no_week`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-pickem/de@formal/?q=context%3A%3D%22huseyinfiliz-pickem.lib.form.no_week%22)
 
 > No Week
@@ -694,6 +710,14 @@ These strings are translated only in `de@formal`, so there is nothing to inherit
 
 ```diff
 +Erfolgreich gespeichert.
+```
+
+#### [`huseyinfiliz-pickem.lib.messages.scores_required`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-pickem/de@formal/?q=context%3A%3D%22huseyinfiliz-pickem.lib.messages.scores_required%22)
+
+> Enter both scores.
+
+```diff
++Beide Punkte eingeben.
 ```
 
 #### [`huseyinfiliz-pickem.lib.messages.slug_unique`](https://weblate.rob006.net/translate/flarum2/huseyinfiliz-pickem/de@formal/?q=context%3A%3D%22huseyinfiliz-pickem.lib.messages.slug_unique%22)
