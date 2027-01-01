@@ -1,16 +1,11 @@
 {
-    "core": {
-        "forum": {
-            "index_sort": {
-                "hot_button": "Suositut",
-                "votes_button": "Plusäänet"
-            }
-        }
-    },
     "fof-gamification": {
         "forum": {
+            "index_sort": {
+                "trending_button": "",
+                "votes_button": ""
+            },
             "votes": "Äänet",
-            "vote_title": "Näytä äänestäneet",
             "nav": {
                 "name": "Sijoitukset"
             },
@@ -18,6 +13,50 @@
                 "rank": "Sija",
                 "name": "Käyttäjä",
                 "amount": "Pisteet"
+            },
+            "leaderboard": {
+                "metric_label": "",
+                "period_label": "",
+                "empty": "",
+                "you": "",
+                "period_phrase": {
+                    "day": "",
+                    "week": "",
+                    "month": "",
+                    "year": "",
+                    "all": ""
+                },
+                "period_previous": {
+                    "day": "",
+                    "week": "",
+                    "month": "",
+                    "year": "",
+                    "all": ""
+                },
+                "highlight": {
+                    "climber": "",
+                    "climber_help": "",
+                    "consistent": "",
+                    "consistent_help": "",
+                    "newcomer": "",
+                    "newcomer_help": "",
+                    "days": ""
+                },
+                "find_me": "",
+                "find_me_failed": "",
+                "moved_new": "",
+                "moved_new_tooltip": "",
+                "moved_up": "",
+                "moved_down": "",
+                "to_next": "",
+                "ordinal": {
+                    "one": "",
+                    "two": "",
+                    "few": "",
+                    "other": "",
+                    "zero": "",
+                    "many": ""
+                }
             },
             "notification": {
                 "upvote": "{username} äänesti plussaa viestiisi",
@@ -30,8 +69,8 @@
                 "card": {
                     "points": "{count, plural, one { {count} piste} other {{count} pistettä}}"
                 },
-                "rank": "{rank}",
-                "votes_link": "Äänet"
+                "votes_link": "Äänet",
+                "rank": "{rank}"
             },
             "modal": {
                 "downvotes_label": "Miinus äänestäjät:",
@@ -47,7 +86,8 @@
             "post": {
                 "upvote_button": "Plus äänestä viestiä",
                 "downvote_button": "Miinus äänestä viestiä"
-            }
+            },
+            "vote_title": "Näytä äänestäneet"
         },
         "admin": {
             "permissions": {
@@ -58,42 +98,102 @@
                 "upvote_notifications": "Saa ilmoitus plus äänestä",
                 "downvote_notifications": "Saa ilmoitus miinus äänestä"
             },
+            "tabs": {
+                "voting": "",
+                "leaderboard": "",
+                "rewards": ""
+            },
+            "sections": {
+                "rules": {
+                    "label": "",
+                    "description": ""
+                },
+                "appearance": {
+                    "label": "",
+                    "description": ""
+                },
+                "likes": {
+                    "label": "",
+                    "description": ""
+                },
+                "opening_view": {
+                    "label": "",
+                    "description": ""
+                },
+                "exclusions": {
+                    "label": "",
+                    "description": ""
+                },
+                "images": {
+                    "label": "",
+                    "description": ""
+                },
+                "ranks": {
+                    "label": "",
+                    "description": ""
+                },
+                "groups": {
+                    "label": "",
+                    "description": ""
+                }
+            },
             "page": {
                 "rankings": {
+                    "default_metric": {
+                        "title": "",
+                        "help": ""
+                    },
+                    "default_period": {
+                        "title": "",
+                        "help": ""
+                    },
+                    "excluded_users": {
+                        "title": "",
+                        "help": "",
+                        "select": "",
+                        "remove": ""
+                    },
+                    "excluded_groups": {
+                        "title": "",
+                        "help": ""
+                    },
+                    "exclude_suspended": "",
+                    "exclude_suspended_help": "",
+                    "custom_image_1": "1 sijan kuva",
+                    "custom_image_2": "2 sijan kuva",
+                    "custom_image_3": "3 sijan kuva",
                     "blocked": {
                         "placeholder": "ylläpitäjä, käyttäjä1, käyttäjä2",
                         "title": "Huomiotta jätetyt käyttäjät",
                         "help": "Näytä käyttäjiä ei näytetä sijoitukset sivulla. Käyttäjätunnukset tulee erotella pilkulla jonka jälkeen tulee väli."
                     },
                     "title": "Sijoitukset sivu",
-                    "enable": "Ota käyttöön omat kuvat",
-                    "custom_image_1": "1 sijan kuva",
-                    "custom_image_2": "2 sijan kuva",
-                    "custom_image_3": "3 sijan kuva"
+                    "enable": "Ota käyttöön omat kuvat"
                 },
                 "alt_votes": {
                     "icon_name": "Alt nimi ikonille"
                 },
                 "votes": {
-                    "points_title": "Pisteiden placeholder",
-                    "points_placeholder": "Pisteet: ",
-                    "color_holder": "#ffffff",
+                    "enabled_tags": "",
+                    "enabled_tags_help": "",
                     "auto_upvote": "Automaattisesti annan plus ääni kirjoittaessa viestiä",
                     "rate_limit": "Ota käyttöön äänestys aikaraja (10 sekuntia)",
                     "discussion_page": "Näytä äänten yhteenlaskettu määrä alkuperäisessä viestissä keskustelussa",
                     "alternate_layout": "Käytä vaihtoehtoista äänestys ulkoasua keskustelulistassa",
                     "alternate_post_layout": "Käytä vaihtoehtoista äänestys ulkoasua viesteissä",
-                    "title": "Äänet",
-                    "vote_color": "Äänten väri",
                     "icon_name": "Plus/miinus äänen ikoni",
                     "icon_help": "Syötä mikä tahansa Font-Awesome ikoni mikä loppuu -up ja down. Esimerkiksi: arrow, thumbs, chevron",
                     "icon_preview_upvote": "Äänestä ylös",
                     "icon_preview_downvote": "Äänestä alas",
                     "upvotes_only": "Salli vain plus äänet",
                     "first_post_only": "Salli vain plus/miinus äänet keskustelun ensimmäisessä viestissä",
-                    "allow_self_votes": "Käyttäjät voivat äänestää omia viestejään"
+                    "allow_self_votes": "Käyttäjät voivat äänestää omia viestejään",
+                    "points_title": "Pisteiden placeholder",
+                    "points_placeholder": "Pisteet: ",
+                    "color_holder": "#ffffff",
+                    "title": "Äänet",
+                    "vote_color": "Äänten väri"
                 },
-                "save_settings": "Tallenna asetukset",
                 "convert": {
                     "button": "Muunna tykkäykset plus ääniksi",
                     "help": "Muunna aiemmat tykkäykset (flarum/likes) äänestykset ylös -tyypeiksi sekä laske kaikkien nykyisten keskustelujen suosiojärjestys.",
@@ -101,27 +201,31 @@
                     "converted": "Onnistuneesti muunnettiin kaikki {number} tykkäystä"
                 },
                 "ranks": {
-                    "title": "Sijat",
-                    "ranks": "Muunnetut sijat",
                     "number_title": "Kuinka monta sija merkkiä näytetään?",
+                    "add": "",
+                    "delete": "",
                     "help": {
-                        "color": "#ffffff",
                         "help": "Syötä vaadittujen plus määrien määrä, sijan nimi sekä sijan hex väri",
                         "points": "Pisteet",
-                        "name": "Nimi"
-                    }
+                        "name": "Nimi",
+                        "color": "#ffffff"
+                    },
+                    "title": "Sijat",
+                    "ranks": "Muunnetut sijat"
                 },
                 "groups": {
-                    "title": "Automaattisesti määritetyt ryhmät",
                     "help": "Valitut ryhmät asetetaan tai poistetaan automaattisesti tarvittaessa riippuen käyttäjän pisteistä. Jos teet näihin muutoksia pitää sinun ajaa komento <code> php flarum fof:gamification:assign-groups</code> päivittääksesi olemassa olevien käyttäjien määreet. Jos haluat poistaa säännön ja poistaa käyttäjät ryhmästä, aseta sekä minimi ja maksimi arvot tyhjäksi, tallenna asetukset ja aja edellä oleva komento. Lopuksi voit poistaa koko säännön asetuksista.\n",
+                    "choose": "",
                     "column": {
                         "group": "Ryhmä",
                         "minPoints": "Minimi pisteet (kattava)",
                         "maxPoints": "Maksimi pisteet (kattava)"
                     },
                     "add": "Lisää uusi sääntö",
-                    "delete": "Poista sääntö"
-                }
+                    "delete": "Poista sääntö",
+                    "title": "Automaattisesti määritetyt ryhmät"
+                },
+                "save_settings": "Tallenna asetukset"
             }
         },
         "email": {
@@ -130,6 +234,66 @@
             },
             "subject": {
                 "postVoted": "Viestiäsi äänesti {display_name}"
+            }
+        },
+        "lib": {
+            "leaderboard": {
+                "metric": {
+                    "votes": "",
+                    "upvotes": "",
+                    "posts": "",
+                    "discussions": ""
+                },
+                "period": {
+                    "day": "",
+                    "week": "",
+                    "month": "",
+                    "year": "",
+                    "all": ""
+                }
+            },
+            "gambits": {
+                "trending": {
+                    "key": ""
+                }
+            }
+        }
+    },
+    "core": {
+        "email": {
+            "notification": {
+                "types": {
+                    "vote": ""
+                }
+            }
+        },
+        "forum": {
+            "index_sort": {
+                "hot_button": "Suositut",
+                "votes_button": "Plusäänet"
+            }
+        }
+    },
+    "flarum-audit": {
+        "lib": {
+            "browser": {
+                "fof-gamification": {
+                    "rank_created": "",
+                    "rank_updated": "",
+                    "rank_deleted": "",
+                    "likes_converted": ""
+                }
+            }
+        }
+    },
+    "flarum-gdpr": {
+        "lib": {
+            "data": {
+                "gamificationvotes": {
+                    "export_description": "",
+                    "anonymize_description": "",
+                    "delete_description": ""
+                }
             }
         }
     },

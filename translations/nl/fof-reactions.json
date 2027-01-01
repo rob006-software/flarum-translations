@@ -2,7 +2,6 @@
     "fof-reactions": {
         "forum": {
             "disabled-reaction": "Je kunt deze emoji nu niet gebruiken, ververs de pagina",
-            "warning": "Je emoji is omgezet",
             "notification": "{username} heeft met {reaction} op je bericht gereageerd",
             "message_notification": "",
             "settings": {
@@ -25,7 +24,8 @@
             "react_button_label": "Emoji toevoegen",
             "unreact_button_label": "Emoji verwijderen",
             "reaction_button_label": "Reageer met {reaction}",
-            "reacted_with_label": "{count, plural, one {{reaction} (# keer)} other {{reaction} (# keer)}}"
+            "reacted_with_label": "{count, plural, one {{reaction} (# keer)} other {{reaction} (# keer)}}",
+            "warning": "Je emoji is omgezet"
         },
         "admin": {
             "permissions": {
@@ -75,6 +75,13 @@
                     "allow-anonymous-help": "Als dit aan staat, kunnen gasten en anonieme gebruikers emoji's op berichten geven. Anonieme emoji's zijn niet gekoppeld aan een profiel en worden samengevoegd in de emojilijst.",
                     "show-reaction-times": "",
                     "show-reaction-times-help": "",
+                    "limits": {
+                        "legend": "",
+                        "help": "",
+                        "member-label": "",
+                        "guest-label": "",
+                        "guest-help": ""
+                    },
                     "integrations": {
                         "legend": "Integraties",
                         "warning": "Dezelfde emoji <strong>kan niet</strong> tegelijk een like <strong>en</strong> een upvote zijn",

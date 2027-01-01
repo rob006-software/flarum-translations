@@ -2,7 +2,6 @@
     "fof-reactions": {
         "forum": {
             "disabled-reaction": "No pots utilitzar aquesta reacció ara mateix. Actualitza la pàgina",
-            "warning": "La teva reacció ha estat convertida",
             "notification": "{username} ha reaccionat amb {reaction} a la teva publicació",
             "message_notification": "",
             "settings": {
@@ -25,7 +24,8 @@
             "react_button_label": "Reaccionar",
             "unreact_button_label": "",
             "reaction_button_label": "",
-            "reacted_with_label": ""
+            "reacted_with_label": "",
+            "warning": "La teva reacció ha estat convertida"
         },
         "admin": {
             "permissions": {
@@ -75,6 +75,13 @@
                     "allow-anonymous-help": "Si està activat, els usuaris convidats i anònomis podran reaccionar a les publicacions. Cal tenir en compte que les reaccions anònimes no estan enllaçades a cap perfil d'usuari i que s'afegiran a la llista de reaccions.",
                     "show-reaction-times": "",
                     "show-reaction-times-help": "",
+                    "limits": {
+                        "legend": "",
+                        "help": "",
+                        "member-label": "",
+                        "guest-label": "",
+                        "guest-help": ""
+                    },
                     "integrations": {
                         "legend": "Integracions",
                         "warning": "La mateixa reacció <strong>no es pot</strong> convertir alhora en un \"M'agrada\" <strong>i</strong> en un vot favorable",

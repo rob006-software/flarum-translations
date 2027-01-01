@@ -1,16 +1,11 @@
 {
-    "core": {
-        "forum": {
-            "index_sort": {
-                "hot_button": "Тенденції",
-                "votes_button": "Голосування"
-            }
-        }
-    },
     "fof-gamification": {
         "forum": {
+            "index_sort": {
+                "trending_button": "",
+                "votes_button": ""
+            },
             "votes": "Голоси",
-            "vote_title": "Показати, хто проголосував",
             "nav": {
                 "name": "Рейтинги"
             },
@@ -18,6 +13,50 @@
                 "rank": "Місце",
                 "name": "Користувач",
                 "amount": "Бали"
+            },
+            "leaderboard": {
+                "metric_label": "",
+                "period_label": "",
+                "empty": "",
+                "you": "",
+                "period_phrase": {
+                    "day": "",
+                    "week": "",
+                    "month": "",
+                    "year": "",
+                    "all": ""
+                },
+                "period_previous": {
+                    "day": "",
+                    "week": "",
+                    "month": "",
+                    "year": "",
+                    "all": ""
+                },
+                "highlight": {
+                    "climber": "",
+                    "climber_help": "",
+                    "consistent": "",
+                    "consistent_help": "",
+                    "newcomer": "",
+                    "newcomer_help": "",
+                    "days": ""
+                },
+                "find_me": "",
+                "find_me_failed": "",
+                "moved_new": "",
+                "moved_new_tooltip": "",
+                "moved_up": "",
+                "moved_down": "",
+                "to_next": "",
+                "ordinal": {
+                    "one": "",
+                    "two": "",
+                    "few": "",
+                    "other": "",
+                    "zero": "",
+                    "many": ""
+                }
             },
             "notification": {
                 "upvote": "Користувач {username} проголосував за ваш допис",
@@ -30,8 +69,8 @@
                 "card": {
                     "points": "{count, plural, one {{count} бал} few {{count} бали} many {{count} балів} other {{count} бала}}"
                 },
-                "rank": "{rank}",
-                "votes_link": "Голоси"
+                "votes_link": "Голоси",
+                "rank": "{rank}"
             },
             "modal": {
                 "downvotes_label": "Проти:",
@@ -47,7 +86,8 @@
             "post": {
                 "upvote_button": "Голоси за допис",
                 "downvote_button": "Голоси проти за допис"
-            }
+            },
+            "vote_title": "Показати, хто проголосував"
         },
         "admin": {
             "permissions": {
@@ -58,42 +98,102 @@
                 "upvote_notifications": "Отримувати повідомлення про голосування",
                 "downvote_notifications": "Отримувати повідомлення про пониження голосу"
             },
+            "tabs": {
+                "voting": "",
+                "leaderboard": "",
+                "rewards": ""
+            },
+            "sections": {
+                "rules": {
+                    "label": "",
+                    "description": ""
+                },
+                "appearance": {
+                    "label": "",
+                    "description": ""
+                },
+                "likes": {
+                    "label": "",
+                    "description": ""
+                },
+                "opening_view": {
+                    "label": "",
+                    "description": ""
+                },
+                "exclusions": {
+                    "label": "",
+                    "description": ""
+                },
+                "images": {
+                    "label": "",
+                    "description": ""
+                },
+                "ranks": {
+                    "label": "",
+                    "description": ""
+                },
+                "groups": {
+                    "label": "",
+                    "description": ""
+                }
+            },
             "page": {
                 "rankings": {
+                    "default_metric": {
+                        "title": "",
+                        "help": ""
+                    },
+                    "default_period": {
+                        "title": "",
+                        "help": ""
+                    },
+                    "excluded_users": {
+                        "title": "",
+                        "help": "",
+                        "select": "",
+                        "remove": ""
+                    },
+                    "excluded_groups": {
+                        "title": "",
+                        "help": ""
+                    },
+                    "exclude_suspended": "",
+                    "exclude_suspended_help": "",
+                    "custom_image_1": "Зображення для 1-го місця",
+                    "custom_image_2": "Зображення для 2-го місця",
+                    "custom_image_3": "Зображення для 3-го місця",
                     "blocked": {
                         "placeholder": "admin, user1, user2",
                         "title": "Ігноровані користувачі",
                         "help": "Ці користувачі не будуть показані на сторінці рейтингу. Імена користувачів повинні бути розділені комою, а потім пробілом."
                     },
                     "title": "Сторінка рейтингу",
-                    "enable": "Увімкнути користувацькі зображення",
-                    "custom_image_1": "Зображення для 1-го місця",
-                    "custom_image_2": "Зображення для 2-го місця",
-                    "custom_image_3": "Зображення для 3-го місця"
+                    "enable": "Увімкнути користувацькі зображення"
                 },
                 "alt_votes": {
                     "icon_name": "Назва значка Alt"
                 },
                 "votes": {
-                    "points_title": "Плейсхолдер для балів",
-                    "points_placeholder": "Бали: ",
-                    "color_holder": "#ffffff",
+                    "enabled_tags": "",
+                    "enabled_tags_help": "",
                     "auto_upvote": "Автоматичне голосування за дописи при публікації",
                     "rate_limit": "Запровадити ліміт часу для голосування (10 секунд)",
                     "discussion_page": "Показати загальну кількість голосів оригінального повідомлення у списку обговорень",
                     "alternate_layout": "Використовувати альтернативну схему голосування у списку обговорень",
                     "alternate_post_layout": "Використовувати альтернативну схему голосування для дописів",
-                    "title": "Голоси",
-                    "vote_color": "Колір для голосів",
                     "icon_name": "Значки для голосів «За» та «Проти»",
                     "icon_help": "Введіть будь-який значок Font-Awesome, який має суфікси -up та -down. Приклади: arrow, thumbs, chevron",
                     "icon_preview_upvote": "Голос «за»",
                     "icon_preview_downvote": "Голос «проти»",
                     "upvotes_only": "Дозволити лише вподобайки",
                     "first_post_only": "Дозволяти голосування «За» та «Проти» тільки в першому повідомленні в обговоренні",
-                    "allow_self_votes": "Користувачі можуть голосувати за власні дописи"
+                    "allow_self_votes": "Користувачі можуть голосувати за власні дописи",
+                    "points_title": "Плейсхолдер для балів",
+                    "points_placeholder": "Бали: ",
+                    "color_holder": "#ffffff",
+                    "title": "Голоси",
+                    "vote_color": "Колір для голосів"
                 },
-                "save_settings": "Зберегти налаштування",
                 "convert": {
                     "button": "Конвертувати вподобайки в голоси",
                     "help": "Перетворіть наявні вподобайки з flarum/likes на голоси «за» та обчисліть популярність усіх поточних обговорень.",
@@ -101,27 +201,31 @@
                     "converted": "Всі {number} вподобання успішно конвертовано"
                 },
                 "ranks": {
-                    "title": "Звання",
-                    "ranks": "Спеціальні звання",
                     "number_title": "Скільки звань потрібно показувати?",
+                    "add": "",
+                    "delete": "",
                     "help": {
-                        "color": "#ffffff",
                         "help": "Введіть необхідну кількість голосів, назву звання та колір у форматі hex звання",
                         "points": "Бали",
-                        "name": "Ім'я"
-                    }
+                        "name": "Ім'я",
+                        "color": "#ffffff"
+                    },
+                    "title": "Звання",
+                    "ranks": "Спеціальні звання"
                 },
                 "groups": {
-                    "title": "Автоматично призначені групи",
                     "help": "Обрані групи будуть автоматично додаватися або видалятися за потреби при зміні кількості балів користувача. Якщо ви внесли зміни в конфігурацію, слід виконати команду <code>php flarum fof:gamification:assign-groups</code> для оновлення наявних користувачів. Якщо ви бажаєте видалити правило і видалити всіх користувачів з групи, встановіть як мінімальне, так і максимальне значення в порожній рядок, збережіть налаштування і виконайте команду командного рядка. Нарешті, ви можете видалити правило повністю з налаштувань.\n",
+                    "choose": "",
                     "column": {
                         "group": "Група",
                         "minPoints": "Мінімальні бали (включно)",
                         "maxPoints": "Максимальна кількість балів (включно)"
                     },
                     "add": "Додати нове правило",
-                    "delete": "Видалити правило"
-                }
+                    "delete": "Видалити правило",
+                    "title": "Автоматично призначені групи"
+                },
+                "save_settings": "Зберегти налаштування"
             }
         },
         "email": {
@@ -130,6 +234,66 @@
             },
             "subject": {
                 "postVoted": "За ваш допис проголосував {display_name}"
+            }
+        },
+        "lib": {
+            "leaderboard": {
+                "metric": {
+                    "votes": "",
+                    "upvotes": "",
+                    "posts": "",
+                    "discussions": ""
+                },
+                "period": {
+                    "day": "",
+                    "week": "",
+                    "month": "",
+                    "year": "",
+                    "all": ""
+                }
+            },
+            "gambits": {
+                "trending": {
+                    "key": ""
+                }
+            }
+        }
+    },
+    "core": {
+        "email": {
+            "notification": {
+                "types": {
+                    "vote": ""
+                }
+            }
+        },
+        "forum": {
+            "index_sort": {
+                "hot_button": "Тенденції",
+                "votes_button": "Голосування"
+            }
+        }
+    },
+    "flarum-audit": {
+        "lib": {
+            "browser": {
+                "fof-gamification": {
+                    "rank_created": "",
+                    "rank_updated": "",
+                    "rank_deleted": "",
+                    "likes_converted": ""
+                }
+            }
+        }
+    },
+    "flarum-gdpr": {
+        "lib": {
+            "data": {
+                "gamificationvotes": {
+                    "export_description": "",
+                    "anonymize_description": "",
+                    "delete_description": ""
+                }
             }
         }
     },

@@ -1,16 +1,11 @@
 {
-    "core": {
-        "forum": {
-            "index_sort": {
-                "hot_button": "趋势",
-                "votes_button": "赞同最多"
-            }
-        }
-    },
     "fof-gamification": {
         "forum": {
+            "index_sort": {
+                "trending_button": "",
+                "votes_button": ""
+            },
             "votes": "投票",
-            "vote_title": "投票详情",
             "nav": {
                 "name": "排行榜"
             },
@@ -18,6 +13,50 @@
                 "rank": "名次",
                 "name": "用户",
                 "amount": "积分"
+            },
+            "leaderboard": {
+                "metric_label": "",
+                "period_label": "",
+                "empty": "",
+                "you": "",
+                "period_phrase": {
+                    "day": "",
+                    "week": "",
+                    "month": "",
+                    "year": "",
+                    "all": ""
+                },
+                "period_previous": {
+                    "day": "",
+                    "week": "",
+                    "month": "",
+                    "year": "",
+                    "all": ""
+                },
+                "highlight": {
+                    "climber": "",
+                    "climber_help": "",
+                    "consistent": "",
+                    "consistent_help": "",
+                    "newcomer": "",
+                    "newcomer_help": "",
+                    "days": ""
+                },
+                "find_me": "",
+                "find_me_failed": "",
+                "moved_new": "",
+                "moved_new_tooltip": "",
+                "moved_up": "",
+                "moved_down": "",
+                "to_next": "",
+                "ordinal": {
+                    "one": "",
+                    "two": "",
+                    "few": "",
+                    "other": "",
+                    "zero": "",
+                    "many": ""
+                }
             },
             "notification": {
                 "upvote": "{username} 给你的帖子投了赞同票",
@@ -30,8 +69,8 @@
                 "card": {
                     "points": "{count, plural, other {{count} 积分}}"
                 },
-                "rank": "{rank}",
-                "votes_link": "投票"
+                "votes_link": "投票",
+                "rank": "{rank}"
             },
             "modal": {
                 "downvotes_label": "TA 们反对：",
@@ -47,7 +86,8 @@
             "post": {
                 "upvote_button": "赞同",
                 "downvote_button": "反对"
-            }
+            },
+            "vote_title": "投票详情"
         },
         "admin": {
             "permissions": {
@@ -58,42 +98,102 @@
                 "upvote_notifications": "接收赞同票通知",
                 "downvote_notifications": "接收反对票通知"
             },
+            "tabs": {
+                "voting": "",
+                "leaderboard": "",
+                "rewards": ""
+            },
+            "sections": {
+                "rules": {
+                    "label": "",
+                    "description": ""
+                },
+                "appearance": {
+                    "label": "",
+                    "description": ""
+                },
+                "likes": {
+                    "label": "",
+                    "description": ""
+                },
+                "opening_view": {
+                    "label": "",
+                    "description": ""
+                },
+                "exclusions": {
+                    "label": "",
+                    "description": ""
+                },
+                "images": {
+                    "label": "",
+                    "description": ""
+                },
+                "ranks": {
+                    "label": "",
+                    "description": ""
+                },
+                "groups": {
+                    "label": "",
+                    "description": ""
+                }
+            },
             "page": {
                 "rankings": {
+                    "default_metric": {
+                        "title": "",
+                        "help": ""
+                    },
+                    "default_period": {
+                        "title": "",
+                        "help": ""
+                    },
+                    "excluded_users": {
+                        "title": "",
+                        "help": "",
+                        "select": "",
+                        "remove": ""
+                    },
+                    "excluded_groups": {
+                        "title": "",
+                        "help": ""
+                    },
+                    "exclude_suspended": "",
+                    "exclude_suspended_help": "",
+                    "custom_image_1": "第一名图片",
+                    "custom_image_2": "第二名图片",
+                    "custom_image_3": "第三名图片",
                     "blocked": {
                         "placeholder": "admin, user1, user2",
                         "title": "不参与排行的用户",
                         "help": "这些用户不会出现在排行榜中。多个用户名请使用英文逗号加空格分隔。"
                     },
                     "title": "排行榜",
-                    "enable": "启用自定义排名图片",
-                    "custom_image_1": "第一名图片",
-                    "custom_image_2": "第二名图片",
-                    "custom_image_3": "第三名图片"
+                    "enable": "启用自定义排名图片"
                 },
                 "alt_votes": {
                     "icon_name": "Reddit 布局图标"
                 },
                 "votes": {
-                    "points_title": "积分显示前缀",
-                    "points_placeholder": "积分： ",
-                    "color_holder": "#ffffff",
+                    "enabled_tags": "",
+                    "enabled_tags_help": "",
                     "auto_upvote": "发布帖子时自动添加赞同票",
                     "rate_limit": "限制投票频率（10 秒）",
                     "discussion_page": "在讨论列表显示首帖总票数",
                     "alternate_layout": "在讨论列表使用 Reddit 投票布局",
                     "alternate_post_layout": "在帖子中使用 Reddit 投票布局",
-                    "title": "投票",
-                    "vote_color": "已投票颜色",
                     "icon_name": "赞同票/反对票图标",
                     "icon_help": "填写任意带有 -up 和 -down 后缀的 FontAwesome 图标名称，例如 arrow、thumbs、chevron。",
                     "icon_preview_upvote": "赞同",
                     "icon_preview_downvote": "反对",
                     "upvotes_only": "仅允许投赞同票",
                     "first_post_only": "仅允许对讨论首帖投票",
-                    "allow_self_votes": "允许用户为自己的帖子投票"
+                    "allow_self_votes": "允许用户为自己的帖子投票",
+                    "points_title": "积分显示前缀",
+                    "points_placeholder": "积分： ",
+                    "color_holder": "#ffffff",
+                    "title": "投票",
+                    "vote_color": "已投票颜色"
                 },
-                "save_settings": "保存设置",
                 "convert": {
                     "button": "将点赞转换为赞同票",
                     "help": "将 flarum/likes 中已有的点赞转换为赞同票，并重新计算现有讨论热度。",
@@ -101,27 +201,31 @@
                     "converted": "已成功转换 {number} 个点赞"
                 },
                 "ranks": {
-                    "title": "头衔",
-                    "ranks": "自定义头衔",
                     "number_title": "显示多少个头衔徽章？",
+                    "add": "",
+                    "delete": "",
                     "help": {
-                        "color": "#ffffff",
                         "help": "设置达到各头衔所需的赞同票数量、头衔名称和十六进制颜色。",
                         "points": "积分",
-                        "name": "名称"
-                    }
+                        "name": "名称",
+                        "color": "#ffffff"
+                    },
+                    "title": "头衔",
+                    "ranks": "自定义头衔"
                 },
                 "groups": {
-                    "title": "自动分配用户组",
                     "help": "用户积分发生变化时，系统会根据下方规则自动加入或移出相应用户组。修改规则后，请运行 <code>php flarum fof:gamification:assign-groups</code> 命令更新现有用户。如需删除一条规则并将所有用户移出对应用户组，请先将最低和最高积分都留空，保存设置并运行上述命令，之后再删除该规则。\n",
+                    "choose": "",
                     "column": {
                         "group": "用户组",
                         "minPoints": "最低积分（含）",
                         "maxPoints": "最高积分（含）"
                     },
                     "add": "添加规则",
-                    "delete": "删除规则"
-                }
+                    "delete": "删除规则",
+                    "title": "自动分配用户组"
+                },
+                "save_settings": "保存设置"
             }
         },
         "email": {
@@ -130,6 +234,66 @@
             },
             "subject": {
                 "postVoted": "{display_name} 为你的帖子投了票"
+            }
+        },
+        "lib": {
+            "leaderboard": {
+                "metric": {
+                    "votes": "",
+                    "upvotes": "",
+                    "posts": "",
+                    "discussions": ""
+                },
+                "period": {
+                    "day": "",
+                    "week": "",
+                    "month": "",
+                    "year": "",
+                    "all": ""
+                }
+            },
+            "gambits": {
+                "trending": {
+                    "key": ""
+                }
+            }
+        }
+    },
+    "core": {
+        "email": {
+            "notification": {
+                "types": {
+                    "vote": ""
+                }
+            }
+        },
+        "forum": {
+            "index_sort": {
+                "hot_button": "趋势",
+                "votes_button": "赞同最多"
+            }
+        }
+    },
+    "flarum-audit": {
+        "lib": {
+            "browser": {
+                "fof-gamification": {
+                    "rank_created": "",
+                    "rank_updated": "",
+                    "rank_deleted": "",
+                    "likes_converted": ""
+                }
+            }
+        }
+    },
+    "flarum-gdpr": {
+        "lib": {
+            "data": {
+                "gamificationvotes": {
+                    "export_description": "",
+                    "anonymize_description": "",
+                    "delete_description": ""
+                }
             }
         }
     },

@@ -5,6 +5,7 @@
                 "started": "Đã tạo cuộc thảo luận `{1}`",
                 "renamed": {
                     "title": "Đã thay đổi tiêu đề cuộc thảo luận `{1}`",
+                    "title_without_old": "",
                     "description": "Tiêu đề mới: {1}"
                 },
                 "hidden": "Đã ẩn cuộc thảo luận `{1}`",
@@ -28,62 +29,138 @@
                 "registered": "Người dùng mới đăng ký",
                 "renamed": {
                     "title": "Đã thay đổi tên người dùng của `{1}`",
+                    "title_without_old": "",
                     "description": "Tên người dùng mới: {1}"
                 },
-                "deleted": "Đã xóa người dùng `{1}`"
+                "deleted": "Đã xóa người dùng `{1}`",
+                "deleted_without_name": ""
             }
         },
         "adapters": {
             "errors": {
                 "404": "Không tìm thấy Webhook"
+            },
+            "labels": {
+                "tags": "",
+                "view": ""
             }
         },
         "admin": {
-            "errors": {
-                "service_not_found": "Không thể tìm thấy dịch vụ \"{service}\".",
-                "url_invalid": "URL không hợp lệ cho dịch vụ đã chọn.",
-                "tag_invalid": "Webhook này bị giới hạn theo một thẻ không hợp lệ. Giới hạn sẽ không được áp dụng. Hãy đảm bảo đây là điều bạn muốn.",
-                "tag_disabled": "Webhook này có cấu hình giới hạn theo thẻ, nhưng tiện ích Thẻ đã bị tắt. Giới hạn sẽ không được áp dụng. Hãy đảm bảo đây là điều bạn muốn."
+            "tabs": {
+                "webhooks": "",
+                "settings": ""
             },
-            "nav": {
-                "desc": "Webhook gửi đi có thể tùy chỉnh cho diễn đàn của bạn."
+            "sections": {
+                "webhooks": {
+                    "label": "",
+                    "description": ""
+                },
+                "troubleshooting": {
+                    "label": "",
+                    "description": ""
+                }
+            },
+            "webhooks": {
+                "add_button": "",
+                "edit_button": "",
+                "edit_a11y_label": "",
+                "delete_button": "",
+                "delete_a11y_label": "",
+                "delete_confirm_title": "",
+                "delete_confirm_text": "",
+                "retry_button": "",
+                "empty_text": "",
+                "events_text": "",
+                "audience_guests_text": "",
+                "audience_admins_text": "",
+                "any_tag_text": "",
+                "tags_text": "",
+                "no_events_text": "",
+                "unexpected_url_text": "",
+                "unavailable_events_text": ""
+            },
+            "notices": {
+                "sync_queue_title": "",
+                "sync_queue_text": ""
+            },
+            "modal": {
+                "add_title": "",
+                "edit_title": "",
+                "add_button": "",
+                "save_button": "",
+                "connection_heading": "",
+                "service_label": "",
+                "url_label": "",
+                "secret_label": "",
+                "secret_help": "",
+                "secret_placeholder": "",
+                "generate_secret_button": "",
+                "remove_secret_button": "",
+                "keep_secret_button": "",
+                "new_secret_text": "",
+                "removing_secret_text": "",
+                "events_heading": "",
+                "events_description": "",
+                "select_all_button": "",
+                "clear_all_button": "",
+                "filters_heading": "",
+                "audience_label": "",
+                "audience_help": "",
+                "audience_guests_option": "",
+                "audience_admins_option": "",
+                "tags_label": "",
+                "tags_help": "",
+                "tags_disabled_help": "",
+                "choose_tags_button": "",
+                "remove_tags_button": "",
+                "keep_tags_button": "",
+                "deleted_tags_text": "",
+                "remove_deleted_tags_button": "",
+                "message_heading": "",
+                "name_label": "",
+                "name_help": "",
+                "name_data_help": "",
+                "extra_text_label": "",
+                "extra_text_help": "",
+                "max_post_content_length_label": "",
+                "max_post_content_length_help": "",
+                "max_post_content_length_placeholder": "",
+                "use_plain_text_label": "",
+                "use_plain_text_help": "",
+                "include_tags_label": "",
+                "include_tags_help": "",
+                "include_tags_data_label": "",
+                "include_tags_data_help": ""
+            },
+            "errors": {
+                "load_failed": "",
+                "delivery_failed": "",
+                "service_not_found": "Không thể tìm thấy dịch vụ \"{service}\".",
+                "config_invalid": "",
+                "tag_invalid": "Webhook này bị giới hạn theo một thẻ không hợp lệ. Giới hạn sẽ không được áp dụng. Hãy đảm bảo đây là điều bạn muốn.",
+                "tag_disabled": "Webhook này có cấu hình giới hạn theo thẻ, nhưng tiện ích Thẻ đã bị tắt. Giới hạn sẽ không được áp dụng. Hãy đảm bảo đây là điều bạn muốn.",
+                "url_invalid": "URL không hợp lệ cho dịch vụ đã chọn."
             },
             "settings": {
                 "debug_label": "Gỡ lỗi",
                 "debug_help": "Thêm nhật ký bổ sung vào tệp nhật ký Flarum để gỡ lỗi các vấn đề với webhook hoặc sự kiện không hoạt động chính xác.",
-                "item": {
-                    "tag_any_label": "Bất kỳ thẻ nào",
-                    "edit_tooltip": "Sửa cài đặt webhook",
-                    "delete_tooltip": "Xóa webhook",
-                    "delete_confirm_alert": "Bạn có chắc chắn muốn xóa webhook {service} này không?",
-                    "create_button": "Tạo",
-                    "edit_tags_button": "Sửa thẻ"
-                },
                 "help": {
+                    "url": "Điểm cuối của webhook sẽ được thực thi",
                     "disabled": "Webhook này bị vô hiệu hóa vì nó không có bất kỳ sự kiện nào được bật.",
                     "general": "Tại đây, bạn có thể thêm, chỉnh sửa và xóa webhook khỏi diễn đàn.",
-                    "tags": "Bạn có thể hạn chế webhook cho các thẻ cụ thể. Nếu bạn chọn bất kỳ thẻ nào, webhook sẽ chỉ được kích hoạt nếu sự kiện được kích hoạt trên một tài nguyên có bất kỳ thẻ nào được chọn.",
-                    "url": "Điểm cuối của webhook sẽ được thực thi"
+                    "tags": "Bạn có thể hạn chế webhook cho các thẻ cụ thể. Nếu bạn chọn bất kỳ thẻ nào, webhook sẽ chỉ được kích hoạt nếu sự kiện được kích hoạt trên một tài nguyên có bất kỳ thẻ nào được chọn."
                 },
-                "modal": {
-                    "title": "Cài đặt Webhook",
-                    "description": "Tại đây bạn có thể tùy chỉnh các sự kiện sẽ kích hoạt webhook.",
-                    "use_plain_text_label": "Giảm bớt định dạng trong nội dung bài viết",
-                    "max_post_content_length_label": "Độ dài tối đa nội dung bài viết",
-                    "max_post_content_length_help": "Nhập độ dài để giới hạn nội dung bài viết trong tất cả các sự kiện liên quan đến bài viết. Sửa thành 0 hoặc để trống để không giới hạn.",
-                    "extra_text_label": "Văn bản bổ sung",
-                    "extra_text_help": "Văn bản bổ sung để đưa vào webhook đã gửi.",
-                    "group_label": "Nhóm",
-                    "group_help": "Gửi tài nguyên mà nhóm này có thể nhìn thấy",
-                    "name_label": "Tên",
-                    "name_help": "Tên của webhook. Tên này sẽ được sử dụng cho những thứ như tên người dùng Discord, tên bot Slack, v.v.",
-                    "events_label": "Sự kiện",
-                    "include_matching_tags_label": "Bao gồm các thẻ khớp -- với webhook bị giới hạn theo thẻ cụ thể, hiển thị những thẻ mà sự kiện đã khớp"
+                "service_help": {
+                    "discord": "",
+                    "slack": "",
+                    "microsoft-teams": "",
+                    "json": ""
                 },
                 "services": {
                     "discord": "Discord",
                     "slack": "Slack",
-                    "microsoft-teams": "Microsoft Teams"
+                    "microsoft-teams": "Microsoft Teams",
+                    "json": ""
                 },
                 "actions": {
                     "flarum": {
@@ -119,8 +196,41 @@
                             "title": "Phê duyệt Flarum",
                             "postwasapproved": "Bài viết được phê duyệt"
                         }
+                    },
+                    "other": {
+                        "title": ""
+                    },
+                    "unavailable": {
+                        "title": "",
+                        "help": ""
                     }
+                },
+                "item": {
+                    "tag_any_label": "Bất kỳ thẻ nào",
+                    "edit_tooltip": "Sửa cài đặt webhook",
+                    "delete_tooltip": "Xóa webhook",
+                    "delete_confirm_alert": "Bạn có chắc chắn muốn xóa webhook {service} này không?",
+                    "create_button": "Tạo",
+                    "edit_tags_button": "Sửa thẻ"
+                },
+                "modal": {
+                    "title": "Cài đặt Webhook",
+                    "description": "Tại đây bạn có thể tùy chỉnh các sự kiện sẽ kích hoạt webhook.",
+                    "use_plain_text_label": "Giảm bớt định dạng trong nội dung bài viết",
+                    "max_post_content_length_label": "Độ dài tối đa nội dung bài viết",
+                    "max_post_content_length_help": "Nhập độ dài để giới hạn nội dung bài viết trong tất cả các sự kiện liên quan đến bài viết. Sửa thành 0 hoặc để trống để không giới hạn.",
+                    "extra_text_label": "Văn bản bổ sung",
+                    "extra_text_help": "Văn bản bổ sung để đưa vào webhook đã gửi.",
+                    "group_label": "Nhóm",
+                    "group_help": "Gửi tài nguyên mà nhóm này có thể nhìn thấy",
+                    "name_label": "Tên",
+                    "name_help": "Tên của webhook. Tên này sẽ được sử dụng cho những thứ như tên người dùng Discord, tên bot Slack, v.v.",
+                    "events_label": "Sự kiện",
+                    "include_matching_tags_label": "Bao gồm các thẻ khớp -- với webhook bị giới hạn theo thẻ cụ thể, hiển thị những thẻ mà sự kiện đã khớp"
                 }
+            },
+            "nav": {
+                "desc": "Webhook gửi đi có thể tùy chỉnh cho diễn đàn của bạn."
             }
         },
         "ref": {
@@ -128,6 +238,17 @@
             "hidden": "Đã ẩn",
             "renamed": "Đã đổi tên",
             "restored": "Đã khôi phục"
+        }
+    },
+    "flarum-audit": {
+        "lib": {
+            "browser": {
+                "fof_webhook": {
+                    "created": "",
+                    "updated": "",
+                    "deleted": ""
+                }
+            }
         }
     }
 }

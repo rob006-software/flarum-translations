@@ -2,7 +2,6 @@
     "fof-reactions": {
         "forum": {
             "disabled-reaction": "คุณไม่สามารถแสดงความรู้สึกในขณะนี้ได้ โปรดรีเฟรชหน้าเว็บแล้วทดลองใหม่อีกครั้ง",
-            "warning": "ข้อมูลการแสดงความรู้สึกของคุณได้รับการอัปเดตแล้ว",
             "notification": "{username} ได้แสดงความรู้สึก {reaction} ต่อโพสต์ของคุณ",
             "message_notification": "",
             "settings": {
@@ -25,7 +24,8 @@
             "react_button_label": "แสดงความรู้สึก",
             "unreact_button_label": "",
             "reaction_button_label": "",
-            "reacted_with_label": ""
+            "reacted_with_label": "",
+            "warning": "ข้อมูลการแสดงความรู้สึกของคุณได้รับการอัปเดตแล้ว"
         },
         "admin": {
             "permissions": {
@@ -75,6 +75,13 @@
                     "allow-anonymous-help": "หากเปิดใช้งาน ผู้เยี่ยมชมทั่วไปจะสามารถกดแสดงความรู้สึกต่อโพสต์ได้ โดยการกดนี้จะไม่ผูกกับประวัติโปรไฟล์ของสมาชิกและจะแสดงผลสะสมในรายการผู้ใช้ทั่วไปแบบไม่แสดงตัวแทน",
                     "show-reaction-times": "",
                     "show-reaction-times-help": "",
+                    "limits": {
+                        "legend": "",
+                        "help": "",
+                        "member-label": "",
+                        "guest-label": "",
+                        "guest-help": ""
+                    },
                     "integrations": {
                         "legend": "ระบบทำงานเชื่อมโยง",
                         "warning": "ปุ่มแสดงความรู้สึกปุ่มเดียวกัน <strong>ไม่สามารถ</strong> ตั้งค่าให้แปลงข้อมูลไปเป็นปุ่มกดถูกใจ (Like) <strong>และ</strong> คะแนนโหวตขึ้น (Upvote) พร้อมกันได้",

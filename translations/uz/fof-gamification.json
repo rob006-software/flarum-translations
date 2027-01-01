@@ -1,16 +1,11 @@
 {
-    "core": {
-        "forum": {
-            "index_sort": {
-                "hot_button": "Trendagilari",
-                "votes_button": "Ijobiy ovozlar"
-            }
-        }
-    },
     "fof-gamification": {
         "forum": {
+            "index_sort": {
+                "trending_button": "",
+                "votes_button": ""
+            },
             "votes": "Ovozlar",
-            "vote_title": "Kim ovoz berganini ko'rsatish",
             "nav": {
                 "name": "Reytinglar"
             },
@@ -18,6 +13,50 @@
                 "rank": "Joy",
                 "name": "Foydalanuvchi",
                 "amount": "Ochkolar"
+            },
+            "leaderboard": {
+                "metric_label": "",
+                "period_label": "",
+                "empty": "",
+                "you": "",
+                "period_phrase": {
+                    "day": "",
+                    "week": "",
+                    "month": "",
+                    "year": "",
+                    "all": ""
+                },
+                "period_previous": {
+                    "day": "",
+                    "week": "",
+                    "month": "",
+                    "year": "",
+                    "all": ""
+                },
+                "highlight": {
+                    "climber": "",
+                    "climber_help": "",
+                    "consistent": "",
+                    "consistent_help": "",
+                    "newcomer": "",
+                    "newcomer_help": "",
+                    "days": ""
+                },
+                "find_me": "",
+                "find_me_failed": "",
+                "moved_new": "",
+                "moved_new_tooltip": "",
+                "moved_up": "",
+                "moved_down": "",
+                "to_next": "",
+                "ordinal": {
+                    "one": "",
+                    "two": "",
+                    "few": "",
+                    "other": "",
+                    "zero": "",
+                    "many": ""
+                }
             },
             "notification": {
                 "upvote": "{username} sizning postingizga ijobiy ovoz berdi",
@@ -30,8 +69,8 @@
                 "card": {
                     "points": ""
                 },
-                "rank": "{rank}",
-                "votes_link": ""
+                "votes_link": "",
+                "rank": "{rank}"
             },
             "modal": {
                 "downvotes_label": "",
@@ -47,7 +86,8 @@
             "post": {
                 "upvote_button": "Postaga ijobiy ovoz berish",
                 "downvote_button": "Postga salbiy ovoz berish"
-            }
+            },
+            "vote_title": "Kim ovoz berganini ko'rsatish"
         },
         "admin": {
             "permissions": {
@@ -58,42 +98,102 @@
                 "upvote_notifications": "",
                 "downvote_notifications": ""
             },
+            "tabs": {
+                "voting": "",
+                "leaderboard": "",
+                "rewards": ""
+            },
+            "sections": {
+                "rules": {
+                    "label": "",
+                    "description": ""
+                },
+                "appearance": {
+                    "label": "",
+                    "description": ""
+                },
+                "likes": {
+                    "label": "",
+                    "description": ""
+                },
+                "opening_view": {
+                    "label": "",
+                    "description": ""
+                },
+                "exclusions": {
+                    "label": "",
+                    "description": ""
+                },
+                "images": {
+                    "label": "",
+                    "description": ""
+                },
+                "ranks": {
+                    "label": "",
+                    "description": ""
+                },
+                "groups": {
+                    "label": "",
+                    "description": ""
+                }
+            },
             "page": {
                 "rankings": {
+                    "default_metric": {
+                        "title": "",
+                        "help": ""
+                    },
+                    "default_period": {
+                        "title": "",
+                        "help": ""
+                    },
+                    "excluded_users": {
+                        "title": "",
+                        "help": "",
+                        "select": "",
+                        "remove": ""
+                    },
+                    "excluded_groups": {
+                        "title": "",
+                        "help": ""
+                    },
+                    "exclude_suspended": "",
+                    "exclude_suspended_help": "",
+                    "custom_image_1": "1-o'rindagi rasm",
+                    "custom_image_2": "2-o'rindagi rasm",
+                    "custom_image_3": "3-o'rindagi rasm",
                     "blocked": {
                         "placeholder": "CDK2020, Ralkage, AngelAvila",
                         "title": "E'tiborga olinmagan foydalanuvchilar",
                         "help": "Bu foydalanuvchilar reyting sahifasida ko'rsatilmaydi. Foydalanuvchi nomlari vergul va keyin bo'sh joy bilan ajratilishi kerak."
                     },
                     "title": "Reyting sahifasi",
-                    "enable": "Maxsus tasvirlarni yoqish",
-                    "custom_image_1": "1-o'rindagi rasm",
-                    "custom_image_2": "2-o'rindagi rasm",
-                    "custom_image_3": "3-o'rindagi rasm"
+                    "enable": "Maxsus tasvirlarni yoqish"
                 },
                 "alt_votes": {
                     "icon_name": "Alt tartib belgisi nomi"
                 },
                 "votes": {
-                    "points_title": "Ballarni ko'rsatish maydoni",
-                    "points_placeholder": "Ballar: ",
-                    "color_holder": "#ffffff",
+                    "enabled_tags": "",
+                    "enabled_tags_help": "",
                     "auto_upvote": "Xabarlar joylanganda avtomatik ravishda ijobiy ovoz berish",
                     "rate_limit": "Ovoz berish tezligini cheklash (10 soniya)",
                     "discussion_page": "Muhokamalar roʻyxatida asl postning umumiy ovozlarini koʻrsatish",
                     "alternate_layout": "Munozaralar roʻyxatida muqobil ovoz berish tartibidan foydalaning",
                     "alternate_post_layout": "Xabarlarda muqobil ovoz berish tartibidan foydalaning",
-                    "title": "Ovozlar",
-                    "vote_color": "Ovoz rangi",
                     "icon_name": "Ijobiy/salbiy ovoz belgisi",
                     "icon_help": "-yuqoriga va -pastga qo'shilgan istalgan Font-Awesome belgisini kiriting. Misollar: o'q, bosh barmog'i, chevron",
                     "icon_preview_upvote": "",
                     "icon_preview_downvote": "",
                     "upvotes_only": "Faqat ijobiy ovoz berishga ruxsat berish",
                     "first_post_only": "Muhokamadagi faqat birinchi postga ovoz berishga ruxsat berish",
-                    "allow_self_votes": ""
+                    "allow_self_votes": "",
+                    "points_title": "Ballarni ko'rsatish maydoni",
+                    "points_placeholder": "Ballar: ",
+                    "color_holder": "#ffffff",
+                    "title": "Ovozlar",
+                    "vote_color": "Ovoz rangi"
                 },
-                "save_settings": "Sozlamalarni saqlash",
                 "convert": {
                     "button": "\"Yoqdi\" larni ijobiy ovozga aylantirish",
                     "help": "",
@@ -101,19 +201,21 @@
                     "converted": "Barcha {number} yoqtirishlar muvaffaqiyatli aylantirildi"
                 },
                 "ranks": {
-                    "title": "Reytinglar",
-                    "ranks": "Moslashtirilgan darajalar",
                     "number_title": "Qancha daraja nishonlari ko'rsatilishi kerak?",
+                    "add": "",
+                    "delete": "",
                     "help": {
-                        "color": "#ffffff",
                         "help": "Kerakli ijobiy ovozlar sonini, daraja nomini va darajaning olti burchakli rangini kiriting",
                         "points": "Ballar",
-                        "name": "Ism"
-                    }
+                        "name": "Ism",
+                        "color": "#ffffff"
+                    },
+                    "title": "Reytinglar",
+                    "ranks": "Moslashtirilgan darajalar"
                 },
                 "groups": {
-                    "title": "",
                     "help": "",
+                    "choose": "",
                     "column": {
                         "group": "",
                         "minPoints": "",
@@ -121,7 +223,8 @@
                     },
                     "add": "",
                     "delete": ""
-                }
+                },
+                "save_settings": "Sozlamalarni saqlash"
             }
         },
         "email": {
@@ -131,12 +234,65 @@
             "subject": {
                 "postVoted": "Sizning postingizga {display_name} tomonidan ovoz berildi"
             }
+        },
+        "lib": {
+            "leaderboard": {
+                "metric": {
+                    "votes": "",
+                    "upvotes": "",
+                    "posts": "",
+                    "discussions": ""
+                },
+                "period": {
+                    "day": "",
+                    "week": "",
+                    "month": "",
+                    "year": "",
+                    "all": ""
+                }
+            },
+            "gambits": {
+                "trending": {
+                    "key": ""
+                }
+            }
         }
     },
-    "lib": {
-        "gambits": {
-            "hot": {
-                "key": ""
+    "core": {
+        "email": {
+            "notification": {
+                "types": {
+                    "vote": ""
+                }
+            }
+        },
+        "forum": {
+            "index_sort": {
+                "hot_button": "Trendagilari",
+                "votes_button": "Ijobiy ovozlar"
+            }
+        }
+    },
+    "flarum-audit": {
+        "lib": {
+            "browser": {
+                "fof-gamification": {
+                    "rank_created": "",
+                    "rank_updated": "",
+                    "rank_deleted": "",
+                    "likes_converted": ""
+                }
+            }
+        }
+    },
+    "flarum-gdpr": {
+        "lib": {
+            "data": {
+                "gamificationvotes": {
+                    "export_description": "",
+                    "anonymize_description": "",
+                    "delete_description": ""
+                }
             }
         }
     }

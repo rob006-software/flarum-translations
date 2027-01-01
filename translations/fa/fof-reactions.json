@@ -2,7 +2,6 @@
     "fof-reactions": {
         "forum": {
             "disabled-reaction": "در حال حاضر نمی‌توانید از این واکنش استفاده کنید، لطفاً صفحه را مجدداً بارگذاری کنید",
-            "warning": "واکنش شما تبدیل شد",
             "notification": "{username} به پست شما واکنش {reaction} نشان داد",
             "message_notification": "",
             "settings": {
@@ -25,7 +24,8 @@
             "react_button_label": "واکنش نشان دادن",
             "unreact_button_label": "",
             "reaction_button_label": "",
-            "reacted_with_label": ""
+            "reacted_with_label": "",
+            "warning": "واکنش شما تبدیل شد"
         },
         "admin": {
             "permissions": {
@@ -75,6 +75,13 @@
                     "allow-anonymous-help": "اگر فعال شود، میهمانان و کاربران ناشناس می‌توانند به ارسالی‌ها عکس‌العمل نشان دهند. توجه داشته باشید واکنش‌های ناشناس به یک کاربر پیوند داده نمی‌شوند و در لیست واکنش‌ها جمع می‌شوند.",
                     "show-reaction-times": "",
                     "show-reaction-times-help": "",
+                    "limits": {
+                        "legend": "",
+                        "help": "",
+                        "member-label": "",
+                        "guest-label": "",
+                        "guest-help": ""
+                    },
                     "integrations": {
                         "legend": "یکپارچه‌سازی",
                         "warning": "یک واکنش <strong>نمی‌تواند</strong>هم زمان هم به یک لایک <strong>و</strong> یک رأی مثبت",

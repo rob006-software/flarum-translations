@@ -2,7 +2,6 @@
     "fof-reactions": {
         "forum": {
             "disabled-reaction": "Ви не можете використовувати цю реакцію зараз, будь ласка, оновіть сторінку",
-            "warning": "Вашу реакцію було конвертовано",
             "notification": "Користувач {username} відреагували {reaction} на ваш допис",
             "message_notification": "",
             "settings": {
@@ -25,7 +24,8 @@
             "react_button_label": "Реагувати",
             "unreact_button_label": "Видалити реакцію",
             "reaction_button_label": "Залишити реакцію {reaction}",
-            "reacted_with_label": "{count, plural, one {{reaction} (реакцій: #)} other {{reaction} (реакцій: #)}}"
+            "reacted_with_label": "{count, plural, one {{reaction} (реакцій: #)} other {{reaction} (реакцій: #)}}",
+            "warning": "Вашу реакцію було конвертовано"
         },
         "admin": {
             "permissions": {
@@ -75,6 +75,13 @@
                     "allow-anonymous-help": "Якщо цю опцію увімкнено, гості та анонімні користувачі зможуть реагувати на дописи. Зверніть увагу, що анонімні реакції не будуть прив'язані до профілю користувача і будуть об'єднані у списку реакцій.",
                     "show-reaction-times": "",
                     "show-reaction-times-help": "",
+                    "limits": {
+                        "legend": "",
+                        "help": "",
+                        "member-label": "",
+                        "guest-label": "",
+                        "guest-help": ""
+                    },
                     "integrations": {
                         "legend": "Інтеграції",
                         "warning": "Одна і та ж реакція <strong>не може</strong> конвертуватися в вподобайку <strong>і</strong> в голос «За»",

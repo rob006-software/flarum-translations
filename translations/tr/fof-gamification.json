@@ -1,16 +1,11 @@
 {
-    "core": {
-        "forum": {
-            "index_sort": {
-                "hot_button": "Sıralama",
-                "votes_button": "Yukarı Oylar"
-            }
-        }
-    },
     "fof-gamification": {
         "forum": {
+            "index_sort": {
+                "trending_button": "",
+                "votes_button": ""
+            },
             "votes": "Oylar",
-            "vote_title": "Oy Verenleri Göster",
             "nav": {
                 "name": "Sıralamalar"
             },
@@ -18,6 +13,50 @@
                 "rank": "Sıra",
                 "name": "Kullanıcı",
                 "amount": "Puan"
+            },
+            "leaderboard": {
+                "metric_label": "",
+                "period_label": "",
+                "empty": "",
+                "you": "",
+                "period_phrase": {
+                    "day": "",
+                    "week": "",
+                    "month": "",
+                    "year": "",
+                    "all": ""
+                },
+                "period_previous": {
+                    "day": "",
+                    "week": "",
+                    "month": "",
+                    "year": "",
+                    "all": ""
+                },
+                "highlight": {
+                    "climber": "",
+                    "climber_help": "",
+                    "consistent": "",
+                    "consistent_help": "",
+                    "newcomer": "",
+                    "newcomer_help": "",
+                    "days": ""
+                },
+                "find_me": "",
+                "find_me_failed": "",
+                "moved_new": "",
+                "moved_new_tooltip": "",
+                "moved_up": "",
+                "moved_down": "",
+                "to_next": "",
+                "ordinal": {
+                    "one": "",
+                    "two": "",
+                    "few": "",
+                    "other": "",
+                    "zero": "",
+                    "many": ""
+                }
             },
             "notification": {
                 "upvote": "{username} paylaşımına yukarı oy verdi",
@@ -30,8 +69,8 @@
                 "card": {
                     "points": "{count, plural, one { {count} puan} other {{count} puan}}"
                 },
-                "rank": "{rank}",
-                "votes_link": "Oylar"
+                "votes_link": "Oylar",
+                "rank": "{rank}"
             },
             "modal": {
                 "downvotes_label": "Olumsuz oy verenler:",
@@ -47,7 +86,8 @@
             "post": {
                 "upvote_button": "Yukarı oyla",
                 "downvote_button": "Aşağı oyla"
-            }
+            },
+            "vote_title": "Oy Verenleri Göster"
         },
         "admin": {
             "permissions": {
@@ -58,42 +98,102 @@
                 "upvote_notifications": "Olumlu oy ile ilgili bildirimler alın",
                 "downvote_notifications": "Olumsuz oy hakkında bildirimler alın"
             },
+            "tabs": {
+                "voting": "",
+                "leaderboard": "",
+                "rewards": ""
+            },
+            "sections": {
+                "rules": {
+                    "label": "",
+                    "description": ""
+                },
+                "appearance": {
+                    "label": "",
+                    "description": ""
+                },
+                "likes": {
+                    "label": "",
+                    "description": ""
+                },
+                "opening_view": {
+                    "label": "",
+                    "description": ""
+                },
+                "exclusions": {
+                    "label": "",
+                    "description": ""
+                },
+                "images": {
+                    "label": "",
+                    "description": ""
+                },
+                "ranks": {
+                    "label": "",
+                    "description": ""
+                },
+                "groups": {
+                    "label": "",
+                    "description": ""
+                }
+            },
             "page": {
                 "rankings": {
+                    "default_metric": {
+                        "title": "",
+                        "help": ""
+                    },
+                    "default_period": {
+                        "title": "",
+                        "help": ""
+                    },
+                    "excluded_users": {
+                        "title": "",
+                        "help": "",
+                        "select": "",
+                        "remove": ""
+                    },
+                    "excluded_groups": {
+                        "title": "",
+                        "help": ""
+                    },
+                    "exclude_suspended": "",
+                    "exclude_suspended_help": "",
+                    "custom_image_1": "1. sıra resmi",
+                    "custom_image_2": "2. sıra resmi",
+                    "custom_image_3": "3. sıra resmi",
                     "blocked": {
                         "placeholder": "yonetici, kullanici1, kullanici2",
                         "title": "Yoksayılan kullanıcılar",
                         "help": "Bu kullanıcılar sıralama sayfasında görünmeyecek. Kullanıcı adları virgül ve sonrasında boşluk ile ayrılmalıdır."
                     },
                     "title": "Sıralama Sayfası",
-                    "enable": "Özel resimleri aktifleştir",
-                    "custom_image_1": "1. sıra resmi",
-                    "custom_image_2": "2. sıra resmi",
-                    "custom_image_3": "3. sıra resmi"
+                    "enable": "Özel resimleri aktifleştir"
                 },
                 "alt_votes": {
                     "icon_name": "Alternatif düzen simgesi adı"
                 },
                 "votes": {
-                    "points_title": "Puanlar",
-                    "points_placeholder": "Points: ",
-                    "color_holder": "#ffffff",
+                    "enabled_tags": "",
+                    "enabled_tags_help": "",
                     "auto_upvote": "Paylaşıldığında otomatik yukarı oyla",
                     "rate_limit": "Bir oy oranı limiti uygula (10 saniye)",
                     "discussion_page": "Orijinal gönderilerin toplam oylarını tartışma listesinde göster",
                     "alternate_layout": "Tartışma listesinde alternatif oylama düzenini kullan",
                     "alternate_post_layout": "Tartışma listesinde alternatif oylama düzenini kullan",
-                    "title": "Oylar",
-                    "vote_color": "Oylandığındaki renk",
                     "icon_name": "Yukarı oy/aşağı oy simgesi",
                     "icon_help": "İstediğiniz -up ve -down arka eki olan FontAwesome simgesini ekleyin. Örn: arrow, thumbs, chevron",
                     "icon_preview_upvote": "Yukarı Oy",
                     "icon_preview_downvote": "Aşağı Oy",
                     "upvotes_only": "Yalnızca yukarı oya izin ver",
                     "first_post_only": "Bir tartışmada yalnızca ilk gönderinin yukarı/aşağı oylanmasına izin verin",
-                    "allow_self_votes": "Kullanıcılar kendi gönderilerine oy verebilir"
+                    "allow_self_votes": "Kullanıcılar kendi gönderilerine oy verebilir",
+                    "points_title": "Puanlar",
+                    "points_placeholder": "Points: ",
+                    "color_holder": "#ffffff",
+                    "title": "Oylar",
+                    "vote_color": "Oylandığındaki renk"
                 },
-                "save_settings": "Ayarları Kaydet",
                 "convert": {
                     "button": "Beğenileri yukarı oya çevir",
                     "help": "Flarum/likes uzantısındaki önceki beğenilerinizi yukarı oylara dönüştürün ve mevcut tüm tartışmalar için popülerlik puanını hesaplayın.",
@@ -101,27 +201,31 @@
                     "converted": "{number} beğeni başarıyla dönüştürüldü"
                 },
                 "ranks": {
-                    "title": "Rütbeler",
-                    "ranks": "Özel rütbeler",
                     "number_title": "Kaç tane rütbe gözükmeli?",
+                    "add": "",
+                    "delete": "",
                     "help": {
-                        "color": "#ffffff",
                         "help": "Gerekli yukarı oyları, rütbe adını ve rütbe rengini girin",
                         "points": "Puan",
-                        "name": "İsim"
-                    }
+                        "name": "İsim",
+                        "color": "#ffffff"
+                    },
+                    "title": "Rütbeler",
+                    "ranks": "Özel rütbeler"
                 },
                 "groups": {
-                    "title": "Otomatik olarak atanan gruplar",
                     "help": "Bir kullanıcının puan sayısı değiştiğinde, seçilen gruplar gerektiğinde otomatik olarak eklenecek veya kaldırılacaktır. Yapılandırmada değişiklik yaptıysanız, mevcut kullanıcıları güncellemek için <code>php flarum fof:gamification:assign-groups</code> komutunu çalıştırmalısınız. Bir kuralı silmek ve gruptan tüm kullanıcıları kaldırmak istiyorsanız, hem minimum hem de maksimum değerleri boş bir dizeye ayarlayın, ayarları kaydedin ve komut satırı komutunu çalıştırın. Son olarak, kuralı tamamen ayarlardan silebilirsiniz.\n",
+                    "choose": "",
                     "column": {
                         "group": "Grup",
                         "minPoints": "Minimum puan (dahil)",
                         "maxPoints": "Maksimum puan (dahil)"
                     },
                     "add": "Yeni kural ekle",
-                    "delete": "Kuralı sil"
-                }
+                    "delete": "Kuralı sil",
+                    "title": "Otomatik olarak atanan gruplar"
+                },
+                "save_settings": "Ayarları Kaydet"
             }
         },
         "email": {
@@ -130,6 +234,66 @@
             },
             "subject": {
                 "postVoted": "Gönderiniz {display_name} tarafından oylandı"
+            }
+        },
+        "lib": {
+            "leaderboard": {
+                "metric": {
+                    "votes": "",
+                    "upvotes": "",
+                    "posts": "",
+                    "discussions": ""
+                },
+                "period": {
+                    "day": "",
+                    "week": "",
+                    "month": "",
+                    "year": "",
+                    "all": ""
+                }
+            },
+            "gambits": {
+                "trending": {
+                    "key": ""
+                }
+            }
+        }
+    },
+    "core": {
+        "email": {
+            "notification": {
+                "types": {
+                    "vote": ""
+                }
+            }
+        },
+        "forum": {
+            "index_sort": {
+                "hot_button": "Sıralama",
+                "votes_button": "Yukarı Oylar"
+            }
+        }
+    },
+    "flarum-audit": {
+        "lib": {
+            "browser": {
+                "fof-gamification": {
+                    "rank_created": "",
+                    "rank_updated": "",
+                    "rank_deleted": "",
+                    "likes_converted": ""
+                }
+            }
+        }
+    },
+    "flarum-gdpr": {
+        "lib": {
+            "data": {
+                "gamificationvotes": {
+                    "export_description": "",
+                    "anonymize_description": "",
+                    "delete_description": ""
+                }
             }
         }
     },

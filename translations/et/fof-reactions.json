@@ -2,7 +2,6 @@
     "fof-reactions": {
         "forum": {
             "disabled-reaction": "Sa ei saa hetkel seda reaktsiooni kasutada. Palun värskenda lehekülge",
-            "warning": "Sinu reaktsioon on teisendatud",
             "notification": "{username} reageeris ({reaction}) sinu postitusele",
             "message_notification": "{username} reageeris sinu sõnumile ikooniga {reaction}",
             "settings": {
@@ -25,7 +24,8 @@
             "react_button_label": "Reageeri",
             "unreact_button_label": "Eemalda reaktsioon",
             "reaction_button_label": "Reageeri {reaction}",
-            "reacted_with_label": "{count, plural, one {{reaction} (# reaktsioon)} other {{reaction} (# reaktsiooni)}}"
+            "reacted_with_label": "{count, plural, one {{reaction} (# reaktsioon)} other {{reaction} (# reaktsiooni)}}",
+            "warning": "Sinu reaktsioon on teisendatud"
         },
         "admin": {
             "permissions": {
@@ -75,6 +75,13 @@
                     "allow-anonymous-help": "Kui see on sisse lülitatud, siis saavad anonüümsed kasutajad postitustele reageerida. Pea meeles, et anonüümseid reaktsoone ei seostata kasutajaga ning koondatakse reaktsioonide nimekirjas.",
                     "show-reaction-times": "Näita kui inimesed reageerisid",
                     "show-reaction-times-help": "Näitab iga reageerija nime kõrval aega. Aega näevad kõik, kes näevad seda nimekirja. Varasemad reageeringud, mille puhul aega ei salvestatud jäävad ilma ajata.",
+                    "limits": {
+                        "legend": "",
+                        "help": "",
+                        "member-label": "",
+                        "guest-label": "",
+                        "guest-help": ""
+                    },
                     "integrations": {
                         "legend": "Integreerimised",
                         "warning": "Sama reaktsiooni <strong>ei saa</strong> teisendada meeldimiseks <strong>ja</strong> ülespoole hääletamiseks",

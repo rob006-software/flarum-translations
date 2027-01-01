@@ -1,16 +1,11 @@
 {
-    "core": {
-        "forum": {
-            "index_sort": {
-                "hot_button": "Trends",
-                "votes_button": "Upvotes"
-            }
-        }
-    },
     "fof-gamification": {
         "forum": {
+            "index_sort": {
+                "trending_button": "",
+                "votes_button": ""
+            },
             "votes": "Abstimmungen",
-            "vote_title": "Zeigen, wer gewählt hat",
             "nav": {
                 "name": "Ranglisten"
             },
@@ -18,6 +13,50 @@
                 "rank": "Platz",
                 "name": "Benutzer",
                 "amount": "Punkte"
+            },
+            "leaderboard": {
+                "metric_label": "",
+                "period_label": "",
+                "empty": "",
+                "you": "",
+                "period_phrase": {
+                    "day": "",
+                    "week": "",
+                    "month": "",
+                    "year": "",
+                    "all": ""
+                },
+                "period_previous": {
+                    "day": "",
+                    "week": "",
+                    "month": "",
+                    "year": "",
+                    "all": ""
+                },
+                "highlight": {
+                    "climber": "",
+                    "climber_help": "",
+                    "consistent": "",
+                    "consistent_help": "",
+                    "newcomer": "",
+                    "newcomer_help": "",
+                    "days": ""
+                },
+                "find_me": "",
+                "find_me_failed": "",
+                "moved_new": "",
+                "moved_new_tooltip": "",
+                "moved_up": "",
+                "moved_down": "",
+                "to_next": "",
+                "ordinal": {
+                    "one": "",
+                    "two": "",
+                    "few": "",
+                    "other": "",
+                    "zero": "",
+                    "many": ""
+                }
             },
             "notification": {
                 "upvote": "{username} hat deinen Beitrag upgevoted",
@@ -30,8 +69,8 @@
                 "card": {
                     "points": "{count, plural, one { {count} Punkt} other {{count} Punkte}}"
                 },
-                "rank": "{rank}",
-                "votes_link": "Abstimmungen"
+                "votes_link": "Abstimmungen",
+                "rank": "{rank}"
             },
             "modal": {
                 "downvotes_label": "Downvoter:",
@@ -47,7 +86,8 @@
             "post": {
                 "upvote_button": "Beitrag positiv bewerten",
                 "downvote_button": "Beitrag negativ bewerten"
-            }
+            },
+            "vote_title": "Zeigen, wer gewählt hat"
         },
         "admin": {
             "permissions": {
@@ -58,42 +98,102 @@
                 "upvote_notifications": "Benachrichtigungen über Upvote erhalten",
                 "downvote_notifications": "Benachrichtigungen über Downvote erhalten"
             },
+            "tabs": {
+                "voting": "",
+                "leaderboard": "",
+                "rewards": ""
+            },
+            "sections": {
+                "rules": {
+                    "label": "",
+                    "description": ""
+                },
+                "appearance": {
+                    "label": "",
+                    "description": ""
+                },
+                "likes": {
+                    "label": "",
+                    "description": ""
+                },
+                "opening_view": {
+                    "label": "",
+                    "description": ""
+                },
+                "exclusions": {
+                    "label": "",
+                    "description": ""
+                },
+                "images": {
+                    "label": "",
+                    "description": ""
+                },
+                "ranks": {
+                    "label": "",
+                    "description": ""
+                },
+                "groups": {
+                    "label": "",
+                    "description": ""
+                }
+            },
             "page": {
                 "rankings": {
+                    "default_metric": {
+                        "title": "",
+                        "help": ""
+                    },
+                    "default_period": {
+                        "title": "",
+                        "help": ""
+                    },
+                    "excluded_users": {
+                        "title": "",
+                        "help": "",
+                        "select": "",
+                        "remove": ""
+                    },
+                    "excluded_groups": {
+                        "title": "",
+                        "help": ""
+                    },
+                    "exclude_suspended": "",
+                    "exclude_suspended_help": "",
+                    "custom_image_1": "Bild für Platz 1",
+                    "custom_image_2": "Bild für Platz 2",
+                    "custom_image_3": "Bild für Platz 3",
                     "blocked": {
                         "placeholder": "admin, user1, user2",
                         "title": "Ignorierte Nutzer",
                         "help": "Diese Nutzer werden nicht auf der Rangliste angezeigt. Nutzernamen sollten durch ein Komma, gefolgt von einem Leerzeichen, voneinander getrennt werden."
                     },
                     "title": "Ranglisten-Seite",
-                    "enable": "Benutzerdefinierte Bilder aktivieren",
-                    "custom_image_1": "Bild für Platz 1",
-                    "custom_image_2": "Bild für Platz 2",
-                    "custom_image_3": "Bild für Platz 3"
+                    "enable": "Benutzerdefinierte Bilder aktivieren"
                 },
                 "alt_votes": {
                     "icon_name": "Name des Alt-Layout-Symbols"
                 },
                 "votes": {
-                    "points_title": "Punkte Platzhalter",
-                    "points_placeholder": "Punkte: ",
-                    "color_holder": "#ffffff",
+                    "enabled_tags": "",
+                    "enabled_tags_help": "",
                     "auto_upvote": "Beiträge automatisch upvoten, wenn sie veröffentlicht werden",
                     "rate_limit": "Erzwinge ein Abstimmungs-Limit (10 Sekunden)",
                     "discussion_page": "Gesamtzahl der Stimmen des ursprünglichen Beitrags in der Diskussionsliste anzeigen",
                     "alternate_layout": "Alternatives Abstimmungslayout in der Diskussionsliste verwenden",
                     "alternate_post_layout": "Alternatives Abstimmungslayout für Beiträge verwenden",
-                    "title": "Stimmen",
-                    "vote_color": "Abgestimmt Farbe",
                     "icon_name": "Upvote/Downvote Symbol",
                     "icon_help": "Gib ein beliebiges Font-Awesome-Symbol mit den Endungen -up und -down ein. Beispiele: arrow, thumbs, chevron",
                     "icon_preview_upvote": "Upvote",
                     "icon_preview_downvote": "Downvote",
                     "upvotes_only": "Nur Upvoting zulassen",
                     "first_post_only": "Stimmen nach oben/unten nur im ersten Beitrag einer Diskussion zulassen",
-                    "allow_self_votes": "Nutzer können über ihre eigenen Beiträge abstimmen"
+                    "allow_self_votes": "Nutzer können über ihre eigenen Beiträge abstimmen",
+                    "points_title": "Punkte Platzhalter",
+                    "points_placeholder": "Punkte: ",
+                    "color_holder": "#ffffff",
+                    "title": "Stimmen",
+                    "vote_color": "Abgestimmt Farbe"
                 },
-                "save_settings": "Einstellungen speichern",
                 "convert": {
                     "button": "Gefällt-mirs in Upvotes konvertieren",
                     "help": "Wandeln Sie Ihre bisherigen Likes aus flarum/likes in Upvotes um und berechnen Sie die Beliebtheit aller aktuellen Diskussionen.",
@@ -101,27 +201,31 @@
                     "converted": "Erfolgreich alle {number} Gefällt-mirs konvertiert"
                 },
                 "ranks": {
-                    "title": "Ränge",
-                    "ranks": "Benutzerdefinierte Ränge",
                     "number_title": "Wie viele Rangabzeichen sollen angezeigt werden?",
+                    "add": "",
+                    "delete": "",
                     "help": {
-                        "color": "#ffffff",
                         "help": "Gib die gewünschte Anzahl an Upvotes, den Namen des Ranges und die Hex-Farbe des Ranges ein",
                         "points": "Punkte",
-                        "name": "Name"
-                    }
+                        "name": "Name",
+                        "color": "#ffffff"
+                    },
+                    "title": "Ränge",
+                    "ranks": "Benutzerdefinierte Ränge"
                 },
                 "groups": {
-                    "title": "Automatisch zugewiesene Gruppen",
                     "help": "Die ausgewählten Gruppen werden bei Bedarf automatisch hinzugefügt oder entfernt, wenn sich die Anzahl der Punkte eines Nutzers ändert. Wenn du Änderungen an der Konfiguration erstellt hast, solltest du den Befehl <code>php flarum fof:gamification:assign-groups</code> ausführen, um existierende Nutzer zu aktualisieren. Wenn du eine Regel löschen und alle Nutzer/innen aus der Gruppe entfernen möchtest, legst du sowohl den Mindest- als auch den Höchstwert auf eine leere Zeichenfolge fest, speicherst die Einstellungen und führst den Befehl in der Befehlszeile aus. Schließlich kannst du die Regel in den Einstellungen komplett löschen.\n",
+                    "choose": "",
                     "column": {
                         "group": "Gruppe",
                         "minPoints": "Mindestpunkte (inklusive)",
                         "maxPoints": "Maximale Punkte (inklsuive)"
                     },
                     "add": "Neue Regel hinzufügen",
-                    "delete": "Regel löschen"
-                }
+                    "delete": "Regel löschen",
+                    "title": "Automatisch zugewiesene Gruppen"
+                },
+                "save_settings": "Einstellungen speichern"
             }
         },
         "email": {
@@ -130,6 +234,66 @@
             },
             "subject": {
                 "postVoted": "Dein Beitrag wurde von {display_name} bewertet"
+            }
+        },
+        "lib": {
+            "leaderboard": {
+                "metric": {
+                    "votes": "",
+                    "upvotes": "",
+                    "posts": "",
+                    "discussions": ""
+                },
+                "period": {
+                    "day": "",
+                    "week": "",
+                    "month": "",
+                    "year": "",
+                    "all": ""
+                }
+            },
+            "gambits": {
+                "trending": {
+                    "key": ""
+                }
+            }
+        }
+    },
+    "core": {
+        "email": {
+            "notification": {
+                "types": {
+                    "vote": ""
+                }
+            }
+        },
+        "forum": {
+            "index_sort": {
+                "hot_button": "Trends",
+                "votes_button": "Upvotes"
+            }
+        }
+    },
+    "flarum-audit": {
+        "lib": {
+            "browser": {
+                "fof-gamification": {
+                    "rank_created": "",
+                    "rank_updated": "",
+                    "rank_deleted": "",
+                    "likes_converted": ""
+                }
+            }
+        }
+    },
+    "flarum-gdpr": {
+        "lib": {
+            "data": {
+                "gamificationvotes": {
+                    "export_description": "",
+                    "anonymize_description": "",
+                    "delete_description": ""
+                }
             }
         }
     },

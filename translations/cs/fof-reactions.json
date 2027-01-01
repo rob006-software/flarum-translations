@@ -2,7 +2,6 @@
     "fof-reactions": {
         "forum": {
             "disabled-reaction": "Tuto reakci nyní nelze použít, obnovte prosím stránku",
-            "warning": "Vaše reakce byla převedena",
             "notification": "{username} reagoval {reaction} na váš příspěvek",
             "message_notification": "",
             "settings": {
@@ -25,7 +24,8 @@
             "react_button_label": "Reagovat",
             "unreact_button_label": "",
             "reaction_button_label": "",
-            "reacted_with_label": ""
+            "reacted_with_label": "",
+            "warning": "Vaše reakce byla převedena"
         },
         "admin": {
             "permissions": {
@@ -75,6 +75,13 @@
                     "allow-anonymous-help": "Pokud je tato možnost povolena, hosté a anonymní uživatelé budou moci reagovat na příspěvky. Všimněte si, že anonymní reakce nebudou spojeny s profilem uživatele a budou agregovány v seznamu reakcí.",
                     "show-reaction-times": "",
                     "show-reaction-times-help": "",
+                    "limits": {
+                        "legend": "",
+                        "help": "",
+                        "member-label": "",
+                        "guest-label": "",
+                        "guest-help": ""
+                    },
                     "integrations": {
                         "legend": "Integrace",
                         "warning": "Stejnou reakci <strong>nelze</strong> převést na lajk <strong>a</strong> souhlas",

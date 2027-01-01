@@ -5,6 +5,7 @@
                 "started": "Aloitti keskustelun `{1}`",
                 "renamed": {
                     "title": "Uudelleen nimesi keskustelun `{1}`",
+                    "title_without_old": "",
                     "description": "Uusi otsikko: {1}"
                 },
                 "hidden": "Piilotti keskustelun `{1}`",
@@ -28,62 +29,138 @@
                 "registered": "Uusi käyttäjä rekisteröityi",
                 "renamed": {
                     "title": "Vaihtoi käyttäjätunnuksen käyttäjällä `{1}`",
+                    "title_without_old": "",
                     "description": "Uusi käyttäjätunnus: {1}"
                 },
-                "deleted": "Poisti käyttäjän `{1}`"
+                "deleted": "Poisti käyttäjän `{1}`",
+                "deleted_without_name": ""
             }
         },
         "adapters": {
             "errors": {
                 "404": "Webhookkia ei löytynyt"
+            },
+            "labels": {
+                "tags": "",
+                "view": ""
             }
         },
         "admin": {
-            "errors": {
-                "service_not_found": "Palvelua \"{service}\" ei löytynyt.",
-                "url_invalid": "URL ei ole oikea valitulle palvelulle.",
-                "tag_invalid": "Tämä webhook on rajoitettu virheelliselle avainsanalla. Rajoitukset eivät koske tätä. Pidä huolta, että tämä on tarkoituksellista.",
-                "tag_disabled": "Tällä webhookilla oli avainsana rajoitus määritettynä. Avainsana lisäosa ei ole käytössä. Rajoitukset eivät toimi. Tarkista onko tämä oikein."
+            "tabs": {
+                "webhooks": "",
+                "settings": ""
             },
-            "nav": {
-                "desc": "Muokatta ulospäin menevä foorumisi webhook."
+            "sections": {
+                "webhooks": {
+                    "label": "",
+                    "description": ""
+                },
+                "troubleshooting": {
+                    "label": "",
+                    "description": ""
+                }
+            },
+            "webhooks": {
+                "add_button": "",
+                "edit_button": "",
+                "edit_a11y_label": "",
+                "delete_button": "",
+                "delete_a11y_label": "",
+                "delete_confirm_title": "",
+                "delete_confirm_text": "",
+                "retry_button": "",
+                "empty_text": "",
+                "events_text": "",
+                "audience_guests_text": "",
+                "audience_admins_text": "",
+                "any_tag_text": "",
+                "tags_text": "",
+                "no_events_text": "",
+                "unexpected_url_text": "",
+                "unavailable_events_text": ""
+            },
+            "notices": {
+                "sync_queue_title": "",
+                "sync_queue_text": ""
+            },
+            "modal": {
+                "add_title": "",
+                "edit_title": "",
+                "add_button": "",
+                "save_button": "",
+                "connection_heading": "",
+                "service_label": "",
+                "url_label": "",
+                "secret_label": "",
+                "secret_help": "",
+                "secret_placeholder": "",
+                "generate_secret_button": "",
+                "remove_secret_button": "",
+                "keep_secret_button": "",
+                "new_secret_text": "",
+                "removing_secret_text": "",
+                "events_heading": "",
+                "events_description": "",
+                "select_all_button": "",
+                "clear_all_button": "",
+                "filters_heading": "",
+                "audience_label": "",
+                "audience_help": "",
+                "audience_guests_option": "",
+                "audience_admins_option": "",
+                "tags_label": "",
+                "tags_help": "",
+                "tags_disabled_help": "",
+                "choose_tags_button": "",
+                "remove_tags_button": "",
+                "keep_tags_button": "",
+                "deleted_tags_text": "",
+                "remove_deleted_tags_button": "",
+                "message_heading": "",
+                "name_label": "",
+                "name_help": "",
+                "name_data_help": "",
+                "extra_text_label": "",
+                "extra_text_help": "",
+                "max_post_content_length_label": "",
+                "max_post_content_length_help": "",
+                "max_post_content_length_placeholder": "",
+                "use_plain_text_label": "",
+                "use_plain_text_help": "",
+                "include_tags_label": "",
+                "include_tags_help": "",
+                "include_tags_data_label": "",
+                "include_tags_data_help": ""
+            },
+            "errors": {
+                "load_failed": "",
+                "delivery_failed": "",
+                "service_not_found": "Palvelua \"{service}\" ei löytynyt.",
+                "config_invalid": "",
+                "tag_invalid": "Tämä webhook on rajoitettu virheelliselle avainsanalla. Rajoitukset eivät koske tätä. Pidä huolta, että tämä on tarkoituksellista.",
+                "tag_disabled": "Tällä webhookilla oli avainsana rajoitus määritettynä. Avainsana lisäosa ei ole käytössä. Rajoitukset eivät toimi. Tarkista onko tämä oikein.",
+                "url_invalid": "URL ei ole oikea valitulle palvelulle."
             },
             "settings": {
                 "debug_label": "Debuggaa",
                 "debug_help": "Lisää ylimääräinen loki Flarumin omaan lokitiedostoon debugataksesi ongelmia webhookkien ja/tai tapahtumien toiminnassa.",
-                "item": {
-                    "tag_any_label": "Mikä tahansa avainsana",
-                    "edit_tooltip": "Muokkaa webhookin asetuksia",
-                    "delete_tooltip": "Poista webhook",
-                    "delete_confirm_alert": "Haluatko varmasti poistaa tämän palvelun {service} webhookin?",
-                    "create_button": "Luo",
-                    "edit_tags_button": "Muokkaa avainsanoja"
-                },
                 "help": {
+                    "url": "Webhookin suoritettava päätepiste",
                     "disabled": "Tämä webhook on poistettu käytöstä, koska siinä ei ole tapahtumia käytössä.",
                     "general": "Täällä voit lisätä, muokata ja poistaa foorumisi webhookkeja.",
-                    "tags": "Voit rajoittaa webhookin tiettyyn avainsanaan. Jos valitset minkä tahansa avainsanan, webhook ajetaan vain kun tapahtuma kyseisessä avainsanassa laukeaa.",
-                    "url": "Webhookin suoritettava päätepiste"
+                    "tags": "Voit rajoittaa webhookin tiettyyn avainsanaan. Jos valitset minkä tahansa avainsanan, webhook ajetaan vain kun tapahtuma kyseisessä avainsanassa laukeaa."
                 },
-                "modal": {
-                    "title": "Webhookin asetukset",
-                    "description": "Täällä voit muokata mitä tapahtumia webhook suorittaa.",
-                    "use_plain_text_label": "Vähennä viestin sisällön muotoilun määrää",
-                    "max_post_content_length_label": "Viestin sisällön maksimi pituus",
-                    "max_post_content_length_help": "Aseta määrä mikä rajoittaa viestin sisällön määrää liittyvissä tapahtumissa. Muuta arvoon 0 poistaaksesi rajoituksen.",
-                    "extra_text_label": "Ylimääräinen teksti",
-                    "extra_text_help": "Webhookin mukana lähetettävä ylimääräinen teksti.",
-                    "group_label": "Ryhmä",
-                    "group_help": "Lähetä resurssit, jotka vain tämä ryhmä voi nähdä",
-                    "name_label": "Nimi",
-                    "name_help": "Webhookin nimi. Tätä käytetään esimerkiksi Discordin käyttäjänimenä, Slack botin nimenä tai muissa vastaavissa.",
-                    "events_label": "Tapahtumat",
-                    "include_matching_tags_label": "Sisällytä täsmäävät avainsanat -- webhookeille, jotka on rajoitettu avainsanoilla, näytä vain jotka täsmäävät"
+                "service_help": {
+                    "discord": "",
+                    "slack": "",
+                    "microsoft-teams": "",
+                    "json": ""
                 },
                 "services": {
                     "discord": "Discord",
                     "slack": "Slack",
-                    "microsoft-teams": "Microsoft Teams"
+                    "microsoft-teams": "Microsoft Teams",
+                    "json": ""
                 },
                 "actions": {
                     "flarum": {
@@ -119,8 +196,41 @@
                             "title": "Flarum hyväksyntä",
                             "postwasapproved": "Viesti hyväksytty"
                         }
+                    },
+                    "other": {
+                        "title": ""
+                    },
+                    "unavailable": {
+                        "title": "",
+                        "help": ""
                     }
+                },
+                "item": {
+                    "tag_any_label": "Mikä tahansa avainsana",
+                    "edit_tooltip": "Muokkaa webhookin asetuksia",
+                    "delete_tooltip": "Poista webhook",
+                    "delete_confirm_alert": "Haluatko varmasti poistaa tämän palvelun {service} webhookin?",
+                    "create_button": "Luo",
+                    "edit_tags_button": "Muokkaa avainsanoja"
+                },
+                "modal": {
+                    "title": "Webhookin asetukset",
+                    "description": "Täällä voit muokata mitä tapahtumia webhook suorittaa.",
+                    "use_plain_text_label": "Vähennä viestin sisällön muotoilun määrää",
+                    "max_post_content_length_label": "Viestin sisällön maksimi pituus",
+                    "max_post_content_length_help": "Aseta määrä mikä rajoittaa viestin sisällön määrää liittyvissä tapahtumissa. Muuta arvoon 0 poistaaksesi rajoituksen.",
+                    "extra_text_label": "Ylimääräinen teksti",
+                    "extra_text_help": "Webhookin mukana lähetettävä ylimääräinen teksti.",
+                    "group_label": "Ryhmä",
+                    "group_help": "Lähetä resurssit, jotka vain tämä ryhmä voi nähdä",
+                    "name_label": "Nimi",
+                    "name_help": "Webhookin nimi. Tätä käytetään esimerkiksi Discordin käyttäjänimenä, Slack botin nimenä tai muissa vastaavissa.",
+                    "events_label": "Tapahtumat",
+                    "include_matching_tags_label": "Sisällytä täsmäävät avainsanat -- webhookeille, jotka on rajoitettu avainsanoilla, näytä vain jotka täsmäävät"
                 }
+            },
+            "nav": {
+                "desc": "Muokatta ulospäin menevä foorumisi webhook."
             }
         },
         "ref": {
@@ -128,6 +238,17 @@
             "hidden": "Piilotettu",
             "renamed": "Nimetty uudelleen",
             "restored": "Palautettu"
+        }
+    },
+    "flarum-audit": {
+        "lib": {
+            "browser": {
+                "fof_webhook": {
+                    "created": "",
+                    "updated": "",
+                    "deleted": ""
+                }
+            }
         }
     }
 }

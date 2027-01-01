@@ -2,7 +2,6 @@
     "fof-reactions": {
         "forum": {
             "disabled-reaction": "Bu ifadeyi şu anda kullanamazsınız, lütfen sayfayı yenileyin",
-            "warning": "İfadeniz dönüştürüldü",
             "notification": "{username}, gönderinize {reaction} ifadesi bıraktı",
             "message_notification": "",
             "settings": {
@@ -25,7 +24,8 @@
             "react_button_label": "Tepki",
             "unreact_button_label": "İfadeyi kaldır",
             "reaction_button_label": "{reaction} ile tepki verin",
-            "reacted_with_label": "{count, plural, one {{reaction} (# tepki)} other {{reaction} (# tepki)}}"
+            "reacted_with_label": "{count, plural, one {{reaction} (# tepki)} other {{reaction} (# tepki)}}",
+            "warning": "İfadeniz dönüştürüldü"
         },
         "admin": {
             "permissions": {
@@ -75,6 +75,13 @@
                     "allow-anonymous-help": "Etkinleştirilirse konuklar ve anonim kullanıcılar gönderilere yanıt verebilir. Anonim tepkilerin bir kullanıcı profiline bağlı olmayacağını ve tepkiler listesinde toplanacağını unutmayın.",
                     "show-reaction-times": "",
                     "show-reaction-times-help": "",
+                    "limits": {
+                        "legend": "",
+                        "help": "",
+                        "member-label": "",
+                        "guest-label": "",
+                        "guest-help": ""
+                    },
                     "integrations": {
                         "legend": "Entegrasyonlar",
                         "warning": "Aynı ifade beğeniye <strong>ve</strong> yukarı oya <strong>dönüştürülemez</strong>",

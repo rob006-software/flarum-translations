@@ -5,6 +5,7 @@
                 "started": "Розпочато обговорення `{1}`",
                 "renamed": {
                     "title": "Перейменовано обговорення `{1}`",
+                    "title_without_old": "",
                     "description": "Новий заголовок: {1}"
                 },
                 "hidden": "Приховане обговорення `{1}`",
@@ -28,62 +29,138 @@
                 "registered": "Зареєстровано нового користувача",
                 "renamed": {
                     "title": "Змінено користувача на `{1}`",
+                    "title_without_old": "",
                     "description": "Нове ім'я користувача: {1}"
                 },
-                "deleted": "Видалено користувача `{1}`"
+                "deleted": "Видалено користувача `{1}`",
+                "deleted_without_name": ""
             }
         },
         "adapters": {
             "errors": {
                 "404": "Веб-хук не знайдено"
+            },
+            "labels": {
+                "tags": "",
+                "view": ""
             }
         },
         "admin": {
-            "errors": {
-                "service_not_found": "Сервіс \"{service}\" не може бути знайдено.",
-                "url_invalid": "URL-адреса не є дійсною для обраної послуги.",
-                "tag_invalid": "Цей вебхук обмежено недійсним тегом. Обмеження не буде застосовано. Переконайтеся, що це передбачено.",
-                "tag_disabled": "Для цього вебхука було налаштовано обмеження тегів. Розширення Tags вимкнено. Обмеження не застосовуватиметься. Переконайтеся, що це передбачено."
+            "tabs": {
+                "webhooks": "",
+                "settings": ""
             },
-            "nav": {
-                "desc": "Настроювані вихідні веб-хуки для вашого форуму."
+            "sections": {
+                "webhooks": {
+                    "label": "",
+                    "description": ""
+                },
+                "troubleshooting": {
+                    "label": "",
+                    "description": ""
+                }
+            },
+            "webhooks": {
+                "add_button": "",
+                "edit_button": "",
+                "edit_a11y_label": "",
+                "delete_button": "",
+                "delete_a11y_label": "",
+                "delete_confirm_title": "",
+                "delete_confirm_text": "",
+                "retry_button": "",
+                "empty_text": "",
+                "events_text": "",
+                "audience_guests_text": "",
+                "audience_admins_text": "",
+                "any_tag_text": "",
+                "tags_text": "",
+                "no_events_text": "",
+                "unexpected_url_text": "",
+                "unavailable_events_text": ""
+            },
+            "notices": {
+                "sync_queue_title": "",
+                "sync_queue_text": ""
+            },
+            "modal": {
+                "add_title": "",
+                "edit_title": "",
+                "add_button": "",
+                "save_button": "",
+                "connection_heading": "",
+                "service_label": "",
+                "url_label": "",
+                "secret_label": "",
+                "secret_help": "",
+                "secret_placeholder": "",
+                "generate_secret_button": "",
+                "remove_secret_button": "",
+                "keep_secret_button": "",
+                "new_secret_text": "",
+                "removing_secret_text": "",
+                "events_heading": "",
+                "events_description": "",
+                "select_all_button": "",
+                "clear_all_button": "",
+                "filters_heading": "",
+                "audience_label": "",
+                "audience_help": "",
+                "audience_guests_option": "",
+                "audience_admins_option": "",
+                "tags_label": "",
+                "tags_help": "",
+                "tags_disabled_help": "",
+                "choose_tags_button": "",
+                "remove_tags_button": "",
+                "keep_tags_button": "",
+                "deleted_tags_text": "",
+                "remove_deleted_tags_button": "",
+                "message_heading": "",
+                "name_label": "",
+                "name_help": "",
+                "name_data_help": "",
+                "extra_text_label": "",
+                "extra_text_help": "",
+                "max_post_content_length_label": "",
+                "max_post_content_length_help": "",
+                "max_post_content_length_placeholder": "",
+                "use_plain_text_label": "",
+                "use_plain_text_help": "",
+                "include_tags_label": "",
+                "include_tags_help": "",
+                "include_tags_data_label": "",
+                "include_tags_data_help": ""
+            },
+            "errors": {
+                "load_failed": "",
+                "delivery_failed": "",
+                "service_not_found": "Сервіс \"{service}\" не може бути знайдено.",
+                "config_invalid": "",
+                "tag_invalid": "Цей вебхук обмежено недійсним тегом. Обмеження не буде застосовано. Переконайтеся, що це передбачено.",
+                "tag_disabled": "Для цього вебхука було налаштовано обмеження тегів. Розширення Tags вимкнено. Обмеження не застосовуватиметься. Переконайтеся, що це передбачено.",
+                "url_invalid": "URL-адреса не є дійсною для обраної послуги."
             },
             "settings": {
                 "debug_label": "Налагодження",
                 "debug_help": "Додайте додаткові логи до лог-файлу Flarum, щоб налагодити проблеми з веб-хуками та/або подіями, які не працюють коректно.",
-                "item": {
-                    "tag_any_label": "Будь-який тег",
-                    "edit_tooltip": "Редагувати налаштування вебхука",
-                    "delete_tooltip": "Видалити вебхук",
-                    "delete_confirm_alert": "Ви впевнені, що хочете видалити цей вебхук {service}?",
-                    "create_button": "Створити",
-                    "edit_tags_button": "Редагувати теги"
-                },
                 "help": {
+                    "url": "Кінцева точка веб-хука, яку потрібно виконати",
                     "disabled": "Цей вебхук вимкнено, оскільки для нього не увімкнено жодної події.",
                     "general": "Тут ви можете додавати, редагувати і видаляти веб-хуки з вашого форуму.",
-                    "tags": "Ви можете обмежити веб-хуки певними тегами. Якщо ви виберете будь-які теги, то вебхук буде запущено лише тоді, коли подія спрацює на ресурсі, який має будь-який з вибраних тегів.",
-                    "url": "Кінцева точка веб-хука, яку потрібно виконати"
+                    "tags": "Ви можете обмежити веб-хуки певними тегами. Якщо ви виберете будь-які теги, то вебхук буде запущено лише тоді, коли подія спрацює на ресурсі, який має будь-який з вибраних тегів."
                 },
-                "modal": {
-                    "title": "Налаштування веб-хука",
-                    "description": "Тут ви можете змінити події, на які запускається вебхук.",
-                    "use_plain_text_label": "Зменшити кількість форматування у контенті допису",
-                    "max_post_content_length_label": "Максимальна довжина вмісту допису",
-                    "max_post_content_length_help": "Встановіть число, щоб обмежити вміст допису в усіх подіях, пов'язаних з дописом. Змініть на 0 або нічого, щоб зняти обмеження.",
-                    "extra_text_label": "Додатковий текст",
-                    "extra_text_help": "Додатковий текст для включення у надісланий вебхук.",
-                    "group_label": "Гркпа",
-                    "group_help": "Надсилайте ресурси, які може побачити ця група",
-                    "name_label": "Назва",
-                    "name_help": "Назва веб-хука. Використовується для таких речей, як ім'я користувача Discord, ім'я бота Slack тощо.",
-                    "events_label": "Події",
-                    "include_matching_tags_label": "Включити відповідні теги - для вебхуків, обмежених певними тегами, показувати, яким тегам відповідає подія"
+                "service_help": {
+                    "discord": "",
+                    "slack": "",
+                    "microsoft-teams": "",
+                    "json": ""
                 },
                 "services": {
                     "discord": "Discord",
                     "slack": "Slack",
-                    "microsoft-teams": "Microsoft Teams"
+                    "microsoft-teams": "Microsoft Teams",
+                    "json": ""
                 },
                 "actions": {
                     "flarum": {
@@ -119,8 +196,41 @@
                             "title": "Схвалення Flarum",
                             "postwasapproved": "Допис схвалено"
                         }
+                    },
+                    "other": {
+                        "title": ""
+                    },
+                    "unavailable": {
+                        "title": "",
+                        "help": ""
                     }
+                },
+                "item": {
+                    "tag_any_label": "Будь-який тег",
+                    "edit_tooltip": "Редагувати налаштування вебхука",
+                    "delete_tooltip": "Видалити вебхук",
+                    "delete_confirm_alert": "Ви впевнені, що хочете видалити цей вебхук {service}?",
+                    "create_button": "Створити",
+                    "edit_tags_button": "Редагувати теги"
+                },
+                "modal": {
+                    "title": "Налаштування веб-хука",
+                    "description": "Тут ви можете змінити події, на які запускається вебхук.",
+                    "use_plain_text_label": "Зменшити кількість форматування у контенті допису",
+                    "max_post_content_length_label": "Максимальна довжина вмісту допису",
+                    "max_post_content_length_help": "Встановіть число, щоб обмежити вміст допису в усіх подіях, пов'язаних з дописом. Змініть на 0 або нічого, щоб зняти обмеження.",
+                    "extra_text_label": "Додатковий текст",
+                    "extra_text_help": "Додатковий текст для включення у надісланий вебхук.",
+                    "group_label": "Гркпа",
+                    "group_help": "Надсилайте ресурси, які може побачити ця група",
+                    "name_label": "Назва",
+                    "name_help": "Назва веб-хука. Використовується для таких речей, як ім'я користувача Discord, ім'я бота Slack тощо.",
+                    "events_label": "Події",
+                    "include_matching_tags_label": "Включити відповідні теги - для вебхуків, обмежених певними тегами, показувати, яким тегам відповідає подія"
                 }
+            },
+            "nav": {
+                "desc": "Настроювані вихідні веб-хуки для вашого форуму."
             }
         },
         "ref": {
@@ -128,6 +238,17 @@
             "hidden": "Приховано",
             "renamed": "Перейменовано",
             "restored": "Відновлено"
+        }
+    },
+    "flarum-audit": {
+        "lib": {
+            "browser": {
+                "fof_webhook": {
+                    "created": "",
+                    "updated": "",
+                    "deleted": ""
+                }
+            }
         }
     }
 }

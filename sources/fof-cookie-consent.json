@@ -28,7 +28,7 @@
                 "equalWeightButtons": "Give both buttons equal weight",
                 "equalWeightButtons_help": "Recommended. Styling accept and decline identically avoids nudging visitors toward accepting.",
                 "footerLink": "Show a link in the footer",
-                "footerLink_help": "Lets visitors reopen their cookie preferences from any page. Leave this off if your theme or another extension already adds a link.",
+                "footerLink_help": "Lets visitors reopen their cookie preferences from any page. Leave this off if your theme or another extension already adds a link. To place one yourself, in a menu or custom HTML for example, link to #cookie-settings.",
                 "sweepUndeclared": "Erase cookies no extension has declared",
                 "sweepUndeclared_help": "When a visitor declines, also erase cookies that no extension declared.\nThis catches trackers, but will also erase cookies an extension genuinely\nneeds, which may break it. Use the allow list below to spare those.\n",
                 "allowedCookies": "Never erase these cookies",

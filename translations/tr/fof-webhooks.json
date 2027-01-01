@@ -5,6 +5,7 @@
                 "started": "Tartışma başlatıldı `{1}`",
                 "renamed": {
                     "title": "Tartışma yeniden adlandırıldı `{1}`",
+                    "title_without_old": "",
                     "description": "Yeni başlık: {1}"
                 },
                 "hidden": "Tartışma gizlendi `{1}`",
@@ -28,62 +29,138 @@
                 "registered": "Kayıtlı yeni kullanıcı",
                 "renamed": {
                     "title": "Kullanıcı adı değiştirildi `{1}`",
+                    "title_without_old": "",
                     "description": "Yeni kullanıcı: {1}"
                 },
-                "deleted": "Kullanıcı silindi `{1}`"
+                "deleted": "Kullanıcı silindi `{1}`",
+                "deleted_without_name": ""
             }
         },
         "adapters": {
             "errors": {
                 "404": "Webhook Bulunamadı"
+            },
+            "labels": {
+                "tags": "",
+                "view": ""
             }
         },
         "admin": {
-            "errors": {
-                "service_not_found": "\"{service}\" hizmeti bulunamadı.",
-                "url_invalid": "Bağlantı, seçilen servis için geçerli değil.",
-                "tag_invalid": "Bu web kancası geçersiz bir etiketle sınırlandırılmıştır. Kısıtlama uygulanmayacaktır. Bunun amaçlandığından emin olun.",
-                "tag_disabled": "Bu web kancasında yapılandırılmış bir etiket kısıtlaması vardı. Etiketler uzantısı devre dışı bırakıldı. Kısıtlama uygulanmayacaktır. Bunun amaçlandığından emin olun."
+            "tabs": {
+                "webhooks": "",
+                "settings": ""
             },
-            "nav": {
-                "desc": "Forumunuz için özelleştirilebilir web kancaları."
+            "sections": {
+                "webhooks": {
+                    "label": "",
+                    "description": ""
+                },
+                "troubleshooting": {
+                    "label": "",
+                    "description": ""
+                }
+            },
+            "webhooks": {
+                "add_button": "",
+                "edit_button": "",
+                "edit_a11y_label": "",
+                "delete_button": "",
+                "delete_a11y_label": "",
+                "delete_confirm_title": "",
+                "delete_confirm_text": "",
+                "retry_button": "",
+                "empty_text": "",
+                "events_text": "",
+                "audience_guests_text": "",
+                "audience_admins_text": "",
+                "any_tag_text": "",
+                "tags_text": "",
+                "no_events_text": "",
+                "unexpected_url_text": "",
+                "unavailable_events_text": ""
+            },
+            "notices": {
+                "sync_queue_title": "",
+                "sync_queue_text": ""
+            },
+            "modal": {
+                "add_title": "",
+                "edit_title": "",
+                "add_button": "",
+                "save_button": "",
+                "connection_heading": "",
+                "service_label": "",
+                "url_label": "",
+                "secret_label": "",
+                "secret_help": "",
+                "secret_placeholder": "",
+                "generate_secret_button": "",
+                "remove_secret_button": "",
+                "keep_secret_button": "",
+                "new_secret_text": "",
+                "removing_secret_text": "",
+                "events_heading": "",
+                "events_description": "",
+                "select_all_button": "",
+                "clear_all_button": "",
+                "filters_heading": "",
+                "audience_label": "",
+                "audience_help": "",
+                "audience_guests_option": "",
+                "audience_admins_option": "",
+                "tags_label": "",
+                "tags_help": "",
+                "tags_disabled_help": "",
+                "choose_tags_button": "",
+                "remove_tags_button": "",
+                "keep_tags_button": "",
+                "deleted_tags_text": "",
+                "remove_deleted_tags_button": "",
+                "message_heading": "",
+                "name_label": "",
+                "name_help": "",
+                "name_data_help": "",
+                "extra_text_label": "",
+                "extra_text_help": "",
+                "max_post_content_length_label": "",
+                "max_post_content_length_help": "",
+                "max_post_content_length_placeholder": "",
+                "use_plain_text_label": "",
+                "use_plain_text_help": "",
+                "include_tags_label": "",
+                "include_tags_help": "",
+                "include_tags_data_label": "",
+                "include_tags_data_help": ""
+            },
+            "errors": {
+                "load_failed": "",
+                "delivery_failed": "",
+                "service_not_found": "\"{service}\" hizmeti bulunamadı.",
+                "config_invalid": "",
+                "tag_invalid": "Bu web kancası geçersiz bir etiketle sınırlandırılmıştır. Kısıtlama uygulanmayacaktır. Bunun amaçlandığından emin olun.",
+                "tag_disabled": "Bu web kancasında yapılandırılmış bir etiket kısıtlaması vardı. Etiketler uzantısı devre dışı bırakıldı. Kısıtlama uygulanmayacaktır. Bunun amaçlandığından emin olun.",
+                "url_invalid": "Bağlantı, seçilen servis için geçerli değil."
             },
             "settings": {
                 "debug_label": "Hata Gider",
                 "debug_help": "Web kancaları ve/veya düzgün çalışmayan olaylarla ilgili sorunları ayıklamak için Flarum günlük dosyasına fazladan günlükler ekleyin.",
-                "item": {
-                    "tag_any_label": "Herhangi Bir Etiket",
-                    "edit_tooltip": "Webhook ayarlarını düzenle",
-                    "delete_tooltip": "Webhook'u sil",
-                    "delete_confirm_alert": "Bu {service} webhook'unu silmek istediğinizden emin misiniz?",
-                    "create_button": "Oluştur",
-                    "edit_tags_button": "Etiketleri düzenle"
-                },
                 "help": {
+                    "url": "Webhook'un yürütülecek uç noktası",
                     "disabled": "Bu web kancası, etkin bir etkinliğe sahip olmadığı için etkisizleştirildi.",
                     "general": "Burada forumunuza webhooklar ekleyebilir, düzenleyebilir ve kaldırabilirsiniz.",
-                    "tags": "Web kancalarını belirli etiketlerle sınırlayabilirsiniz. Herhangi bir etiket seçerseniz, webhook yalnızca etkinlik seçilen etiketlerden herhangi birine sahip bir kaynakta tetiklenirse tetiklenir.",
-                    "url": "Webhook'un yürütülecek uç noktası"
+                    "tags": "Web kancalarını belirli etiketlerle sınırlayabilirsiniz. Herhangi bir etiket seçerseniz, webhook yalnızca etkinlik seçilen etiketlerden herhangi birine sahip bir kaynakta tetiklenirse tetiklenir."
                 },
-                "modal": {
-                    "title": "Web Kancaları Ayarları",
-                    "description": "Burada, webhookun hangi olaylarda tetikleneceğini değiştirirsiniz.",
-                    "use_plain_text_label": "Yazı içeriğinde biçimlendirme miktarını azaltın",
-                    "max_post_content_length_label": "Maksimum Gönderi İçeriği Uzunluğu",
-                    "max_post_content_length_help": "Webhook ilgili tüm olaylarda gönderi içeriğini sınırlamak için bir sayı ayarlayın. Sınırı kaldırmak için 0 veya nothing olarak değiştirin.",
-                    "extra_text_label": "İlave Metin",
-                    "extra_text_help": "Gönderilen webhooka eklenecek ekstra metin.",
-                    "group_label": "Grup",
-                    "group_help": "Bu grup tarafından görülebilecek kaynakları gönderin",
-                    "name_label": "Adı",
-                    "name_help": "Webhook'un adı. Bu, Discord kullanıcı adı, Slack bot adı gibi şeyler için kullanılacaktır.",
-                    "events_label": "Etkinlikler",
-                    "include_matching_tags_label": "Eşleşen etiketleri dahil et -- belirli etiketlerle sınırlı webhook'lar için, olayın hangi etiketlerle eşleştiğini göster"
+                "service_help": {
+                    "discord": "",
+                    "slack": "",
+                    "microsoft-teams": "",
+                    "json": ""
                 },
                 "services": {
                     "discord": "Discord",
                     "slack": "Slack",
-                    "microsoft-teams": "Microsoft Teams"
+                    "microsoft-teams": "Microsoft Teams",
+                    "json": ""
                 },
                 "actions": {
                     "flarum": {
@@ -119,8 +196,41 @@
                             "title": "Flarum Onayı",
                             "postwasapproved": "Gönderi Onaylandı"
                         }
+                    },
+                    "other": {
+                        "title": ""
+                    },
+                    "unavailable": {
+                        "title": "",
+                        "help": ""
                     }
+                },
+                "item": {
+                    "tag_any_label": "Herhangi Bir Etiket",
+                    "edit_tooltip": "Webhook ayarlarını düzenle",
+                    "delete_tooltip": "Webhook'u sil",
+                    "delete_confirm_alert": "Bu {service} webhook'unu silmek istediğinizden emin misiniz?",
+                    "create_button": "Oluştur",
+                    "edit_tags_button": "Etiketleri düzenle"
+                },
+                "modal": {
+                    "title": "Web Kancaları Ayarları",
+                    "description": "Burada, webhookun hangi olaylarda tetikleneceğini değiştirirsiniz.",
+                    "use_plain_text_label": "Yazı içeriğinde biçimlendirme miktarını azaltın",
+                    "max_post_content_length_label": "Maksimum Gönderi İçeriği Uzunluğu",
+                    "max_post_content_length_help": "Webhook ilgili tüm olaylarda gönderi içeriğini sınırlamak için bir sayı ayarlayın. Sınırı kaldırmak için 0 veya nothing olarak değiştirin.",
+                    "extra_text_label": "İlave Metin",
+                    "extra_text_help": "Gönderilen webhooka eklenecek ekstra metin.",
+                    "group_label": "Grup",
+                    "group_help": "Bu grup tarafından görülebilecek kaynakları gönderin",
+                    "name_label": "Adı",
+                    "name_help": "Webhook'un adı. Bu, Discord kullanıcı adı, Slack bot adı gibi şeyler için kullanılacaktır.",
+                    "events_label": "Etkinlikler",
+                    "include_matching_tags_label": "Eşleşen etiketleri dahil et -- belirli etiketlerle sınırlı webhook'lar için, olayın hangi etiketlerle eşleştiğini göster"
                 }
+            },
+            "nav": {
+                "desc": "Forumunuz için özelleştirilebilir web kancaları."
             }
         },
         "ref": {
@@ -128,6 +238,17 @@
             "hidden": "Gizli",
             "renamed": "Yeniden Adlandırıldı",
             "restored": "Geri alındı"
+        }
+    },
+    "flarum-audit": {
+        "lib": {
+            "browser": {
+                "fof_webhook": {
+                    "created": "",
+                    "updated": "",
+                    "deleted": ""
+                }
+            }
         }
     }
 }

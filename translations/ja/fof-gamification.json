@@ -1,16 +1,11 @@
 {
-    "core": {
-        "forum": {
-            "index_sort": {
-                "hot_button": "トレンド",
-                "votes_button": ""
-            }
-        }
-    },
     "fof-gamification": {
         "forum": {
+            "index_sort": {
+                "trending_button": "",
+                "votes_button": ""
+            },
             "votes": "投票",
-            "vote_title": "誰が投票したかを表示",
             "nav": {
                 "name": "ランキング"
             },
@@ -18,6 +13,50 @@
                 "rank": "場所",
                 "name": "ユーザー",
                 "amount": "👍"
+            },
+            "leaderboard": {
+                "metric_label": "",
+                "period_label": "",
+                "empty": "",
+                "you": "",
+                "period_phrase": {
+                    "day": "",
+                    "week": "",
+                    "month": "",
+                    "year": "",
+                    "all": ""
+                },
+                "period_previous": {
+                    "day": "",
+                    "week": "",
+                    "month": "",
+                    "year": "",
+                    "all": ""
+                },
+                "highlight": {
+                    "climber": "",
+                    "climber_help": "",
+                    "consistent": "",
+                    "consistent_help": "",
+                    "newcomer": "",
+                    "newcomer_help": "",
+                    "days": ""
+                },
+                "find_me": "",
+                "find_me_failed": "",
+                "moved_new": "",
+                "moved_new_tooltip": "",
+                "moved_up": "",
+                "moved_down": "",
+                "to_next": "",
+                "ordinal": {
+                    "one": "",
+                    "two": "",
+                    "few": "",
+                    "other": "",
+                    "zero": "",
+                    "many": ""
+                }
             },
             "notification": {
                 "upvote": "{username} が投稿を支持しました",
@@ -30,8 +69,8 @@
                 "card": {
                     "points": ""
                 },
-                "rank": "{rank}",
-                "votes_link": ""
+                "votes_link": "",
+                "rank": "{rank}"
             },
             "modal": {
                 "downvotes_label": "",
@@ -47,7 +86,8 @@
             "post": {
                 "upvote_button": "",
                 "downvote_button": ""
-            }
+            },
+            "vote_title": "誰が投票したかを表示"
         },
         "admin": {
             "permissions": {
@@ -58,42 +98,102 @@
                 "upvote_notifications": "",
                 "downvote_notifications": ""
             },
+            "tabs": {
+                "voting": "",
+                "leaderboard": "",
+                "rewards": ""
+            },
+            "sections": {
+                "rules": {
+                    "label": "",
+                    "description": ""
+                },
+                "appearance": {
+                    "label": "",
+                    "description": ""
+                },
+                "likes": {
+                    "label": "",
+                    "description": ""
+                },
+                "opening_view": {
+                    "label": "",
+                    "description": ""
+                },
+                "exclusions": {
+                    "label": "",
+                    "description": ""
+                },
+                "images": {
+                    "label": "",
+                    "description": ""
+                },
+                "ranks": {
+                    "label": "",
+                    "description": ""
+                },
+                "groups": {
+                    "label": "",
+                    "description": ""
+                }
+            },
             "page": {
                 "rankings": {
+                    "default_metric": {
+                        "title": "",
+                        "help": ""
+                    },
+                    "default_period": {
+                        "title": "",
+                        "help": ""
+                    },
+                    "excluded_users": {
+                        "title": "",
+                        "help": "",
+                        "select": "",
+                        "remove": ""
+                    },
+                    "excluded_groups": {
+                        "title": "",
+                        "help": ""
+                    },
+                    "exclude_suspended": "",
+                    "exclude_suspended_help": "",
+                    "custom_image_1": "チャンピオンシップ写真",
+                    "custom_image_2": "次点の写真",
+                    "custom_image_3": "3位の写真",
                     "blocked": {
                         "placeholder": "CDK2020, Ralkage, AngelAvila",
                         "title": "無視されたユーザー",
                         "help": "これらのユーザーは、ランキングページには表示されません。 ユーザー名はコンマで区切り、その後にスペースを入れます。"
                     },
                     "title": "ランキングページ",
-                    "enable": "カスタム画像を有効にする",
-                    "custom_image_1": "チャンピオンシップ写真",
-                    "custom_image_2": "次点の写真",
-                    "custom_image_3": "3位の写真"
+                    "enable": "カスタム画像を有効にする"
                 },
                 "alt_votes": {
                     "icon_name": ""
                 },
                 "votes": {
-                    "points_title": "プレースホルダー",
-                    "points_placeholder": "👍: ",
-                    "color_holder": "#ffffff",
+                    "enabled_tags": "",
+                    "enabled_tags_help": "",
                     "auto_upvote": "投稿が投稿されると自動的にいいね！",
                     "rate_limit": "投票率の制限を適用します（10 秒）",
                     "discussion_page": "ディスカッションリストに元の投稿の総投票数を表示する",
                     "alternate_layout": "",
                     "alternate_post_layout": "",
-                    "title": "投票",
-                    "vote_color": "投票された色",
                     "icon_name": "好き/嫌いの小さなアイコン",
                     "icon_help": "Font Awesomeアイコンを入力してください。接尾辞は-upおよび-downです。 例：arrow, thumbs, chevron",
                     "icon_preview_upvote": "",
                     "icon_preview_downvote": "",
                     "upvotes_only": "",
                     "first_post_only": "",
-                    "allow_self_votes": ""
+                    "allow_self_votes": "",
+                    "points_title": "プレースホルダー",
+                    "points_placeholder": "👍: ",
+                    "color_holder": "#ffffff",
+                    "title": "投票",
+                    "vote_color": "投票された色"
                 },
-                "save_settings": "設定を保存する",
                 "convert": {
                     "button": "“Likes” をアップ投票に変換する",
                     "help": "",
@@ -101,19 +201,21 @@
                     "converted": "すべての {number} Likes を正常に変換しました"
                 },
                 "ranks": {
-                    "title": "ランク",
-                    "ranks": "カスタム評価",
                     "number_title": "バッジはいくつ表示されますか？",
+                    "add": "",
+                    "delete": "",
                     "help": {
-                        "color": "#ffffff",
                         "help": "好きな数、レベル名、レベルの色を入力してください",
                         "points": "👍",
-                        "name": "お名前"
-                    }
+                        "name": "お名前",
+                        "color": "#ffffff"
+                    },
+                    "title": "ランク",
+                    "ranks": "カスタム評価"
                 },
                 "groups": {
-                    "title": "",
                     "help": "",
+                    "choose": "",
                     "column": {
                         "group": "",
                         "minPoints": "",
@@ -121,7 +223,8 @@
                     },
                     "add": "",
                     "delete": ""
-                }
+                },
+                "save_settings": "設定を保存する"
             }
         },
         "email": {
@@ -131,12 +234,64 @@
             "subject": {
                 "postVoted": ""
             }
+        },
+        "lib": {
+            "leaderboard": {
+                "metric": {
+                    "votes": "",
+                    "upvotes": "",
+                    "posts": "",
+                    "discussions": ""
+                },
+                "period": {
+                    "day": "",
+                    "week": "",
+                    "month": "",
+                    "year": "",
+                    "all": ""
+                }
+            },
+            "gambits": {
+                "trending": {
+                    "key": ""
+                }
+            }
         }
     },
-    "lib": {
-        "gambits": {
-            "hot": {
-                "key": ""
+    "core": {
+        "email": {
+            "notification": {
+                "types": {
+                    "vote": ""
+                }
+            }
+        },
+        "forum": {
+            "index_sort": {
+                "hot_button": "トレンド"
+            }
+        }
+    },
+    "flarum-audit": {
+        "lib": {
+            "browser": {
+                "fof-gamification": {
+                    "rank_created": "",
+                    "rank_updated": "",
+                    "rank_deleted": "",
+                    "likes_converted": ""
+                }
+            }
+        }
+    },
+    "flarum-gdpr": {
+        "lib": {
+            "data": {
+                "gamificationvotes": {
+                    "export_description": "",
+                    "anonymize_description": "",
+                    "delete_description": ""
+                }
             }
         }
     }

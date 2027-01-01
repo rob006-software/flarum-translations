@@ -1,16 +1,11 @@
 {
-    "core": {
-        "forum": {
-            "index_sort": {
-                "hot_button": "Trending",
-                "votes_button": "Upvotes"
-            }
-        }
-    },
     "fof-gamification": {
         "forum": {
+            "index_sort": {
+                "trending_button": "Trending",
+                "votes_button": "Upvotes"
+            },
             "votes": "Votes",
-            "vote_title": "Show Who Voted",
             "nav": {
                 "name": "Rankings"
             },
@@ -18,6 +13,50 @@
                 "rank": "Place",
                 "name": "User",
                 "amount": "Points"
+            },
+            "leaderboard": {
+                "metric_label": "Rank by",
+                "period_label": "Over",
+                "empty": "Nobody has made the leaderboard yet.",
+                "you": "You",
+                "period_phrase": {
+                    "day": "today",
+                    "week": "this week",
+                    "month": "this month",
+                    "year": "this year",
+                    "all": "all time"
+                },
+                "period_previous": {
+                    "day": "yesterday",
+                    "week": "last week",
+                    "month": "last month",
+                    "year": "last year",
+                    "all": "all time"
+                },
+                "highlight": {
+                    "climber": "Biggest climber",
+                    "climber_help": "Climbed the most places since {previous}",
+                    "consistent": "Most consistent",
+                    "consistent_help": "Active on the most separate days {period}",
+                    "newcomer": "New face",
+                    "newcomer_help": "Highest placed of the people who were not here {previous}",
+                    "days": "{count, plural, one {# day} other {# days}}"
+                },
+                "find_me": "Find me ({position})",
+                "find_me_failed": "The board changed while looking for your place. Try again.",
+                "moved_new": "New",
+                "moved_new_tooltip": "New to the leaderboard",
+                "moved_up": "Up {count, plural, one {# place} other {# places}}",
+                "moved_down": "Down {count, plural, one {# place} other {# places}}",
+                "to_next": "{count, plural, one {# to go} other {# to go}} to climb a place",
+                "ordinal": {
+                    "one": "{count}st",
+                    "two": "{count}nd",
+                    "few": "{count}rd",
+                    "other": "{count}th",
+                    "zero": "{count}th",
+                    "many": "{count}th"
+                }
             },
             "notification": {
                 "upvote": "{username} upvoted your post",
@@ -30,7 +69,6 @@
                 "card": {
                     "points": "{count, plural, one { {count} point} other {{count} points}}"
                 },
-                "rank": "{rank}",
                 "votes_link": "Votes"
             },
             "modal": {
@@ -58,85 +96,180 @@
                 "upvote_notifications": "Receive notifications on upvote",
                 "downvote_notifications": "Receive notifications on downvote"
             },
+            "tabs": {
+                "voting": "Voting",
+                "leaderboard": "Leaderboard",
+                "rewards": "Ranks and groups"
+            },
+            "sections": {
+                "rules": {
+                    "label": "Voting rules",
+                    "description": "Where voting is available, and how it works. Who may vote is set in the permissions."
+                },
+                "appearance": {
+                    "label": "Appearance",
+                    "description": "How votes look on posts and in the discussion list."
+                },
+                "likes": {
+                    "label": "Likes",
+                    "description": "Turn the likes your forum already has into upvotes."
+                },
+                "opening_view": {
+                    "label": "Opening view",
+                    "description": "What the leaderboard shows first."
+                },
+                "exclusions": {
+                    "label": "Who is left off",
+                    "description": "Anyone excluded here keeps their points and ranks, but isn't shown on the leaderboard."
+                },
+                "images": {
+                    "label": "Podium images",
+                    "description": "Shown for the first three places instead of a trophy. Images are cropped to a square."
+                },
+                "ranks": {
+                    "label": "Ranks",
+                    "description": "Titles members earn with their points, shown next to their name."
+                },
+                "groups": {
+                    "label": "Automatic groups",
+                    "description": "Groups members join and leave as their points change."
+                }
+            },
             "page": {
                 "rankings": {
-                    "blocked": {
-                        "placeholder": "admin, user1, user2",
-                        "title": "Ignored Users",
-                        "help": "These users will not be shown on the ranking page. Usernames should be separated by a comma followed by a space."
+                    "default_metric": {
+                        "title": "Default ranking",
+                        "help": "The ranking the leaderboard opens on. Members can still switch to any of the others."
                     },
-                    "title": "Rankings Page",
-                    "enable": "Enable custom images",
+                    "default_period": {
+                        "title": "Default period",
+                        "help": "The window the leaderboard opens on. All time is a hall of fame; a shorter period gives everyone a race they can still win."
+                    },
+                    "excluded_users": {
+                        "title": "Excluded users",
+                        "help": "These users will not appear on the leaderboard.",
+                        "select": "Choose users",
+                        "remove": "Remove"
+                    },
+                    "excluded_groups": {
+                        "title": "Excluded groups",
+                        "help": "Members of these groups will not appear on the leaderboard."
+                    },
+                    "exclude_suspended": "Hide suspended users",
+                    "exclude_suspended_help": "While a user is suspended they are left off the leaderboard. They reappear when the suspension ends.",
                     "custom_image_1": "1st place image",
                     "custom_image_2": "2nd place image",
                     "custom_image_3": "3rd place image"
                 },
                 "alt_votes": {
-                    "icon_name": "Alt layout icon name"
+                    "icon_name": "Alternate discussion list icon"
                 },
                 "votes": {
-                    "points_title": "Points Placeholder",
-                    "points_placeholder": "Points: ",
-                    "color_holder": "#ffffff",
-                    "auto_upvote": "Auto upvote posts when posted",
-                    "rate_limit": "Enforce a vote rate limit (10 seconds)",
-                    "discussion_page": "Show total votes of original post on discussions list",
-                    "alternate_layout": "Use alternate voting layout on discussions list",
-                    "alternate_post_layout": "Use alternate voting layout on posts",
-                    "title": "Votes",
-                    "vote_color": "Voted color",
-                    "icon_name": "Upvote/downvote icon",
-                    "icon_help": "Input any Font-Awesome icon that is suffixed with -up and -down. Examples: arrow, thumbs, chevron",
+                    "enabled_tags": "Tags with voting enabled",
+                    "enabled_tags_help": "Voting only appears in discussions carrying one of these tags. Leave empty to disable voting everywhere. This applies to everyone, including administrators — permissions still control who may vote within these tags.",
+                    "auto_upvote": "Automatically upvote new posts on their author's behalf",
+                    "rate_limit": "Limit members to one vote every 10 seconds",
+                    "discussion_page": "Show the first post's votes in the discussion list",
+                    "alternate_layout": "Use the alternate layout in the discussion list, with vote buttons",
+                    "alternate_post_layout": "Use the alternate layout on posts, with the buttons beside the post",
+                    "icon_name": "Upvote and downvote icon",
+                    "icon_help": "The name of any Font Awesome icon that has -up and -down versions. Examples: arrow, thumbs, chevron",
                     "icon_preview_upvote": "Upvote",
                     "icon_preview_downvote": "Downvote",
-                    "upvotes_only": "Only allow upvoting",
-                    "first_post_only": "Only allow up/down votes in the first post in a discussion",
-                    "allow_self_votes": "Users may vote on their own posts"
+                    "upvotes_only": "Only allow upvotes",
+                    "first_post_only": "Only allow votes on the first post of a discussion",
+                    "allow_self_votes": "Let members vote on their own posts"
                 },
-                "save_settings": "Save settings",
                 "convert": {
                     "button": "Convert likes to upvotes",
-                    "help": "Convert your previous likes from flarum/likes into upvotes, as well as calculate the hotness for all current discussions.",
-                    "converting": "Your likes are now being converted. Refresh your site after a few minutes to see the process finished. (Conversion time might take a while depending on your total forum likes)",
-                    "converted": "Successfully converted all {number} likes"
+                    "help": "Turns every like from the Likes extension into an upvote, and updates points, ranks and trending to match. This can only be done once, and can't be undone.",
+                    "converting": "Your likes are being converted. This can take a while on a large forum; reload the page later to see the result.",
+                    "converted": "{number, plural, one {# like was} other {# likes were}} converted to upvotes."
                 },
                 "ranks": {
-                    "title": "Ranks",
-                    "ranks": "Custom ranks",
-                    "number_title": "How many rank badges should be shown?",
+                    "number_title": "How many ranks to show next to a name",
+                    "add": "Add rank",
+                    "delete": "Delete {rank}",
                     "help": {
-                        "color": "#ffffff",
-                        "help": "Input the required number of upvotes, the name of the rank, and the hex color of the rank",
+                        "help": "Each rank needs a number of points, a name and a color. Changes are saved as you make them.",
                         "points": "Points",
-                        "name": "Name"
+                        "name": "Name",
+                        "color": "#ffffff"
                     }
                 },
                 "groups": {
-                    "title": "Automatically assigned groups",
-                    "help": "The selected groups will be automatically added or removed as needed when the number of points of a user changes. If you made changes to the configuration, you should run the <code>php flarum fof:gamification:assign-groups</code> command to update existing users. If you wish to delete a rule and remove all users from the group, set both minimum and maximum values to an empty string, save the settings and run the command line command. Finally you can delete the rule entirely from the settings.\n",
+                    "help": "Members are added to or removed from these groups when their points change. After changing the rules, run <code>php flarum fof:gamification:assign-groups</code> to apply them to everyone. Members belong to a group when they match any of its rules. To retire a group, clear both values of all its rules, save and run the command, which takes everyone out of it. Then delete the rules.\n",
+                    "choose": "Choose a group",
                     "column": {
                         "group": "Group",
-                        "minPoints": "Minimum points (inclusive)",
-                        "maxPoints": "Maximum points (inclusive)"
+                        "minPoints": "Minimum points",
+                        "maxPoints": "Maximum points"
                     },
-                    "add": "Add new rule",
+                    "add": "Add rule",
                     "delete": "Delete rule"
                 }
             }
         },
         "email": {
             "body": {
-                "postVoted": "Hey {recipient_display_name},\n\n{actor_display_name} just voted on your post in {discussion_title}.\n\nView it here: {discussion_url}\n"
+                "postVoted": "{actor_display_name} just voted on your post in {discussion_title}.\n\nView it here: {discussion_url}\n"
             },
             "subject": {
                 "postVoted": "Your post was voted on by {display_name}"
             }
+        },
+        "lib": {
+            "leaderboard": {
+                "metric": {
+                    "votes": "Score (upvotes minus downvotes)",
+                    "upvotes": "Upvotes received",
+                    "posts": "Posts written",
+                    "discussions": "Discussions started"
+                },
+                "period": {
+                    "day": "Today",
+                    "week": "This week",
+                    "month": "This month",
+                    "year": "This year",
+                    "all": "All time"
+                }
+            },
+            "gambits": {
+                "trending": {
+                    "key": "trending"
+                }
+            }
         }
     },
-    "lib": {
-        "gambits": {
-            "hot": {
-                "key": "hot"
+    "core": {
+        "email": {
+            "notification": {
+                "types": {
+                    "vote": "Votes on your posts"
+                }
+            }
+        }
+    },
+    "flarum-audit": {
+        "lib": {
+            "browser": {
+                "fof-gamification": {
+                    "rank_created": "Created rank {rank} at {points} points",
+                    "rank_updated": "Changed the {key} of rank {rank} from {old_value} to {new_value}",
+                    "rank_deleted": "Deleted rank {rank}",
+                    "likes_converted": "Started converting likes to upvotes"
+                }
+            }
+        }
+    },
+    "flarum-gdpr": {
+        "lib": {
+            "data": {
+                "gamificationvotes": {
+                    "export_description": "The up and down votes the user has cast, and when, the points they have been granted, and the ranks they have",
+                    "anonymize_description": "Votes are kept without the user's name, so the users they were cast on keep their points. Points granted to the user are kept with the anonymized account",
+                    "delete_description": "Deletes the votes the user has cast, the points they have been granted, and their ranks"
+                }
             }
         }
     }

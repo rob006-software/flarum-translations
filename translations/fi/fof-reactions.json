@@ -2,7 +2,6 @@
     "fof-reactions": {
         "forum": {
             "disabled-reaction": "Reaktioita ei voi käyttää juuri nyt, ole hyvä ja päivitä sivu",
-            "warning": "Reaktiosi muunnettiin",
             "notification": "{username} reagoi {reaction} viestiisi",
             "message_notification": "",
             "settings": {
@@ -25,7 +24,8 @@
             "react_button_label": "Reagoi",
             "unreact_button_label": "Poista reaktio",
             "reaction_button_label": "Reagoi reaktiolla {reaction}",
-            "reacted_with_label": "{count, plural, one {{reaction} (# reaktio)} other {{reaction} (# reaktiota)}}"
+            "reacted_with_label": "{count, plural, one {{reaction} (# reaktio)} other {{reaction} (# reaktiota)}}",
+            "warning": "Reaktiosi muunnettiin"
         },
         "admin": {
             "permissions": {
@@ -75,6 +75,13 @@
                     "allow-anonymous-help": "Jos käytössä vieraat ja tuntemattomat käyttäjät voivat reagoida viesteihin. Huomioi, että tuntemattomat reaktiot eivät linkity käyttäjän profiiliin ja ne listataan reaktio listaan.",
                     "show-reaction-times": "",
                     "show-reaction-times-help": "",
+                    "limits": {
+                        "legend": "",
+                        "help": "",
+                        "member-label": "",
+                        "guest-label": "",
+                        "guest-help": ""
+                    },
                     "integrations": {
                         "legend": "Integraatiot",
                         "warning": "Samaa reaktiota <strong>ei voida</strong> muuntaa tykkäykseksi <strong>ja</strong> upvoteksi",

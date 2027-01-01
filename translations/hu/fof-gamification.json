@@ -1,16 +1,11 @@
 {
-    "core": {
-        "forum": {
-            "index_sort": {
-                "hot_button": "Felkapott",
-                "votes_button": "Felszavazások"
-            }
-        }
-    },
     "fof-gamification": {
         "forum": {
+            "index_sort": {
+                "trending_button": "",
+                "votes_button": ""
+            },
             "votes": "Szavazatok",
-            "vote_title": "Szavazók megtekintése",
             "nav": {
                 "name": "Rangsor"
             },
@@ -18,6 +13,50 @@
                 "rank": "Helyezés",
                 "name": "Felhasználó",
                 "amount": "Pontok"
+            },
+            "leaderboard": {
+                "metric_label": "",
+                "period_label": "",
+                "empty": "",
+                "you": "",
+                "period_phrase": {
+                    "day": "",
+                    "week": "",
+                    "month": "",
+                    "year": "",
+                    "all": ""
+                },
+                "period_previous": {
+                    "day": "",
+                    "week": "",
+                    "month": "",
+                    "year": "",
+                    "all": ""
+                },
+                "highlight": {
+                    "climber": "",
+                    "climber_help": "",
+                    "consistent": "",
+                    "consistent_help": "",
+                    "newcomer": "",
+                    "newcomer_help": "",
+                    "days": ""
+                },
+                "find_me": "",
+                "find_me_failed": "",
+                "moved_new": "",
+                "moved_new_tooltip": "",
+                "moved_up": "",
+                "moved_down": "",
+                "to_next": "",
+                "ordinal": {
+                    "one": "",
+                    "two": "",
+                    "few": "",
+                    "other": "",
+                    "zero": "",
+                    "many": ""
+                }
             },
             "notification": {
                 "upvote": "{username} felszavazta a bejegyzését",
@@ -30,8 +69,8 @@
                 "card": {
                     "points": "{count, plural, one { {count} pont} other {{count} pont}}"
                 },
-                "rank": "{rank}",
-                "votes_link": "Szavazatok"
+                "votes_link": "Szavazatok",
+                "rank": "{rank}"
             },
             "modal": {
                 "downvotes_label": "Leszavazók:",
@@ -47,7 +86,8 @@
             "post": {
                 "upvote_button": "Bejegyzés felszavazása",
                 "downvote_button": "Bejegyzés leszavazása"
-            }
+            },
+            "vote_title": "Szavazók megtekintése"
         },
         "admin": {
             "permissions": {
@@ -58,42 +98,102 @@
                 "upvote_notifications": "Értesítés fogadása, ha felszavazzák",
                 "downvote_notifications": "Értesítés fogadása, ha leszavazzák"
             },
+            "tabs": {
+                "voting": "",
+                "leaderboard": "",
+                "rewards": ""
+            },
+            "sections": {
+                "rules": {
+                    "label": "",
+                    "description": ""
+                },
+                "appearance": {
+                    "label": "",
+                    "description": ""
+                },
+                "likes": {
+                    "label": "",
+                    "description": ""
+                },
+                "opening_view": {
+                    "label": "",
+                    "description": ""
+                },
+                "exclusions": {
+                    "label": "",
+                    "description": ""
+                },
+                "images": {
+                    "label": "",
+                    "description": ""
+                },
+                "ranks": {
+                    "label": "",
+                    "description": ""
+                },
+                "groups": {
+                    "label": "",
+                    "description": ""
+                }
+            },
             "page": {
                 "rankings": {
+                    "default_metric": {
+                        "title": "",
+                        "help": ""
+                    },
+                    "default_period": {
+                        "title": "",
+                        "help": ""
+                    },
+                    "excluded_users": {
+                        "title": "",
+                        "help": "",
+                        "select": "",
+                        "remove": ""
+                    },
+                    "excluded_groups": {
+                        "title": "",
+                        "help": ""
+                    },
+                    "exclude_suspended": "",
+                    "exclude_suspended_help": "",
+                    "custom_image_1": "1. helyezett képe",
+                    "custom_image_2": "2. helyezett képe",
+                    "custom_image_3": "3. helyezett képe",
                     "blocked": {
                         "placeholder": "admin, user1, user2",
                         "title": "Figyelmen kívül hagyott felhasználók",
                         "help": "Ezek a felhasználók nem jelennek meg a rangsor oldalon. A felhasználóneveket vesszővel és egy azt követő szóközzel kell elválasztani."
                     },
                     "title": "Rangsor oldal",
-                    "enable": "Egyéni képek engedélyezése",
-                    "custom_image_1": "1. helyezett képe",
-                    "custom_image_2": "2. helyezett képe",
-                    "custom_image_3": "3. helyezett képe"
+                    "enable": "Egyéni képek engedélyezése"
                 },
                 "alt_votes": {
                     "icon_name": "Alternatív elrendezés ikonneve"
                 },
                 "votes": {
-                    "points_title": "Pontok helykitöltője",
-                    "points_placeholder": "Pontok: ",
-                    "color_holder": "#ffffff",
+                    "enabled_tags": "",
+                    "enabled_tags_help": "",
                     "auto_upvote": "Bejegyzések automatikus felpontozása közzétételkor",
                     "rate_limit": "Szavazási sebesség korlátozásának betartatása (10 másodperc)",
                     "discussion_page": "Eredeti bejegyzés összes szavazatának megjelenítése a témalistában",
                     "alternate_layout": "Alternatív szavazási elrendezés a témalistában",
                     "alternate_post_layout": "Alternatív szavazási elrendezés a bejegyzéseknél",
-                    "title": "Szavazatok",
-                    "vote_color": "Leadott szavazat jelzőszíne",
                     "icon_name": "Fel- és leszavazási ikon",
                     "icon_help": "Adja meg bármelyik Font-Awesome ikont, amelyik -up és -down utótaggal rendelkezik. Példák: arrow, thumbs, chevron.",
                     "icon_preview_upvote": "Felszavazás",
                     "icon_preview_downvote": "Leszavazás",
                     "upvotes_only": "Csak felszavazás engedélyezése",
                     "first_post_only": "A fel- és leszavazás engedélyezése csak a téma első bejegyzésénél",
-                    "allow_self_votes": "A felhasználók szavazhatnak a saját bejegyzésükre"
+                    "allow_self_votes": "A felhasználók szavazhatnak a saját bejegyzésükre",
+                    "points_title": "Pontok helykitöltője",
+                    "points_placeholder": "Pontok: ",
+                    "color_holder": "#ffffff",
+                    "title": "Szavazatok",
+                    "vote_color": "Leadott szavazat jelzőszíne"
                 },
-                "save_settings": "Beállítások mentése",
                 "convert": {
                     "button": "Kedvelések átalakítása felszavazásokká",
                     "help": "A flarum/likes bővítményből származó kedvelések átalakítása felszavazásokká, valamint az összes jelenlegi téma felkapottságának kiszámítása.",
@@ -101,27 +201,31 @@
                     "converted": "Mind a(z) {number} kedvelés sikeresen átalakítva"
                 },
                 "ranks": {
-                    "title": "Rangok",
-                    "ranks": "Egyéni rangok",
                     "number_title": "Hány rangjelvény jelenjen meg?",
+                    "add": "",
+                    "delete": "",
                     "help": {
-                        "color": "#ffffff",
                         "help": "Adja meg a szükséges felszavazások számát, a rang nevét és a rang színének hexa kódját",
                         "points": "Pontok",
-                        "name": "Név"
-                    }
+                        "name": "Név",
+                        "color": "#ffffff"
+                    },
+                    "title": "Rangok",
+                    "ranks": "Egyéni rangok"
                 },
                 "groups": {
-                    "title": "Automatikusan kiosztott csoportok",
                     "help": "A kiválasztott csoportok szükség szerint automatikusan hozzáadódnak vagy eltávolításra kerülnek, ha egy felhasználó pontszáma megváltozik. Ha megváltoztatta a beállításokat, akkor a meglévő felhasználók frissítéséhez futtassa az <code>php flarum fof:gamification:assign-groups</code> parancsot. Ha törölne egy szabályt és eltávolítaná az összes felhasználót a csoportból, állítsa a minimális és maximális értéket is üres karakterláncra, mentse a beállításokat, és futtassa a parancsot. Végül teljesen törölheti a szabályt a beállításokból.\n",
+                    "choose": "",
                     "column": {
                         "group": "Csoport",
                         "minPoints": "Legkevesebb pontszám (ezt is beleértve)",
                         "maxPoints": "Legnagyobb pontszám (ezt is beleértve)"
                     },
                     "add": "Új szabály hozzáadása",
-                    "delete": "Szabály törlése"
-                }
+                    "delete": "Szabály törlése",
+                    "title": "Automatikusan kiosztott csoportok"
+                },
+                "save_settings": "Beállítások mentése"
             }
         },
         "email": {
@@ -130,6 +234,66 @@
             },
             "subject": {
                 "postVoted": "Szavaztak a bejegyzésére itt: {display_name}"
+            }
+        },
+        "lib": {
+            "leaderboard": {
+                "metric": {
+                    "votes": "",
+                    "upvotes": "",
+                    "posts": "",
+                    "discussions": ""
+                },
+                "period": {
+                    "day": "",
+                    "week": "",
+                    "month": "",
+                    "year": "",
+                    "all": ""
+                }
+            },
+            "gambits": {
+                "trending": {
+                    "key": ""
+                }
+            }
+        }
+    },
+    "core": {
+        "email": {
+            "notification": {
+                "types": {
+                    "vote": ""
+                }
+            }
+        },
+        "forum": {
+            "index_sort": {
+                "hot_button": "Felkapott",
+                "votes_button": "Felszavazások"
+            }
+        }
+    },
+    "flarum-audit": {
+        "lib": {
+            "browser": {
+                "fof-gamification": {
+                    "rank_created": "",
+                    "rank_updated": "",
+                    "rank_deleted": "",
+                    "likes_converted": ""
+                }
+            }
+        }
+    },
+    "flarum-gdpr": {
+        "lib": {
+            "data": {
+                "gamificationvotes": {
+                    "export_description": "",
+                    "anonymize_description": "",
+                    "delete_description": ""
+                }
             }
         }
     },

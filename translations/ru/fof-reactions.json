@@ -2,7 +2,6 @@
     "fof-reactions": {
         "forum": {
             "disabled-reaction": "Сейчас Вы не можете использовать реакцию, пожалуйста, обновите страницу",
-            "warning": "Ваша реакция была конвертирована",
             "notification": "{username} поставил(а) {reaction} Вашему сообщению",
             "message_notification": "",
             "settings": {
@@ -25,7 +24,8 @@
             "react_button_label": "Реакция",
             "unreact_button_label": "Удалить реакцию",
             "reaction_button_label": "Поставить реакцию {reaction}",
-            "reacted_with_label": "{count, plural, one {{reaction} (# реакция)} other {{reaction} (# реакций)}}"
+            "reacted_with_label": "{count, plural, one {{reaction} (# реакция)} other {{reaction} (# реакций)}}",
+            "warning": "Ваша реакция была конвертирована"
         },
         "admin": {
             "permissions": {
@@ -75,6 +75,13 @@
                     "allow-anonymous-help": "Гости и анонимные пользователи могут реагировать на сообщения. Обратите внимание, что анонимные реакции не привязаны к конкретному профилю пользователя и будут объединены в списке реакций.",
                     "show-reaction-times": "",
                     "show-reaction-times-help": "",
+                    "limits": {
+                        "legend": "",
+                        "help": "",
+                        "member-label": "",
+                        "guest-label": "",
+                        "guest-help": ""
+                    },
                     "integrations": {
                         "legend": "Интеграции",
                         "warning": "Одну и ту же реакцию <strong>нельзя</strong> конвертировать в симпатию <strong>и</strong> положительный голос",

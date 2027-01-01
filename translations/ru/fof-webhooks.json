@@ -5,6 +5,7 @@
                 "started": "Создание темы `{1}`",
                 "renamed": {
                     "title": "Изменение темы `{1}`",
+                    "title_without_old": "",
                     "description": "Новое название: {1}"
                 },
                 "hidden": "Скрытие темы `{1}`",
@@ -28,62 +29,138 @@
                 "registered": "Регистрация нового пользователя",
                 "renamed": {
                     "title": "Изменение имени пользователя `{1}`",
+                    "title_without_old": "",
                     "description": "Новое имя: {1}"
                 },
-                "deleted": "Удаление пользователя `{1}`"
+                "deleted": "Удаление пользователя `{1}`",
+                "deleted_without_name": ""
             }
         },
         "adapters": {
             "errors": {
                 "404": "Webhook не найден"
+            },
+            "labels": {
+                "tags": "",
+                "view": ""
             }
         },
         "admin": {
-            "errors": {
-                "service_not_found": "Сервис «{service}» не найден.",
-                "url_invalid": "Для выбранного сервиса введён некорректный URL.",
-                "tag_invalid": "Этот webhook ограничен некорректным тегом. Ограничение не применяется. Убедитесь, что это сделано специально.",
-                "tag_disabled": "Для этого вебхука настроено ограничение по тегам, но расширение тегов отключено. Ограничение применяться не будет. Убедитесь, что это сделано намеренно."
+            "tabs": {
+                "webhooks": "",
+                "settings": ""
             },
-            "nav": {
-                "desc": "Настройка исходящих webhook'ов для форума."
+            "sections": {
+                "webhooks": {
+                    "label": "",
+                    "description": ""
+                },
+                "troubleshooting": {
+                    "label": "",
+                    "description": ""
+                }
+            },
+            "webhooks": {
+                "add_button": "",
+                "edit_button": "",
+                "edit_a11y_label": "",
+                "delete_button": "",
+                "delete_a11y_label": "",
+                "delete_confirm_title": "",
+                "delete_confirm_text": "",
+                "retry_button": "",
+                "empty_text": "",
+                "events_text": "",
+                "audience_guests_text": "",
+                "audience_admins_text": "",
+                "any_tag_text": "",
+                "tags_text": "",
+                "no_events_text": "",
+                "unexpected_url_text": "",
+                "unavailable_events_text": ""
+            },
+            "notices": {
+                "sync_queue_title": "",
+                "sync_queue_text": ""
+            },
+            "modal": {
+                "add_title": "",
+                "edit_title": "",
+                "add_button": "",
+                "save_button": "",
+                "connection_heading": "",
+                "service_label": "",
+                "url_label": "",
+                "secret_label": "",
+                "secret_help": "",
+                "secret_placeholder": "",
+                "generate_secret_button": "",
+                "remove_secret_button": "",
+                "keep_secret_button": "",
+                "new_secret_text": "",
+                "removing_secret_text": "",
+                "events_heading": "",
+                "events_description": "",
+                "select_all_button": "",
+                "clear_all_button": "",
+                "filters_heading": "",
+                "audience_label": "",
+                "audience_help": "",
+                "audience_guests_option": "",
+                "audience_admins_option": "",
+                "tags_label": "",
+                "tags_help": "",
+                "tags_disabled_help": "",
+                "choose_tags_button": "",
+                "remove_tags_button": "",
+                "keep_tags_button": "",
+                "deleted_tags_text": "",
+                "remove_deleted_tags_button": "",
+                "message_heading": "",
+                "name_label": "",
+                "name_help": "",
+                "name_data_help": "",
+                "extra_text_label": "",
+                "extra_text_help": "",
+                "max_post_content_length_label": "",
+                "max_post_content_length_help": "",
+                "max_post_content_length_placeholder": "",
+                "use_plain_text_label": "",
+                "use_plain_text_help": "",
+                "include_tags_label": "",
+                "include_tags_help": "",
+                "include_tags_data_label": "",
+                "include_tags_data_help": ""
+            },
+            "errors": {
+                "load_failed": "",
+                "delivery_failed": "",
+                "service_not_found": "Сервис «{service}» не найден.",
+                "config_invalid": "",
+                "tag_invalid": "Этот webhook ограничен некорректным тегом. Ограничение не применяется. Убедитесь, что это сделано специально.",
+                "tag_disabled": "Для этого вебхука настроено ограничение по тегам, но расширение тегов отключено. Ограничение применяться не будет. Убедитесь, что это сделано намеренно.",
+                "url_invalid": "Для выбранного сервиса введён некорректный URL."
             },
             "settings": {
                 "debug_label": "Отладка",
                 "debug_help": "Добавление дополнительной информации в журналы Flarum для обнаружения и исправления проблем, связанных с webhook'ами и событиями.",
-                "item": {
-                    "tag_any_label": "Любой тег",
-                    "edit_tooltip": "Изменить настройки вебхука",
-                    "delete_tooltip": "Удалить вебхук",
-                    "delete_confirm_alert": "Удалить этот вебхук {service}?",
-                    "create_button": "Создать",
-                    "edit_tags_button": "Изменить теги"
-                },
                 "help": {
+                    "url": "Конечная точка webhook'а, которая будет выполняться",
                     "disabled": "Этот webhook выключен, так как для него отсутствуют активные события.",
                     "general": "Здесь Вы можете создавать, редактировать и удалять различные webhook'и своего сообщества.",
-                    "tags": "Вы можете ограничить вебхуки определёнными тегами. Если выбрать теги, вебхук будет срабатывать только при событии для ресурса, у которого есть хотя бы один из выбранных тегов.",
-                    "url": "Конечная точка webhook'а, которая будет выполняться"
+                    "tags": "Вы можете ограничить вебхуки определёнными тегами. Если выбрать теги, вебхук будет срабатывать только при событии для ресурса, у которого есть хотя бы один из выбранных тегов."
                 },
-                "modal": {
-                    "title": "Настройки webhook'а",
-                    "description": "Здесь Вы можете настроить события, на которые будет реагировать webhook.",
-                    "use_plain_text_label": "Использовать простой текст (без форматирования) в содержимом сообщения",
-                    "max_post_content_length_label": "Максимальная длина сообщения",
-                    "max_post_content_length_help": "Укажите число для ограничения содержания сообщения во всех событиях, связанных с публикацией. Укажите 0 или оставьте пустым для снятия ограничения.",
-                    "extra_text_label": "Дополнительный текст",
-                    "extra_text_help": "Текст, который будет добавлен при отправки webhook'а.",
-                    "group_label": "Группа",
-                    "group_help": "Отправка ресурсов, которые будут видны только этой группе.",
-                    "name_label": "Название",
-                    "name_help": "Название вебхука. Оно будет использоваться, например, как имя пользователя в Discord или имя бота в Slack.",
-                    "events_label": "События",
-                    "include_matching_tags_label": "Показывать совпавшие теги — для вебхуков с ограничением по тегам отображать теги, соответствующие событию"
+                "service_help": {
+                    "discord": "",
+                    "slack": "",
+                    "microsoft-teams": "",
+                    "json": ""
                 },
                 "services": {
                     "discord": "Discord",
                     "slack": "Slack",
-                    "microsoft-teams": "Microsoft Teams"
+                    "microsoft-teams": "Microsoft Teams",
+                    "json": ""
                 },
                 "actions": {
                     "flarum": {
@@ -119,8 +196,41 @@
                             "title": "Одобрения",
                             "postwasapproved": "Сообщение одобрено"
                         }
+                    },
+                    "other": {
+                        "title": ""
+                    },
+                    "unavailable": {
+                        "title": "",
+                        "help": ""
                     }
+                },
+                "item": {
+                    "tag_any_label": "Любой тег",
+                    "edit_tooltip": "Изменить настройки вебхука",
+                    "delete_tooltip": "Удалить вебхук",
+                    "delete_confirm_alert": "Удалить этот вебхук {service}?",
+                    "create_button": "Создать",
+                    "edit_tags_button": "Изменить теги"
+                },
+                "modal": {
+                    "title": "Настройки webhook'а",
+                    "description": "Здесь Вы можете настроить события, на которые будет реагировать webhook.",
+                    "use_plain_text_label": "Использовать простой текст (без форматирования) в содержимом сообщения",
+                    "max_post_content_length_label": "Максимальная длина сообщения",
+                    "max_post_content_length_help": "Укажите число для ограничения содержания сообщения во всех событиях, связанных с публикацией. Укажите 0 или оставьте пустым для снятия ограничения.",
+                    "extra_text_label": "Дополнительный текст",
+                    "extra_text_help": "Текст, который будет добавлен при отправки webhook'а.",
+                    "group_label": "Группа",
+                    "group_help": "Отправка ресурсов, которые будут видны только этой группе.",
+                    "name_label": "Название",
+                    "name_help": "Название вебхука. Оно будет использоваться, например, как имя пользователя в Discord или имя бота в Slack.",
+                    "events_label": "События",
+                    "include_matching_tags_label": "Показывать совпавшие теги — для вебхуков с ограничением по тегам отображать теги, соответствующие событию"
                 }
+            },
+            "nav": {
+                "desc": "Настройка исходящих webhook'ов для форума."
             }
         },
         "ref": {
@@ -128,6 +238,17 @@
             "hidden": "Скрытие",
             "renamed": "Изменение",
             "restored": "Восстановление"
+        }
+    },
+    "flarum-audit": {
+        "lib": {
+            "browser": {
+                "fof_webhook": {
+                    "created": "",
+                    "updated": "",
+                    "deleted": ""
+                }
+            }
         }
     }
 }

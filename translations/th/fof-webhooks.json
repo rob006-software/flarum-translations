@@ -5,6 +5,7 @@
                 "started": "ตั้งโพสต์ใหม่หัวข้อ `{1}`",
                 "renamed": {
                     "title": "เปลี่ยนชื่อหัวข้อโพสต์ `{1}`",
+                    "title_without_old": "",
                     "description": "ชื่อโพสต์ใหม่: {1}"
                 },
                 "hidden": "ซ่อนโพสต์ชื่อ `{1}`",
@@ -28,62 +29,138 @@
                 "registered": "มีสมาชิกใหม่มาลงทะเบียน",
                 "renamed": {
                     "title": "เปลี่ยนชื่อของสมาชิก `{1}`",
+                    "title_without_old": "",
                     "description": "ชื่อสมาชิกใหม่: {1}"
                 },
-                "deleted": "ลบข้อมูลสมาชิก `{1}`"
+                "deleted": "ลบข้อมูลสมาชิก `{1}`",
+                "deleted_without_name": ""
             }
         },
         "adapters": {
             "errors": {
                 "404": "ไม่พบบริการ Webhook ปลายทาง"
+            },
+            "labels": {
+                "tags": "",
+                "view": ""
             }
         },
         "admin": {
-            "errors": {
-                "service_not_found": "ไม่พบบริการส่งข้อมูล \"{service}\" ในระบบ",
-                "url_invalid": "ที่อยู่ลิงก์ URL ไม่ถูกต้องสำหรับบริการส่งข้อมูลที่เลือก",
-                "tag_invalid": "Webhook นี้มีข้อกำหนดจำกัดสิทธิ์สำหรับแท็กที่ไม่มีอยู่จริง สิทธิ์จำกัดนี้จะไม่มีผลการทำงาน โปรดตรวจสอบ",
-                "tag_disabled": "Webhook นี้มีการตั้งค่าจำกัดตามแท็ก แต่ส่วนขยาย Tags ถูกปิดใช้งานอยู่ สิทธิ์จำกัดนี้จึงจะไม่มีผลใช้งาน"
+            "tabs": {
+                "webhooks": "",
+                "settings": ""
             },
-            "nav": {
-                "desc": "ระบบส่งข้อมูลเหตุการณ์ภายในไปหาผู้รับภายนอก (Outgoing Webhooks) สำหรับบอร์ดสนทนาของคุณ"
+            "sections": {
+                "webhooks": {
+                    "label": "",
+                    "description": ""
+                },
+                "troubleshooting": {
+                    "label": "",
+                    "description": ""
+                }
+            },
+            "webhooks": {
+                "add_button": "",
+                "edit_button": "",
+                "edit_a11y_label": "",
+                "delete_button": "",
+                "delete_a11y_label": "",
+                "delete_confirm_title": "",
+                "delete_confirm_text": "",
+                "retry_button": "",
+                "empty_text": "",
+                "events_text": "",
+                "audience_guests_text": "",
+                "audience_admins_text": "",
+                "any_tag_text": "",
+                "tags_text": "",
+                "no_events_text": "",
+                "unexpected_url_text": "",
+                "unavailable_events_text": ""
+            },
+            "notices": {
+                "sync_queue_title": "",
+                "sync_queue_text": ""
+            },
+            "modal": {
+                "add_title": "",
+                "edit_title": "",
+                "add_button": "",
+                "save_button": "",
+                "connection_heading": "",
+                "service_label": "",
+                "url_label": "",
+                "secret_label": "",
+                "secret_help": "",
+                "secret_placeholder": "",
+                "generate_secret_button": "",
+                "remove_secret_button": "",
+                "keep_secret_button": "",
+                "new_secret_text": "",
+                "removing_secret_text": "",
+                "events_heading": "",
+                "events_description": "",
+                "select_all_button": "",
+                "clear_all_button": "",
+                "filters_heading": "",
+                "audience_label": "",
+                "audience_help": "",
+                "audience_guests_option": "",
+                "audience_admins_option": "",
+                "tags_label": "",
+                "tags_help": "",
+                "tags_disabled_help": "",
+                "choose_tags_button": "",
+                "remove_tags_button": "",
+                "keep_tags_button": "",
+                "deleted_tags_text": "",
+                "remove_deleted_tags_button": "",
+                "message_heading": "",
+                "name_label": "",
+                "name_help": "",
+                "name_data_help": "",
+                "extra_text_label": "",
+                "extra_text_help": "",
+                "max_post_content_length_label": "",
+                "max_post_content_length_help": "",
+                "max_post_content_length_placeholder": "",
+                "use_plain_text_label": "",
+                "use_plain_text_help": "",
+                "include_tags_label": "",
+                "include_tags_help": "",
+                "include_tags_data_label": "",
+                "include_tags_data_help": ""
+            },
+            "errors": {
+                "load_failed": "",
+                "delivery_failed": "",
+                "service_not_found": "ไม่พบบริการส่งข้อมูล \"{service}\" ในระบบ",
+                "config_invalid": "",
+                "tag_invalid": "Webhook นี้มีข้อกำหนดจำกัดสิทธิ์สำหรับแท็กที่ไม่มีอยู่จริง สิทธิ์จำกัดนี้จะไม่มีผลการทำงาน โปรดตรวจสอบ",
+                "tag_disabled": "Webhook นี้มีการตั้งค่าจำกัดตามแท็ก แต่ส่วนขยาย Tags ถูกปิดใช้งานอยู่ สิทธิ์จำกัดนี้จึงจะไม่มีผลใช้งาน",
+                "url_invalid": "ที่อยู่ลิงก์ URL ไม่ถูกต้องสำหรับบริการส่งข้อมูลที่เลือก"
             },
             "settings": {
                 "debug_label": "โหมดดีบั๊ก (Debug)",
                 "debug_help": "บันทึกข้อมูลเพิ่มเติมลงใน Log ของ Flarum เพื่อใช้ช่วยตรวจสอบวิเคราะห์ปัญหาเมื่อ Webhooks หรือเหตุการณ์ไม่ทำงานถูกต้อง",
-                "item": {
-                    "tag_any_label": "แท็กใดๆ ก็ได้",
-                    "edit_tooltip": "",
-                    "delete_tooltip": "",
-                    "delete_confirm_alert": "",
-                    "create_button": "",
-                    "edit_tags_button": ""
-                },
                 "help": {
+                    "url": "ที่อยู่ปลายทาง Endpoint URL ของ Webhook ที่จะใช้ส่งข้อมูลไปหา",
                     "disabled": "Webhook รายการนี้ปิดอยู่เนื่องจากยังไม่ได้เลือกเปิดใช้งานเหตุการณ์ใดๆ",
                     "general": "คุณสามารถทำการเพิ่ม แก้ไข และสั่งลบรายการ Webhooks ของบอร์ดสนทนาได้ที่นี่",
-                    "tags": "คุณสามารถจำกัดขอบเขตการยิง Webhooks เฉพาะโพสต์ที่มีแท็กตามที่กำหนด หากเลือกไว้ Webhook จะทำงานก็ต่อเมื่อเหตุการณ์เกิดขึ้นกับโพสต์ที่มีแท็กตรงตามสิทธิ์ที่เลือกเท่านั้น",
-                    "url": "ที่อยู่ปลายทาง Endpoint URL ของ Webhook ที่จะใช้ส่งข้อมูลไปหา"
+                    "tags": "คุณสามารถจำกัดขอบเขตการยิง Webhooks เฉพาะโพสต์ที่มีแท็กตามที่กำหนด หากเลือกไว้ Webhook จะทำงานก็ต่อเมื่อเหตุการณ์เกิดขึ้นกับโพสต์ที่มีแท็กตรงตามสิทธิ์ที่เลือกเท่านั้น"
                 },
-                "modal": {
-                    "title": "แก้ไขการตั้งค่า Webhook",
-                    "description": "คุณสามารถกำหนดเลือกได้ว่าต้องการให้ Webhook ส่งสัญญาณออกไปเมื่อเกิดเหตุการณ์ลักษณะใดบ้าง",
-                    "use_plain_text_label": "ลดการแปลงรหัสจัดแต่งฟอร์แมตในเนื้อความโพสต์ (ส่งเป็นข้อความธรรมดา)",
-                    "max_post_content_length_label": "จำกัดความยาวสูงสุดของข้อความเนื้อหาโพสต์",
-                    "max_post_content_length_help": "กำหนดตัวเลขความยาวตัวอักษรของโพสต์ที่จะส่งออกไปพร้อมเหตุการณ์ ใส่ค่า 0 หรือว่างไว้เพื่อไม่จำกัดความยาวของเนื้อหาข้อความ",
-                    "extra_text_label": "ข้อความแนบส่งเพิ่มเติม",
-                    "extra_text_help": "ข้อความเพิ่มเติมพิเศษที่คุณต้องการให้พ่วงส่งออกไปพร้อมกับสัญญาณ Webhook",
-                    "group_label": "กลุ่มผู้ใช้ (Group)",
-                    "group_help": "ส่งสัญญาณข้อมูลเฉพาะเนื้อหาที่กลุ่มผู้ใช้กลุ่มนี้มีสิทธิ์เปิดอ่านมองเห็นได้เท่านั้น",
-                    "name_label": "ชื่อเรียก Webhook",
-                    "name_help": "ชื่อของ Webhook นี้จะนำไปใช้แทนตัวตนปลายทาง เช่น ชื่อผู้ส่งใน Discord หรือชื่อผู้โพสต์ในบอท Slack",
-                    "events_label": "รายการเหตุการณ์ (Events)",
-                    "include_matching_tags_label": "ส่งข้อมูลแท็กที่ตรวจพบคู่ตรงกันร่วมไปด้วย"
+                "service_help": {
+                    "discord": "",
+                    "slack": "",
+                    "microsoft-teams": "",
+                    "json": ""
                 },
                 "services": {
                     "discord": "Discord",
                     "slack": "Slack",
-                    "microsoft-teams": "Microsoft Teams"
+                    "microsoft-teams": "Microsoft Teams",
+                    "json": ""
                 },
                 "actions": {
                     "flarum": {
@@ -119,8 +196,36 @@
                             "title": "ส่วนของการอนุมัติ Flarum (Approval)",
                             "postwasapproved": "อนุมัติเปิดโพสต์"
                         }
+                    },
+                    "other": {
+                        "title": ""
+                    },
+                    "unavailable": {
+                        "title": "",
+                        "help": ""
                     }
+                },
+                "item": {
+                    "tag_any_label": "แท็กใดๆ ก็ได้"
+                },
+                "modal": {
+                    "title": "แก้ไขการตั้งค่า Webhook",
+                    "description": "คุณสามารถกำหนดเลือกได้ว่าต้องการให้ Webhook ส่งสัญญาณออกไปเมื่อเกิดเหตุการณ์ลักษณะใดบ้าง",
+                    "use_plain_text_label": "ลดการแปลงรหัสจัดแต่งฟอร์แมตในเนื้อความโพสต์ (ส่งเป็นข้อความธรรมดา)",
+                    "max_post_content_length_label": "จำกัดความยาวสูงสุดของข้อความเนื้อหาโพสต์",
+                    "max_post_content_length_help": "กำหนดตัวเลขความยาวตัวอักษรของโพสต์ที่จะส่งออกไปพร้อมเหตุการณ์ ใส่ค่า 0 หรือว่างไว้เพื่อไม่จำกัดความยาวของเนื้อหาข้อความ",
+                    "extra_text_label": "ข้อความแนบส่งเพิ่มเติม",
+                    "extra_text_help": "ข้อความเพิ่มเติมพิเศษที่คุณต้องการให้พ่วงส่งออกไปพร้อมกับสัญญาณ Webhook",
+                    "group_label": "กลุ่มผู้ใช้ (Group)",
+                    "group_help": "ส่งสัญญาณข้อมูลเฉพาะเนื้อหาที่กลุ่มผู้ใช้กลุ่มนี้มีสิทธิ์เปิดอ่านมองเห็นได้เท่านั้น",
+                    "name_label": "ชื่อเรียก Webhook",
+                    "name_help": "ชื่อของ Webhook นี้จะนำไปใช้แทนตัวตนปลายทาง เช่น ชื่อผู้ส่งใน Discord หรือชื่อผู้โพสต์ในบอท Slack",
+                    "events_label": "รายการเหตุการณ์ (Events)",
+                    "include_matching_tags_label": "ส่งข้อมูลแท็กที่ตรวจพบคู่ตรงกันร่วมไปด้วย"
                 }
+            },
+            "nav": {
+                "desc": "ระบบส่งข้อมูลเหตุการณ์ภายในไปหาผู้รับภายนอก (Outgoing Webhooks) สำหรับบอร์ดสนทนาของคุณ"
             }
         },
         "ref": {
@@ -128,6 +233,17 @@
             "hidden": "ซ่อนข้อมูลแล้ว",
             "renamed": "เปลี่ยนชื่อแล้ว",
             "restored": "คืนค่าแล้ว"
+        }
+    },
+    "flarum-audit": {
+        "lib": {
+            "browser": {
+                "fof_webhook": {
+                    "created": "",
+                    "updated": "",
+                    "deleted": ""
+                }
+            }
         }
     }
 }

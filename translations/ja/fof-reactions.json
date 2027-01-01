@@ -2,7 +2,6 @@
     "fof-reactions": {
         "forum": {
             "disabled-reaction": "現在、この反応を使用できません。ページを更新してください",
-            "warning": "あなたの反応は変換されました",
             "notification": "{username} はあなたの投稿に対して {reaction} で反応しました",
             "message_notification": "",
             "settings": {
@@ -25,7 +24,8 @@
             "react_button_label": "",
             "unreact_button_label": "",
             "reaction_button_label": "",
-            "reacted_with_label": ""
+            "reacted_with_label": "",
+            "warning": "あなたの反応は変換されました"
         },
         "admin": {
             "permissions": {
@@ -75,6 +75,13 @@
                     "allow-anonymous-help": "",
                     "show-reaction-times": "",
                     "show-reaction-times-help": "",
+                    "limits": {
+                        "legend": "",
+                        "help": "",
+                        "member-label": "",
+                        "guest-label": "",
+                        "guest-help": ""
+                    },
                     "integrations": {
                         "legend": "統合",
                         "warning": "同じ反応を「いいね」<strong>と</strong>賛成票の両方に変換することは<strong>できません</strong>",

@@ -1,16 +1,11 @@
 {
-    "core": {
-        "forum": {
-            "index_sort": {
-                "hot_button": "Thịnh hành",
-                "votes_button": "Lượt tán thành"
-            }
-        }
-    },
     "fof-gamification": {
         "forum": {
+            "index_sort": {
+                "trending_button": "",
+                "votes_button": ""
+            },
             "votes": "Bình chọn",
-            "vote_title": "Hiển thị ai đã bình chọn",
             "nav": {
                 "name": "Xếp hạng"
             },
@@ -18,6 +13,50 @@
                 "rank": "Vị trí",
                 "name": "Người dùng",
                 "amount": "Điểm"
+            },
+            "leaderboard": {
+                "metric_label": "",
+                "period_label": "",
+                "empty": "",
+                "you": "",
+                "period_phrase": {
+                    "day": "",
+                    "week": "",
+                    "month": "",
+                    "year": "",
+                    "all": ""
+                },
+                "period_previous": {
+                    "day": "",
+                    "week": "",
+                    "month": "",
+                    "year": "",
+                    "all": ""
+                },
+                "highlight": {
+                    "climber": "",
+                    "climber_help": "",
+                    "consistent": "",
+                    "consistent_help": "",
+                    "newcomer": "",
+                    "newcomer_help": "",
+                    "days": ""
+                },
+                "find_me": "",
+                "find_me_failed": "",
+                "moved_new": "",
+                "moved_new_tooltip": "",
+                "moved_up": "",
+                "moved_down": "",
+                "to_next": "",
+                "ordinal": {
+                    "one": "",
+                    "two": "",
+                    "few": "",
+                    "other": "",
+                    "zero": "",
+                    "many": ""
+                }
             },
             "notification": {
                 "upvote": "{username} đã tán thành bài viết của bạn",
@@ -30,8 +69,8 @@
                 "card": {
                     "points": "{count, plural, one { {count} điểm} other {{count} điểm}}"
                 },
-                "rank": "{rank}",
-                "votes_link": "Bình chọn"
+                "votes_link": "Bình chọn",
+                "rank": "{rank}"
             },
             "modal": {
                 "downvotes_label": "Người phản đối:",
@@ -47,7 +86,8 @@
             "post": {
                 "upvote_button": "Tán thành bài viết",
                 "downvote_button": "Phản đối bài viết"
-            }
+            },
+            "vote_title": "Hiển thị ai đã bình chọn"
         },
         "admin": {
             "permissions": {
@@ -58,42 +98,102 @@
                 "upvote_notifications": "Nhận thông báo khi được tán thành",
                 "downvote_notifications": "Nhận thông báo khi bị phản đối"
             },
+            "tabs": {
+                "voting": "",
+                "leaderboard": "",
+                "rewards": ""
+            },
+            "sections": {
+                "rules": {
+                    "label": "",
+                    "description": ""
+                },
+                "appearance": {
+                    "label": "",
+                    "description": ""
+                },
+                "likes": {
+                    "label": "",
+                    "description": ""
+                },
+                "opening_view": {
+                    "label": "",
+                    "description": ""
+                },
+                "exclusions": {
+                    "label": "",
+                    "description": ""
+                },
+                "images": {
+                    "label": "",
+                    "description": ""
+                },
+                "ranks": {
+                    "label": "",
+                    "description": ""
+                },
+                "groups": {
+                    "label": "",
+                    "description": ""
+                }
+            },
             "page": {
                 "rankings": {
+                    "default_metric": {
+                        "title": "",
+                        "help": ""
+                    },
+                    "default_period": {
+                        "title": "",
+                        "help": ""
+                    },
+                    "excluded_users": {
+                        "title": "",
+                        "help": "",
+                        "select": "",
+                        "remove": ""
+                    },
+                    "excluded_groups": {
+                        "title": "",
+                        "help": ""
+                    },
+                    "exclude_suspended": "",
+                    "exclude_suspended_help": "",
+                    "custom_image_1": "Hình ảnh vị trí thứ nhất",
+                    "custom_image_2": "Hình ảnh vị trí thứ 2",
+                    "custom_image_3": "Hình ảnh vị trí thứ 3",
                     "blocked": {
                         "placeholder": "admin, user1, user2",
                         "title": "Người dùng bị bỏ qua",
                         "help": "Những người dùng này sẽ không được hiển thị trên trang xếp hạng. Tên người dùng phải được phân tách bằng dấu phẩy theo sau là dấu cách."
                     },
                     "title": "Trang xếp hạng",
-                    "enable": "Bật hình ảnh tùy chỉnh",
-                    "custom_image_1": "Hình ảnh vị trí thứ nhất",
-                    "custom_image_2": "Hình ảnh vị trí thứ 2",
-                    "custom_image_3": "Hình ảnh vị trí thứ 3"
+                    "enable": "Bật hình ảnh tùy chỉnh"
                 },
                 "alt_votes": {
                     "icon_name": "Tên icon bố cục alt"
                 },
                 "votes": {
-                    "points_title": "Văn bản giữ chỗ cho điểm",
-                    "points_placeholder": "Điểm: ",
-                    "color_holder": "#ffffff",
+                    "enabled_tags": "",
+                    "enabled_tags_help": "",
                     "auto_upvote": "Tự động tán thành bài viết khi được đăng",
                     "rate_limit": "Áp dụng giới hạn tần suất bình chọn (10 giây)",
                     "discussion_page": "Hiển thị tổng số lượt bình chọn của bài viết gốc trên danh sách thảo luận",
                     "alternate_layout": "Sử dụng bố cục bình chọn thay thế trên danh sách thảo luận",
                     "alternate_post_layout": "Sử dụng bố cục bình chọn thay thế trên bài viết",
-                    "title": "Bình chọn",
-                    "vote_color": "Màu bình chọn",
                     "icon_name": "Biểu tượng tán thành/phản đối",
                     "icon_help": "Nhập bất kỳ biểu tượng Font-Awesome nào có hậu tố -up và -down. Ví dụ: arrow, thumbs, chevron",
                     "icon_preview_upvote": "Bình chọn tăng",
                     "icon_preview_downvote": "Bình chọn giảm",
                     "upvotes_only": "Chỉ cho phép tán thành",
                     "first_post_only": "Chỉ cho phép bình chọn cho bài viết đầu tiên trong cuộc thảo luận",
-                    "allow_self_votes": "Người dùng có thể bình chọn cho bài viết của họ"
+                    "allow_self_votes": "Người dùng có thể bình chọn cho bài viết của họ",
+                    "points_title": "Văn bản giữ chỗ cho điểm",
+                    "points_placeholder": "Điểm: ",
+                    "color_holder": "#ffffff",
+                    "title": "Bình chọn",
+                    "vote_color": "Màu bình chọn"
                 },
-                "save_settings": "Lưu cài đặt",
                 "convert": {
                     "button": "Chuyển đổi lượt thích thành lượt tán thành",
                     "help": "Chuyển những lượt thích trước đây từ flarum/likes thành lượt bình chọn tăng, đồng thời tính lại độ nóng cho mọi cuộc thảo luận hiện có.",
@@ -101,27 +201,31 @@
                     "converted": "Đã chuyển đổi thành công tất cả {number} lượt thích"
                 },
                 "ranks": {
-                    "title": "Xếp hạng",
-                    "ranks": "Xếp hạng tùy chỉnh",
                     "number_title": "Nên hiển thị bao nhiêu huy hiệu xếp hạng?",
+                    "add": "",
+                    "delete": "",
                     "help": {
-                        "color": "#ffffff",
                         "help": "Nhập số lượt tán thành cần thiết, tên xếp hạng và mã màu hex của xếp hạng",
                         "points": "Điểm",
-                        "name": "Tên"
-                    }
+                        "name": "Tên",
+                        "color": "#ffffff"
+                    },
+                    "title": "Xếp hạng",
+                    "ranks": "Xếp hạng tùy chỉnh"
                 },
                 "groups": {
-                    "title": "Các nhóm được gán tự động",
                     "help": "Các nhóm đã chọn sẽ được tự động thêm hoặc gỡ khi số điểm của người dùng thay đổi. Nếu bạn đã thay đổi cấu hình, bạn nên chạy lệnh <code>php flarum fof:gamification:assign-groups</code> để cập nhật những người dùng hiện có. Nếu bạn muốn xóa một quy tắc và gỡ tất cả người dùng khỏi nhóm, hãy đặt cả giá trị tối thiểu và tối đa thành chuỗi trống, lưu cài đặt rồi chạy lệnh trên dòng lệnh. Cuối cùng, bạn có thể xóa hoàn toàn quy tắc khỏi cài đặt.\n",
+                    "choose": "",
                     "column": {
                         "group": "Nhóm",
                         "minPoints": "Điểm tối thiểu (bao gồm)",
                         "maxPoints": "Điểm tối đa (bao gồm)"
                     },
                     "add": "Thêm quy tắc mới",
-                    "delete": "Xóa quy tắc"
-                }
+                    "delete": "Xóa quy tắc",
+                    "title": "Các nhóm được gán tự động"
+                },
+                "save_settings": "Lưu cài đặt"
             }
         },
         "email": {
@@ -130,6 +234,66 @@
             },
             "subject": {
                 "postVoted": "{display_name} đã bình chọn bài viết của bạn"
+            }
+        },
+        "lib": {
+            "leaderboard": {
+                "metric": {
+                    "votes": "",
+                    "upvotes": "",
+                    "posts": "",
+                    "discussions": ""
+                },
+                "period": {
+                    "day": "",
+                    "week": "",
+                    "month": "",
+                    "year": "",
+                    "all": ""
+                }
+            },
+            "gambits": {
+                "trending": {
+                    "key": ""
+                }
+            }
+        }
+    },
+    "core": {
+        "email": {
+            "notification": {
+                "types": {
+                    "vote": ""
+                }
+            }
+        },
+        "forum": {
+            "index_sort": {
+                "hot_button": "Thịnh hành",
+                "votes_button": "Lượt tán thành"
+            }
+        }
+    },
+    "flarum-audit": {
+        "lib": {
+            "browser": {
+                "fof-gamification": {
+                    "rank_created": "",
+                    "rank_updated": "",
+                    "rank_deleted": "",
+                    "likes_converted": ""
+                }
+            }
+        }
+    },
+    "flarum-gdpr": {
+        "lib": {
+            "data": {
+                "gamificationvotes": {
+                    "export_description": "",
+                    "anonymize_description": "",
+                    "delete_description": ""
+                }
             }
         }
     },

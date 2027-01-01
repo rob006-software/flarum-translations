@@ -2,7 +2,6 @@
     "fof-reactions": {
         "forum": {
             "disabled-reaction": "Не можеш да използваш тази реакция сега, моля презареди страницата",
-            "warning": "Вашата реакция беше преобразувана",
             "notification": "{username} реагира с {reaction} на вашата публикация",
             "message_notification": "",
             "settings": {
@@ -25,7 +24,8 @@
             "react_button_label": "Реагирай",
             "unreact_button_label": "",
             "reaction_button_label": "",
-            "reacted_with_label": ""
+            "reacted_with_label": "",
+            "warning": "Вашата реакция беше преобразувана"
         },
         "admin": {
             "permissions": {
@@ -75,6 +75,13 @@
                     "allow-anonymous-help": "Ако е активирано гостите и анонимните потребители ще могат да реагират на публикации. Да се отбележи, че анонимните реакции няма да бъдат свързани с потребителски профил и ще бъдат събрани в списъка с реакциите.",
                     "show-reaction-times": "",
                     "show-reaction-times-help": "",
+                    "limits": {
+                        "legend": "",
+                        "help": "",
+                        "member-label": "",
+                        "guest-label": "",
+                        "guest-help": ""
+                    },
                     "integrations": {
                         "legend": "Интеграции",
                         "warning": "Същата реакция <strong>не може</strong> да бъде преобразувана в харесване <strong>и</strong> и гласуване",

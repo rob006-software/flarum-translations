@@ -2,7 +2,6 @@
     "fof-reactions": {
         "forum": {
             "disabled-reaction": "您暫時不能表達心情，請重整頁面後重試。",
-            "warning": "你的回應將被覆蓋",
             "notification": "{username} 使用{reaction}回應了你的貼文",
             "message_notification": "",
             "settings": {
@@ -25,7 +24,8 @@
             "react_button_label": "表達心情",
             "unreact_button_label": "",
             "reaction_button_label": "",
-            "reacted_with_label": ""
+            "reacted_with_label": "",
+            "warning": "你的回應將被覆蓋"
         },
         "admin": {
             "permissions": {
@@ -75,6 +75,13 @@
                     "allow-anonymous-help": "如果啟用，訪客和匿名用戶將能夠對貼文做出反應。 請注意，匿名反應不會連結到用戶個人資料，而是會聚合在反應列表中。",
                     "show-reaction-times": "",
                     "show-reaction-times-help": "",
+                    "limits": {
+                        "legend": "",
+                        "help": "",
+                        "member-label": "",
+                        "guest-label": "",
+                        "guest-help": ""
+                    },
                     "integrations": {
                         "legend": "融合",
                         "warning": "相同的回應<strong>不會</strong>轉換為「讚」<strong>或</strong>「推」",

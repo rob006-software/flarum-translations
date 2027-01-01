@@ -2,7 +2,6 @@
     "fof-reactions": {
         "forum": {
             "disabled-reaction": "Ezin duzu erreakzio hau erabili orain, mesedez freskatu orria",
-            "warning": "Zure erreakzioa konbertitua izan da",
             "notification": "{username}(e)k {reaction}-rekin errakzionatu du zure postera",
             "message_notification": "",
             "settings": {
@@ -25,7 +24,8 @@
             "react_button_label": "",
             "unreact_button_label": "",
             "reaction_button_label": "",
-            "reacted_with_label": ""
+            "reacted_with_label": "",
+            "warning": "Zure erreakzioa konbertitua izan da"
         },
         "admin": {
             "permissions": {
@@ -75,6 +75,13 @@
                     "allow-anonymous-help": "",
                     "show-reaction-times": "",
                     "show-reaction-times-help": "",
+                    "limits": {
+                        "legend": "",
+                        "help": "",
+                        "member-label": "",
+                        "guest-label": "",
+                        "guest-help": ""
+                    },
                     "integrations": {
                         "legend": "Integrazioak",
                         "warning": "Erreakzio berdina <strong>ezin da</strong> like <strong>eta</strong> up-botora konbertitu",

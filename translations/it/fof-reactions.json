@@ -2,7 +2,6 @@
     "fof-reactions": {
         "forum": {
             "disabled-reaction": "Non puoi usare questa reazione adesso, prova a ricaricare la pagina",
-            "warning": "La tua reazione è stata convertita",
             "notification": "{username} ha reagito con {reaction} al tuo post",
             "message_notification": "",
             "settings": {
@@ -25,7 +24,8 @@
             "react_button_label": "Reazione",
             "unreact_button_label": "",
             "reaction_button_label": "",
-            "reacted_with_label": ""
+            "reacted_with_label": "",
+            "warning": "La tua reazione è stata convertita"
         },
         "admin": {
             "permissions": {
@@ -75,6 +75,13 @@
                     "allow-anonymous-help": "",
                     "show-reaction-times": "",
                     "show-reaction-times-help": "",
+                    "limits": {
+                        "legend": "",
+                        "help": "",
+                        "member-label": "",
+                        "guest-label": "",
+                        "guest-help": ""
+                    },
                     "integrations": {
                         "legend": "Integrazioni",
                         "warning": "La stessa reazione <strong>non può</strong> essere convertita in un like <strong>e</strong> in un voto negativo",

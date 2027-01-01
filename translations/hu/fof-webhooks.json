@@ -5,6 +5,7 @@
                 "started": "Téma elkezdve: „{1}”",
                 "renamed": {
                     "title": "Téma átnevezve: „{1}”",
+                    "title_without_old": "",
                     "description": "Új cím: {1}"
                 },
                 "hidden": "Téma elrejtve: „{1}”",
@@ -28,62 +29,138 @@
                 "registered": "Új felhasználó regisztrált",
                 "renamed": {
                     "title": "„{1}” felhasználóneve megváltozott",
+                    "title_without_old": "",
                     "description": "Új felhasználónév: „{1}”"
                 },
-                "deleted": "Felhasználó törölve: „{1}”"
+                "deleted": "Felhasználó törölve: „{1}”",
+                "deleted_without_name": ""
             }
         },
         "adapters": {
             "errors": {
                 "404": "Nem található webhook"
+            },
+            "labels": {
+                "tags": "",
+                "view": ""
             }
         },
         "admin": {
-            "errors": {
-                "service_not_found": "A(z) „{service}” szolgáltatás nem található.",
-                "url_invalid": "A webcím nem érvényes a kiválasztott szolgáltatáshoz.",
-                "tag_invalid": "Ez a webhook egy érvénytelen címkére van korlátozva. A korlátozás nem lesz alkalmazva. Győződjön meg róla, hogy ez a szándékolt működés.",
-                "tag_disabled": "Ehhez a webhookhoz címkekorlátozás van beállítva. A Címkék bővítmény ki van kapcsolva. A korlátozás nem lesz alkalmazva. Győződjön meg róla, hogy ez így helyes."
+            "tabs": {
+                "webhooks": "",
+                "settings": ""
             },
-            "nav": {
-                "desc": "A kimenő webhookok fórumhoz szabása."
+            "sections": {
+                "webhooks": {
+                    "label": "",
+                    "description": ""
+                },
+                "troubleshooting": {
+                    "label": "",
+                    "description": ""
+                }
+            },
+            "webhooks": {
+                "add_button": "",
+                "edit_button": "",
+                "edit_a11y_label": "",
+                "delete_button": "",
+                "delete_a11y_label": "",
+                "delete_confirm_title": "",
+                "delete_confirm_text": "",
+                "retry_button": "",
+                "empty_text": "",
+                "events_text": "",
+                "audience_guests_text": "",
+                "audience_admins_text": "",
+                "any_tag_text": "",
+                "tags_text": "",
+                "no_events_text": "",
+                "unexpected_url_text": "",
+                "unavailable_events_text": ""
+            },
+            "notices": {
+                "sync_queue_title": "",
+                "sync_queue_text": ""
+            },
+            "modal": {
+                "add_title": "",
+                "edit_title": "",
+                "add_button": "",
+                "save_button": "",
+                "connection_heading": "",
+                "service_label": "",
+                "url_label": "",
+                "secret_label": "",
+                "secret_help": "",
+                "secret_placeholder": "",
+                "generate_secret_button": "",
+                "remove_secret_button": "",
+                "keep_secret_button": "",
+                "new_secret_text": "",
+                "removing_secret_text": "",
+                "events_heading": "",
+                "events_description": "",
+                "select_all_button": "",
+                "clear_all_button": "",
+                "filters_heading": "",
+                "audience_label": "",
+                "audience_help": "",
+                "audience_guests_option": "",
+                "audience_admins_option": "",
+                "tags_label": "",
+                "tags_help": "",
+                "tags_disabled_help": "",
+                "choose_tags_button": "",
+                "remove_tags_button": "",
+                "keep_tags_button": "",
+                "deleted_tags_text": "",
+                "remove_deleted_tags_button": "",
+                "message_heading": "",
+                "name_label": "",
+                "name_help": "",
+                "name_data_help": "",
+                "extra_text_label": "",
+                "extra_text_help": "",
+                "max_post_content_length_label": "",
+                "max_post_content_length_help": "",
+                "max_post_content_length_placeholder": "",
+                "use_plain_text_label": "",
+                "use_plain_text_help": "",
+                "include_tags_label": "",
+                "include_tags_help": "",
+                "include_tags_data_label": "",
+                "include_tags_data_help": ""
+            },
+            "errors": {
+                "load_failed": "",
+                "delivery_failed": "",
+                "service_not_found": "A(z) „{service}” szolgáltatás nem található.",
+                "config_invalid": "",
+                "tag_invalid": "Ez a webhook egy érvénytelen címkére van korlátozva. A korlátozás nem lesz alkalmazva. Győződjön meg róla, hogy ez a szándékolt működés.",
+                "tag_disabled": "Ehhez a webhookhoz címkekorlátozás van beállítva. A Címkék bővítmény ki van kapcsolva. A korlátozás nem lesz alkalmazva. Győződjön meg róla, hogy ez így helyes.",
+                "url_invalid": "A webcím nem érvényes a kiválasztott szolgáltatáshoz."
             },
             "settings": {
                 "debug_label": "Hibakeresés",
                 "debug_help": "További naplók hozzáadása a Flarum naplófájljához a webhookok és az események helytelen működésének hibakeresése érdekében.",
-                "item": {
-                    "tag_any_label": "Bármely címke",
-                    "edit_tooltip": "Webhook beállításainak szerkesztése",
-                    "delete_tooltip": "Webhook törlése",
-                    "delete_confirm_alert": "Biztos, hogy törli ezt a webhookot: {service}?",
-                    "create_button": "Létrehozás",
-                    "edit_tags_button": "Címkék szerkesztése"
-                },
                 "help": {
+                    "url": "A webhook végrehajtandó végpontja",
                     "disabled": "Ez a webhook le van tiltva, mert egyetlen eseménye sincs engedélyezve.",
                     "general": "Itt adhatja hozzá, szerkesztheti és távolíthatja el a fórumja webhookjait.",
-                    "tags": "A webhookokat adott címkékre lehet korlátozni. Ha kiválaszt címkéket, akkor a webhook csak akkor fog aktiválódni, ha az esemény egy olyan erőforráson történt, amelyre a kiválasztott címkék vonatkoznak.",
-                    "url": "A webhook végrehajtandó végpontja"
+                    "tags": "A webhookokat adott címkékre lehet korlátozni. Ha kiválaszt címkéket, akkor a webhook csak akkor fog aktiválódni, ha az esemény egy olyan erőforráson történt, amelyre a kiválasztott címkék vonatkoznak."
                 },
-                "modal": {
-                    "title": "Webhookbeállítások",
-                    "description": "Itt módosíthatja, hogy mely eseményekre aktiválódik a webhook.",
-                    "use_plain_text_label": "A formázás mennyiségének csökkentése a bejegyzéstartalomban",
-                    "max_post_content_length_label": "Bejegyzéstartalom legnagyobb hossza",
-                    "max_post_content_length_help": "Adjon meg egy számot, amely korlátozza a bejegyzéstartalmat az összes bejegyzéssel kapcsolatos eseménynél. Módosítsa 0-ra vagy üresre, hogy eltávolítsa a korlátot.",
-                    "extra_text_label": "További szöveg",
-                    "extra_text_help": "A webhook elküldésekor megadandó további szöveg.",
-                    "group_label": "Csoport",
-                    "group_help": "A csoport által látható erőforrások elküldése",
-                    "name_label": "Név",
-                    "name_help": "A webhook neve. Ez olyan dolgokhoz lesz használva, mint a Discord felhasználóv, Slack bot neve, stb.",
-                    "events_label": "Események",
-                    "include_matching_tags_label": "Megfelelő címkék belevétele -- az adott címkékre korlátozott webhookok esetén az esemény megfelelő címkéinek megjelenítése"
+                "service_help": {
+                    "discord": "",
+                    "slack": "",
+                    "microsoft-teams": "",
+                    "json": ""
                 },
                 "services": {
                     "discord": "Discord",
                     "slack": "Slack",
-                    "microsoft-teams": "Microsoft Teams"
+                    "microsoft-teams": "Microsoft Teams",
+                    "json": ""
                 },
                 "actions": {
                     "flarum": {
@@ -119,8 +196,41 @@
                             "title": "Flarum jóváhagyás",
                             "postwasapproved": "Bejegyzés jóváhagyva"
                         }
+                    },
+                    "other": {
+                        "title": ""
+                    },
+                    "unavailable": {
+                        "title": "",
+                        "help": ""
                     }
+                },
+                "item": {
+                    "tag_any_label": "Bármely címke",
+                    "edit_tooltip": "Webhook beállításainak szerkesztése",
+                    "delete_tooltip": "Webhook törlése",
+                    "delete_confirm_alert": "Biztos, hogy törli ezt a webhookot: {service}?",
+                    "create_button": "Létrehozás",
+                    "edit_tags_button": "Címkék szerkesztése"
+                },
+                "modal": {
+                    "title": "Webhookbeállítások",
+                    "description": "Itt módosíthatja, hogy mely eseményekre aktiválódik a webhook.",
+                    "use_plain_text_label": "A formázás mennyiségének csökkentése a bejegyzéstartalomban",
+                    "max_post_content_length_label": "Bejegyzéstartalom legnagyobb hossza",
+                    "max_post_content_length_help": "Adjon meg egy számot, amely korlátozza a bejegyzéstartalmat az összes bejegyzéssel kapcsolatos eseménynél. Módosítsa 0-ra vagy üresre, hogy eltávolítsa a korlátot.",
+                    "extra_text_label": "További szöveg",
+                    "extra_text_help": "A webhook elküldésekor megadandó további szöveg.",
+                    "group_label": "Csoport",
+                    "group_help": "A csoport által látható erőforrások elküldése",
+                    "name_label": "Név",
+                    "name_help": "A webhook neve. Ez olyan dolgokhoz lesz használva, mint a Discord felhasználóv, Slack bot neve, stb.",
+                    "events_label": "Események",
+                    "include_matching_tags_label": "Megfelelő címkék belevétele -- az adott címkékre korlátozott webhookok esetén az esemény megfelelő címkéinek megjelenítése"
                 }
+            },
+            "nav": {
+                "desc": "A kimenő webhookok fórumhoz szabása."
             }
         },
         "ref": {
@@ -128,6 +238,17 @@
             "hidden": "Elrejtve",
             "renamed": "Átnevezve",
             "restored": "Helyreállítva"
+        }
+    },
+    "flarum-audit": {
+        "lib": {
+            "browser": {
+                "fof_webhook": {
+                    "created": "",
+                    "updated": "",
+                    "deleted": ""
+                }
+            }
         }
     }
 }

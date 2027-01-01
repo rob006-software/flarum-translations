@@ -1,16 +1,11 @@
 {
-    "core": {
-        "forum": {
-            "index_sort": {
-                "hot_button": "Trendikas",
-                "votes_button": "Üles hääletamised"
-            }
-        }
-    },
     "fof-gamification": {
         "forum": {
+            "index_sort": {
+                "trending_button": "",
+                "votes_button": ""
+            },
             "votes": "Hääli",
-            "vote_title": "Näita, kes jääletas",
             "nav": {
                 "name": "Hinnang"
             },
@@ -18,6 +13,50 @@
                 "rank": "Koht",
                 "name": "Kasutaja",
                 "amount": "Punkte"
+            },
+            "leaderboard": {
+                "metric_label": "",
+                "period_label": "",
+                "empty": "",
+                "you": "",
+                "period_phrase": {
+                    "day": "",
+                    "week": "",
+                    "month": "",
+                    "year": "",
+                    "all": ""
+                },
+                "period_previous": {
+                    "day": "",
+                    "week": "",
+                    "month": "",
+                    "year": "",
+                    "all": ""
+                },
+                "highlight": {
+                    "climber": "",
+                    "climber_help": "",
+                    "consistent": "",
+                    "consistent_help": "",
+                    "newcomer": "",
+                    "newcomer_help": "",
+                    "days": ""
+                },
+                "find_me": "",
+                "find_me_failed": "",
+                "moved_new": "",
+                "moved_new_tooltip": "",
+                "moved_up": "",
+                "moved_down": "",
+                "to_next": "",
+                "ordinal": {
+                    "one": "",
+                    "two": "",
+                    "few": "",
+                    "other": "",
+                    "zero": "",
+                    "many": ""
+                }
             },
             "notification": {
                 "upvote": "{username} hääletas sinu postituse poolt",
@@ -30,8 +69,8 @@
                 "card": {
                     "points": "{count, plural, one { {count} punkt} other {{count} punkti}}"
                 },
-                "rank": "{rank}",
-                "votes_link": "Hääli"
+                "votes_link": "Hääli",
+                "rank": "{rank}"
             },
             "modal": {
                 "downvotes_label": "Vastu hääletajad:",
@@ -47,7 +86,8 @@
             "post": {
                 "upvote_button": "Hääleta posti pool",
                 "downvote_button": "Hääleta posti vastu"
-            }
+            },
+            "vote_title": "Näita, kes jääletas"
         },
         "admin": {
             "permissions": {
@@ -58,42 +98,101 @@
                 "upvote_notifications": "Saa teavitus poolt hääletamise kohta",
                 "downvote_notifications": "Saa teavitus vastu hääletamise kohta"
             },
+            "tabs": {
+                "voting": "",
+                "leaderboard": "",
+                "rewards": ""
+            },
+            "sections": {
+                "rules": {
+                    "label": "",
+                    "description": ""
+                },
+                "appearance": {
+                    "label": "",
+                    "description": ""
+                },
+                "likes": {
+                    "label": "",
+                    "description": ""
+                },
+                "opening_view": {
+                    "label": "",
+                    "description": ""
+                },
+                "exclusions": {
+                    "label": "",
+                    "description": ""
+                },
+                "images": {
+                    "label": "",
+                    "description": ""
+                },
+                "ranks": {
+                    "label": "",
+                    "description": ""
+                },
+                "groups": {
+                    "label": "",
+                    "description": ""
+                }
+            },
             "page": {
                 "rankings": {
-                    "blocked": {
-                        "placeholder": "admin, kasutaja1, kasutaja2",
-                        "title": "Ignoreeritud kasutajad",
+                    "default_metric": {
+                        "title": "",
                         "help": ""
                     },
-                    "title": "Hinnangute lehekülg",
-                    "enable": "Luba kohandatud piltide kasutamine",
+                    "default_period": {
+                        "title": "",
+                        "help": ""
+                    },
+                    "excluded_users": {
+                        "title": "",
+                        "help": "",
+                        "select": "",
+                        "remove": ""
+                    },
+                    "excluded_groups": {
+                        "title": "",
+                        "help": ""
+                    },
+                    "exclude_suspended": "",
+                    "exclude_suspended_help": "",
                     "custom_image_1": "1. koha pilt",
                     "custom_image_2": "Teise koha pilt",
-                    "custom_image_3": "3. koha pilt"
+                    "custom_image_3": "3. koha pilt",
+                    "blocked": {
+                        "placeholder": "admin, kasutaja1, kasutaja2",
+                        "title": "Ignoreeritud kasutajad"
+                    },
+                    "title": "Hinnangute lehekülg",
+                    "enable": "Luba kohandatud piltide kasutamine"
                 },
                 "alt_votes": {
                     "icon_name": "Alternatiivse paigutuse ikooni nimi"
                 },
                 "votes": {
-                    "points_title": "Punktide kohahoidja",
-                    "points_placeholder": "Punkte: ",
-                    "color_holder": "#ffffff",
+                    "enabled_tags": "",
+                    "enabled_tags_help": "",
                     "auto_upvote": "",
                     "rate_limit": "Sunni peale hääletamiste limiit (10 sekundit)",
                     "discussion_page": "Näita vestluste nimekirjas kokku antud häälte arvu",
                     "alternate_layout": "Kasuta vestluste nimekirjas alternatiivset hääletamise paigutust",
                     "alternate_post_layout": "Kasuta postitustes alternatiiveset hääletamise paigutust",
-                    "title": "Hääli",
-                    "vote_color": "Hindamise värv",
                     "icon_name": "Üles/Alla hääletamise ikoon",
                     "icon_help": "Sisesta ükskõik, mis Font-Awesome ikoon järelliitega -up ja -down. Näiteks : arrow, thumbs, chevron",
                     "icon_preview_upvote": "",
                     "icon_preview_downvote": "",
                     "upvotes_only": "Luba ainult poolt hääletamine",
                     "first_post_only": "Luba ainult vestluse esimese postituse üles või alla hääletamist",
-                    "allow_self_votes": "Kasutajad võivad omaenda postitusele hääle anda"
+                    "allow_self_votes": "Kasutajad võivad omaenda postitusele hääle anda",
+                    "points_title": "Punktide kohahoidja",
+                    "points_placeholder": "Punkte: ",
+                    "color_holder": "#ffffff",
+                    "title": "Hääli",
+                    "vote_color": "Hindamise värv"
                 },
-                "save_settings": "Salvesta seaded",
                 "convert": {
                     "button": "Konverdi meeldimised poolt hääletusteks",
                     "help": "",
@@ -101,27 +200,31 @@
                     "converted": "Kõik {number} meeldimist on teisendatud"
                 },
                 "ranks": {
-                    "title": "Tasemed",
-                    "ranks": "Kohandatud tasemed",
                     "number_title": "",
+                    "add": "",
+                    "delete": "",
                     "help": {
-                        "color": "#ffffff",
                         "help": "",
                         "points": "Punkte",
-                        "name": "Nimi"
-                    }
+                        "name": "Nimi",
+                        "color": "#ffffff"
+                    },
+                    "title": "Tasemed",
+                    "ranks": "Kohandatud tasemed"
                 },
                 "groups": {
-                    "title": "Automaatselt määratud grupid",
                     "help": "Valitud grupid lisatakse või eemaldatakse vajaduse korral automaatselt, kui kasutaja punktide arv muutub. Kui tegid seadistuses muudatusi, käivita olemasolevate kasutajate uuendamiseks käsk <code>php flarum fof:gamification:assign-groups</code>. Kui soovid reegli kustutada ja kõik kasutajad grupist eemaldada, määra nii miinimum- kui ka maksimumväärtuseks tühi string, salvesta seaded ja käivita käsureakäsk. Lõpuks võid reegli seadetest täielikult kustutada.\n",
+                    "choose": "",
                     "column": {
                         "group": "Grupp",
                         "minPoints": "Punkte minimaalselt (kaasa arvatud)",
                         "maxPoints": "Punkte maksimaalselt (kaasa arvatud)"
                     },
                     "add": "Lisa uus reegel",
-                    "delete": "Kustuta reegel"
-                }
+                    "delete": "Kustuta reegel",
+                    "title": "Automaatselt määratud grupid"
+                },
+                "save_settings": "Salvesta seaded"
             }
         },
         "email": {
@@ -130,6 +233,66 @@
             },
             "subject": {
                 "postVoted": "{display_name} hindas sinu postitust"
+            }
+        },
+        "lib": {
+            "leaderboard": {
+                "metric": {
+                    "votes": "",
+                    "upvotes": "",
+                    "posts": "",
+                    "discussions": ""
+                },
+                "period": {
+                    "day": "",
+                    "week": "",
+                    "month": "",
+                    "year": "",
+                    "all": ""
+                }
+            },
+            "gambits": {
+                "trending": {
+                    "key": ""
+                }
+            }
+        }
+    },
+    "core": {
+        "email": {
+            "notification": {
+                "types": {
+                    "vote": ""
+                }
+            }
+        },
+        "forum": {
+            "index_sort": {
+                "hot_button": "Trendikas",
+                "votes_button": "Üles hääletamised"
+            }
+        }
+    },
+    "flarum-audit": {
+        "lib": {
+            "browser": {
+                "fof-gamification": {
+                    "rank_created": "",
+                    "rank_updated": "",
+                    "rank_deleted": "",
+                    "likes_converted": ""
+                }
+            }
+        }
+    },
+    "flarum-gdpr": {
+        "lib": {
+            "data": {
+                "gamificationvotes": {
+                    "export_description": "",
+                    "anonymize_description": "",
+                    "delete_description": ""
+                }
             }
         }
     },

@@ -1,16 +1,11 @@
 {
-    "core": {
-        "forum": {
-            "index_sort": {
-                "hot_button": "Тенденция",
-                "votes_button": "Одобрения"
-            }
-        }
-    },
     "fof-gamification": {
         "forum": {
+            "index_sort": {
+                "trending_button": "",
+                "votes_button": ""
+            },
             "votes": "Гласове",
-            "vote_title": "Покажи кой е гласувал",
             "nav": {
                 "name": "Рангове"
             },
@@ -18,6 +13,50 @@
                 "rank": "Място",
                 "name": "Потребител",
                 "amount": "Точки"
+            },
+            "leaderboard": {
+                "metric_label": "",
+                "period_label": "",
+                "empty": "",
+                "you": "",
+                "period_phrase": {
+                    "day": "",
+                    "week": "",
+                    "month": "",
+                    "year": "",
+                    "all": ""
+                },
+                "period_previous": {
+                    "day": "",
+                    "week": "",
+                    "month": "",
+                    "year": "",
+                    "all": ""
+                },
+                "highlight": {
+                    "climber": "",
+                    "climber_help": "",
+                    "consistent": "",
+                    "consistent_help": "",
+                    "newcomer": "",
+                    "newcomer_help": "",
+                    "days": ""
+                },
+                "find_me": "",
+                "find_me_failed": "",
+                "moved_new": "",
+                "moved_new_tooltip": "",
+                "moved_up": "",
+                "moved_down": "",
+                "to_next": "",
+                "ordinal": {
+                    "one": "",
+                    "two": "",
+                    "few": "",
+                    "other": "",
+                    "zero": "",
+                    "many": ""
+                }
             },
             "notification": {
                 "upvote": "{username} одобри вашата публикация",
@@ -30,8 +69,8 @@
                 "card": {
                     "points": "{count, plural, one { {count} точка} other {{count} точки}}"
                 },
-                "rank": "{rank}",
-                "votes_link": "Гласове"
+                "votes_link": "Гласове",
+                "rank": "{rank}"
             },
             "modal": {
                 "downvotes_label": "Гласували против:",
@@ -47,7 +86,8 @@
             "post": {
                 "upvote_button": "Одобряване на пост",
                 "downvote_button": "Неодобряване на пост"
-            }
+            },
+            "vote_title": "Покажи кой е гласувал"
         },
         "admin": {
             "permissions": {
@@ -58,42 +98,102 @@
                 "upvote_notifications": "Получаване на съобщение при одобрение",
                 "downvote_notifications": "Получаване на съобщение при неодобрение"
             },
+            "tabs": {
+                "voting": "",
+                "leaderboard": "",
+                "rewards": ""
+            },
+            "sections": {
+                "rules": {
+                    "label": "",
+                    "description": ""
+                },
+                "appearance": {
+                    "label": "",
+                    "description": ""
+                },
+                "likes": {
+                    "label": "",
+                    "description": ""
+                },
+                "opening_view": {
+                    "label": "",
+                    "description": ""
+                },
+                "exclusions": {
+                    "label": "",
+                    "description": ""
+                },
+                "images": {
+                    "label": "",
+                    "description": ""
+                },
+                "ranks": {
+                    "label": "",
+                    "description": ""
+                },
+                "groups": {
+                    "label": "",
+                    "description": ""
+                }
+            },
             "page": {
                 "rankings": {
+                    "default_metric": {
+                        "title": "",
+                        "help": ""
+                    },
+                    "default_period": {
+                        "title": "",
+                        "help": ""
+                    },
+                    "excluded_users": {
+                        "title": "",
+                        "help": "",
+                        "select": "",
+                        "remove": ""
+                    },
+                    "excluded_groups": {
+                        "title": "",
+                        "help": ""
+                    },
+                    "exclude_suspended": "",
+                    "exclude_suspended_help": "",
+                    "custom_image_1": "Изображение на 1-во място",
+                    "custom_image_2": "Изображение на 2-ро място",
+                    "custom_image_3": "Изображение на 3-то място",
                     "blocked": {
                         "placeholder": "админ, потребител1, потребител2",
                         "title": "Игнорирани потребители",
                         "help": "Тези потребители няма да бъдат показани на страницата за рангове. Потребителските имена трябва да бъдат разделени със запетая, последвана от интервал."
                     },
                     "title": "Страница с рангове",
-                    "enable": "Активиране на персонализирани изображения",
-                    "custom_image_1": "Изображение на 1-во място",
-                    "custom_image_2": "Изображение на 2-ро място",
-                    "custom_image_3": "Изображение на 3-то място"
+                    "enable": "Активиране на персонализирани изображения"
                 },
                 "alt_votes": {
                     "icon_name": "Име на иконката за алтернативно оформление"
                 },
                 "votes": {
-                    "points_title": "Заместител за точки",
-                    "points_placeholder": "Точки: ",
-                    "color_holder": "#ffffff",
+                    "enabled_tags": "",
+                    "enabled_tags_help": "",
                     "auto_upvote": "Автоматично одобряване на публикации, когато бъдат публикувани",
                     "rate_limit": "Налагане на лимит за гласуване (10 секунди)",
                     "discussion_page": "Показване на общия брой гласове на оригиналната публикация в списъка с дискусии",
                     "alternate_layout": "Използвайте алтернативно оформление за гласуване в списъка с дискусии",
                     "alternate_post_layout": "Използвайте алтернативно оформление за гласуване на публикации",
-                    "title": "Гласове",
-                    "vote_color": "Гласуван цвят",
                     "icon_name": "Иконка за одобрение/неодобрение",
                     "icon_help": "Въведете произволна икона на Font-Awesome със суфикс -up и -down. Примери: стрелка, палци, шеврон",
                     "icon_preview_upvote": "",
                     "icon_preview_downvote": "",
                     "upvotes_only": "Разрешете само гласуване \"За\"",
                     "first_post_only": "Разрешете само гласуване за/против в първата публикациа в дадена дискусия",
-                    "allow_self_votes": "Потребителите могат да гласуват в собствените си публикации"
+                    "allow_self_votes": "Потребителите могат да гласуват в собствените си публикации",
+                    "points_title": "Заместител за точки",
+                    "points_placeholder": "Точки: ",
+                    "color_holder": "#ffffff",
+                    "title": "Гласове",
+                    "vote_color": "Гласуван цвят"
                 },
-                "save_settings": "Запазване на промените",
                 "convert": {
                     "button": "Конвертиране на харесвания в гласувал \"За\"",
                     "help": "",
@@ -101,27 +201,31 @@
                     "converted": "Всички {number} харесвания бяха преобразувани успешно"
                 },
                 "ranks": {
-                    "title": "Рангове",
-                    "ranks": "Персонализирани рангове",
                     "number_title": "Колко значки за ранг трябва да бъдат показани?",
+                    "add": "",
+                    "delete": "",
                     "help": {
-                        "color": "#ffffff",
                         "help": "Въведете необходимия брой гласове за, името на ранга и шестнадесетичния цвят на ранга",
                         "points": "Точки",
-                        "name": "Име"
-                    }
+                        "name": "Име",
+                        "color": "#ffffff"
+                    },
+                    "title": "Рангове",
+                    "ranks": "Персонализирани рангове"
                 },
                 "groups": {
-                    "title": "Автоматично назначени групи",
                     "help": "Избраните групи ще бъдат автоматично добавени или премахнати, ако е необходимо, когато броят точки на даден потребител се промени. Ако сте направили промени в конфигурацията, трябва да изпълните командата <code>php flarum fof:gamification:assign-groups</code>, за да актуализирате съществуващите потребители. Ако искате да изтриете правило и да премахнете всички потребители от групата, задайте както минималните, така и максималните стойности на празен низ, запазете настройките и изпълнете командата от командния ред. Накрая можете да изтриете правилото изцяло от настройките.\n",
+                    "choose": "",
                     "column": {
                         "group": "Група",
                         "minPoints": "Минимални точки (включително)",
                         "maxPoints": "Максимални точки (включително)"
                     },
                     "add": "Добавяне на ново правило",
-                    "delete": "Изтриване на правило"
-                }
+                    "delete": "Изтриване на правило",
+                    "title": "Автоматично назначени групи"
+                },
+                "save_settings": "Запазване на промените"
             }
         },
         "email": {
@@ -131,12 +235,65 @@
             "subject": {
                 "postVoted": "Вашата публикация беше гласувана от {display_name}"
             }
+        },
+        "lib": {
+            "leaderboard": {
+                "metric": {
+                    "votes": "",
+                    "upvotes": "",
+                    "posts": "",
+                    "discussions": ""
+                },
+                "period": {
+                    "day": "",
+                    "week": "",
+                    "month": "",
+                    "year": "",
+                    "all": ""
+                }
+            },
+            "gambits": {
+                "trending": {
+                    "key": ""
+                }
+            }
         }
     },
-    "lib": {
-        "gambits": {
-            "hot": {
-                "key": ""
+    "core": {
+        "email": {
+            "notification": {
+                "types": {
+                    "vote": ""
+                }
+            }
+        },
+        "forum": {
+            "index_sort": {
+                "hot_button": "Тенденция",
+                "votes_button": "Одобрения"
+            }
+        }
+    },
+    "flarum-audit": {
+        "lib": {
+            "browser": {
+                "fof-gamification": {
+                    "rank_created": "",
+                    "rank_updated": "",
+                    "rank_deleted": "",
+                    "likes_converted": ""
+                }
+            }
+        }
+    },
+    "flarum-gdpr": {
+        "lib": {
+            "data": {
+                "gamificationvotes": {
+                    "export_description": "",
+                    "anonymize_description": "",
+                    "delete_description": ""
+                }
             }
         }
     }

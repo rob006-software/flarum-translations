@@ -1,16 +1,11 @@
 {
-    "core": {
-        "forum": {
-            "index_sort": {
-                "hot_button": "Tendenza",
-                "votes_button": "Voto Positivo"
-            }
-        }
-    },
     "fof-gamification": {
         "forum": {
+            "index_sort": {
+                "trending_button": "",
+                "votes_button": ""
+            },
             "votes": "Voti",
-            "vote_title": "Mostra i votanti",
             "nav": {
                 "name": "Classifica"
             },
@@ -18,6 +13,50 @@
                 "rank": "Posizione",
                 "name": "Utente",
                 "amount": "Punti"
+            },
+            "leaderboard": {
+                "metric_label": "",
+                "period_label": "",
+                "empty": "",
+                "you": "",
+                "period_phrase": {
+                    "day": "",
+                    "week": "",
+                    "month": "",
+                    "year": "",
+                    "all": ""
+                },
+                "period_previous": {
+                    "day": "",
+                    "week": "",
+                    "month": "",
+                    "year": "",
+                    "all": ""
+                },
+                "highlight": {
+                    "climber": "",
+                    "climber_help": "",
+                    "consistent": "",
+                    "consistent_help": "",
+                    "newcomer": "",
+                    "newcomer_help": "",
+                    "days": ""
+                },
+                "find_me": "",
+                "find_me_failed": "",
+                "moved_new": "",
+                "moved_new_tooltip": "",
+                "moved_up": "",
+                "moved_down": "",
+                "to_next": "",
+                "ordinal": {
+                    "one": "",
+                    "two": "",
+                    "few": "",
+                    "other": "",
+                    "zero": "",
+                    "many": ""
+                }
             },
             "notification": {
                 "upvote": "{username} ha dato un voto positivo al tuo messaggio",
@@ -30,8 +69,8 @@
                 "card": {
                     "points": "{count, plural, one { {count} punto} other {{count} punti}}"
                 },
-                "rank": "{rank}",
-                "votes_link": "Voti"
+                "votes_link": "Voti",
+                "rank": "{rank}"
             },
             "modal": {
                 "downvotes_label": "Votanti contro:",
@@ -47,7 +86,8 @@
             "post": {
                 "upvote_button": "Vota post",
                 "downvote_button": "Vota a sfavore"
-            }
+            },
+            "vote_title": "Mostra i votanti"
         },
         "admin": {
             "permissions": {
@@ -58,42 +98,102 @@
                 "upvote_notifications": "Ricevi notifiche su upvote",
                 "downvote_notifications": "Ricevi notifiche su downvote"
             },
+            "tabs": {
+                "voting": "",
+                "leaderboard": "",
+                "rewards": ""
+            },
+            "sections": {
+                "rules": {
+                    "label": "",
+                    "description": ""
+                },
+                "appearance": {
+                    "label": "",
+                    "description": ""
+                },
+                "likes": {
+                    "label": "",
+                    "description": ""
+                },
+                "opening_view": {
+                    "label": "",
+                    "description": ""
+                },
+                "exclusions": {
+                    "label": "",
+                    "description": ""
+                },
+                "images": {
+                    "label": "",
+                    "description": ""
+                },
+                "ranks": {
+                    "label": "",
+                    "description": ""
+                },
+                "groups": {
+                    "label": "",
+                    "description": ""
+                }
+            },
             "page": {
                 "rankings": {
+                    "default_metric": {
+                        "title": "",
+                        "help": ""
+                    },
+                    "default_period": {
+                        "title": "",
+                        "help": ""
+                    },
+                    "excluded_users": {
+                        "title": "",
+                        "help": "",
+                        "select": "",
+                        "remove": ""
+                    },
+                    "excluded_groups": {
+                        "title": "",
+                        "help": ""
+                    },
+                    "exclude_suspended": "",
+                    "exclude_suspended_help": "",
+                    "custom_image_1": "Immagine 1° posizione",
+                    "custom_image_2": "Immagine 2° posizione",
+                    "custom_image_3": "Immagine 3° posizione",
                     "blocked": {
                         "placeholder": "admin, utente1, utente2",
                         "title": "Ignora utenti",
                         "help": "Questi utenti non verranno mostrati nella classifica. I nomi utente devono essere separati da una virgola seguita da uno spazio."
                     },
                     "title": "Pagina della classifica",
-                    "enable": "Attiva immagini personalizzate",
-                    "custom_image_1": "Immagine 1° posizione",
-                    "custom_image_2": "Immagine 2° posizione",
-                    "custom_image_3": "Immagine 3° posizione"
+                    "enable": "Attiva immagini personalizzate"
                 },
                 "alt_votes": {
                     "icon_name": "Layout nome icona Alt"
                 },
                 "votes": {
-                    "points_title": "Punti (Segnaposto)",
-                    "points_placeholder": "Punti: ",
-                    "color_holder": "#ffffff",
+                    "enabled_tags": "",
+                    "enabled_tags_help": "",
                     "auto_upvote": "Dai un voto positivo automatico quando i messaggi vengono postati",
                     "rate_limit": "Applica un tempo limite per votare (10 secondi)",
                     "discussion_page": "Mostra i voti totali del messaggio originale nella lista delle discussioni",
                     "alternate_layout": "Usa layout alternativo dei voti nella lista discussioni",
                     "alternate_post_layout": "Usa layout alternativo dei voti nei post",
-                    "title": "Voti",
-                    "vote_color": "Colore del voto",
                     "icon_name": "Icona voto positivo/negativo",
                     "icon_help": "Inserisci una qualsiasi icona di FontAwesome che è seguita con il suffisso -up e -down. Esempio: arrow, thumbs, chevron",
                     "icon_preview_upvote": "",
                     "icon_preview_downvote": "",
                     "upvotes_only": "Permetti solo voti positivi",
                     "first_post_only": "Consenti solo voti su/giù nel primo post di una discussione",
-                    "allow_self_votes": "Gli utenti possono votare i propri post"
+                    "allow_self_votes": "Gli utenti possono votare i propri post",
+                    "points_title": "Punti (Segnaposto)",
+                    "points_placeholder": "Punti: ",
+                    "color_holder": "#ffffff",
+                    "title": "Voti",
+                    "vote_color": "Colore del voto"
                 },
-                "save_settings": "Salva impostazioni",
                 "convert": {
                     "button": "Converti mi piace in voti positivi",
                     "help": "",
@@ -101,27 +201,31 @@
                     "converted": "Tutti i voti sono stati convertiti ({number})"
                 },
                 "ranks": {
-                    "title": "Grado",
-                    "ranks": "Grado personalizzato",
                     "number_title": "Quandi badge dovrebbero essere mostrati?",
+                    "add": "",
+                    "delete": "",
                     "help": {
-                        "color": "#ffffff",
                         "help": "Inserisci il numero richiesto di voti positivi, il nome del rango e il colore del rango in hex",
                         "points": "Punti",
-                        "name": "Nome"
-                    }
+                        "name": "Nome",
+                        "color": "#ffffff"
+                    },
+                    "title": "Grado",
+                    "ranks": "Grado personalizzato"
                 },
                 "groups": {
-                    "title": "Gruppi assegnati automaticamente",
                     "help": "I gruppi selezionati verranno automaticamente aggiunti o rimossi in base alle esigenze quando il numero di punti di un utente cambia. Se hai apportato modifiche alla configurazione, dovresti eseguire il comando <code>php flarum fof:gamification:assign-groups</code> per aggiornare gli utenti esistenti. Se desideri eliminare una regola e rimuovere tutti gli utenti dal gruppo, imposta i valori minimo e massimo su una stringa vuota, salva le impostazioni ed esegui il comando della riga di comando. Infine puoi eliminare completamente la regola dalle impostazioni.\n",
+                    "choose": "",
                     "column": {
                         "group": "Gruppo",
                         "minPoints": "Punti minimi (compreso)",
                         "maxPoints": "Punti massimi (compreso)"
                     },
                     "add": "Aggiungi nuova regola",
-                    "delete": "Cancella regola"
-                }
+                    "delete": "Cancella regola",
+                    "title": "Gruppi assegnati automaticamente"
+                },
+                "save_settings": "Salva impostazioni"
             }
         },
         "email": {
@@ -131,12 +235,65 @@
             "subject": {
                 "postVoted": "Il tuo post è stato votato da {display_name}"
             }
+        },
+        "lib": {
+            "leaderboard": {
+                "metric": {
+                    "votes": "",
+                    "upvotes": "",
+                    "posts": "",
+                    "discussions": ""
+                },
+                "period": {
+                    "day": "",
+                    "week": "",
+                    "month": "",
+                    "year": "",
+                    "all": ""
+                }
+            },
+            "gambits": {
+                "trending": {
+                    "key": ""
+                }
+            }
         }
     },
-    "lib": {
-        "gambits": {
-            "hot": {
-                "key": ""
+    "core": {
+        "email": {
+            "notification": {
+                "types": {
+                    "vote": ""
+                }
+            }
+        },
+        "forum": {
+            "index_sort": {
+                "hot_button": "Tendenza",
+                "votes_button": "Voto Positivo"
+            }
+        }
+    },
+    "flarum-audit": {
+        "lib": {
+            "browser": {
+                "fof-gamification": {
+                    "rank_created": "",
+                    "rank_updated": "",
+                    "rank_deleted": "",
+                    "likes_converted": ""
+                }
+            }
+        }
+    },
+    "flarum-gdpr": {
+        "lib": {
+            "data": {
+                "gamificationvotes": {
+                    "export_description": "",
+                    "anonymize_description": "",
+                    "delete_description": ""
+                }
             }
         }
     }

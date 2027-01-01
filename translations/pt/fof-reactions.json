@@ -2,7 +2,6 @@
     "fof-reactions": {
         "forum": {
             "disabled-reaction": "Não podes usar esta reação agora, por favor atualiza a página",
-            "warning": "A tua reação foi convertida",
             "notification": "{username} reagiu com {reaction} à tua publicação",
             "message_notification": "",
             "settings": {
@@ -25,7 +24,8 @@
             "react_button_label": "Reagir",
             "unreact_button_label": "Remover reação",
             "reaction_button_label": "Reagir com {reaction}",
-            "reacted_with_label": "{count, plural, one {{reaction} (# reação)} other {{reaction} (# reações)}}"
+            "reacted_with_label": "{count, plural, one {{reaction} (# reação)} other {{reaction} (# reações)}}",
+            "warning": "A tua reação foi convertida"
         },
         "admin": {
             "permissions": {
@@ -75,6 +75,13 @@
                     "allow-anonymous-help": "Se ativado, os convidados e utilizadores anónimos poderão reagir às publicações. Nota que as reações anónimas não serão associadas a um perfil de utilizador e serão agregadas na lista de reações.",
                     "show-reaction-times": "",
                     "show-reaction-times-help": "",
+                    "limits": {
+                        "legend": "",
+                        "help": "",
+                        "member-label": "",
+                        "guest-label": "",
+                        "guest-help": ""
+                    },
                     "integrations": {
                         "legend": "Integrações",
                         "warning": "A mesma reação <strong>não pode</strong> ser convertida num gosto <strong>e</strong> num voto a favor",

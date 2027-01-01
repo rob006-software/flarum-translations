@@ -2,7 +2,6 @@
     "fof-reactions": {
         "forum": {
             "disabled-reaction": "Vous ne pouvez pas utiliser cette réaction pour le moment, veuillez actualiser la page",
-            "warning": "Votre réaction a été convertie",
             "notification": "{username} a réagi avec {reaction} à votre message",
             "message_notification": "{username} a réagi avec {reaction} à votre message",
             "settings": {
@@ -25,7 +24,8 @@
             "react_button_label": "Réagir",
             "unreact_button_label": "Supprimer la réaction",
             "reaction_button_label": "Réagir avec {reaction}",
-            "reacted_with_label": "{count, plural, one {{reaction} (# réaction)} other {{reaction} (# réactions)}}"
+            "reacted_with_label": "{count, plural, one {{reaction} (# réaction)} other {{reaction} (# réactions)}}",
+            "warning": "Votre réaction a été convertie"
         },
         "admin": {
             "permissions": {
@@ -75,6 +75,13 @@
                     "allow-anonymous-help": "Si cette option est activée, les invités et les utilisateurs anonymes pourront réagir aux messages. Les réactions anonymes ne seront pas liées à un profil d'utilisateur et seront regroupées dans la liste des réactions.",
                     "show-reaction-times": "Afficher quand les gens ont réagi",
                     "show-reaction-times-help": "Affiche l'heure à côté de chaque nom dans la liste des personnes ayant réagi, pour tous ceux qui peuvent voir cette liste. Les réactions antérieures à la mise en place de l’enregistrement des heures ne comportent pas cette indication.",
+                    "limits": {
+                        "legend": "",
+                        "help": "",
+                        "member-label": "",
+                        "guest-label": "",
+                        "guest-help": ""
+                    },
                     "integrations": {
                         "legend": "Intégrations",
                         "warning": "La même réaction <strong>ne peut pas</strong> être convertie en un « j'aime » <strong>et</strong> en un vote positif",

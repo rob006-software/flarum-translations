@@ -2,7 +2,6 @@
     "fof-reactions": {
         "forum": {
             "disabled-reaction": "当前无法戳这个表情，请刷新页面",
-            "warning": "你的表情已被转换",
             "notification": "{username} 给你的帖子戳了 {reaction}",
             "message_notification": "",
             "settings": {
@@ -25,7 +24,8 @@
             "react_button_label": "戳表情",
             "unreact_button_label": "取消表情",
             "reaction_button_label": "戳 {reaction}",
-            "reacted_with_label": "{count, plural, other {{reaction}（#）}}"
+            "reacted_with_label": "{count, plural, other {{reaction}（#）}}",
+            "warning": "你的表情已被转换"
         },
         "admin": {
             "permissions": {
@@ -75,6 +75,13 @@
                     "allow-anonymous-help": "开启后，游客和匿名用户也可以给帖子戳表情。匿名表情不会关联到用户资料，但会在表情列表中合并统计。",
                     "show-reaction-times": "",
                     "show-reaction-times-help": "",
+                    "limits": {
+                        "legend": "",
+                        "help": "",
+                        "member-label": "",
+                        "guest-label": "",
+                        "guest-help": ""
+                    },
                     "integrations": {
                         "legend": "扩展联动",
                         "warning": "同一种表情<strong>不能</strong>同时转换为点赞<strong>和</strong>赞同票",

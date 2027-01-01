@@ -1,16 +1,11 @@
 {
-    "core": {
-        "forum": {
-            "index_sort": {
-                "hot_button": "Набирающее популярность",
-                "votes_button": "Одобрения"
-            }
-        }
-    },
     "fof-gamification": {
         "forum": {
+            "index_sort": {
+                "trending_button": "",
+                "votes_button": ""
+            },
             "votes": "Голосов",
-            "vote_title": "Посмотреть проголосовавших",
             "nav": {
                 "name": "Ранги"
             },
@@ -18,6 +13,50 @@
                 "rank": "Место",
                 "name": "Пользователь",
                 "amount": "Очков"
+            },
+            "leaderboard": {
+                "metric_label": "",
+                "period_label": "",
+                "empty": "",
+                "you": "",
+                "period_phrase": {
+                    "day": "",
+                    "week": "",
+                    "month": "",
+                    "year": "",
+                    "all": ""
+                },
+                "period_previous": {
+                    "day": "",
+                    "week": "",
+                    "month": "",
+                    "year": "",
+                    "all": ""
+                },
+                "highlight": {
+                    "climber": "",
+                    "climber_help": "",
+                    "consistent": "",
+                    "consistent_help": "",
+                    "newcomer": "",
+                    "newcomer_help": "",
+                    "days": ""
+                },
+                "find_me": "",
+                "find_me_failed": "",
+                "moved_new": "",
+                "moved_new_tooltip": "",
+                "moved_up": "",
+                "moved_down": "",
+                "to_next": "",
+                "ordinal": {
+                    "one": "",
+                    "two": "",
+                    "few": "",
+                    "other": "",
+                    "zero": "",
+                    "many": ""
+                }
             },
             "notification": {
                 "upvote": "{username} одобрил ваше сообщение",
@@ -30,8 +69,8 @@
                 "card": {
                     "points": "{count, plural, one { {count} баллов} other {{count} баллов}}"
                 },
-                "rank": "{rank}",
-                "votes_link": "Голосов"
+                "votes_link": "Голосов",
+                "rank": "{rank}"
             },
             "modal": {
                 "downvotes_label": "Голосовавшие против:",
@@ -47,7 +86,8 @@
             "post": {
                 "upvote_button": "Одобрить",
                 "downvote_button": "Неодобрить"
-            }
+            },
+            "vote_title": "Посмотреть проголосовавших"
         },
         "admin": {
             "permissions": {
@@ -58,42 +98,102 @@
                 "upvote_notifications": "Получать уведомления об одобрениях",
                 "downvote_notifications": "Получать уведомления о неодобрениях"
             },
+            "tabs": {
+                "voting": "",
+                "leaderboard": "",
+                "rewards": ""
+            },
+            "sections": {
+                "rules": {
+                    "label": "",
+                    "description": ""
+                },
+                "appearance": {
+                    "label": "",
+                    "description": ""
+                },
+                "likes": {
+                    "label": "",
+                    "description": ""
+                },
+                "opening_view": {
+                    "label": "",
+                    "description": ""
+                },
+                "exclusions": {
+                    "label": "",
+                    "description": ""
+                },
+                "images": {
+                    "label": "",
+                    "description": ""
+                },
+                "ranks": {
+                    "label": "",
+                    "description": ""
+                },
+                "groups": {
+                    "label": "",
+                    "description": ""
+                }
+            },
             "page": {
                 "rankings": {
+                    "default_metric": {
+                        "title": "",
+                        "help": ""
+                    },
+                    "default_period": {
+                        "title": "",
+                        "help": ""
+                    },
+                    "excluded_users": {
+                        "title": "",
+                        "help": "",
+                        "select": "",
+                        "remove": ""
+                    },
+                    "excluded_groups": {
+                        "title": "",
+                        "help": ""
+                    },
+                    "exclude_suspended": "",
+                    "exclude_suspended_help": "",
+                    "custom_image_1": "Изображение для 1-го места",
+                    "custom_image_2": "Изображение для 2-го места",
+                    "custom_image_3": "Изображение для 3-го места",
                     "blocked": {
                         "placeholder": "admin, user1, user2",
                         "title": "Игнорируемых участников",
                         "help": "Эти пользователи не будут отображаться на странице рейтинга. Имена пользователей следует указывать через запятую и пробел."
                     },
                     "title": "Страница рангов",
-                    "enable": "Разрешить пользовательские изображения",
-                    "custom_image_1": "Изображение для 1-го места",
-                    "custom_image_2": "Изображение для 2-го места",
-                    "custom_image_3": "Изображение для 3-го места"
+                    "enable": "Разрешить пользовательские изображения"
                 },
                 "alt_votes": {
                     "icon_name": "Имя иконки альтернативной раскладки"
                 },
                 "votes": {
-                    "points_title": "Поле отображения очков",
-                    "points_placeholder": "Очков: ",
-                    "color_holder": "#ffffff",
+                    "enabled_tags": "",
+                    "enabled_tags_help": "",
                     "auto_upvote": "Авто-одобрение сообщений при отправке",
                     "rate_limit": "Установить предел частоты голосования (10 сек)",
                     "discussion_page": "Показать общее число голосов начального сообщения в списке обсуждений",
                     "alternate_layout": "Использовать альтернативную раскладку голосования в списке тем",
                     "alternate_post_layout": "Использовать альтернативную раскладку голосования в сообщениях",
-                    "title": "Голосов",
-                    "vote_color": "Цвет голоса",
                     "icon_name": "Иконка одобрения/неодобрения",
                     "icon_help": "Введите иконку шрифта Font-Awesome, позволяющую различать направления вверх/вниз. Например: стрелка, большой палец, нашивка",
                     "icon_preview_upvote": "Одобрение",
                     "icon_preview_downvote": "Неодобрение",
                     "upvotes_only": "Разрешены только одобрения",
                     "first_post_only": "Разрешить голосовать за и против только в первом сообщении темы",
-                    "allow_self_votes": "Пользователи могут голосовать за свои собственные сообщения"
+                    "allow_self_votes": "Пользователи могут голосовать за свои собственные сообщения",
+                    "points_title": "Поле отображения очков",
+                    "points_placeholder": "Очков: ",
+                    "color_holder": "#ffffff",
+                    "title": "Голосов",
+                    "vote_color": "Цвет голоса"
                 },
-                "save_settings": "Сохранить настройки",
                 "convert": {
                     "button": "Преобразовать лайки в одобрения",
                     "help": "Преобразовать ваши прежние лайки из flarum/likes в голоса «за» и пересчитать рейтинг активности для всех текущих тем.",
@@ -101,27 +201,31 @@
                     "converted": "Успешно конвертированы все {number} лайки"
                 },
                 "ranks": {
-                    "title": "Ранги",
-                    "ranks": "Пользовательские ранги",
                     "number_title": "Сколько лычек ранга следует отображать?",
+                    "add": "",
+                    "delete": "",
                     "help": {
-                        "color": "#ffffff",
                         "help": "Введите необходимое число одобрений, наименование ранга и HEX-код цвета ранга",
                         "points": "Очков",
-                        "name": "Имя"
-                    }
+                        "name": "Имя",
+                        "color": "#ffffff"
+                    },
+                    "title": "Ранги",
+                    "ranks": "Пользовательские ранги"
                 },
                 "groups": {
-                    "title": "Автоматически назначенные группы",
                     "help": "Выбранные группы будут автоматически добавлены или убраны по получении пользователем заданного числа баллов. Если вы изменили эту настройку, вам следует выполнить команду <code>php flarum fof:gamification:assign-groups</code> в консоли для обновления существующих пользователей. Если вы хотите удалить это правило и исключить всех пользователей из указанной группы, установите минимальное и максимальное значение в пустую строку, сохраните настройки и выполните приведенную выше консольную команду. После этого правило можно полностью удалить из настроек.\n",
+                    "choose": "",
                     "column": {
                         "group": "Группа",
                         "minPoints": "Минимум сообщений — включительно",
                         "maxPoints": "Максимум сообщений — включительно"
                     },
                     "add": "Добавить новое правило",
-                    "delete": "Удалить правило"
-                }
+                    "delete": "Удалить правило",
+                    "title": "Автоматически назначенные группы"
+                },
+                "save_settings": "Сохранить настройки"
             }
         },
         "email": {
@@ -130,6 +234,66 @@
             },
             "subject": {
                 "postVoted": "{display_name} проголосовал(а) за ваше сообщение"
+            }
+        },
+        "lib": {
+            "leaderboard": {
+                "metric": {
+                    "votes": "",
+                    "upvotes": "",
+                    "posts": "",
+                    "discussions": ""
+                },
+                "period": {
+                    "day": "",
+                    "week": "",
+                    "month": "",
+                    "year": "",
+                    "all": ""
+                }
+            },
+            "gambits": {
+                "trending": {
+                    "key": ""
+                }
+            }
+        }
+    },
+    "core": {
+        "email": {
+            "notification": {
+                "types": {
+                    "vote": ""
+                }
+            }
+        },
+        "forum": {
+            "index_sort": {
+                "hot_button": "Набирающее популярность",
+                "votes_button": "Одобрения"
+            }
+        }
+    },
+    "flarum-audit": {
+        "lib": {
+            "browser": {
+                "fof-gamification": {
+                    "rank_created": "",
+                    "rank_updated": "",
+                    "rank_deleted": "",
+                    "likes_converted": ""
+                }
+            }
+        }
+    },
+    "flarum-gdpr": {
+        "lib": {
+            "data": {
+                "gamificationvotes": {
+                    "export_description": "",
+                    "anonymize_description": "",
+                    "delete_description": ""
+                }
             }
         }
     },

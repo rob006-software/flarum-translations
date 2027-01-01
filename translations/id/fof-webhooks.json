@@ -5,6 +5,7 @@
                 "started": "Memulai diskusi `{1}`",
                 "renamed": {
                     "title": "Mengganti nama diskusi `{1}`",
+                    "title_without_old": "",
                     "description": "Judul baru: {1}"
                 },
                 "hidden": "Sembunyikan diskusi `{1}`",
@@ -28,62 +29,138 @@
                 "registered": "Pengguna baru terdaftar",
                 "renamed": {
                     "title": "Mengubah username dari `{1}`",
+                    "title_without_old": "",
                     "description": "Username baru: {1}"
                 },
-                "deleted": "Pengguna yang dihapus `{1}`"
+                "deleted": "Pengguna yang dihapus `{1}`",
+                "deleted_without_name": ""
             }
         },
         "adapters": {
             "errors": {
                 "404": "Webhook Tidak Ditemukan"
+            },
+            "labels": {
+                "tags": "",
+                "view": ""
             }
         },
         "admin": {
-            "errors": {
-                "service_not_found": "Layanan \"{service}\" tidak dapat ditemukan.",
-                "url_invalid": "URL tidak valid untuk layanan yang dipilih.",
-                "tag_invalid": "Webhook ini dibatasi untuk tag yang tidak valid. Pembatasan tidak akan berlaku. Pastikan hal ini dimaksudkan.",
-                "tag_disabled": "Webhook ini memiliki pembatasan tag yang telah dikonfigurasi. Ekstensi Tag dinonaktifkan. Pembatasan tidak akan berlaku. Pastikan hal ini dimaksudkan."
+            "tabs": {
+                "webhooks": "",
+                "settings": ""
             },
-            "nav": {
-                "desc": "Outgoing webhook yang dapat disesuaikan untuk forum Anda."
+            "sections": {
+                "webhooks": {
+                    "label": "",
+                    "description": ""
+                },
+                "troubleshooting": {
+                    "label": "",
+                    "description": ""
+                }
+            },
+            "webhooks": {
+                "add_button": "",
+                "edit_button": "",
+                "edit_a11y_label": "",
+                "delete_button": "",
+                "delete_a11y_label": "",
+                "delete_confirm_title": "",
+                "delete_confirm_text": "",
+                "retry_button": "",
+                "empty_text": "",
+                "events_text": "",
+                "audience_guests_text": "",
+                "audience_admins_text": "",
+                "any_tag_text": "",
+                "tags_text": "",
+                "no_events_text": "",
+                "unexpected_url_text": "",
+                "unavailable_events_text": ""
+            },
+            "notices": {
+                "sync_queue_title": "",
+                "sync_queue_text": ""
+            },
+            "modal": {
+                "add_title": "",
+                "edit_title": "",
+                "add_button": "",
+                "save_button": "",
+                "connection_heading": "",
+                "service_label": "",
+                "url_label": "",
+                "secret_label": "",
+                "secret_help": "",
+                "secret_placeholder": "",
+                "generate_secret_button": "",
+                "remove_secret_button": "",
+                "keep_secret_button": "",
+                "new_secret_text": "",
+                "removing_secret_text": "",
+                "events_heading": "",
+                "events_description": "",
+                "select_all_button": "",
+                "clear_all_button": "",
+                "filters_heading": "",
+                "audience_label": "",
+                "audience_help": "",
+                "audience_guests_option": "",
+                "audience_admins_option": "",
+                "tags_label": "",
+                "tags_help": "",
+                "tags_disabled_help": "",
+                "choose_tags_button": "",
+                "remove_tags_button": "",
+                "keep_tags_button": "",
+                "deleted_tags_text": "",
+                "remove_deleted_tags_button": "",
+                "message_heading": "",
+                "name_label": "",
+                "name_help": "",
+                "name_data_help": "",
+                "extra_text_label": "",
+                "extra_text_help": "",
+                "max_post_content_length_label": "",
+                "max_post_content_length_help": "",
+                "max_post_content_length_placeholder": "",
+                "use_plain_text_label": "",
+                "use_plain_text_help": "",
+                "include_tags_label": "",
+                "include_tags_help": "",
+                "include_tags_data_label": "",
+                "include_tags_data_help": ""
+            },
+            "errors": {
+                "load_failed": "",
+                "delivery_failed": "",
+                "service_not_found": "Layanan \"{service}\" tidak dapat ditemukan.",
+                "config_invalid": "",
+                "tag_invalid": "Webhook ini dibatasi untuk tag yang tidak valid. Pembatasan tidak akan berlaku. Pastikan hal ini dimaksudkan.",
+                "tag_disabled": "Webhook ini memiliki pembatasan tag yang telah dikonfigurasi. Ekstensi Tag dinonaktifkan. Pembatasan tidak akan berlaku. Pastikan hal ini dimaksudkan.",
+                "url_invalid": "URL tidak valid untuk layanan yang dipilih."
             },
             "settings": {
                 "debug_label": "Debug",
                 "debug_help": "Tambahkan log tambahan ke file log Flarum untuk men-debug masalah dengan webhook dan/atau event yang tidak bekerja dengan benar.",
-                "item": {
-                    "tag_any_label": "Tag apa saja",
-                    "edit_tooltip": "",
-                    "delete_tooltip": "",
-                    "delete_confirm_alert": "",
-                    "create_button": "",
-                    "edit_tags_button": ""
-                },
                 "help": {
+                    "url": "Webhook's endpoint yang akan dieksekusi",
                     "disabled": "Webhook ini dinonaktifkan karena tidak memiliki event yang diaktifkan.",
                     "general": "Di sini Anda dapat menambahkan, mengedit, dan menghapus webhook dari forum Anda.",
-                    "tags": "Anda dapat membatasi webhook ke tag tertentu. Jika Anda memilih tag apa pun, webhook hanya akan diaktifkan jika event tersebut dipicu pada resource yang memiliki salah satu tag yang dipilih.",
-                    "url": "Webhook's endpoint yang akan dieksekusi"
+                    "tags": "Anda dapat membatasi webhook ke tag tertentu. Jika Anda memilih tag apa pun, webhook hanya akan diaktifkan jika event tersebut dipicu pada resource yang memiliki salah satu tag yang dipilih."
                 },
-                "modal": {
-                    "title": "Pengaturan Webhook",
-                    "description": "Di sini Anda memodifikasi event apa yang dijalankan oleh webhook.",
-                    "use_plain_text_label": "Kurangi jumlah pemformatan dalam konten post",
-                    "max_post_content_length_label": "Panjang Maksimum Konten Postingan",
-                    "max_post_content_length_help": "Tetapkan angka untuk membatasi konten postingan di semua event yang berkaitan dengan postingan. Ubah ke 0 atau kosongkan untuk menghilangkan limit.",
-                    "extra_text_label": "Teks tambahan",
-                    "extra_text_help": "Teks tambahan untuk disertakan dalam webhook yang dikirim.",
-                    "group_label": "Grup",
-                    "group_help": "Kirim sumber daya yang dapat dilihat oleh grup ini",
-                    "name_label": "Nama",
-                    "name_help": "Nama webhook. Ini akan digunakan untuk hal-hal seperti username Discord, nama bot Slack, dsb.",
-                    "events_label": "Event",
-                    "include_matching_tags_label": "Sertakan tag yang cocok - untuk webhook yang dikhususkan untuk tag tertentu, tunjukkan tag mana yang cocok dengan event tersebut"
+                "service_help": {
+                    "discord": "",
+                    "slack": "",
+                    "microsoft-teams": "",
+                    "json": ""
                 },
                 "services": {
                     "discord": "Discord",
                     "slack": "Slack",
-                    "microsoft-teams": "Microsoft Teams"
+                    "microsoft-teams": "Microsoft Teams",
+                    "json": ""
                 },
                 "actions": {
                     "flarum": {
@@ -119,8 +196,36 @@
                             "title": "Flarum - Persetujuan",
                             "postwasapproved": "Post Disetujui"
                         }
+                    },
+                    "other": {
+                        "title": ""
+                    },
+                    "unavailable": {
+                        "title": "",
+                        "help": ""
                     }
+                },
+                "item": {
+                    "tag_any_label": "Tag apa saja"
+                },
+                "modal": {
+                    "title": "Pengaturan Webhook",
+                    "description": "Di sini Anda memodifikasi event apa yang dijalankan oleh webhook.",
+                    "use_plain_text_label": "Kurangi jumlah pemformatan dalam konten post",
+                    "max_post_content_length_label": "Panjang Maksimum Konten Postingan",
+                    "max_post_content_length_help": "Tetapkan angka untuk membatasi konten postingan di semua event yang berkaitan dengan postingan. Ubah ke 0 atau kosongkan untuk menghilangkan limit.",
+                    "extra_text_label": "Teks tambahan",
+                    "extra_text_help": "Teks tambahan untuk disertakan dalam webhook yang dikirim.",
+                    "group_label": "Grup",
+                    "group_help": "Kirim sumber daya yang dapat dilihat oleh grup ini",
+                    "name_label": "Nama",
+                    "name_help": "Nama webhook. Ini akan digunakan untuk hal-hal seperti username Discord, nama bot Slack, dsb.",
+                    "events_label": "Event",
+                    "include_matching_tags_label": "Sertakan tag yang cocok - untuk webhook yang dikhususkan untuk tag tertentu, tunjukkan tag mana yang cocok dengan event tersebut"
                 }
+            },
+            "nav": {
+                "desc": "Outgoing webhook yang dapat disesuaikan untuk forum Anda."
             }
         },
         "ref": {
@@ -128,6 +233,17 @@
             "hidden": "Tersembunyi",
             "renamed": "Berganti nama",
             "restored": "Dipulihkan"
+        }
+    },
+    "flarum-audit": {
+        "lib": {
+            "browser": {
+                "fof_webhook": {
+                    "created": "",
+                    "updated": "",
+                    "deleted": ""
+                }
+            }
         }
     }
 }

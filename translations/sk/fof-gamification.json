@@ -1,16 +1,11 @@
 {
-    "core": {
-        "forum": {
-            "index_sort": {
-                "hot_button": "Trendy",
-                "votes_button": ""
-            }
-        }
-    },
     "fof-gamification": {
         "forum": {
+            "index_sort": {
+                "trending_button": "",
+                "votes_button": ""
+            },
             "votes": "",
-            "vote_title": "",
             "nav": {
                 "name": ""
             },
@@ -18,6 +13,50 @@
                 "rank": "",
                 "name": "",
                 "amount": ""
+            },
+            "leaderboard": {
+                "metric_label": "",
+                "period_label": "",
+                "empty": "",
+                "you": "",
+                "period_phrase": {
+                    "day": "",
+                    "week": "",
+                    "month": "",
+                    "year": "",
+                    "all": ""
+                },
+                "period_previous": {
+                    "day": "",
+                    "week": "",
+                    "month": "",
+                    "year": "",
+                    "all": ""
+                },
+                "highlight": {
+                    "climber": "",
+                    "climber_help": "",
+                    "consistent": "",
+                    "consistent_help": "",
+                    "newcomer": "",
+                    "newcomer_help": "",
+                    "days": ""
+                },
+                "find_me": "",
+                "find_me_failed": "",
+                "moved_new": "",
+                "moved_new_tooltip": "",
+                "moved_up": "",
+                "moved_down": "",
+                "to_next": "",
+                "ordinal": {
+                    "one": "",
+                    "two": "",
+                    "few": "",
+                    "other": "",
+                    "zero": "",
+                    "many": ""
+                }
             },
             "notification": {
                 "upvote": "",
@@ -30,7 +69,6 @@
                 "card": {
                     "points": ""
                 },
-                "rank": "",
                 "votes_link": ""
             },
             "modal": {
@@ -58,15 +96,67 @@
                 "upvote_notifications": "",
                 "downvote_notifications": ""
             },
+            "tabs": {
+                "voting": "",
+                "leaderboard": "",
+                "rewards": ""
+            },
+            "sections": {
+                "rules": {
+                    "label": "",
+                    "description": ""
+                },
+                "appearance": {
+                    "label": "",
+                    "description": ""
+                },
+                "likes": {
+                    "label": "",
+                    "description": ""
+                },
+                "opening_view": {
+                    "label": "",
+                    "description": ""
+                },
+                "exclusions": {
+                    "label": "",
+                    "description": ""
+                },
+                "images": {
+                    "label": "",
+                    "description": ""
+                },
+                "ranks": {
+                    "label": "",
+                    "description": ""
+                },
+                "groups": {
+                    "label": "",
+                    "description": ""
+                }
+            },
             "page": {
                 "rankings": {
-                    "blocked": {
-                        "placeholder": "",
+                    "default_metric": {
                         "title": "",
                         "help": ""
                     },
-                    "title": "",
-                    "enable": "",
+                    "default_period": {
+                        "title": "",
+                        "help": ""
+                    },
+                    "excluded_users": {
+                        "title": "",
+                        "help": "",
+                        "select": "",
+                        "remove": ""
+                    },
+                    "excluded_groups": {
+                        "title": "",
+                        "help": ""
+                    },
+                    "exclude_suspended": "",
+                    "exclude_suspended_help": "",
                     "custom_image_1": "",
                     "custom_image_2": "",
                     "custom_image_3": ""
@@ -75,16 +165,13 @@
                     "icon_name": ""
                 },
                 "votes": {
-                    "points_title": "",
-                    "points_placeholder": "",
-                    "color_holder": "",
+                    "enabled_tags": "",
+                    "enabled_tags_help": "",
                     "auto_upvote": "",
                     "rate_limit": "",
                     "discussion_page": "",
                     "alternate_layout": "",
                     "alternate_post_layout": "",
-                    "title": "",
-                    "vote_color": "",
                     "icon_name": "",
                     "icon_help": "",
                     "icon_preview_upvote": "",
@@ -93,7 +180,6 @@
                     "first_post_only": "",
                     "allow_self_votes": ""
                 },
-                "save_settings": "",
                 "convert": {
                     "button": "",
                     "help": "",
@@ -101,19 +187,19 @@
                     "converted": ""
                 },
                 "ranks": {
-                    "title": "",
-                    "ranks": "",
                     "number_title": "",
+                    "add": "",
+                    "delete": "",
                     "help": {
-                        "color": "",
                         "help": "",
                         "points": "",
-                        "name": ""
+                        "name": "",
+                        "color": ""
                     }
                 },
                 "groups": {
-                    "title": "",
                     "help": "",
+                    "choose": "",
                     "column": {
                         "group": "",
                         "minPoints": "",
@@ -131,12 +217,64 @@
             "subject": {
                 "postVoted": ""
             }
+        },
+        "lib": {
+            "leaderboard": {
+                "metric": {
+                    "votes": "",
+                    "upvotes": "",
+                    "posts": "",
+                    "discussions": ""
+                },
+                "period": {
+                    "day": "",
+                    "week": "",
+                    "month": "",
+                    "year": "",
+                    "all": ""
+                }
+            },
+            "gambits": {
+                "trending": {
+                    "key": ""
+                }
+            }
         }
     },
-    "lib": {
-        "gambits": {
-            "hot": {
-                "key": ""
+    "core": {
+        "email": {
+            "notification": {
+                "types": {
+                    "vote": ""
+                }
+            }
+        },
+        "forum": {
+            "index_sort": {
+                "hot_button": "Trendy"
+            }
+        }
+    },
+    "flarum-audit": {
+        "lib": {
+            "browser": {
+                "fof-gamification": {
+                    "rank_created": "",
+                    "rank_updated": "",
+                    "rank_deleted": "",
+                    "likes_converted": ""
+                }
+            }
+        }
+    },
+    "flarum-gdpr": {
+        "lib": {
+            "data": {
+                "gamificationvotes": {
+                    "export_description": "",
+                    "anonymize_description": "",
+                    "delete_description": ""
+                }
             }
         }
     }

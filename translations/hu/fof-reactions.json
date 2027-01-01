@@ -2,7 +2,6 @@
     "fof-reactions": {
         "forum": {
             "disabled-reaction": "Jelenleg nem használhatja ezt a reakciót, frissítse az oldalt",
-            "warning": "A reakciója át lett alakítva",
             "notification": "{username} a következővel reagált a bejegyzésére: {reaction}",
             "message_notification": "",
             "settings": {
@@ -25,7 +24,8 @@
             "react_button_label": "Reagálás",
             "unreact_button_label": "Reakció eltávolítása",
             "reaction_button_label": "Reagálás ezzel: {reaction}",
-            "reacted_with_label": "{count, plural, one {{reaction} (# reakció)} other {{reaction} (# reakció)}}"
+            "reacted_with_label": "{count, plural, one {{reaction} (# reakció)} other {{reaction} (# reakció)}}",
+            "warning": "A reakciója át lett alakítva"
         },
         "admin": {
             "permissions": {
@@ -75,6 +75,13 @@
                     "allow-anonymous-help": "Ha engedélyezve van, akkor a vendég- és névtelen felhasználók reagálhatnak a bejegyzésekre. Vegye figyelembe, hogy a névtelen reakciók nem lesznek felhasználói profilhoz rendelve, és csoportosítva lesznek a reakciólistában.",
                     "show-reaction-times": "",
                     "show-reaction-times-help": "",
+                    "limits": {
+                        "legend": "",
+                        "help": "",
+                        "member-label": "",
+                        "guest-label": "",
+                        "guest-help": ""
+                    },
                     "integrations": {
                         "legend": "Integrációk",
                         "warning": "Ugyanazon reakció <strong>nem</strong> alakítható át kedveléssé <strong>és</strong> felszavazássá",

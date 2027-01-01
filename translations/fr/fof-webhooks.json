@@ -5,6 +5,7 @@
                 "started": "Discussion `{1}` démarrée",
                 "renamed": {
                     "title": "Discussion `{1}` renommée",
+                    "title_without_old": "",
                     "description": "Nouveau titre : {1}"
                 },
                 "hidden": "Discussion `{1}` masquée",
@@ -28,62 +29,138 @@
                 "registered": "Nouvel utilisateur inscrit",
                 "renamed": {
                     "title": "Nom d'utilisateur modifié de `{1}`",
+                    "title_without_old": "",
                     "description": "Nouveau nom d'utilisateur : {1}"
                 },
-                "deleted": "Utilisateur `{1}` supprimé"
+                "deleted": "Utilisateur `{1}` supprimé",
+                "deleted_without_name": ""
             }
         },
         "adapters": {
             "errors": {
                 "404": "Webhook introuvable"
+            },
+            "labels": {
+                "tags": "",
+                "view": ""
             }
         },
         "admin": {
-            "errors": {
-                "service_not_found": "Le service « {service} » est introuvable.",
-                "url_invalid": "L'URL n'est pas valide pour le service sélectionné.",
-                "tag_invalid": "Ce webhook est restreint à une étiquette non valide. La restriction ne s'appliquera pas. Assurez-vous que cette action est volontaire.",
-                "tag_disabled": "Ce webhook avait une restriction d'étiquette configurée. L'extension Tags est désactivée. La restriction ne s'appliquera pas. Assurez-vous que ceci est prévu."
+            "tabs": {
+                "webhooks": "",
+                "settings": ""
             },
-            "nav": {
-                "desc": "Des webhooks sortants personnalisables pour votre forum."
+            "sections": {
+                "webhooks": {
+                    "label": "",
+                    "description": ""
+                },
+                "troubleshooting": {
+                    "label": "",
+                    "description": ""
+                }
+            },
+            "webhooks": {
+                "add_button": "",
+                "edit_button": "",
+                "edit_a11y_label": "",
+                "delete_button": "",
+                "delete_a11y_label": "",
+                "delete_confirm_title": "",
+                "delete_confirm_text": "",
+                "retry_button": "",
+                "empty_text": "",
+                "events_text": "",
+                "audience_guests_text": "",
+                "audience_admins_text": "",
+                "any_tag_text": "",
+                "tags_text": "",
+                "no_events_text": "",
+                "unexpected_url_text": "",
+                "unavailable_events_text": ""
+            },
+            "notices": {
+                "sync_queue_title": "",
+                "sync_queue_text": ""
+            },
+            "modal": {
+                "add_title": "",
+                "edit_title": "",
+                "add_button": "",
+                "save_button": "",
+                "connection_heading": "",
+                "service_label": "",
+                "url_label": "",
+                "secret_label": "",
+                "secret_help": "",
+                "secret_placeholder": "",
+                "generate_secret_button": "",
+                "remove_secret_button": "",
+                "keep_secret_button": "",
+                "new_secret_text": "",
+                "removing_secret_text": "",
+                "events_heading": "",
+                "events_description": "",
+                "select_all_button": "",
+                "clear_all_button": "",
+                "filters_heading": "",
+                "audience_label": "",
+                "audience_help": "",
+                "audience_guests_option": "",
+                "audience_admins_option": "",
+                "tags_label": "",
+                "tags_help": "",
+                "tags_disabled_help": "",
+                "choose_tags_button": "",
+                "remove_tags_button": "",
+                "keep_tags_button": "",
+                "deleted_tags_text": "",
+                "remove_deleted_tags_button": "",
+                "message_heading": "",
+                "name_label": "",
+                "name_help": "",
+                "name_data_help": "",
+                "extra_text_label": "",
+                "extra_text_help": "",
+                "max_post_content_length_label": "",
+                "max_post_content_length_help": "",
+                "max_post_content_length_placeholder": "",
+                "use_plain_text_label": "",
+                "use_plain_text_help": "",
+                "include_tags_label": "",
+                "include_tags_help": "",
+                "include_tags_data_label": "",
+                "include_tags_data_help": ""
+            },
+            "errors": {
+                "load_failed": "",
+                "delivery_failed": "",
+                "service_not_found": "Le service « {service} » est introuvable.",
+                "config_invalid": "",
+                "tag_invalid": "Ce webhook est restreint à une étiquette non valide. La restriction ne s'appliquera pas. Assurez-vous que cette action est volontaire.",
+                "tag_disabled": "Ce webhook avait une restriction d'étiquette configurée. L'extension Tags est désactivée. La restriction ne s'appliquera pas. Assurez-vous que ceci est prévu.",
+                "url_invalid": "L'URL n'est pas valide pour le service sélectionné."
             },
             "settings": {
                 "debug_label": "Débogage",
                 "debug_help": "Ajoute des journaux d'événements supplémentaires au fichier journal de Flarum pour déboguer les problèmes avec les webhooks et/ou les événements qui ne fonctionnent pas correctement.",
-                "item": {
-                    "tag_any_label": "N'importe quelle étiquette",
-                    "edit_tooltip": "Modifier les paramètres du webhook",
-                    "delete_tooltip": "Supprimer un webhook",
-                    "delete_confirm_alert": "Êtes-vous sûr de vouloir supprimer ce webhook {service} ?",
-                    "create_button": "Créer",
-                    "edit_tags_button": "Modifier les étiquettes"
-                },
                 "help": {
+                    "url": "Le point d'entrée du webhook à exécuter",
                     "disabled": "Ce webhook est désactivé car il n'a aucun événement activé.",
                     "general": "Vous pouvez ajouter, modifier et supprimer ici des webhooks pour votre forum.",
-                    "tags": "Vous pouvez limiter les webhooks à des étiquettes spécifiques. Si vous sélectionnez des étiquettes, le webhook ne sera déclenché que si l'événement est déclenché sur une ressource qui possède l'une des étiquettes sélectionnées.",
-                    "url": "Le point d'entrée du webhook à exécuter"
+                    "tags": "Vous pouvez limiter les webhooks à des étiquettes spécifiques. Si vous sélectionnez des étiquettes, le webhook ne sera déclenché que si l'événement est déclenché sur une ressource qui possède l'une des étiquettes sélectionnées."
                 },
-                "modal": {
-                    "title": "Paramètres du webhook",
-                    "description": "Vous pouvez modifier ici les événements sur lesquels le webhook est déclenché.",
-                    "use_plain_text_label": "Réduire la quantité de mise en page dans le contenu des messages",
-                    "max_post_content_length_label": "Longueur maximale du contenu des messages",
-                    "max_post_content_length_help": "Définissez un nombre pour limiter le contenu des messages dans tous les événements liés aux messages. Réglez cette option sur 0 ou laissez vide pour supprimer la limite.",
-                    "extra_text_label": "Texte supplémentaire",
-                    "extra_text_help": "Texte supplémentaire à inclure dans le webhook envoyé.",
-                    "group_label": "Groupe",
-                    "group_help": "Envoyer des ressources qui peuvent être vues par ce groupe",
-                    "name_label": "Nom",
-                    "name_help": "Le nom du webhook. Il sera utilisé pour des choses comme le nom d'utilisateur Discord, le nom du robot Slack, etc.",
-                    "events_label": "Événements",
-                    "include_matching_tags_label": "Inclure les étiquettes correspondantes -- pour les webhooks limités à des étiquettes spécifiques, afficher les étiquettes auxquelles l'événement correspondait"
+                "service_help": {
+                    "discord": "",
+                    "slack": "",
+                    "microsoft-teams": "",
+                    "json": ""
                 },
                 "services": {
                     "discord": "Discord",
                     "slack": "Slack",
-                    "microsoft-teams": "Microsoft Teams"
+                    "microsoft-teams": "Microsoft Teams",
+                    "json": ""
                 },
                 "actions": {
                     "flarum": {
@@ -119,8 +196,41 @@
                             "title": "Approbation de Flarum",
                             "postwasapproved": "Message approuvé"
                         }
+                    },
+                    "other": {
+                        "title": ""
+                    },
+                    "unavailable": {
+                        "title": "",
+                        "help": ""
                     }
+                },
+                "item": {
+                    "tag_any_label": "N'importe quelle étiquette",
+                    "edit_tooltip": "Modifier les paramètres du webhook",
+                    "delete_tooltip": "Supprimer un webhook",
+                    "delete_confirm_alert": "Êtes-vous sûr de vouloir supprimer ce webhook {service} ?",
+                    "create_button": "Créer",
+                    "edit_tags_button": "Modifier les étiquettes"
+                },
+                "modal": {
+                    "title": "Paramètres du webhook",
+                    "description": "Vous pouvez modifier ici les événements sur lesquels le webhook est déclenché.",
+                    "use_plain_text_label": "Réduire la quantité de mise en page dans le contenu des messages",
+                    "max_post_content_length_label": "Longueur maximale du contenu des messages",
+                    "max_post_content_length_help": "Définissez un nombre pour limiter le contenu des messages dans tous les événements liés aux messages. Réglez cette option sur 0 ou laissez vide pour supprimer la limite.",
+                    "extra_text_label": "Texte supplémentaire",
+                    "extra_text_help": "Texte supplémentaire à inclure dans le webhook envoyé.",
+                    "group_label": "Groupe",
+                    "group_help": "Envoyer des ressources qui peuvent être vues par ce groupe",
+                    "name_label": "Nom",
+                    "name_help": "Le nom du webhook. Il sera utilisé pour des choses comme le nom d'utilisateur Discord, le nom du robot Slack, etc.",
+                    "events_label": "Événements",
+                    "include_matching_tags_label": "Inclure les étiquettes correspondantes -- pour les webhooks limités à des étiquettes spécifiques, afficher les étiquettes auxquelles l'événement correspondait"
                 }
+            },
+            "nav": {
+                "desc": "Des webhooks sortants personnalisables pour votre forum."
             }
         },
         "ref": {
@@ -128,6 +238,17 @@
             "hidden": "Masqué",
             "renamed": "Renommé",
             "restored": "Restauré"
+        }
+    },
+    "flarum-audit": {
+        "lib": {
+            "browser": {
+                "fof_webhook": {
+                    "created": "",
+                    "updated": "",
+                    "deleted": ""
+                }
+            }
         }
     }
 }

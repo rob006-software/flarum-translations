@@ -1,16 +1,11 @@
 {
-    "core": {
-        "forum": {
-            "index_sort": {
-                "hot_button": "Tendència",
-                "votes_button": "Vots positius"
-            }
-        }
-    },
     "fof-gamification": {
         "forum": {
+            "index_sort": {
+                "trending_button": "",
+                "votes_button": ""
+            },
             "votes": "Vots",
-            "vote_title": "Mostra qui ha votat",
             "nav": {
                 "name": "Classificacions"
             },
@@ -18,6 +13,50 @@
                 "rank": "Lloc",
                 "name": "Usuari/a",
                 "amount": "Punts"
+            },
+            "leaderboard": {
+                "metric_label": "",
+                "period_label": "",
+                "empty": "",
+                "you": "",
+                "period_phrase": {
+                    "day": "",
+                    "week": "",
+                    "month": "",
+                    "year": "",
+                    "all": ""
+                },
+                "period_previous": {
+                    "day": "",
+                    "week": "",
+                    "month": "",
+                    "year": "",
+                    "all": ""
+                },
+                "highlight": {
+                    "climber": "",
+                    "climber_help": "",
+                    "consistent": "",
+                    "consistent_help": "",
+                    "newcomer": "",
+                    "newcomer_help": "",
+                    "days": ""
+                },
+                "find_me": "",
+                "find_me_failed": "",
+                "moved_new": "",
+                "moved_new_tooltip": "",
+                "moved_up": "",
+                "moved_down": "",
+                "to_next": "",
+                "ordinal": {
+                    "one": "",
+                    "two": "",
+                    "few": "",
+                    "other": "",
+                    "zero": "",
+                    "many": ""
+                }
             },
             "notification": {
                 "upvote": "{username} ha valorat positivament la teva publicació",
@@ -30,8 +69,8 @@
                 "card": {
                     "points": "{count, plural, one { {count} punt} other {{count} punts}}"
                 },
-                "rank": "{rank}",
-                "votes_link": "Vots"
+                "votes_link": "Vots",
+                "rank": "{rank}"
             },
             "modal": {
                 "downvotes_label": "Votants en contra:",
@@ -47,7 +86,8 @@
             "post": {
                 "upvote_button": "Vota positivament la publicació",
                 "downvote_button": "Vota negativament la publicació"
-            }
+            },
+            "vote_title": "Mostra qui ha votat"
         },
         "admin": {
             "permissions": {
@@ -58,42 +98,102 @@
                 "upvote_notifications": "Rebre notificacions quan es voti a favor",
                 "downvote_notifications": "Rebre notificacions quan es voti en contra"
             },
+            "tabs": {
+                "voting": "",
+                "leaderboard": "",
+                "rewards": ""
+            },
+            "sections": {
+                "rules": {
+                    "label": "",
+                    "description": ""
+                },
+                "appearance": {
+                    "label": "",
+                    "description": ""
+                },
+                "likes": {
+                    "label": "",
+                    "description": ""
+                },
+                "opening_view": {
+                    "label": "",
+                    "description": ""
+                },
+                "exclusions": {
+                    "label": "",
+                    "description": ""
+                },
+                "images": {
+                    "label": "",
+                    "description": ""
+                },
+                "ranks": {
+                    "label": "",
+                    "description": ""
+                },
+                "groups": {
+                    "label": "",
+                    "description": ""
+                }
+            },
             "page": {
                 "rankings": {
+                    "default_metric": {
+                        "title": "",
+                        "help": ""
+                    },
+                    "default_period": {
+                        "title": "",
+                        "help": ""
+                    },
+                    "excluded_users": {
+                        "title": "",
+                        "help": "",
+                        "select": "",
+                        "remove": ""
+                    },
+                    "excluded_groups": {
+                        "title": "",
+                        "help": ""
+                    },
+                    "exclude_suspended": "",
+                    "exclude_suspended_help": "",
+                    "custom_image_1": "Imatge del 1r lloc",
+                    "custom_image_2": "Imatge del 2n lloc",
+                    "custom_image_3": "Imatge del 3r lloc",
                     "blocked": {
                         "placeholder": "admin, usuari1, usuari2",
                         "title": "Usuaris ignorats",
                         "help": "Aquests usuaris no es mostraran a la pàgina de classificació. Els noms d'usuari s'han de separar amb una coma seguida d'un espai."
                     },
                     "title": "Pàgina de Classificacions",
-                    "enable": "Habilita imatges personalitzades",
-                    "custom_image_1": "Imatge del 1r lloc",
-                    "custom_image_2": "Imatge del 2n lloc",
-                    "custom_image_3": "Imatge del 3r lloc"
+                    "enable": "Habilita imatges personalitzades"
                 },
                 "alt_votes": {
                     "icon_name": "Nom de la icona de disseny alternatiu"
                 },
                 "votes": {
-                    "points_title": "Marcador de posició de punts",
-                    "points_placeholder": "Punts: ",
-                    "color_holder": "#ffffff",
+                    "enabled_tags": "",
+                    "enabled_tags_help": "",
                     "auto_upvote": "Vota positivament les publicacions automàticament quan són publicades",
                     "rate_limit": "Aplica un límit de ritme de votació (10 segons)",
                     "discussion_page": "Mostra el total de vots de la publicació original a la llista de debats",
                     "alternate_layout": "Utilitza un disseny de votació alternatiu a la llista de debats",
                     "alternate_post_layout": "Utilitza un disseny de votació alternatiu a les publicacions",
-                    "title": "Vots",
-                    "vote_color": "Color votat",
                     "icon_name": "Icona de vot positiu o negatiu",
                     "icon_help": "Entrar qualsevol icona de Font-Awesome que acabi amb -up o -down. Per exemple: arrow, thumbs, chevron...",
                     "icon_preview_upvote": "",
                     "icon_preview_downvote": "",
                     "upvotes_only": "Només permetre vots positius",
                     "first_post_only": "Només permetre vots positius o negatius en la primera publicació de cada debat",
-                    "allow_self_votes": "Els usuaris poden votar les seves pròpies publicacions"
+                    "allow_self_votes": "Els usuaris poden votar les seves pròpies publicacions",
+                    "points_title": "Marcador de posició de punts",
+                    "points_placeholder": "Punts: ",
+                    "color_holder": "#ffffff",
+                    "title": "Vots",
+                    "vote_color": "Color votat"
                 },
-                "save_settings": "Desar configuració",
                 "convert": {
                     "button": "Convertir els \"m'agrada\" en vots positius",
                     "help": "",
@@ -101,27 +201,31 @@
                     "converted": "\"M'agrada\" convertits correctament: {number}"
                 },
                 "ranks": {
-                    "title": "Rangs",
-                    "ranks": "Rangs personalitzats",
                     "number_title": "Quantes insígnies de rang cal mostrar?",
+                    "add": "",
+                    "delete": "",
                     "help": {
-                        "color": "#ffffff",
                         "help": "Entra el nombre requerit de vots positius, el nom del rang i el codi hexadecimal del color del rang",
                         "points": "Punts",
-                        "name": "Nom"
-                    }
+                        "name": "Nom",
+                        "color": "#ffffff"
+                    },
+                    "title": "Rangs",
+                    "ranks": "Rangs personalitzats"
                 },
                 "groups": {
-                    "title": "Grups assignats automàticament",
                     "help": "Els grups seleccionats s'afegiran o s'eliminaran automàticament segons calgui quan canviï el nombre de punts d'un usuari. Si has fet canvis a la configuració, hauries d'executar l'ordre <code>php flarum fof:gamification:assign-groups</code> per actualitzar els usuaris existents. Si vols suprimir una regla i eliminar tots els usuaris del grup, escriu una cadena buida com a valors mínim i màxim, desa la configuració i executa l'ordre de la línia d'ordres. Finalment, pots suprimir la regla completament de la configuració.\n",
+                    "choose": "",
                     "column": {
                         "group": "Grup",
                         "minPoints": "Punts mínims (inclosos)",
                         "maxPoints": "Punts màxims (inclosos)"
                     },
                     "add": "Afegir nova regla",
-                    "delete": "Esborrar regla"
-                }
+                    "delete": "Esborrar regla",
+                    "title": "Grups assignats automàticament"
+                },
+                "save_settings": "Desar configuració"
             }
         },
         "email": {
@@ -131,12 +235,65 @@
             "subject": {
                 "postVoted": "{display_name} ha votat la teva publicació"
             }
+        },
+        "lib": {
+            "leaderboard": {
+                "metric": {
+                    "votes": "",
+                    "upvotes": "",
+                    "posts": "",
+                    "discussions": ""
+                },
+                "period": {
+                    "day": "",
+                    "week": "",
+                    "month": "",
+                    "year": "",
+                    "all": ""
+                }
+            },
+            "gambits": {
+                "trending": {
+                    "key": ""
+                }
+            }
         }
     },
-    "lib": {
-        "gambits": {
-            "hot": {
-                "key": ""
+    "core": {
+        "email": {
+            "notification": {
+                "types": {
+                    "vote": ""
+                }
+            }
+        },
+        "forum": {
+            "index_sort": {
+                "hot_button": "Tendència",
+                "votes_button": "Vots positius"
+            }
+        }
+    },
+    "flarum-audit": {
+        "lib": {
+            "browser": {
+                "fof-gamification": {
+                    "rank_created": "",
+                    "rank_updated": "",
+                    "rank_deleted": "",
+                    "likes_converted": ""
+                }
+            }
+        }
+    },
+    "flarum-gdpr": {
+        "lib": {
+            "data": {
+                "gamificationvotes": {
+                    "export_description": "",
+                    "anonymize_description": "",
+                    "delete_description": ""
+                }
             }
         }
     }

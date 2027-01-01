@@ -2,7 +2,6 @@
     "fof-reactions": {
         "forum": {
             "disabled-reaction": "لا يمكنك استخدام هذا التفاعل الآن، يرجى تحديث الصفحة",
-            "warning": "لقد تم تحويل رد فعلك",
             "notification": "تفاعل {username} مع منشورك بـ {reaction}",
             "message_notification": "",
             "settings": {
@@ -25,7 +24,8 @@
             "react_button_label": "تفاعل",
             "unreact_button_label": "",
             "reaction_button_label": "",
-            "reacted_with_label": ""
+            "reacted_with_label": "",
+            "warning": "لقد تم تحويل رد فعلك"
         },
         "admin": {
             "permissions": {
@@ -75,6 +75,13 @@
                     "allow-anonymous-help": "",
                     "show-reaction-times": "",
                     "show-reaction-times-help": "",
+                    "limits": {
+                        "legend": "",
+                        "help": "",
+                        "member-label": "",
+                        "guest-label": "",
+                        "guest-help": ""
+                    },
                     "integrations": {
                         "legend": "",
                         "warning": "",

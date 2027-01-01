@@ -1,16 +1,11 @@
 {
-    "core": {
-        "forum": {
-            "index_sort": {
-                "hot_button": "Trending",
-                "votes_button": "Dukungan Naik"
-            }
-        }
-    },
     "fof-gamification": {
         "forum": {
+            "index_sort": {
+                "trending_button": "",
+                "votes_button": ""
+            },
             "votes": "Vote",
-            "vote_title": "Tampilkan Siapa Yang Memberikan Vote",
             "nav": {
                 "name": "Peringkat"
             },
@@ -18,6 +13,50 @@
                 "rank": "Peringkat",
                 "name": "Pengguna",
                 "amount": "Poin"
+            },
+            "leaderboard": {
+                "metric_label": "",
+                "period_label": "",
+                "empty": "",
+                "you": "",
+                "period_phrase": {
+                    "day": "",
+                    "week": "",
+                    "month": "",
+                    "year": "",
+                    "all": ""
+                },
+                "period_previous": {
+                    "day": "",
+                    "week": "",
+                    "month": "",
+                    "year": "",
+                    "all": ""
+                },
+                "highlight": {
+                    "climber": "",
+                    "climber_help": "",
+                    "consistent": "",
+                    "consistent_help": "",
+                    "newcomer": "",
+                    "newcomer_help": "",
+                    "days": ""
+                },
+                "find_me": "",
+                "find_me_failed": "",
+                "moved_new": "",
+                "moved_new_tooltip": "",
+                "moved_up": "",
+                "moved_down": "",
+                "to_next": "",
+                "ordinal": {
+                    "one": "",
+                    "two": "",
+                    "few": "",
+                    "other": "",
+                    "zero": "",
+                    "many": ""
+                }
             },
             "notification": {
                 "upvote": "{username} memberikan Dukungan Naik pada post Anda",
@@ -30,8 +69,8 @@
                 "card": {
                     "points": "{count, plural, one { {count} poin} other {{count} poin}}"
                 },
-                "rank": "{rank}",
-                "votes_link": "Vote"
+                "votes_link": "Vote",
+                "rank": "{rank}"
             },
             "modal": {
                 "downvotes_label": "Pendukung Turun:",
@@ -47,7 +86,8 @@
             "post": {
                 "upvote_button": "Dukung Naik",
                 "downvote_button": "Dukung Turun"
-            }
+            },
+            "vote_title": "Tampilkan Siapa Yang Memberikan Vote"
         },
         "admin": {
             "permissions": {
@@ -58,42 +98,102 @@
                 "upvote_notifications": "Menerima notifikasi tentang Dukung Naik",
                 "downvote_notifications": "Menerima notifikasi tentang Dukung Turun"
             },
+            "tabs": {
+                "voting": "",
+                "leaderboard": "",
+                "rewards": ""
+            },
+            "sections": {
+                "rules": {
+                    "label": "",
+                    "description": ""
+                },
+                "appearance": {
+                    "label": "",
+                    "description": ""
+                },
+                "likes": {
+                    "label": "",
+                    "description": ""
+                },
+                "opening_view": {
+                    "label": "",
+                    "description": ""
+                },
+                "exclusions": {
+                    "label": "",
+                    "description": ""
+                },
+                "images": {
+                    "label": "",
+                    "description": ""
+                },
+                "ranks": {
+                    "label": "",
+                    "description": ""
+                },
+                "groups": {
+                    "label": "",
+                    "description": ""
+                }
+            },
             "page": {
                 "rankings": {
+                    "default_metric": {
+                        "title": "",
+                        "help": ""
+                    },
+                    "default_period": {
+                        "title": "",
+                        "help": ""
+                    },
+                    "excluded_users": {
+                        "title": "",
+                        "help": "",
+                        "select": "",
+                        "remove": ""
+                    },
+                    "excluded_groups": {
+                        "title": "",
+                        "help": ""
+                    },
+                    "exclude_suspended": "",
+                    "exclude_suspended_help": "",
+                    "custom_image_1": "Gambar juara 1",
+                    "custom_image_2": "Gambar juara 2",
+                    "custom_image_3": "Gambar juara 3",
                     "blocked": {
                         "placeholder": "admin, user1, user2",
                         "title": "Pengguna Yang Diabaikan",
                         "help": "Pengguna ini tidak akan ditampilkan di halaman peringkat. Username harus dipisahkan dengan koma yang diikuti dengan spasi."
                     },
                     "title": "Halaman Peringkat",
-                    "enable": "Aktifkan gambar khusus",
-                    "custom_image_1": "Gambar juara 1",
-                    "custom_image_2": "Gambar juara 2",
-                    "custom_image_3": "Gambar juara 3"
+                    "enable": "Aktifkan gambar khusus"
                 },
                 "alt_votes": {
                     "icon_name": "Nama ikon layout alternatif"
                 },
                 "votes": {
-                    "points_title": "Tempat Penampung Poin",
-                    "points_placeholder": "Poin: ",
-                    "color_holder": "#ffffff",
+                    "enabled_tags": "",
+                    "enabled_tags_help": "",
                     "auto_upvote": "Berikan Dukungan Naik secara otomatis pada postingan saat diposting",
                     "rate_limit": "Terapkan batas kecepatan dalam memberikan vote (10 detik)",
                     "discussion_page": "Tampilkan total vote dari postingan awal pada daftar diskusi",
                     "alternate_layout": "Gunakan tata letak voting alternatif pada daftar diskusi",
                     "alternate_post_layout": "Gunakan tata letak voting alternatif pada postingan",
-                    "title": "Vote",
-                    "vote_color": "Warna yang terpilih",
                     "icon_name": "Ikon Dukung Naik/Turun",
                     "icon_help": "Masukkan ikon Font-Awesome apa pun yang diakhiri dengan -up dan -down. Contoh: arrow, thumbs, chevron",
                     "icon_preview_upvote": "",
                     "icon_preview_downvote": "",
                     "upvotes_only": "Hanya diizinkan untuk memberikan Dukung Naik",
                     "first_post_only": "Hanya diizinkan untuk memberikan Dukungan Naik/Turun pada postingan awal dalam sebuah diskusi",
-                    "allow_self_votes": "Pengguna dapat melakukan voting pada postingan mereka sendiri"
+                    "allow_self_votes": "Pengguna dapat melakukan voting pada postingan mereka sendiri",
+                    "points_title": "Tempat Penampung Poin",
+                    "points_placeholder": "Poin: ",
+                    "color_holder": "#ffffff",
+                    "title": "Vote",
+                    "vote_color": "Warna yang terpilih"
                 },
-                "save_settings": "Simpan pengaturan",
                 "convert": {
                     "button": "Mengonversi \"Suka\" menjadi Dukung Naik",
                     "help": "",
@@ -101,27 +201,31 @@
                     "converted": "Berhasil mengkonversi semua ({number} suka)"
                 },
                 "ranks": {
-                    "title": "Peringkat",
-                    "ranks": "Peringkat khusus",
                     "number_title": "Berapa banyak badge peringkat yang harus ditampilkan?",
+                    "add": "",
+                    "delete": "",
                     "help": {
-                        "color": "#ffffff",
                         "help": "Masukkan jumlah Dukung Naik yang diperlukan, nama peringkat, dan kode warna HEX peringkat",
                         "points": "Poin",
-                        "name": "Nama"
-                    }
+                        "name": "Nama",
+                        "color": "#ffffff"
+                    },
+                    "title": "Peringkat",
+                    "ranks": "Peringkat khusus"
                 },
                 "groups": {
-                    "title": "Grup yang ditetapkan secara otomatis",
                     "help": "Grup yang dipilih akan secara otomatis ditambahkan atau dihapus sesuai kebutuhan ketika jumlah poin yang dimiliki oleh pengguna berubah. Jika Anda membuat perubahan pada konfigurasi, Anda harus menjalankan perintah <code>php flarum fof:gamification:assign-groups</code> untuk memperbarui pengguna yang ada. Jika Anda ingin menghapus aturan dan menghapus semua pengguna dari grup, atur nilai minimum dan maksimum ke empty string (string kosong), simpan pengaturan dan jalankan perintah baris perintah. Terakhir, Anda dapat menghapus aturan sepenuhnya dari pengaturan.\n",
+                    "choose": "",
                     "column": {
                         "group": "Grup",
                         "minPoints": "Poin minimum (inklusif)",
                         "maxPoints": "Poin maksimum (inklusif)"
                     },
                     "add": "Tambah aturan baru",
-                    "delete": "Hapus aturan"
-                }
+                    "delete": "Hapus aturan",
+                    "title": "Grup yang ditetapkan secara otomatis"
+                },
+                "save_settings": "Simpan pengaturan"
             }
         },
         "email": {
@@ -131,12 +235,65 @@
             "subject": {
                 "postVoted": "Post Anda telah mendapatkan vote dari {display_name}"
             }
+        },
+        "lib": {
+            "leaderboard": {
+                "metric": {
+                    "votes": "",
+                    "upvotes": "",
+                    "posts": "",
+                    "discussions": ""
+                },
+                "period": {
+                    "day": "",
+                    "week": "",
+                    "month": "",
+                    "year": "",
+                    "all": ""
+                }
+            },
+            "gambits": {
+                "trending": {
+                    "key": ""
+                }
+            }
         }
     },
-    "lib": {
-        "gambits": {
-            "hot": {
-                "key": ""
+    "core": {
+        "email": {
+            "notification": {
+                "types": {
+                    "vote": ""
+                }
+            }
+        },
+        "forum": {
+            "index_sort": {
+                "hot_button": "Trending",
+                "votes_button": "Dukungan Naik"
+            }
+        }
+    },
+    "flarum-audit": {
+        "lib": {
+            "browser": {
+                "fof-gamification": {
+                    "rank_created": "",
+                    "rank_updated": "",
+                    "rank_deleted": "",
+                    "likes_converted": ""
+                }
+            }
+        }
+    },
+    "flarum-gdpr": {
+        "lib": {
+            "data": {
+                "gamificationvotes": {
+                    "export_description": "",
+                    "anonymize_description": "",
+                    "delete_description": ""
+                }
             }
         }
     }

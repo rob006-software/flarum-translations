@@ -5,6 +5,7 @@
                 "started": "Alustas vestlust `{1}`",
                 "renamed": {
                     "title": "Nimetas vestluse `{1}` ümber",
+                    "title_without_old": "",
                     "description": "Uus pealkiri: {1}"
                 },
                 "hidden": "Peitis vestluse `{1}`",
@@ -28,62 +29,135 @@
                 "registered": "Uus kasutaja on registreeritud",
                 "renamed": {
                     "title": "Muutis `{1}` kasutajanime",
+                    "title_without_old": "",
                     "description": "Uus kasutajanimi: {1}"
                 },
-                "deleted": "Kustutas kasutaja `{1}`"
+                "deleted": "Kustutas kasutaja `{1}`",
+                "deleted_without_name": ""
             }
         },
         "adapters": {
             "errors": {
                 "404": ""
+            },
+            "labels": {
+                "tags": "",
+                "view": ""
             }
         },
         "admin": {
-            "errors": {
-                "service_not_found": "Teenust \"{service}\" ei leitud.",
-                "url_invalid": "URL ei sobi valitud teenuse jaoks.",
-                "tag_invalid": "",
-                "tag_disabled": ""
+            "tabs": {
+                "webhooks": "",
+                "settings": ""
             },
-            "nav": {
-                "desc": ""
+            "sections": {
+                "webhooks": {
+                    "label": "",
+                    "description": ""
+                },
+                "troubleshooting": {
+                    "label": "",
+                    "description": ""
+                }
+            },
+            "webhooks": {
+                "add_button": "",
+                "edit_button": "",
+                "edit_a11y_label": "",
+                "delete_button": "",
+                "delete_a11y_label": "",
+                "delete_confirm_title": "",
+                "delete_confirm_text": "",
+                "retry_button": "",
+                "empty_text": "",
+                "events_text": "",
+                "audience_guests_text": "",
+                "audience_admins_text": "",
+                "any_tag_text": "",
+                "tags_text": "",
+                "no_events_text": "",
+                "unexpected_url_text": "",
+                "unavailable_events_text": ""
+            },
+            "notices": {
+                "sync_queue_title": "",
+                "sync_queue_text": ""
+            },
+            "modal": {
+                "add_title": "",
+                "edit_title": "",
+                "add_button": "",
+                "save_button": "",
+                "connection_heading": "",
+                "service_label": "",
+                "url_label": "",
+                "secret_label": "",
+                "secret_help": "",
+                "secret_placeholder": "",
+                "generate_secret_button": "",
+                "remove_secret_button": "",
+                "keep_secret_button": "",
+                "new_secret_text": "",
+                "removing_secret_text": "",
+                "events_heading": "",
+                "events_description": "",
+                "select_all_button": "",
+                "clear_all_button": "",
+                "filters_heading": "",
+                "audience_label": "",
+                "audience_help": "",
+                "audience_guests_option": "",
+                "audience_admins_option": "",
+                "tags_label": "",
+                "tags_help": "",
+                "tags_disabled_help": "",
+                "choose_tags_button": "",
+                "remove_tags_button": "",
+                "keep_tags_button": "",
+                "deleted_tags_text": "",
+                "remove_deleted_tags_button": "",
+                "message_heading": "",
+                "name_label": "",
+                "name_help": "",
+                "name_data_help": "",
+                "extra_text_label": "",
+                "extra_text_help": "",
+                "max_post_content_length_label": "",
+                "max_post_content_length_help": "",
+                "max_post_content_length_placeholder": "",
+                "use_plain_text_label": "",
+                "use_plain_text_help": "",
+                "include_tags_label": "",
+                "include_tags_help": "",
+                "include_tags_data_label": "",
+                "include_tags_data_help": ""
+            },
+            "errors": {
+                "load_failed": "",
+                "delivery_failed": "",
+                "service_not_found": "Teenust \"{service}\" ei leitud.",
+                "config_invalid": "",
+                "tag_invalid": "",
+                "tag_disabled": "",
+                "url_invalid": "URL ei sobi valitud teenuse jaoks."
             },
             "settings": {
                 "debug_label": "Veatuvastus",
                 "debug_help": "",
-                "item": {
-                    "tag_any_label": "Ükskõik, milline silt",
-                    "edit_tooltip": "",
-                    "delete_tooltip": "",
-                    "delete_confirm_alert": "",
-                    "create_button": "",
-                    "edit_tags_button": ""
-                },
                 "help": {
-                    "disabled": "",
-                    "general": "",
-                    "tags": "",
                     "url": ""
                 },
-                "modal": {
-                    "title": "",
-                    "description": "",
-                    "use_plain_text_label": "Vähenda vormindamist postituse sisus",
-                    "max_post_content_length_label": "Maksimaalne postituse sisu pikkus",
-                    "max_post_content_length_help": "",
-                    "extra_text_label": "Lisa tekst",
-                    "extra_text_help": "",
-                    "group_label": "Grupp",
-                    "group_help": "",
-                    "name_label": "Nimi",
-                    "name_help": "",
-                    "events_label": "Sündmused",
-                    "include_matching_tags_label": ""
+                "service_help": {
+                    "discord": "",
+                    "slack": "",
+                    "microsoft-teams": "",
+                    "json": ""
                 },
                 "services": {
                     "discord": "Discord",
                     "slack": "Slack",
-                    "microsoft-teams": "Microsoft Teams"
+                    "microsoft-teams": "Microsoft Teams",
+                    "json": ""
                 },
                 "actions": {
                     "flarum": {
@@ -119,7 +193,25 @@
                             "title": "Flarumi heakskiit",
                             "postwasapproved": "Postitud on heaks kiidetud"
                         }
+                    },
+                    "other": {
+                        "title": ""
+                    },
+                    "unavailable": {
+                        "title": "",
+                        "help": ""
                     }
+                },
+                "item": {
+                    "tag_any_label": "Ükskõik, milline silt"
+                },
+                "modal": {
+                    "use_plain_text_label": "Vähenda vormindamist postituse sisus",
+                    "max_post_content_length_label": "Maksimaalne postituse sisu pikkus",
+                    "extra_text_label": "Lisa tekst",
+                    "group_label": "Grupp",
+                    "name_label": "Nimi",
+                    "events_label": "Sündmused"
                 }
             }
         },
@@ -128,6 +220,17 @@
             "hidden": "Peidetud",
             "renamed": "Ümber nimetatud",
             "restored": "Taastatud"
+        }
+    },
+    "flarum-audit": {
+        "lib": {
+            "browser": {
+                "fof_webhook": {
+                    "created": "",
+                    "updated": "",
+                    "deleted": ""
+                }
+            }
         }
     }
 }

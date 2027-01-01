@@ -1,16 +1,11 @@
 {
-    "core": {
-        "forum": {
-            "index_sort": {
-                "hot_button": "",
-                "votes_button": ""
-            }
-        }
-    },
     "fof-gamification": {
         "forum": {
+            "index_sort": {
+                "trending_button": "",
+                "votes_button": ""
+            },
             "votes": "الأصوات",
-            "vote_title": "إظهار من صوت",
             "nav": {
                 "name": "التصنيفات"
             },
@@ -18,6 +13,50 @@
                 "rank": "مركز",
                 "name": "مستخدم",
                 "amount": " نقاط "
+            },
+            "leaderboard": {
+                "metric_label": "",
+                "period_label": "",
+                "empty": "",
+                "you": "",
+                "period_phrase": {
+                    "day": "",
+                    "week": "",
+                    "month": "",
+                    "year": "",
+                    "all": ""
+                },
+                "period_previous": {
+                    "day": "",
+                    "week": "",
+                    "month": "",
+                    "year": "",
+                    "all": ""
+                },
+                "highlight": {
+                    "climber": "",
+                    "climber_help": "",
+                    "consistent": "",
+                    "consistent_help": "",
+                    "newcomer": "",
+                    "newcomer_help": "",
+                    "days": ""
+                },
+                "find_me": "",
+                "find_me_failed": "",
+                "moved_new": "",
+                "moved_new_tooltip": "",
+                "moved_up": "",
+                "moved_down": "",
+                "to_next": "",
+                "ordinal": {
+                    "one": "",
+                    "two": "",
+                    "few": "",
+                    "other": "",
+                    "zero": "",
+                    "many": ""
+                }
             },
             "notification": {
                 "upvote": "{username} قام بالتصويت الإيجابي لمنشورك",
@@ -30,7 +69,6 @@
                 "card": {
                     "points": "{count, plural, one { {count} نقطة } other {{count} نقاط }}"
                 },
-                "rank": "",
                 "votes_link": "التصويتات"
             },
             "modal": {
@@ -47,7 +85,8 @@
             "post": {
                 "upvote_button": "التصويت الإيجابي على المنشور",
                 "downvote_button": "التصويت السلبي على المنشور"
-            }
+            },
+            "vote_title": "إظهار من صوت"
         },
         "admin": {
             "permissions": {
@@ -58,33 +97,86 @@
                 "upvote_notifications": "تلقي إشعارات عند التصويت الإيجابي",
                 "downvote_notifications": "تلقي إشعارات عند التصويت السلبي"
             },
+            "tabs": {
+                "voting": "",
+                "leaderboard": "",
+                "rewards": ""
+            },
+            "sections": {
+                "rules": {
+                    "label": "",
+                    "description": ""
+                },
+                "appearance": {
+                    "label": "",
+                    "description": ""
+                },
+                "likes": {
+                    "label": "",
+                    "description": ""
+                },
+                "opening_view": {
+                    "label": "",
+                    "description": ""
+                },
+                "exclusions": {
+                    "label": "",
+                    "description": ""
+                },
+                "images": {
+                    "label": "",
+                    "description": ""
+                },
+                "ranks": {
+                    "label": "",
+                    "description": ""
+                },
+                "groups": {
+                    "label": "",
+                    "description": ""
+                }
+            },
             "page": {
                 "rankings": {
-                    "blocked": {
-                        "placeholder": "",
-                        "title": "المستخدمون المتجاهلون",
+                    "default_metric": {
+                        "title": "",
                         "help": ""
                     },
-                    "title": "صفحة التصنيفات",
-                    "enable": "",
+                    "default_period": {
+                        "title": "",
+                        "help": ""
+                    },
+                    "excluded_users": {
+                        "title": "",
+                        "help": "",
+                        "select": "",
+                        "remove": ""
+                    },
+                    "excluded_groups": {
+                        "title": "",
+                        "help": ""
+                    },
+                    "exclude_suspended": "",
+                    "exclude_suspended_help": "",
                     "custom_image_1": "",
                     "custom_image_2": "",
-                    "custom_image_3": ""
+                    "custom_image_3": "",
+                    "blocked": {
+                        "title": "المستخدمون المتجاهلون"
+                    },
+                    "title": "صفحة التصنيفات"
                 },
                 "alt_votes": {
                     "icon_name": ""
                 },
                 "votes": {
-                    "points_title": "",
-                    "points_placeholder": "",
-                    "color_holder": "",
+                    "enabled_tags": "",
+                    "enabled_tags_help": "",
                     "auto_upvote": "",
                     "rate_limit": "",
                     "discussion_page": "",
                     "alternate_layout": "",
                     "alternate_post_layout": "",
-                    "title": "",
-                    "vote_color": "",
                     "icon_name": "",
                     "icon_help": "",
                     "icon_preview_upvote": "",
@@ -93,7 +185,6 @@
                     "first_post_only": "",
                     "allow_self_votes": ""
                 },
-                "save_settings": "حفظ الاعدادات",
                 "convert": {
                     "button": "",
                     "help": "",
@@ -101,27 +192,29 @@
                     "converted": ""
                 },
                 "ranks": {
-                    "title": "",
-                    "ranks": "",
                     "number_title": "",
+                    "add": "",
+                    "delete": "",
                     "help": {
-                        "color": "",
                         "help": "",
                         "points": "",
-                        "name": ""
+                        "name": "",
+                        "color": ""
                     }
                 },
                 "groups": {
-                    "title": "المجموعات المعينة تلقائيًا",
                     "help": "ستُضاف المجموعات المحددة أو تُحذف تلقائيًا عند الحاجة عند تغير عدد نقاط المستخدم. إذا أجريتَ أي تغييرات على الإعدادات، فينبغي عليك تشغيل الأمر <code>php flarum fof:gamification:assign-groups</code> لتحديث المستخدمين الحاليين. إذا كنت ترغب في حذف قاعدة وإزالة جميع المستخدمين من المجموعة، فاضبط الحد الأدنى والحد الأقصى للقيم على سلسلة نصية فارغة، ثم احفظ الإعدادات، ثم شغّل أمر سطر الأوامر. أخيرًا، يمكنك حذف القاعدة بالكامل من الإعدادات.",
+                    "choose": "",
                     "column": {
                         "group": "",
                         "minPoints": "",
                         "maxPoints": ""
                     },
                     "add": "",
-                    "delete": ""
-                }
+                    "delete": "",
+                    "title": "المجموعات المعينة تلقائيًا"
+                },
+                "save_settings": "حفظ الاعدادات"
             }
         },
         "email": {
@@ -131,12 +224,59 @@
             "subject": {
                 "postVoted": "تم التصويت على مشاركتك بواسطة {display_name}"
             }
+        },
+        "lib": {
+            "leaderboard": {
+                "metric": {
+                    "votes": "",
+                    "upvotes": "",
+                    "posts": "",
+                    "discussions": ""
+                },
+                "period": {
+                    "day": "",
+                    "week": "",
+                    "month": "",
+                    "year": "",
+                    "all": ""
+                }
+            },
+            "gambits": {
+                "trending": {
+                    "key": ""
+                }
+            }
         }
     },
-    "lib": {
-        "gambits": {
-            "hot": {
-                "key": ""
+    "core": {
+        "email": {
+            "notification": {
+                "types": {
+                    "vote": ""
+                }
+            }
+        }
+    },
+    "flarum-audit": {
+        "lib": {
+            "browser": {
+                "fof-gamification": {
+                    "rank_created": "",
+                    "rank_updated": "",
+                    "rank_deleted": "",
+                    "likes_converted": ""
+                }
+            }
+        }
+    },
+    "flarum-gdpr": {
+        "lib": {
+            "data": {
+                "gamificationvotes": {
+                    "export_description": "",
+                    "anonymize_description": "",
+                    "delete_description": ""
+                }
             }
         }
     }

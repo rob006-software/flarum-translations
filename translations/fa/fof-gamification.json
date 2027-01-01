@@ -1,16 +1,11 @@
 {
-    "core": {
-        "forum": {
-            "index_sort": {
-                "hot_button": "پر پازدید",
-                "votes_button": "رای مثبت"
-            }
-        }
-    },
     "fof-gamification": {
         "forum": {
+            "index_sort": {
+                "trending_button": "",
+                "votes_button": ""
+            },
             "votes": "آرا",
-            "vote_title": "نشان بده چه کسانی رای داده‌اند",
             "nav": {
                 "name": "رتبه‌ها"
             },
@@ -18,6 +13,50 @@
                 "rank": "مکان",
                 "name": "کاربر",
                 "amount": "امتیازها"
+            },
+            "leaderboard": {
+                "metric_label": "",
+                "period_label": "",
+                "empty": "",
+                "you": "",
+                "period_phrase": {
+                    "day": "",
+                    "week": "",
+                    "month": "",
+                    "year": "",
+                    "all": ""
+                },
+                "period_previous": {
+                    "day": "",
+                    "week": "",
+                    "month": "",
+                    "year": "",
+                    "all": ""
+                },
+                "highlight": {
+                    "climber": "",
+                    "climber_help": "",
+                    "consistent": "",
+                    "consistent_help": "",
+                    "newcomer": "",
+                    "newcomer_help": "",
+                    "days": ""
+                },
+                "find_me": "",
+                "find_me_failed": "",
+                "moved_new": "",
+                "moved_new_tooltip": "",
+                "moved_up": "",
+                "moved_down": "",
+                "to_next": "",
+                "ordinal": {
+                    "one": "",
+                    "two": "",
+                    "few": "",
+                    "other": "",
+                    "zero": "",
+                    "many": ""
+                }
             },
             "notification": {
                 "upvote": "{username} به ارسالی شما رأی مثبت داد",
@@ -30,8 +69,8 @@
                 "card": {
                     "points": "{count, plural, one { {count} امتیاز} other {{count} امتیاز}}"
                 },
-                "rank": "{rank}",
-                "votes_link": "آرا"
+                "votes_link": "آرا",
+                "rank": "{rank}"
             },
             "modal": {
                 "downvotes_label": "مخالفان:",
@@ -47,7 +86,8 @@
             "post": {
                 "upvote_button": "رأی مثبت دادن",
                 "downvote_button": "رأی منفی دادن"
-            }
+            },
+            "vote_title": "نشان بده چه کسانی رای داده‌اند"
         },
         "admin": {
             "permissions": {
@@ -58,42 +98,102 @@
                 "upvote_notifications": "دریافت آگاهسازی از رأی مثبت",
                 "downvote_notifications": "دریافت آگاهسازی از رأی منفی"
             },
+            "tabs": {
+                "voting": "",
+                "leaderboard": "",
+                "rewards": ""
+            },
+            "sections": {
+                "rules": {
+                    "label": "",
+                    "description": ""
+                },
+                "appearance": {
+                    "label": "",
+                    "description": ""
+                },
+                "likes": {
+                    "label": "",
+                    "description": ""
+                },
+                "opening_view": {
+                    "label": "",
+                    "description": ""
+                },
+                "exclusions": {
+                    "label": "",
+                    "description": ""
+                },
+                "images": {
+                    "label": "",
+                    "description": ""
+                },
+                "ranks": {
+                    "label": "",
+                    "description": ""
+                },
+                "groups": {
+                    "label": "",
+                    "description": ""
+                }
+            },
             "page": {
                 "rankings": {
+                    "default_metric": {
+                        "title": "",
+                        "help": ""
+                    },
+                    "default_period": {
+                        "title": "",
+                        "help": ""
+                    },
+                    "excluded_users": {
+                        "title": "",
+                        "help": "",
+                        "select": "",
+                        "remove": ""
+                    },
+                    "excluded_groups": {
+                        "title": "",
+                        "help": ""
+                    },
+                    "exclude_suspended": "",
+                    "exclude_suspended_help": "",
+                    "custom_image_1": "تصویر برای جایگاه اول",
+                    "custom_image_2": "تصویر برای جایگاه دوم",
+                    "custom_image_3": "تصویر برای جایگاه سوم",
                     "blocked": {
                         "placeholder": "مدیر، کاربر ۱، کاربر۲",
                         "title": "کاربران نادیده گرفته شده",
                         "help": "این کاربران در صفحه رتبه‌ها نمایش داده نخواهند شد. نام‌های کاربری باید با یک کاما و بعد از آن فاصله جدا شود."
                     },
                     "title": "صفحه رتبه‌ها",
-                    "enable": "فعال سازی تصاویر دلخواه",
-                    "custom_image_1": "تصویر برای جایگاه اول",
-                    "custom_image_2": "تصویر برای جایگاه دوم",
-                    "custom_image_3": "تصویر برای جایگاه سوم"
+                    "enable": "فعال سازی تصاویر دلخواه"
                 },
                 "alt_votes": {
                     "icon_name": "نام شکلک برای ساختار جایگزین"
                 },
                 "votes": {
-                    "points_title": "شناسه جا نگه‌دار امتیازها",
-                    "points_placeholder": "امتیاز: ",
-                    "color_holder": "#ffffff",
+                    "enabled_tags": "",
+                    "enabled_tags_help": "",
                     "auto_upvote": "ثبت رأی مثبت خودکار برای ارسالی‌ها در زمان ارسال",
                     "rate_limit": "اعمال محدودیت نرخ رای‌دهی (۱۰ ثانیه)",
                     "discussion_page": "نمایش مجموع آرای ارسالی اول گفت‌وگو در لیست گفت‌وگوها",
                     "alternate_layout": "استفاده از ساختار جایگزین رأی دهی در لیست گفت‌وگوها",
                     "alternate_post_layout": "استفاده از ساختار جایگزین رأی دهی روی ارسالی‌ها",
-                    "title": "آرا",
-                    "vote_color": "رنگ رأی داده",
                     "icon_name": "شکلک رأی مثبت/منفی",
                     "icon_help": "هر شکلک Font-Awesome که پسوند up- یا down- دارد می‌توانید وارد کنید. مثال: arrow, thumbs, chevron",
                     "icon_preview_upvote": "",
                     "icon_preview_downvote": "",
                     "upvotes_only": "فقط رأی مثبت مجاز باشد",
                     "first_post_only": "رأی مثبت/منفی فقط برای ارسالی اول هر گفت‌وگو مجاز باشد",
-                    "allow_self_votes": "کاربران می‌توانند به ارسالی های خود رأی بدهند"
+                    "allow_self_votes": "کاربران می‌توانند به ارسالی های خود رأی بدهند",
+                    "points_title": "شناسه جا نگه‌دار امتیازها",
+                    "points_placeholder": "امتیاز: ",
+                    "color_holder": "#ffffff",
+                    "title": "آرا",
+                    "vote_color": "رنگ رأی داده"
                 },
-                "save_settings": "درج کردن تنظیمات",
                 "convert": {
                     "button": "تبدیل likeها به رأی مثبت",
                     "help": "",
@@ -101,27 +201,31 @@
                     "converted": "تمام {number} like با موفقیت تبدیل شدند"
                 },
                 "ranks": {
-                    "title": "رتبه",
-                    "ranks": "رتبه سفارشی شخصی‌سازی شده",
                     "number_title": "چند نشان رتبه باید نمایش داده شود؟",
+                    "add": "",
+                    "delete": "",
                     "help": {
-                        "color": "#ffffff",
                         "help": "تعداد رأی‌ های مورد نیاز، نام جایگاه، و کد hex رنگ جایگاه را وارد کنید",
                         "points": "امتیاز",
-                        "name": "نام"
-                    }
+                        "name": "نام",
+                        "color": "#ffffff"
+                    },
+                    "title": "رتبه",
+                    "ranks": "رتبه سفارشی شخصی‌سازی شده"
                 },
                 "groups": {
-                    "title": "گروه‌هایی که به صورت خودکار دریافت می‌کنند",
                     "help": "گروه‌های انتخاب شده بر حسب نیاز وقتی امتیاز یک کاربر تغییر می‌کند به صورت خودکار اضافه یا کسر می‌شوند. اگر در تنظیمات تغییراتی داده‌اید، باید دستور <code>php flarum fof:gamification:assign-groups</code> را برای به روز رسانی کاربران فعلی اجرا کنید. اگر می‌خواهید یک قانون را پاک کنید و تمام کاربران را از گروه پاک کنید، هر مقدار حداقل و حداکثر را به string خالی تغییر بدید، تنظیمات را درج کنید و دستور را اجرا کنید. در نهایت می‌توانید قانون را به طور کامل از تنظیمات پاک کنید.\n",
+                    "choose": "",
                     "column": {
                         "group": "گروه",
                         "minPoints": "حداقل امتیاز (شامل همین مقدار)",
                         "maxPoints": "حداکثر امتیاز (شامل همین مقدار)"
                     },
                     "add": "اضافه کردن قانون جدید",
-                    "delete": "پاک کردن قانون"
-                }
+                    "delete": "پاک کردن قانون",
+                    "title": "گروه‌هایی که به صورت خودکار دریافت می‌کنند"
+                },
+                "save_settings": "درج کردن تنظیمات"
             }
         },
         "email": {
@@ -131,12 +235,65 @@
             "subject": {
                 "postVoted": "به ارسالی شما توسط {display_name} رأی داده شد"
             }
+        },
+        "lib": {
+            "leaderboard": {
+                "metric": {
+                    "votes": "",
+                    "upvotes": "",
+                    "posts": "",
+                    "discussions": ""
+                },
+                "period": {
+                    "day": "",
+                    "week": "",
+                    "month": "",
+                    "year": "",
+                    "all": ""
+                }
+            },
+            "gambits": {
+                "trending": {
+                    "key": ""
+                }
+            }
         }
     },
-    "lib": {
-        "gambits": {
-            "hot": {
-                "key": ""
+    "core": {
+        "email": {
+            "notification": {
+                "types": {
+                    "vote": ""
+                }
+            }
+        },
+        "forum": {
+            "index_sort": {
+                "hot_button": "پر پازدید",
+                "votes_button": "رای مثبت"
+            }
+        }
+    },
+    "flarum-audit": {
+        "lib": {
+            "browser": {
+                "fof-gamification": {
+                    "rank_created": "",
+                    "rank_updated": "",
+                    "rank_deleted": "",
+                    "likes_converted": ""
+                }
+            }
+        }
+    },
+    "flarum-gdpr": {
+        "lib": {
+            "data": {
+                "gamificationvotes": {
+                    "export_description": "",
+                    "anonymize_description": "",
+                    "delete_description": ""
+                }
             }
         }
     }

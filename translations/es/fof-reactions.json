@@ -2,7 +2,6 @@
     "fof-reactions": {
         "forum": {
             "disabled-reaction": "No es posible usar esta reacción ahora mismo, por favor refresca la página",
-            "warning": "La reacción fue convertida",
             "notification": "{username} reaccionó a tu mensaje con {reaction}",
             "message_notification": "",
             "settings": {
@@ -25,7 +24,8 @@
             "react_button_label": "Reaccionar",
             "unreact_button_label": "",
             "reaction_button_label": "",
-            "reacted_with_label": ""
+            "reacted_with_label": "",
+            "warning": "La reacción fue convertida"
         },
         "admin": {
             "permissions": {
@@ -75,6 +75,13 @@
                     "allow-anonymous-help": "",
                     "show-reaction-times": "",
                     "show-reaction-times-help": "",
+                    "limits": {
+                        "legend": "",
+                        "help": "",
+                        "member-label": "",
+                        "guest-label": "",
+                        "guest-help": ""
+                    },
                     "integrations": {
                         "legend": "Integraciones",
                         "warning": "La misma reacción <strong>no puede</strong> ser convertida a un Me gusta <strong>y a un</strong> voto a favor",

@@ -5,6 +5,7 @@
                 "started": "",
                 "renamed": {
                     "title": "",
+                    "title_without_old": "",
                     "description": ""
                 },
                 "hidden": "",
@@ -28,62 +29,134 @@
                 "registered": "",
                 "renamed": {
                     "title": "",
+                    "title_without_old": "",
                     "description": ""
                 },
-                "deleted": ""
+                "deleted": "",
+                "deleted_without_name": ""
             }
         },
         "adapters": {
             "errors": {
                 "404": ""
+            },
+            "labels": {
+                "tags": "",
+                "view": ""
             }
         },
         "admin": {
+            "tabs": {
+                "webhooks": "",
+                "settings": ""
+            },
+            "sections": {
+                "webhooks": {
+                    "label": "",
+                    "description": ""
+                },
+                "troubleshooting": {
+                    "label": "",
+                    "description": ""
+                }
+            },
+            "webhooks": {
+                "add_button": "",
+                "edit_button": "",
+                "edit_a11y_label": "",
+                "delete_button": "",
+                "delete_a11y_label": "",
+                "delete_confirm_title": "",
+                "delete_confirm_text": "",
+                "retry_button": "",
+                "empty_text": "",
+                "events_text": "",
+                "audience_guests_text": "",
+                "audience_admins_text": "",
+                "any_tag_text": "",
+                "tags_text": "",
+                "no_events_text": "",
+                "unexpected_url_text": "",
+                "unavailable_events_text": ""
+            },
+            "notices": {
+                "sync_queue_title": "",
+                "sync_queue_text": ""
+            },
+            "modal": {
+                "add_title": "",
+                "edit_title": "",
+                "add_button": "",
+                "save_button": "",
+                "connection_heading": "",
+                "service_label": "",
+                "url_label": "",
+                "secret_label": "",
+                "secret_help": "",
+                "secret_placeholder": "",
+                "generate_secret_button": "",
+                "remove_secret_button": "",
+                "keep_secret_button": "",
+                "new_secret_text": "",
+                "removing_secret_text": "",
+                "events_heading": "",
+                "events_description": "",
+                "select_all_button": "",
+                "clear_all_button": "",
+                "filters_heading": "",
+                "audience_label": "",
+                "audience_help": "",
+                "audience_guests_option": "",
+                "audience_admins_option": "",
+                "tags_label": "",
+                "tags_help": "",
+                "tags_disabled_help": "",
+                "choose_tags_button": "",
+                "remove_tags_button": "",
+                "keep_tags_button": "",
+                "deleted_tags_text": "",
+                "remove_deleted_tags_button": "",
+                "message_heading": "",
+                "name_label": "",
+                "name_help": "",
+                "name_data_help": "",
+                "extra_text_label": "",
+                "extra_text_help": "",
+                "max_post_content_length_label": "",
+                "max_post_content_length_help": "",
+                "max_post_content_length_placeholder": "",
+                "use_plain_text_label": "",
+                "use_plain_text_help": "",
+                "include_tags_label": "",
+                "include_tags_help": "",
+                "include_tags_data_label": "",
+                "include_tags_data_help": ""
+            },
             "errors": {
+                "load_failed": "",
+                "delivery_failed": "",
                 "service_not_found": "",
-                "url_invalid": "",
+                "config_invalid": "",
                 "tag_invalid": "",
                 "tag_disabled": ""
-            },
-            "nav": {
-                "desc": ""
             },
             "settings": {
                 "debug_label": "",
                 "debug_help": "",
-                "item": {
-                    "tag_any_label": "",
-                    "edit_tooltip": "",
-                    "delete_tooltip": "",
-                    "delete_confirm_alert": "",
-                    "create_button": "",
-                    "edit_tags_button": ""
-                },
                 "help": {
-                    "disabled": "",
-                    "general": "",
-                    "tags": "",
                     "url": ""
                 },
-                "modal": {
-                    "title": "",
-                    "description": "",
-                    "use_plain_text_label": "",
-                    "max_post_content_length_label": "",
-                    "max_post_content_length_help": "",
-                    "extra_text_label": "",
-                    "extra_text_help": "",
-                    "group_label": "گروه",
-                    "group_help": "",
-                    "name_label": "نام",
-                    "name_help": "",
-                    "events_label": "",
-                    "include_matching_tags_label": ""
+                "service_help": {
+                    "discord": "",
+                    "slack": "",
+                    "microsoft-teams": "",
+                    "json": ""
                 },
                 "services": {
                     "discord": "",
                     "slack": "",
-                    "microsoft-teams": ""
+                    "microsoft-teams": "",
+                    "json": ""
                 },
                 "actions": {
                     "flarum": {
@@ -119,7 +192,18 @@
                             "title": "",
                             "postwasapproved": ""
                         }
+                    },
+                    "other": {
+                        "title": ""
+                    },
+                    "unavailable": {
+                        "title": "",
+                        "help": ""
                     }
+                },
+                "modal": {
+                    "group_label": "گروه",
+                    "name_label": "نام"
                 }
             }
         },
@@ -128,6 +212,17 @@
             "hidden": "",
             "renamed": "",
             "restored": ""
+        }
+    },
+    "flarum-audit": {
+        "lib": {
+            "browser": {
+                "fof_webhook": {
+                    "created": "",
+                    "updated": "",
+                    "deleted": ""
+                }
+            }
         }
     }
 }
