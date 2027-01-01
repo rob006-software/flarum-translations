@@ -10,7 +10,7 @@
                 "advanced": {
                     "heading": "Avancé",
                     "log-oauth-errors-label": "Journaliser les erreurs d'OAuth",
-                    "log-oauth-errors-help": "Si cette option est activée, les erreurs d'OAuth seront enregistrées dans le journal de Flarum. Cela peut aider à déboguer les problèmes d'OAuth mais peut aussi contenir des informations sensibles."
+                    "log-oauth-errors-help": "Les erreurs OAuth inattendues sont toujours enregistrées dans le journal de Flarum. Si cette option est activée, les erreurs attendues le sont également, comme une tentative de connexion expirée ou un compte déjà lié."
                 },
                 "only_icons_label": "Afficher uniquement les icônes du bouton de connexion (disposition alternative)",
                 "update_email_from_provider_label": "Mettre à jour l'adresse de courriel du fournisseur",
@@ -130,10 +130,10 @@
                 "bad_verification_code": "Jeton de vérification invalide ou expiré. Veuillez réessayer.",
                 "invalid_state": "État invalide. Veuillez réessayer.",
                 "already_linked": "Ce compte est déjà associé à un autre utilisateur.",
-                "invalid_email": "",
+                "invalid_email": "Le fournisseur n'a pas partagé d'adresse courriel. Veuillez vérifier que votre compte dispose bien d'une adresse courriel validée, puis réessayez.",
                 "provider_misconfigured": "Cette méthode de connexion n'est pas configurée correctement. Veuillez contacter les administrateurs du forum.",
-                "provider_unavailable": "",
-                "unknown": ""
+                "provider_unavailable": "Impossible d'accéder au fournisseur d'authentification. Veuillez réessayer plus tard.",
+                "unknown": "Une erreur s'est produite lors de la connexion avec ce fournisseur. Veuillez revenir en arrière et réessayer."
             }
         },
         "email": {
