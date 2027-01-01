@@ -134,6 +134,10 @@ return [
 	'datlechin-discussion-overview' => [
 		'tag' => 'https://raw.githubusercontent.com/datlechin/flarum-discussion-overview/v2.0.0/locale/en.yml',
 	],
+	'datlechin-katex' => [
+		'tag' => 'https://raw.githubusercontent.com/datlechin/flarum-katex/v1.0.0/locale/en.yml',
+		'__builtInLanguages' => ['vi'],
+	],
 	'datlechin-keyboard-shortcuts' => [
 		'tag' => 'https://raw.githubusercontent.com/datlechin/flarum-keyboard-shortcuts/v1.0.0/locale/en.yml',
 	],
