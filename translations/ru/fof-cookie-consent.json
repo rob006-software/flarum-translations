@@ -1,30 +1,42 @@
 {
     "fof-cookie-consent": {
         "admin": {
+            "sections": {
+                "banner": {
+                    "label": "",
+                    "description": ""
+                },
+                "preferences": {
+                    "label": "",
+                    "description": ""
+                },
+                "undeclared": {
+                    "label": "",
+                    "description": ""
+                },
+                "colors": {
+                    "label": "",
+                    "description": ""
+                }
+            },
             "settings": {
-                "configuration_title": "Настройки",
-                "configuration_button_title": "Ссылка «Подробнее»",
-                "text_help": "Тексты, показываемые посетителям, находятся в языковых файлах этого\nрасширения, поэтому их можно переводить. Переопределите их через FoF Linguist или языковой пакет.\n",
                 "learnMoreLinkUrl": "Ссылка",
                 "learnMoreLinkUrl_help": "Оставьте пустым, чтобы скрыть ссылку.",
-                "appearance_title": "Внешний вид",
                 "layout": "Расположение",
                 "layout_help": "Определяет форму баннера согласия.",
                 "position": "Позиция",
                 "equalWeightButtons": "Одинаково выделить обе кнопки",
                 "equalWeightButtons_help": "Рекомендуется. Одинаковое оформление кнопок «принять» и «отклонить» не подталкивает посетителей к принятию.",
-                "colors_help": "Баннер следует теме вашего форума, включая тёмный режим. Задайте цвет,\nтолько чтобы переопределить его — оставьте пустым, чтобы наследовать.\n",
-                "catchall_title": "Необъявленные cookie",
+                "footerLink": "",
+                "footerLink_help": "",
                 "sweepUndeclared": "Стирать cookie, которые не объявило ни одно расширение",
                 "sweepUndeclared_help": "Когда посетитель отклоняет согласие, также стираются cookie, которые\nне объявило ни одно расширение через extender cookie consent. Это\nотлавливает трекеры от расширений, не поддержавших механизм, — но\nсотрёт и cookie, которые расширению действительно нужны, что может\nнарушить его работу. Используйте белый список ниже, чтобы уберечь их.\n",
                 "allowedCookies": "Никогда не стирать эти cookie",
                 "allowedCookies_help": "По одному имени на строку. Заключите в слэши для шаблона, например /^app_/.\nCookie, которые устанавливает сам Flarum, всегда сохраняются.\n",
-                "theme_popup_title": "Цвета всплывающего окна",
                 "backgroundColor": "Фон",
                 "textColor": "Текст",
-                "theme_dismiss_title": "Цвета кнопок",
-                "buttonBackgroundColor": "Фон",
-                "buttonTextColor": "Текст",
+                "button_background": "",
+                "button_text": "",
                 "layouts": {
                     "box": "Блок",
                     "box_wide": "Блок (широкий)",
@@ -44,7 +56,17 @@
                     "bottom_left": "Снизу слева",
                     "bottom_center": "Снизу по центру",
                     "bottom_right": "Снизу справа"
-                }
+                },
+                "configuration_title": "Настройки",
+                "configuration_button_title": "Ссылка «Подробнее»",
+                "text_help": "Тексты, показываемые посетителям, находятся в языковых файлах этого\nрасширения, поэтому их можно переводить. Переопределите их через FoF Linguist или языковой пакет.\n",
+                "appearance_title": "Внешний вид",
+                "colors_help": "Баннер следует теме вашего форума, включая тёмный режим. Задайте цвет,\nтолько чтобы переопределить его — оставьте пустым, чтобы наследовать.\n",
+                "catchall_title": "Необъявленные cookie",
+                "theme_popup_title": "Цвета всплывающего окна",
+                "theme_dismiss_title": "Цвета кнопок",
+                "buttonBackgroundColor": "Фон",
+                "buttonTextColor": "Текст"
             }
         },
         "forum": {

@@ -1,30 +1,42 @@
 {
     "fof-cookie-consent": {
         "admin": {
+            "sections": {
+                "banner": {
+                    "label": "Banner",
+                    "description": "Shown until a visitor answers. Its wording lives in this extension's\nlanguage files, so it can be translated. Override it with FoF Linguist\nor a language pack.\n"
+                },
+                "preferences": {
+                    "label": "Preferences",
+                    "description": "The dialog where visitors see which cookies are used and change their choice."
+                },
+                "undeclared": {
+                    "label": "Undeclared cookies",
+                    "description": "Cookies from extensions that haven't adopted the cookie consent extender."
+                },
+                "colors": {
+                    "label": "Colors",
+                    "description": "The banner and preferences dialog follow your forum's theme, including\ndark mode. Set a color only to override it — leave blank to inherit. A color you set stays the\nsame in light and dark mode, so set a background along with any text\ncolor. If you set only a background, its text is made black or white to\nstay readable.\n"
+                }
+            },
             "settings": {
-                "configuration_title": "Configuration Options",
-                "configuration_button_title": "Learn More Link",
-                "text_help": "Wording shown to visitors lives in this extension's language files, so it\ncan be translated. Override it with FoF Linguist or a language pack.\n",
-                "learnMoreLinkUrl": "Link",
-                "learnMoreLinkUrl_help": "Leave blank to hide the link.",
-                "appearance_title": "Appearance",
+                "learnMoreLinkUrl": "Learn more link",
+                "learnMoreLinkUrl_help": "The address of your privacy policy, for example. Leave blank to hide the link.",
                 "layout": "Layout",
                 "layout_help": "Controls the shape of the consent banner.",
                 "position": "Position",
                 "equalWeightButtons": "Give both buttons equal weight",
                 "equalWeightButtons_help": "Recommended. Styling accept and decline identically avoids nudging visitors toward accepting.",
-                "colors_help": "The banner follows your forum's theme, including dark mode. Set a colour\nonly to override it — leave blank to inherit. A colour you set stays the\nsame in light and dark mode, so set a background along with any text\ncolour. If you set only a background, its text is made black or white to\nstay readable.\n",
-                "catchall_title": "Undeclared Cookies",
+                "footerLink": "Show a link in the footer",
+                "footerLink_help": "Lets visitors reopen their cookie preferences from any page. Leave this off if your theme or another extension already adds a link.",
                 "sweepUndeclared": "Erase cookies no extension has declared",
-                "sweepUndeclared_help": "When a visitor declines, also erase cookies that no extension declared\nthrough the cookie consent extender. This catches trackers from\nextensions that have not adopted it — but will also erase cookies an\nextension genuinely needs, which may break it. Use the allow list below\nto spare those.\n",
+                "sweepUndeclared_help": "When a visitor declines, also erase cookies that no extension declared.\nThis catches trackers, but will also erase cookies an extension genuinely\nneeds, which may break it. Use the allow list below to spare those.\n",
                 "allowedCookies": "Never erase these cookies",
                 "allowedCookies_help": "One name per line. Wrap in slashes for a pattern, e.g. /^app_/.\nCookies Flarum sets itself are always kept.\n",
-                "theme_popup_title": "Popup Colors",
                 "backgroundColor": "Background",
                 "textColor": "Text",
-                "theme_dismiss_title": "Button Colors",
-                "buttonBackgroundColor": "Background",
-                "buttonTextColor": "Text",
+                "button_background": "Button background",
+                "button_text": "Button text",
                 "layouts": {
                     "box": "Box",
                     "box_wide": "Box (wide)",

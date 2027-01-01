@@ -1,30 +1,42 @@
 {
     "fof-cookie-consent": {
         "admin": {
+            "sections": {
+                "banner": {
+                    "label": "",
+                    "description": ""
+                },
+                "preferences": {
+                    "label": "",
+                    "description": ""
+                },
+                "undeclared": {
+                    "label": "",
+                    "description": ""
+                },
+                "colors": {
+                    "label": "",
+                    "description": ""
+                }
+            },
             "settings": {
-                "configuration_title": "Options de configuration",
-                "configuration_button_title": "Lien « En savoir plus »",
-                "text_help": "Le texte affiché aux visiteurs se trouve dans les fichiers de langue de cette extension ; il peut donc\nêtre traduit. Vous pouvez le remplacer à l'aide de FoF Linguist ou d'un pack de langue.\n",
                 "learnMoreLinkUrl": "Lien",
                 "learnMoreLinkUrl_help": "Laissez ce champ vide pour masquer le lien.",
-                "appearance_title": "Apparence",
                 "layout": "Mise en page",
                 "layout_help": "Contrôle la forme de la bannière de consentement.",
                 "position": "Position",
                 "equalWeightButtons": "Accorder le même poids aux deux boutons",
                 "equalWeightButtons_help": "Recommandé. Le fait de présenter les boutons « Accepter » et « Refuser » de manière identique évite d'inciter les visiteurs à accepter.",
-                "colors_help": "La bannière s'adapte au thème de votre forum, y compris en mode sombre. Définissez une couleur\nuniquement pour la remplacer ; laissez le champ vide pour hériter de la couleur par défaut. La couleur que vous définissez reste\nla même en mode clair et en mode sombre ; veillez donc à définir à la fois une couleur d'arrière-plan et une couleur de texte.\nSi vous ne définissez qu'une couleur d'arrière-plan, le texte sera affiché en noir ou en blanc afin de\nrester lisible.\n",
-                "catchall_title": "Cookies non déclarés",
+                "footerLink": "",
+                "footerLink_help": "",
                 "sweepUndeclared": "Supprimer les cookies qu'aucune extension n'a déclarés",
                 "sweepUndeclared_help": "Lorsqu'un visiteur décline, les cookies qu'aucune extension n'a déclarés\nvia l'extension de consentement aux cookies sont également supprimés. Cela intercepte les traceurs provenant\nd'extensions qui ne l'ont pas adoptée — mais cela supprimera également les cookies dont\nune extension a réellement besoin, ce qui pourrait la rendre inutilisable. Utilisez la liste d'autorisation ci-dessous\npour les préserver.\n",
                 "allowedCookies": "Ne jamais supprimer ces cookies",
                 "allowedCookies_help": "Un nom par ligne. Encadrez-le par des barres obliques pour définir un motif, p. ex. /^app_/.\nLes cookies créés par Flarum sont toujours conservés.\n",
-                "theme_popup_title": "Couleurs de la fenêtre contextuelle",
                 "backgroundColor": "Arrière-plan",
                 "textColor": "Texte",
-                "theme_dismiss_title": "Couleurs des boutons",
-                "buttonBackgroundColor": "Arrière-plan",
-                "buttonTextColor": "Texte",
+                "button_background": "",
+                "button_text": "",
                 "layouts": {
                     "box": "Boîte",
                     "box_wide": "Boîte (large)",
@@ -44,7 +56,17 @@
                     "bottom_left": "En bas à gauche",
                     "bottom_center": "En bas au centre",
                     "bottom_right": "En bas à droite"
-                }
+                },
+                "configuration_title": "Options de configuration",
+                "configuration_button_title": "Lien « En savoir plus »",
+                "text_help": "Le texte affiché aux visiteurs se trouve dans les fichiers de langue de cette extension ; il peut donc\nêtre traduit. Vous pouvez le remplacer à l'aide de FoF Linguist ou d'un pack de langue.\n",
+                "appearance_title": "Apparence",
+                "colors_help": "La bannière s'adapte au thème de votre forum, y compris en mode sombre. Définissez une couleur\nuniquement pour la remplacer ; laissez le champ vide pour hériter de la couleur par défaut. La couleur que vous définissez reste\nla même en mode clair et en mode sombre ; veillez donc à définir à la fois une couleur d'arrière-plan et une couleur de texte.\nSi vous ne définissez qu'une couleur d'arrière-plan, le texte sera affiché en noir ou en blanc afin de\nrester lisible.\n",
+                "catchall_title": "Cookies non déclarés",
+                "theme_popup_title": "Couleurs de la fenêtre contextuelle",
+                "theme_dismiss_title": "Couleurs des boutons",
+                "buttonBackgroundColor": "Arrière-plan",
+                "buttonTextColor": "Texte"
             }
         },
         "forum": {

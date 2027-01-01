@@ -1,30 +1,42 @@
 {
     "fof-cookie-consent": {
         "admin": {
+            "sections": {
+                "banner": {
+                    "label": "",
+                    "description": ""
+                },
+                "preferences": {
+                    "label": "",
+                    "description": ""
+                },
+                "undeclared": {
+                    "label": "",
+                    "description": ""
+                },
+                "colors": {
+                    "label": "",
+                    "description": ""
+                }
+            },
             "settings": {
-                "configuration_title": "Seadistamise valikud",
-                "configuration_button_title": "Lisainfo link",
-                "text_help": "Külastajatele näidatav sõnastus asub selle lisaprogrammi keelefailides,\nseega saab seda tõlkida. Kirjuta see üle lisaprogrammiga FoF Linguist või keelepakiga.\n",
                 "learnMoreLinkUrl": "Link",
                 "learnMoreLinkUrl_help": "Lingi peitmiseks jäta see tühjaks.",
-                "appearance_title": "Välimus",
                 "layout": "Paigutus",
                 "layout_help": "Määrab nõusolekubänneri kuju.",
                 "position": "Asukoht",
                 "equalWeightButtons": "Anna mõlemale nupule võrdne kaal",
                 "equalWeightButtons_help": "Soovitatud. Nõustumise ja keeldumise nuppude ühesugune kujundus väldib külastajate suunamist nõustumise poole.",
-                "colors_help": "Bänner järgib sinu foorumi kujundust, sealhulgas tumedat režiimi.\nMäära värv ainult selle üle kirjutamiseks — kujunduse värvi kasutamiseks\njäta väli tühjaks. Värv jääb heledas ja tumedas režiimis samaks, seega\nvali taustavärv koos teksti värviga. Kui sa määrad ainult taustavärvi,\nsiis tekst tehakse loetavuse säilitamiseks kas mustaks või valgeks.\n",
-                "catchall_title": "Deklareerimata küpsised",
+                "footerLink": "",
+                "footerLink_help": "",
                 "sweepUndeclared": "Kustuta küpsised, mida ükski laiendus pole deklareerinud",
                 "sweepUndeclared_help": "Kui külastaja keeldub, kustutatakse ka küpsised, mida ükski lisaprogramm pole\nküpsiste nõusoleku lisaprogrammi kaudu deklareerinud. See püüab kinni jälgijad\nlisaprogrammidest, mis pole seda veel kasutusele võtnud — kuid kustutab ka küpsised,\nmida mõni lisaprogramm tegelikult vajab, mis võib selle töö rikkuda. Nende\nsäästmiseks kasuta allolevat lubatud küpsiste nimekirja.\n",
                 "allowedCookies": "Ära kustuta neid küpsiseid",
                 "allowedCookies_help": "Üks nimi rea kohta. Mustri määramiseks ümbritse see kaldkriipsudega, nt /^app_/.\nKüpsised, mille Flarum ise määrab, jäetakse alati alles.\n",
-                "theme_popup_title": "Hüpikakna värvid",
                 "backgroundColor": "Taust",
                 "textColor": "Tekst",
-                "theme_dismiss_title": "Nuppude värvid",
-                "buttonBackgroundColor": "Taust",
-                "buttonTextColor": "Tekst",
+                "button_background": "",
+                "button_text": "",
                 "layouts": {
                     "box": "Kast",
                     "box_wide": "Kast (lai)",
@@ -44,7 +56,17 @@
                     "bottom_left": "All vasakul",
                     "bottom_center": "All keskel",
                     "bottom_right": "All paremal"
-                }
+                },
+                "configuration_title": "Seadistamise valikud",
+                "configuration_button_title": "Lisainfo link",
+                "text_help": "Külastajatele näidatav sõnastus asub selle lisaprogrammi keelefailides,\nseega saab seda tõlkida. Kirjuta see üle lisaprogrammiga FoF Linguist või keelepakiga.\n",
+                "appearance_title": "Välimus",
+                "colors_help": "Bänner järgib sinu foorumi kujundust, sealhulgas tumedat režiimi.\nMäära värv ainult selle üle kirjutamiseks — kujunduse värvi kasutamiseks\njäta väli tühjaks. Värv jääb heledas ja tumedas režiimis samaks, seega\nvali taustavärv koos teksti värviga. Kui sa määrad ainult taustavärvi,\nsiis tekst tehakse loetavuse säilitamiseks kas mustaks või valgeks.\n",
+                "catchall_title": "Deklareerimata küpsised",
+                "theme_popup_title": "Hüpikakna värvid",
+                "theme_dismiss_title": "Nuppude värvid",
+                "buttonBackgroundColor": "Taust",
+                "buttonTextColor": "Tekst"
             }
         },
         "forum": {

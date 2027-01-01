@@ -1,30 +1,42 @@
 {
     "fof-cookie-consent": {
         "admin": {
+            "sections": {
+                "banner": {
+                    "label": "",
+                    "description": ""
+                },
+                "preferences": {
+                    "label": "",
+                    "description": ""
+                },
+                "undeclared": {
+                    "label": "",
+                    "description": ""
+                },
+                "colors": {
+                    "label": "",
+                    "description": ""
+                }
+            },
             "settings": {
-                "configuration_title": "常规设置",
-                "configuration_button_title": "了解更多",
-                "text_help": "提示语句支持多语言。如需自定义，可通过 FoF Linguist 或语言包覆盖。\n",
                 "learnMoreLinkUrl": "链接地址",
                 "learnMoreLinkUrl_help": "留空则不显示「了解更多」链接。",
-                "appearance_title": "外观",
                 "layout": "布局",
                 "layout_help": "设置 Cookie 提示框的样式。",
                 "position": "位置",
                 "equalWeightButtons": "接受和拒绝按钮同等醒目",
                 "equalWeightButtons_help": "推荐开启。接受和拒绝按钮使用相同视觉权重，避免诱导访客点击接受 Cookie。",
-                "colors_help": "提示框默认跟随论坛主题外观，包括深色模式。请仅在需要自定义时设置颜色，留空则自动继承。\n",
-                "catchall_title": "未声明 Cookie",
+                "footerLink": "",
+                "footerLink_help": "",
                 "sweepUndeclared": "清理未声明 Cookie",
                 "sweepUndeclared_help": "访客拒绝 Cookie 时，同时清除未通过本扩展声明的 Cookie。此功能可以清理尚未适配本扩展的跟踪 Cookie，但也可能误删其他扩展正常运行所需的 Cookie，导致功能异常。可使用下方白名单排除需要保留的 Cookie。\n",
                 "allowedCookies": "始终保留的 Cookie",
                 "allowedCookies_help": "每行填写一个 Cookie 名称。使用斜杠可填写匹配规则，例如 /^app_/。\nFlarum 自身设置的 Cookie 无需设置，始终会被保留。\n",
-                "theme_popup_title": "提示框颜色",
                 "backgroundColor": "背景",
                 "textColor": "文本",
-                "theme_dismiss_title": "按钮颜色",
-                "buttonBackgroundColor": "背景",
-                "buttonTextColor": "文本",
+                "button_background": "",
+                "button_text": "",
                 "layouts": {
                     "box": "方框",
                     "box_wide": "宽方框",
@@ -44,7 +56,17 @@
                     "bottom_left": "左下",
                     "bottom_center": "底部居中",
                     "bottom_right": "右下"
-                }
+                },
+                "configuration_title": "常规设置",
+                "configuration_button_title": "了解更多",
+                "text_help": "提示语句支持多语言。如需自定义，可通过 FoF Linguist 或语言包覆盖。\n",
+                "appearance_title": "外观",
+                "colors_help": "提示框默认跟随论坛主题外观，包括深色模式。请仅在需要自定义时设置颜色，留空则自动继承。\n",
+                "catchall_title": "未声明 Cookie",
+                "theme_popup_title": "提示框颜色",
+                "theme_dismiss_title": "按钮颜色",
+                "buttonBackgroundColor": "背景",
+                "buttonTextColor": "文本"
             }
         },
         "forum": {

@@ -1,30 +1,42 @@
 {
     "fof-cookie-consent": {
         "admin": {
+            "sections": {
+                "banner": {
+                    "label": "",
+                    "description": ""
+                },
+                "preferences": {
+                    "label": "",
+                    "description": ""
+                },
+                "undeclared": {
+                    "label": "",
+                    "description": ""
+                },
+                "colors": {
+                    "label": "",
+                    "description": ""
+                }
+            },
             "settings": {
-                "configuration_title": "Einstellmöglichkeiten",
-                "configuration_button_title": "Link „Weitere Informationen“",
-                "text_help": "Die für Besucher angezeigten Texte sind in den Sprachdateien dieser Erweiterung gespeichert, sodass sie\nübersetzt werden können. Du kannst sie mit FoF Linguist oder einem Sprachpaket überschreiben.\n",
                 "learnMoreLinkUrl": "Link",
                 "learnMoreLinkUrl_help": "Lasse das Feld leer, um den Link auszublenden.",
-                "appearance_title": "Erscheinungsbild",
                 "layout": "Layout",
                 "layout_help": "Steuert die Form und Gestaltung des Einwilligungsbanners.",
                 "position": "Position",
                 "equalWeightButtons": "Beide Schaltflächen gleiche darstellen",
                 "equalWeightButtons_help": "Empfohlen. Wenn die Optionen „Akzeptieren“ und „Ablehnen“ identisch dargestellt werden, wird vermieden, dass Besucher durch die Darstellung verleitet werden, zuzustimmen.",
-                "colors_help": "Das Banner passt sich dem Design deines Forums an, einschließlich des Dunkelmodus. Legen eine Farbe\nfest, um das Design zu überschreiben – lasse das Feld leer, um die Standardeinstellung zu übernehmen.\nEine von dir festgelegte Farbe bleibt im Hell- und Dunkelmodus gleich; lege daher neben der Textfarbe\nauch eine Hintergrundfarbe fest. Wenn du nur einen Hintergrund festlegst, wird der Text schwarz oder\nweiß dargestellt, um die Lesbarkeit zu gewährleisten.\n",
-                "catchall_title": "Nicht deklarierte Cookies",
+                "footerLink": "",
+                "footerLink_help": "",
                 "sweepUndeclared": "Cookies löschen, die durch keine Erweiterung deklariert wurden",
                 "sweepUndeclared_help": "Wenn ein Besucher die Zustimmung verweigert, lösche auch Cookies, die keine Erweiterung\nüber den Cookie-Einwilligungs-Extender gemeldet hat. Dadurch werden Tracker von\nErweiterungen erfasst, die diesen nicht implementiert haben – allerdings werden dabei auch Cookies gelöscht, die eine\nErweiterung tatsächlich benötigt, was zu Funktionsstörungen führen kann. Nutze die untenstehende Zulassungsliste,\num für diese eine Ausnahme zu erstellen.\n",
                 "allowedCookies": "Diese Cookies nie löschen",
                 "allowedCookies_help": "Ein Name pro Zeile. Um ein Muster anzugeben, setze es in Schrägstriche, z. B. /^app_/.\nDie von Flarum selbst gesetzten Cookies bleiben immer erhalten.\n",
-                "theme_popup_title": "Popup-Farben",
                 "backgroundColor": "Hintergrund",
                 "textColor": "Text",
-                "theme_dismiss_title": "Button-Farben",
-                "buttonBackgroundColor": "Hintergrund",
-                "buttonTextColor": "Text",
+                "button_background": "",
+                "button_text": "",
                 "layouts": {
                     "box": "Kasten",
                     "box_wide": "Kasten (breit)",
@@ -44,7 +56,17 @@
                     "bottom_left": "Unten links",
                     "bottom_center": "Unten zentriert",
                     "bottom_right": "Unten rechts"
-                }
+                },
+                "configuration_title": "Einstellmöglichkeiten",
+                "configuration_button_title": "Link „Weitere Informationen“",
+                "text_help": "Die für Besucher angezeigten Texte sind in den Sprachdateien dieser Erweiterung gespeichert, sodass sie\nübersetzt werden können. Du kannst sie mit FoF Linguist oder einem Sprachpaket überschreiben.\n",
+                "appearance_title": "Erscheinungsbild",
+                "colors_help": "Das Banner passt sich dem Design deines Forums an, einschließlich des Dunkelmodus. Legen eine Farbe\nfest, um das Design zu überschreiben – lasse das Feld leer, um die Standardeinstellung zu übernehmen.\nEine von dir festgelegte Farbe bleibt im Hell- und Dunkelmodus gleich; lege daher neben der Textfarbe\nauch eine Hintergrundfarbe fest. Wenn du nur einen Hintergrund festlegst, wird der Text schwarz oder\nweiß dargestellt, um die Lesbarkeit zu gewährleisten.\n",
+                "catchall_title": "Nicht deklarierte Cookies",
+                "theme_popup_title": "Popup-Farben",
+                "theme_dismiss_title": "Button-Farben",
+                "buttonBackgroundColor": "Hintergrund",
+                "buttonTextColor": "Text"
             }
         },
         "forum": {

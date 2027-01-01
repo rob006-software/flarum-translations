@@ -1,30 +1,42 @@
 {
     "fof-cookie-consent": {
         "admin": {
+            "sections": {
+                "banner": {
+                    "label": "",
+                    "description": ""
+                },
+                "preferences": {
+                    "label": "",
+                    "description": ""
+                },
+                "undeclared": {
+                    "label": "",
+                    "description": ""
+                },
+                "colors": {
+                    "label": "",
+                    "description": ""
+                }
+            },
             "settings": {
-                "configuration_title": "Opciones de configuración",
-                "configuration_button_title": "Enlace Más información",
-                "text_help": "El texto que se muestra a los visitantes se encuentra en los archivos de idioma de esta extensión, por lo que se puede traducir. Puedes anularlo con FoF Linguist o un paquete de idioma.\n",
                 "learnMoreLinkUrl": "Enlace",
                 "learnMoreLinkUrl_help": "Déjalo en blanco para ocultar el enlace.",
-                "appearance_title": "Apariencia",
                 "layout": "Diseño",
                 "layout_help": "Controla la forma del banner de consentimiento.",
                 "position": "Posición",
                 "equalWeightButtons": "Dar el mismo peso a ambos botones",
                 "equalWeightButtons_help": "Recomendado. Dar el mismo estilo a los botones de aceptar y rechazar evita inducir a los visitantes a aceptar.",
-                "colors_help": "El banner sigue el tema de tu foro, incluido el modo oscuro. Configura un color solo para anularlo; déjalo en blanco para heredar el del tema.\n",
-                "catchall_title": "Cookies no declaradas",
+                "footerLink": "",
+                "footerLink_help": "",
                 "sweepUndeclared": "Borrar las cookies que ninguna extensión haya declarado",
                 "sweepUndeclared_help": "Cuando un visitante rechaza, borra también las cookies que ninguna extensión haya declarado a través del sistema de consentimiento de cookies. Esto detecta rastreadores de extensiones que no lo hayan adoptado, pero también borrará cookies que una extensión realmente necesita, lo que podría hacerla fallar. Usa la lista de permitidos a continuación para eximir aquellas que desees.\n",
                 "allowedCookies": "Nunca borrar estas cookies",
                 "allowedCookies_help": "Un nombre por línea. Envuélvelo en barras inclinadas para usar un patrón, por ejemplo, /^app_/.\nLas cookies que establece Flarum por sí mismo se conservan siempre.\n",
-                "theme_popup_title": "Colores emergentes",
                 "backgroundColor": "Fondo",
                 "textColor": "Texto",
-                "theme_dismiss_title": "Colores de los botones",
-                "buttonBackgroundColor": "Fondo",
-                "buttonTextColor": "Texto",
+                "button_background": "",
+                "button_text": "",
                 "layouts": {
                     "box": "Cuadro",
                     "box_wide": "Cuadro (ancho)",
@@ -44,7 +56,17 @@
                     "bottom_left": "Abajo a la izquierda",
                     "bottom_center": "Abajo al centro",
                     "bottom_right": "Abajo a la derecha"
-                }
+                },
+                "configuration_title": "Opciones de configuración",
+                "configuration_button_title": "Enlace Más información",
+                "text_help": "El texto que se muestra a los visitantes se encuentra en los archivos de idioma de esta extensión, por lo que se puede traducir. Puedes anularlo con FoF Linguist o un paquete de idioma.\n",
+                "appearance_title": "Apariencia",
+                "colors_help": "El banner sigue el tema de tu foro, incluido el modo oscuro. Configura un color solo para anularlo; déjalo en blanco para heredar el del tema.\n",
+                "catchall_title": "Cookies no declaradas",
+                "theme_popup_title": "Colores emergentes",
+                "theme_dismiss_title": "Colores de los botones",
+                "buttonBackgroundColor": "Fondo",
+                "buttonTextColor": "Texto"
             }
         },
         "forum": {

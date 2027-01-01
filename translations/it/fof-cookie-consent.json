@@ -1,30 +1,42 @@
 {
     "fof-cookie-consent": {
         "admin": {
+            "sections": {
+                "banner": {
+                    "label": "",
+                    "description": ""
+                },
+                "preferences": {
+                    "label": "",
+                    "description": ""
+                },
+                "undeclared": {
+                    "label": "",
+                    "description": ""
+                },
+                "colors": {
+                    "label": "",
+                    "description": ""
+                }
+            },
             "settings": {
-                "configuration_title": "Opzioni di Configurazione",
-                "configuration_button_title": "",
-                "text_help": "",
                 "learnMoreLinkUrl": "Link",
                 "learnMoreLinkUrl_help": "",
-                "appearance_title": "",
                 "layout": "",
                 "layout_help": "",
                 "position": "",
                 "equalWeightButtons": "",
                 "equalWeightButtons_help": "",
-                "colors_help": "",
-                "catchall_title": "",
+                "footerLink": "",
+                "footerLink_help": "",
                 "sweepUndeclared": "",
                 "sweepUndeclared_help": "",
                 "allowedCookies": "",
                 "allowedCookies_help": "",
-                "theme_popup_title": "Colori del Popup",
                 "backgroundColor": "Sfondo",
                 "textColor": "Testo",
-                "theme_dismiss_title": "",
-                "buttonBackgroundColor": "Sfondo",
-                "buttonTextColor": "Testo",
+                "button_background": "",
+                "button_text": "",
                 "layouts": {
                     "box": "",
                     "box_wide": "",
@@ -44,7 +56,11 @@
                     "bottom_left": "",
                     "bottom_center": "",
                     "bottom_right": ""
-                }
+                },
+                "configuration_title": "Opzioni di Configurazione",
+                "theme_popup_title": "Colori del Popup",
+                "buttonBackgroundColor": "Sfondo",
+                "buttonTextColor": "Testo"
             }
         },
         "forum": {

@@ -1,30 +1,42 @@
 {
     "fof-cookie-consent": {
         "admin": {
+            "sections": {
+                "banner": {
+                    "label": "",
+                    "description": ""
+                },
+                "preferences": {
+                    "label": "",
+                    "description": ""
+                },
+                "undeclared": {
+                    "label": "",
+                    "description": ""
+                },
+                "colors": {
+                    "label": "",
+                    "description": ""
+                }
+            },
             "settings": {
-                "configuration_title": "Opcje konfiguracji",
-                "configuration_button_title": "Link „Dowiedz się więcej”",
-                "text_help": "Teksty wyświetlane odwiedzającym znajdują się w plikach językowych tego rozszerzenia, więc można je przetłumaczyć. Możesz je zmienić za pomocą FoF Linguist lub pakietu językowego.\n",
                 "learnMoreLinkUrl": "Link",
                 "learnMoreLinkUrl_help": "Pozostaw puste, aby ukryć link.",
-                "appearance_title": "Wygląd",
                 "layout": "Układ",
                 "layout_help": "Określa kształt banera zgody na pliki cookie.",
                 "position": "Położenie",
                 "equalWeightButtons": "Nadaj obu przyciskom równą wagę",
                 "equalWeightButtons_help": "Zalecane. Identyczny wygląd przycisków akceptacji i odrzucenia sprawia, że odwiedzający nie są nakłaniani do akceptacji.",
-                "colors_help": "Baner dopasowuje się do motywu forum, w tym do trybu ciemnego. Ustaw kolor tylko wtedy, gdy chcesz to nadpisać – pozostaw puste, aby użyć kolorów motywu. Ustawiony kolor jest taki sam w trybie jasnym i ciemnym, dlatego razem z kolorem tekstu ustaw też kolor tła. Jeśli ustawisz tylko tło, tekst będzie czarny lub biały, aby pozostał czytelny.\n",
-                "catchall_title": "Niezadeklarowane pliki cookie",
+                "footerLink": "",
+                "footerLink_help": "",
                 "sweepUndeclared": "Usuwaj pliki cookie, których nie zadeklarowało żadne rozszerzenie",
                 "sweepUndeclared_help": "Gdy odwiedzający odmówi zgody, usuwaj również pliki cookie, których żadne rozszerzenie nie zadeklarowało za pomocą extendera zgody na pliki cookie. Pozwala to wyłapać mechanizmy śledzące z rozszerzeń, które z niego nie korzystają, ale usunie też pliki cookie naprawdę potrzebne niektórym rozszerzeniom, co może zakłócić ich działanie. Aby je zachować, użyj poniższej listy dozwolonych.\n",
                 "allowedCookies": "Nigdy nie usuwaj tych plików cookie",
                 "allowedCookies_help": "Jedna nazwa w każdym wierszu. Aby użyć wzorca, otocz go ukośnikami, np. /^app_/. Pliki cookie ustawiane przez samo Flarum są zawsze zachowywane.\n",
-                "theme_popup_title": "Kolory popupa",
                 "backgroundColor": "Tło",
                 "textColor": "Tekst",
-                "theme_dismiss_title": "Kolory przycisków",
-                "buttonBackgroundColor": "Tło",
-                "buttonTextColor": "Tekst",
+                "button_background": "",
+                "button_text": "",
                 "layouts": {
                     "box": "Okno",
                     "box_wide": "Okno (szerokie)",
@@ -44,7 +56,17 @@
                     "bottom_left": "Na dole po lewej",
                     "bottom_center": "Na dole pośrodku",
                     "bottom_right": "Na dole po prawej"
-                }
+                },
+                "configuration_title": "Opcje konfiguracji",
+                "configuration_button_title": "Link „Dowiedz się więcej”",
+                "text_help": "Teksty wyświetlane odwiedzającym znajdują się w plikach językowych tego rozszerzenia, więc można je przetłumaczyć. Możesz je zmienić za pomocą FoF Linguist lub pakietu językowego.\n",
+                "appearance_title": "Wygląd",
+                "colors_help": "Baner dopasowuje się do motywu forum, w tym do trybu ciemnego. Ustaw kolor tylko wtedy, gdy chcesz to nadpisać – pozostaw puste, aby użyć kolorów motywu. Ustawiony kolor jest taki sam w trybie jasnym i ciemnym, dlatego razem z kolorem tekstu ustaw też kolor tła. Jeśli ustawisz tylko tło, tekst będzie czarny lub biały, aby pozostał czytelny.\n",
+                "catchall_title": "Niezadeklarowane pliki cookie",
+                "theme_popup_title": "Kolory popupa",
+                "theme_dismiss_title": "Kolory przycisków",
+                "buttonBackgroundColor": "Tło",
+                "buttonTextColor": "Tekst"
             }
         },
         "forum": {
