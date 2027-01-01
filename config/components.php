@@ -1023,7 +1023,7 @@ return [
 		'tag' => 'https://raw.githubusercontent.com/FriendsOfFlarum/terms/2.0.1/resources/locale/en.yml',
 	],
 	'fof-top-posters-widget' => [
-		'tag' => 'https://raw.githubusercontent.com/FriendsOfFlarum/top-posters-widget/2.0.1/locale/en.yml',
+		'tag' => 'https://raw.githubusercontent.com/FriendsOfFlarum/top-posters-widget/2.0.2/locale/en.yml',
 	],
 	'fof-translate' => [
 		'tag' => 'https://raw.githubusercontent.com/FriendsOfFlarum/translate/2.1.2/locale/en.yml',
