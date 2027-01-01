@@ -111,6 +111,10 @@ return [
 	'datlechin-ai-summarize' => [
 		'tag' => 'https://raw.githubusercontent.com/datlechin/flarum-ai-summarize/v1.0.0/locale/en.yml',
 	],
+	'datlechin-anonymous' => [
+		'tag' => 'https://raw.githubusercontent.com/datlechin/flarum-anonymous/v1.0.0/locale/en.yml',
+		'__builtInLanguages' => ['vi'],
+	],
 	'datlechin-bbcode-hide-content' => [
 		'tag' => 'https://raw.githubusercontent.com/datlechin/flarum-bbcode-hide-content/v2.0.0/locale/en.yml',
 	],
