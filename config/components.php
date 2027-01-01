@@ -117,6 +117,10 @@ return [
 	'datlechin-birthdays' => [
 		'tag' => 'https://raw.githubusercontent.com/datlechin/flarum-birthdays/v3.0.0/locale/en.yml',
 	],
+	'datlechin-bulk-actions' => [
+		'tag' => 'https://raw.githubusercontent.com/datlechin/flarum-bulk-actions/v1.0.0/locale/en.yml',
+		'__builtInLanguages' => ['vi'],
+	],
 	'datlechin-copy-links' => [
 		'tag' => 'https://raw.githubusercontent.com/datlechin/flarum-copy-links/v2.0.0/locale/en.yml',
 	],
