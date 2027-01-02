@@ -656,7 +656,7 @@ return [
 		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/time-capsule/1.0.3/locale/en.yml',
 	],
 	'ernestdefoe-topic-map' => [
-		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/topic-map/v0.2.6/locale/en.yml',
+		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/topic-map/v0.2.7/locale/en.yml',
 	],
 	'ernestdefoe-tributary' => [
 		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/tributary/v1.1.1/locale/en.yml',
