@@ -1174,7 +1174,7 @@ return [
 		'tag' => 'https://raw.githubusercontent.com/huseyinfiliz/language-detection/2.1.3/locale/en.yml',
 	],
 	'huseyinfiliz-leaderboard' => [
-		'tag' => 'https://raw.githubusercontent.com/huseyinfiliz/leaderboard/2.1.1/locale/en.yml',
+		'tag' => 'https://raw.githubusercontent.com/huseyinfiliz/leaderboard/2.1.3/locale/en.yml',
 	],
 	'huseyinfiliz-modern-footer' => [
 		'tag' => 'https://raw.githubusercontent.com/huseyinfiliz/modern-footer/2.1.0/resources/locale/en.yml',
