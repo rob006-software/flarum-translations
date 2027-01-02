@@ -659,7 +659,7 @@ return [
 		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/topic-map/v0.2.7/locale/en.yml',
 	],
 	'ernestdefoe-tributary' => [
-		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/tributary/v1.1.1/locale/en.yml',
+		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/tributary/v1.1.2/locale/en.yml',
 	],
 	'ernestdefoe-trust-levels' => [
 		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/trust-levels/1.3.1/locale/en.yml',
