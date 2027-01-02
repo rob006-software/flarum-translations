@@ -1186,7 +1186,7 @@ return [
 		'tag' => 'https://raw.githubusercontent.com/huseyinfiliz/pickem/2.1.3/resources/locale/en.yml',
 	],
 	'huseyinfiliz-private-profile' => [
-		'tag' => 'https://raw.githubusercontent.com/huseyinfiliz/private-profile/2.1.2/locale/en.yml',
+		'tag' => 'https://raw.githubusercontent.com/huseyinfiliz/private-profile/2.1.3/locale/en.yml',
 	],
 	'huseyinfiliz-rewind' => [
 		'tag' => 'https://raw.githubusercontent.com/huseyinfiliz/rewind/2.3.2/locale/en.yml',
