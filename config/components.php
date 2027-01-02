@@ -641,7 +641,7 @@ return [
 		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/syllabus/1.7.2/locale/en.yml',
 	],
 	'ernestdefoe-teaser' => [
-		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/teaser/1.0.3/locale/en.yml',
+		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/teaser/1.0.5/locale/en.yml',
 	],
 	'ernestdefoe-testimonials' => [
 		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/testimonials/1.2.4/locale/en.yml',
