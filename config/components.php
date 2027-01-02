@@ -349,7 +349,7 @@ return [
 		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/flarum-facebook-post/v2.1.12/locale/en.yml',
 	],
 	'ernestdefoe-fanfare' => [
-		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/fanfare/1.4.2/locale/en.yml',
+		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/fanfare/1.4.3/locale/en.yml',
 	],
 	'ernestdefoe-federation' => [
 		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/federation/2.1.4/resources/locale/en.yml',
