@@ -2,7 +2,7 @@
 
 Translations for Dutch (`nl`) are inherited from Flarum 1.x, but they can be adjusted
 independently after inheritance. This page lists all strings which have the same source string on both
-sides, but do not match between them: **0** are translated differently and **210** are
+sides, but do not match between them: **0** are translated differently and **208** are
 translated only in `nl`. Altogether they cover **8** components.
 
 <!-- {% raw %} -->
@@ -17,7 +17,7 @@ translated only in `nl`. Altogether they cover **8** components.
 | `fof-follow-tags` | [17](#fof-follow-tags-missing) |
 | `fof-impersonate` | [8](#fof-impersonate-missing) |
 | `fof-polls` | [27](#fof-polls-missing) |
-| `fof-reactions` | [38](#fof-reactions-missing) |
+| `fof-reactions` | [36](#fof-reactions-missing) |
 | `huseyinfiliz-diff` | [64](#huseyinfiliz-diff-missing) |
 | `ianm-follow-users` | [47](#ianm-follow-users-missing) |
 
@@ -726,14 +726,6 @@ These strings are translated only in `nl`, so there is nothing to inherit from F
 +Dezelfde emoji <strong>kan niet</strong> tegelijk een like <strong>en</strong> een upvote zijn
 ```
 
-#### [`fof-reactions.admin.page.settings.react_own_posts_label`](https://weblate.rob006.net/translate/flarum2/fof-reactions/nl/?q=context%3A%3D%22fof-reactions.admin.page.settings.react_own_posts_label%22)
-
-> Users may react to their own posts,
-
-```diff
-+Gebruikers mogen emoji's geven op hun eigen berichten
-```
-
 #### [`fof-reactions.admin.permissions.delete_post_reactions_label`](https://weblate.rob006.net/translate/flarum2/fof-reactions/nl/?q=context%3A%3D%22fof-reactions.admin.permissions.delete_post_reactions_label%22)
 
 > Delete reactions on posts
@@ -828,14 +820,6 @@ These strings are translated only in `nl`, so there is nothing to inherit from F
 
 ```diff
 +Iemand reageert met een emoji op een van mijn berichten
-```
-
-#### [`fof-reactions.forum.warning`](https://weblate.rob006.net/translate/flarum2/fof-reactions/nl/?q=context%3A%3D%22fof-reactions.forum.warning%22)
-
-> Your reaction was converted
-
-```diff
-+Je emoji is omgezet
 ```
 
 

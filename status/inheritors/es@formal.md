@@ -2,8 +2,8 @@
 
 Translations for Spanish (formal) (`es@formal`) are inherited from Spanish informal variant, but they can be adjusted
 independently after inheritance. This page lists all strings which have the same source string on both
-sides, but do not match between them: **341** are translated differently and **0** are
-translated only in `es@formal`. Altogether they cover **22** components.
+sides, but do not match between them: **340** are translated differently and **0** are
+translated only in `es@formal`. Altogether they cover **21** components.
 
 <!-- {% raw %} -->
 
@@ -32,7 +32,6 @@ translated only in `es@formal`. Altogether they cover **22** components.
 | `fof-socialprofile` | [2](#fof-socialprofile) |
 | `fof-upload` | [2](#fof-upload) |
 | `fof-user-bio` | [2](#fof-user-bio) |
-| `fof-webhooks` | [1](#fof-webhooks) |
 | `michaelbelgium-discussion-views` | [1](#michaelbelgium-discussion-views) |
 
 
@@ -3800,18 +3799,6 @@ Editar <del>tu</del><ins>su</ins> propia biografía
 ```
 
 <del>Escribe</del><ins>Escriba</ins> algo sobre <del>ti</del><ins>usted</ins>
-
-
-### `fof-webhooks`
-
-#### [`fof-webhooks.admin.settings.item.tag_any_label`](https://weblate.rob006.net/translate/flarum2/fof-webhooks/es@formal/?q=context%3A%3D%22fof-webhooks.admin.settings.item.tag_any_label%22)
-
-> Any Tag
-
-```diff
--Cualquier etiqueta
-+Cualquiera
-```
 
 
 ### `michaelbelgium-discussion-views`

@@ -2,8 +2,8 @@
 
 Translations for Estonian (`et`) are inherited from Flarum 1.x, but they can be adjusted
 independently after inheritance. This page lists all strings which have the same source string on both
-sides, but do not match between them: **7** are translated differently and **1812** are
-translated only in `et`. Altogether they cover **81** components.
+sides, but do not match between them: **7** are translated differently and **1811** are
+translated only in `et`. Altogether they cover **80** components.
 
 <!-- {% raw %} -->
 
@@ -28,7 +28,6 @@ translated only in `et`. Altogether they cover **81** components.
 | `fof-categories` | 0 | [1](#fof-categories-missing) |
 | `fof-default-user-preferences` | 0 | [4](#fof-default-user-preferences-missing) |
 | `fof-follow-tags` | 0 | [10](#fof-follow-tags-missing) |
-| `fof-gamification` | 0 | [1](#fof-gamification-missing) |
 | `fof-geoip` | 0 | [46](#fof-geoip-missing) |
 | `fof-horizon` | 0 | [7](#fof-horizon-missing) |
 | `fof-linguist` | 0 | [4](#fof-linguist-missing) |
@@ -3238,19 +3237,6 @@ These strings are translated only in `et`, so there is nothing to inherit from F
 
 ```diff
 +Vali sildid, mida jälgida
-```
-
-
-### `fof-gamification` (missing)
-
-#### [`fof-gamification.admin.page.groups.help`](https://weblate.rob006.net/translate/flarum2/fof-gamification/et/?q=context%3A%3D%22fof-gamification.admin.page.groups.help%22)
-
-> The selected groups will be automatically added or removed as needed when the number of points of a user changes. If you made changes to the configuration, you should run the &lt;code&gt;php flarum fof:gamification:assign-groups&lt;/code&gt; command to update existing users. If you wish to delete a rule and remove all users from the group, set both minimum and maximum values to an empty string, save the settings and run the command line command. Finally you can delete the rule entirely from the settings.
->
-
-```diff
-+Valitud grupid lisatakse või eemaldatakse vajaduse korral automaatselt, kui kasutaja punktide arv muutub. Kui tegid seadistuses muudatusi, käivita olemasolevate kasutajate uuendamiseks käsk <code>php flarum fof:gamification:assign-groups</code>. Kui soovid reegli kustutada ja kõik kasutajad grupist eemaldada, määra nii miinimum- kui ka maksimumväärtuseks tühi string, salvesta seaded ja käivita käsureakäsk. Lõpuks võid reegli seadetest täielikult kustutada.
-+
 ```
 
 

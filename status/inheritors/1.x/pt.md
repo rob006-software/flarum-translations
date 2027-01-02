@@ -2,7 +2,7 @@
 
 Translations for Portuguese (`pt`) are inherited from Flarum 1.x, but they can be adjusted
 independently after inheritance. This page lists all strings which have the same source string on both
-sides, but do not match between them: **67** are translated differently and **1307** are
+sides, but do not match between them: **67** are translated differently and **1276** are
 translated only in `pt`. Altogether they cover **49** components.
 
 <!-- {% raw %} -->
@@ -54,7 +54,7 @@ translated only in `pt`. Altogether they cover **49** components.
 | `fof-upload` | [1](#fof-upload) | [144](#fof-upload-missing) |
 | `fof-user-bio` | 0 | [12](#fof-user-bio-missing) |
 | `fof-username-request` | 0 | [67](#fof-username-request-missing) |
-| `fof-webhooks` | 0 | [73](#fof-webhooks-missing) |
+| `fof-webhooks` | 0 | [42](#fof-webhooks-missing) |
 | `huseyinfiliz-diff` | 0 | [64](#huseyinfiliz-diff-missing) |
 | `ianm-follow-users` | 0 | [47](#ianm-follow-users-missing) |
 | `ianm-html-head` | 0 | [7](#ianm-html-head-missing) |
@@ -9313,62 +9313,6 @@ These strings are translated only in `pt`, so there is nothing to inherit from F
 +Webhook Não Encontrado
 ```
 
-#### [`fof-webhooks.admin.errors.service_not_found`](https://weblate.rob006.net/translate/flarum2/fof-webhooks/pt/?q=context%3A%3D%22fof-webhooks.admin.errors.service_not_found%22)
-
-> The service "{service}" cannot be found.
-
-```diff
-+O serviço "{service}" não foi encontrado.
-```
-
-#### [`fof-webhooks.admin.errors.tag_disabled`](https://weblate.rob006.net/translate/flarum2/fof-webhooks/pt/?q=context%3A%3D%22fof-webhooks.admin.errors.tag_disabled%22)
-
-> This webhook had a tag restriction configured. The Tags extension is disabled. The restriction will not apply. Make sure this is intended.
-
-```diff
-+Este webhook estava restrito a uma etiqueta, mas a extensão Tags está desativada. A restrição não será aplicada. Confirme se é isto que pretende.
-```
-
-#### [`fof-webhooks.admin.errors.tag_invalid`](https://weblate.rob006.net/translate/flarum2/fof-webhooks/pt/?q=context%3A%3D%22fof-webhooks.admin.errors.tag_invalid%22)
-
-> This webhook is restricted to an invalid tag. The restriction will not apply. Make sure this is intended.
-
-```diff
-+Este webhook está restrito a uma etiqueta inválida. A restrição não será aplicada. Confirme se é isto que pretende.
-```
-
-#### [`fof-webhooks.admin.errors.url_invalid`](https://weblate.rob006.net/translate/flarum2/fof-webhooks/pt/?q=context%3A%3D%22fof-webhooks.admin.errors.url_invalid%22)
-
-> URL is not valid for selected service.
-
-```diff
-+O endereço URL não é válido para o serviço selecionado.
-```
-
-#### [`fof-webhooks.admin.nav.desc`](https://weblate.rob006.net/translate/flarum2/fof-webhooks/pt/?q=context%3A%3D%22fof-webhooks.admin.nav.desc%22)
-
-> Customizable outgoing webhooks for your forum.
-
-```diff
-+Webhooks de saída personalizáveis para o seu fórum.
-```
-
-#### [`fof-webhooks.admin.settings.actions.flarum.approval.postwasapproved`](https://weblate.rob006.net/translate/flarum2/fof-webhooks/pt/?q=context%3A%3D%22fof-webhooks.admin.settings.actions.flarum.approval.postwasapproved%22)
-
-> Post Approved
-
-```diff
-+Publicação Aprovado
-```
-
-#### [`fof-webhooks.admin.settings.actions.flarum.approval.title`](https://weblate.rob006.net/translate/flarum2/fof-webhooks/pt/?q=context%3A%3D%22fof-webhooks.admin.settings.actions.flarum.approval.title%22)
-
-> Flarum Approval
-
-```diff
-+Aprovação do Flarum
-```
-
 #### [`fof-webhooks.admin.settings.actions.flarum.discussion.deleted`](https://weblate.rob006.net/translate/flarum2/fof-webhooks/pt/?q=context%3A%3D%22fof-webhooks.admin.settings.actions.flarum.discussion.deleted%22)
 
 > =&gt; fof-webhooks.ref.deleted
@@ -9409,14 +9353,6 @@ These strings are translated only in `pt`, so there is nothing to inherit from F
 +Início
 ```
 
-#### [`fof-webhooks.admin.settings.actions.flarum.discussion.title`](https://weblate.rob006.net/translate/flarum2/fof-webhooks/pt/?q=context%3A%3D%22fof-webhooks.admin.settings.actions.flarum.discussion.title%22)
-
-> Flarum Discussion
-
-```diff
-+Discussão do Flarum
-```
-
 #### [`fof-webhooks.admin.settings.actions.flarum.group.created`](https://weblate.rob006.net/translate/flarum2/fof-webhooks/pt/?q=context%3A%3D%22fof-webhooks.admin.settings.actions.flarum.group.created%22)
 
 > Created
@@ -9439,14 +9375,6 @@ These strings are translated only in `pt`, so there is nothing to inherit from F
 
 ```diff
 +=> fof-webhooks.ref.renamed
-```
-
-#### [`fof-webhooks.admin.settings.actions.flarum.group.title`](https://weblate.rob006.net/translate/flarum2/fof-webhooks/pt/?q=context%3A%3D%22fof-webhooks.admin.settings.actions.flarum.group.title%22)
-
-> Flarum Group
-
-```diff
-+Grupo do Flarum
 ```
 
 #### [`fof-webhooks.admin.settings.actions.flarum.post.deleted`](https://weblate.rob006.net/translate/flarum2/fof-webhooks/pt/?q=context%3A%3D%22fof-webhooks.admin.settings.actions.flarum.post.deleted%22)
@@ -9489,14 +9417,6 @@ These strings are translated only in `pt`, so there is nothing to inherit from F
 +Editado
 ```
 
-#### [`fof-webhooks.admin.settings.actions.flarum.post.title`](https://weblate.rob006.net/translate/flarum2/fof-webhooks/pt/?q=context%3A%3D%22fof-webhooks.admin.settings.actions.flarum.post.title%22)
-
-> Flarum Post
-
-```diff
-+Publicação do Flarum
-```
-
 #### [`fof-webhooks.admin.settings.actions.flarum.user.deleted`](https://weblate.rob006.net/translate/flarum2/fof-webhooks/pt/?q=context%3A%3D%22fof-webhooks.admin.settings.actions.flarum.user.deleted%22)
 
 > =&gt; fof-webhooks.ref.deleted
@@ -9519,174 +9439,6 @@ These strings are translated only in `pt`, so there is nothing to inherit from F
 
 ```diff
 +=> fof-webhooks.ref.renamed
-```
-
-#### [`fof-webhooks.admin.settings.actions.flarum.user.title`](https://weblate.rob006.net/translate/flarum2/fof-webhooks/pt/?q=context%3A%3D%22fof-webhooks.admin.settings.actions.flarum.user.title%22)
-
-> Flarum User
-
-```diff
-+Utilizador do Flarum
-```
-
-#### [`fof-webhooks.admin.settings.debug_help`](https://weblate.rob006.net/translate/flarum2/fof-webhooks/pt/?q=context%3A%3D%22fof-webhooks.admin.settings.debug_help%22)
-
-> Add extra logs to the Flarum log file to debug issues with webhooks and/or events not working corectly.
-
-```diff
-+Adiciona registos extras ao ficheiro de registo do Flarum para depurar problemas com webhooks e/ou eventos que não funcionam corretamente.
-```
-
-#### [`fof-webhooks.admin.settings.debug_label`](https://weblate.rob006.net/translate/flarum2/fof-webhooks/pt/?q=context%3A%3D%22fof-webhooks.admin.settings.debug_label%22)
-
-> Debug
-
-```diff
-+Depurar
-```
-
-#### [`fof-webhooks.admin.settings.help.disabled`](https://weblate.rob006.net/translate/flarum2/fof-webhooks/pt/?q=context%3A%3D%22fof-webhooks.admin.settings.help.disabled%22)
-
-> This webhook is disabled because it doesn't have any events enabled.
-
-```diff
-+Este webhook está desativado porque não tem nenhum evento ativado.
-```
-
-#### [`fof-webhooks.admin.settings.help.general`](https://weblate.rob006.net/translate/flarum2/fof-webhooks/pt/?q=context%3A%3D%22fof-webhooks.admin.settings.help.general%22)
-
-> Here you can add, edit, and remove webhooks from your forum.
-
-```diff
-+Aqui pode adicionar, editar e remover webhooks do seu fórum.
-```
-
-#### [`fof-webhooks.admin.settings.help.tags`](https://weblate.rob006.net/translate/flarum2/fof-webhooks/pt/?q=context%3A%3D%22fof-webhooks.admin.settings.help.tags%22)
-
-> You can restrict webhooks to specific tags. If you select any tags, the webhook will only be fired if the event is triggered on a resource that has any of the selected tags.
-
-```diff
-+Pode restringir webhooks a etiquetas específicas. Se selecionar alguma etiqueta, o webhook só será disparado se o evento ocorrer num recurso que tenha alguma das etiquetas selecionadas.
-```
-
-#### [`fof-webhooks.admin.settings.help.url`](https://weblate.rob006.net/translate/flarum2/fof-webhooks/pt/?q=context%3A%3D%22fof-webhooks.admin.settings.help.url%22)
-
-> The webhook's endpoint to be executed
-
-```diff
-+O endpoint do webhook a ser executado
-```
-
-#### [`fof-webhooks.admin.settings.item.tag_any_label`](https://weblate.rob006.net/translate/flarum2/fof-webhooks/pt/?q=context%3A%3D%22fof-webhooks.admin.settings.item.tag_any_label%22)
-
-> Any Tag
-
-```diff
-+Qualquer Etiqueta
-```
-
-#### [`fof-webhooks.admin.settings.modal.description`](https://weblate.rob006.net/translate/flarum2/fof-webhooks/pt/?q=context%3A%3D%22fof-webhooks.admin.settings.modal.description%22)
-
-> Here you modify what events the webhook is fired on.
-
-```diff
-+Escolha os eventos que acionam o webhook.
-```
-
-#### [`fof-webhooks.admin.settings.modal.events_label`](https://weblate.rob006.net/translate/flarum2/fof-webhooks/pt/?q=context%3A%3D%22fof-webhooks.admin.settings.modal.events_label%22)
-
-> Events
-
-```diff
-+Eventos
-```
-
-#### [`fof-webhooks.admin.settings.modal.extra_text_help`](https://weblate.rob006.net/translate/flarum2/fof-webhooks/pt/?q=context%3A%3D%22fof-webhooks.admin.settings.modal.extra_text_help%22)
-
-> Extra text to include in the sent webhook.
-
-```diff
-+Texto extra a incluir no webhook enviado.
-```
-
-#### [`fof-webhooks.admin.settings.modal.extra_text_label`](https://weblate.rob006.net/translate/flarum2/fof-webhooks/pt/?q=context%3A%3D%22fof-webhooks.admin.settings.modal.extra_text_label%22)
-
-> Extra Text
-
-```diff
-+Texto Extra
-```
-
-#### [`fof-webhooks.admin.settings.modal.group_help`](https://weblate.rob006.net/translate/flarum2/fof-webhooks/pt/?q=context%3A%3D%22fof-webhooks.admin.settings.modal.group_help%22)
-
-> Send resources that can be seen by this group
-
-```diff
-+Enviar recursos que este grupo pode ver
-```
-
-#### [`fof-webhooks.admin.settings.modal.group_label`](https://weblate.rob006.net/translate/flarum2/fof-webhooks/pt/?q=context%3A%3D%22fof-webhooks.admin.settings.modal.group_label%22)
-
-> Group
-
-```diff
-+Grupo
-```
-
-#### [`fof-webhooks.admin.settings.modal.include_matching_tags_label`](https://weblate.rob006.net/translate/flarum2/fof-webhooks/pt/?q=context%3A%3D%22fof-webhooks.admin.settings.modal.include_matching_tags_label%22)
-
-> Include matching tags -- for webhooks restricted to specific tags, show which ones the event matched
-
-```diff
-+Incluir etiquetas correspondentes -- em webhooks restritos a etiquetas específicas, mostra com quais o evento correspondeu
-```
-
-#### [`fof-webhooks.admin.settings.modal.max_post_content_length_help`](https://weblate.rob006.net/translate/flarum2/fof-webhooks/pt/?q=context%3A%3D%22fof-webhooks.admin.settings.modal.max_post_content_length_help%22)
-
-> Set a number to limit the post content in all post-related events. Change to 0 or nothing to remove limit.
-
-```diff
-+Defina um número para limitar o conteúdo da publicação em todos os eventos relacionados a publicações. Use 0 ou deixe em branco para remover o limite.
-```
-
-#### [`fof-webhooks.admin.settings.modal.max_post_content_length_label`](https://weblate.rob006.net/translate/flarum2/fof-webhooks/pt/?q=context%3A%3D%22fof-webhooks.admin.settings.modal.max_post_content_length_label%22)
-
-> Maximum Post Content Length
-
-```diff
-+Tamanho Máximo do Conteúdo da publicação
-```
-
-#### [`fof-webhooks.admin.settings.modal.name_help`](https://weblate.rob006.net/translate/flarum2/fof-webhooks/pt/?q=context%3A%3D%22fof-webhooks.admin.settings.modal.name_help%22)
-
-> The name of the webhook. This will be used for things like the Discord username, Slack bot name, etc.
-
-```diff
-+O nome do webhook. Será usado em coisas como o nome de utilizador no Discord, o nome do bot no Slack etc.
-```
-
-#### [`fof-webhooks.admin.settings.modal.name_label`](https://weblate.rob006.net/translate/flarum2/fof-webhooks/pt/?q=context%3A%3D%22fof-webhooks.admin.settings.modal.name_label%22)
-
-> Name
-
-```diff
-+Nome
-```
-
-#### [`fof-webhooks.admin.settings.modal.title`](https://weblate.rob006.net/translate/flarum2/fof-webhooks/pt/?q=context%3A%3D%22fof-webhooks.admin.settings.modal.title%22)
-
-> Webhook Settings
-
-```diff
-+Definições do Webhook
-```
-
-#### [`fof-webhooks.admin.settings.modal.use_plain_text_label`](https://weblate.rob006.net/translate/flarum2/fof-webhooks/pt/?q=context%3A%3D%22fof-webhooks.admin.settings.modal.use_plain_text_label%22)
-
-> Reduce amount of formatting in post content
-
-```diff
-+Reduzir a formatação no conteúdo da publicação
 ```
 
 #### [`fof-webhooks.admin.settings.services.discord`](https://weblate.rob006.net/translate/flarum2/fof-webhooks/pt/?q=context%3A%3D%22fof-webhooks.admin.settings.services.discord%22)

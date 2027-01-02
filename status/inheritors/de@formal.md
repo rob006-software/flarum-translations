@@ -2,7 +2,7 @@
 
 Translations for German (formal) (`de@formal`) are inherited from German informal variant, but they can be adjusted
 independently after inheritance. This page lists all strings which have the same source string on both
-sides, but do not match between them: **341** are translated differently and **3** are
+sides, but do not match between them: **340** are translated differently and **3** are
 translated only in `de@formal`. Altogether they cover **57** components.
 
 <!-- {% raw %} -->
@@ -53,7 +53,7 @@ translated only in `de@formal`. Altogether they cover **57** components.
 | `fof-oauth` | [1](#fof-oauth) | 0 |
 | `fof-prevent-necrobumping` | [5](#fof-prevent-necrobumping) | 0 |
 | `fof-profile-image-crop` | [2](#fof-profile-image-crop) | 0 |
-| `fof-reactions` | [4](#fof-reactions) | 0 |
+| `fof-reactions` | [3](#fof-reactions) | 0 |
 | `fof-seo` | [7](#fof-seo) | 0 |
 | `fof-signature` | [2](#fof-signature) | 0 |
 | `fof-socialprofile` | [2](#fof-socialprofile) | 0 |
@@ -2843,7 +2843,7 @@ Darstellung der <del>„Du</del><ins>„Sie</ins> <del>folgst“-Seite</del><ins
 
 #### [`fof-gamification.admin.page.convert.help`](https://weblate.rob006.net/translate/flarum2/fof-gamification/de@formal/?q=context%3A%3D%22fof-gamification.admin.page.convert.help%22)
 
-> Convert your previous likes from flarum/likes into upvotes, as well as calculate the hotness for all current discussions.
+> Turns every like from the Likes extension into an upvote, and updates points, ranks and trending to match. This can only be done once, and can't be undone.
 
 ```diff
 -Konvertiere deine bisherigen Likes aus flarum/likes in Upvotes und berechne die Beliebtheit aller aktuellen Diskussionen.
@@ -3333,17 +3333,6 @@ In der Standardkonfiguration werden Assets für Reaktionen über Cloudflares CDN
 ```
 
 Wenn <del>du</del><ins>Sie</ins> <del>deine</del><ins>Ihere</ins> Erweiterung gerade aktualisiert hast, müssen <del>deine</del><ins>Ihre</ins> Reaktionen konvertiert werden. Wenn <del>du</del><ins>Sie</ins> diese Erweiterung gerade erst installiert <del>hast,</del><ins>haben,</ins> <del>kannst</del><ins>können</ins> <del>du</del><ins>Sie</ins> diese Nachricht getrost ignorieren.
-
-#### [`fof-reactions.forum.warning`](https://weblate.rob006.net/translate/flarum2/fof-reactions/de@formal/?q=context%3A%3D%22fof-reactions.forum.warning%22)
-
-> Your reaction was converted
-
-```diff
--Deine Reaktion wurde umgewandelt
-+Ihre Reaktion wurde umgewandelt
-```
-
-<del>Deine</del><ins>Ihre</ins> Reaktion wurde umgewandelt
 
 
 ### `fof-seo`
