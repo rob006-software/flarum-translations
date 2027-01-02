@@ -1659,6 +1659,10 @@ return [
 	'walsgit-recycle-bin' => [
 		'tag' => 'https://raw.githubusercontent.com/WalsGit/recycle-bin/2.2.1/locale/en.yml',
 	],
+	'wszdb-see-past-first-post' => [
+		'tag' => 'https://raw.githubusercontent.com/wszdb/flarum-see-past-first-post/v1.0.0/resources/locale/en.yml',
+		'__builtInLanguages' => ['zh_Hans'],
+	],
 	'xxb5724-catch-the-fish' => [
 		'tag' => 'https://raw.githubusercontent.com/Xiaoxiaobai5724/catch-the-fish/2.0.0/resources/locale/en.yml',
 		'__builtInLanguages' => ['zh_Hans'],
