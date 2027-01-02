@@ -1189,7 +1189,7 @@ return [
 		'tag' => 'https://raw.githubusercontent.com/huseyinfiliz/private-profile/2.1.3/locale/en.yml',
 	],
 	'huseyinfiliz-rewind' => [
-		'tag' => 'https://raw.githubusercontent.com/huseyinfiliz/rewind/2.3.2/locale/en.yml',
+		'tag' => 'https://raw.githubusercontent.com/huseyinfiliz/rewind/2.3.3/locale/en.yml',
 	],
 	'huseyinfiliz-show-password' => [
 		'tag' => 'https://raw.githubusercontent.com/huseyinfiliz/show-password/2.1.1/locale/en.yml',
