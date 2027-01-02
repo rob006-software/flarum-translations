@@ -379,7 +379,7 @@ return [
 		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/gauntlet/1.1.3/locale/en.yml',
 	],
 	'ernestdefoe-giveaways' => [
-		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/giveaways/v0.10.6/locale/en.yml',
+		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/giveaways/v0.10.7/locale/en.yml',
 	],
 	'ernestdefoe-glimpse' => [
 		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/glimpse/1.0.11/locale/en.yml',
