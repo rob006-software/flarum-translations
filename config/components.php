@@ -1165,7 +1165,7 @@ return [
 		'tag' => 'https://raw.githubusercontent.com/huseyinfiliz/discussion-ban/2.1.1/locale/en.yml',
 	],
 	'huseyinfiliz-flagify' => [
-		'tag' => 'https://raw.githubusercontent.com/huseyinfiliz/flagify/2.1.0/locale/en.yml',
+		'tag' => 'https://raw.githubusercontent.com/huseyinfiliz/flagify/2.1.3/locale/en.yml',
 	],
 	'huseyinfiliz-guest' => [
 		'tag' => 'https://raw.githubusercontent.com/huseyinfiliz/guest/2.1.2/locale/en.yml',
