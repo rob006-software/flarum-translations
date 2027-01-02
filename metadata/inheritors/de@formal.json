@@ -20902,6 +20902,18 @@
     "fof-cookie-consent.json": {
         "fof-cookie-consent": {
             "admin": {
+                "sections": {
+                    "banner": {
+                        "label": "6ff29916f99fff9d2494d28e721ae77e 6ff29916f99fff9d2494d28e721ae77e"
+                    },
+                    "colors": {
+                        "label": "7faaa1de90c91f60a58e46fae6daf77c 7faaa1de90c91f60a58e46fae6daf77c"
+                    },
+                    "undeclared": {
+                        "description": "0e8bff81678c45e03cc449b17e5673b0 0e8bff81678c45e03cc449b17e5673b0",
+                        "label": "8ca1a376b4a8543d7b35857b1232eb24 8ca1a376b4a8543d7b35857b1232eb24"
+                    }
+                },
                 "settings": {
                     "allowedCookies": "cb93d7d224900d85a793214cdadf254f cb93d7d224900d85a793214cdadf254f",
                     "allowedCookies_help": "1fc09291375941e2067c6f30afcfe387 1fc09291375941e2067c6f30afcfe387",
@@ -20909,6 +20921,8 @@
                     "backgroundColor": "592c17a12f58314a849698451ecc41dd 592c17a12f58314a849698451ecc41dd",
                     "buttonBackgroundColor": "592c17a12f58314a849698451ecc41dd 592c17a12f58314a849698451ecc41dd",
                     "buttonTextColor": "9dffbf69ffba8bc38bc4e01abf4b1675 9dffbf69ffba8bc38bc4e01abf4b1675",
+                    "button_background": "4f71f5181daf388bdbb700b3c7928347 4f71f5181daf388bdbb700b3c7928347",
+                    "button_text": "a6e754f2a9934934f0f871921ff344ed a6e754f2a9934934f0f871921ff344ed",
                     "catchall_title": "8ca1a376b4a8543d7b35857b1232eb24 8ca1a376b4a8543d7b35857b1232eb24",
                     "colors_help": "e3bfe57d1f5e8966ccd563eb6e12d945 b829b2d252e746599f9c8f54cc96e28b",
                     "configuration_button_title": "fbbf941bbb6e202444310581edd122e5 fbbf941bbb6e202444310581edd122e5",
@@ -20926,8 +20940,8 @@
                         "cloud": "11445a8d993f0ffce49a41c70f181dd5 11445a8d993f0ffce49a41c70f181dd5",
                         "cloud_inline": "c9984fd51bd94ad608989f7aaac51dd8 c9984fd51bd94ad608989f7aaac51dd8"
                     },
-                    "learnMoreLinkUrl": "97e7c9a7d06eac006a28bf05467fcc8b 97e7c9a7d06eac006a28bf05467fcc8b",
-                    "learnMoreLinkUrl_help": "76fc8adb2991f0a9798c95b4db1fdb27 76fc8adb2991f0a9798c95b4db1fdb27",
+                    "learnMoreLinkUrl": "ad9b5e2476f1460c9293bb46b636e03e ad9b5e2476f1460c9293bb46b636e03e",
+                    "learnMoreLinkUrl_help": "15fe6d7621296f881526424ed3275592 15fe6d7621296f881526424ed3275592",
                     "position": "52f5e0bc3859bc5f5e25130b6c7e8881 52f5e0bc3859bc5f5e25130b6c7e8881",
                     "positions": {
                         "bottom_center": "1b4479086d01c3cdf3dd9587c111a361 1b4479086d01c3cdf3dd9587c111a361",
@@ -22077,6 +22091,23 @@
                     "threat_types": "a1abae2732e612dc41d37c77e7655960 a1abae2732e612dc41d37c77e7655960",
                     "title": "5c01febd09352b12e061ad5d52689dfe 5c01febd09352b12e061ad5d52689dfe",
                     "zip_code": "40acacf0ea58a92bf922a6b16e5c097a 40acacf0ea58a92bf922a6b16e5c097a"
+                }
+            }
+        }
+    },
+    "fof-github-autolink.json": {
+        "fof-github-autolink": {
+            "forum": {
+                "labels": {
+                    "branch": "dacdb83ade6c4e8878717e206175dfd8 dacdb83ade6c4e8878717e206175dfd8",
+                    "comment": "cd05591e8d0d62d2c11ba7421d80cdba cd05591e8d0d62d2c11ba7421d80cdba",
+                    "commit": "59d5b10c3a447f036d85cb5ce524c96c 59d5b10c3a447f036d85cb5ce524c96c",
+                    "compare": "8085f5a9d34bc70f3fbbf5689d657f3e 8085f5a9d34bc70f3fbbf5689d657f3e",
+                    "diff": "49630f5d7723e9b41474bd1cb1887b9d 49630f5d7723e9b41474bd1cb1887b9d",
+                    "discussion": "204a415b6d42dca573f4fd768125df2b 204a415b6d42dca573f4fd768125df2b",
+                    "file": "e2aa67cf2a7876cccd32f27356facdc6 e2aa67cf2a7876cccd32f27356facdc6",
+                    "gist": "64cb72e956197a026f545fbe05536551 64cb72e956197a026f545fbe05536551",
+                    "release": "34b6cd75171affba6957e308dcbd92be 34b6cd75171affba6957e308dcbd92be"
                 }
             }
         }

@@ -3,21 +3,21 @@
         "admin": {
             "sections": {
                 "banner": {
-                    "label": "",
+                    "label": "Banner",
                     "description": ""
                 },
                 "undeclared": {
-                    "label": "",
-                    "description": ""
+                    "label": "Nicht deklarierte Cookies",
+                    "description": "Cookies von Erweiterungen, die den „Cookie Consent Extender“ nicht implementiert haben."
                 },
                 "colors": {
-                    "label": "",
+                    "label": "Farben",
                     "description": ""
                 }
             },
             "settings": {
-                "learnMoreLinkUrl": "Link",
-                "learnMoreLinkUrl_help": "Lasse das Feld leer, um den Link auszublenden.",
+                "learnMoreLinkUrl": "„Mehr erfahren“-Link",
+                "learnMoreLinkUrl_help": "Zum Beispiel die Adresse deiner Datenschutzerklärung. Lasse das Feld leer, um den Link auszublenden.",
                 "layout": "Layout",
                 "layout_help": "Steuert die Form und Gestaltung des Einwilligungsbanners.",
                 "position": "Position",
@@ -29,8 +29,8 @@
                 "allowedCookies_help": "Ein Name pro Zeile. Um ein Muster anzugeben, setze es in Schrägstriche, z. B. /^app_/.\nDie von Flarum selbst gesetzten Cookies bleiben immer erhalten.\n",
                 "backgroundColor": "Hintergrund",
                 "textColor": "Text",
-                "button_background": "",
-                "button_text": "",
+                "button_background": "Hintergrund der Schaltfläche",
+                "button_text": "Text der Schaltfläche",
                 "layouts": {
                     "box": "Kasten",
                     "box_wide": "Kasten (breit)",
