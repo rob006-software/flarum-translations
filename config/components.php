@@ -1195,7 +1195,7 @@ return [
 		'tag' => 'https://raw.githubusercontent.com/huseyinfiliz/show-password/2.1.3/locale/en.yml',
 	],
 	'huseyinfiliz-simple-dark-mode' => [
-		'tag' => 'https://raw.githubusercontent.com/huseyinfiliz/simple-dark-mode/1.0/locale/en.yml',
+		'tag' => 'https://raw.githubusercontent.com/huseyinfiliz/simple-dark-mode/2.1.3/locale/en.yml',
 	],
 	'huseyinfiliz-sort-changer' => [
 		'tag' => 'https://raw.githubusercontent.com/huseyinfiliz/sort-changer/2.1.2/locale/en.yml',
