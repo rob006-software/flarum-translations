@@ -517,7 +517,7 @@ return [
 		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/panels/1.0.2/locale/en.yml',
 	],
 	'ernestdefoe-parley' => [
-		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/parley/1.11.5/locale/en.yml',
+		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/parley/1.11.6/locale/en.yml',
 	],
 	'ernestdefoe-phrasebook' => [
 		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/phrasebook/1.1.4/locale/en.yml',
