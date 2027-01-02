@@ -195,6 +195,10 @@
                 "waiting_since": "{count, plural, one {# post} other {# posts}}, oldest {time}",
                 "cleared_title": "Cleared automatically",
                 "cleared_empty": "Nobody yet.",
+                "last_sweep": "Last sweep {time}: {looked, plural, one {# account} other {# accounts}} looked at, {found} found ({cleared} cleared, {marked} kept).",
+                "last_sweep_failed": "{failed, plural, one {# could not be cleared} other {# could not be cleared}}: see the forum's log.",
+                "last_sweep_never": "The sweep hasn't run yet. It runs once a day.",
+                "sweep_off": "The sweep is off. Turn it on under Spam.",
                 "cleared_reason": {
                     "held": "waited for approval too long",
                     "sfs": "listed by StopForumSpam"
