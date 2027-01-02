@@ -346,7 +346,7 @@ return [
 		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/estuary/1.0.0/locale/en.yml',
 	],
 	'ernestdefoe-facebook-post' => [
-		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/flarum-facebook-post/v2.1.11/locale/en.yml',
+		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/flarum-facebook-post/v2.1.12/locale/en.yml',
 	],
 	'ernestdefoe-fanfare' => [
 		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/fanfare/1.4.2/locale/en.yml',
