@@ -1156,7 +1156,7 @@ return [
 		'tag' => 'https://raw.githubusercontent.com/huseyinfiliz/bump/2.1.3/locale/en.yml',
 	],
 	'huseyinfiliz-custom-profile-page' => [
-		'tag' => 'https://raw.githubusercontent.com/huseyinfiliz/custom-profile-page/2.1.0/locale/en.yml',
+		'tag' => 'https://raw.githubusercontent.com/huseyinfiliz/custom-profile-page/2.1.3/locale/en.yml',
 	],
 	'huseyinfiliz-diff' => [
 		'tag' => 'https://raw.githubusercontent.com/huseyinfiliz/flarum-diff/2.1.2/locale/en.yml',
