@@ -264,7 +264,7 @@ return [
 		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/bouncer/1.1.1/resources/locale/en.yml',
 	],
 	'ernestdefoe-brainstorm' => [
-		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/brainstorm/1.3.8/locale/en.yml',
+		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/brainstorm/1.3.9/locale/en.yml',
 	],
 	'ernestdefoe-broadsheet' => [
 		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/broadsheet/1.0.7/locale/en.yml',
