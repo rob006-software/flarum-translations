@@ -481,7 +481,7 @@ return [
 		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/mayfly/1.1.2/locale/en.yml',
 	],
 	'ernestdefoe-member-desk' => [
-		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/member-desk/1.3.2/locale/en.yml',
+		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/member-desk/1.3.3/locale/en.yml',
 	],
 	'ernestdefoe-member-map' => [
 		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/member-map/1.2.5/locale/en.yml',
