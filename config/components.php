@@ -687,7 +687,7 @@ return [
 		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/waymark/1.6.3/locale/en.yml',
 	],
 	'ernestdefoe-who-said-it' => [
-		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/who-said-it/1.0.2/locale/en.yml',
+		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/who-said-it/1.0.3/locale/en.yml',
 	],
 	'ernestdefoe-wintertide' => [
 		'tag' => 'https://raw.githubusercontent.com/ernestdefoe/wintertide/1.0.2/locale/en.yml',
